@@ -1,0 +1,11 @@
+.frame { margin: 4px 0 8px; user-select: none; -webkit-user-select: none; }
+.svg { display: block; max-width: 100%; touch-action: none; overflow: visible; }
+.read { text-align: center; font-size: 20px; font-weight: 600; color: var(--ink, #1d2320); margin: 8px 0 4px; min-height: 30px; }
+.note { text-align: center; font-size: 14px; color: var(--mute, #8b948f); margin: 2px 0 6px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 8px 0; }
+.btn { min-height: 40px; padding: 6px 14px; border: 1.5px solid var(--line, #eceeed); background: #fff; border-radius: 12px; font-size: 15px; cursor: pointer; color: var(--ink, #1d2320); }
+.btn.on { border-color: var(--g, #1f6f5c); color: var(--g, #1f6f5c); background: var(--g3, #e6f2ed); }
+.slider { display: flex; align-items: center; gap: 10px; margin: 6px 4px; font-size: 15px; }
+.slider input { flex: 1; min-width: 0; height: 32px; accent-color: var(--g, #1f6f5c); }
+.sl { min-width: 2.2em; color: var(--mute, #8b948f); }
+.sv { min-width: 3em; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }

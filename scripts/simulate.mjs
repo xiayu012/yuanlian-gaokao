@@ -24,7 +24,7 @@ console.log(`题库自检：标准答案被判对检查，失败 ${itemErrs} 处
 
 function makeItem(ud, pid, it) {
   const p = ud.points.find(x => x.id === pid);
-  if (it.kind === 't') { const g = genFromTemplate(p.templates.find(t => t.id === it.id), rnd); return { ...g, type: 'fill' }; }
+  if (it.kind === 't') { const g = genFromTemplate(p.templates.find(t => t.id === it.id), rnd); return { ...g, type: g.type || 'fill' }; }
   return p.questions.find(q => q.id === it.id);
 }
 // 学生：真实前沿 frontier（单元下标），前沿之前会（失误率 8%），之后不会（填空蒙对 3%，选择 1/选项数）

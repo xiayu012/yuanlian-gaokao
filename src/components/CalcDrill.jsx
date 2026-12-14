@@ -31,7 +31,7 @@ export function drawCalc(groups, seen = {}, n = CALC_N) {
     let it = null;
     if (fresh.length) it = fresh[0];
     else if (p.templates.length) {
-      try { const g = genFromTemplate(p.templates[Math.floor(Math.random() * p.templates.length)]); if (g) it = { ...g, type: 'fill', gen: true }; } catch { /* 坏模板跳过 */ }
+      try { const g = genFromTemplate(p.templates[Math.floor(Math.random() * p.templates.length)]); if (g) it = { ...g, type: g.type || 'fill', gen: true }; } catch { /* 坏模板跳过 */ }
     }
     if (!it) { const any = p.questions.filter(q => q.type !== 'steps' && !out.some(o => o.id === q.id)); if (any.length) it = shuffle(any)[0]; }
     if (it) out.push({ ...it, pid: p.id, keys: pointKeys(p) });

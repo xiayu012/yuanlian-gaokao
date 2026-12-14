@@ -80,7 +80,7 @@ export function pointKeys(p) {
     if (q.type === 'steps') for (const part of q.parts || []) if (!part.type || part.type === 'fill') add(part);
   }
   for (const t of p.templates || []) {
-    for (let i = 0; i < 12; i++) { try { const g = genFromTemplate(t); if (g) answerKeys(g.answer, s); } catch { break; } }
+    for (let i = 0; i < 12; i++) { try { const g = genFromTemplate(t); if (g && g.type === 'fill') answerKeys(g.answer, s); } catch { break; } }
   }
   completeGroups(s);
   const arr = sortKeys(s);

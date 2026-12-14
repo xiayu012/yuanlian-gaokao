@@ -28,6 +28,23 @@ function display(v) {
   const s = valueToString(v);
   return s;
 }
+// 公式里的写法：分数写成 \frac{n}{d}，负分数 -\frac{n}{d}
+export function texOf(v) {
+  if (Array.isArray(v)) return v.map(texOf).join(',');
+  if (v && typeof v === 'object' && v.isFraction) {
+    const sign = v.s < 0 ? '-' : '';
+    return Number(v.d) === 1 ? sign + String(v.n) : `${sign}\\frac{${v.n}}{${v.d}}`;
+  }
+  return valueToString(v);
+}
+const same = (a, b) => valueToString(a) === valueToString(b);
+function shuffle(arr, rnd) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+// 选项：以 = 开头的是式子（算出值，显示成公式）；其他原样（可含 {变量}）。第一个是正确答案。
+function choiceText(c, scope, fill, wrap) {
+  if (typeof c === 'string' && c.startsWith('=')) { const v = limited(c.slice(1), scope); return { v, text: wrap ? `$${texOf(v)}$` : valueToString(v) }; }
+  const text = fill(String(c));
+  return { v: text, text };
+}
 export function genFromTemplate(t, rnd = Math.random, tries = 400) {
   for (let k = 0; k < tries; k++) {
     const scope = {};
@@ -38,14 +55,30 @@ export function genFromTemplate(t, rnd = Math.random, tries = 400) {
     try {
       for (const [name, expr] of Object.entries(t.let || {})) scope[name] = limited(String(expr), scope);
       if (t.where) { const ok = limited(String(t.where), scope); if (!ok || (ok.valueOf && !ok.valueOf())) continue; }
-      const answer = Array.isArray(t.answer) ? t.answer.map(e => limited(String(e), scope)) : limited(String(t.answer), scope);
-      const stem = t.stem.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)\}/g, (m, nm, off, str) => {
+      // {名字} 原样；{名字:tex} 写成分数线；{名字:abs} 绝对值（自己写正负号时用）
+      const fill = str0 => str0.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)(?::(tex|abs))?\}/g, (m, nm, f, off, str) => {
         if (!(nm in scope)) throw new Error('unknown placeholder ' + nm);
-        const s = display(scope[nm]);
+        let v = scope[nm];
+        if (f === 'abs') v = math.abs(v);
+        const s = f === 'tex' ? texOf(v) : display(v);
         if (s.startsWith('-') && /[+\-×÷*·]$/.test(str.slice(0, off).trimEnd())) return `(${s})`;
         return s;
       });
-      return { stem, answer: valueToString(answer), answerKind: t.answerKind || 'number', difficulty: t.difficulty || 1, templateId: t.id };
+      const stem = fill(t.stem);
+      const base = { stem, difficulty: t.difficulty || 1, templateId: t.id };
+      if (t.explain) base.explain = fill(t.explain);
+      if (t.type === 'choice') {
+        const cs = t.choices.map(c => choiceText(c, scope, fill, t.mathChoices !== false));
+        if (cs.some((c, i) => cs.some((d, j) => j < i && (same(c.v, d.v) || c.text === d.text)))) continue; // 选项撞车，重抽
+        const order = shuffle(cs.map((_, i) => i), rnd);
+        return { ...base, type: 'choice', choices: order.map(i => cs[i].text), answer: order.indexOf(0) };
+      }
+      if (t.type === 'judge') {
+        const v = limited(String(t.truth), scope);
+        return { ...base, type: 'judge', answer: !!(v && (v.valueOf ? v.valueOf() : v)) };
+      }
+      const answer = Array.isArray(t.answer) ? t.answer.map(e => limited(String(e), scope)) : limited(String(t.answer), scope);
+      return { ...base, type: 'fill', answer: valueToString(answer), answerKind: t.answerKind || 'number' };
     } catch (e) {
       if (k === tries - 1) throw e;
     }

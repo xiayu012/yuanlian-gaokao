@@ -23,7 +23,7 @@ export async function makeItem(st, pid, mode, opts = {}) {
   if (it.kind === 't') {
     const t = p.templates.find(x => x.id === it.id);
     const g = genFromTemplate(t);
-    return { ...g, type: 'fill', id: it.id, pid, gen: true, keys };
+    return { ...g, type: g.type || 'fill', id: it.id, pid, gen: true, keys };
   }
   return { ...p.questions.find(q => q.id === it.id), pid, keys };
 }
