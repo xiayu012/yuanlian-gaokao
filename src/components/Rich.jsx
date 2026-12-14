@@ -5,12 +5,14 @@ import { useMemo } from 'react';
 
 // Markdown + KaTeX（数学公式在本站渲染，不依赖国外 CDN）
 export function renderRich(src, inline = false) {
-  const math = [];
+  const math = [], short = [];
   let s = String(src ?? '');
-  s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { math.push(k(m, true)); return `@@M${math.length - 1}@@`; });
-  s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); return `@@M${math.length - 1}@@`; });
+  s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { math.push(k(m, true)); short.push(false); return `@@M${math.length - 1}@@`; });
+  s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); short.push(m.length <= 24); return `@@M${math.length - 1}@@`; });
   s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
+  // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首
+  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => (short[+i] ? `<span class="nw">${math[+i]}${p}</span>` : `${math[+i]}\u2060${p}`));
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
 }

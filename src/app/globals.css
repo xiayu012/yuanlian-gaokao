@@ -223,3 +223,5 @@ body.hs .stem { font-size: 20px; line-height: 1.7; }
 body.hs .opt { border-radius: 10px; font-size: 18px; min-height: 52px; }
 body.hs .btn { border-radius: 12px; }
 body.hs .fb-mark { font-size: 40px; }
+
+.rich .nw{white-space:nowrap}
