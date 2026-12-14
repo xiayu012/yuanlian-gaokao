@@ -8,7 +8,7 @@ export const ORDER = ['-', '.', '/', '√', '^', 'π', 'e', 'ln', 'sin', 'cos', 
 
 // 一个答案字符串里用到的非数字字符（学生要输入它们）
 export function answerKeys(ans, out = new Set()) {
-  let t = String(ans ?? '')
+  let t = String(ans ?? '').replace(/(?<![a-z])inf(?![a-z])/g, '∞') // 真题区间答案用 inf 写无穷
     .replace(/exp\(/g, 'E^(')
     .replace(/sqrt\(([0-9.]+|[a-z])\)/g, '√$1')
     .replace(/sqrt\(/g, '√(')
