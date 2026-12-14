@@ -62,7 +62,22 @@ function PartChoice({ p, onDone }) {
     </div>
   );
 }
+// 证明、说明类小问（没法自动判）：在纸上写完，点开解析对照，自己说对没对
+function PartSelf({ p, onDone }) {
+  const [open, setOpen] = useState(false);
+  if (!open) return <div className={s.part}><button type="button" className="btn quiet" onClick={() => setOpen(true)}>写好了，对照解析</button></div>;
+  return (
+    <div className={s.part}>
+      <div className={s.psol}><Rich text={p.sol || '（这一问没有单独的解析，看整题解析）'} /></div>
+      <div className={s.selfrow}>
+        <button type="button" className="btn" onClick={() => onDone(true)}>我做对了</button>
+        <button type="button" className="btn quiet" onClick={() => onDone(false)}>没做对</button>
+      </div>
+    </div>
+  );
+}
 function PartInput({ p, keys, onDone }) {
+  if (p.type === 'self') return <PartSelf p={p} onDone={onDone} />;
   if (isWidgetType(p.type)) { const W = REG.widgets[p.type]; return W ? <W q={p} onSubmit={onDone} /> : null; }
   if (p.type === 'choice') return <PartChoice p={p} onDone={onDone} />;
   return <PartFill p={p} keys={keys} onDone={onDone} />;
@@ -70,6 +85,15 @@ function PartInput({ p, keys, onDone }) {
 // 已答小问的简要显示
 function PartDone({ p, v, ok, solution }) {
   const [open, setOpen] = useState(false);
+  if (p.type === 'self') return (
+    <div className={s.pdone}>
+      {!solution && <span className={cx(s.pmark, ok ? s.pmarkOk : s.pmarkBad)}>{ok ? '✓' : '✗'}</span>}
+      <div className={s.pbody}>
+        {p.stem && <Rich inline text={p.stem} />}
+        {(solution || open) ? <div className={s.psol}><Rich text={p.sol || ''} /></div> : <button type="button" className={s.link} onClick={() => setOpen(true)}>看解析</button>}
+      </div>
+    </div>
+  );
   const widget = isWidgetType(p.type);
   const W = REG.widgets[p.type], Sol = REG.solutions[p.type];
   const right = p.type === 'choice' ? `${displayAnswer(p)}. ${p.choices[p.answer]}` : `$${displayAnswer(p)}$`;

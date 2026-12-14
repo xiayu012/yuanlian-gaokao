@@ -3,7 +3,7 @@
 // 只改本机的一份单独进度，不发任何学习数据到服务器，不影响推荐模型。
 import { useEffect, useMemo, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { useApp } from '@/lib/store';
+import { useApp, loadReal } from '@/lib/store';
 import { isDev, setDev, devOffset, setDevOffset, nowMs } from '@/lib/clock.mjs';
 import { nextTask, seniorPhase, PHASE_NAMES, DAY } from '@/lib/engine.mjs';
 import { PRESETS, makePreset } from '@/lib/devpresets.mjs';
@@ -23,6 +23,8 @@ export default function DevPanel() {
   const [on, setOn] = useState(false);
   const [open, setOpen] = useState(false);
   const [task, setTask] = useState(null);
+  const [real, setReal] = useState(null);
+  useEffect(() => { loadReal().then(setReal); }, []);
   const [grade, setGrade] = useState(11);
   const [unit, setUnit] = useState('');
   const path = usePathname();
@@ -36,8 +38,8 @@ export default function DevPanel() {
   const now = on ? nowMs() : 0;
   const shown = useMemo(() => {
     if (!on || !graph || !st || !st.placedAt) return null;
-    return task || nextTask(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc });
-  }, [on, graph, st, task, now]);
+    return task || nextTask(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc, real });
+  }, [on, graph, st, task, now, real]);
   if (!on || !graph || !st) return null;
   const lines = shown ? explainTask(shown, st, graph, now) : ['还没定级：先选年级（或用下面的预设学生）'];
   const where = task ? '这一屏' : '点“继续”会出';

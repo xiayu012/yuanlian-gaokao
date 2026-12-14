@@ -454,6 +454,7 @@ function solveOrder(q) {
 
 // ---------------------------------------------------------------- 多问解答题 steps
 export function checkPart(p, v) {
+  if (p.type === 'self') return v === true; // 证明、说明类小问：学生写完对照解析自己判
   if (isWidgetType(p.type)) return checkWidget(p, v);
   if (v == null || (p.type !== 'choice' && !String(v).trim())) return false;
   return checkAnswer(p, v);
@@ -482,7 +483,7 @@ export function solutionValue(q) {
     case 'judge': return q.answer;
     case 'match': return q.answer.slice();
     case 'order': return solveOrder(q);
-    case 'steps': return q.parts.map(p => (isWidgetType(p.type) ? solutionValue(p) : p.type === 'choice' ? p.answer : String(p.answer)));
+    case 'steps': return q.parts.map(p => (p.type === 'self' ? true : isWidgetType(p.type) ? solutionValue(p) : p.type === 'choice' ? p.answer : String(p.answer)));
     default: throw new Error(`未知题型 ${q.type}`);
   }
 }

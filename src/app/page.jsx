@@ -1,7 +1,7 @@
 'use client';
 import { useRouter } from 'next/navigation';
-import { useMemo } from 'react';
-import { useApp } from '@/lib/store';
+import { useEffect, useMemo, useState } from 'react';
+import { useApp, loadReal } from '@/lib/store';
 import { nextTask, taskLabel, buildTimetable } from '@/lib/engine.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { Loading } from '@/components/ui';
@@ -28,11 +28,13 @@ export default function Home() {
 
 function Today({ graph, st }) {
   const router = useRouter();
+  const [real, setReal] = useState(null);
+  useEffect(() => { loadReal().then(setReal); }, []);
   const v = useMemo(() => {
-    const t = nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc });
+    const t = nextTask(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real });
     const tt = buildTimetable(st, graph, 1);
     return { label: taskLabel(t, graph), lead: tt.lead, kind: t.kind };
-  }, [graph, st]);
+  }, [graph, st, real]);
   const line = [];
   if (v.kind === 'done') line.push('全部学完了');
   else if (v.label) line.push(v.kind === 'daydone' ? v.label : `接下来：${v.label}`);

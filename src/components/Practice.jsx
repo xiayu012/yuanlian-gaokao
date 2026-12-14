@@ -280,6 +280,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
           {item.explain && (longExp && !showExp
             ? <button type="button" className="link" onClick={() => setShowExp(true)}>看解析</button>
             : <div className="fb-exp"><Rich text={item.explain} /></div>)}
+          {(item.pat || item.trap || item.fast) && <Teacher item={item} />}
         </div>
       )}
 
@@ -295,6 +296,17 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       {isFill && !res && (
         <Keypad open={kp} keys={kpKeys} onKey={type} onBack={back} onOk={ok} okLabel={okLabel} onClose={() => setKp(false)} />
       )}
+    </div>
+  );
+}
+
+// 真题的老师拆解：这题考的套路、易错点、快法（做完才显示，做题时不提示是哪类题）
+function Teacher({ item }) {
+  const rows = [['套路', (item.mnames || []).join('；')], ['思路', item.pat], ['易错', item.trap], ['快法', item.fast]].filter(r => r[1]);
+  return (
+    <div className="teach">
+      {rows.map(([k, v]) => <div key={k} className="teach-r"><span className="teach-k">{k}</span><Rich inline text={v} /></div>)}
+      {String(item.id || '').includes('#') && <a className="teach-src" href="https://github.com/DxAThing/Gaokao-Math-Problems-Compilation" target="_blank" rel="noreferrer">原题与解析：开源高考题库（CC BY-SA 4.0）</a>}
     </div>
   );
 }

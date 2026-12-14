@@ -33,7 +33,8 @@ export function explainTask(task, st, graph, now) {
       L.push(`今天阶段复习已做 ${day.ph} 题，满 8 题出“今天的任务完成了”`);
       break;
     }
-    case 'paper': L.push(`整卷实战（功能 12）：${PHASE_NAMES[task.phase || seniorPhase(now)]}期间${(task.phase || seniorPhase(now)) === 3 ? '每周' : '每两周'}一套，19 题 120 分钟`); break;
+    case 'drill': L.push(task.why === 'redo' ? `错型重做：这个方法前几天做错了，换一道同方法的真高考题（${task.mid}）` : task.why === 'review' ? `方法复习：已经做熟的方法到了间隔复习的日子（${task.mid}）` : `高考真题按方法练：挑还没练熟、高考常考的方法（${task.mid}），一道真题`); break;
+    case 'paper': L.push(`整卷实战（功能 12）：${PHASE_NAMES[task.phase || seniorPhase(now)]}期间${(task.phase || seniorPhase(now)) === 3 ? '每周' : '每两周'}一套；有真题就用还没做过的新高考真卷，120 分钟`); break;
     case 'daydone': L.push('今天的计划做完了（只出现一次），再点继续就接着上新课'); break;
     default: L.push(task.kind);
   }

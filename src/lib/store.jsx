@@ -14,6 +14,21 @@ export async function loadUnit(id) {
   if (!unitCache[id]) unitCache[id] = fetch(asset(`/content/u/${id}.json`)).then(r => r.json());
   return unitCache[id];
 }
+// 真高考题库（方法表、每个方法的题目引用、整套卷）
+let realIdx = null;
+export function loadReal() {
+  if (!realIdx) realIdx = fetch(asset('/content/real/index.json')).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  return realIdx;
+}
+const realM = {}, realP = {};
+export function loadRealMethod(mid) {
+  if (!realM[mid]) realM[mid] = fetch(asset(`/content/real/m/${mid}.json`)).then(r => (r.ok ? r.json() : [])).catch(() => []);
+  return realM[mid];
+}
+export function loadRealPaper(slug) {
+  if (!realP[slug]) realP[slug] = fetch(asset(`/content/real/p/${slug}.json`)).then(r => r.json());
+  return realP[slug];
+}
 const resCache = {};
 export async function loadResources(id) {
   if (!resCache[id]) resCache[id] = fetch(asset(`/api/res/${id}`)).then(r => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] }));

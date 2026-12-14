@@ -96,3 +96,9 @@
 .dok { background: #e7f5ec; color: #2f855a; }
 .dbad { background: #fbe9e7; color: #c0392b; }
 .dsvg { text-align: center; } .dsvg svg { max-width: 100%; height: auto; }
+
+/* 自评小问：解析框、两个按钮并排 */
+.psol { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 15px; overflow-x: auto; }
+.psol img { max-width: 100%; height: auto; }
+.selfrow { display: flex; gap: 10px; }
+.selfrow > * { flex: 1; }

@@ -355,9 +355,61 @@ function phasePick(st, graph, phase, now, band = 3) {
 }
 export function markPhaseSeen(st, pid) { const ph = (st.phase = st.phase || {}); ph.seen = ph.seen || {}; ph.seen[pid] = 1; ph.last = pid; }
 
-// 返回下一件事：{ kind: redo|review|calc|lesson|challenge|phase|daydone, pid?, phase?, avoid? }
+// ---------- 真题方法层：按“方法/题型”刷真高考题 ----------
+// real = content/real/index.json：methods [{id,u(单元或*),k,b(档),name,n(可练真题数),n1,sv}]
+// st.meth[mid] = { n 做过, ok 对, run 连对, fast 连续限时内对, lv 熟练级, due 下次, w 错了待重做 }
+// 熟：连对 3 题且其中至少 2 题在目标时间内。熟了按间隔复习；错了 3 天后换一道同方法的题重做。
+export const METH_REDO_DAYS = 3;
+export function methRec(st, mid) { const m = (st.meth = st.meth || {}); return m[mid] || (m[mid] = { n: 0, ok: 0, run: 0, fast: 0, lv: 0, due: 0 }); }
+export const methFluent = r => !!r && r.run >= 3 && r.fast >= 2;
+export function recordMethod(st, mid, ok, { fast = false, now = nowMs(), main = true } = {}) {
+  const r = methRec(st, mid);
+  r.n++; r.last = now;
+  if (!main) { if (ok) r.ok++; return r; }
+  if (ok) {
+    r.ok++; r.run++; if (fast) r.fast++;
+    if (r.w) { r.w = 0; }
+    // 第一次熟练要连对 3 次且至少 2 次够快；熟练后每次到期复习做对一道就把间隔拉长
+    if (r.lv > 0 || methFluent(r)) { r.due = now + INTERVALS[Math.min(r.lv, INTERVALS.length - 1)] * DAY; r.lv++; r.run = 0; r.fast = 0; }
+    else r.due = 0;
+  } else {
+    r.run = 0; r.fast = 0; r.w = 1; r.lv = Math.max(0, r.lv - 1);
+    r.due = now + METH_REDO_DAYS * DAY;
+  }
+  return r;
+}
+// 学生学过的单元（有知识点已掌握）
+function unitsKnown(st, graph) {
+  const { byPoint } = indexGraph(graph), out = new Set();
+  for (const id of Object.keys(st.pts)) if (known(st, id) && byPoint[id]) out.add(byPoint[id].unit.id);
+  return out;
+}
+// 挑下一个要练的方法：到期的错型 > 到期复习 > 还不熟的（按分值×高考出现频率排，单元交错）
+export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = null, avoidUnit = null } = {}) {
+  if (!real?.methods?.length) return null;
+  const ku = unitsKnown(st, graph);
+  const gradeOf = Object.fromEntries(graph.units.map(u => [u.id, u.grade]));
+  if (![...ku].some(u => gradeOf[u] >= 10)) return null; // 还没学到高中，不出高考题
+  const ok = m => m.n >= 1 && m.b <= band && (unit ? m.u === unit : (m.u === '*' || ku.has(m.u)));
+  const pool = real.methods.filter(ok);
+  if (!pool.length) return null;
+  const M = st.meth || {};
+  const notLast = list => list.find(m => !avoidUnit || m.u !== avoidUnit) || list[0];
+  const wrong = pool.filter(m => M[m.id]?.w && M[m.id].due <= now).sort((a, b) => M[a.id].due - M[b.id].due);
+  if (wrong.length) return { mid: notLast(wrong).id, why: 'redo' };
+  const due = pool.filter(m => M[m.id] && !M[m.id].w && M[m.id].due && M[m.id].due <= now).sort((a, b) => M[a.id].due - M[b.id].due);
+  if (due.length) return { mid: notLast(due).id, why: 'review' };
+  const fresh = pool.filter(m => !M[m.id] || (!M[m.id].due && !M[m.id].w));
+  if (!fresh.length) return null;
+  // 优先：分值高（sv）、高考常考（n1 多）、做过但没熟的先补
+  const score = m => (M[m.id]?.n ? 2 : 0) + m.sv + Math.log10(1 + m.n1) - (M[m.id]?.n || 0) * 0.15;
+  fresh.sort((a, b) => score(b) - score(a));
+  return { mid: notLast(fresh).id, why: 'new' };
+}
+
+// 返回下一件事：{ kind: redo|review|calc|lesson|challenge|phase|drill|daydone, pid?, phase?, avoid?, mid? }
 // hasCalc：计算专项题库是否存在（没有就跳过）
-export function nextTask(st, graph, now = nowMs(), { hasCalc = false } = {}) {
+export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = null } = {}) {
   const day = dayState(st, now);
   const { byPoint } = indexGraph(graph);
   const redo = dueRedos(st, now, graph);
@@ -379,6 +431,8 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false } = {}) {
   if (next && !senior) {
     if (!day.les) return { kind: 'lesson', pid: next.id };
     if (!day.ch) { const ch = challengePoint(st, graph, now); if (ch) return { kind: 'challenge', pid: ch }; }
+    // 高中学过的章节：每天一道真高考题（按方法挑），让学生知道学的东西在高考里长什么样
+    if (!day.dr && real) { const pm = pickMethod(st, graph, real, { now, band: Math.min(band, 2) }); if (pm) return { kind: 'drill', mid: pm.mid, why: pm.why }; }
     if (!day.done) return { kind: 'daydone' };
     return { kind: 'lesson', pid: next.id };
   }
@@ -388,6 +442,19 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false } = {}) {
   if (st.paperRun) return { kind: 'paper', phase };
   if (phase >= 2 && !day.paper && !day.ph && (!st.paperAt || now - st.paperAt >= (phase === 3 ? 7 : 14) * DAY)) return { kind: 'paper', phase };
   if (day.ph >= 8 && !day.done) return { kind: 'daydone', phase };
+  // 真题方法刷题：错型到期先重做；二轮以刷方法为主（三题里两题），一轮跟着当前章节，三轮补最弱的方法
+  if (real) {
+    const ph = st.phase || {};
+    const lastU = ph.last ? unitOf(ph.last) : null;
+    const lastMu = (real.methods.find(m => m.id === day.lastDr) || {}).u || null;
+    const wantDrill = phase === 2 ? (day.ph % 3 !== 2) : phase === 3 ? (day.ph % 2 === 1) : (day.ph % 2 === 1);
+    const pmw = pickMethod(st, graph, real, { now, band, avoidUnit: lastMu });
+    if (pmw && pmw.why === 'redo') return { kind: 'drill', phase, mid: pmw.mid, why: 'redo' };
+    if (wantDrill) {
+      const pm = phase === 1 && lastU ? (pickMethod(st, graph, real, { now, band, unit: lastU }) || pmw) : pmw;
+      if (pm) return { kind: 'drill', phase, mid: pm.mid, why: pm.why };
+    }
+  }
   const pid = phasePick(st, graph, phase, now, band);
   if (pid) return known(st, pid) || phase !== 1 ? { kind: 'phase', phase, pid } : { kind: 'lesson', pid, phase };
   if (next) return { kind: 'lesson', pid: next.id };
@@ -403,6 +470,7 @@ export function finishTask(st, task, now = nowMs()) {
   else if (task.kind === 'challenge') day.ch = 1;
   else if (task.kind === 'daydone') day.done = 1;
   else if (task.kind === 'phase') { day.ph++; markPhaseSeen(st, task.pid); }
+  else if (task.kind === 'drill') { day.dr = (day.dr || 0) + 1; day.lastDr = task.mid; if (task.phase) day.ph++; }
   else if (task.kind === 'paper') { day.paper = 1; day.ph = Math.max(day.ph, 8); st.paperAt = now; }
 }
 export function taskLabel(task, graph) {
@@ -414,6 +482,7 @@ export function taskLabel(task, graph) {
     case 'lesson': return task.phase ? `${PHASE_NAMES[task.phase]}：${t}` : t ? `新课：${t}` : '新课';
     case 'challenge': return '一道难题';
     case 'phase': return PHASE_NAMES[task.phase];
+    case 'drill': return task.why === 'redo' ? '错型重做' : '高考真题';
     case 'paper': return '整卷实战';
     case 'daydone': return '今天的任务完成了';
     default: return '';

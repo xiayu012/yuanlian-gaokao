@@ -3,8 +3,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Question } from './Practice';
 import { BottomBar, Loading } from './ui';
-import { useApp, loadUnit, logEvent } from '@/lib/store';
-import { recordAnswer, markSeen, known, unitOf, bandOf } from '@/lib/engine.mjs';
+import { useApp, loadUnit, logEvent, loadRealPaper } from '@/lib/store';
+import { recordAnswer, markSeen, known, unitOf, bandOf, recordMethod } from '@/lib/engine.mjs';
+import { realKeys, realId } from './Drill';
 import { pointKeys } from '@/lib/mathinput';
 import { fmtTime } from '@/lib/scoring.mjs';
 import { nowMs, isDev } from '@/lib/clock.mjs';
@@ -21,6 +22,16 @@ const SMALL_MIN = { 1: 55, 2: 45, 3: 35 };
 
 const isFillQ = q => q.type === 'fill' || (!q.type && q.answer != null);
 
+// 真高考整卷：新高考卷按年份从早到晚一套套做（越新的越像今年，留到后面）
+const T = { choice: 'choice', multi: 'multi', fill: 'fill', steps: 'steps' };
+async function buildRealPaper(st, real) {
+  const done = new Set(st.realPapersDone || []);
+  const list = (real?.papers || []).filter(p => p.exam && !done.has(p.s)).sort((a, b) => a.y - b.y || a.s.localeCompare(b.s));
+  if (!list.length) return null;
+  const P = await loadRealPaper(list[0].s);
+  const qs = P.qs.map(q => ({ real: P.id, q: q.q, t: T[q.type] || 'steps', pts: q.pts || 5, d: q.d || 3 }));
+  return { qs, real: P.id, title: P.title };
+}
 async function buildPaper(st, graph) {
   const units = graph.units.filter(u => u.grade >= 10 && u.gaokao);
   const data = await Promise.all(units.map(u => loadUnit(u.id)));
@@ -48,7 +59,7 @@ async function buildPaper(st, graph) {
   return out;
 }
 
-export default function Paper({ onDone }) {
+export default function Paper({ onDone, real = null }) {
   const { st, graph, update } = useApp();
   const run = st.paperRun;
   const [item, setItem] = useState(null);
@@ -69,6 +80,13 @@ export default function Paper({ onDone }) {
     let on = true; setItem(null);
     if (!run || finished) return;
     const q = run.qs[i];
+    if (q.real) {
+      loadRealPaper(q.real).then(P => {
+        const it = P.qs.find(x => x.q === q.q);
+        if (on) setItem({ ...it, id: realId(q.real, q.q), src: `${P.title} 第 ${it.q} 题`, keys: realKeys(it) });
+      });
+      return () => { on = false; };
+    }
     loadUnit(unitOf(q.pid)).then(ud => {
       const p = ud.points.find(x => x.id === q.pid);
       const it = p.questions.find(x => x.id === q.qid);
@@ -77,18 +95,25 @@ export default function Paper({ onDone }) {
     return () => { on = false; };
   }, [run && run.t0, i, finished]); // eslint-disable-line
 
+  const nextTitle = useMemo(() => {
+    const done = new Set(st.realPapersDone || []);
+    const l = (real?.papers || []).filter(p => p.exam && !done.has(p.s)).sort((a, b) => a.y - b.y || a.s.localeCompare(b.s));
+    return l[0] ? `${l[0].t} · ${l[0].n} 题` : '';
+  }, [real, st.realPapersDone]);
   if (!graph) return <Loading />;
   if (!run) {
     const start = async () => {
       setBusy(true);
-      const qs = await buildPaper(st, graph);
-      update(s => { s.paperRun = { t0: Date.now(), qs, ans: [] }; });
+      const rp = await buildRealPaper(st, real);
+      const qs = rp ? rp.qs : await buildPaper(st, graph);
+      update(s => { s.paperRun = { t0: Date.now(), qs, ans: [], ...(rp ? { real: rp.real, title: rp.title } : {}) }; });
       setBusy(false);
     };
     return (
       <div className="center">
         <div className="ask">整卷实战</div>
-        <div className="line">19 题 · 120 分钟 · 满分 150</div>
+        <div className="line">{nextTitle || '19 题 · 120 分钟 · 满分 150'}</div>
+        {nextTitle && <div className="line">120 分钟 · 满分 150</div>}
         <div className="line">像高考一样从头做到尾，做完再看分</div>
         <BottomBar><button type="button" className="btn" disabled={busy} onClick={start}>{busy ? '正在出卷…' : '开始'}</button></BottomBar>
       </div>
@@ -100,15 +125,21 @@ export default function Paper({ onDone }) {
   const left = Math.min(LIMIT, Math.max(0, LIMIT - (now - run.t0)));
   const onAnswer = (ok, _input, info = {}) => {
     let pts = 0;
-    if (q.t === 'multi') pts = info.score != null ? info.score : ok ? 6 : 0;
+    if (q.t === 'multi') pts = info.score != null ? Math.round((q.pts * info.score) / 6) : ok ? q.pts : 0;
     else if (q.t === 'steps') pts = info.max ? Math.round((q.pts * (info.score || 0)) / info.max) : ok ? q.pts : 0;
     else pts = ok ? q.pts : 0;
     update(s => {
-      markSeen(s, q.pid, q.qid);
-      recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow });
+      if (q.real) {
+        // 真卷：记到方法上（错了几天后换一道同方法的题重做）
+        s.realSeen = [...(s.realSeen || []).filter(x => x !== item.id), item.id].slice(-4000);
+        (item.m || []).forEach((m, j) => { const r = recordMethod(s, m, ok, { main: j === 0 }); if (!ok && j === 0) r.wq = item.id; });
+      } else {
+        markSeen(s, q.pid, q.qid);
+        recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow });
+      }
       s.paperRun.ans.push({ ok: ok ? 1 : 0, pts, ms: info.ms || 0, skip: info.skipped ? 1 : 0, at: Date.now() });
     });
-    logEvent({ k: 'ans', pid: q.pid, q: q.qid, ok: ok ? 1 : 0, m: 'paper', ms: info.ms || 0, sc: pts });
+    logEvent({ k: 'ans', ...(q.real ? { real: item.id } : { pid: q.pid, q: q.qid }), ok: ok ? 1 : 0, m: 'paper', ms: info.ms || 0, sc: pts });
   };
   return (
     <>
@@ -133,13 +164,15 @@ function PaperResult({ run, st, graph, update, onDone }) {
   const finish = () => {
     update(s => {
       (s.papers = s.papers || []).push({ at: nowMs(), got, total, ms: used, smallMs });
-      s.paperSeen = [...(s.paperSeen || []), ...run.qs.map(q => `${q.pid}:${q.qid}`)].slice(-400);
+      if (run.real) s.realPapersDone = [...(s.realPapersDone || []), run.real];
+      else s.paperSeen = [...(s.paperSeen || []), ...run.qs.map(q => `${q.pid}:${q.qid}`)].slice(-400);
       delete s.paperRun;
     });
     onDone?.();
   };
   return (
     <div className="paper-res">
+      {run.title && <div className="line">{run.title}</div>}
       <div className="ask">{got} <span className="of">/ {total}</span></div>
       <div className="line">用时 {fmtTime(Math.round(used / 1000))}{run.end ? '（到时间收卷）' : ''}</div>
       <div className={`line ${smallMs / 60000 > target ? 'warn' : ''}`}>
@@ -151,7 +184,7 @@ function PaperResult({ run, st, graph, update, onDone }) {
           return <div key={k} className={`pc ${!a ? 'none' : a.pts >= q.pts ? 'ok' : a.pts > 0 ? 'part' : 'no'}`}><b>{k + 1}</b><span>{a ? a.pts : 0}/{q.pts}</span></div>;
         })}
       </div>
-      {wrong > 0 && <div className="line">做错的 {wrong} 题已放进错题重做</div>}
+      {wrong > 0 && <div className="line">{run.real ? `做错的 ${wrong} 题，过几天会出同类型的别的真题` : `做错的 ${wrong} 题已放进错题重做`}</div>}
       <BottomBar><button type="button" className="btn" onClick={finish}>继续</button></BottomBar>
     </div>
   );

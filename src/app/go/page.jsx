@@ -1,11 +1,12 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { useApp } from '@/lib/store';
+import { useApp, loadReal } from '@/lib/store';
 import { nextTask, finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
 import Practice from '@/components/Practice';
 import CalcDrill from '@/components/CalcDrill';
 import Paper from '@/components/Paper';
+import Drill from '@/components/Drill';
 import { LessonLoader } from '@/components/Lesson';
 import { BottomBar, Loading } from '@/components/ui';
 import { nowMs } from '@/lib/clock.mjs';
@@ -17,11 +18,14 @@ export default function Go() {
   // 任务只在做完上一件后挑一次：做题时记录会变，不能每次重画都换任务
   const [task, setTask] = useState(null);
   const [n, setN] = useState(0);
+  // 真高考题库（方法表）：先载入，系统才能排“按方法刷真题”
+  const [real, setReal] = useState(undefined);
+  useEffect(() => { loadReal().then(r => setReal(r || null)); }, []);
   const unplaced = !!st && !st.placedAt;
   useEffect(() => { if (unplaced) router.replace('/'); }, [unplaced]); // eslint-disable-line
   useEffect(() => {
-    if (graph && st && st.placedAt && !task) setTask(nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc }));
-  }, [graph, st, task]);
+    if (graph && st && st.placedAt && !task && real !== undefined) setTask(nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc, real }));
+  }, [graph, st, task, real]);
   // 开发者面板要显示“现在这一屏是哪条规则排的”
   useEffect(() => {
     window.__ylgkTask = task; window.dispatchEvent(new Event('ylgk-task'));
@@ -31,11 +35,11 @@ export default function Go() {
   const cur = task;
   const done = () => {
     let nt;
-    update(s => { finishTask(s, cur); nt = nextTask(s, graph, nowMs(), { hasCalc: !!graph.calc }); });
+    update(s => { finishTask(s, cur); nt = nextTask(s, graph, nowMs(), { hasCalc: !!graph.calc, real }); });
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
-  const k = `${n}-${cur.kind}-${cur.pid || ''}`;
+  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || ''}`;
   switch (cur.kind) {
     case 'lesson':
       return <LessonLoader key={k} pid={cur.pid} onNext={done} />;
@@ -47,10 +51,12 @@ export default function Go() {
       return <><div className="tag">难题</div><Practice key={k} pid={cur.pid} mode="challenge" onDone={done} /></>;
     case 'phase':
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
+    case 'drill':
+      return <><div className="tag">{cur.why === 'redo' ? '错型重做' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={real} onDone={done} /></>;
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
     case 'paper':
-      return <Paper key={k} onDone={done} />;
+      return <Paper key={k} real={real} onDone={done} />;
     case 'daydone':
       return (
         <div className="center" key={k}>
