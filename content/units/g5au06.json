@@ -1,0 +1,88 @@
+{
+  "unit": "g5au06",
+  "points": [
+    {
+      "id": "g5au06p01",
+      "title": "平行四边形的面积",
+      "prereq": [],
+      "keywords": ["平行四边形面积公式推导 割补法", "平行四边形面积 底乘高"],
+      "lesson": "平行四边形的面积怎么求？我们用**转化**的方法：把它变成已经会算的长方形。\n\n沿着平行四边形的一条**高**剪下一个直角三角形，平移到另一边，就拼成了一个长方形。\n- 长方形的长 = 平行四边形的**底**；\n- 长方形的宽 = 平行四边形的**高**；\n- 面积没有变。\n\n所以：**平行四边形的面积 = 底 × 高**，用字母表示：$S = ah$。\n\n**例题 1** 平行四边形底 8 厘米，高 5 厘米，面积 $8 \\times 5 = 40$（平方厘米）。\n\n**例题 2** 平行四边形面积 48 平方米，底 8 米，高是多少？\n\n解：高 = 面积 ÷ 底 $= 48 \\div 8 = 6$（米）。\n\n**注意**：底和高必须是**对应**的（高要垂直于这条底）。不能用两条邻边相乘，因为斜边比高长。\n\n等底等高的平行四边形，面积一定相等，但形状不一定相同。",
+      "diagram": "<svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\"><polygon points=\"60,110 240,110 280,30 100,30\" fill=\"#dbe7fb\" stroke=\"#333\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"110\" stroke=\"#e07a5f\" stroke-dasharray=\"5 3\"/><rect x=\"100\" y=\"100\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#e07a5f\"/><text x=\"150\" y=\"130\" text-anchor=\"middle\">底 a</text><text x=\"106\" y=\"75\">高 h</text><text x=\"150\" y=\"20\" text-anchor=\"middle\">S = a × h</text></svg>",
+      "questions": [
+        {"id": "q1", "type": "fill", "stem": "一个平行四边形底 8 厘米，高 5 厘米，面积是 ____ 平方厘米。", "answer": "40", "answerKind": "number", "verify": "8*5", "explain": "$S=ah=8 \\times 5=40$ 平方厘米。", "difficulty": 1},
+        {"id": "q2", "type": "choice", "stem": "把平行四边形沿高剪开，拼成一个长方形。长方形的长相当于平行四边形的（　）。", "choices": ["底", "高", "斜边", "周长"], "answer": 0, "explain": "拼成的长方形，长是原来平行四边形的底，宽是原来的高。", "difficulty": 1},
+        {"id": "q3", "type": "fill", "stem": "一个平行四边形底 4.5 米，高 2 米，面积是 ____ 平方米。", "answer": "9", "answerKind": "number", "verify": "Rational(45,10)*2", "explain": "$4.5 \\times 2 = 9$ 平方米。", "difficulty": 1},
+        {"id": "q4", "type": "fill", "stem": "一个平行四边形面积是 48 平方米，底是 8 米，高是 ____ 米。", "answer": "6", "answerKind": "number", "verify": "Rational(48,8)", "explain": "高 = 面积 ÷ 底 $= 48 \\div 8 = 6$ 米。", "difficulty": 2},
+        {"id": "q5", "type": "fill", "stem": "一块平行四边形菜地，底 25 米，高 16 米。平均每平方米收青菜 3 千克，这块地一共收青菜 ____ 千克。", "answer": "1200", "answerKind": "number", "verify": "25*16*3", "explain": "面积 $25 \\times 16 = 400$ 平方米，$400 \\times 3 = 1200$ 千克。", "difficulty": 2},
+        {"id": "q6", "type": "choice", "stem": "两个平行四边形等底等高，那么它们（　）。", "choices": ["形状一定相同", "面积一定相等", "周长一定相等", "都是长方形"], "answer": 1, "explain": "面积 = 底 × 高，底和高都相等，面积就相等；但倾斜程度可以不同，形状和周长不一定相同。", "difficulty": 3},
+        {"id": "q7", "type": "fill", "stem": "一个平行四边形的一条底是 6 厘米，这条底上的高是 4 厘米；它的另一条底是 8 厘米，这条底上的高是 ____ 厘米。", "answer": "3", "answerKind": "number", "verify": "Rational(6*4,8)", "explain": "面积 $6 \\times 4 = 24$ 平方厘米不变，另一条底上的高 $24 \\div 8 = 3$ 厘米。", "difficulty": 3}
+      ],
+      "templates": [
+        {"id": "t1", "stem": "一个平行四边形底 {a} 厘米，高 {h} 厘米，面积是 ____ 平方厘米。", "vars": {"a": [3, 30], "h": [2, 20]}, "answer": "a*h", "answerKind": "number", "difficulty": 1},
+        {"id": "t2", "stem": "一个平行四边形面积是 {S} 平方米，底是 {a} 米，高是 ____ 米。", "vars": {"a": [3, 20], "h": [2, 15]}, "let": {"S": "a*h"}, "answer": "h", "answerKind": "number", "difficulty": 2}
+      ]
+    },
+    {
+      "id": "g5au06p02",
+      "title": "三角形的面积",
+      "prereq": ["g5au06p01"],
+      "keywords": ["三角形面积公式推导", "三角形面积 底乘高除以2"],
+      "lesson": "用两个**完全一样**的三角形，可以拼成一个平行四边形。这个平行四边形的底和高，就是原来三角形的底和高。\n\n所以三角形面积是这个平行四边形面积的一半：\n\n$$\\text{三角形的面积} = \\text{底} \\times \\text{高} \\div 2, \\quad S = ah \\div 2$$\n\n**例题 1** 三角形底 6 厘米，高 4 厘米，面积 $6 \\times 4 \\div 2 = 12$（平方厘米）。\n\n**例题 2** 三角形面积 24 平方米，底 8 米，高是多少？\n\n解：底 × 高 $= 24 \\times 2 = 48$，高 $= 48 \\div 8 = 6$（米）。**别忘了先乘 2！**\n\n**例题 3** 直角三角形两条直角边分别是 6 厘米、8 厘米，斜边是 10 厘米，斜边上的高是多少？\n\n解：两条直角边互为底和高，面积 $6 \\times 8 \\div 2 = 24$（平方厘米）；斜边上的高 $= 24 \\times 2 \\div 10 = 4.8$（厘米）。\n\n结论：三角形的面积等于和它等底等高的平行四边形面积的一半。",
+      "questions": [
+        {"id": "q1", "type": "fill", "stem": "一个三角形底 6 厘米，高 4 厘米，面积是 ____ 平方厘米。", "answer": "12", "answerKind": "number", "verify": "Rational(6*4,2)", "explain": "$6 \\times 4 \\div 2 = 12$ 平方厘米。", "difficulty": 1},
+        {"id": "q2", "type": "choice", "stem": "三角形的面积是与它等底等高的平行四边形面积的（　）。", "choices": ["2 倍", "一半", "相等", "3 倍"], "answer": 1, "explain": "两个完全一样的三角形拼成一个等底等高的平行四边形，所以三角形面积是平行四边形的一半。", "difficulty": 1},
+        {"id": "q3", "type": "fill", "stem": "一个三角形和一个平行四边形等底等高，平行四边形面积是 30 平方分米，三角形面积是 ____ 平方分米。", "answer": "15", "answerKind": "number", "verify": "Rational(30,2)", "explain": "$30 \\div 2 = 15$ 平方分米。", "difficulty": 1},
+        {"id": "q4", "type": "fill", "stem": "一个三角形底 3.6 米，高 2.5 米，面积是 ____ 平方米。", "answer": "4.5", "answerKind": "number", "verify": "Rational(36,10)*Rational(25,10)/2", "explain": "$3.6 \\times 2.5 \\div 2 = 9 \\div 2 = 4.5$ 平方米。", "difficulty": 2},
+        {"id": "q5", "type": "fill", "stem": "一个三角形面积是 24 平方米，底是 8 米，高是 ____ 米。", "answer": "6", "answerKind": "number", "verify": "Rational(24*2,8)", "explain": "高 $= 24 \\times 2 \\div 8 = 6$ 米。不能直接用 $24 \\div 8$。", "difficulty": 2},
+        {"id": "q6", "type": "fill", "stem": "一个三角形面积是 15 平方分米，高是 5 分米，底是 ____ 分米。", "answer": "6", "answerKind": "number", "verify": "Rational(15*2,5)", "explain": "底 $= 15 \\times 2 \\div 5 = 6$ 分米。", "difficulty": 2},
+        {"id": "q7", "type": "fill", "stem": "一个直角三角形的两条直角边分别是 6 厘米和 8 厘米，斜边是 10 厘米。斜边上的高是 ____ 厘米。", "answer": "4.8", "answerKind": "number", "verify": "Rational(6*8,10)", "explain": "面积 $6 \\times 8 \\div 2 = 24$ 平方厘米，斜边上的高 $24 \\times 2 \\div 10 = 4.8$ 厘米。", "difficulty": 3}
+      ],
+      "templates": [
+        {"id": "t1", "stem": "一个三角形底 {a} 厘米，高 {h} 厘米，面积是 ____ 平方厘米。", "vars": {"a": [2, 30], "h": [2, 20]}, "where": "mod(a*h, 2) == 0", "answer": "a*h/2", "answerKind": "number", "difficulty": 1},
+        {"id": "t2", "stem": "一个三角形面积是 {S} 平方米，底是 {a} 米，高是 ____ 米。", "vars": {"a": [2, 16], "h": [2, 16]}, "let": {"S": "a*h/2"}, "where": "mod(a*h, 2) == 0", "answer": "h", "answerKind": "number", "difficulty": 2}
+      ]
+    },
+    {
+      "id": "g5au06p03",
+      "title": "梯形的面积",
+      "prereq": ["g5au06p02"],
+      "keywords": ["梯形面积公式推导", "梯形面积 上底加下底乘高除以2"],
+      "lesson": "两个**完全一样**的梯形，倒过来拼在一起，能拼成一个平行四边形：\n- 平行四边形的底 = 梯形的**上底 + 下底**；\n- 平行四边形的高 = 梯形的**高**。\n\n所以：\n\n$$\\text{梯形的面积} = (\\text{上底} + \\text{下底}) \\times \\text{高} \\div 2, \\quad S = (a+b)h \\div 2$$\n\n**例题 1** 梯形上底 3 厘米，下底 5 厘米，高 4 厘米，面积 $(3+5) \\times 4 \\div 2 = 16$（平方厘米）。\n\n**例题 2** 梯形面积 36 平方米，高 6 米，上底 4 米，下底是多少？\n\n解：上底 + 下底 $= 36 \\times 2 \\div 6 = 12$（米），下底 $= 12 - 4 = 8$（米）。\n\n**例题 3** 堆放的圆木，最上层 2 根，最下层 8 根，每层比下一层少 1 根，一共多少根？\n\n解：共有 $8-2+1 = 7$ 层，横截面像梯形，总数 $(2+8) \\times 7 \\div 2 = 35$（根）。",
+      "questions": [
+        {"id": "q1", "type": "fill", "stem": "一个梯形上底 3 厘米，下底 5 厘米，高 4 厘米，面积是 ____ 平方厘米。", "answer": "16", "answerKind": "number", "verify": "Rational((3+5)*4,2)", "explain": "$(3+5) \\times 4 \\div 2 = 16$ 平方厘米。", "difficulty": 1},
+        {"id": "q2", "type": "choice", "stem": "两个完全一样的梯形，一定能拼成一个（　）。", "choices": ["长方形", "正方形", "平行四边形", "三角形"], "answer": 2, "explain": "把其中一个梯形倒过来，与另一个拼在一起，就是一个平行四边形。", "difficulty": 1},
+        {"id": "q3", "type": "fill", "stem": "一个梯形上底 2.5 米，下底 4.5 米，高 2 米，面积是 ____ 平方米。", "answer": "7", "answerKind": "number", "verify": "(Rational(25,10)+Rational(45,10))*2/2", "explain": "$(2.5+4.5) \\times 2 \\div 2 = 7$ 平方米。", "difficulty": 1},
+        {"id": "q4", "type": "fill", "stem": "一条水渠的横截面是梯形，上底 8 米，下底 12 米，深（高）5 米，横截面面积是 ____ 平方米。", "answer": "50", "answerKind": "number", "verify": "Rational((8+12)*5,2)", "explain": "$(8+12) \\times 5 \\div 2 = 50$ 平方米。", "difficulty": 2},
+        {"id": "q5", "type": "fill", "stem": "一个梯形面积是 30 平方厘米，上底 4 厘米，下底 8 厘米，高是 ____ 厘米。", "answer": "5", "answerKind": "number", "verify": "Rational(30*2,4+8)", "explain": "高 $= 30 \\times 2 \\div (4+8) = 60 \\div 12 = 5$ 厘米。", "difficulty": 2},
+        {"id": "q6", "type": "fill", "stem": "一个梯形面积是 36 平方米，高 6 米，上底 4 米，下底是 ____ 米。", "answer": "8", "answerKind": "number", "verify": "Rational(36*2,6)-4", "explain": "上底 + 下底 $= 36 \\times 2 \\div 6 = 12$ 米，下底 $= 12-4=8$ 米。", "difficulty": 2},
+        {"id": "q7", "type": "fill", "stem": "一堆圆木，最上层 2 根，最下层 8 根，每一层都比它下面一层少 1 根。这堆圆木一共有 ____ 根。", "answer": "35", "answerKind": "number", "verify": "Rational((2+8)*7,2)", "explain": "层数是 $8-2+1=7$ 层，总数 $(2+8) \\times 7 \\div 2 = 35$ 根。", "difficulty": 3}
+      ],
+      "templates": [
+        {"id": "t1", "stem": "一个梯形上底 {a} 厘米，下底 {b} 厘米，高 {h} 厘米，面积是 ____ 平方厘米。", "vars": {"a": [2, 15], "b": [5, 25], "h": [2, 16]}, "where": "a < b and mod((a + b)*h, 2) == 0", "answer": "(a + b)*h/2", "answerKind": "number", "difficulty": 1},
+        {"id": "t2", "stem": "一个梯形面积是 {S} 平方米，上底 {a} 米，下底 {b} 米，高是 ____ 米。", "vars": {"a": [2, 12], "b": [6, 20], "h": [2, 12]}, "let": {"S": "(a + b)*h/2"}, "where": "a < b and mod((a + b)*h, 2) == 0", "answer": "h", "answerKind": "number", "difficulty": 2}
+      ]
+    },
+    {
+      "id": "g5au06p04",
+      "title": "组合图形的面积",
+      "prereq": ["g5au06p03"],
+      "keywords": ["组合图形面积 分割法 添补法", "不规则图形面积估算 数方格"],
+      "lesson": "由几个简单图形组合成的图形叫**组合图形**。求它的面积，关键是把它变成我们会算的图形。\n\n**分割法**：把图形分成几个简单图形，面积**相加**。\n\n**例题 1** 一个“小房子”形状，下面是长 8 米、宽 5 米的长方形，上面是底 8 米、高 3 米的三角形。面积 $8 \\times 5 + 8 \\times 3 \\div 2 = 40 + 12 = 52$（平方米）。\n\n**添补法**：把图形补成一个大的简单图形，再**减去**补上的部分。\n\n**例题 2** 一个长 8 厘米、宽 6 厘米的长方形，右上角剪去一个长 3 厘米、宽 2 厘米的小长方形。剩下的面积 $8 \\times 6 - 3 \\times 2 = 48 - 6 = 42$（平方厘米）。\n\n**估算不规则图形**：用方格纸数格子，满格的算 1 格，不满一格的都**按半格**计算。比如满格 18 个，不满格 10 个，面积约 $18 + 10 \\div 2 = 23$ 格。\n\n做题时先想清楚“分”还是“补”更方便，找准每个小图形的底和高。",
+      "diagram": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\"><polygon points=\"40,70 120,20 200,70\" fill=\"#fde2d8\" stroke=\"#333\"/><rect x=\"40\" y=\"70\" width=\"160\" height=\"80\" fill=\"#dbe7fb\" stroke=\"#333\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"70\" stroke=\"#e07a5f\" stroke-dasharray=\"4 3\"/><text x=\"125\" y=\"52\">3 米</text><text x=\"120\" y=\"166\" text-anchor=\"middle\">8 米</text><text x=\"206\" y=\"114\">5 米</text></svg>",
+      "questions": [
+        {"id": "q1", "type": "fill", "stem": "一个“小房子”形状的图形：下面是长 8 米、宽 5 米的长方形，上面是底 8 米、高 3 米的三角形。它的面积是 ____ 平方米。", "answer": "52", "answerKind": "number", "verify": "8*5+Rational(8*3,2)", "explain": "$8 \\times 5 + 8 \\times 3 \\div 2 = 40 + 12 = 52$ 平方米。", "difficulty": 1},
+        {"id": "q2", "type": "choice", "stem": "用数方格的方法估算不规则图形的面积时，不满一格的通常按（　）计算。", "choices": ["一格", "半格", "不算", "两格"], "answer": 1, "explain": "不满一格的有的大有的小，统一按半格计算，估得比较接近。", "difficulty": 1},
+        {"id": "q3", "type": "fill", "stem": "在方格纸上估算一片树叶的面积（每格 1 平方厘米），满格的有 18 个，不满一格的有 10 个。这片树叶的面积约是 ____ 平方厘米。", "answer": "23", "answerKind": "number", "verify": "18+Rational(10,2)", "explain": "$18 + 10 \\div 2 = 23$ 平方厘米。", "difficulty": 2},
+        {"id": "q4", "type": "fill", "stem": "一个长 8 厘米、宽 6 厘米的长方形纸片，从右上角剪去一个长 3 厘米、宽 2 厘米的小长方形。剩下部分的面积是 ____ 平方厘米。", "answer": "42", "answerKind": "number", "verify": "8*6-3*2", "explain": "$8 \\times 6 - 3 \\times 2 = 48 - 6 = 42$ 平方厘米。", "difficulty": 2},
+        {"id": "q5", "type": "fill", "stem": "一块地由两部分组成：一个上底 4 米、下底 6 米、高 5 米的梯形，和一个底 6 米、高 3 米的三角形。这块地的面积是 ____ 平方米。", "answer": "34", "answerKind": "number", "verify": "Rational((4+6)*5,2)+Rational(6*3,2)", "explain": "梯形 $(4+6) \\times 5 \\div 2 = 25$ 平方米，三角形 $6 \\times 3 \\div 2 = 9$ 平方米，共 $34$ 平方米。", "difficulty": 2},
+        {"id": "q6", "type": "fill", "stem": "一个长方形长 10 米、宽 6 米，里面挖去一个底 4 米、高 3 米的三角形花坛，剩下的面积是 ____ 平方米。", "answer": "54", "answerKind": "number", "verify": "10*6-Rational(4*3,2)", "explain": "$10 \\times 6 - 4 \\times 3 \\div 2 = 60 - 6 = 54$ 平方米。", "difficulty": 2},
+        {"id": "q7", "type": "fill", "stem": "一张边长 10 厘米的正方形纸，从四个角各剪去一个两条直角边都是 2 厘米的直角三角形，剩下的面积是 ____ 平方厘米。", "answer": "92", "answerKind": "number", "verify": "10*10-4*Rational(2*2,2)", "explain": "每个三角形 $2 \\times 2 \\div 2 = 2$ 平方厘米，4 个共 8 平方厘米，剩下 $100 - 8 = 92$ 平方厘米。", "difficulty": 3},
+        {"id": "q8", "type": "fill", "stem": "一个平行四边形底 12 厘米，高 8 厘米。以它的一条底为底边、顶点在对边上画一个三角形，这个三角形的面积是 ____ 平方厘米。", "answer": "48", "answerKind": "number", "verify": "Rational(12*8,2)", "explain": "三角形与平行四边形等底等高，面积是它的一半：$12 \\times 8 \\div 2 = 48$ 平方厘米。", "difficulty": 3}
+      ],
+      "templates": [
+        {"id": "t1", "stem": "一个“小房子”形状的图形：下面是长 {L} 米、宽 {W} 米的长方形，上面是底 {L} 米、高 {h} 米的三角形。它的面积是 ____ 平方米。", "vars": {"L": [4, 20], "W": [3, 12], "h": [2, 8]}, "where": "mod(L*h, 2) == 0", "answer": "L*W + L*h/2", "answerKind": "number", "difficulty": 2},
+        {"id": "t2", "stem": "一个长 {L} 厘米、宽 {W} 厘米的长方形，剪去一个长 {a} 厘米、宽 {b} 厘米的小长方形，剩下的面积是 ____ 平方厘米。", "vars": {"L": [8, 20], "W": [6, 15], "a": [2, 6], "b": [1, 5]}, "answer": "L*W - a*b", "answerKind": "number", "difficulty": 1}
+      ]
+    }
+  ]
+}

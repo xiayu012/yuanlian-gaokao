@@ -1,0 +1,198 @@
+{
+ "unit": "g3bu03",
+ "points": [
+  {
+   "id": "g3bu03p01",
+   "title": "认识复式统计表",
+   "prereq": [],
+   "keywords": [
+    "复式统计表 认识",
+    "单式统计表 合并 三年级"
+   ],
+   "lesson": "把几张**单式统计表**合并成一张表，就得到**复式统计表**。它能把两组数据放在一起，方便比较。\n\n三年级同学最喜欢的运动：\n\n| 项目 | 男生/人 | 女生/人 | 合计/人 |\n|---|---|---|---|\n| 跳绳 | 12 | 15 | 27 |\n| 踢毽 | 6 | 14 | 20 |\n| 足球 | 16 | 3 | 19 |\n| 跑步 | 9 | 8 | 17 |\n\n**怎样读表？** 先看横着的一行是哪个项目，再看竖着的一列是哪一组。\n- \"踢毽\"那一行、\"女生\"那一列交叉的格子是 14，表示喜欢踢毽的女生有 14 人。\n\n**合计**：把一行或一列的数加起来。\n- 喜欢跳绳的一共有：12+15=27（人）；\n- 参加调查的女生有：15+14+3+8=40（人）。\n\n**比较**：喜欢足球的男生比女生多 16−3=13（人）。男生最喜欢足球，女生最喜欢跳绳。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "（看表）三年级同学最喜欢的运动：喜欢踢毽的女生有____人。",
+     "answer": "14",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "verify": "14",
+     "explain": "找\"踢毽\"行和\"女生\"列交叉的数，是 14。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "（看表）三年级同学最喜欢的运动：喜欢足球的男生比女生多____人。",
+     "answer": "13",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "verify": "16-3",
+     "explain": "男生 16 人，女生 3 人，16−3=13（人）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "（看表）三年级同学最喜欢的运动：喜欢跳绳的同学一共有____人。",
+     "answer": "27",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "verify": "12+15",
+     "explain": "12+15=27（人）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "（看表）三年级同学最喜欢的运动：男生最喜欢的运动是什么？",
+     "choices": [
+      "足球",
+      "跳绳",
+      "踢毽",
+      "跑步"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "explain": "男生一列中最大的数是 16，对应足球。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "（看表）三年级同学最喜欢的运动：参加调查的女生一共有____人。",
+     "answer": "40",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "verify": "15+14+3+8",
+     "explain": "15+14+3+8=40（人）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "和单式统计表相比，复式统计表的好处是什么？",
+     "choices": [
+      "能把两组数据放在一张表里，方便比较",
+      "数据更少",
+      "只能看一组数据",
+      "不能算合计"
+     ],
+     "answer": 0,
+     "explain": "复式统计表把几组数据合在一起，便于比较。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "（看表）三年级同学最喜欢的运动：参加调查的同学一共有____人。",
+     "answer": "83",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 152\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"151\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"151\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"151\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">项目</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">跳绳</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">踢毽</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">16</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"51.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">跑步</text><text x=\"151.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"251.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\">8</text></svg>",
+     "verify": "12+6+16+9+15+14+3+8",
+     "explain": "男生 12+6+16+9=43（人），女生 40 人，43+40=83（人）。",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g3bu03p02",
+   "title": "用复式统计表解决问题",
+   "prereq": [
+    "g3bu03p01"
+   ],
+   "keywords": [
+    "复式统计表 分析数据",
+    "统计表 合计 比较 解决问题"
+   ],
+   "lesson": "看懂复式统计表后，可以从表里找数据、算一算，回答问题、提出建议。\n\n两个班图书角的图书：\n\n| 种类 | 一班/本 | 二班/本 |\n|---|---|---|\n| 故事书 | 45 | 38 |\n| 科技书 | 26 | 32 |\n| 连环画 | 18 | 25 |\n\n**例 1** 一班一共有多少本书？\n解：把一班这一列加起来：45+26+18=89（本）。\n\n**例 2** 哪个班的图书多？\n解：二班：38+32+25=95（本）。95>89，二班多。\n\n**例 3** 哪一类书两个班一共最多？\n解：故事书 45+38=83（本），科技书 26+32=58（本），连环画 18+25=43（本），故事书最多。\n\n**解题步骤**：① 看清问的是哪一行、哪一列；② 找到数据；③ 列式计算；④ 回答问题。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "（看表）两个班图书角的图书：一班一共有图书____本。",
+     "answer": "89",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "verify": "45+26+18",
+     "explain": "45+26+18=89（本）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "（看表）两个班图书角的图书：二班的科技书比一班多____本。",
+     "answer": "6",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "verify": "32-26",
+     "explain": "32−26=6（本）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "（看表）两个班图书角的图书：两个班的故事书一共有____本。",
+     "answer": "83",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "verify": "45+38",
+     "explain": "45+38=83（本）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "（看表）两个班图书角的图书：哪个班的图书多？",
+     "choices": [
+      "一班",
+      "二班",
+      "一样多"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "explain": "一班 89 本，二班 38+32+25=95（本），二班多。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "（看表）两个班图书角的图书：两个班合起来，哪一类书最多？",
+     "choices": [
+      "故事书",
+      "科技书",
+      "连环画"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "explain": "故事书 83 本，科技书 58 本，连环画 43 本，故事书最多。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "（看表）两个班图书角的图书：两个班一共有图书____本。",
+     "answer": "184",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "verify": "45+26+18+38+32+25",
+     "explain": "一班 89 本，二班 95 本，89+95=184（本）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "（看表）两个班图书角的图书：二班再买____本连环画，二班的连环画就正好是一班的 2 倍。",
+     "answer": "11",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 302 122\" width=\"302\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"300\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"301\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"301\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"301\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"301\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"101\" y1=\"1\" x2=\"101\" y2=\"121\" stroke=\"#333\"/><line x1=\"201\" y1=\"1\" x2=\"201\" y2=\"121\" stroke=\"#333\"/><line x1=\"301\" y1=\"1\" x2=\"301\" y2=\"121\" stroke=\"#333\"/><text x=\"51.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"151.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"251.0\" y=\"21.0\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"51.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"151.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">45</text><text x=\"251.0\" y=\"51.0\" font-size=\"14\" text-anchor=\"middle\">38</text><text x=\"51.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"151.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">26</text><text x=\"251.0\" y=\"81.0\" font-size=\"14\" text-anchor=\"middle\">32</text><text x=\"51.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">连环画</text><text x=\"151.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"251.0\" y=\"111.0\" font-size=\"14\" text-anchor=\"middle\">25</text></svg>",
+     "verify": "18*2-25",
+     "explain": "一班的 2 倍是 18×2=36（本），36−25=11（本）。",
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

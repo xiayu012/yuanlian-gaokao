@@ -1,0 +1,81 @@
+{
+  "unit": "g1au03",
+  "points": [
+    {
+      "id": "g1au03p01",
+      "title": "认识1~5，比大小",
+      "prereq": [],
+      "keywords": ["1~5的认识 一年级", "大于号 小于号 等于号 认识", "比大小 >< ="],
+      "lesson": "1、2、3、4、5 是我们最先认识的数。\n\n一个人可以用 1 表示，两只手可以用 2 表示。\n\n**数的顺序**\n\n1、2、3、4、5，越往后越大。\n\n**比大小要用符号**\n\n- $>$ 读作“大于”，开口朝着大数。\n- $<$ 读作“小于”，尖尖朝着小数。\n- $=$ 读作“等于”，两边一样多。\n\n小口诀：**开口朝大数，尖尖对小数。**\n\n**例1** 🍎🍎🍎 和 🍐🍐🍐🍐🍐。苹果 3 个，梨 5 个。\n\n3 比 5 少，写作 $3<5$；也可以写作 $5>3$。\n\n**例2** 4 和 4 一样多，写作 $4=4$。\n\n**例3** 比 3 大的数有哪些（5 以内）？3 后面的 4 和 5 都比 3 大。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "数一数：🐤🐤🐤🐤，一共有 ____ 只小鸡。", "answer": "4", "answerKind": "number", "verify": "4", "explain": "1、2、3、4，一共 4 只。", "difficulty": 1 },
+        { "id": "q2", "type": "choice", "stem": "$3$ ○ $5$，○ 里应该填", "choices": ["$>$", "$<$", "$=$"], "answer": 1, "explain": "3 比 5 小，尖尖对小数，填 $<$。", "difficulty": 1 },
+        { "id": "q3", "type": "choice", "stem": "$4$ ○ $2$，○ 里应该填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "4 比 2 大，开口朝大数 4，填 $>$。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "按顺序填数：1、2、____、4、5。", "answer": "3", "answerKind": "number", "verify": "3", "explain": "2 后面是 3，3 后面是 4。", "difficulty": 1 },
+        { "id": "q5", "type": "choice", "stem": "5 以内，比 3 大的数是", "choices": ["1 和 2", "4 和 5", "只有 4", "2 和 4"], "answer": 1, "explain": "1~5 中排在 3 后面的数比 3 大，是 4 和 5。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "在 $\\square<2$ 中，□ 里可以填的数（1~5 中）是", "choices": ["1", "2", "3", "4"], "answer": 0, "explain": "比 2 小的数，1~5 中只有 1。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "小红有 3 朵花，小丽的花比小红多，但比 5 少。小丽有 ____ 朵花。", "answer": "4", "answerKind": "number", "verify": "4", "explain": "比 3 多、比 5 少的数只有 4。", "difficulty": 3 }
+      ]
+    },
+    {
+      "id": "g1au03p02",
+      "title": "第几和5以内的分与合",
+      "prereq": ["g1au03p01"],
+      "keywords": ["几和第几 区别", "5以内数的分与合", "数的组成 一年级"],
+      "lesson": "**“几个”和“第几个”不一样。**\n\n🐱🐶🐰🐻🐼 五只小动物排一排（从左往右）。\n\n- 一共有 **5 只**，这是“几个”。\n- 小兔排**第 3**，这是“第几”，只指一只。\n\n从左往右数，小兔第 3；从右往左数，小兔也是第 3。\n\n**分与合**\n\n4 个苹果放进两个盘子，可以怎样分？\n\n1 和 3，2 和 2，3 和 1。\n\n反过来，1 和 3 合起来是 4。\n\n**5 的分与合要记熟：**\n\n- 5 可以分成 1 和 4，2 和 3，3 和 2，4 和 1。\n\n**例** 5 可以分成 2 和几？\n\n想：2 和几合起来是 5？2 往后数 3 个：3、4、5。所以是 **3**。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$5$ 可以分成 $1$ 和 ____。", "answer": "4", "answerKind": "number", "verify": "5-1", "explain": "1 和 4 合起来是 5。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$2$ 和 $2$ 合起来是 ____。", "answer": "4", "answerKind": "number", "verify": "2+2", "explain": "2 和 2 合起来是 4。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "🐱🐶🐰🐻🐼（从左往右），小熊 🐻 从左数排第 ____ 个。", "answer": "4", "answerKind": "number", "verify": "4", "explain": "小猫第 1，小狗第 2，小兔第 3，小熊第 4。", "difficulty": 1 },
+        { "id": "q4", "type": "choice", "stem": "下面哪一组合起来不是 5？", "choices": ["1 和 4", "2 和 3", "3 和 1", "4 和 1"], "answer": 2, "explain": "3 和 1 合起来是 4，不是 5。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "🐱🐶🐰🐻🐼（从左往右）。下面说法对的是", "choices": ["一共有第 5 只", "小狗从右数排第 4", "小兔从左数排第 2", "小猫从右数排第 1"], "answer": 1, "explain": "从右往左：熊猫 1、小熊 2、小兔 3、小狗 4。小狗从右数排第 4。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "把 5 支铅笔放进两个笔盒，每盒至少放 1 支，一共有 ____ 种不同的放法。", "answer": "4", "answerKind": "number", "verify": "4", "explain": "左盒放 1、2、3、4 支，右盒对应放 4、3、2、1 支，共 4 种。", "difficulty": 3 },
+        { "id": "q7", "type": "fill", "stem": "小明和小亮一共有 4 颗糖，小明有 1 颗，小亮有 ____ 颗。", "answer": "3", "answerKind": "number", "verify": "4-1", "explain": "4 可以分成 1 和 3，小亮有 3 颗。", "difficulty": 2 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${c}$ 可以分成 ${a}$ 和 ____。", "vars": {"c": [2, 5], "a": [1, 4]}, "where": "a < c", "answer": "c - a", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1au03p03",
+      "title": "5以内的加法",
+      "prereq": ["g1au03p02"],
+      "keywords": ["5以内的加法 一年级", "加法的含义 合起来", "加号 算式 读法"],
+      "lesson": "把两部分**合起来**，用加法。\n\n**例1** 左手拿 3 个气球，右手拿 1 个气球。一共几个？\n\n合起来：$3+1=4$。\n\n读作：3 加 1 等于 4。“+” 叫加号。\n\n**怎样算？**\n\n- 方法一：数一数。从 3 往后数 1 个，是 4。\n- 方法二：想分与合。3 和 1 合起来是 4。\n\n**例2** 草地上有 2 只小兔，又跑来 2 只。现在有几只？\n\n“又跑来”就是合起来，用加法：$2+2=4$（只）。\n\n**小发现：** $1+4=5$，$4+1=5$。两个数交换位置，得数不变。\n\n算加法前，先想：是不是把两部分合在一起？",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$2+1=$ ____", "answer": "3", "answerKind": "number", "verify": "2+1", "explain": "2 和 1 合起来是 3。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$3+2=$ ____", "answer": "5", "answerKind": "number", "verify": "3+2", "explain": "3 和 2 合起来是 5。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$1+3=$ ____", "answer": "4", "answerKind": "number", "verify": "1+3", "explain": "从 1 往后数 3 个：2、3、4。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "树上有 2 只鸟，又飞来 3 只。现在一共有 ____ 只鸟。", "answer": "5", "answerKind": "number", "verify": "2+3", "explain": "又飞来就是合起来：$2+3=5$（只）。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "$4+$ ____ $=5$", "answer": "1", "answerKind": "number", "verify": "5-4", "explain": "4 和 1 合起来是 5，所以填 1。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "得数是 4 的算式是", "choices": ["$1+2$", "$2+2$", "$3+2$", "$4+1$"], "answer": 1, "explain": "$2+2=4$，其余分别得 3、5、5。", "difficulty": 2 },
+        { "id": "q7", "type": "choice", "stem": "$2+3$ ○ $4$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "$2+3=5$，5 比 4 大，填 $>$。", "difficulty": 3 },
+        { "id": "q8", "type": "fill", "stem": "盘子里有一些桃，又放进 2 个，现在是 5 个。原来有 ____ 个桃。", "answer": "3", "answerKind": "number", "verify": "5-2", "explain": "想：几加 2 等于 5？$3+2=5$，原来有 3 个。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}+{b}=$ ____", "vars": {"a": [0, 5], "b": [0, 5]}, "where": "a + b <= 5", "answer": "a + b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "${a}+$ ____ $={s}$", "vars": {"a": [1, 4], "s": [2, 5]}, "where": "a < s", "answer": "s - a", "answerKind": "number", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "g1au03p04",
+      "title": "5以内的减法和0",
+      "prereq": ["g1au03p03"],
+      "keywords": ["5以内的减法 一年级", "0的认识 0的加减法", "减法的含义 去掉 剩下"],
+      "lesson": "从一些东西里**去掉**一部分，求**剩下**多少，用减法。\n\n**例1** 有 5 个气球，飞走了 2 个，还剩几个？\n\n$5-2=3$，读作：5 减 2 等于 3。“−” 叫减号。\n\n**怎样算？** 想分与合：5 可以分成 2 和 3，去掉 2，剩下 3。\n\n**认识 0**\n\n盘子里一个苹果也没有，用 **0** 表示。\n\n0 也是一个数，比 1 还小。尺子的起点也是 0。\n\n**和 0 有关的算式：**\n\n- $3+0=3$：一个数加 0，还是它自己。\n- $3-0=3$：一个数减 0，还是它自己。\n- $3-3=0$：一个数减它自己，得 0。\n\n**例2** 笼子里有 4 只鸟，全飞走了，还剩几只？$4-4=0$（只）。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$5-2=$ ____", "answer": "3", "answerKind": "number", "verify": "5-2", "explain": "5 可以分成 2 和 3，去掉 2 剩 3。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$4-1=$ ____", "answer": "3", "answerKind": "number", "verify": "4-1", "explain": "4 去掉 1，剩下 3。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$3-3=$ ____", "answer": "0", "answerKind": "number", "verify": "3-3", "explain": "一个数减它自己，得 0。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$5+0=$ ____", "answer": "5", "answerKind": "number", "verify": "5+0", "explain": "一个数加 0，还是它自己。", "difficulty": 1 },
+        { "id": "q5", "type": "fill", "stem": "有 5 个气球，飞走了 3 个，还剩 ____ 个。", "answer": "2", "answerKind": "number", "verify": "5-3", "explain": "求剩下的用减法：$5-3=2$（个）。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "$4-$ ____ $=1$", "answer": "3", "answerKind": "number", "verify": "4-1", "explain": "4 可以分成 3 和 1，去掉 3 剩 1。", "difficulty": 2 },
+        { "id": "q7", "type": "choice", "stem": "下面算式中，得数最小的是", "choices": ["$5-1$", "$3-2$", "$4-4$", "$2+0$"], "answer": 2, "explain": "得数分别是 4、1、0、2，最小的是 $4-4=0$。", "difficulty": 2 },
+        { "id": "q8", "type": "fill", "stem": "小明有 5 颗糖，给了弟弟 2 颗，又给了妹妹 1 颗。小明还剩 ____ 颗。", "answer": "2", "answerKind": "number", "verify": "5-2-1", "explain": "$5-2=3$，$3-1=2$，还剩 2 颗。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${c}-{b}=$ ____", "vars": {"a": [0, 5], "b": [0, 5]}, "where": "a + b <= 5", "let": {"c": "a + b"}, "answer": "a", "answerKind": "number", "difficulty": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+ "unit": "g3au01",
+ "points": [
+  {
+   "id": "g3au01p01",
+   "title": "认识秒",
+   "prereq": [],
+   "keywords": [
+    "认识秒 秒针",
+    "1分等于60秒 三年级"
+   ],
+   "lesson": "**秒**是比分更小的时间单位。跑步比赛、红绿灯倒计时，都要用秒来计时。\n\n钟面上有三根针：\n- 最短最粗的是**时针**；\n- 比较长的是**分针**；\n- 最细最长的是**秒针**（图中红色的针）。\n\n钟面上一共有 60 个小格。秒针走 1 小格是 **1 秒**，走 5 小格（1 个大格）是 5 秒，走一圈是 **60 秒**。秒针走一圈的时候，分针正好走 1 小格，也就是 1 分。所以：\n\n**1 分 = 60 秒**，**1 时 = 60 分**。\n\n**例 1** 秒针从 12 走到 3，走了几秒？\n解：从 12 到 3 是 3 个大格，每个大格 5 秒，3×5=15，走了 15 秒。\n\n**例 2** 秒针从 10 走到 1，走了几秒？\n解：从 10 走到 12 是 2 个大格，再从 12 走到 1 是 1 个大格，一共 3 个大格，3×5=15，走了 15 秒。",
+   "diagram": "<svg viewBox=\"0 0 220 240\" width=\"220\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"110\" cy=\"110\" r=\"95\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"3\"/><line x1=\"110.0\" y1=\"27.0\" x2=\"110.0\" y2=\"15.0\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"119.3\" y1=\"21.5\" x2=\"119.9\" y2=\"15.5\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"128.5\" y1=\"22.9\" x2=\"129.8\" y2=\"17.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"137.5\" y1=\"25.4\" x2=\"139.4\" y2=\"19.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"146.2\" y1=\"28.7\" x2=\"148.6\" y2=\"23.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"151.5\" y1=\"38.1\" x2=\"157.5\" y2=\"27.7\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"162.3\" y1=\"38.0\" x2=\"165.8\" y2=\"33.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"169.6\" y1=\"43.9\" x2=\"173.6\" y2=\"39.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"176.1\" y1=\"50.4\" x2=\"180.6\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"182.0\" y1=\"57.7\" x2=\"186.9\" y2=\"54.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"181.9\" y1=\"68.5\" x2=\"192.3\" y2=\"62.5\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"191.3\" y1=\"73.8\" x2=\"196.8\" y2=\"71.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"194.6\" y1=\"82.5\" x2=\"200.4\" y2=\"80.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"197.1\" y1=\"91.5\" x2=\"202.9\" y2=\"90.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"198.5\" y1=\"100.7\" x2=\"204.5\" y2=\"100.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"193.0\" y1=\"110.0\" x2=\"205.0\" y2=\"110.0\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"198.5\" y1=\"119.3\" x2=\"204.5\" y2=\"119.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"197.1\" y1=\"128.5\" x2=\"202.9\" y2=\"129.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"194.6\" y1=\"137.5\" x2=\"200.4\" y2=\"139.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"191.3\" y1=\"146.2\" x2=\"196.8\" y2=\"148.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"181.9\" y1=\"151.5\" x2=\"192.3\" y2=\"157.5\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"182.0\" y1=\"162.3\" x2=\"186.9\" y2=\"165.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"176.1\" y1=\"169.6\" x2=\"180.6\" y2=\"173.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"169.6\" y1=\"176.1\" x2=\"173.6\" y2=\"180.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"162.3\" y1=\"182.0\" x2=\"165.8\" y2=\"186.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"151.5\" y1=\"181.9\" x2=\"157.5\" y2=\"192.3\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"146.2\" y1=\"191.3\" x2=\"148.6\" y2=\"196.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"137.5\" y1=\"194.6\" x2=\"139.4\" y2=\"200.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"128.5\" y1=\"197.1\" x2=\"129.8\" y2=\"202.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"119.3\" y1=\"198.5\" x2=\"119.9\" y2=\"204.5\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"193.0\" x2=\"110.0\" y2=\"205.0\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"100.7\" y1=\"198.5\" x2=\"100.1\" y2=\"204.5\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"91.5\" y1=\"197.1\" x2=\"90.2\" y2=\"202.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"82.5\" y1=\"194.6\" x2=\"80.6\" y2=\"200.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"73.8\" y1=\"191.3\" x2=\"71.4\" y2=\"196.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"68.5\" y1=\"181.9\" x2=\"62.5\" y2=\"192.3\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"57.7\" y1=\"182.0\" x2=\"54.2\" y2=\"186.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"50.4\" y1=\"176.1\" x2=\"46.4\" y2=\"180.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"43.9\" y1=\"169.6\" x2=\"39.4\" y2=\"173.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"38.0\" y1=\"162.3\" x2=\"33.1\" y2=\"165.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"38.1\" y1=\"151.5\" x2=\"27.7\" y2=\"157.5\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"28.7\" y1=\"146.2\" x2=\"23.2\" y2=\"148.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"25.4\" y1=\"137.5\" x2=\"19.6\" y2=\"139.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"22.9\" y1=\"128.5\" x2=\"17.1\" y2=\"129.8\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"21.5\" y1=\"119.3\" x2=\"15.5\" y2=\"119.9\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"27.0\" y1=\"110.0\" x2=\"15.0\" y2=\"110.0\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"21.5\" y1=\"100.7\" x2=\"15.5\" y2=\"100.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"22.9\" y1=\"91.5\" x2=\"17.1\" y2=\"90.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"25.4\" y1=\"82.5\" x2=\"19.6\" y2=\"80.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"28.7\" y1=\"73.8\" x2=\"23.2\" y2=\"71.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"38.1\" y1=\"68.5\" x2=\"27.7\" y2=\"62.5\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"38.0\" y1=\"57.7\" x2=\"33.1\" y2=\"54.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"43.9\" y1=\"50.4\" x2=\"39.4\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"50.4\" y1=\"43.9\" x2=\"46.4\" y2=\"39.4\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"57.7\" y1=\"38.0\" x2=\"54.2\" y2=\"33.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"68.5\" y1=\"38.1\" x2=\"62.5\" y2=\"27.7\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"73.8\" y1=\"28.7\" x2=\"71.4\" y2=\"23.2\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"82.5\" y1=\"25.4\" x2=\"80.6\" y2=\"19.6\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"91.5\" y1=\"22.9\" x2=\"90.2\" y2=\"17.1\" stroke=\"#333\" stroke-width=\"1\"/><line x1=\"100.7\" y1=\"21.5\" x2=\"100.1\" y2=\"15.5\" stroke=\"#333\" stroke-width=\"1\"/><text x=\"144.5\" y=\"55.2\" font-size=\"14\" text-anchor=\"middle\">1</text><text x=\"169.8\" y=\"80.5\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"179.0\" y=\"115.0\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"169.8\" y=\"149.5\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"144.5\" y=\"174.8\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"110.0\" y=\"184.0\" font-size=\"14\" text-anchor=\"middle\">6</text><text x=\"75.5\" y=\"174.8\" font-size=\"14\" text-anchor=\"middle\">7</text><text x=\"50.2\" y=\"149.5\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"41.0\" y=\"115.0\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"50.2\" y=\"80.5\" font-size=\"14\" text-anchor=\"middle\">10</text><text x=\"75.5\" y=\"55.2\" font-size=\"14\" text-anchor=\"middle\">11</text><text x=\"110.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\">12</text><line x1=\"110\" y1=\"110\" x2=\"73.1\" y2=\"84.2\" stroke=\"#333\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"110\" x2=\"170.6\" y2=\"75.0\" stroke=\"#1565c0\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"110\" x2=\"110.0\" y2=\"192.0\" stroke=\"#d32f2f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"110\" r=\"4\" fill=\"#333\"/><text x=\"110\" y=\"232\" font-size=\"14\" text-anchor=\"middle\">时针、分针、秒针</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "秒针走 1 圈是____秒。",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "60",
+     "explain": "钟面上有 60 个小格，秒针走 1 小格是 1 秒，走 1 圈就是 60 秒。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "秒针从 12 走到 6，走了____秒。",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "6*5",
+     "explain": "从 12 到 6 是 6 个大格，6×5=30（秒）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "秒针从 3 走到 8，走了____秒。",
+     "answer": "25",
+     "answerKind": "number",
+     "verify": "(8-3)*5",
+     "explain": "从 3 到 8 是 5 个大格，5×5=25（秒）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "秒针走了 1 圈，分针走了多少？",
+     "choices": [
+      "走了 1 小格，也就是 1 分",
+      "走了 1 大格，也就是 5 分",
+      "走了 1 圈",
+      "没有动"
+     ],
+     "answer": 0,
+     "explain": "秒针走 1 圈是 60 秒，60 秒=1 分，分针走 1 小格。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "下面哪件事用\"秒\"来计时最合适？",
+     "choices": [
+      "上一节数学课",
+      "跑 50 米",
+      "睡一晚上的觉",
+      "坐火车去外地"
+     ],
+     "answer": 1,
+     "explain": "跑 50 米只要几秒钟，用秒计时最合适；其他几件事都要很长时间。",
+     "difficulty": 1
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "小明跑完 50 米用了 9____。",
+     "choices": [
+      "时",
+      "分",
+      "秒"
+     ],
+     "answer": 2,
+     "explain": "跑 50 米很快，用了 9 秒。9 分、9 时都太长了。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "秒针从 11 走到 2，走了____秒。",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "3*5",
+     "explain": "从 11 走到 12 是 1 个大格，从 12 走到 2 是 2 个大格，共 3 个大格，3×5=15（秒）。",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g3au01p02",
+   "title": "时、分、秒的换算",
+   "prereq": [],
+   "keywords": [
+    "时分秒换算",
+    "1时=60分 1分=60秒 单位换算"
+   ],
+   "lesson": "时、分、秒都是时间单位，相邻两个单位之间的进率是 **60**：\n\n**1 时 = 60 分**，**1 分 = 60 秒**。\n\n**大单位化成小单位，乘 60**：\n- 3 分 = 3×60 秒 = 180 秒；\n- 2 时 = 2×60 分 = 120 分。\n\n**几分几秒化成秒**：先把分化成秒，再加上几秒。\n- 2 分 15 秒 = 120 秒 + 15 秒 = 135 秒。\n\n**小单位化成大单位，看里面有几个 60**：\n- 180 秒里有 3 个 60，所以 180 秒 = 3 分；\n- 150 秒 = 120 秒 + 30 秒 = 2 分 30 秒。\n\n**比较时间长短**：先化成同一个单位再比。\n**例** 100 秒和 2 分哪个长？\n解：2 分 = 120 秒，120 秒 > 100 秒，所以 2 分更长。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "4 分 = ____秒",
+     "answer": "240",
+     "answerKind": "number",
+     "verify": "4*60",
+     "explain": "1 分=60 秒，4 分=4×60=240（秒）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "2 时 = ____分",
+     "answer": "120",
+     "answerKind": "number",
+     "verify": "2*60",
+     "explain": "1 时=60 分，2 时=2×60=120（分）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "180 秒 = ____分",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "Rational(180,60)",
+     "explain": "180 里面有 3 个 60，所以 180 秒=3 分。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "1 分 20 秒 = ____秒",
+     "answer": "80",
+     "answerKind": "number",
+     "verify": "60+20",
+     "explain": "1 分=60 秒，60+20=80（秒）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "150 秒 = ____分____秒",
+     "answer": "2,30",
+     "answerKind": "tuple",
+     "verify": "[150//60, 150%60]",
+     "explain": "150 秒=120 秒+30 秒，120 秒=2 分，所以是 2 分 30 秒。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "1 时 15 分 = ____分",
+     "answer": "75",
+     "answerKind": "number",
+     "verify": "60+15",
+     "explain": "1 时=60 分，60+15=75（分）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "下面的时间中，最长的是哪一个？",
+     "choices": [
+      "100 秒",
+      "1 分 50 秒",
+      "2 分",
+      "90 秒"
+     ],
+     "answer": 2,
+     "verify": "120",
+     "choiceValues": [
+      "100",
+      "110",
+      "120",
+      "90"
+     ],
+     "explain": "都化成秒：100 秒、110 秒、120 秒、90 秒，最长的是 2 分（120 秒）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "跳绳比赛，小华用了 2 分 5 秒，小军用了 130 秒。小军比小华多用了____秒。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "130-(2*60+5)",
+     "explain": "2 分 5 秒=125 秒，130-125=5（秒）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "{m} 分 = ____秒",
+     "vars": {
+      "m": [
+       2,
+       9
+      ]
+     },
+     "answer": "m*60",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "{m} 分 {s} 秒 = ____秒",
+     "vars": {
+      "m": [
+       1,
+       5
+      ],
+      "s": [
+       5,
+       55
+      ]
+     },
+     "answer": "m*60+s",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "{c} 秒 = ____分____秒",
+     "vars": {
+      "m": [
+       1,
+       5
+      ],
+      "s": [
+       1,
+       59
+      ]
+     },
+     "let": {
+      "c": "m*60+s"
+     },
+     "answer": [
+      "m",
+      "s"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g3au01p03",
+   "title": "计算经过的时间",
+   "prereq": [
+    "g3au01p02"
+   ],
+   "keywords": [
+    "经过时间 计算",
+    "开始时刻 结束时刻 经过了多少分"
+   ],
+   "lesson": "一件事从开始到结束用了多长时间，叫**经过的时间**。\n\n**结束时刻 − 开始时刻 = 经过的时间**\n**开始时刻 + 经过的时间 = 结束时刻**\n\n**1. 在同一个小时里**：直接用分相减。\n**例 1** 8 时 10 分到 8 时 45 分，经过了多少分？\n解：45−10=35，经过了 35 分。\n\n**2. 跨过整时**：可以分两段算，先算到整时，再算整时以后。\n**例 2** 7 时 50 分到 8 时 20 分，经过了多少分？\n解：7 时 50 分到 8 时是 10 分，8 时到 8 时 20 分是 20 分，10+20=30，经过了 30 分。\n\n**3. 求结束时刻**：\n**例 3** 9 时 30 分开始做作业，做了 40 分钟，几时几分做完？\n解：9 时 30 分再过 30 分是 10 时，还剩 10 分，所以 10 时 10 分做完。\n\n小提醒：分满 60 就要进成 1 时。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "从 8 时 10 分到 8 时 40 分，经过了____分。",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "40-10",
+     "explain": "同一个小时里，40−10=30（分）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一节课从 9 时开始，上 40 分钟，到____时____分下课。",
+     "answer": "9,40",
+     "answerKind": "tuple",
+     "verify": "[9, 40]",
+     "explain": "9 时再过 40 分是 9 时 40 分。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "从 7 时 50 分到 8 时 25 分，经过了____分。",
+     "answer": "35",
+     "answerKind": "number",
+     "verify": "(8*60+25)-(7*60+50)",
+     "explain": "7 时 50 分到 8 时是 10 分，8 时到 8 时 25 分是 25 分，10+25=35（分）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "小红 6 时 45 分起床，用 25 分钟洗漱、吃早饭，她____时____分吃完早饭。",
+     "answer": "7,10",
+     "answerKind": "tuple",
+     "verify": "[(6*60+45+25)//60, (6*60+45+25)%60]",
+     "explain": "6 时 45 分再过 15 分是 7 时，还剩 10 分，所以是 7 时 10 分。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一场电影 2 时 30 分开始，4 时 10 分结束，一共放了____分。",
+     "answer": "100",
+     "answerKind": "number",
+     "verify": "(4*60+10)-(2*60+30)",
+     "explain": "2 时 30 分到 3 时是 30 分，3 时到 4 时是 60 分，4 时到 4 时 10 分是 10 分，30+60+10=100（分）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "小明 7 时 55 分从家出发，8 时 20 分到学校。他在路上用了多长时间？",
+     "choices": [
+      "25 分",
+      "35 分",
+      "1 时 25 分",
+      "15 分"
+     ],
+     "answer": 0,
+     "verify": "(8*60+20)-(7*60+55)",
+     "choiceValues": [
+      "25",
+      "35",
+      "85",
+      "15"
+     ],
+     "explain": "7 时 55 分到 8 时是 5 分，8 时到 8 时 20 分是 20 分，5+20=25（分）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "一集动画片播了 35 分钟，5 时 40 分结束，它是____时____分开始的。",
+     "answer": "5,5",
+     "answerKind": "tuple",
+     "verify": "[(5*60+40-35)//60, (5*60+40-35)%60]",
+     "explain": "往前推：5 时 40 分往前 35 分，40−35=5，是 5 时 5 分开始的。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "从 {h} 时 {a} 分到 {h} 时 {b} 分，经过了____分。",
+     "vars": {
+      "h": [
+       7,
+       11
+      ],
+      "a": [
+       5,
+       30
+      ],
+      "b": [
+       31,
+       59
+      ]
+     },
+     "answer": "b-a",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "从 {h} 时 {a} 分到 {h2} 时 {b} 分，经过了____分。",
+     "vars": {
+      "h": [
+       6,
+       10
+      ],
+      "a": [
+       30,
+       55
+      ],
+      "b": [
+       5,
+       40
+      ]
+     },
+     "let": {
+      "h2": "h+1"
+     },
+     "answer": "60-a+b",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

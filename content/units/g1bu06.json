@@ -1,0 +1,90 @@
+{
+  "unit": "g1bu06",
+  "points": [
+    {
+      "id": "g1bu06p01",
+      "title": "整十数加、减整十数",
+      "prereq": [],
+      "keywords": ["整十数加减整十数 口算", "几个十加几个十", "一年级下册 100以内加减法"],
+      "lesson": "整十数加减整十数，就是**几个十加减几个十**。\n\n**例1** $30+20=?$\n\n30 是 3 个十，20 是 2 个十。\n\n3 个十加 2 个十是 5 个十，就是 **50**。\n\n也可以想：$3+2=5$，所以 $30+20=50$。\n\n**例2** $70-40=?$\n\n7 个十减 4 个十是 3 个十，就是 **30**。\n\n想：$7-4=3$，所以 $70-40=30$。\n\n**例3** $60+40=?$\n\n6 个十加 4 个十是 10 个十，就是 **100**。\n\n**例4** 小明有 50 元，买书用了 30 元，还剩几元？\n\n$50-30=20$（元）。\n\n**小窍门**：先去掉末尾的 0 算一位数，算完再在得数后面添上 0。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$30+20=$ ____", "answer": "50", "answerKind": "number", "verify": "30+20", "explain": "3 个十加 2 个十是 5 个十，是 50。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$70-40=$ ____", "answer": "30", "answerKind": "number", "verify": "70-40", "explain": "7 个十减 4 个十是 3 个十，是 30。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$60+40=$ ____", "answer": "100", "answerKind": "number", "verify": "60+40", "explain": "6 个十加 4 个十是 10 个十，是 100。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$100-30=$ ____", "answer": "70", "answerKind": "number", "verify": "100-30", "explain": "10 个十减 3 个十是 7 个十，是 70。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "小明有 50 元，买书用了 30 元，还剩 ____ 元。", "answer": "20", "answerKind": "number", "verify": "50-30", "explain": "$50-30=20$（元）。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "$20+$ ____ $=90$", "answer": "70", "answerKind": "number", "verify": "90-20", "explain": "2 个十加几个十是 9 个十？7 个十，填 70。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "$80-30+20=$ ____", "answer": "70", "answerKind": "number", "verify": "80-30+20", "explain": "$80-30=50$，$50+20=70$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${p}+{q}=$ ____", "vars": {"a": [1, 5], "b": [1, 5]}, "let": {"p": "10*a", "q": "10*b"}, "answer": "p + q", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "${p}-{q}=$ ____", "vars": {"a": [2, 10], "b": [1, 9]}, "where": "b < a", "let": {"p": "10*a", "q": "10*b"}, "answer": "p - q", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1bu06p02",
+      "title": "两位数加一位数、加整十数",
+      "prereq": ["g1bu06p01"],
+      "keywords": ["两位数加一位数 进位", "两位数加整十数 口算", "相同数位相加 一年级下册"],
+      "lesson": "关键一句话：**相同数位上的数才能相加。**\n\n**两位数加整十数**：$34+20=?$\n\n十位和十位加：$30+20=50$，再加个位 4：$50+4=54$。\n\n**两位数加一位数（不进位）**：$34+5=?$\n\n个位和个位加：$4+5=9$，再加 30：$30+9=39$。\n\n**两位数加一位数（进位）**：$34+8=?$\n\n个位 $4+8=12$，满十了，要向十位**进 1**。\n\n$30+12=42$。所以 $34+8=42$。\n\n**例** 车上有 28 人，又上来 5 人，现在有几人？\n\n个位 $8+5=13$，$20+13=33$（人）。\n\n**易错**：$34+20$ 不要算成 36！20 是 2 个十，要加在十位上。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$34+20=$ ____", "answer": "54", "answerKind": "number", "verify": "34+20", "explain": "$30+20=50$，$50+4=54$。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$34+5=$ ____", "answer": "39", "answerKind": "number", "verify": "34+5", "explain": "$4+5=9$，$30+9=39$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$34+8=$ ____", "answer": "42", "answerKind": "number", "verify": "34+8", "explain": "$4+8=12$，$30+12=42$。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "车上有 28 人，又上来 5 人，现在有 ____ 人。", "answer": "33", "answerKind": "number", "verify": "28+5", "explain": "$8+5=13$，$20+13=33$（人）。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "小明算 $45+30=48$。正确的得数是", "choices": ["48", "75", "78", "57"], "answer": 1, "explain": "30 是 3 个十，要加到十位：$40+30=70$，$70+5=75$。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "下面哪道题**需要**进位？", "choices": ["$52+6$", "$67+2$", "$76+8$", "$41+40$"], "answer": 2, "explain": "$76+8$ 个位 $6+8=14$ 满十，要进位。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "$59+7+30=$ ____", "answer": "96", "answerKind": "number", "verify": "59+7+30", "explain": "$59+7=66$，$66+30=96$。", "difficulty": 3 },
+        { "id": "q8", "type": "fill", "stem": "$6\\square+5=72$，□ 里填 ____。", "answer": "7", "answerKind": "number", "verify": "72-5-60", "explain": "$72-5=67$，所以 □ 是 7。验算：$67+5=72$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${m}+{k}=$ ____", "vars": {"t": [1, 8], "o": [1, 9], "k": [1, 9]}, "where": "o + k >= 10", "let": {"m": "10*t + o"}, "answer": "m + k", "answerKind": "number", "difficulty": 2 },
+        { "id": "t2", "stem": "${m}+{k}=$ ____", "vars": {"t": [1, 9], "o": [0, 8], "k": [1, 9]}, "where": "o + k <= 9", "let": {"m": "10*t + o"}, "answer": "m + k", "answerKind": "number", "difficulty": 1 },
+        { "id": "t3", "stem": "${m}+{s}=$ ____", "vars": {"t": [1, 5], "o": [1, 9], "j": [1, 4]}, "let": {"m": "10*t + o", "s": "10*j"}, "answer": "m + s", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1bu06p03",
+      "title": "两位数减一位数、减整十数",
+      "prereq": ["g1bu06p02"],
+      "keywords": ["两位数减一位数 退位", "两位数减整十数 口算", "退位减法 一年级下册 100以内"],
+      "lesson": "减法也是：**相同数位上的数才能相减。**\n\n**两位数减整十数**：$56-20=?$\n\n十位减十位：$50-20=30$，再加个位 6：$30+6=36$。\n\n**两位数减一位数（不退位）**：$56-3=?$\n\n个位 $6-3=3$，再加 50：$50+3=53$。\n\n**两位数减一位数（退位）**：$42-8=?$\n\n个位 2 不够减 8，要从十位**退 1**。\n\n方法一：把 42 分成 30 和 12。$12-8=4$，$30+4=34$。\n\n方法二：$42-2=40$，$40-6=34$（先减到整十，再减剩下的）。\n\n**例** 有 35 个苹果，吃了 7 个，还剩几个？\n\n个位 5 不够减 7，$15-7=8$，$20+8=28$（个）。\n\n**验算**：$28+7=35$，对了。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$56-20=$ ____", "answer": "36", "answerKind": "number", "verify": "56-20", "explain": "$50-20=30$，$30+6=36$。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$56-3=$ ____", "answer": "53", "answerKind": "number", "verify": "56-3", "explain": "$6-3=3$，$50+3=53$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$42-8=$ ____", "answer": "34", "answerKind": "number", "verify": "42-8", "explain": "$12-8=4$，$30+4=34$。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "有 35 个苹果，吃了 7 个，还剩 ____ 个。", "answer": "28", "answerKind": "number", "verify": "35-7", "explain": "$15-7=8$，$20+8=28$（个）。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "下面哪道题**需要**退位？", "choices": ["$48-5$", "$63-9$", "$77-40$", "$59-6$"], "answer": 1, "explain": "$63-9$ 个位 3 不够减 9，要退位。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "$70-6=$ ____", "answer": "64", "answerKind": "number", "verify": "70-6", "explain": "$10-6=4$，$60+4=64$。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "$81-5-30=$ ____", "answer": "46", "answerKind": "number", "verify": "81-5-30", "explain": "$81-5=76$，$76-30=46$。", "difficulty": 3 },
+        { "id": "q8", "type": "fill", "stem": "一个数减去 9 得 45，这个数是 ____。", "answer": "54", "answerKind": "number", "verify": "45+9", "explain": "这个数 = 45 + 9 = 54。验算：$54-9=45$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${m}-{k}=$ ____", "vars": {"t": [2, 9], "o": [0, 8], "k": [1, 9]}, "where": "k > o", "let": {"m": "10*t + o"}, "answer": "m - k", "answerKind": "number", "difficulty": 2 },
+        { "id": "t2", "stem": "${m}-{k}=$ ____", "vars": {"t": [1, 9], "o": [1, 9], "k": [1, 9]}, "where": "k <= o", "let": {"m": "10*t + o"}, "answer": "m - k", "answerKind": "number", "difficulty": 1 },
+        { "id": "t3", "stem": "${m}-{s}=$ ____", "vars": {"t": [2, 9], "o": [0, 9], "j": [1, 8]}, "where": "j < t", "let": {"m": "10*t + o", "s": "10*j"}, "answer": "m - s", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1bu06p04",
+      "title": "用加减法解决问题",
+      "prereq": ["g1bu06p03"],
+      "keywords": ["求比一个数多几的数", "求比一个数少几的数 一年级", "100以内加减法 解决问题"],
+      "lesson": "这一课学两类新问题。\n\n**一、求比一个数多几的数，用加法。**\n\n例1：小明有 25 张画片，小红比小明多 8 张。小红有几张？\n\n小红的 = 和小明同样多的 25 张 + 多出来的 8 张。\n\n$25+8=33$（张）。\n\n**二、求比一个数少几的数，用减法。**\n\n例2：一班有 42 人，二班比一班少 6 人。二班有几人？\n\n二班的 = 一班的 42 人 − 少的 6 人。\n\n$42-6=36$（人）。\n\n**三、求原来有多少，用加法。**\n\n例3：借出 30 本书，还剩 18 本，原来有几本？$30+18=48$（本）。\n\n**注意**：不要看到“多”就用加法！\n\n“A 比 B 多 5，求 B”，B 是少的那个，要用减法。\n\n先想清楚：**要求的那个数，是大的还是小的？**",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "小明有 25 张画片，小红比小明多 8 张。小红有 ____ 张。", "answer": "33", "answerKind": "number", "verify": "25+8", "explain": "求比 25 多 8 的数：$25+8=33$（张）。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "一班有 42 人，二班比一班少 6 人。二班有 ____ 人。", "answer": "36", "answerKind": "number", "verify": "42-6", "explain": "求比 42 少 6 的数：$42-6=36$（人）。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "图书角借出 30 本书，还剩 18 本。原来有 ____ 本。", "answer": "48", "answerKind": "number", "verify": "30+18", "explain": "原来的 = 借出的 + 剩下的：$30+18=48$（本）。", "difficulty": 2 },
+        { "id": "q4", "type": "fill", "stem": "小华跳绳跳了 56 下，比小东多跳 9 下。小东跳了 ____ 下。", "answer": "47", "answerKind": "number", "verify": "56-9", "explain": "小华多，小东少。小东的 = $56-9=47$（下）。", "difficulty": 3 },
+        { "id": "q5", "type": "fill", "stem": "一件衣服 60 元，一顶帽子比衣服便宜 40 元。帽子 ____ 元。", "answer": "20", "answerKind": "number", "verify": "60-40", "explain": "便宜就是少：$60-40=20$（元）。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "“小军有 38 个玻璃球，比小亮少 7 个。小亮有几个？”正确的列式是", "choices": ["$38-7$", "$38+7$", "$7+7$", "$38-31$"], "answer": 1, "explain": "小军比小亮少，说明小亮多。小亮的 = $38+7=45$（个）。", "difficulty": 3 },
+        { "id": "q7", "type": "fill", "stem": "公交车上有 46 人，到站下去 9 人，又上来 20 人。现在车上有 ____ 人。", "answer": "57", "answerKind": "number", "verify": "46-9+20", "explain": "$46-9=37$，$37+20=57$（人）。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "小明有 {a} 张画片，小红比小明多 {b} 张。小红有 ____ 张。", "vars": {"a": [12, 80], "b": [2, 9]}, "where": "a + b < 100", "answer": "a + b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "一班有 {a} 人，二班比一班少 {b} 人。二班有 ____ 人。", "vars": {"a": [30, 50], "b": [2, 9]}, "answer": "a - b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t3", "stem": "小华跳了 {a} 下，比小东多跳 {b} 下。小东跳了 ____ 下。", "vars": {"a": [30, 90], "b": [2, 9]}, "answer": "a - b", "answerKind": "number", "difficulty": 3 }
+      ]
+    }
+  ]
+}

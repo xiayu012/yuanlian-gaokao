@@ -1,0 +1,84 @@
+{
+  "unit": "g1bu02",
+  "points": [
+    {
+      "id": "g1bu02p01",
+      "title": "十几减9",
+      "prereq": [],
+      "keywords": ["十几减9 破十法", "想加算减 20以内退位减法", "一年级下册 退位减法"],
+      "lesson": "$13-9$，个位 3 不够减 9，怎么办？有两种好方法。\n\n**方法一：破十法**\n\n把 13 分成 10 和 3。\n\n先用 10 减 9：$10-9=1$。\n\n再把剩下的合起来：$1+3=4$。\n\n所以 $13-9=4$。\n\n**方法二：想加算减**\n\n想：9 加几等于 13？$9+4=13$，所以 $13-9=4$。\n\n**发现规律：** 十几减 9，得数比个位上的数多 1。\n\n- $15-9=6$（个位 5，得数 6）\n- $17-9=8$（个位 7，得数 8）\n\n**例** 有 16 个气球，卖了 9 个，还剩几个？\n\n$16-9=7$（个）。用破十法：$10-9=1$，$1+6=7$。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$13-9=$ ____", "answer": "4", "answerKind": "number", "verify": "13-9", "explain": "$10-9=1$，$1+3=4$。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$16-9=$ ____", "answer": "7", "answerKind": "number", "verify": "16-9", "explain": "$10-9=1$，$1+6=7$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$11-9=$ ____", "answer": "2", "answerKind": "number", "verify": "11-9", "explain": "$10-9=1$，$1+1=2$。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "算 $15-9$ 时，想：$9+$ ____ $=15$。", "answer": "6", "answerKind": "number", "verify": "15-9", "explain": "$9+6=15$，所以 $15-9=6$。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "有 14 个气球，卖了 9 个，还剩 ____ 个。", "answer": "5", "answerKind": "number", "verify": "14-9", "explain": "$14-9=5$（个）。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "$17-9$ ○ $9$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 1, "explain": "$17-9=8$，8 比 9 小。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "____ $-9=9$", "answer": "18", "answerKind": "number", "verify": "9+9", "explain": "想：$9+9=18$，所以 $18-9=9$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}-9=$ ____", "vars": {"a": [11, 18]}, "answer": "a - 9", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1bu02p02",
+      "title": "十几减8、7、6",
+      "prereq": ["g1bu02p01"],
+      "keywords": ["十几减8 十几减7 十几减6", "想加算减 破十法", "20以内退位减法 练习"],
+      "lesson": "十几减 8、7、6，最常用的是**想加算减**。\n\n**例1** $14-8=?$\n\n想：8 加几等于 14？$8+6=14$，所以 $14-8=6$。\n\n**例2** $12-7=?$\n\n破十法：$10-7=3$，$3+2=5$。\n\n想加算减：$7+5=12$，所以 $12-7=5$。\n\n**例3** $13-6=?$\n\n想：$6+7=13$，所以 $13-6=7$。\n\n**还可以连续减（平十法）**：$13-6$，先减 3 得 10，再减 3 得 7。\n\n**小窍门**：一道加法可以变出两道减法。\n\n$8+6=14$，就能算出 $14-8=6$ 和 $14-6=8$。\n\n加法记得熟，减法就算得快。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$14-8=$ ____", "answer": "6", "answerKind": "number", "verify": "14-8", "explain": "想 $8+6=14$，得 6。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$12-7=$ ____", "answer": "5", "answerKind": "number", "verify": "12-7", "explain": "$10-7=3$，$3+2=5$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$13-6=$ ____", "answer": "7", "answerKind": "number", "verify": "13-6", "explain": "想 $6+7=13$，得 7。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$15-8=$ ____", "answer": "7", "answerKind": "number", "verify": "15-8", "explain": "想 $8+7=15$，得 7。", "difficulty": 1 },
+        { "id": "q5", "type": "fill", "stem": "根据 $7+9=16$，可以算出 $16-7=$ ____。", "answer": "9", "answerKind": "number", "verify": "16-7", "explain": "16 是 7 和 9 合起来，去掉 7 剩 9。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "下面算式中，得数最大的是", "choices": ["$11-6$", "$14-7$", "$12-8$", "$13-7$"], "answer": 1, "explain": "得数分别是 5、7、4、6，最大的是 $14-7=7$。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "$16-$ ____ $=8$", "answer": "8", "answerKind": "number", "verify": "16-8", "explain": "$8+8=16$，填 8。", "difficulty": 2 },
+        { "id": "q8", "type": "fill", "stem": "$15-7-$ ____ $=2$", "answer": "6", "answerKind": "number", "verify": "15-7-2", "explain": "$15-7=8$，8 减几等于 2？填 6。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}-{b}=$ ____", "vars": {"b": {"choose": [6, 7, 8]}, "a": [11, 17]}, "where": "a - 10 < b", "answer": "a - b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "${a}-$ ____ $={c}$", "vars": {"b": {"choose": [6, 7, 8]}, "a": [11, 17]}, "where": "a - 10 < b", "let": {"c": "a - b"}, "answer": "b", "answerKind": "number", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "g1bu02p03",
+      "title": "十几减5、4、3、2",
+      "prereq": ["g1bu02p02"],
+      "keywords": ["十几减5 4 3 2", "退位减法 想加算减", "一年级 20以内减法 熟练"],
+      "lesson": "减 5、4、3、2 的退位减法，也是**想加算减**最快。\n\n**例1** $13-5=?$\n\n想：5 加几等于 13？$5+8=13$，所以 $13-5=8$。\n\n**例2** $12-4=?$\n\n破十法：$10-4=6$，$6+2=8$。\n\n**例3** $11-2=?$\n\n想：$2+9=11$，所以 $11-2=9$。\n\n**什么时候要退位？**\n\n个位上的数**不够减**的时候。\n\n- $15-3$：个位 5 够减 3，直接 $5-3=2$，得 12。\n- $12-3$：个位 2 不够减 3，要退位，得 9。\n\n**小检查**：减完后用加法验算。$13-5=8$，再算 $8+5=13$，对了！",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$13-5=$ ____", "answer": "8", "answerKind": "number", "verify": "13-5", "explain": "想 $5+8=13$，得 8。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$12-4=$ ____", "answer": "8", "answerKind": "number", "verify": "12-4", "explain": "$10-4=6$，$6+2=8$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$11-2=$ ____", "answer": "9", "answerKind": "number", "verify": "11-2", "explain": "想 $2+9=11$，得 9。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$12-3=$ ____", "answer": "9", "answerKind": "number", "verify": "12-3", "explain": "个位 2 不够减 3，退位：$10-3=7$，$7+2=9$。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "下面哪道题**不需要**退位？", "choices": ["$13-5$", "$11-4$", "$15-3$", "$12-5$"], "answer": 2, "explain": "$15-3$ 个位 5 够减 3，不用退位。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "小明算 $14-5=8$，用加法验算，应该算", "choices": ["$14+5$", "$8+5$", "$8+14$", "$5-8$"], "answer": 1, "explain": "得数加减数应等于被减数：$8+5=13$，不是 14，说明算错了，正确是 9。", "difficulty": 3 },
+        { "id": "q7", "type": "fill", "stem": "$11-3-$ ____ $=4$", "answer": "4", "answerKind": "number", "verify": "11-3-4", "explain": "$11-3=8$，$8-4=4$，填 4。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}-{b}=$ ____", "vars": {"b": [2, 5], "a": [11, 14]}, "where": "a - 10 < b", "answer": "a - b", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1bu02p04",
+      "title": "用减法解决问题",
+      "prereq": ["g1bu02p03"],
+      "keywords": ["一年级 求比多几 少几", "求原来有多少 解决问题", "20以内退位减法 应用题"],
+      "lesson": "很多问题都要用减法。\n\n**求剩下**：有 15 个梨，吃了 7 个，还剩几个？$15-7=8$（个）。\n\n**求一个数比另一个数多几（少几）**\n\n例：小明有 13 张卡片，小红有 8 张。小明比小红多几张？\n\n一一对应地比：小明的卡片里有 8 张和小红同样多，多出来的部分就是答案。\n\n$13-8=5$（张）。\n\n反过来问“小红比小明少几张”，也是 $13-8=5$（张）。\n\n**求一部分**：一共 12 个人，男生 5 人，女生几人？$12-5=7$（人）。\n\n**求原来有多少，用加法！**\n\n例：卖了 6 个，还剩 9 个，原来有几个？\n\n原来的 = 卖了的 + 剩下的：$6+9=15$（个）。\n\n**做题时先想**：是求剩下、求差，还是求原来？",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "有 15 个梨，吃了 7 个，还剩 ____ 个。", "answer": "8", "answerKind": "number", "verify": "15-7", "explain": "$15-7=8$（个）。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "小明有 13 张卡片，小红有 8 张。小明比小红多 ____ 张。", "answer": "5", "answerKind": "number", "verify": "13-8", "explain": "求多几，用大数减小数：$13-8=5$（张）。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "一共有 12 名同学，其中男生 5 名，女生有 ____ 名。", "answer": "7", "answerKind": "number", "verify": "12-5", "explain": "$12-5=7$（名）。", "difficulty": 2 },
+        { "id": "q4", "type": "fill", "stem": "商店卖了 6 个面包，还剩 9 个。原来有 ____ 个面包。", "answer": "15", "answerKind": "number", "verify": "6+9", "explain": "原来的 = 卖了的 + 剩下的：$6+9=15$（个）。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "“小丽有 7 朵花，小芳有 16 朵。小丽比小芳少几朵？”正确的列式是", "choices": ["$16+7$", "$16-7$", "$7-16$", "$16-9$"], "answer": 1, "explain": "求少几，也是用大数减小数：$16-7=9$（朵）。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "停车场有 14 辆车，开走了 6 辆，又开走了 3 辆。还剩 ____ 辆。", "answer": "5", "answerKind": "number", "verify": "14-6-3", "explain": "$14-6=8$，$8-3=5$（辆）。", "difficulty": 3 },
+        { "id": "q7", "type": "fill", "stem": "小明有 11 本书，比小红多 4 本。小红有 ____ 本书。", "answer": "7", "answerKind": "number", "verify": "11-4", "explain": "小明比小红多 4 本，小红比小明少 4 本：$11-4=7$（本）。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "小明有 {a} 朵花，小红有 {b} 朵。小明比小红多 ____ 朵。", "vars": {"a": [11, 18], "b": [3, 9]}, "where": "a - 10 < b", "answer": "a - b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "商店卖了 {a} 个面包，还剩 {b} 个。原来有 ____ 个面包。", "vars": {"a": [3, 9], "b": [3, 9]}, "where": "a + b >= 11", "answer": "a + b", "answerKind": "number", "difficulty": 2 }
+      ]
+    }
+  ]
+}

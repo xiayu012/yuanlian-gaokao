@@ -1,0 +1,408 @@
+{
+ "unit": "g7bu01",
+ "points": [
+  {
+   "id": "g7bu01p01",
+   "title": "相交线：对顶角、邻补角与垂线",
+   "prereq": [],
+   "keywords": [
+    "对顶角 邻补角",
+    "垂线 垂线段最短 点到直线的距离"
+   ],
+   "lesson": "两条直线相交，形成四个角。\n- **邻补角**：有一条公共边，另一边互为反向延长线的两个角，它们的和是 $180^\\circ$。\n- **对顶角**：一个角的两边分别是另一个角两边的反向延长线。**对顶角相等**。\n\n例如两直线相交，$\\angle1=40^\\circ$，它的对顶角也是 $40^\\circ$，它的邻补角是 $140^\\circ$。\n\n**垂直**：两直线相交成的四个角中有一个是直角，就说它们互相垂直，记作 $AB\\perp CD$。\n- 在同一平面内，过一点**有且只有一条**直线与已知直线垂直。\n- 连接直线外一点与直线上各点的所有线段中，**垂线段最短**。\n- 直线外一点到这条直线的**垂线段的长度**，叫做点到直线的距离。\n\n跳远比赛测量成绩，就是量起跳线到落点的垂线段长度，依据是\"垂线段最短\"。\n\n**例** 直线 $AB$、$CD$ 相交于点 $O$，$\\angle AOC+\\angle BOD=100^\\circ$。因为 $\\angle AOC$ 与 $\\angle BOD$ 是对顶角，相等，所以 $\\angle AOC=50^\\circ$，进而 $\\angle BOC=180^\\circ-50^\\circ=130^\\circ$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "两条直线相交，其中一个角 $\\angle1=40^\\circ$，则 $\\angle1$ 的对顶角是 ____ $^\\circ$，邻补角是 ____ $^\\circ$",
+     "answer": "40,140",
+     "answerKind": "tuple",
+     "verify": "[40,180-40]",
+     "explain": "对顶角相等；邻补角之和为 $180^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "体育课上测量跳远成绩时，量的是落点到起跳线的垂线段的长度，依据是",
+     "choices": [
+      "两点之间，线段最短",
+      "两点确定一条直线",
+      "垂线段最短",
+      "对顶角相等"
+     ],
+     "answer": 2,
+     "explain": "直线外一点与直线上各点连接的线段中，垂线段最短。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "直线 $AB$、$CD$ 相交于点 $O$，$\\angle AOC+\\angle BOD=100^\\circ$，则 $\\angle AOC=$ ____ $^\\circ$",
+     "answer": "50",
+     "answerKind": "number",
+     "verify": "100/2",
+     "explain": "$\\angle AOC$ 与 $\\angle BOD$ 是对顶角，相等，各为 $50^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "相等的角是对顶角",
+      "在同一平面内，过一点有且只有一条直线与已知直线垂直",
+      "点到直线的距离就是点到直线的垂线段",
+      "互补的两个角一定是邻补角"
+     ],
+     "answer": 1,
+     "explain": "相等的角不一定是对顶角；距离是垂线段的**长度**；互补的角不一定有公共边。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "两条直线相交所成的四个角中，有一个角是它的邻补角的 2 倍，则这四个角中较小的角是 ____ $^\\circ$",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "solve(Eq(x+2*x,180),x)[0]",
+     "explain": "设较小的角为 $x^\\circ$：$x+2x=180$，$x=60$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "直线 $AB$、$CD$ 相交于点 $O$，射线 $OE\\perp AB$，射线 $OE$ 在 $\\angle BOC$ 的内部，$\\angle COE=35^\\circ$，则 $\\angle BOD=$ ____ $^\\circ$",
+     "answer": "55",
+     "answerKind": "number",
+     "verify": "180-(90+35)",
+     "explain": "$\\angle BOC=\\angle BOE+\\angle EOC=90^\\circ+35^\\circ=125^\\circ$，$\\angle BOD$ 是它的邻补角：$180^\\circ-125^\\circ=55^\\circ$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "两条直线相交，其中一个角是 ${a}^\\circ$，它的对顶角是 ____ $^\\circ$，邻补角是 ____ $^\\circ$",
+     "vars": {
+      "a": [
+       10,
+       170
+      ]
+     },
+     "where": "a != 90",
+     "answer": [
+      "a",
+      "180 - a"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g7bu01p02",
+   "title": "三线八角与平行线的判定",
+   "prereq": [
+    "g7bu01p01"
+   ],
+   "keywords": [
+    "同位角 内错角 同旁内角",
+    "平行线的判定 平行公理"
+   ],
+   "lesson": "直线 $a$、$b$ 被第三条直线 $c$ 所截，形成 8 个角（见图）。\n- **同位角**：在 $a$、$b$ 的同一方，在 $c$ 的同侧，形如\"F\"，如 $\\angle1$ 与 $\\angle5$。\n- **内错角**：在 $a$、$b$ 之间，在 $c$ 的两侧，形如\"Z\"，如 $\\angle3$ 与 $\\angle5$。\n- **同旁内角**：在 $a$、$b$ 之间，在 $c$ 的同侧，形如\"U\"，如 $\\angle4$ 与 $\\angle5$。\n\n**平行**：在同一平面内，不相交的两条直线叫平行线。同一平面内两条不重合的直线，要么相交，要么平行。\n\n**平行公理**：经过直线外一点，有且只有一条直线与这条直线平行。推论：如果两条直线都与第三条直线平行，那么这两条直线也互相平行。\n\n**判定方法**：\n1. 同位角相等，两直线平行；\n2. 内错角相等，两直线平行；\n3. 同旁内角互补，两直线平行；\n4. 同一平面内，垂直于同一条直线的两条直线平行。\n\n**例** 若 $\\angle4=65^\\circ$，则当 $\\angle5=115^\\circ$ 时，$\\angle4+\\angle5=180^\\circ$，同旁内角互补，$a\\parallel b$。",
+   "diagram": "<svg viewBox=\"0 0 360 210\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"60\" x2=\"330\" y2=\"60\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"110\" y1=\"10\" x2=\"230\" y2=\"200\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"335\" y=\"64\">a</text><text x=\"335\" y=\"154\">b</text><text x=\"232\" y=\"205\">c</text><text x=\"150\" y=\"52\">1</text><text x=\"122\" y=\"52\">2</text><text x=\"124\" y=\"78\">3</text><text x=\"160\" y=\"80\">4</text><text x=\"207\" y=\"142\">5</text><text x=\"179\" y=\"142\">6</text><text x=\"181\" y=\"168\">7</text><text x=\"217\" y=\"168\">8</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "直线 $a$、$b$ 被直线 $c$ 所截，下列条件中，能判定 $a\\parallel b$ 的是",
+     "choices": [
+      "同位角相等",
+      "同旁内角相等",
+      "对顶角相等",
+      "邻补角互补"
+     ],
+     "answer": 0,
+     "explain": "同位角相等，两直线平行。对顶角相等、邻补角互补是任何情况下都成立的。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "在同一平面内，两条不重合的直线的位置关系是",
+     "choices": [
+      "相交或平行",
+      "相交或垂直",
+      "平行或垂直",
+      "只能相交"
+     ],
+     "answer": 0,
+     "explain": "同一平面内不重合的两直线，要么有一个交点（相交，垂直是特殊的相交），要么没有交点（平行）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "经过一点有且只有一条直线与已知直线平行",
+      "经过直线外一点，有且只有一条直线与这条直线平行",
+      "经过直线外一点，有无数条直线与这条直线平行",
+      "过两点有且只有一条直线与已知直线平行"
+     ],
+     "answer": 1,
+     "explain": "这就是平行公理，“直线外”三个字不能少。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "直线 $a$、$b$ 被直线 $c$ 所截，$\\angle1$ 与 $\\angle2$ 是同旁内角，$\\angle1=65^\\circ$，当 $\\angle2=$ ____ $^\\circ$ 时，$a\\parallel b$",
+     "answer": "115",
+     "answerKind": "number",
+     "verify": "180-65",
+     "explain": "同旁内角互补，两直线平行：$180^\\circ-65^\\circ=115^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "直线 $a$、$b$ 被直线 $c$ 所截，$\\angle1$ 与 $\\angle2$ 是内错角，$\\angle1=(3x+10)^\\circ$，$\\angle2=(5x-30)^\\circ$，当 $x=$ ____ 时，$a\\parallel b$",
+     "answer": "20",
+     "answerKind": "number",
+     "verify": "solve(Eq(3*x+10,5*x-30),x)[0]",
+     "explain": "内错角相等时两直线平行：$3x+10=5x-30$，$x=20$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "直线 $a$、$b$ 被直线 $c$ 所截，一对同旁内角分别为 $(2x+20)^\\circ$ 和 $(3x-15)^\\circ$，当 $x=$ ____ 时，$a\\parallel b$",
+     "answer": "35",
+     "answerKind": "number",
+     "verify": "solve(Eq(2*x+20+3*x-15,180),x)[0]",
+     "explain": "同旁内角互补：$5x+5=180$，$x=35$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "在同一平面内有四条直线 $a$、$b$、$c$、$d$，若 $a\\perp b$，$b\\perp c$，$c\\parallel d$，则 $a$ 与 $d$ 的位置关系是",
+     "choices": [
+      "平行",
+      "垂直",
+      "相交但不垂直",
+      "无法确定"
+     ],
+     "answer": 0,
+     "explain": "$a\\perp b$，$b\\perp c$，所以 $a\\parallel c$；又 $c\\parallel d$，所以 $a\\parallel d$。",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g7bu01p03",
+   "title": "平行线的性质",
+   "prereq": [
+    "g7bu01p02"
+   ],
+   "keywords": [
+    "平行线的性质 同位角相等",
+    "平行线 拐点问题"
+   ],
+   "lesson": "判定是\"由角的关系推出平行\"，性质则反过来，\"由平行推出角的关系\"：\n1. 两直线平行，**同位角相等**；\n2. 两直线平行，**内错角相等**；\n3. 两直线平行，**同旁内角互补**。\n\n做题时要先看清已知的是\"平行\"还是\"角相等\"，选对是用判定还是用性质。\n\n**例1** $a\\parallel b$，$\\angle1$ 与它的同旁内角 $\\angle2$ 满足 $\\angle1=3\\angle2$。由同旁内角互补，$\\angle1+\\angle2=180^\\circ$，$4\\angle2=180^\\circ$，所以 $\\angle2=45^\\circ$，$\\angle1=135^\\circ$。\n\n**例2（拐点问题）** $AB\\parallel CD$，点 $E$ 在两平行线之间（如图），求证 $\\angle BED=\\angle ABE+\\angle CDE$。\n思路：过 $E$ 作 $EF\\parallel AB$，则 $EF\\parallel CD$。由内错角相等，$\\angle BEF=\\angle ABE$，$\\angle FED=\\angle CDE$，相加即得。\n这种\"添平行线\"的方法，是解决拐点问题的通用钥匙。",
+   "diagram": "<svg viewBox=\"0 0 340 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"40\" x2=\"320\" y2=\"40\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"40\" x2=\"130\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"160\" x2=\"130\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22\" y=\"32\">A</text><text x=\"243\" y=\"32\">B</text><text x=\"22\" y=\"180\">C</text><text x=\"243\" y=\"180\">D</text><text x=\"110\" y=\"105\">E</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$a\\parallel b$，直线 $c$ 与 $a$、$b$ 相交，$\\angle1$ 与 $\\angle2$ 是同位角，$\\angle1=72^\\circ$，则 $\\angle2=$ ____ $^\\circ$",
+     "answer": "72",
+     "answerKind": "number",
+     "verify": "72",
+     "explain": "两直线平行，同位角相等。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$a\\parallel b$，直线 $c$ 与 $a$、$b$ 相交，$\\angle1$ 与 $\\angle2$ 是同旁内角，$\\angle1=72^\\circ$，则 $\\angle2=$ ____ $^\\circ$",
+     "answer": "108",
+     "answerKind": "number",
+     "verify": "180-72",
+     "explain": "两直线平行，同旁内角互补：$180^\\circ-72^\\circ=108^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "下列说法错误的是",
+     "choices": [
+      "两直线平行，同位角相等",
+      "两直线平行，内错角相等",
+      "两直线平行，同旁内角相等",
+      "同旁内角互补，两直线平行"
+     ],
+     "answer": 2,
+     "explain": "两直线平行，同旁内角应该是**互补**，不是相等。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "$a\\parallel b$，直线 $c$ 与 $a$、$b$ 相交，一对同旁内角中，$\\angle1$ 比 $\\angle2$ 大 $40^\\circ$，则 $\\angle1=$ ____ $^\\circ$",
+     "answer": "110",
+     "answerKind": "number",
+     "verify": "solve(Eq(x+(x-40),180),x)[0]",
+     "explain": "$\\angle1+\\angle2=180^\\circ$，$\\angle1-\\angle2=40^\\circ$，所以 $\\angle1=110^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "$a\\parallel b$，$\\angle1$ 与 $\\angle2$ 是同旁内角，且 $\\angle1=3\\angle2$，则 $\\angle1=$ ____ $^\\circ$",
+     "answer": "135",
+     "answerKind": "number",
+     "verify": "3*solve(Eq(4*x,180),x)[0]",
+     "explain": "$\\angle1+\\angle2=180^\\circ$，$4\\angle2=180^\\circ$，$\\angle2=45^\\circ$，$\\angle1=135^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "如图，$AB\\parallel CD$，点 $E$ 在两条平行线之间，$\\angle ABE=50^\\circ$，$\\angle CDE=30^\\circ$，则 $\\angle BED=$ ____ $^\\circ$",
+     "answer": "80",
+     "answerKind": "number",
+     "verify": "50+30",
+     "explain": "过 $E$ 作 $EF\\parallel AB$，则 $EF\\parallel CD$。$\\angle BEF=\\angle ABE=50^\\circ$，$\\angle FED=\\angle CDE=30^\\circ$，所以 $\\angle BED=80^\\circ$。",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 340 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"20\" y1=\"40\" x2=\"320\" y2=\"40\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"20\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"40\" x2=\"130\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"240\" y1=\"160\" x2=\"130\" y2=\"100\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22\" y=\"32\">A</text><text x=\"243\" y=\"32\">B</text><text x=\"22\" y=\"180\">C</text><text x=\"243\" y=\"180\">D</text><text x=\"110\" y=\"105\">E</text></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "$AB\\parallel CD$，直线 $EF$ 分别交 $AB$、$CD$ 于点 $E$、$F$，$EG$ 平分 $\\angle BEF$，交 $CD$ 于点 $G$。若 $\\angle EFG=50^\\circ$，则 $\\angle EGF=$ ____ $^\\circ$",
+     "answer": "65",
+     "answerKind": "number",
+     "verify": "(180-50)/2",
+     "explain": "$\\angle BEF$ 与 $\\angle EFG$ 是同旁内角，$\\angle BEF=180^\\circ-50^\\circ=130^\\circ$，$\\angle BEG=65^\\circ$。$\\angle EGF$ 与 $\\angle BEG$ 是内错角，所以 $\\angle EGF=65^\\circ$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$a\\parallel b$，直线 $c$ 与 $a$、$b$ 相交，一对同旁内角中的一个是 ${a}^\\circ$，另一个是 ____ $^\\circ$",
+     "vars": {
+      "a": [
+       20,
+       160
+      ]
+     },
+     "answer": "180 - a",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g7bu01p04",
+   "title": "平移与命题",
+   "prereq": [],
+   "keywords": [
+    "平移 性质",
+    "命题 真命题 假命题 反例"
+   ],
+   "lesson": "**平移**：把一个图形整体沿某一方向移动一定距离，叫平移。电梯升降、推拉窗的移动都是平移；钟摆摆动、车轮转动不是。\n平移的性质：\n- 平移不改变图形的形状和大小；\n- 对应点所连的线段**平行（或在同一直线上）且相等**，它们的长度就是平移的距离。\n\n**例1** 把三角形 $ABC$ 沿 $BC$ 方向平移得到三角形 $DEF$，$BC=8$，$EC=5$，则平移距离 $BE=BC-EC=3$。\n\n**例2** 长 20 m、宽 12 m 的长方形草坪中间有一条处处水平宽度为 2 m 的弯曲小路（从上边通到下边）。把小路\"平移\"到最右边，剩下的草坪拼成长 18 m、宽 12 m 的长方形，面积 $18\\times12=216$ m²。\n\n**命题**：判断一件事情的语句。它由**题设**（如果……）和**结论**（那么……）组成。\"对顶角相等\"的题设是\"两个角是对顶角\"，结论是\"这两个角相等\"。\n正确的命题叫**真命题**，错误的叫**假命题**。说明假命题只要举出一个**反例**：满足题设但不满足结论。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列现象中，属于平移的是",
+     "choices": [
+      "电梯的上下运动",
+      "钟摆的摆动",
+      "车轮的转动",
+      "电风扇叶片的转动"
+     ],
+     "answer": 0,
+     "explain": "电梯整体沿竖直方向移动，形状大小和方向都不变，是平移；其余都是旋转。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "命题“对顶角相等”的题设是",
+     "choices": [
+      "两个角是对顶角",
+      "两个角相等",
+      "对顶角",
+      "相等"
+     ],
+     "answer": 0,
+     "explain": "改写成“如果两个角是对顶角，那么这两个角相等”，题设是“两个角是对顶角”。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "把线段 $AB$ 平移 3 cm 得到线段 $A'B'$，$AB=5$ cm，则 $AA'=$ ____ cm",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "3",
+     "explain": "对应点所连线段的长就是平移距离，$AA'=3$ cm；而 $A'B'=AB=5$ cm。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "把三角形 $ABC$ 沿 $BC$ 方向平移得到三角形 $DEF$（点 $E$ 在线段 $BC$ 上），$BC=8$，$EC=5$，则平移的距离是 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "8-5",
+     "explain": "平移距离是 $BE=BC-EC=8-5=3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "下列命题是真命题的是",
+     "choices": [
+      "同位角相等",
+      "两点之间，直线最短",
+      "在同一平面内，垂直于同一条直线的两条直线平行",
+      "互补的两个角是邻补角"
+     ],
+     "answer": 2,
+     "explain": "同位角只有在两直线平行时才相等；应为“两点之间，线段最短”；互补的角不一定有公共边。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "要说明命题“如果 $a^2=b^2$，那么 $a=b$”是假命题，可以举的反例是",
+     "choices": [
+      "$a=2$，$b=2$",
+      "$a=-2$，$b=2$",
+      "$a=-2$，$b=-2$",
+      "$a=1$，$b=2$"
+     ],
+     "answer": 1,
+     "explain": "反例要满足题设 $a^2=b^2$ 而不满足结论：$(-2)^2=2^2$，但 $-2\\ne2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "一块长 20 m、宽 12 m 的长方形草坪上，有一条从上边通到下边的弯曲小路，小路任何地方的水平宽度都是 2 m，剩余草坪的面积是 ____ m²",
+     "answer": "216",
+     "answerKind": "number",
+     "verify": "(20-2)*12",
+     "explain": "把小路平移到一边，草坪变成长 $20-2=18$ m、宽 12 m 的长方形，面积 $216$ m²。",
+     "difficulty": 3
+    }
+   ]
+  }
+ ]
+}

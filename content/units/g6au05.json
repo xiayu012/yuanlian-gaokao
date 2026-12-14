@@ -1,0 +1,509 @@
+{
+ "unit": "g6au05",
+ "points": [
+  {
+   "id": "g6au05p01",
+   "title": "圆的认识",
+   "prereq": [],
+   "keywords": [
+    "圆的认识 圆心 半径 直径",
+    "圆 半径直径关系 对称轴"
+   ],
+   "lesson": "圆是平面上的一种**曲线图形**。用圆规画圆时，针尖固定的点叫**圆心**（用 $O$ 表示），两脚间的距离就是**半径**。\n\n- **半径 $r$**：连接圆心和圆上任意一点的线段；\n- **直径 $d$**：通过圆心、两端都在圆上的线段；\n- **圆心决定圆的位置，半径决定圆的大小。**\n\n**重要性质：**\n1. 同一个圆里，有无数条半径，所有半径都相等；直径也一样。\n2. 同圆（或等圆）中，**直径是半径的 2 倍**：$d=2r$，$r=\\frac{d}{2}$。\n3. 圆是**轴对称图形**，每一条直径所在的直线都是它的对称轴，所以圆有**无数条**对称轴。\n\n**例 1** 圆规两脚间距离是 3 厘米，画出的圆直径是多少？\n解：半径 3 厘米，直径 $3\\times2=6$（厘米）。\n\n**例 2** 在一个长 8 厘米、宽 6 厘米的长方形里画一个最大的圆，圆的半径是多少？\n解：最大圆的直径等于长方形的**宽** 6 厘米，半径 3 厘米。",
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 200\" width=\"260\" height=\"200\"><circle cx=\"130\" cy=\"100\" r=\"80\" fill=\"#eef5ff\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"100\" r=\"3\" fill=\"#333\"/><text x=\"122\" y=\"122\" font-size=\"14\">O</text><line x1=\"50\" y1=\"100\" x2=\"210\" y2=\"100\" stroke=\"#1a6\" stroke-width=\"2\"/><text x=\"160\" y=\"95\" font-size=\"14\" fill=\"#1a6\">直径 d</text><line x1=\"130\" y1=\"100\" x2=\"186.6\" y2=\"43.4\" stroke=\"#d33\" stroke-width=\"2\"/><text x=\"160\" y=\"62\" font-size=\"14\" fill=\"#d33\">半径 r</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "一个圆的半径是 4 厘米，直径是 ____ 厘米。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*4",
+     "explain": "$d=2r=8$（厘米）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一个圆的直径是 15 分米，半径是 ____ 分米。",
+     "answer": "7.5",
+     "answerKind": "number",
+     "verify": "Rational(15,2)",
+     "explain": "$r=d\\div2=7.5$（分米）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "决定圆的大小的是",
+     "choices": [
+      "圆心",
+      "半径",
+      "圆规的长度",
+      "圆所在的位置"
+     ],
+     "answer": 1,
+     "explain": "圆心决定位置，半径决定大小。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "圆有几条对称轴？",
+     "choices": [
+      "1 条",
+      "2 条",
+      "4 条",
+      "无数条"
+     ],
+     "answer": 3,
+     "explain": "每条直径所在直线都是对称轴，直径有无数条。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "在一个长 10 厘米、宽 7 厘米的长方形纸上剪一个最大的圆，这个圆的半径是 ____ 厘米。",
+     "answer": "3.5",
+     "answerKind": "number",
+     "verify": "Rational(7,2)",
+     "explain": "最大圆的直径等于宽 7 厘米，半径 3.5 厘米。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "下面说法正确的是",
+     "choices": [
+      "直径是半径的 2 倍",
+      "两端都在圆上的线段是直径",
+      "同一个圆中，所有直径都相等",
+      "半径就是圆规的长度"
+     ],
+     "answer": 2,
+     "explain": "\"直径是半径的 2 倍\"要加\"同圆或等圆中\"；两端在圆上的线段还要通过圆心才是直径；同一个圆中所有直径都相等是对的。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "一个正方形边长 6 厘米，在它里面画一个最大的圆，再在圆里画一个最大的正方形。小正方形的对角线长 ____ 厘米。",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6",
+     "explain": "大圆直径 = 6 厘米；圆里最大正方形的对角线就是圆的直径，也是 6 厘米。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个圆的半径是 {r} 厘米，直径是 ____ 厘米。",
+     "vars": {
+      "r": [
+       2,
+       50
+      ]
+     },
+     "answer": "2*r",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g6au05p02",
+   "title": "圆的周长",
+   "prereq": [
+    "g6au05p01"
+   ],
+   "keywords": [
+    "圆的周长 圆周率",
+    "圆的周长公式 C=πd C=2πr"
+   ],
+   "lesson": "**圆的周长**：围成圆的曲线的长。\n\n人们测量发现：任何圆的周长都是直径的 3 倍多一些，这个固定的倍数叫**圆周率**，用 $\\pi$ 表示。$\\pi$ 是一个无限不循环小数 $3.1415926\\cdots$，计算时一般取 **3.14**。我国古代数学家祖冲之把 $\\pi$ 算到了 3.1415926 和 3.1415927 之间。\n\n**周长公式：**\n$$C=\\pi d \\qquad\\text{或}\\qquad C=2\\pi r$$\n\n**例 1** 一个圆形花坛直径 4 米，周长是多少？\n解：$C=3.14\\times4=12.56$（米）。\n\n**例 2** 一个圆的周长是 31.4 厘米，它的半径是多少？\n解：$d=C\\div\\pi=31.4\\div3.14=10$（厘米），$r=5$ 厘米。\n\n**例 3** 半圆的周长 ≠ 圆周长的一半！半圆周长 = 圆周长的一半 **+ 直径**。半径 2 厘米的半圆周长：$3.14\\times2\\times2\\div2+4=10.28$（厘米）。\n\n（本节题目中 $\\pi$ 都取 3.14。）",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "一个圆的直径是 5 厘米，周长是 ____ 厘米。（$\\pi$ 取 3.14）",
+     "answer": "15.7",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*5",
+     "explain": "$3.14\\times5=15.7$（厘米）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一个圆的半径是 3 分米，周长是 ____ 分米。（$\\pi$ 取 3.14）",
+     "answer": "18.84",
+     "answerKind": "number",
+     "verify": "2*Rational(314,100)*3",
+     "explain": "$2\\times3.14\\times3=18.84$（分米）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "一个圆的周长是 25.12 米，它的直径是 ____ 米。（$\\pi$ 取 3.14）",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "Rational(2512,100)/Rational(314,100)",
+     "explain": "$25.12\\div3.14=8$（米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "圆的周长与它的直径的比值是",
+     "choices": [
+      "3.14",
+      "$\\pi$",
+      "3",
+      "2$\\pi$"
+     ],
+     "answer": 1,
+     "explain": "周长 ÷ 直径 = $\\pi$，3.14 只是近似值。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一个半圆的半径是 5 厘米，这个半圆的周长是 ____ 厘米。（$\\pi$ 取 3.14）",
+     "answer": "25.7",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*5+10",
+     "explain": "圆周长的一半 $3.14\\times5=15.7$，再加直径 10：$25.7$ 厘米。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "自行车车轮直径是 0.7 米，车轮滚动 100 周，自行车前进 ____ 米。（$\\pi$ 取 3.14）",
+     "answer": "219.8",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*Rational(7,10)*100",
+     "explain": "每周前进一个周长 $3.14\\times0.7=2.198$（米），100 周是 219.8 米。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "两个圆的半径比是 $2:3$，它们的周长比是",
+     "choices": [
+      "$2:3$",
+      "$4:9$",
+      "$3:2$",
+      "$8:27$"
+     ],
+     "answer": 0,
+     "explain": "周长 $=2\\pi r$，与半径成同样的比，也是 $2:3$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个圆的直径是 {d} 厘米，周长是 ____ 厘米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "d": [
+       2,
+       30
+      ]
+     },
+     "answer": "314/100*d",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "一个圆的半径是 {r} 米，周长是 ____ 米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "r": [
+       1,
+       20
+      ]
+     },
+     "answer": "2*314/100*r",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "一个半圆的半径是 {r} 分米，这个半圆的周长是 ____ 分米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "r": [
+       1,
+       20
+      ]
+     },
+     "answer": "314/100*r+2*r",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g6au05p03",
+   "title": "圆的面积",
+   "prereq": [
+    "g6au05p02"
+   ],
+   "keywords": [
+    "圆的面积公式 S=πr²",
+    "圆环面积 外圆减内圆"
+   ],
+   "lesson": "**圆的面积**：圆所占平面的大小。\n\n**公式怎么来？** 把圆平均分成很多个小扇形，拼起来近似一个**长方形**：长是圆周长的一半 $\\pi r$，宽是半径 $r$。所以\n$$S=\\pi r\\times r=\\pi r^2$$\n\n**例 1** 半径 3 厘米的圆面积：$S=3.14\\times3^2=3.14\\times9=28.26$（平方厘米）。\n\n**已知直径或周长**，先求半径！\n**例 2** 一个圆形桌面直径 1.2 米，面积 $=3.14\\times0.6^2=1.1304$（平方米）。\n**例 3** 周长 12.56 米的圆：$r=12.56\\div3.14\\div2=2$（米），面积 $3.14\\times2^2=12.56$（平方米）。\n\n**圆环面积** = 外圆面积 − 内圆面积 $=\\pi(R^2-r^2)$。\n外半径 5 厘米、内半径 3 厘米：$3.14\\times(25-9)=50.24$（平方厘米）。\n\n**易错**：$r^2$ 是 $r\\times r$，不是 $r\\times2$。（本节 $\\pi$ 取 3.14。）",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "一个圆的半径是 2 厘米，面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "answer": "12.56",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*2**2",
+     "explain": "$3.14\\times2^2=12.56$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一个圆的直径是 10 米，面积是 ____ 平方米。（$\\pi$ 取 3.14）",
+     "answer": "78.5",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*5**2",
+     "explain": "$r=5$，$3.14\\times25=78.5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "一个圆的周长是 18.84 分米，面积是 ____ 平方分米。（$\\pi$ 取 3.14）",
+     "answer": "28.26",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*3**2",
+     "explain": "$r=18.84\\div3.14\\div2=3$，面积 $3.14\\times9=28.26$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "一个圆环外圆半径 6 厘米，内圆半径 4 厘米，圆环面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "answer": "62.8",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*(6**2-4**2)",
+     "explain": "$3.14\\times(36-16)=62.8$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "一个圆的半径扩大到原来的 3 倍，面积扩大到原来的",
+     "choices": [
+      "3 倍",
+      "6 倍",
+      "9 倍",
+      "27 倍"
+     ],
+     "answer": 2,
+     "explain": "面积与 $r^2$ 有关，$3^2=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "在边长 8 厘米的正方形里画一个最大的圆，圆外正方形内剩下部分的面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "answer": "13.76",
+     "answerKind": "number",
+     "verify": "64-Rational(314,100)*16",
+     "explain": "正方形 64，圆 $3.14\\times4^2=50.24$，剩下 $64-50.24=13.76$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "半径都是 $r$ 时，圆的周长和面积相比",
+     "choices": [
+      "周长大",
+      "面积大",
+      "一样大",
+      "无法比较"
+     ],
+     "answer": 3,
+     "explain": "周长和面积是不同的量（单位不同），不能比较大小。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个圆的半径是 {r} 厘米，面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "r": [
+       1,
+       15
+      ]
+     },
+     "answer": "314/100*r^2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "一个圆的直径是 {d} 米，面积是 ____ 平方米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "k": [
+       1,
+       12
+      ]
+     },
+     "let": {
+      "d": "2*k"
+     },
+     "answer": "314/100*k^2",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "一个圆环外圆半径 {R} 分米，内圆半径 {r} 分米，面积是 ____ 平方分米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "R": [
+       3,
+       12
+      ],
+      "r": [
+       1,
+       10
+      ]
+     },
+     "where": "r<R",
+     "answer": "314/100*(R^2-r^2)",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g6au05p04",
+   "title": "扇形",
+   "prereq": [
+    "g6au05p03"
+   ],
+   "keywords": [
+    "扇形 圆心角",
+    "扇形面积 圆心角占360度的几分之几"
+   ],
+   "lesson": "**扇形**：圆上 A、B 两点之间的部分叫**弧**；由两条半径和它们所夹的弧围成的图形叫**扇形**。顶点在圆心的角叫**圆心角**。\n\n**扇形的大小**和两个量有关：半径和圆心角。在同一个圆里，圆心角越大，扇形越大。\n\n**扇形面积**：圆心角是 $n^\\circ$ 的扇形，占整个圆的 $\\frac{n}{360}$：\n$$S_{\\text{扇}}=\\pi r^2\\times\\frac{n}{360}$$\n\n**例 1** 半径 4 厘米、圆心角 90° 的扇形（如图）面积：\n$3.14\\times4^2\\times\\frac{90}{360}=50.24\\times\\frac{1}{4}=12.56$（平方厘米）。\n\n**例 2** 一个扇形的面积是所在圆面积的 $\\frac{1}{6}$，它的圆心角是 $360^\\circ\\times\\frac{1}{6}=60^\\circ$。\n\n（本节 $\\pi$ 取 3.14。）",
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"220\" height=\"200\"><circle cx=\"110\" cy=\"100\" r=\"80\" fill=\"none\" stroke=\"#999\"/><path d=\"M110 100 L190 100 A80 80 0 0 0 110 20 Z\" fill=\"#ffe1b3\" stroke=\"#d80\" stroke-width=\"2\"/><path d=\"M130 100 A20 20 0 0 0 110 80\" fill=\"none\" stroke=\"#333\"/><text x=\"124\" y=\"88\" font-size=\"13\">90°</text><circle cx=\"110\" cy=\"100\" r=\"3\"/><text x=\"96\" y=\"116\" font-size=\"14\">O</text><text x=\"140\" y=\"116\" font-size=\"13\">r</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下面关于扇形的说法，正确的是",
+     "choices": [
+      "扇形是由两条线段围成的",
+      "顶点在圆心的角叫圆心角",
+      "圆心角越大，扇形面积一定越大",
+      "半圆不是扇形"
+     ],
+     "answer": 1,
+     "explain": "扇形由两条半径和一段弧围成；不同圆中，圆心角大的扇形不一定大；半圆是圆心角 180° 的扇形。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一个扇形的圆心角是 120°，它的面积是所在圆面积的 ____（填分数）。",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "Rational(120,360)",
+     "explain": "$\\frac{120}{360}=\\frac{1}{3}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "一个扇形的面积是所在圆面积的 $\\frac{1}{8}$，圆心角是 ____°。",
+     "answer": "45",
+     "answerKind": "number",
+     "verify": "360*Rational(1,8)",
+     "explain": "$360\\times\\frac{1}{8}=45$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "半径 6 厘米、圆心角 60° 的扇形面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "answer": "18.84",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*36*Rational(60,360)",
+     "explain": "$3.14\\times36\\times\\frac{1}{6}=18.84$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "把一个半径 10 厘米的圆平均分成 4 个扇形，每个扇形的面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "answer": "78.5",
+     "answerKind": "number",
+     "verify": "Rational(314,100)*100/4",
+     "explain": "$3.14\\times100\\div4=78.5$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "半径 2 分米、圆心角 90° 的扇形，周长是 ____ 分米。（$\\pi$ 取 3.14）",
+     "answer": "7.14",
+     "answerKind": "number",
+     "verify": "2*Rational(314,100)*2/4+4",
+     "explain": "弧长 $2\\times3.14\\times2\\times\\frac{1}{4}=3.14$，加两条半径 4：$7.14$ 分米。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "甲扇形圆心角 60°，乙扇形圆心角 90°，那么",
+     "choices": [
+      "甲的面积一定比乙小",
+      "乙的面积一定比甲小",
+      "同一个圆中，甲比乙小",
+      "两个面积一定相等"
+     ],
+     "answer": 2,
+     "explain": "只有在同圆或等圆中，圆心角大的扇形才大。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "半径 {r} 厘米、圆心角 {n}° 的扇形面积是 ____ 平方厘米。（$\\pi$ 取 3.14）",
+     "vars": {
+      "r": [
+       1,
+       10
+      ],
+      "n": {
+       "choose": [
+        30,
+        45,
+        60,
+        90,
+        120,
+        180,
+        270
+       ]
+      }
+     },
+     "where": "mod(n,45)==0 or mod(r,3)==0",
+     "answer": "314/100*r^2*n/360",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

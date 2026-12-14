@@ -1,0 +1,721 @@
+{
+ "unit": "g11au04",
+ "points": [
+  {
+   "id": "g11au04p01",
+   "title": "数列的概念与表示",
+   "prereq": [],
+   "keywords": [
+    "数列的通项公式",
+    "数列递推公式",
+    "由Sn求an 前n项和与通项关系"
+   ],
+   "lesson": "**数列就是按顺序排成的一列数**，可以看成定义域为正整数集（或其子集）的函数 $a_n=f(n)$。\n\n**1. 通项公式**：用 $n$ 表示第 $n$ 项，如 $1,3,5,7,\\dots$ 的通项 $a_n=2n-1$。\n\n**2. 递推公式**：用前面的项表示后面的项，如 $a_1=1$，$a_{n+1}=2a_n+1$，依次可算出 $3,7,15,\\dots$\n\n**3. $a_n$ 与 $S_n$ 的关系**（$S_n$ 为前 $n$ 项和）：\n$$a_n=\\begin{cases}S_1,&n=1\\\\S_n-S_{n-1},&n\\ge2\\end{cases}$$\n**一定要检验 $n=1$ 是否适合 $n\\ge2$ 时的式子**，不适合就要分段写。\n\n**4. 数列的函数性质**：可以用函数的单调性求数列的最大（小）项，但 $n$ 只能取正整数。\n\n**例** 已知 $S_n=n^2+n+1$，求 $a_n$。\n解：$n=1$ 时 $a_1=S_1=3$；$n\\ge2$ 时 $a_n=S_n-S_{n-1}=2n$。$n=1$ 代入 $2n$ 得 $2\\ne3$，所以 $a_n=\\begin{cases}3,&n=1\\\\2n,&n\\ge2\\end{cases}$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "数列 $1,3,5,7,\\dots$ 的一个通项公式为 $a_n=$ ____",
+     "answer": "2*n-1",
+     "answerKind": "expr",
+     "verify": "2*n-1",
+     "explain": "相邻两项差 $2$，首项 $1$，$a_n=2n-1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+2n$，则 $a_5=$ ____",
+     "answer": "11",
+     "answerKind": "number",
+     "verify": "(5**2+2*5)-(4**2+2*4)",
+     "explain": "$a_5=S_5-S_4=35-24=11$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=1$，$a_{n+1}=2a_n+1$，则 $a_4=$ ____",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "2*(2*(2*1+1)+1)+1",
+     "explain": "$a_2=3$，$a_3=7$，$a_4=15$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+n+1$，则 $a_n=$",
+     "choices": [
+      "$2n$",
+      "$2n+1$",
+      "$a_n=\\begin{cases}3,&n=1\\\\2n,&n\\ge2\\end{cases}$",
+      "$n+2$"
+     ],
+     "answer": 2,
+     "explain": "$a_1=S_1=3$；$n\\ge2$ 时 $a_n=S_n-S_{n-1}=2n$。$n=1$ 时 $2n=2\\ne3$，所以必须分段。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "数列 $a_n=n^2-8n+5$ 的最小项的值为 ____",
+     "answer": "-11",
+     "answerKind": "number",
+     "verify": "min([k**2-8*k+5 for k in range(1,30)])",
+     "explain": "$a_n=(n-4)^2-11$，$n=4$ 时取最小值 $-11$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=2$，$a_{n+1}=1-\\dfrac{1}{a_n}$，则 $a_{2026}=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "[v := Rational(2)] and [v := 1-1/v for _ in range(2025)][-1]",
+     "explain": "$a_1=2$，$a_2=\\frac12$，$a_3=-1$，$a_4=2$，数列以 $3$ 为周期。$2026=3\\times675+1$，所以 $a_{2026}=a_1=2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "数列 $a_n=\\dfrac{n}{n^2+156}$ 的最大项的值为 ____",
+     "answer": "1/25",
+     "answerKind": "number",
+     "verify": "max([Rational(k,k**2+156) for k in range(1,100)])",
+     "explain": "$a_n=\\dfrac{1}{n+\\frac{156}{n}}$，$n+\\frac{156}{n}$ 在 $n=\\sqrt{156}\\approx12.5$ 附近最小。比较 $n=12$：$\\frac{12}{300}=\\frac1{25}$；$n=13$：$\\frac{13}{325}=\\frac1{25}$。最大项为 $\\frac1{25}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n={A}n^2+{B}n$，则 $a_{{k}}=$ ____",
+     "vars": {
+      "A": [
+       2,
+       5
+      ],
+      "B": [
+       1,
+       9
+      ],
+      "k": [
+       2,
+       12
+      ]
+     },
+     "answer": "A*(2*k-1)+B",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1={a1}$，$a_{n+1}=2a_n+{c}$，则 $a_4=$ ____",
+     "vars": {
+      "a1": [
+       1,
+       5
+      ],
+      "c": [
+       1,
+       5
+      ]
+     },
+     "answer": "8*a1+7*c",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g11au04p02",
+   "title": "等差数列及其通项公式",
+   "prereq": [],
+   "keywords": [
+    "等差数列通项公式",
+    "等差中项",
+    "等差数列的性质 m+n=p+q"
+   ],
+   "lesson": "**等差数列：从第 2 项起，每一项与前一项的差都等于同一个常数 $d$（公差）**。\n\n**1. 通项公式**：$a_n=a_1+(n-1)d$，推广为 $a_n=a_m+(n-m)d$。\n所以 $a_n$ 是 $n$ 的一次函数（$d\\ne0$ 时），$d$ 就是\"斜率\"。\n\n**2. 等差中项**：若 $a,A,b$ 成等差数列，则 $A=\\dfrac{a+b}{2}$。\n\n**3. 重要性质**：若 $m+n=p+q$，则 $a_m+a_n=a_p+a_q$。特别地，$a_1+a_9=a_2+a_8=2a_5$。\n\n**4. 判定**：$a_{n+1}-a_n=d$（常数）；或 $2a_{n+1}=a_n+a_{n+2}$。\n\n**例1** 等差数列中 $a_3=7$，$a_7=19$，求 $a_{10}$。\n解：$4d=a_7-a_3=12$，$d=3$，$a_{10}=a_7+3d=28$。\n\n**例2** 已知 $a_1=1$，$a_{n+1}=\\dfrac{a_n}{1+a_n}$，求 $a_n$。\n解：取倒数 $\\dfrac1{a_{n+1}}=\\dfrac1{a_n}+1$，所以 $\\left\\{\\dfrac1{a_n}\\right\\}$ 是首项 $1$、公差 $1$ 的等差数列，$\\dfrac1{a_n}=n$，$a_n=\\dfrac1n$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1=3$，$d=2$，则 $a_{10}=$ ____",
+     "answer": "21",
+     "answerKind": "number",
+     "verify": "3+9*2",
+     "explain": "$a_{10}=3+9\\times2=21$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_3=7$，$a_7=19$，则 $a_{10}=$ ____",
+     "answer": "28",
+     "answerKind": "number",
+     "verify": "19+3*Rational(19-7,4)",
+     "explain": "$4d=12$，$d=3$，$a_{10}=a_7+3d=28$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "若 $2,x,8$ 成等差数列，则 $x=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "Rational(2+8,2)",
+     "explain": "等差中项 $x=\\frac{2+8}{2}=5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下列数列中，是等差数列的是",
+     "choices": [
+      "$a_n=n^2$",
+      "$a_n=2^n$",
+      "$a_n=3n-1$",
+      "$a_n=(-1)^n$"
+     ],
+     "answer": 2,
+     "explain": "$a_{n+1}-a_n=3(n+1)-1-(3n-1)=3$ 为常数，所以 $a_n=3n-1$ 是等差数列；其余数列相邻两项的差不是常数。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_2+a_8=16$，则 $a_5=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "Rational(16,2)",
+     "explain": "$2+8=5+5$，所以 $a_2+a_8=2a_5=16$，$a_5=8$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_3+a_4+a_5=12$，则 $a_1+a_7=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*Rational(12,3)",
+     "explain": "$a_3+a_5=2a_4$，所以 $3a_4=12$，$a_4=4$，$a_1+a_7=2a_4=8$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=1$，$a_{n+1}=\\dfrac{a_n}{1+a_n}$，则 $a_{10}=$ ____",
+     "answer": "1/10",
+     "answerKind": "number",
+     "verify": "[v := Rational(1)] and [v := v/(1+v) for _ in range(9)][-1]",
+     "explain": "取倒数得 $\\frac1{a_{n+1}}=\\frac1{a_n}+1$，$\\left\\{\\frac1{a_n}\\right\\}$ 是首项 $1$、公差 $1$ 的等差数列，$\\frac1{a_n}=n$，$a_{10}=\\frac1{10}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1={a1}$，公差 $d={d}$，则 $a_{{n}}=$ ____",
+     "vars": {
+      "a1": [
+       -10,
+       10
+      ],
+      "d": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "n": [
+       5,
+       20
+      ]
+     },
+     "answer": "a1+(n-1)*d",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_{{p}}={ap}$，$a_{{q}}={aq}$，则公差 $d=$ ____",
+     "vars": {
+      "a1": [
+       -10,
+       10
+      ],
+      "d": {
+       "choose": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "p": [
+       1,
+       5
+      ],
+      "q": [
+       6,
+       12
+      ]
+     },
+     "let": {
+      "ap": "a1+(p-1)*d",
+      "aq": "a1+(q-1)*d"
+     },
+     "answer": "d",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g11au04p03",
+   "title": "等差数列的前n项和",
+   "prereq": [
+    "g11au04p02"
+   ],
+   "keywords": [
+    "等差数列前n项和公式",
+    "等差数列前n项和最值",
+    "Sn Sn2-Sn 片段和性质"
+   ],
+   "lesson": "**前 $n$ 项和公式来自\"倒序相加\"**：把 $S_n$ 正着写一遍、倒着写一遍，对应项相加都等于 $a_1+a_n$。\n$$S_n=\\frac{n(a_1+a_n)}{2}=na_1+\\frac{n(n-1)}{2}d$$\n\n**常用结论**：\n- $S_{2k-1}=(2k-1)a_k$，如 $S_9=9a_5$。\n- $S_n,\\ S_{2n}-S_n,\\ S_{3n}-S_{2n}$ 仍成等差数列。\n- $S_n=An^2+Bn$（没有常数项）$\\iff\\{a_n\\}$ 是等差数列。\n\n**最值问题**：$a_1>0,d<0$ 时，$S_n$ 有最大值，找到最后一个正项即可；也可以把 $S_n$ 看成关于 $n$ 的二次函数，在离对称轴最近的正整数处取最值。\n\n**例** $a_1=25$，$d=-2$，求 $S_n$ 的最大值。\n解：$a_n=27-2n$，$a_n>0 \\iff n\\le13$，所以前 $13$ 项都为正、第 $14$ 项起为负，$S_{13}=13\\times25+\\frac{13\\times12}2\\times(-2)=169$ 最大。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1=2$，$d=3$，则 $S_{10}=$ ____",
+     "answer": "155",
+     "answerKind": "number",
+     "verify": "10*2+45*3",
+     "explain": "$S_{10}=10\\times2+\\frac{10\\times9}2\\times3=155$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_5=6$，则 $S_9=$ ____",
+     "answer": "54",
+     "answerKind": "number",
+     "verify": "9*6",
+     "explain": "$S_9=\\frac{9(a_1+a_9)}2=9a_5=54$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=2n^2-3n$，则 $\\{a_n\\}$",
+     "choices": [
+      "是公差为 $2$ 的等差数列",
+      "是公差为 $4$ 的等差数列",
+      "是公差为 $-3$ 的等差数列",
+      "不是等差数列"
+     ],
+     "answer": 1,
+     "explain": "$a_1=S_1=-1$，$n\\ge2$ 时 $a_n=S_n-S_{n-1}=4n-5$，$n=1$ 也适合。$a_n=4n-5$，公差为 $4$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1=25$，$d=-2$，则 $S_n$ 的最大值为 ____",
+     "answer": "169",
+     "answerKind": "number",
+     "verify": "max([25*k+k*(k-1)/2*(-2) for k in range(1,40)])",
+     "explain": "$a_n=27-2n$，前 $13$ 项为正，$S_{13}=13\\times25+78\\times(-2)=169$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$S_5=10$，$S_{10}=30$，则 $S_{15}=$ ____",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "30+2*(30-10)-10",
+     "explain": "$S_5,S_{10}-S_5,S_{15}-S_{10}$ 成等差数列，即 $10,20,S_{15}-30$，所以 $S_{15}-30=30$，$S_{15}=60$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "两个等差数列 $\\{a_n\\},\\{b_n\\}$ 的前 $n$ 项和分别为 $S_n,T_n$，且 $\\dfrac{S_n}{T_n}=\\dfrac{2n+1}{3n+2}$，则 $\\dfrac{a_5}{b_5}=$ ____",
+     "answer": "19/29",
+     "answerKind": "number",
+     "verify": "Rational(2*9+1,3*9+2)",
+     "explain": "$\\frac{a_5}{b_5}=\\frac{9a_5}{9b_5}=\\frac{S_9}{T_9}=\\frac{19}{29}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1+a_2+a_3=6$，最后三项之和 $a_{n-2}+a_{n-1}+a_n=54$，前 $n$ 项和 $S_n=100$，则 $n=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(Eq(a*Rational(6+54,3)/2,100),a)[0]",
+     "explain": "两式相加：$(a_1+a_n)+(a_2+a_{n-1})+(a_3+a_{n-2})=60$，每组都等于 $a_1+a_n$，所以 $a_1+a_n=20$。$S_n=\\frac{n\\times20}{2}=100$，$n=10$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1={a1}$，公差 $d={d}$，则前 ${n}$ 项和 $S_{{n}}=$ ____",
+     "vars": {
+      "a1": [
+       -10,
+       10
+      ],
+      "d": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3,
+        4
+       ]
+      },
+      "n": [
+       5,
+       15
+      ]
+     },
+     "answer": "n*a1 + n*(n-1)/2*d",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_{{k}}={v}$，则 $S_{{m}}=$ ____",
+     "vars": {
+      "k": [
+       3,
+       10
+      ],
+      "v": [
+       -12,
+       20
+      ]
+     },
+     "let": {
+      "m": "2*k-1"
+     },
+     "answer": "m*v",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g11au04p04",
+   "title": "等比数列及其前n项和",
+   "prereq": [],
+   "keywords": [
+    "等比数列通项公式",
+    "等比数列前n项和公式 q=1",
+    "等比中项 等比数列性质"
+   ],
+   "lesson": "**等比数列：从第 2 项起，每一项与前一项的比都等于同一个常数 $q$（公比，$q\\ne0$）**，各项都不为 $0$。\n\n**1. 通项**：$a_n=a_1q^{n-1}$，推广 $a_n=a_mq^{n-m}$。\n\n**2. 等比中项**：若 $a,G,b$ 成等比数列，则 $G^2=ab$，$G=\\pm\\sqrt{ab}$（**有两个**）。\n\n**3. 性质**：若 $m+n=p+q$，则 $a_ma_n=a_pa_q$，如 $a_3a_7=a_5^2$。\n\n**4. 前 $n$ 项和**（错位相减推出）：\n$$S_n=\\begin{cases}na_1,&q=1\\\\[2pt]\\dfrac{a_1(1-q^n)}{1-q},&q\\ne1\\end{cases}$$\n**用公式前先想 $q$ 是否可能等于 $1$**，这是最常见的失分点。\n\n**例** 等比数列中 $S_3=7$，$S_6=63$，求 $a_1$ 和 $q$。\n解：若 $q=1$，$S_6=2S_3$，不成立。所以 $q\\ne1$，$\\frac{S_6}{S_3}=1+q^3=9$，$q=2$；$S_3=a_1(1+2+4)=7$，$a_1=1$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1=2$，$q=3$，则 $a_4=$ ____",
+     "answer": "54",
+     "answerKind": "number",
+     "verify": "2*3**3",
+     "explain": "$a_4=2\\times3^3=54$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_2=4$，$a_5=32$，则公比 $q=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Integer(8)**Rational(1,3)",
+     "explain": "$q^3=\\frac{32}{4}=8$，$q=2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1=1$，$q=2$，则 $S_6=$ ____",
+     "answer": "63",
+     "answerKind": "number",
+     "verify": "2**6-1",
+     "explain": "$S_6=\\frac{1\\times(2^6-1)}{2-1}=63$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "$1$ 和 $9$ 的等比中项是",
+     "choices": [
+      "$3$",
+      "$-3$",
+      "$\\pm3$",
+      "$5$"
+     ],
+     "answer": 2,
+     "explain": "$G^2=1\\times9=9$，$G=\\pm3$。注意等比中项有两个。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_5=3$，则 $a_3a_7=$ ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "3**2",
+     "explain": "$3+7=5+5$，$a_3a_7=a_5^2=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "计算 $1+\\dfrac12+\\dfrac14+\\cdots+\\dfrac1{2^9}=$ ____",
+     "answer": "1023/512",
+     "answerKind": "number",
+     "verify": "Sum(Rational(1,2)**n,(n,0,9)).doit()",
+     "explain": "首项 $1$、公比 $\\frac12$ 的等比数列前 $10$ 项和：$\\frac{1-(\\frac12)^{10}}{1-\\frac12}=2-\\frac1{512}=\\frac{1023}{512}$。注意共 $10$ 项。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$S_3=7$，$S_6=63$，则 $a_1=$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "Rational(7, 1+2+4)",
+     "explain": "$q=1$ 时 $S_6=2S_3$ 不成立，故 $q\\ne1$。$\\frac{S_6}{S_3}=1+q^3=9$，$q=2$，$a_1(1+2+4)=7$，$a_1=1$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "等比数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=3^n+r$，则 $r=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "solve(Eq((3+a)*3,6),a)[0]",
+     "explain": "$a_1=3+r$，$a_2=S_2-S_1=6$，$a_3=S_3-S_2=18$，公比 $3$，所以 $a_1=2$，$3+r=2$，$r=-1$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1={a1}$，公比 $q={q}$，则 $a_{{n}}=$ ____",
+     "vars": {
+      "a1": [
+       1,
+       5
+      ],
+      "q": {
+       "choose": [
+        2,
+        3,
+        -2,
+        -3
+       ]
+      },
+      "n": [
+       3,
+       6
+      ]
+     },
+     "answer": "a1*q^(n-1)",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1={a1}$，公比 $q=2$，则前 ${n}$ 项和 $S_{{n}}=$ ____",
+     "vars": {
+      "a1": [
+       1,
+       9
+      ],
+      "n": [
+       3,
+       10
+      ]
+     },
+     "answer": "a1*(2^n-1)",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1={a1}$，公比 $q={q}$，则前 ${n}$ 项和 $S_{{n}}=$ ____",
+     "vars": {
+      "a1": [
+       1,
+       6
+      ],
+      "q": {
+       "choose": [
+        3,
+        -2,
+        -3,
+        1
+       ]
+      },
+      "n": [
+       3,
+       6
+      ]
+     },
+     "answer": "q == 1 ? n*a1 : a1*(1-q^n)/(1-q)",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g11au04p05",
+   "title": "数列求和",
+   "prereq": [
+    "g11au04p03",
+    "g11au04p04"
+   ],
+   "keywords": [
+    "裂项相消法求和",
+    "错位相减法求和",
+    "分组求和 并项求和"
+   ],
+   "lesson": "**不是等差也不是等比的数列，要想办法\"变形\"成能求和的形式**。高考最常考三种方法：\n\n**1. 分组求和**：通项是\"等差＋等比\"，如 $a_n=n+2^n$，分成两组分别求和。\n\n**2. 裂项相消**：把一项拆成两项之差，相加时中间项互相抵消。\n- $\\dfrac{1}{n(n+1)}=\\dfrac1n-\\dfrac1{n+1}$；\n- $\\dfrac{1}{(2n-1)(2n+1)}=\\dfrac12\\left(\\dfrac1{2n-1}-\\dfrac1{2n+1}\\right)$（别忘系数 $\\frac12$）；\n- $\\dfrac{1}{\\sqrt n+\\sqrt{n+1}}=\\sqrt{n+1}-\\sqrt n$。\n\n**3. 错位相减**：通项是\"等差×等比\"，如 $a_n=n\\cdot2^n$。写出 $S_n$，再乘公比得 $2S_n$，两式相减，中间变成等比数列求和。\n\n**例** 求 $S_n=1\\cdot2+2\\cdot2^2+\\cdots+n\\cdot2^n$。\n解：$2S_n=1\\cdot2^2+\\cdots+(n-1)2^n+n\\cdot2^{n+1}$。相减：$-S_n=2+2^2+\\cdots+2^n-n\\cdot2^{n+1}=2^{n+1}-2-n\\cdot2^{n+1}$，所以 $S_n=(n-1)2^{n+1}+2$。\n检验 $n=1$：$S_1=2$ ✓。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$\\dfrac1{1\\times2}+\\dfrac1{2\\times3}+\\cdots+\\dfrac1{99\\times100}=$ ____",
+     "answer": "99/100",
+     "answerKind": "number",
+     "verify": "Sum(1/(n*(n+1)),(n,1,99)).doit()",
+     "explain": "裂项：原式 $=\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\cdots+\\left(\\frac1{99}-\\frac1{100}\\right)=1-\\frac1{100}=\\frac{99}{100}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$\\dfrac1{1\\times2}+\\dfrac1{2\\times3}+\\cdots+\\dfrac1{n(n+1)}=$ ____（用 $n$ 表示）",
+     "answer": "n/(n+1)",
+     "answerKind": "expr",
+     "verify": "simplify(Sum(1/(t*(t+1)),(t,1,n)).doit())",
+     "explain": "裂项相消后剩 $1-\\frac1{n+1}=\\frac{n}{n+1}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "数列 $a_n=n+2^n$ 的前 $5$ 项和 $S_5=$ ____",
+     "answer": "77",
+     "answerKind": "number",
+     "verify": "Sum(n+2**n,(n,1,5)).doit()",
+     "explain": "分组：$(1+2+3+4+5)+(2+4+8+16+32)=15+62=77$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "$\\dfrac1{1\\times3}+\\dfrac1{3\\times5}+\\cdots+\\dfrac1{19\\times21}=$ ____",
+     "answer": "10/21",
+     "answerKind": "number",
+     "verify": "Sum(1/((2*n-1)*(2*n+1)),(n,1,10)).doit()",
+     "explain": "$\\frac1{(2k-1)(2k+1)}=\\frac12\\left(\\frac1{2k-1}-\\frac1{2k+1}\\right)$，原式 $=\\frac12\\left(1-\\frac1{21}\\right)=\\frac{10}{21}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "数列 $a_n=(-1)^n\\cdot n$ 的前 $100$ 项和 $S_{100}=$ ____",
+     "answer": "50",
+     "answerKind": "number",
+     "verify": "Sum((-1)**n*n,(n,1,100)).doit()",
+     "explain": "并项：$(-1+2)+(-3+4)+\\cdots+(-99+100)$，共 $50$ 组，每组为 $1$，和为 $50$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "$\\dfrac{1}{1+\\sqrt2}+\\dfrac{1}{\\sqrt2+\\sqrt3}+\\cdots+\\dfrac{1}{\\sqrt{99}+\\sqrt{100}}=$ ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "sum(float(1/(sqrt(k)+sqrt(k+1))) for k in range(1,100))",
+     "explain": "分母有理化：$\\frac{1}{\\sqrt k+\\sqrt{k+1}}=\\sqrt{k+1}-\\sqrt k$。相加后剩 $\\sqrt{100}-1=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "$S_n=1\\times2+2\\times2^2+3\\times2^3+\\cdots+n\\times2^n=$ ____（用 $n$ 表示）",
+     "answer": "(n-1)*2^(n+1)+2",
+     "answerKind": "expr",
+     "verify": "Sum(t*2**t,(t,1,n)).doit()",
+     "explain": "错位相减：$2S_n-S_n=n\\cdot2^{n+1}-(2+2^2+\\cdots+2^n)=n\\cdot2^{n+1}-(2^{n+1}-2)$，所以 $S_n=(n-1)2^{n+1}+2$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$\\frac1{1\\times2}+\\frac1{2\\times3}+\\cdots+\\frac1{{m}\\times{m1}}=$ ____",
+     "vars": {
+      "m": [
+       5,
+       60
+      ]
+     },
+     "let": {
+      "m1": "m+1"
+     },
+     "answer": "m/(m+1)",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "数列 $a_n=2n+2^n$ 的前 ${m}$ 项和为 ____",
+     "vars": {
+      "m": [
+       3,
+       9
+      ]
+     },
+     "answer": "m*(m+1) + 2^(m+1) - 2",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "$\\frac1{1\\times3}+\\frac1{3\\times5}+\\cdots+\\frac1{{p}\\times{q}}=$ ____",
+     "vars": {
+      "m": [
+       3,
+       30
+      ]
+     },
+     "let": {
+      "p": "2*m-1",
+      "q": "2*m+1"
+     },
+     "answer": "m/(2*m+1)",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

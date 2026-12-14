@@ -1,0 +1,496 @@
+{
+ "unit": "g8au03",
+ "points": [
+  {
+   "id": "g8au03p01",
+   "title": "轴对称与线段的垂直平分线",
+   "prereq": [],
+   "keywords": [
+    "轴对称图形 对称轴",
+    "线段垂直平分线的性质与判定"
+   ],
+   "lesson": "一个图形沿某条直线折叠，直线两旁的部分能完全重合，它就是**轴对称图形**，这条直线叫**对称轴**。两个图形沿一条直线折叠后能重合，就说它们**关于这条直线对称**。\n\n**轴对称的性质**：对称轴是任意一对对应点所连线段的**垂直平分线**；对应线段相等，对应角相等。\n\n**线段垂直平分线的性质**：垂直平分线上的点与线段两个端点的距离相等。\n\n**判定**：与线段两个端点距离相等的点，在这条线段的垂直平分线上。\n\n**例1** 在 △ABC 中，AC 的垂直平分线交 BC 于 D，交 AC 于 E。若 AB=6，BC=9，求 △ABD 的周长。\n\n解：D 在 AC 的垂直平分线上，所以 DA=DC。△ABD 周长 $=AB+BD+DA=AB+BD+DC=AB+BC=6+9=15$。\n\n**例2** △ABC 中，AB、AC 的垂直平分线交于点 O，OA=5，求 OB、OC。\n\n解：O 在 AB 的垂直平分线上，OB=OA=5；O 在 AC 的垂直平分线上，OC=OA=5。\n\n这类题的关键是\"把一条线段换成另一条相等的线段\"，从而凑成已知线段。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列图形中，不是轴对称图形的是",
+     "choices": [
+      "角",
+      "线段",
+      "等边三角形",
+      "一般的平行四边形"
+     ],
+     "answer": 3,
+     "explain": "一般的平行四边形找不到一条直线使它沿直线折叠后两边重合；其余三个都是轴对称图形。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "点 P 在线段 AB 的垂直平分线上，PA=6，则 PB= ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6",
+     "explain": "垂直平分线上的点到线段两端距离相等，PB=PA=6。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "正六边形有 ____ 条对称轴",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6",
+     "explain": "过相对顶点的有 3 条，过相对边中点的有 3 条，共 6 条。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "关于轴对称的性质，下列说法正确的是",
+     "choices": [
+      "对应点所连线段被对称轴垂直平分",
+      "对应点的连线都交于一点",
+      "对应线段一定在同一直线上",
+      "对应角互补"
+     ],
+     "answer": 0,
+     "explain": "对称轴是对应点连线的垂直平分线，对应线段相等、对应角相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "在 △ABC 中，AC 的垂直平分线交 BC 于 D，AB=6，BC=9，则 △ABD 的周长为 ____",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "6+9",
+     "explain": "DA=DC，周长 $=AB+BD+DC=AB+BC=15$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "△ABC 中，边 AB、AC 的垂直平分线交于点 O，OA=5，则 OC= ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "5",
+     "explain": "O 在 AC 的垂直平分线上，所以 OC=OA=5。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "在 △ABC 中，BC=10，AB 的垂直平分线交 BC 于点 D，AC 的垂直平分线交 BC 于点 E（D、E 都在线段 BC 上），则 △ADE 的周长为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "10",
+     "explain": "DA=DB，EA=EC，周长 $=DA+DE+EA=DB+DE+EC=BC=10$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "在 △ABC 中，AC 的垂直平分线交 BC 于点 D，AB={a}，BC={b}，则 △ABD 的周长为 ____",
+     "vars": {
+      "a": [
+       3,
+       12
+      ],
+      "b": [
+       4,
+       15
+      ]
+     },
+     "answer": "a+b",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g8au03p02",
+   "title": "坐标系中的轴对称",
+   "prereq": [],
+   "keywords": [
+    "关于x轴对称的点的坐标",
+    "关于y轴对称的点的坐标"
+   ],
+   "lesson": "在平面直角坐标系里，用坐标就能很快写出对称点。\n\n- 点 $(x,y)$ 关于 **x 轴**对称的点是 $(x,-y)$：横坐标不变，纵坐标变成相反数。\n- 点 $(x,y)$ 关于 **y 轴**对称的点是 $(-x,y)$：纵坐标不变，横坐标变成相反数。\n\n口诀：**关于谁对称，谁不变，另一个变号。**\n\n**例1** 点 A(2,−3) 关于 x 轴、y 轴的对称点分别是什么？\n\n解：关于 x 轴：(2,3)；关于 y 轴：(−2,−3)。\n\n**例2** 点 P(a+1, 3) 与点 Q(−2, b) 关于 y 轴对称，求 a、b。\n\n解：关于 y 轴对称，横坐标互为相反数、纵坐标相等，所以 a+1=2，b=3，得 a=1，b=3。\n\n**补充**：点 $(x,y)$ 关于直线 $x=m$ 对称的点是 $(2m-x,\\ y)$，因为两点的中点横坐标是 m。\n\n画一个图形的对称图形时，先找出各顶点的对称点，再按原来的顺序连接。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "点 A(3, −5) 关于 x 轴对称的点的坐标是 (____, ____)",
+     "answer": "3,5",
+     "answerKind": "tuple",
+     "verify": "[3,5]",
+     "explain": "关于 x 轴对称，横坐标不变，纵坐标变号，得 (3, 5)。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "点 B(−4, 2) 关于 y 轴对称的点的坐标是 (____, ____)",
+     "answer": "4,2",
+     "answerKind": "tuple",
+     "verify": "[4,2]",
+     "explain": "关于 y 轴对称，纵坐标不变，横坐标变号，得 (4, 2)。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "点 (2, 7) 与点 (−2, 7)",
+     "choices": [
+      "关于 x 轴对称",
+      "关于 y 轴对称",
+      "关于原点对称",
+      "不对称"
+     ],
+     "answer": 1,
+     "explain": "纵坐标相同、横坐标互为相反数，所以关于 y 轴对称。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "点 P(a, 3) 与点 Q(−5, b) 关于 x 轴对称，则 a+b= ____",
+     "answer": "-8",
+     "answerKind": "number",
+     "verify": "-5+(-3)",
+     "explain": "关于 x 轴对称：a=−5，b=−3，a+b=−8。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "点 M(m−1, 4) 与点 N(3, n+2) 关于 y 轴对称，则 m= ____，n= ____",
+     "answer": "-2,2",
+     "answerKind": "tuple",
+     "verify": "[-2,2]",
+     "explain": "m−1=−3，得 m=−2；n+2=4，得 n=2。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "点 A(1, 4) 关于直线 x=3 对称的点的坐标是 (____, ____)",
+     "answer": "5,4",
+     "answerKind": "tuple",
+     "verify": "[2*3-1,4]",
+     "explain": "纵坐标不变；两点中点横坐标为 3，所以新横坐标为 $2\\times3-1=5$，得 (5, 4)。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "点 P(2a−1, a+3) 关于 x 轴的对称点在第三象限，则整数 a 的所有取值为 ____（用逗号隔开）",
+     "answer": "-2,-1,0",
+     "answerKind": "set",
+     "verify": "[-2,-1,0]",
+     "explain": "对称点为 (2a−1, −a−3)，在第三象限需 2a−1<0 且 −a−3<0，得 $-3<a<\\frac12$，整数 a 为 −2，−1，0。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "点 A({p}, {q}) 关于 x 轴对称的点的坐标是 (____, ____)",
+     "vars": {
+      "p": [
+       -9,
+       9
+      ],
+      "q": [
+       -9,
+       9
+      ]
+     },
+     "where": "p != 0 and q != 0",
+     "answer": [
+      "p",
+      "-q"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "点 B({p}, {q}) 关于 y 轴对称的点的坐标是 (____, ____)",
+     "vars": {
+      "p": [
+       -9,
+       9
+      ],
+      "q": [
+       -9,
+       9
+      ]
+     },
+     "where": "p != 0 and q != 0",
+     "answer": [
+      "-p",
+      "q"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g8au03p03",
+   "title": "等腰三角形",
+   "prereq": [
+    "g8au03p01"
+   ],
+   "keywords": [
+    "等腰三角形的性质 等边对等角",
+    "三线合一 等腰三角形的判定"
+   ],
+   "lesson": "等腰三角形是轴对称图形，对称轴是顶角平分线所在直线。由此得到它的两条重要性质。\n\n**性质1（等边对等角）**：等腰三角形的两个底角相等。\n\n**性质2（三线合一）**：顶角的平分线、底边上的中线、底边上的高互相重合。\n\n**判定（等角对等边）**：有两个角相等的三角形是等腰三角形。\n\n**例1** 等腰三角形的一个角是 70°，求另外两个角。\n\n解：若 70° 是顶角，底角为 $(180°-70°)\\div2=55°$，另两角为 55°、55°；若 70° 是底角，另两角为 70°、40°。要**分类讨论**。\n\n**例2** 等腰三角形两边长为 3 和 7，求周长。\n\n解：若腰为 3，则 3+3<7，不能组成三角形；所以腰为 7，周长 $=7+7+3=17$。\n\n**例3** 在 △ABC 中，AB=AC，AD 是 BC 边上的中线，∠BAC=80°，求 ∠BAD。\n\n解：由三线合一，AD 也平分 ∠BAC，∠BAD=40°。\n\n已知边求周长时别忘了检验三边关系，已知一个角时别忘了分\"顶角\"\"底角\"两种情况。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "等腰三角形的顶角为 50°，则它的底角为 ____°",
+     "answer": "65",
+     "answerKind": "number",
+     "verify": "(180-50)/2",
+     "explain": "底角 $=(180°-50°)\\div2=65°$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "等腰三角形的一个底角为 35°，则它的顶角为 ____°",
+     "answer": "110",
+     "answerKind": "number",
+     "verify": "180-2*35",
+     "explain": "顶角 $=180°-2\\times35°=110°$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "等腰三角形的一个角是 70°，则它的底角是",
+     "choices": [
+      "70°",
+      "55°",
+      "70° 或 55°",
+      "40°"
+     ],
+     "answer": 2,
+     "explain": "70° 为底角时底角是 70°；70° 为顶角时底角是 55°。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "等腰三角形的两边长分别为 3 和 7，则它的周长为 ____",
+     "answer": "17",
+     "answerKind": "number",
+     "verify": "7+7+3",
+     "explain": "腰为 3 时 3+3<7 不成立；腰为 7，周长 $=7+7+3=17$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "在 △ABC 中，AB=AC，AD 是 BC 边上的中线，∠BAC=80°，则 ∠BAD= ____°",
+     "answer": "40",
+     "answerKind": "number",
+     "verify": "80/2",
+     "explain": "三线合一，AD 平分 ∠BAC，∠BAD=40°。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "下列条件中，能判定 △ABC 是等腰三角形的是",
+     "choices": [
+      "∠A=40°，∠B=60°",
+      "∠A=40°，∠B=70°",
+      "∠A=50°，∠B=60°",
+      "∠A=30°，∠B=90°"
+     ],
+     "answer": 1,
+     "explain": "B 项中 ∠C=180°−40°−70°=70°=∠B，等角对等边。其余三项三个角都不相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "在 △ABC 中，∠BAC=110°，AB、AC 的垂直平分线分别交 BC 于点 E、F，则 ∠EAF= ____°",
+     "answer": "40",
+     "answerKind": "number",
+     "verify": "110-(180-110)",
+     "explain": "EA=EB，∠EAB=∠B；FA=FC，∠FAC=∠C。∠B+∠C=70°，所以 ∠EAF=110°−70°=40°。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "在 △ABC 中，AB=AC，BD 平分 ∠ABC 交 AC 于点 D。若 BD=BC，则 ∠A= ____°",
+     "answer": "36",
+     "answerKind": "number",
+     "verify": "solve(Eq((180-x)/4+(180-x),180),x)[0]",
+     "explain": "设 ∠A=x，则 $∠C=∠ABC=\\frac{180°-x}{2}$，$∠DBC=\\frac{180°-x}{4}$。BD=BC 得 ∠BDC=∠C，在 △BDC 中 $\\frac{180°-x}{4}+2\\cdot\\frac{180°-x}{2}=180°$，解得 x=36°。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "等腰三角形的顶角为 {a}°，则它的底角为 ____°",
+     "vars": {
+      "k": [
+       10,
+       70
+      ]
+     },
+     "let": {
+      "a": "2*k"
+     },
+     "answer": "(180-a)/2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "等腰三角形的一个底角为 {b}°，则它的顶角为 ____°",
+     "vars": {
+      "b": [
+       20,
+       85
+      ]
+     },
+     "answer": "180-2*b",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g8au03p04",
+   "title": "等边三角形与含30°角的直角三角形",
+   "prereq": [
+    "g8au03p03"
+   ],
+   "keywords": [
+    "等边三角形的性质与判定",
+    "含30度角的直角三角形 直角边等于斜边一半"
+   ],
+   "lesson": "等边三角形是特殊的等腰三角形，它和\"含 30° 角的直角三角形\"关系密切。\n\n**等边三角形**：三边相等，三个角都等于 60°。\n判定：三边相等；三个角相等；**有一个角是 60° 的等腰三角形**。\n\n**含 30° 角的直角三角形**：在直角三角形中，30° 角所对的直角边等于斜边的一半。\n（把它沿较长直角边翻折一份，就拼成一个等边三角形。）\n\n**例1** 在 Rt△ABC 中，∠C=90°，∠A=30°，AB=12，求 BC。\n\n解：BC 是 ∠A 的对边，$BC=\\frac12AB=6$。\n\n**例2** 在 Rt△ABC 中，∠ACB=90°，∠A=30°，CD⊥AB 于 D，BD=2，求 AD。\n\n解：∠B=60°，所以 ∠BCD=30°，$BD=\\frac12BC$，得 BC=4。在 △ABC 中 $BC=\\frac12AB$，得 AB=8，所以 AD=8−2=6。\n\n用这条性质的前提是：直角三角形、30° 角、找准它**所对**的边。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列三角形中，不一定是等边三角形的是",
+     "choices": [
+      "三边都相等的三角形",
+      "三个角都相等的三角形",
+      "有一个角是 60° 的等腰三角形",
+      "有一个角是 60° 的三角形"
+     ],
+     "answer": 3,
+     "explain": "只有一个角是 60° 时，另两个角可以是任意和为 120° 的两角，不一定等边。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "在 Rt△ABC 中，∠C=90°，∠A=30°，AB=12，则 BC= ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "12/2",
+     "explain": "30° 角所对直角边等于斜边一半，BC=6。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "等边 △ABC 的周长为 18，AD⊥BC 于 D，则 BD= ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "18/3/2",
+     "explain": "边长为 6，三线合一，D 是 BC 中点，BD=3。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "在 Rt△ABC 中，∠C=90°，∠B=60°，BC=5，则 AB= ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "2*5",
+     "explain": "∠A=30°，BC 是 ∠A 的对边，AB=2BC=10。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "在 Rt△ABC 中，∠ACB=90°，∠A=30°，CD⊥AB 于点 D，BD=2，则 AD= ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "2*2*2-2",
+     "explain": "∠BCD=30°，BC=2BD=4，AB=2BC=8，AD=8−2=6。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "等腰三角形的顶角为 120°，腰长为 8，则底边上的高为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "8/2",
+     "explain": "底角为 30°，底边上的高是腰（斜边）所在直角三角形中 30° 角的对边，等于 $8\\div2=4$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "在 △ABC 中，∠C=90°，∠B=15°，AB 的垂直平分线交 BC 于点 D，BD=10，则 AC= ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "10/2",
+     "explain": "DA=DB=10，∠DAB=∠B=15°，所以 ∠ADC=30°。在 Rt△ADC 中，$AC=\\frac12AD=5$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "在 Rt△ABC 中，∠C=90°，∠A=30°，AB={c}，则 BC= ____",
+     "vars": {
+      "k": [
+       1,
+       20
+      ]
+     },
+     "let": {
+      "c": "2*k"
+     },
+     "answer": "c/2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "在 Rt△ABC 中，∠C=90°，∠B=60°，BC={k}，则 AB= ____",
+     "vars": {
+      "k": [
+       2,
+       25
+      ]
+     },
+     "answer": "2*k",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  }
+ ]
+}

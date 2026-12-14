@@ -1,0 +1,108 @@
+{
+  "unit": "g1au05",
+  "points": [
+    {
+      "id": "g1au05p01",
+      "title": "认识6~10",
+      "prereq": [],
+      "keywords": ["6~10的认识 一年级", "10以内数的顺序 比大小", "数的顺序 前面后面"],
+      "lesson": "接着 5 往后数：6、7、8、9、10。\n\n**数的顺序**：0、1、2、3、4、5、6、7、8、9、10。\n\n越往后越大，越往前越小。10 是这里面最大的。\n\n**相邻数**：7 前面是 6，后面是 8。前面的数少 1，后面的数多 1。\n\n**比大小**：在顺序里，排在后面的数大。\n\n**例1** 8 ○ 6。8 排在 6 后面，所以 $8>6$。\n\n**例2** 比 7 大、比 10 小的数有哪些？\n\n7 后面是 8、9，再往后就是 10 了。所以是 **8 和 9**。\n\n**例3** 一排 10 个小朋友，从左数小东排第 6。他左边有几人？\n\n排第 6，说明他左边有 5 人。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "按顺序填数：6、7、____、9、10。", "answer": "8", "answerKind": "number", "verify": "8", "explain": "7 后面是 8。", "difficulty": 1 },
+        { "id": "q2", "type": "choice", "stem": "$9$ ○ $6$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "9 排在 6 后面，比 6 大。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "比 9 多 1 的数是 ____。", "answer": "10", "answerKind": "number", "verify": "9+1", "explain": "9 后面一个数是 10。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "按顺序填数：10、9、8、____、6。", "answer": "7", "answerKind": "number", "verify": "7", "explain": "这是倒着数，8 后面是 7。", "difficulty": 2 },
+        { "id": "q5", "type": "choice", "stem": "比 6 大、比 9 小的数是", "choices": ["6 和 7", "7 和 8", "8 和 9", "只有 7"], "answer": 1, "explain": "6 和 9 之间的数是 7、8。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "把 8、3、10、6 从小到大排，排在第二的是", "choices": ["3", "6", "8", "10"], "answer": 1, "explain": "从小到大：3、6、8、10，第二个是 6。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "一排 10 个小朋友，从左数小东排第 6，他的右边有 ____ 人。", "answer": "4", "answerKind": "number", "verify": "10-6", "explain": "算上小东和左边的人一共 6 人，右边有 $10-6=4$（人）。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "比 {a} 多 1 的数是 ____。", "vars": {"a": [5, 9]}, "answer": "a + 1", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "比 {a} 少 1 的数是 ____。", "vars": {"a": [6, 10]}, "answer": "a - 1", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1au05p02",
+      "title": "10以内的分与合",
+      "prereq": ["g1au05p01"],
+      "keywords": ["10以内数的分与合", "10的组成 凑十", "6到10的组成 一年级"],
+      "lesson": "会分与合，加减法就好算了。\n\n**8 的分与合**：8 可以分成\n\n1 和 7，2 和 6，3 和 5，4 和 4，5 和 3，6 和 2，7 和 1。\n\n有规律：左边一个一个变大，右边一个一个变小。\n\n**10 的分与合最重要**，以后要常常用：\n\n1 和 9，2 和 8，3 和 7，4 和 6，5 和 5。\n\n（反过来 9 和 1、8 和 2……也一样。）\n\n小口诀：**一九一九好朋友，二八二八手拉手，三七三七真亲密，四六四六一起走，五五凑成一双手。**\n\n**例** 9 可以分成 4 和几？\n\n想：4 和几合起来是 9？4 往后数 5 个：5、6、7、8、9。所以是 **5**。\n\n也可以想：$4+5=9$。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$10$ 可以分成 $3$ 和 ____。", "answer": "7", "answerKind": "number", "verify": "10-3", "explain": "3 和 7 是凑成 10 的好朋友。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$4$ 和 $4$ 合起来是 ____。", "answer": "8", "answerKind": "number", "verify": "4+4", "explain": "$4+4=8$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$9$ 可以分成 $4$ 和 ____。", "answer": "5", "answerKind": "number", "verify": "9-4", "explain": "4 和 5 合起来是 9。", "difficulty": 1 },
+        { "id": "q4", "type": "choice", "stem": "下面哪一组合起来是 10？", "choices": ["4 和 5", "3 和 6", "2 和 8", "6 和 3"], "answer": 2, "explain": "2 和 8 合起来是 10，其余都是 9。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "把 7 分成两个数，两个数都不是 0（“1 和 6”与“6 和 1”算两种）。一共有 ____ 种分法。", "answer": "6", "answerKind": "number", "verify": "6", "explain": "1 和 6、2 和 5、3 和 4、4 和 3、5 和 2、6 和 1，共 6 种。", "difficulty": 3 },
+        { "id": "q6", "type": "fill", "stem": "小红有 10 颗糖，分给小明一些后，自己还剩 6 颗。她分给小明 ____ 颗。", "answer": "4", "answerKind": "number", "verify": "10-6", "explain": "10 可以分成 4 和 6，分出去 4 颗。", "difficulty": 2 },
+        { "id": "q7", "type": "fill", "stem": "$6$ 和 ____ 合起来是 $10$；$6$ 和 ____ 合起来是 $9$。依次填（用逗号隔开）", "answer": "4,3", "answerKind": "tuple", "verify": "[10-6, 9-6]", "explain": "6 和 4 合起来是 10；6 和 3 合起来是 9。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${c}$ 可以分成 ${a}$ 和 ____。", "vars": {"c": [6, 10], "a": [1, 9]}, "where": "a < c", "answer": "c - a", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "$10$ 可以分成 ${a}$ 和 ____。", "vars": {"a": [1, 9]}, "answer": "10 - a", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1au05p03",
+      "title": "10以内的加法和减法",
+      "prereq": ["g1au05p02"],
+      "keywords": ["10以内加减法 一年级", "看图列式 加法减法", "得数是10的加法"],
+      "lesson": "会了分与合，10 以内的加减法就能很快算出来。\n\n**加法**：想“合起来是几”。\n\n$6+3=?$ 想：6 和 3 合起来是 9，所以 $6+3=9$。\n\n**减法**：想“去掉一部分还剩几”。\n\n$8-5=?$ 想：8 可以分成 5 和 3，去掉 5 剩 3，所以 $8-5=3$。\n\n**一图四式**：一幅图能写出 4 个算式。\n\n🐔🐔🐔🐔🐔🐔🐔 7 只鸡和 🦆🦆🦆 3 只鸭：\n\n- $7+3=10$，$3+7=10$\n- $10-7=3$，$10-3=7$\n\n**例** 树上有 9 个桃，摘了 4 个，还剩几个？\n\n求剩下，用减法：$9-4=5$（个）。\n\n算得又快又对的秘诀：熟记分与合，算完再想一想对不对。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$6+3=$ ____", "answer": "9", "answerKind": "number", "verify": "6+3", "explain": "6 和 3 合起来是 9。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$8-5=$ ____", "answer": "3", "answerKind": "number", "verify": "8-5", "explain": "8 可以分成 5 和 3，去掉 5 剩 3。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$10-2=$ ____", "answer": "8", "answerKind": "number", "verify": "10-2", "explain": "10 可以分成 2 和 8。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$7+$ ____ $=10$", "answer": "3", "answerKind": "number", "verify": "10-7", "explain": "7 和 3 合起来是 10。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "$9-$ ____ $=4$", "answer": "5", "answerKind": "number", "verify": "9-4", "explain": "9 可以分成 5 和 4，去掉 5 剩 4。", "difficulty": 2 },
+        { "id": "q6", "type": "choice", "stem": "$4+5$ ○ $10-2$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "$4+5=9$，$10-2=8$，9 比 8 大。", "difficulty": 2 },
+        { "id": "q7", "type": "choice", "stem": "下面哪个算式和其他三个不是同一幅图写出来的？（图：3 个红球和 6 个黄球）", "choices": ["$3+6=9$", "$9-3=6$", "$9-6=3$", "$6-3=3$"], "answer": 3, "explain": "一图四式是 $3+6$、$6+3$、$9-3$、$9-6$。$6-3$ 不是。", "difficulty": 3 },
+        { "id": "q8", "type": "fill", "stem": "一个数加上 4 等于 10，这个数减去 3 等于 ____。", "answer": "3", "answerKind": "number", "verify": "(10-4)-3", "explain": "几加 4 等于 10？是 6。$6-3=3$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}+{b}=$ ____", "vars": {"a": [0, 10], "b": [0, 10]}, "where": "a + b <= 10", "answer": "a + b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "${c}-{b}=$ ____", "vars": {"c": [1, 10], "b": [0, 10]}, "where": "b <= c", "answer": "c - b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t3", "stem": "${a}+$ ____ $={s}$", "vars": {"a": [1, 9], "s": [6, 10]}, "where": "a < s", "answer": "s - a", "answerKind": "number", "difficulty": 2 }
+      ]
+    },
+    {
+      "id": "g1au05p04",
+      "title": "连加、连减和加减混合",
+      "prereq": ["g1au05p03"],
+      "keywords": ["连加 连减 一年级", "加减混合运算 从左往右", "10以内连加连减"],
+      "lesson": "一个算式里有两个运算符号，怎么算？\n\n**规则：从左往右，一步一步算。**\n\n**连加** $2+3+4$\n\n先算 $2+3=5$，再算 $5+4=9$。\n\n**连减** $10-3-2$\n\n先算 $10-3=7$，再算 $7-2=5$。\n\n**加减混合** $6-4+5$\n\n先算 $6-4=2$，再算 $2+5=7$。\n\n**例** 车上原有 5 人，到站下去 2 人，又上来 4 人。现在车上有几人？\n\n下去用减，上来用加：$5-2+4$。\n\n先算 $5-2=3$，再算 $3+4=7$（人）。\n\n**小提醒**：第一步的得数要记在心里（或写在小横线上），再接着算第二步。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "$2+3+4=$ ____", "answer": "9", "answerKind": "number", "verify": "2+3+4", "explain": "$2+3=5$，$5+4=9$。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "$10-3-2=$ ____", "answer": "5", "answerKind": "number", "verify": "10-3-2", "explain": "$10-3=7$，$7-2=5$。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "$6-4+5=$ ____", "answer": "7", "answerKind": "number", "verify": "6-4+5", "explain": "$6-4=2$，$2+5=7$。", "difficulty": 1 },
+        { "id": "q4", "type": "fill", "stem": "$8+2-6=$ ____", "answer": "4", "answerKind": "number", "verify": "8+2-6", "explain": "$8+2=10$，$10-6=4$。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "车上原有 5 人，到站下去 2 人，又上来 4 人。现在车上有 ____ 人。", "answer": "7", "answerKind": "number", "verify": "5-2+4", "explain": "$5-2=3$，$3+4=7$（人）。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "$9-5+$ ____ $=10$", "answer": "6", "answerKind": "number", "verify": "10-(9-5)", "explain": "$9-5=4$，4 加几等于 10？是 6。", "difficulty": 3 },
+        { "id": "q7", "type": "choice", "stem": "小明计算 $7-2+3$ 时，先算 $2+3=5$，再算 $7-5=2$。他算得对吗？正确得数是", "choices": ["对，得 2", "不对，得 8", "不对，得 12", "不对，得 6"], "answer": 1, "explain": "要从左往右算：$7-2=5$，$5+3=8$。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "${a}+{b}-{c}=$ ____", "vars": {"a": [1, 5], "b": [1, 5], "c": [1, 9]}, "where": "c <= a + b", "answer": "a + b - c", "answerKind": "number", "difficulty": 2 },
+        { "id": "t2", "stem": "${a}-{b}-{c}=$ ____", "vars": {"a": [5, 10], "b": [1, 4], "c": [1, 4]}, "where": "b + c <= a", "answer": "a - b - c", "answerKind": "number", "difficulty": 2 },
+        { "id": "t3", "stem": "${a}+{b}+{c}=$ ____", "vars": {"a": [1, 4], "b": [1, 3], "c": [1, 3]}, "answer": "a + b + c", "answerKind": "number", "difficulty": 1 }
+      ]
+    },
+    {
+      "id": "g1au05p05",
+      "title": "用加减法解决问题",
+      "prereq": ["g1au05p03"],
+      "keywords": ["一年级 解决问题 求一共 求剩下", "大括号 问号 看图列式", "10以内加减法 应用题"],
+      "lesson": "遇到问题，先想清楚：是求**一共**，还是求**剩下**或**其中一部分**？\n\n**求一共，用加法。**\n\n例1：左边有 4 只小鸭，右边有 3 只。一共几只？\n\n$4+3=7$（只）。\n\n**求剩下，用减法。**\n\n例2：有 9 个气球，飞走了 3 个。还剩几个？\n\n$9-3=6$（个）。\n\n**知道一共，求其中一部分，也用减法。**\n\n例3：一共有 10 只小兔，笼子外有 4 只，笼子里有几只？\n\n一共是 10，去掉外面的 4 只，就是里面的：$10-4=6$（只）。\n\n**解题三步：**\n\n1. 读题，找出知道了什么。\n2. 想一想问的是什么，用加法还是减法。\n3. 列式计算，写上单位，再检查。",
+      "questions": [
+        { "id": "q1", "type": "fill", "stem": "左边有 4 只小鸭，右边有 3 只。一共有 ____ 只小鸭。", "answer": "7", "answerKind": "number", "verify": "4+3", "explain": "求一共用加法：$4+3=7$（只）。", "difficulty": 1 },
+        { "id": "q2", "type": "fill", "stem": "有 9 个气球，飞走了 3 个。还剩 ____ 个。", "answer": "6", "answerKind": "number", "verify": "9-3", "explain": "求剩下用减法：$9-3=6$（个）。", "difficulty": 1 },
+        { "id": "q3", "type": "fill", "stem": "一共有 10 只小兔，笼子外有 4 只。笼子里有 ____ 只。", "answer": "6", "answerKind": "number", "verify": "10-4", "explain": "知道一共求一部分，用减法：$10-4=6$（只）。", "difficulty": 2 },
+        { "id": "q4", "type": "choice", "stem": "“小明有 8 本书，借给同学 2 本，还剩几本？”应该怎样列式？", "choices": ["$8+2$", "$8-2$", "$2+8$", "$10-8$"], "answer": 1, "explain": "借出去后求剩下，用减法 $8-2$。", "difficulty": 2 },
+        { "id": "q5", "type": "fill", "stem": "妈妈买了 7 个苹果，吃了一些后还剩 5 个。吃了 ____ 个。", "answer": "2", "answerKind": "number", "verify": "7-5", "explain": "$7-5=2$（个）。", "difficulty": 2 },
+        { "id": "q6", "type": "fill", "stem": "小红有 3 朵花，小丽有 5 朵，妈妈又给了小红 2 朵。现在两人一共有 ____ 朵花。", "answer": "10", "answerKind": "number", "verify": "3+5+2", "explain": "$3+5+2=10$（朵）。", "difficulty": 3 },
+        { "id": "q7", "type": "fill", "stem": "一排有 10 个座位，已经坐了 6 人，又来了 3 人。还空着 ____ 个座位。", "answer": "1", "answerKind": "number", "verify": "10-6-3", "explain": "$10-6=4$，$4-3=1$（个）。", "difficulty": 3 }
+      ],
+      "templates": [
+        { "id": "t1", "stem": "树上有 {a} 只鸟，又飞来 {b} 只。现在一共有 ____ 只。", "vars": {"a": [1, 6], "b": [1, 4]}, "answer": "a + b", "answerKind": "number", "difficulty": 1 },
+        { "id": "t2", "stem": "有 {a} 个苹果，吃了 {b} 个，还剩 ____ 个。", "vars": {"a": [3, 10], "b": [1, 9]}, "where": "b < a", "answer": "a - b", "answerKind": "number", "difficulty": 1 }
+      ]
+    }
+  ]
+}

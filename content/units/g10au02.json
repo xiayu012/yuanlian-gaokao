@@ -1,0 +1,658 @@
+{
+ "unit": "g10au02",
+ "points": [
+  {
+   "id": "g10au02p01",
+   "title": "等式性质与不等式性质",
+   "prereq": [],
+   "keywords": [
+    "不等式的性质 作差法比较大小",
+    "不等式性质 求取值范围"
+   ],
+   "lesson": "比较两个实数的大小，最基本的方法是**作差法**：$a-b>0\\iff a>b$。作差后通常要因式分解或配方，判断符号。\n\n**不等式的性质**（要会用，更要知道条件）：\n1. 对称性、传递性：$a>b,b>c\\Rightarrow a>c$；\n2. 可加性：$a>b\\Rightarrow a+c>b+c$；同向可加：$a>b,c>d\\Rightarrow a+c>b+d$；\n3. 可乘性：$a>b,c>0\\Rightarrow ac>bc$；$c<0$ 时**不等号反向**；\n4. 正数同向可乘：$a>b>0,c>d>0\\Rightarrow ac>bd$；\n5. 乘方：$a>b>0\\Rightarrow a^n>b^n$；倒数：$a>b>0\\Rightarrow\\frac1a<\\frac1b$。\n\n判断命题真假时，错误的命题举一个反例即可，比如 $a>b$ 推不出 $a^2>b^2$（取 $a=1,b=-2$）。\n\n**例** 已知 $1<a<3$，$2<b<4$，求 $a-b$ 的取值范围。\n解：$-4<-b<-2$，同向相加得 $-3<a-b<1$。注意**不能**把两个不等式直接相减。\n\n**易错**：已知 $a+b$、$a-b$ 的范围求 $3a-b$ 的范围，要把 $3a-b$ 用 $a+b$ 与 $a-b$ 整体表示，不能先求 $a$、$b$ 各自的范围再组合，否则范围会变大。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "若 $a>b$，则下列不等式一定成立的是",
+     "choices": [
+      "$a^2>b^2$",
+      "$ac>bc$",
+      "$a-1>b-1$",
+      "$\\frac1a<\\frac1b$"
+     ],
+     "answer": 2,
+     "explain": "两边同减 1，不等号方向不变。A 反例 $a=1,b=-2$；B 中 $c\\le0$ 时不成立；D 反例 $a=1,b=-1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "若 $a>b>0$，$c<0$，则下列不等式成立的是",
+     "choices": [
+      "$ac>bc$",
+      "$\\frac ca>\\frac cb$",
+      "$a+c<b+c$",
+      "$ac^2<bc^2$"
+     ],
+     "answer": 1,
+     "explain": "$a>b>0\\Rightarrow\\frac1a<\\frac1b$，两边乘负数 $c$ 反向，得 $\\frac ca>\\frac cb$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "设 $x\\in\\mathbb R$，则 $(x-1)(x-3)$ 与 $(x-2)^2$ 的大小关系是",
+     "choices": [
+      "$(x-1)(x-3)<(x-2)^2$",
+      "$(x-1)(x-3)>(x-2)^2$",
+      "$(x-1)(x-3)=(x-2)^2$",
+      "无法确定"
+     ],
+     "answer": 0,
+     "explain": "作差：$(x^2-4x+3)-(x^2-4x+4)=-1<0$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下列命题中正确的是",
+     "choices": [
+      "若 $a>b$，则 $\\frac1a<\\frac1b$",
+      "若 $ac^2>bc^2$，则 $a>b$",
+      "若 $a>b$，$c>d$，则 $ac>bd$",
+      "若 $a>b$，则 $a^2>b^2$"
+     ],
+     "answer": 1,
+     "explain": "$ac^2>bc^2$ 说明 $c^2>0$，两边除以正数 $c^2$ 得 $a>b$。其余都可举反例。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "已知 $1<a<3$，$2<b<4$，若 $a-b$ 的取值范围是 $(m,n)$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "answer": "-3,1",
+     "answerKind": "tuple",
+     "verify": "[1-4, 3-2]",
+     "explain": "$-4<-b<-2$，与 $1<a<3$ 相加：$-3<a-b<1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "已知 $1<a<3$，$2<b<4$，若 $\\frac ab$ 的取值范围是 $(m,n)$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "answer": "1/4,3/2",
+     "answerKind": "tuple",
+     "verify": "[Rational(1,4), Rational(3,2)]",
+     "explain": "$\\frac14<\\frac1b<\\frac12$，都是正数可以相乘：$\\frac14<\\frac ab<\\frac32$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "已知 $-1\\le a+b\\le1$，$1\\le a-b\\le3$，则 $3a-b$ 的最小值和最大值依次为 ____（用逗号隔开）",
+     "answer": "1,7",
+     "answerKind": "tuple",
+     "verify": "[-1+2*1, 1+2*3]",
+     "explain": "设 $3a-b=m(a+b)+n(a-b)$，则 $m+n=3$，$m-n=-1$，得 $m=1,n=2$。$-1\\le a+b\\le1$，$2\\le2(a-b)\\le6$，相加得 $1\\le3a-b\\le7$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "choice",
+     "stem": "设 $a=\\sqrt6-\\sqrt5$，$b=\\sqrt7-\\sqrt6$，则",
+     "choices": [
+      "$a>b$",
+      "$a<b$",
+      "$a=b$",
+      "无法确定"
+     ],
+     "answer": 0,
+     "explain": "分子有理化：$a=\\frac{1}{\\sqrt6+\\sqrt5}$，$b=\\frac{1}{\\sqrt7+\\sqrt6}$，分母 $\\sqrt6+\\sqrt5<\\sqrt7+\\sqrt6$，所以 $a>b$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "已知 ${p}<a<{q}$，${r}<b<{s}$，若 $a+b$ 的取值范围是 $(m,n)$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       -6,
+       5
+      ],
+      "d1": [
+       1,
+       6
+      ],
+      "r": [
+       -6,
+       5
+      ],
+      "d2": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "q": "p+d1",
+      "s": "r+d2"
+     },
+     "answer": [
+      "p+r",
+      "q+s"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "已知 ${p}<a<{q}$，${r}<b<{s}$，若 $a-b$ 的取值范围是 $(m,n)$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       -6,
+       5
+      ],
+      "d1": [
+       1,
+       6
+      ],
+      "r": [
+       -6,
+       5
+      ],
+      "d2": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "q": "p+d1",
+      "s": "r+d2"
+     },
+     "answer": [
+      "p-s",
+      "q-r"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g10au02p02",
+   "title": "基本不等式",
+   "prereq": [],
+   "keywords": [
+    "基本不等式 一正二定三相等",
+    "基本不等式 求最值 积定和最小 和定积最大"
+   ],
+   "lesson": "**基本不等式**：若 $a>0,b>0$，则\n$$\\sqrt{ab}\\le\\frac{a+b}{2}$$\n当且仅当 $a=b$ 时等号成立。$\\frac{a+b}{2}$ 叫算术平均数，$\\sqrt{ab}$ 叫几何平均数。\n\n**求最值**（$x,y>0$）：\n- 积 $xy=P$ 为定值时，和 $x+y\\ge2\\sqrt P$，**和有最小值**；\n- 和 $x+y=S$ 为定值时，积 $xy\\le\\frac{S^2}{4}$，**积有最大值**。\n\n使用口诀\"**一正、二定、三相等**\"：各项为正；和或积是定值；等号能取到。三条缺一不可。\n\n**例1** $x>1$，求 $x+\\frac{4}{x-1}$ 的最小值。\n解：凑出定积：$x+\\frac4{x-1}=(x-1)+\\frac{4}{x-1}+1\\ge2\\sqrt4+1=5$，当 $x-1=2$ 即 $x=3$ 时取等号，最小值为 5。\n\n**例2** $x,y>0$，$\\frac1x+\\frac9y=1$，求 $x+y$ 的最小值。\n解：\"乘 1 法\"：$x+y=(x+y)\\left(\\frac1x+\\frac9y\\right)=10+\\frac yx+\\frac{9x}{y}\\ge10+2\\sqrt9=16$，当 $y=3x$，即 $x=4,y=12$ 时取等号。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "若 $x>0$，则 $x+\\frac9x$ 的最小值为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "(x+9/x).subs(x,3)",
+     "explain": "$x+\\frac9x\\ge2\\sqrt9=6$，$x=3$ 时取等号。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "若 $x>0,y>0$，$x+y=10$，则 $xy$ 的最大值为 ____",
+     "answer": "25",
+     "answerKind": "number",
+     "verify": "(10/2)**2",
+     "explain": "$xy\\le\\left(\\frac{x+y}{2}\\right)^2=25$，$x=y=5$ 时取等号。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "用长为 40 m 的篱笆围成一个矩形菜园，菜园的最大面积为 ____ m²",
+     "answer": "100",
+     "answerKind": "number",
+     "verify": "10*10",
+     "explain": "设长、宽为 $x,y$，$2(x+y)=40$，$x+y=20$，$xy\\le\\left(\\frac{20}{2}\\right)^2=100$，围成正方形时最大。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "若 $x>1$，则 $x+\\frac{4}{x-1}$ 的最小值为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "(x+4/(x-1)).subs(x,3)",
+     "explain": "$=(x-1)+\\frac4{x-1}+1\\ge2\\sqrt4+1=5$，$x=3$ 时取等号。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "若 $0<x<\\frac12$，则 $x(1-2x)$ 的最大值为 ____",
+     "answer": "1/8",
+     "answerKind": "number",
+     "verify": "(x*(1-2*x)).subs(x,Rational(1,4))",
+     "explain": "$x(1-2x)=\\frac12\\cdot2x(1-2x)\\le\\frac12\\left(\\frac{2x+1-2x}{2}\\right)^2=\\frac18$，$2x=1-2x$ 即 $x=\\frac14$ 时取等号。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "下列函数中，最小值为 2 的是",
+     "choices": [
+      "$y=x+\\frac1x$",
+      "$y=\\frac{x^2+3}{\\sqrt{x^2+2}}$",
+      "$y=x^2+\\frac1{x^2}$",
+      "$y=\\sqrt{x^2+4}+\\frac{1}{\\sqrt{x^2+4}}$"
+     ],
+     "answer": 2,
+     "explain": "C：$x^2+\\frac1{x^2}\\ge2$，$x=\\pm1$ 时取等号。A 中 $x<0$ 时为负；B 写成 $\\sqrt{x^2+2}+\\frac1{\\sqrt{x^2+2}}$，等号要求 $\\sqrt{x^2+2}=1$，取不到；D 中 $\\sqrt{x^2+4}\\ge2$，等号同样取不到，最小值是 $\\frac52$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "若 $x>0,y>0$，且 $\\frac1x+\\frac9y=1$，则 $x+y$ 的最小值为 ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "(x+y).subs({x:4,y:12})",
+     "explain": "$x+y=(x+y)\\left(\\frac1x+\\frac9y\\right)=10+\\frac yx+\\frac{9x}y\\ge10+6=16$，$x=4,y=12$ 时取等号。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "若 $a>0,b>0$，且 $a+2b=1$，则 $\\frac1a+\\frac1b$ 的最小值为 ____",
+     "answer": "3+2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "(lambda f: f.subs(x, [s for s in solve(diff(f,x),x) if s.is_real and 0<s<Rational(1,2)][0]))(1/(1-2*x)+1/x)",
+     "explain": "$\\left(\\frac1a+\\frac1b\\right)(a+2b)=3+\\frac{2b}a+\\frac ab\\ge3+2\\sqrt2$，当 $a=\\sqrt2b$ 时取等号。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "若 $x>0$，则 $x+\\dfrac{ {c} }{ x }$ 的最小值为 ____",
+     "vars": {
+      "k": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "c": "k^2"
+     },
+     "answer": "2*k",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "若 $x>0,y>0$，且 $x+y={S}$，则 $xy$ 的最大值为 ____",
+     "vars": {
+      "S": [
+       2,
+       30
+      ]
+     },
+     "answer": "S^2/4",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "若 $x>{a}$，则 $x+\\dfrac{ {c} }{ x-{a} }$ 的最小值为 ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "k": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "c": "k^2"
+     },
+     "answer": "2*k+a",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g10au02p03",
+   "title": "二次函数与一元二次方程、不等式",
+   "prereq": [],
+   "keywords": [
+    "一元二次不等式 解法",
+    "三个二次 关系 由解集求参数"
+   ],
+   "lesson": "一元二次函数 $y=ax^2+bx+c$、一元二次方程 $ax^2+bx+c=0$、一元二次不等式 $ax^2+bx+c>0$ 三者密切相关：**方程的根就是函数的零点，也是不等式解集的端点**。\n\n**解一元二次不等式的步骤**（先化成 $a>0$）：\n1. 求对应方程的根（因式分解或求根公式）；\n2. 画开口向上的抛物线草图；\n3. \"大于零取两边，小于零取中间\"。\n\n设 $x_1<x_2$ 是两根：$ax^2+bx+c>0$ 的解集为 $\\{x\\mid x<x_1\\text{ 或 }x>x_2\\}$，$<0$ 的解集为 $\\{x\\mid x_1<x<x_2\\}$。$\\Delta=0$ 或 $\\Delta<0$ 时结合图象判断。\n\n**例1** 解 $-x^2+x+6\\ge0$。\n解：两边乘 $-1$ 变号：$x^2-x-6\\le0$，$(x+2)(x-3)\\le0$，解集 $\\{x\\mid-2\\le x\\le3\\}$。\n\n**例2** 不等式 $ax^2+bx+2>0$ 的解集为 $\\left(-\\frac12,\\frac13\\right)$，求 $a+b$。\n解：解集在两根之间，所以 $a<0$，且 $-\\frac12,\\frac13$ 是方程的根。由根与系数关系：$-\\frac ba=-\\frac16$，$\\frac2a=-\\frac16$，得 $a=-12$，$b=-2$，$a+b=-14$。\n\n分式不等式 $\\frac{x-1}{x+2}\\le0$ 等价于 $(x-1)(x+2)\\le0$ 且 $x\\ne-2$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "函数 $y=x^2-2x-3$ 的零点为 ____（用逗号隔开）",
+     "answer": "-1,3",
+     "answerKind": "set",
+     "verify": "solve(x**2-2*x-3, x)",
+     "explain": "$x^2-2x-3=(x+1)(x-3)=0$，$x=-1$ 或 $3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "不等式 $x^2-5x+6<0$ 的解集为 $\\{x\\mid m<x<n\\}$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "answer": "2,3",
+     "answerKind": "tuple",
+     "verify": "sorted(solve(x**2-5*x+6, x))",
+     "explain": "$(x-2)(x-3)<0$，小于零取中间：$2<x<3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "不等式 $x^2-2x-3>0$ 的解集为",
+     "choices": [
+      "$\\{x\\mid -1<x<3\\}$",
+      "$\\{x\\mid x<-1\\text{ 或 }x>3\\}$",
+      "$\\{x\\mid -3<x<1\\}$",
+      "$\\{x\\mid x<-3\\text{ 或 }x>1\\}$"
+     ],
+     "answer": 1,
+     "explain": "$(x+1)(x-3)>0$，大于零取两边。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "不等式 $-x^2+x+6\\ge0$ 的解集为",
+     "choices": [
+      "$\\{x\\mid -2\\le x\\le3\\}$",
+      "$\\{x\\mid x\\le-2\\text{ 或 }x\\ge3\\}$",
+      "$\\{x\\mid -3\\le x\\le2\\}$",
+      "$\\{x\\mid x\\le-3\\text{ 或 }x\\ge2\\}$"
+     ],
+     "answer": 0,
+     "explain": "化为 $x^2-x-6\\le0$，即 $(x+2)(x-3)\\le0$，$-2\\le x\\le3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "不等式 $x^2-4x+4>0$ 的解集为",
+     "choices": [
+      "$\\varnothing$",
+      "$\\mathbb R$",
+      "$\\{x\\mid x\\ne2\\}$",
+      "$\\{2\\}$"
+     ],
+     "answer": 2,
+     "explain": "$(x-2)^2>0$，只有 $x=2$ 时等于 0，其余都大于 0。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "不等式 $x^2-x-2\\le0$ 的整数解共有 ____ 个",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "len([k for k in range(-10,11) if k**2-k-2<=0])",
+     "explain": "$(x+1)(x-2)\\le0$，$-1\\le x\\le2$，整数解 $-1,0,1,2$ 共 4 个。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "不等式 $\\frac{x-1}{x+2}\\le0$ 的解集为",
+     "choices": [
+      "$\\{x\\mid -2\\le x\\le1\\}$",
+      "$\\{x\\mid -2<x\\le1\\}$",
+      "$\\{x\\mid x<-2\\text{ 或 }x\\ge1\\}$",
+      "$\\{x\\mid -2<x<1\\}$"
+     ],
+     "answer": 1,
+     "explain": "等价于 $(x-1)(x+2)\\le0$ 且 $x+2\\ne0$，所以 $-2<x\\le1$。分母不能为 0，$-2$ 取不到。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "若不等式 $ax^2+bx+2>0$ 的解集为 $\\left\\{x\\,\\middle|\\,-\\frac12<x<\\frac13\\right\\}$，则 $a+b=$ ____",
+     "answer": "-14",
+     "answerKind": "number",
+     "verify": "-12+(-2)",
+     "explain": "$a<0$，且 $-\\frac12,\\frac13$ 为方程两根：$\\frac2a=-\\frac12\\times\\frac13=-\\frac16$，$a=-12$；$-\\frac ba=-\\frac12+\\frac13=-\\frac16$，$b=-2$。$a+b=-14$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "不等式 $x^2-{s}x+{c}<0$ 的解集为 $\\{x\\mid m<x<n\\}$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "d": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "s": "2*p+d",
+      "c": "p*(p+d)"
+     },
+     "answer": [
+      "p",
+      "p+d"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "不等式 $x^2-{s}x-{m}<0$ 的解集为 $\\{x\\mid u<x<v\\}$，则 $u,v$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "q": [
+       2,
+       10
+      ]
+     },
+     "let": {
+      "s": "q-a",
+      "m": "a*q"
+     },
+     "where": "q > a",
+     "answer": [
+      "-a",
+      "q"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "不等式 $x^2-{s}x+{c}\\le0$ 的整数解共有 ____ 个",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "d": [
+       1,
+       7
+      ]
+     },
+     "let": {
+      "s": "2*p+d",
+      "c": "p*(p+d)"
+     },
+     "answer": "d+1",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g10au02p04",
+   "title": "一元二次不等式的应用",
+   "prereq": [],
+   "keywords": [
+    "一元二次不等式 恒成立 判别式",
+    "含参数一元二次不等式 根与系数关系 实际应用"
+   ],
+   "lesson": "一元二次不等式常见的三类应用：\n\n**1. 恒成立问题**：$ax^2+bx+c>0$ 对一切实数 $x$ 成立\n- $a=0$ 时要单独检验（此时不是二次）；\n- $a\\ne0$ 时需 $a>0$ 且 $\\Delta<0$（开口向上、与 $x$ 轴无交点）。\n\n**2. 含参数的不等式**：先因式分解，再比较两根大小。例如 $x^2-(a+1)x+a<0$ 即 $(x-1)(x-a)<0$，当 $a>1$ 时解集为 $\\{x\\mid1<x<a\\}$。\n\n**3. 根与系数关系**：方程 $x^2+px+q=0$ 两根 $x_1,x_2$ 满足 $x_1+x_2=-p$，$x_1x_2=q$，常用 $x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2$。\n\n**例** 某商品进价每件 10 元，售价 $x$ 元时日销量为 $(40-x)$ 件。要使日利润不少于 200 元，售价应定在什么范围？\n解：$(x-10)(40-x)\\ge200$，整理得 $x^2-50x+600\\le0$，$(x-20)(x-30)\\le0$，$20\\le x\\le30$。\n\n**例** $kx^2-kx+1>0$ 恒成立，求 $k$。\n解：$k=0$ 时 $1>0$ 成立；$k\\ne0$ 时需 $k>0$ 且 $k^2-4k<0$，即 $0<k<4$。合起来 $0\\le k<4$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "若关于 $x$ 的方程 $x^2-2x+m=0$ 有两个不相等的实数根，则 $m$ 的取值范围是 $m<$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "solve(4-4*x, x)[0]",
+     "explain": "$\\Delta=4-4m>0$，$m<1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "方程 $x^2-5x+4=0$ 的两根为 $x_1,x_2$，则 $x_1^2+x_2^2=$ ____",
+     "answer": "17",
+     "answerKind": "number",
+     "verify": "sum(r**2 for r in solve(x**2-5*x+4,x))",
+     "explain": "$x_1+x_2=5$，$x_1x_2=4$，$x_1^2+x_2^2=25-8=17$。（两根是 1 和 4，也可直接算。）",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "若不等式 $x^2+ax+1>0$ 对一切实数 $x$ 恒成立，则 $a$ 的取值范围是",
+     "choices": [
+      "$-2<a<2$",
+      "$-2\\le a\\le2$",
+      "$a<-2$ 或 $a>2$",
+      "$a>2$"
+     ],
+     "answer": 0,
+     "explain": "开口向上，需 $\\Delta=a^2-4<0$，$-2<a<2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "某商品进价每件 10 元，售价为 $x$ 元时日销量为 $(40-x)$ 件。要使日利润不少于 200 元，售价 $x$ 的取值范围是 $[m,n]$，则 $m,n$ 依次为 ____（用逗号隔开）",
+     "answer": "20,30",
+     "answerKind": "tuple",
+     "verify": "sorted(solve(x**2-50*x+600, x))",
+     "explain": "$(x-10)(40-x)\\ge200$，$x^2-50x+600\\le0$，$(x-20)(x-30)\\le0$，$20\\le x\\le30$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "若关于 $x$ 的不等式 $x^2-ax+4<0$ 的解集是空集，则实数 $a$ 的最大值为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "max(solve(x**2-16, x))",
+     "explain": "解集为空集，即 $x^2-ax+4\\ge0$ 恒成立，$\\Delta=a^2-16\\le0$，$-4\\le a\\le4$，最大值为 4。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "若 $kx^2-kx+1>0$ 对一切实数 $x$ 恒成立，则实数 $k$ 的取值范围是",
+     "choices": [
+      "$0<k<4$",
+      "$0\\le k<4$",
+      "$0\\le k\\le4$",
+      "$k<0$ 或 $k>4$"
+     ],
+     "answer": 1,
+     "explain": "$k=0$ 时 $1>0$ 恒成立；$k\\ne0$ 时需 $k>0$ 且 $\\Delta=k^2-4k<0$，即 $0<k<4$。合起来 $0\\le k<4$。最容易漏掉 $k=0$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "当 $a>1$ 时，关于 $x$ 的不等式 $x^2-(a+1)x+a<0$ 的解集是",
+     "choices": [
+      "$\\{x\\mid 1<x<a\\}$",
+      "$\\{x\\mid a<x<1\\}$",
+      "$\\{x\\mid x<1\\text{ 或 }x>a\\}$",
+      "$\\varnothing$"
+     ],
+     "answer": 0,
+     "explain": "$(x-1)(x-a)<0$，两根为 1 和 $a$，$a>1$，取中间：$1<x<a$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "若不等式 $x^2+2x+a\\ge0$ 对 $x\\in[1,2]$ 恒成立，则实数 $a$ 的最小值为 ____",
+     "answer": "-3",
+     "answerKind": "number",
+     "verify": "solve(1+2+x, x)[0]",
+     "explain": "$y=x^2+2x+a$ 在 $[1,2]$ 上递增（对称轴 $x=-1$），最小值为 $3+a\\ge0$，$a\\ge-3$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "方程 $x^2-{s}x+{c}=0$ 的两根为 $x_1,x_2$，则 $x_1^2+x_2^2=$ ____",
+     "vars": {
+      "r1": [
+       1,
+       8
+      ],
+      "r2": [
+       1,
+       8
+      ]
+     },
+     "let": {
+      "s": "r1+r2",
+      "c": "r1*r2"
+     },
+     "answer": "s^2-2*c",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "方程 $x^2-{s}x+{c}=0$ 的两根为 $x_1,x_2$，则 $\\dfrac{1}{ x_1 }+\\dfrac{1}{ x_2 }=$ ____",
+     "vars": {
+      "r1": [
+       1,
+       8
+      ],
+      "r2": [
+       1,
+       8
+      ]
+     },
+     "let": {
+      "s": "r1+r2",
+      "c": "r1*r2"
+     },
+     "answer": "s/c",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

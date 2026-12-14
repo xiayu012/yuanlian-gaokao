@@ -1,0 +1,508 @@
+{
+ "unit": "g2au01",
+ "points": [
+  {
+   "id": "g2au01p01",
+   "title": "认识厘米，用尺子量长度",
+   "prereq": [],
+   "keywords": [
+    "认识厘米 二年级上册",
+    "用刻度尺量长度 0刻度对齐",
+    "1厘米有多长 估测"
+   ],
+   "lesson": "量东西有多长，要用统一的长度单位。**厘米**是常用的长度单位，用字母 **cm** 表示。\n\n**1 厘米有多长？** 尺子上从刻度 0 到刻度 1 的长度就是 1 厘米。大约是我们食指的宽度，一个图钉的长度也差不多是 1 厘米。\n\n**怎样用尺子量？**\n\n1. 把尺子的 **0 刻度**对准物体的一端。\n2. 尺子要和物体放平、贴紧。\n3. 看物体另一端对着几，就是几厘米。\n\n**例1** 铅笔一端对准 0，另一端对着 5，铅笔长 **5 厘米**。\n\n**例2** 尺子断了，没有 0 刻度怎么办？\n\n可以从别的刻度开始量，用**大数减小数**。一端对着 2，另一端对着 7，长 $7-2=5$（厘米）。也可以数一数中间有几个 1 厘米。\n\n**注意**：量的时候别忘了写单位。",
+   "diagram": "<svg viewBox=\"0 0 340 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"150\" height=\"18\" fill=\"#e67e22\" stroke=\"#333\"/><line x1=\"15\" y1=\"33\" x2=\"15\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><line x1=\"165\" y1=\"33\" x2=\"165\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><rect x=\"5\" y=\"50\" width=\"320\" height=\"50\" fill=\"#fdf6d8\" stroke=\"#333\"/><line x1=\"15.0\" y1=\"50\" x2=\"15.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"18.0\" y1=\"50\" x2=\"18.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"21.0\" y1=\"50\" x2=\"21.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"24.0\" y1=\"50\" x2=\"24.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"27.0\" y1=\"50\" x2=\"27.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"30.0\" y1=\"50\" x2=\"30.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"33.0\" y1=\"50\" x2=\"33.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"36.0\" y1=\"50\" x2=\"36.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"39.0\" y1=\"50\" x2=\"39.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"42.0\" y1=\"50\" x2=\"42.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"45.0\" y1=\"50\" x2=\"45.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"48.0\" y1=\"50\" x2=\"48.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"51.0\" y1=\"50\" x2=\"51.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"54.0\" y1=\"50\" x2=\"54.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"57.0\" y1=\"50\" x2=\"57.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"60.0\" y1=\"50\" x2=\"60.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"63.0\" y1=\"50\" x2=\"63.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"66.0\" y1=\"50\" x2=\"66.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"69.0\" y1=\"50\" x2=\"69.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"72.0\" y1=\"50\" x2=\"72.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"75.0\" y1=\"50\" x2=\"75.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"78.0\" y1=\"50\" x2=\"78.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"81.0\" y1=\"50\" x2=\"81.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"84.0\" y1=\"50\" x2=\"84.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"87.0\" y1=\"50\" x2=\"87.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"90.0\" y1=\"50\" x2=\"90.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"93.0\" y1=\"50\" x2=\"93.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"96.0\" y1=\"50\" x2=\"96.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"99.0\" y1=\"50\" x2=\"99.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"50\" x2=\"102.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"105.0\" y1=\"50\" x2=\"105.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"108.0\" y1=\"50\" x2=\"108.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"111.0\" y1=\"50\" x2=\"111.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"114.0\" y1=\"50\" x2=\"114.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"117.0\" y1=\"50\" x2=\"117.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"120.0\" y1=\"50\" x2=\"120.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"123.0\" y1=\"50\" x2=\"123.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"126.0\" y1=\"50\" x2=\"126.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"129.0\" y1=\"50\" x2=\"129.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"132.0\" y1=\"50\" x2=\"132.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"135.0\" y1=\"50\" x2=\"135.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"138.0\" y1=\"50\" x2=\"138.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"141.0\" y1=\"50\" x2=\"141.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"144.0\" y1=\"50\" x2=\"144.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"147.0\" y1=\"50\" x2=\"147.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"50\" x2=\"150.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"153.0\" y1=\"50\" x2=\"153.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"156.0\" y1=\"50\" x2=\"156.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"159.0\" y1=\"50\" x2=\"159.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"162.0\" y1=\"50\" x2=\"162.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"165.0\" y1=\"50\" x2=\"165.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"168.0\" y1=\"50\" x2=\"168.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"171.0\" y1=\"50\" x2=\"171.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"174.0\" y1=\"50\" x2=\"174.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"177.0\" y1=\"50\" x2=\"177.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"180.0\" y1=\"50\" x2=\"180.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"183.0\" y1=\"50\" x2=\"183.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"186.0\" y1=\"50\" x2=\"186.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"189.0\" y1=\"50\" x2=\"189.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"192.0\" y1=\"50\" x2=\"192.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"195.0\" y1=\"50\" x2=\"195.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"198.0\" y1=\"50\" x2=\"198.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"201.0\" y1=\"50\" x2=\"201.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"204.0\" y1=\"50\" x2=\"204.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"207.0\" y1=\"50\" x2=\"207.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"210.0\" y1=\"50\" x2=\"210.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"213.0\" y1=\"50\" x2=\"213.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"216.0\" y1=\"50\" x2=\"216.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"219.0\" y1=\"50\" x2=\"219.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"222.0\" y1=\"50\" x2=\"222.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"225.0\" y1=\"50\" x2=\"225.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"228.0\" y1=\"50\" x2=\"228.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"231.0\" y1=\"50\" x2=\"231.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"234.0\" y1=\"50\" x2=\"234.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"237.0\" y1=\"50\" x2=\"237.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"240.0\" y1=\"50\" x2=\"240.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"243.0\" y1=\"50\" x2=\"243.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"50\" x2=\"246.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"249.0\" y1=\"50\" x2=\"249.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"252.0\" y1=\"50\" x2=\"252.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"255.0\" y1=\"50\" x2=\"255.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"258.0\" y1=\"50\" x2=\"258.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"261.0\" y1=\"50\" x2=\"261.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"264.0\" y1=\"50\" x2=\"264.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"267.0\" y1=\"50\" x2=\"267.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"270.0\" y1=\"50\" x2=\"270.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"273.0\" y1=\"50\" x2=\"273.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"276.0\" y1=\"50\" x2=\"276.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"279.0\" y1=\"50\" x2=\"279.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"282.0\" y1=\"50\" x2=\"282.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"285.0\" y1=\"50\" x2=\"285.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"288.0\" y1=\"50\" x2=\"288.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"291.0\" y1=\"50\" x2=\"291.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"294.0\" y1=\"50\" x2=\"294.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"297.0\" y1=\"50\" x2=\"297.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"300.0\" y1=\"50\" x2=\"300.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"303.0\" y1=\"50\" x2=\"303.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"306.0\" y1=\"50\" x2=\"306.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"309.0\" y1=\"50\" x2=\"309.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"312.0\" y1=\"50\" x2=\"312.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"315.0\" y1=\"50\" x2=\"315.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"15\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">0</text><text x=\"45\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">1</text><text x=\"75\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">2</text><text x=\"105\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">3</text><text x=\"135\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">4</text><text x=\"165\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">5</text><text x=\"195\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">6</text><text x=\"225\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">7</text><text x=\"255\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">8</text><text x=\"285\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">9</text><text x=\"315\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">10</text><text x=\"313\" y=\"97\" font-size=\"10\" text-anchor=\"end\" fill=\"#333\">厘米</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "图中的木条长 ____ 厘米。",
+     "svg": "<svg viewBox=\"0 0 340 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"180\" height=\"18\" fill=\"#e67e22\" stroke=\"#333\"/><line x1=\"15\" y1=\"33\" x2=\"15\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><line x1=\"195\" y1=\"33\" x2=\"195\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><rect x=\"5\" y=\"50\" width=\"320\" height=\"50\" fill=\"#fdf6d8\" stroke=\"#333\"/><line x1=\"15.0\" y1=\"50\" x2=\"15.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"18.0\" y1=\"50\" x2=\"18.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"21.0\" y1=\"50\" x2=\"21.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"24.0\" y1=\"50\" x2=\"24.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"27.0\" y1=\"50\" x2=\"27.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"30.0\" y1=\"50\" x2=\"30.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"33.0\" y1=\"50\" x2=\"33.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"36.0\" y1=\"50\" x2=\"36.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"39.0\" y1=\"50\" x2=\"39.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"42.0\" y1=\"50\" x2=\"42.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"45.0\" y1=\"50\" x2=\"45.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"48.0\" y1=\"50\" x2=\"48.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"51.0\" y1=\"50\" x2=\"51.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"54.0\" y1=\"50\" x2=\"54.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"57.0\" y1=\"50\" x2=\"57.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"60.0\" y1=\"50\" x2=\"60.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"63.0\" y1=\"50\" x2=\"63.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"66.0\" y1=\"50\" x2=\"66.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"69.0\" y1=\"50\" x2=\"69.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"72.0\" y1=\"50\" x2=\"72.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"75.0\" y1=\"50\" x2=\"75.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"78.0\" y1=\"50\" x2=\"78.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"81.0\" y1=\"50\" x2=\"81.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"84.0\" y1=\"50\" x2=\"84.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"87.0\" y1=\"50\" x2=\"87.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"90.0\" y1=\"50\" x2=\"90.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"93.0\" y1=\"50\" x2=\"93.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"96.0\" y1=\"50\" x2=\"96.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"99.0\" y1=\"50\" x2=\"99.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"50\" x2=\"102.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"105.0\" y1=\"50\" x2=\"105.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"108.0\" y1=\"50\" x2=\"108.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"111.0\" y1=\"50\" x2=\"111.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"114.0\" y1=\"50\" x2=\"114.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"117.0\" y1=\"50\" x2=\"117.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"120.0\" y1=\"50\" x2=\"120.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"123.0\" y1=\"50\" x2=\"123.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"126.0\" y1=\"50\" x2=\"126.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"129.0\" y1=\"50\" x2=\"129.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"132.0\" y1=\"50\" x2=\"132.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"135.0\" y1=\"50\" x2=\"135.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"138.0\" y1=\"50\" x2=\"138.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"141.0\" y1=\"50\" x2=\"141.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"144.0\" y1=\"50\" x2=\"144.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"147.0\" y1=\"50\" x2=\"147.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"50\" x2=\"150.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"153.0\" y1=\"50\" x2=\"153.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"156.0\" y1=\"50\" x2=\"156.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"159.0\" y1=\"50\" x2=\"159.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"162.0\" y1=\"50\" x2=\"162.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"165.0\" y1=\"50\" x2=\"165.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"168.0\" y1=\"50\" x2=\"168.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"171.0\" y1=\"50\" x2=\"171.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"174.0\" y1=\"50\" x2=\"174.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"177.0\" y1=\"50\" x2=\"177.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"180.0\" y1=\"50\" x2=\"180.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"183.0\" y1=\"50\" x2=\"183.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"186.0\" y1=\"50\" x2=\"186.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"189.0\" y1=\"50\" x2=\"189.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"192.0\" y1=\"50\" x2=\"192.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"195.0\" y1=\"50\" x2=\"195.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"198.0\" y1=\"50\" x2=\"198.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"201.0\" y1=\"50\" x2=\"201.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"204.0\" y1=\"50\" x2=\"204.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"207.0\" y1=\"50\" x2=\"207.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"210.0\" y1=\"50\" x2=\"210.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"213.0\" y1=\"50\" x2=\"213.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"216.0\" y1=\"50\" x2=\"216.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"219.0\" y1=\"50\" x2=\"219.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"222.0\" y1=\"50\" x2=\"222.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"225.0\" y1=\"50\" x2=\"225.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"228.0\" y1=\"50\" x2=\"228.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"231.0\" y1=\"50\" x2=\"231.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"234.0\" y1=\"50\" x2=\"234.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"237.0\" y1=\"50\" x2=\"237.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"240.0\" y1=\"50\" x2=\"240.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"243.0\" y1=\"50\" x2=\"243.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"50\" x2=\"246.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"249.0\" y1=\"50\" x2=\"249.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"252.0\" y1=\"50\" x2=\"252.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"255.0\" y1=\"50\" x2=\"255.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"258.0\" y1=\"50\" x2=\"258.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"261.0\" y1=\"50\" x2=\"261.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"264.0\" y1=\"50\" x2=\"264.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"267.0\" y1=\"50\" x2=\"267.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"270.0\" y1=\"50\" x2=\"270.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"273.0\" y1=\"50\" x2=\"273.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"276.0\" y1=\"50\" x2=\"276.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"279.0\" y1=\"50\" x2=\"279.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"282.0\" y1=\"50\" x2=\"282.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"285.0\" y1=\"50\" x2=\"285.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"288.0\" y1=\"50\" x2=\"288.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"291.0\" y1=\"50\" x2=\"291.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"294.0\" y1=\"50\" x2=\"294.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"297.0\" y1=\"50\" x2=\"297.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"300.0\" y1=\"50\" x2=\"300.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"303.0\" y1=\"50\" x2=\"303.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"306.0\" y1=\"50\" x2=\"306.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"309.0\" y1=\"50\" x2=\"309.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"312.0\" y1=\"50\" x2=\"312.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"315.0\" y1=\"50\" x2=\"315.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"15\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">0</text><text x=\"45\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">1</text><text x=\"75\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">2</text><text x=\"105\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">3</text><text x=\"135\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">4</text><text x=\"165\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">5</text><text x=\"195\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">6</text><text x=\"225\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">7</text><text x=\"255\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">8</text><text x=\"285\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">9</text><text x=\"315\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">10</text><text x=\"313\" y=\"97\" font-size=\"10\" text-anchor=\"end\" fill=\"#333\">厘米</text></svg>",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6",
+     "explain": "木条左端对着 0，右端对着 6，长 6 厘米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "用尺子量物体长度时，一般把尺子的哪个刻度对准物体的一端？",
+     "choices": [
+      "0",
+      "1",
+      "5",
+      "10"
+     ],
+     "answer": 0,
+     "explain": "一般把 0 刻度对准物体的一端。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "图中的木条长 ____ 厘米。",
+     "svg": "<svg viewBox=\"0 0 340 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"75\" y=\"15\" width=\"150\" height=\"18\" fill=\"#e67e22\" stroke=\"#333\"/><line x1=\"75\" y1=\"33\" x2=\"75\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><line x1=\"225\" y1=\"33\" x2=\"225\" y2=\"50\" stroke=\"#999\" stroke-dasharray=\"3 2\"/><rect x=\"5\" y=\"50\" width=\"320\" height=\"50\" fill=\"#fdf6d8\" stroke=\"#333\"/><line x1=\"15.0\" y1=\"50\" x2=\"15.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"18.0\" y1=\"50\" x2=\"18.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"21.0\" y1=\"50\" x2=\"21.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"24.0\" y1=\"50\" x2=\"24.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"27.0\" y1=\"50\" x2=\"27.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"30.0\" y1=\"50\" x2=\"30.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"33.0\" y1=\"50\" x2=\"33.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"36.0\" y1=\"50\" x2=\"36.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"39.0\" y1=\"50\" x2=\"39.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"42.0\" y1=\"50\" x2=\"42.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"45.0\" y1=\"50\" x2=\"45.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"48.0\" y1=\"50\" x2=\"48.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"51.0\" y1=\"50\" x2=\"51.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"54.0\" y1=\"50\" x2=\"54.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"57.0\" y1=\"50\" x2=\"57.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"60.0\" y1=\"50\" x2=\"60.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"63.0\" y1=\"50\" x2=\"63.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"66.0\" y1=\"50\" x2=\"66.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"69.0\" y1=\"50\" x2=\"69.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"72.0\" y1=\"50\" x2=\"72.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"75.0\" y1=\"50\" x2=\"75.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"78.0\" y1=\"50\" x2=\"78.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"81.0\" y1=\"50\" x2=\"81.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"84.0\" y1=\"50\" x2=\"84.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"87.0\" y1=\"50\" x2=\"87.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"90.0\" y1=\"50\" x2=\"90.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"93.0\" y1=\"50\" x2=\"93.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"96.0\" y1=\"50\" x2=\"96.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"99.0\" y1=\"50\" x2=\"99.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"50\" x2=\"102.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"105.0\" y1=\"50\" x2=\"105.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"108.0\" y1=\"50\" x2=\"108.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"111.0\" y1=\"50\" x2=\"111.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"114.0\" y1=\"50\" x2=\"114.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"117.0\" y1=\"50\" x2=\"117.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"120.0\" y1=\"50\" x2=\"120.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"123.0\" y1=\"50\" x2=\"123.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"126.0\" y1=\"50\" x2=\"126.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"129.0\" y1=\"50\" x2=\"129.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"132.0\" y1=\"50\" x2=\"132.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"135.0\" y1=\"50\" x2=\"135.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"138.0\" y1=\"50\" x2=\"138.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"141.0\" y1=\"50\" x2=\"141.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"144.0\" y1=\"50\" x2=\"144.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"147.0\" y1=\"50\" x2=\"147.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"50\" x2=\"150.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"153.0\" y1=\"50\" x2=\"153.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"156.0\" y1=\"50\" x2=\"156.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"159.0\" y1=\"50\" x2=\"159.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"162.0\" y1=\"50\" x2=\"162.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"165.0\" y1=\"50\" x2=\"165.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"168.0\" y1=\"50\" x2=\"168.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"171.0\" y1=\"50\" x2=\"171.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"174.0\" y1=\"50\" x2=\"174.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"177.0\" y1=\"50\" x2=\"177.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"180.0\" y1=\"50\" x2=\"180.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"183.0\" y1=\"50\" x2=\"183.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"186.0\" y1=\"50\" x2=\"186.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"189.0\" y1=\"50\" x2=\"189.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"192.0\" y1=\"50\" x2=\"192.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"195.0\" y1=\"50\" x2=\"195.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"198.0\" y1=\"50\" x2=\"198.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"201.0\" y1=\"50\" x2=\"201.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"204.0\" y1=\"50\" x2=\"204.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"207.0\" y1=\"50\" x2=\"207.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"210.0\" y1=\"50\" x2=\"210.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"213.0\" y1=\"50\" x2=\"213.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"216.0\" y1=\"50\" x2=\"216.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"219.0\" y1=\"50\" x2=\"219.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"222.0\" y1=\"50\" x2=\"222.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"225.0\" y1=\"50\" x2=\"225.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"228.0\" y1=\"50\" x2=\"228.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"231.0\" y1=\"50\" x2=\"231.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"234.0\" y1=\"50\" x2=\"234.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"237.0\" y1=\"50\" x2=\"237.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"240.0\" y1=\"50\" x2=\"240.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"243.0\" y1=\"50\" x2=\"243.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"50\" x2=\"246.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"249.0\" y1=\"50\" x2=\"249.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"252.0\" y1=\"50\" x2=\"252.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"255.0\" y1=\"50\" x2=\"255.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"258.0\" y1=\"50\" x2=\"258.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"261.0\" y1=\"50\" x2=\"261.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"264.0\" y1=\"50\" x2=\"264.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"267.0\" y1=\"50\" x2=\"267.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"270.0\" y1=\"50\" x2=\"270.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"273.0\" y1=\"50\" x2=\"273.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"276.0\" y1=\"50\" x2=\"276.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"279.0\" y1=\"50\" x2=\"279.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"282.0\" y1=\"50\" x2=\"282.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"285.0\" y1=\"50\" x2=\"285.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"288.0\" y1=\"50\" x2=\"288.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"291.0\" y1=\"50\" x2=\"291.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"294.0\" y1=\"50\" x2=\"294.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"297.0\" y1=\"50\" x2=\"297.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"300.0\" y1=\"50\" x2=\"300.0\" y2=\"62\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"303.0\" y1=\"50\" x2=\"303.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"306.0\" y1=\"50\" x2=\"306.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"309.0\" y1=\"50\" x2=\"309.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"312.0\" y1=\"50\" x2=\"312.0\" y2=\"57\" stroke=\"#333\" stroke-width=\"0.7\"/><line x1=\"315.0\" y1=\"50\" x2=\"315.0\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"15\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">0</text><text x=\"45\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">1</text><text x=\"75\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">2</text><text x=\"105\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">3</text><text x=\"135\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">4</text><text x=\"165\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">5</text><text x=\"195\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">6</text><text x=\"225\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">7</text><text x=\"255\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">8</text><text x=\"285\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">9</text><text x=\"315\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#333\">10</text><text x=\"313\" y=\"97\" font-size=\"10\" text-anchor=\"end\" fill=\"#333\">厘米</text></svg>",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "7-2",
+     "explain": "从刻度 2 到刻度 7，$7-2=5$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "一根绳子的一端对准尺子的刻度 3，另一端对准刻度 11，绳子长 ____ 厘米。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "11-3",
+     "explain": "$11-3=8$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "下面物体中，长度大约是 1 厘米的是",
+     "choices": [
+      "一个图钉",
+      "一支铅笔",
+      "一张课桌",
+      "一块黑板"
+     ],
+     "answer": 0,
+     "explain": "图钉大约长 1 厘米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "小明量橡皮时把橡皮左端对准刻度 1，右端对着 5，他说橡皮长 5 厘米。正确的长度是",
+     "choices": [
+      "5 厘米",
+      "4 厘米",
+      "6 厘米",
+      "1 厘米"
+     ],
+     "answer": 1,
+     "explain": "没有从 0 开始量，应该用 $5-1=4$（厘米）。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "把 3 根都长 4 厘米的小棒首尾相接摆成一条直线，全长 ____ 厘米。",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "4+4+4",
+     "explain": "$4+4+4=12$（厘米）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一根木条的一端对准尺子的刻度 {p}，另一端对准刻度 {q}，木条长 ____ 厘米。",
+     "vars": {
+      "p": [
+       1,
+       10
+      ],
+      "d": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "q": "p + d"
+     },
+     "answer": "d",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g2au01p02",
+   "title": "认识米，米和厘米的换算",
+   "prereq": [
+    "g2au01p01"
+   ],
+   "keywords": [
+    "认识米 1米=100厘米",
+    "米和厘米的换算 二年级",
+    "长度单位 m cm"
+   ],
+   "lesson": "量比较长的东西，比如教室、跑道，用厘米太麻烦，要用更大的单位：**米**，用字母 **m** 表示。\n\n$$1\\text{ 米}=100\\text{ 厘米}$$\n\n**1 米有多长？** 张开双臂，两手之间大约 1 米多一点；一般的门宽大约 1 米。\n\n**换算**\n\n- 3 米 = 300 厘米（3 个 100 厘米）。\n- 200 厘米 = 2 米。\n- 1 米 20 厘米 = 120 厘米（100 + 20）。\n\n**比较长短**：单位不同时，先化成同一个单位再比。\n\n**例** 1 米 ○ 98 厘米。\n\n1 米 = 100 厘米，$100>98$，所以 **1 米 > 98 厘米**。\n\n**例** 1 米减去 30 厘米是多少厘米？\n\n$100-30=70$（厘米）。\n\n**易错**：1 米不是 10 厘米，是 **100** 厘米。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "1 米 = ____ 厘米",
+     "answer": "100",
+     "answerKind": "number",
+     "verify": "100",
+     "explain": "1 米等于 100 厘米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "3 米 = ____ 厘米",
+     "answer": "300",
+     "answerKind": "number",
+     "verify": "3*100",
+     "explain": "3 个 100 厘米是 300 厘米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "500 厘米 = ____ 米",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "500/100",
+     "explain": "500 厘米里有 5 个 100 厘米，是 5 米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "$1$ 米 ○ $98$ 厘米，○ 里填",
+     "choices": [
+      "$>$",
+      "$<$",
+      "$=$"
+     ],
+     "answer": 0,
+     "explain": "1 米 = 100 厘米，100 比 98 大。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "1 米 20 厘米 = ____ 厘米",
+     "answer": "120",
+     "answerKind": "number",
+     "verify": "100+20",
+     "explain": "$100+20=120$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "1 米 − 30 厘米 = ____ 厘米",
+     "answer": "70",
+     "answerKind": "number",
+     "verify": "100-30",
+     "explain": "1 米 = 100 厘米，$100-30=70$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "把 1 米、90 厘米、1 米 5 厘米、110 厘米从短到长排列，最长的是",
+     "choices": [
+      "1 米",
+      "90 厘米",
+      "1 米 5 厘米",
+      "110 厘米"
+     ],
+     "answer": 3,
+     "explain": "化成厘米：100、90、105、110，最长的是 110 厘米。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "一根绳子长 2 米，剪下 60 厘米后，还剩 ____ 厘米。",
+     "answer": "140",
+     "answerKind": "number",
+     "verify": "200-60",
+     "explain": "2 米 = 200 厘米，$200-60=140$（厘米）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "{m} 米 = ____ 厘米",
+     "vars": {
+      "m": [
+       1,
+       9
+      ]
+     },
+     "answer": "100*m",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "1 米 − {c} 厘米 = ____ 厘米",
+     "vars": {
+      "k": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "c": "10*k"
+     },
+     "answer": "100 - c",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "1 米 {c} 厘米 = ____ 厘米",
+     "vars": {
+      "c": [
+       1,
+       99
+      ]
+     },
+     "answer": "100 + c",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g2au01p03",
+   "title": "认识线段",
+   "prereq": [
+    "g2au01p01"
+   ],
+   "keywords": [
+    "认识线段 二年级上册",
+    "线段的特点 两个端点 直的",
+    "画线段 数线段"
+   ],
+   "lesson": "把一根线拉直，两手之间的这一段就可以看作**线段**。\n\n**线段的特点**\n\n1. 线段是**直的**。\n2. 线段有**两个端点**。\n3. 线段**可以量出长度**。\n\n弯的线、只有一个端点的线、没有端点的线，都不是线段。\n\n**画线段**：用尺子，从 0 刻度点一个点，到要画的长度再点一个点，把两点连起来。例如画 4 厘米的线段：从 0 画到 4。\n\n**两点之间能画几条线段？** 只能画 **1 条**。\n\n**数线段**\n\n一条线段上有 3 个点 A、B、C（A、C 是两头）：线段有 AB、BC、AC，共 **3 条**。\n\n有 4 个点时：$3+2+1=6$（条）。\n\n**方法**：从第一个点出发，依次连后面的点，再从第二个点出发……这样不重复、不遗漏。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "一条线段有 ____ 个端点。",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "线段有两个端点。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "下面关于线段的说法，正确的是",
+     "choices": [
+      "线段是弯的",
+      "线段有一个端点",
+      "线段可以量出长度",
+      "线段可以无限延长"
+     ],
+     "answer": 2,
+     "explain": "线段是直的、有两个端点、可以量出长度。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "图中的 AB 是一条线段吗？",
+     "svg": "<svg viewBox=\"0 0 300 60\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"30\" x2=\"270\" y2=\"30\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"30\" y1=\"22\" x2=\"30\" y2=\"38\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"270\" y1=\"22\" x2=\"270\" y2=\"38\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"30\" y=\"55\" font-size=\"14\" text-anchor=\"middle\">A</text><text x=\"270\" y=\"55\" font-size=\"14\" text-anchor=\"middle\">B</text></svg>",
+     "choices": [
+      "是，因为它是直的，有两个端点",
+      "不是，因为它太长了"
+     ],
+     "answer": 0,
+     "explain": "AB 是直的，有两个端点 A 和 B，是线段。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "经过两个点，能画 ____ 条线段。",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1",
+     "explain": "两点之间只能画一条线段。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一条线段上一共有 3 个点（包括两个端点），这些点之间一共能数出 ____ 条线段。",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "2+1",
+     "explain": "AB、BC、AC，共 3 条。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "一条线段上一共有 4 个点（包括两个端点），这些点之间一共能数出 ____ 条线段。",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "3+2+1",
+     "explain": "$3+2+1=6$（条）。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "一个三角形有 ____ 条边，每条边都是一条线段。",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "3",
+     "explain": "三角形由 3 条线段围成。",
+     "difficulty": 2
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一条线段上一共有 {n} 个点（包括两个端点），这些点之间一共能数出 ____ 条线段。",
+     "vars": {
+      "n": [
+       3,
+       6
+      ]
+     },
+     "answer": "n*(n-1)/2",
+     "answerKind": "number",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g2au01p04",
+   "title": "选择单位和长度计算",
+   "prereq": [
+    "g2au01p02"
+   ],
+   "keywords": [
+    "选择合适的长度单位 米 厘米",
+    "长度单位 填单位 二年级",
+    "长度的加减 解决问题"
+   ],
+   "lesson": "**选择合适的单位**\n\n- 比较短的东西用**厘米**：铅笔长 18 厘米，课本宽 19 厘米。\n- 比较长的东西用**米**：教室长 9 米，旗杆高 12 米。\n\n想一想：1 厘米大约一个指头宽，1 米大约张开双臂那么长。\n\n“小明身高 130 ____”应该填**厘米**（130 米比楼还高，不对）。也可以说 1 米 30 厘米。\n\n**长度的计算**：单位相同才能直接加减。\n\n**例1** 一根绳子长 45 厘米，另一根长 30 厘米，一共长多少？\n\n$45+30=75$（厘米）。\n\n**例2** 一条彩带长 1 米，用去 40 厘米，还剩多少？\n\n先换成相同单位：1 米 = 100 厘米。$100-40=60$（厘米）。\n\n**例3** 小红身高 125 厘米，小明比小红高 8 厘米，小明身高多少？\n\n$125+8=133$（厘米）。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "一支铅笔长 18 ____",
+     "choices": [
+      "厘米",
+      "米"
+     ],
+     "answer": 0,
+     "explain": "铅笔比较短，用厘米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "一棵大树高 8 ____",
+     "choices": [
+      "厘米",
+      "米"
+     ],
+     "answer": 1,
+     "explain": "大树很高，8 厘米太短了，应该是 8 米。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "小明的身高是 130 ____",
+     "choices": [
+      "厘米",
+      "米"
+     ],
+     "answer": 0,
+     "explain": "130 米比高楼还高，应该是 130 厘米。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "一根绳子长 45 厘米，另一根长 30 厘米，两根一共长 ____ 厘米。",
+     "answer": "75",
+     "answerKind": "number",
+     "verify": "45+30",
+     "explain": "$45+30=75$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一条彩带长 1 米，用去 40 厘米，还剩 ____ 厘米。",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "100-40",
+     "explain": "1 米 = 100 厘米，$100-40=60$（厘米）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "一张课桌高 70 厘米，比椅子高 30 厘米。椅子高 ____ 厘米。",
+     "answer": "40",
+     "answerKind": "number",
+     "verify": "70-30",
+     "explain": "课桌比椅子高，椅子矮：$70-30=40$（厘米）。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "小红身高 1 米 25 厘米，小明比小红高 8 厘米。小明身高 ____ 厘米。",
+     "answer": "133",
+     "answerKind": "number",
+     "verify": "125+8",
+     "explain": "1 米 25 厘米 = 125 厘米，$125+8=133$（厘米）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一根绳子长 {a} 厘米，另一根长 {b} 厘米，两根一共长 ____ 厘米。",
+     "vars": {
+      "j": [
+       1,
+       5
+      ],
+      "b": [
+       11,
+       49
+      ]
+     },
+     "let": {
+      "a": "10*j"
+     },
+     "answer": "a + b",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "一根绳子长 {a} 厘米，剪去 {b} 厘米，还剩 ____ 厘米。",
+     "vars": {
+      "a": [
+       30,
+       90
+      ],
+      "b": [
+       2,
+       9
+      ]
+     },
+     "answer": "a - b",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  }
+ ]
+}

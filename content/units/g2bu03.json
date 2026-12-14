@@ -1,0 +1,316 @@
+{
+ "unit": "g2bu03",
+ "points": [
+  {
+   "id": "g2bu03p01",
+   "title": "轴对称图形",
+   "prereq": [],
+   "keywords": [
+    "轴对称图形 对称轴",
+    "二年级 图形的运动 对折 完全重合"
+   ],
+   "lesson": "把一张纸对折，剪出一个图形，打开后，左右两边一模一样。\n\n**轴对称图形：** 一个图形沿一条直线**对折**，两边能够**完全重合**，这个图形就是轴对称图形。\n那条折痕所在的直线，叫做**对称轴**。\n\n**常见的轴对称图形：**\n- 长方形：有 **2** 条对称轴。\n- 正方形：有 **4** 条对称轴。\n- 圆：有**无数条**对称轴。\n- 一般的平行四边形：找不到这样的折痕，**不是**轴对称图形。\n\n生活中，蝴蝶、树叶、汉字\"王\"\"中\"、字母 A，都是轴对称的。\n\n判断方法：想象沿一条线对折，看两边能不能完全重合。",
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 150\" width=\"200\" height=\"150\"><polygon points=\"100,15 170,130 30,130\" fill=\"#9cf\" stroke=\"#036\" stroke-width=\"2\"/><line x1=\"100\" y1=\"5\" x2=\"100\" y2=\"145\" stroke=\"#c00\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"106\" y=\"145\" font-size=\"14\">对称轴</text></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "把一个图形沿一条直线对折，两边能完全重合，这个图形叫",
+     "choices": [
+      "轴对称图形",
+      "平移图形",
+      "旋转图形",
+      "三角形"
+     ],
+     "answer": 0,
+     "explain": "这是轴对称图形的意思，折痕所在直线叫对称轴。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "下面哪个汉字是轴对称图形？",
+     "choices": [
+      "王",
+      "你",
+      "我",
+      "好"
+     ],
+     "answer": 0,
+     "explain": "“王”沿竖直的中线对折，两边能完全重合。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "下面哪个大写字母是轴对称图形？",
+     "choices": [
+      "F",
+      "A",
+      "G",
+      "R"
+     ],
+     "answer": 1,
+     "explain": "A 沿竖直的中线对折，两边能完全重合。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下面哪个图形不是轴对称图形？",
+     "choices": [
+      "长方形",
+      "正方形",
+      "圆",
+      "一般的平行四边形"
+     ],
+     "answer": 3,
+     "explain": "一般的平行四边形怎么对折，两边都不能完全重合。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一个长方形有 ____ 条对称轴。",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "沿上下两边中点的连线对折、沿左右两边中点的连线对折，一共 2 条。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "一个正方形有 ____ 条对称轴。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "4",
+     "explain": "横着中线、竖着中线、两条对角线，一共 4 条。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "一个圆有几条对称轴？",
+     "choices": [
+      "1 条",
+      "2 条",
+      "4 条",
+      "无数条"
+     ],
+     "answer": 3,
+     "explain": "沿任何一条经过圆心的直线对折，两边都能完全重合，所以有无数条。",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g2bu03p02",
+   "title": "平移和旋转",
+   "prereq": [
+    "g2bu03p01"
+   ],
+   "keywords": [
+    "平移 旋转 生活现象",
+    "二年级 图形的运动 平移和旋转"
+   ],
+   "lesson": "物体运动的方式有很多，今天认识两种。\n\n**平移：** 物体沿着直线移动，**方向不变**。\n比如：电梯上下、推拉窗户、拉抽屉、升国旗、火车在笔直的铁轨上开。\n\n**旋转：** 物体绕着一个点或一条轴**转动**。\n比如：风车转、电风扇转、钟表的指针走、拧水龙头、荡秋千。\n\n**平移的特点：** 平移后，图形的**形状、大小、方向都不变**，只是**位置**变了。\n所以字母 b 向右平移，还是 b，不会变成 d。\n\n判断方法：看它是\"直直地滑过去\"（平移），还是\"绕着一个地方转\"（旋转）。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "电梯上下运动是",
+     "choices": [
+      "平移",
+      "旋转"
+     ],
+     "answer": 0,
+     "explain": "电梯沿直线上下移动，方向不变，是平移。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "风车转动是",
+     "choices": [
+      "平移",
+      "旋转"
+     ],
+     "answer": 1,
+     "explain": "风车绕着中间的点转动，是旋转。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "下面哪个是旋转现象？",
+     "choices": [
+      "推拉窗户",
+      "拧开水龙头",
+      "拉抽屉",
+      "升国旗"
+     ],
+     "answer": 1,
+     "explain": "拧水龙头时，开关绕着中间转动，是旋转。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下面哪个是平移现象？",
+     "choices": [
+      "钟表的指针走动",
+      "汽车方向盘转动",
+      "火车在笔直的铁轨上行驶",
+      "电风扇扇叶转动"
+     ],
+     "answer": 2,
+     "explain": "火车沿直的铁轨前进，方向不变，是平移。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "荡秋千是",
+     "choices": [
+      "平移",
+      "旋转"
+     ],
+     "answer": 1,
+     "explain": "秋千绕着上面的横杆来回转动，是旋转。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "一个图形平移以后，和原来相比",
+     "choices": [
+      "形状、大小不变，位置变了",
+      "形状变了",
+      "大小变了",
+      "左右翻过来了"
+     ],
+     "answer": 0,
+     "explain": "平移只改变位置，形状、大小、方向都不变。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "把字母“b”沿直线向右平移，得到的是",
+     "choices": [
+      "b",
+      "d",
+      "p",
+      "q"
+     ],
+     "answer": 0,
+     "explain": "平移不改变方向，所以还是 b。",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "g2bu03p03",
+   "title": "在方格纸上平移",
+   "prereq": [
+    "g2bu03p02"
+   ],
+   "keywords": [
+    "方格纸 平移几格",
+    "二年级 平移 对应点 数格子"
+   ],
+   "lesson": "在方格纸上，图形平移了几格，怎么数？\n\n**方法：找对应点。**\n1. 在原来的图形上选一个点，比如左下角。\n2. 找到平移后图形上**同一个位置**的点。\n3. 数这个点移动了几格。\n\n**例** 看图，蓝色正方形向右平移到橙色正方形的位置。\n看两个正方形的左下角：蓝色的左下角向右数 **5 格**，才到橙色的左下角，所以向右平移了 5 格。\n\n**易错：** 不能只数两个图形**中间空着的格子**。中间空的是 3 格，但实际平移了 5 格。\n\n平移的方向也要说清楚：向上、向下、向左还是向右。",
+   "diagram": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 98\" width=\"242\" height=\"98\"><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"1\" x2=\"25\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"49\" y1=\"1\" x2=\"49\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"73\" y1=\"1\" x2=\"73\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"97\" y1=\"1\" x2=\"97\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"121\" y1=\"1\" x2=\"121\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"145\" y1=\"1\" x2=\"145\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"169\" y1=\"1\" x2=\"169\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"193\" y1=\"1\" x2=\"193\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"217\" y1=\"1\" x2=\"217\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"241\" y1=\"1\" x2=\"241\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"1\" x2=\"241\" y2=\"1\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"25\" x2=\"241\" y2=\"25\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"49\" x2=\"241\" y2=\"49\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"73\" x2=\"241\" y2=\"73\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"97\" x2=\"241\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"25\" y=\"25\" width=\"48\" height=\"48\" fill=\"#9cf\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"145\" y=\"25\" width=\"48\" height=\"48\" fill=\"#fc9\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/></svg>",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "数一个图形平移了几格，正确的方法是",
+     "choices": [
+      "找一个对应点，数这个点移动了几格",
+      "数两个图形中间空了几格",
+      "数图形自己占了几格"
+     ],
+     "answer": 0,
+     "explain": "要找对应点，数对应点移动的格数。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一个三角形的一个顶点原来在第 2 格，向右平移后，这个顶点到了第 7 格。三角形向右平移了 ____ 格。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "7-2",
+     "explain": "7-2=5（格）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "一个图形向上平移了 3 格，接着又向上平移了 2 格，一共向上平移了 ____ 格。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "3+2",
+     "explain": "3+2=5（格）。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "看图，蓝色正方形向右平移到橙色正方形的位置，向右平移了 ____ 格。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "5",
+     "explain": "找对应点：蓝色正方形的左下角向右数 5 格，到橙色正方形的左下角，所以平移了 5 格。不能只数中间的 3 个空格。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 98\" width=\"242\" height=\"98\"><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"1\" x2=\"25\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"49\" y1=\"1\" x2=\"49\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"73\" y1=\"1\" x2=\"73\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"97\" y1=\"1\" x2=\"97\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"121\" y1=\"1\" x2=\"121\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"145\" y1=\"1\" x2=\"145\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"169\" y1=\"1\" x2=\"169\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"193\" y1=\"1\" x2=\"193\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"217\" y1=\"1\" x2=\"217\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"241\" y1=\"1\" x2=\"241\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"1\" x2=\"241\" y2=\"1\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"25\" x2=\"241\" y2=\"25\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"49\" x2=\"241\" y2=\"49\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"73\" x2=\"241\" y2=\"73\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"97\" x2=\"241\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"25\" y=\"25\" width=\"48\" height=\"48\" fill=\"#9cf\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"145\" y=\"25\" width=\"48\" height=\"48\" fill=\"#fc9\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "一个点先向右平移 4 格，再向左平移 1 格，相当于向右平移了 ____ 格。",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "4-1",
+     "explain": "向右 4 格再退回 1 格，4-1=3（格）。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "看图，蓝色正方形向上平移到橙色正方形的位置，向上平移了 ____ 格。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "4",
+     "explain": "找对应点：蓝色正方形的左上角向上数 4 格，到橙色正方形的左上角，所以平移了 4 格。中间只空 2 格，不能只数空格。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 122 194\" width=\"122\" height=\"194\"><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"25\" y1=\"1\" x2=\"25\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"49\" y1=\"1\" x2=\"49\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"73\" y1=\"1\" x2=\"73\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"97\" y1=\"1\" x2=\"97\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"121\" y1=\"1\" x2=\"121\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"1\" x2=\"121\" y2=\"1\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"25\" x2=\"121\" y2=\"25\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"49\" x2=\"121\" y2=\"49\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"73\" x2=\"121\" y2=\"73\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"97\" x2=\"121\" y2=\"97\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"121\" x2=\"121\" y2=\"121\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"145\" x2=\"121\" y2=\"145\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"169\" x2=\"121\" y2=\"169\" stroke=\"#bbb\" stroke-width=\"1\"/><line x1=\"1\" y1=\"193\" x2=\"121\" y2=\"193\" stroke=\"#bbb\" stroke-width=\"1\"/><rect x=\"25\" y=\"121\" width=\"48\" height=\"48\" fill=\"#9cf\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"25\" y=\"25\" width=\"48\" height=\"48\" fill=\"#fc9\" fill-opacity=\"0.5\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个点原来在第 {p} 格，向右平移后到了第 {r} 格，向右平移了 ____ 格。",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "c": [
+       2,
+       8
+      ]
+     },
+     "let": {
+      "r": "p+c"
+     },
+     "answer": "c",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  }
+ ]
+}

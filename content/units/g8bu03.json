@@ -1,0 +1,625 @@
+{
+ "unit": "g8bu03",
+ "points": [
+  {
+   "id": "g8bu03p01",
+   "title": "平行四边形的性质",
+   "prereq": [],
+   "keywords": [
+    "平行四边形的性质 对边相等 对角相等",
+    "平行四边形对角线互相平分"
+   ],
+   "lesson": "两组对边分别平行的四边形叫**平行四边形**，记作\"▱ABCD\"。\n\n**性质**（从边、角、对角线三方面记）：\n- 边：两组对边分别**平行且相等**；\n- 角：对角**相等**，邻角**互补**（和为 180°）；\n- 对角线：**互相平分**。\n\n另外，两条平行线之间的距离处处相等。\n\n**例1** 在 ▱ABCD 中，∠A=70°，求 ∠B、∠C。\n\n解：邻角互补，∠B=180°−70°=110°；对角相等，∠C=∠A=70°。\n\n**例2** ▱ABCD 的周长为 30，AB=6，求 BC。\n\n解：AB+BC 是周长的一半，BC=15−6=9。\n\n**例3** ▱ABCD 的对角线交于点 O，AC=10，BD=16，AB=7，求 △OAB 的周长。\n\n解：对角线互相平分，OA=5，OB=8，周长 $=5+8+7=20$。\n\n**常见结论**：在 ▱ABCD 中，若 AE 平分 ∠BAD 交 BC 于 E，则因 AD∥BC，∠DAE=∠AEB，又 ∠DAE=∠BAE，所以 ∠BAE=∠AEB，BE=AB，△ABE 是等腰三角形。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "在 ▱ABCD 中，∠A=65°，则 ∠C= ____°",
+     "answer": "65",
+     "answerKind": "number",
+     "verify": "65",
+     "explain": "平行四边形对角相等。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "在 ▱ABCD 中，∠A=65°，则 ∠B= ____°",
+     "answer": "115",
+     "answerKind": "number",
+     "verify": "180-65",
+     "explain": "邻角互补：180°−65°=115°。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "▱ABCD 的周长为 30，AB=6，则 BC= ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "30/2-6",
+     "explain": "AB+BC=15，BC=9。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "下列性质中，平行四边形不一定具有的是",
+     "choices": [
+      "对边相等",
+      "对角相等",
+      "对角线互相平分",
+      "对角线相等"
+     ],
+     "answer": 3,
+     "explain": "对角线相等是矩形的性质，一般平行四边形不具有。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "在 ▱ABCD 中，∠A+∠C=140°，则 ∠B= ____°",
+     "answer": "110",
+     "answerKind": "number",
+     "verify": "180-140/2",
+     "explain": "∠A=∠C=70°，∠B=180°−70°=110°。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "▱ABCD 的对角线交于点 O，AC=10，BD=16，AB=7，则 △OAB 的周长为 ____",
+     "answer": "20",
+     "answerKind": "number",
+     "verify": "10/2+16/2+7",
+     "explain": "OA=5，OB=8，周长 $=5+8+7=20$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "在 ▱ABCD 中，AE 平分 ∠BAD 交 BC 于点 E，AB=4，AD=7，则 EC= ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "7-4",
+     "explain": "∠BAE=∠DAE=∠AEB，所以 BE=AB=4，BC=AD=7，EC=7−4=3。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "在 ▱ABCD 中，∠A={a}°，则 ∠B= ____°",
+     "vars": {
+      "a": [
+       30,
+       150
+      ]
+     },
+     "where": "a != 90",
+     "answer": "180-a",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "▱ABCD 的周长为 {p}，AB={m}，则 BC= ____",
+     "vars": {
+      "m": [
+       2,
+       15
+      ],
+      "k": [
+       2,
+       15
+      ]
+     },
+     "let": {
+      "p": "2*(m+k)"
+     },
+     "answer": "k",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "g8bu03p02",
+   "title": "平行四边形的判定与三角形的中位线",
+   "prereq": [
+    "g8bu03p01"
+   ],
+   "keywords": [
+    "平行四边形的判定方法",
+    "三角形中位线定理"
+   ],
+   "lesson": "**平行四边形的判定**（满足任意一条即可）：\n1. 两组对边分别平行；\n2. 两组对边分别相等；\n3. **一组对边平行且相等**；\n4. 两组对角分别相等；\n5. 对角线互相平分。\n\n注意：\"一组对边平行，另一组对边相等\"不能判定（可能是等腰梯形）。\n\n**三角形的中位线**：连接三角形两边中点的线段。\n\n**中位线定理**：三角形的中位线平行于第三边，并且等于第三边的一半。\n\n**例1** △ABC 中，D、E 分别是 AB、AC 的中点，BC=10，∠B=70°，求 DE 和 ∠ADE。\n\n解：$DE=\\frac12BC=5$；DE∥BC，∠ADE=∠B=70°。\n\n**例2** △ABC 的周长为 24，顺次连接三边中点得到的三角形周长是多少？\n\n解：新三角形每条边都是原三角形一条边的一半，周长为 12。\n\n**例3** 四边形 ABCD 的对角线 AC=8，BD=6，E、F、G、H 是各边中点，四边形 EFGH 的周长是多少？\n\n解：EF、GH 都等于 $\\frac12AC=4$，FG、HE 都等于 $\\frac12BD=3$，周长为 14。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列条件中，能判定四边形 ABCD 是平行四边形的是",
+     "choices": [
+      "AB∥CD，AD=BC",
+      "AB∥CD，AB=CD",
+      "AB=CD，AD∥BC",
+      "∠A=∠B，∠C=∠D"
+     ],
+     "answer": 1,
+     "explain": "一组对边平行且相等的四边形是平行四边形；A、C 可能是等腰梯形，D 也不能判定。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "四边形 ABCD 的对角线交于点 O，下列条件能判定它是平行四边形的是",
+     "choices": [
+      "OA=OC，OB=OD",
+      "OA=OB，OC=OD",
+      "AC=BD",
+      "AC⊥BD"
+     ],
+     "answer": 0,
+     "explain": "对角线互相平分的四边形是平行四边形。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "△ABC 中，D、E 分别是 AB、AC 的中点，BC=10，则 DE= ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "10/2",
+     "explain": "中位线等于第三边的一半。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "△ABC 中，D、E 分别是 AB、AC 的中点，∠B=70°，则 ∠ADE= ____°",
+     "answer": "70",
+     "answerKind": "number",
+     "verify": "70",
+     "explain": "DE∥BC，同位角相等，∠ADE=∠B=70°。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "△ABC 的周长为 24，顺次连接它三边的中点所得三角形的周长为 ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "24/2",
+     "explain": "三条中位线分别等于三边的一半，周长为 12。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "四边形 ABCD 中，AB∥CD，AB=2x+1，CD=x+4。当 x= ____ 时，四边形 ABCD 是平行四边形",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(Eq(2*x+1,x+4),x)[0]",
+     "explain": "一组对边平行且相等即可，2x+1=x+4，x=3。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "四边形 ABCD 的对角线 AC=8，BD=6，E、F、G、H 分别是 AB、BC、CD、DA 的中点，则四边形 EFGH 的周长为 ____",
+     "answer": "14",
+     "answerKind": "number",
+     "verify": "8+6",
+     "explain": "EF=GH=$\\frac12AC=4$，FG=HE=$\\frac12BD=3$，周长 14。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "△ABC 中，D、E 分别是 AB、AC 的中点，BC={b}，则 DE= ____",
+     "vars": {
+      "k": [
+       2,
+       20
+      ]
+     },
+     "let": {
+      "b": "2*k"
+     },
+     "answer": "k",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "四边形 ABCD 的对角线 AC={p}，BD={q}，顺次连接各边中点得到的四边形的周长为 ____",
+     "vars": {
+      "p": [
+       4,
+       20
+      ],
+      "q": [
+       4,
+       20
+      ]
+     },
+     "answer": "p+q",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g8bu03p03",
+   "title": "矩形",
+   "prereq": [
+    "g8bu03p01"
+   ],
+   "keywords": [
+    "矩形的性质 对角线相等",
+    "直角三角形斜边上的中线等于斜边一半"
+   ],
+   "lesson": "有一个角是直角的平行四边形叫**矩形**（长方形）。\n\n**性质**：除平行四边形的全部性质外，还有\n- 四个角都是直角；\n- **对角线相等**（且互相平分）。\n\n**重要推论**：直角三角形斜边上的中线等于斜边的一半。\n\n**判定**：有一个角是直角的平行四边形；对角线相等的平行四边形；有三个角是直角的四边形。\n\n**例1** 矩形 ABCD 的对角线交于 O，∠AOB=60°，AB=4，求 BD。\n\n解：OA=OB，又 ∠AOB=60°，△AOB 是等边三角形，OB=AB=4，BD=2OB=8。\n\n**例2** 矩形纸片 ABCD 中 AB=8，AD=6，折叠使点 B 与点 D 重合，折痕交 AB 于 E，求 AE。\n\n解：设 AE=x，则 ED=EB=8−x。在 Rt△ADE 中，$x^2+6^2=(8-x)^2$，解得 $x=\\frac74$。\n\n折叠问题的关键：折叠前后对应线段相等，再找直角三角形用勾股定理列方程。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "矩形具有而一般平行四边形不一定具有的性质是",
+     "choices": [
+      "对角线相等",
+      "对边相等",
+      "对角相等",
+      "对角线互相平分"
+     ],
+     "answer": 0,
+     "explain": "对角线相等是矩形特有的性质。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "直角三角形斜边长为 10，则斜边上的中线长为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "10/2",
+     "explain": "斜边上的中线等于斜边的一半。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "矩形 ABCD 中，AB=6，BC=8，对角线交于点 O，则 OA= ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "sqrt(6**2+8**2)/2",
+     "explain": "对角线 $AC=\\sqrt{36+64}=10$，OA=5。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "矩形 ABCD 的对角线交于点 O，∠AOB=60°，AB=4，则 BD= ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*4",
+     "explain": "OA=OB 且 ∠AOB=60°，△AOB 等边，OB=4，BD=8。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "下列条件中，能判定 ▱ABCD 是矩形的是",
+     "choices": [
+      "AC=BD",
+      "AB=BC",
+      "AC⊥BD",
+      "AC 平分 ∠BAD"
+     ],
+     "answer": 0,
+     "explain": "对角线相等的平行四边形是矩形；B、C、D 判定的是菱形。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "在 △ABC 中，∠ACB=90°，D 是 AB 的中点，∠A=35°，则 ∠BCD= ____°",
+     "answer": "55",
+     "answerKind": "number",
+     "verify": "90-35",
+     "explain": "CD=BD=$\\frac12AB$，∠BCD=∠B=90°−35°=55°。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "矩形纸片 ABCD 中，AB=8，AD=6，折叠纸片使点 B 与点 D 重合，折痕交 AB 于点 E，则 AE= ____",
+     "answer": "7/4",
+     "answerKind": "number",
+     "verify": "solve(Eq(x**2+36,(8-x)**2),x)[0]",
+     "explain": "设 AE=x，ED=EB=8−x，$x^2+36=(8-x)^2$，$x=\\frac74$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "直角三角形斜边长为 {c}，则斜边上的中线长为 ____",
+     "vars": {
+      "c": [
+       4,
+       30
+      ]
+     },
+     "answer": "c/2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "矩形的长为 {a}，宽为 {b}，则它的对角线长为 ____",
+     "vars": {
+      "m": [
+       2,
+       5
+      ],
+      "n": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "a": "m^2-n^2",
+      "b": "2*m*n",
+      "c": "m^2+n^2"
+     },
+     "where": "n < m",
+     "answer": "c",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g8bu03p04",
+   "title": "菱形",
+   "prereq": [
+    "g8bu03p01"
+   ],
+   "keywords": [
+    "菱形的性质 对角线互相垂直",
+    "菱形面积 对角线乘积的一半"
+   ],
+   "lesson": "有一组邻边相等的平行四边形叫**菱形**。\n\n**性质**：除平行四边形的性质外，还有\n- 四条边都相等；\n- **对角线互相垂直**，并且每条对角线平分一组对角。\n\n**面积**：$S=\\frac12\\times$ 两条对角线的乘积（也等于底×高）。\n\n**判定**：一组邻边相等的平行四边形；对角线互相垂直的平行四边形；四条边都相等的四边形。\n\n**例1** 菱形两条对角线长为 6 和 8，求边长、面积和高。\n\n解：对角线互相垂直平分，半条对角线为 3 和 4，边长 $=\\sqrt{9+16}=5$；面积 $=\\frac12\\times6\\times8=24$；高 $=24\\div5=\\frac{24}{5}$。\n\n**例2** 菱形 ABCD 中 ∠ABC=60°，边长为 4，求对角线 AC。\n\n解：AB=BC 且 ∠ABC=60°，△ABC 是等边三角形，AC=4。\n\n菱形的对角线把它分成四个全等的直角三角形，很多计算都在这些直角三角形里完成。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "菱形具有而矩形不一定具有的性质是",
+     "choices": [
+      "对角线互相垂直",
+      "对角线相等",
+      "对角线互相平分",
+      "对角相等"
+     ],
+     "answer": 0,
+     "explain": "对角线互相垂直是菱形的性质；对角线相等是矩形的性质。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "菱形的两条对角线长分别为 6 和 8，则它的面积为 ____",
+     "answer": "24",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*6*8",
+     "explain": "$\\frac12\\times6\\times8=24$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "菱形的两条对角线长分别为 6 和 8，则它的边长为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "sqrt(3**2+4**2)",
+     "explain": "$\\sqrt{3^2+4^2}=5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "菱形的边长为 5，一条对角线长为 6，则另一条对角线长为 ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*sqrt(5**2-3**2)",
+     "explain": "半条对角线为 3，另一半 $\\sqrt{25-9}=4$，另一条对角线为 8。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "菱形 ABCD 中，∠ABC=60°，边长为 4，则对角线 AC= ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "4",
+     "explain": "△ABC 是等边三角形，AC=AB=4。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "下列条件中，能判定 ▱ABCD 是菱形的是",
+     "choices": [
+      "AC⊥BD",
+      "AC=BD",
+      "∠A=90°",
+      "AB=CD"
+     ],
+     "answer": 0,
+     "explain": "对角线互相垂直的平行四边形是菱形。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "菱形的两条对角线长分别为 6 和 8，则菱形的高为 ____",
+     "answer": "24/5",
+     "answerKind": "number",
+     "verify": "Rational(24,5)",
+     "explain": "面积 24，边长 5，高 $=24\\div5=\\frac{24}{5}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "菱形的两条对角线长分别为 {p} 和 {q}，则它的面积为 ____",
+     "vars": {
+      "p": [
+       2,
+       20
+      ],
+      "q": [
+       2,
+       20
+      ]
+     },
+     "answer": "p*q/2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "菱形的两条对角线长分别为 {p} 和 {q}，则它的边长为 ____",
+     "vars": {
+      "m": [
+       2,
+       4
+      ],
+      "n": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "p": "2*(m^2-n^2)",
+      "q": "4*m*n"
+     },
+     "where": "n < m",
+     "answer": "m^2+n^2",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "g8bu03p05",
+   "title": "正方形",
+   "prereq": [
+    "g8bu03p03",
+    "g8bu03p04"
+   ],
+   "keywords": [
+    "正方形的性质与判定",
+    "正方形对角线 45度角"
+   ],
+   "lesson": "有一组邻边相等并且有一个角是直角的平行四边形叫**正方形**。正方形**既是矩形，又是菱形**，具有它们的全部性质：\n\n- 四条边相等，四个角都是直角；\n- 对角线**相等、互相垂直平分**，每条对角线平分一组对角（与边成 45°）。\n\n**判定**：先证是矩形再证邻边相等（或对角线垂直）；或先证是菱形再证有一个直角（或对角线相等）。\n\n**常用计算**：边长为 a，对角线为 $\\sqrt2a$；对角线为 d，面积为 $\\frac12d^2$。\n\n**例1** 正方形边长为 3，求对角线。\n\n解：$\\sqrt{9+9}=3\\sqrt2$。\n\n**例2** 正方形对角线长 4，求面积。\n\n解：面积 $=\\frac12\\times4\\times4=8$。\n\n**例3** 正方形 ABCD 中，E 在 BC 的延长线上，CE=AC，求 ∠E。\n\n解：∠ACB=45°，∠ACE=135°，CA=CE，所以 ∠E=(180°−135°)÷2=22.5°。\n\n注意：\"对角线互相垂直且相等的四边形\"不一定是正方形，还需要对角线互相平分。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "对角线相等且互相垂直平分的四边形是",
+     "choices": [
+      "矩形",
+      "菱形",
+      "正方形",
+      "一般平行四边形"
+     ],
+     "answer": 2,
+     "explain": "对角线互相平分是平行四边形，相等是矩形，垂直是菱形，合起来是正方形。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "正方形的边长为 3，则它的对角线长为 ____",
+     "answer": "3*sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(3**2+3**2)",
+     "explain": "$\\sqrt{3^2+3^2}=3\\sqrt2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "正方形的对角线长为 4，则它的面积为 ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*4**2",
+     "explain": "$\\frac12\\times4^2=8$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "正方形的周长为 20，则它的对角线长为 ____",
+     "answer": "5*sqrt(2)",
+     "answerKind": "number",
+     "verify": "5*sqrt(2)",
+     "explain": "边长为 5，对角线 $5\\sqrt2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "下列说法中，错误的是",
+     "choices": [
+      "对角线相等的菱形是正方形",
+      "有一个角是直角的菱形是正方形",
+      "对角线互相垂直的矩形是正方形",
+      "对角线互相垂直且相等的四边形是正方形"
+     ],
+     "answer": 3,
+     "explain": "对角线互相垂直且相等，但不互相平分的四边形不是正方形。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "正方形 ABCD 中，点 E 在 BC 的延长线上，且 CE=AC，则 ∠E= ____°",
+     "answer": "45/2",
+     "answerKind": "number",
+     "verify": "Rational(180-135,2)",
+     "explain": "∠ACE=180°−45°=135°，CA=CE，∠E=(180°−135°)÷2=22.5°。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "正方形 ABCD 的边长为 2，对角线交于点 O，P 是 AB 上任意一点，则 P 到 AC、BD 的距离之和为 ____",
+     "answer": "sqrt(2)",
+     "answerKind": "number",
+     "verify": "2*1/sqrt(2)",
+     "explain": "连接 PO，$S_{△AOB}=S_{△AOP}+S_{△BOP}=\\frac12OA\\cdot(d_1+d_2)$。$S_{△AOB}=1$，$OA=\\sqrt2$，所以 $d_1+d_2=\\frac{2}{\\sqrt2}=\\sqrt2$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "正方形的对角线长为 {d}，则它的面积为 ____",
+     "vars": {
+      "d": [
+       2,
+       20
+      ]
+     },
+     "answer": "d^2/2",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  }
+ ]
+}
