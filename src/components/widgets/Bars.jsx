@@ -31,6 +31,17 @@ function BarsInner({ q, disabled, onSubmit, value, solution }) {
   const down = i => e => { if (ro) return; e.currentTarget.setPointerCapture?.(e.pointerId); setDrag(i); setFrom(i, e); };
   const move = i => e => { if (drag === i) setFrom(i, e); };
   const up = () => setDrag(null);
+  // 键盘：上下键按刻度调高度（无障碍，也方便自测）
+  const key = i => e => {
+    const d = e.key === 'ArrowUp' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowDown' || e.key === 'ArrowLeft' ? -1 : 0;
+    if (!d || ro) return;
+    e.preventDefault();
+    setVals(a => a.map((x, j) => {
+      if (j !== i) return x;
+      const k = Math.round((x == null ? 0 : fnum(x)) / fnum(snap)) + d;
+      return fout(snap.mul(Math.max(0, Math.min(Math.round(max / fnum(snap)), k))));
+    }));
+  };
   const filled = missing.every(i => vals[i] != null);
   const submit = () => { setDone(true); onSubmit?.(vals); };
   const okAt = i => vals[i] != null && fr(vals[i]).equals(fr(q.answer[i]));
@@ -65,8 +76,9 @@ function BarsInner({ q, disabled, onSubmit, value, solution }) {
                 {v != null && line && <circle cx={cx0(i)} cy={y(v)} r={missing.includes(i) ? 7 : 5} fill={missing.includes(i) ? colorAt(i) : K.ink} />}
                 {v != null && <text x={cx0(i)} y={y(v) - 9} fontSize="13" textAnchor="middle" fill={missing.includes(i) ? colorAt(i) : K.mute} fontWeight={missing.includes(i) ? 600 : 400}>{String(v)}</text>}
                 <text x={cx0(i)} y={TOP + PH + 22} fontSize="13" textAnchor="middle" fill={K.ink}>{c}</text>
-                {edit && <rect x={AX + i * CW} y={TOP - 12} width={CW} height={PH + 12} fill="transparent" style={{ cursor: 'ns-resize' }}
-                  onPointerDown={down(i)} onPointerMove={move(i)} onPointerUp={up} onPointerCancel={up} />}
+                {edit && <rect x={AX + i * CW} y={TOP - 12} width={CW} height={PH + 12} fill="transparent" style={{ cursor: 'ns-resize', outline: 'none' }}
+                  role="slider" tabIndex={0} aria-label={c} aria-valuemin={0} aria-valuemax={max} aria-valuenow={v == null ? undefined : fnum(v)}
+                  onKeyDown={key(i)} onPointerDown={down(i)} onPointerMove={move(i)} onPointerUp={up} onPointerCancel={up} />}
               </g>
             );
           })}
