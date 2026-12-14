@@ -26,6 +26,14 @@ function VerticalInner({ q, disabled, onSubmit, value, solution }) {
     setCells(c => ({ ...c, [act.r]: arr }));
     const dir = R.dir === 'rtl' ? -1 : 1;
     for (let k = act.k + dir; k >= 0 && k < arr.length; k += dir) if (!arr[k]) { setAct({ r: act.r, k }); return; }
+    // 这一行往前没有空格了：跳到下一行第一个空格（按那一行的书写方向）
+    const all = { ...cells, [act.r]: arr };
+    for (let i = inputs.findIndex(r => r.id === act.r) + 1; i < inputs.length; i++) {
+      const N = inputs[i], a = all[N.id], ks = a.map((_, k) => k);
+      if (N.dir === 'rtl') ks.reverse();
+      const k = ks.find(j => !a[j]);
+      if (k != null) { setAct({ r: N.id, k }); return; }
+    }
   }
   function back() {
     if (!act) return;

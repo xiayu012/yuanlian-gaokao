@@ -44,7 +44,7 @@ function OrderInner({ q, disabled, onSubmit, value, solution }) {
               <span className={cx(s.onum, mark && (posOk(i, n) ? s.onumOk : s.onumBad))}>{n + 1}</span>
               <span className={s.otext}><Rich inline text={q.steps[i]} /></span>
               {opts && (
-                <button type="button" className={cx(s.ochip, reasons[i] != null && s.ochipSet, mark && reasons[i] != null && (reasonOk(q, i, reasons[i]) ? s.ook : s.obad))}
+                <button type="button" className={cx(s.ochip, reasons[i] != null && s.ochipSet, mark && (reasonOk(q, i, reasons[i]) ? reasons[i] != null && s.ook : s.obad))}
                   onClick={e => { e.stopPropagation(); if (!ro) setOpen(open === i ? null : i); }}>
                   {reasons[i] != null ? opts[reasons[i]] : '理由'}
                 </button>
@@ -67,7 +67,7 @@ function OrderInner({ q, disabled, onSubmit, value, solution }) {
           ))}
         </div>
       )}
-      {!ro && <div className={s.bar}><Submit disabled={!seq.length} onClick={submit} /></div>}
+      {!ro && <div className={s.bar}><Submit disabled={seq.length < q.answer.length} onClick={submit} /></div>}
     </div>
   );
 }
