@@ -106,6 +106,59 @@
      ],
      "explain": "互余的两角中，一个角的正弦等于另一个角的余弦，$\\angle A=90^\\circ-40^\\circ=50^\\circ$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=3$，$BC=4$。",
+     "parts": [
+      {
+       "stem": "(1) $AB=$ ____",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "sqrt(3**2+4**2)"
+      },
+      {
+       "stem": "(2) $\\sin A=$ ____",
+       "type": "fill",
+       "answer": "4/5",
+       "answerKind": "number",
+       "verify": "Rational(4,5)"
+      },
+      {
+       "stem": "(3) $\\tan B=$ ____",
+       "type": "fill",
+       "answer": "3/4",
+       "answerKind": "number",
+       "verify": "Rational(3,4)"
+      }
+     ],
+     "answer": [
+      "5",
+      "4/5",
+      "3/4"
+     ],
+     "explain": "$AB=\\sqrt{3^2+4^2}=5$。$\\sin A=\\frac{\\text{对边}BC}{\\text{斜边}AB}=\\frac45$；$\\tan B=\\frac{\\text{对边}AC}{\\text{邻边}BC}=\\frac34$。",
+     "difficulty": 1,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "写出一个锐角 $\\alpha$ 的度数，使 $\\sin\\alpha>\\cos\\alpha$：$\\alpha=$ ____°",
+     "answer": "60",
+     "answerKind": "number",
+     "explain": "锐角范围内，$\\alpha$ 增大时 $\\sin\\alpha$ 增大、$\\cos\\alpha$ 减小，$45^\\circ$ 时两者相等。所以 $45^\\circ<\\alpha<90^\\circ$ 都可以。",
+     "difficulty": 2,
+     "form": "答案不唯一",
+     "accept": "v > 45 and v < 90",
+     "answerExample": "60",
+     "reject": [
+      "45",
+      "30",
+      "90"
+     ]
     }
    ],
    "templates": [
@@ -254,6 +307,39 @@
      "answer": 2,
      "explain": "两个非负数之和为 0，各自为 0：$\\sin A=\\frac{\\sqrt3}2$，$\\angle A=60^\\circ$；$\\tan B=1$，$\\angle B=45^\\circ$；$\\angle C=75^\\circ$，三个角都是锐角。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "计算：$\\sqrt{12}-2\\sin60^\\circ+|1-\\sqrt3|+(\\pi-3)^0=$ ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(12)-2*sin(pi/3)+Abs(1-sqrt(3))+(pi-3)**0",
+     "explain": "原式 $=2\\sqrt3-2\\times\\frac{\\sqrt3}{2}+(\\sqrt3-1)+1=2\\sqrt3$。",
+     "difficulty": 2,
+     "form": "实数运算"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "$\\tan30^\\circ$、$\\tan45^\\circ$、$\\tan60^\\circ$ 的值依次是 ____（用逗号隔开）",
+     "answer": "sqrt(3)/3,1,sqrt(3)",
+     "answerKind": "tuple",
+     "verify": "[tan(pi/6),tan(pi/4),tan(pi/3)]",
+     "explain": "$\\tan30^\\circ=\\frac{\\sqrt3}{3}$，$\\tan45^\\circ=1$，$\\tan60^\\circ=\\sqrt3$。",
+     "difficulty": 1,
+     "form": "填空"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "若 $\\sin(\\alpha+15^\\circ)=\\frac{\\sqrt3}{2}$，且 $\\alpha$ 为锐角，则 $\\alpha=$ ____°",
+     "answer": "45",
+     "answerKind": "number",
+     "verify": "60-15",
+     "explain": "$\\alpha+15^\\circ$ 在 $15^\\circ$ 到 $105^\\circ$ 之间，正弦为 $\\frac{\\sqrt3}2$ 的只有 $60^\\circ$，所以 $\\alpha=45^\\circ$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -382,6 +468,140 @@
      "verify": "solve(Eq(x+x/sqrt(3), 3+sqrt(3)), x)[0]",
      "explain": "设 $AD=h$，则 $BD=h$，$DC=\\frac{h}{\\tan60^\\circ}=\\frac{h}{\\sqrt3}$。$h+\\frac h{\\sqrt3}=3+\\sqrt3$，即 $h\\cdot\\frac{\\sqrt3+1}{\\sqrt3}=\\sqrt3(\\sqrt3+1)$，$h=3$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "在网格中，$\\triangle ABC$ 的顶点都在格点上。",
+     "parts": [
+      {
+       "stem": "(1) 作出 $\\triangle ABC$ 的高 $AD$（$D$ 在 $BC$ 上）。",
+       "type": "grid",
+       "grid": {
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         5
+        ]
+       },
+       "given": {
+        "points": [
+         {
+          "name": "A",
+          "at": [
+           3,
+           4
+          ]
+         },
+         {
+          "name": "B",
+          "at": [
+           0,
+           0
+          ]
+         },
+         {
+          "name": "C",
+          "at": [
+           7,
+           0
+          ]
+         }
+        ],
+        "polygons": [
+         [
+          "A",
+          "B",
+          "C"
+         ]
+        ]
+       },
+       "answer": {
+        "kind": "segment",
+        "segments": [
+         [
+          "A",
+          [
+           3,
+           0
+          ]
+         ]
+        ]
+       }
+      },
+      {
+       "stem": "(2) $\\tan B=$ ____",
+       "type": "fill",
+       "answer": "4/3",
+       "answerKind": "number",
+       "verify": "Rational(4,3)"
+      },
+      {
+       "stem": "(3) $\\sin C=$ ____",
+       "type": "fill",
+       "answer": "sqrt(2)/2",
+       "answerKind": "number",
+       "verify": "4/sqrt(4**2+4**2)"
+      }
+     ],
+     "answer": [
+      {
+       "kind": "segment",
+       "segments": [
+        [
+         "A",
+         [
+          3,
+          0
+         ]
+        ]
+       ]
+      },
+      "4/3",
+      "sqrt(2)/2"
+     ],
+     "explain": "(1) $BC$ 在水平格线上，过 $A$ 向下作竖直线段，垂足 $D(3,0)$。(2) $AD=4$，$BD=3$，$\\tan B=\\frac43$。(3) $CD=4$，$AC=\\sqrt{4^2+4^2}=4\\sqrt2$，$\\sin C=\\frac{AD}{AC}=\\frac{\\sqrt2}{2}$。",
+     "difficulty": 2,
+     "form": "作辅助线 + 计算"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle B=30^\\circ$，$\\angle C=45^\\circ$，$AC=2\\sqrt2$。（提示：作 $AD\\perp BC$ 于 $D$）",
+     "parts": [
+      {
+       "stem": "(1) $AD=$ ____",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "2*sqrt(2)*sin(pi/4)"
+      },
+      {
+       "stem": "(2) $BC=$ ____",
+       "type": "fill",
+       "answer": "2+2*sqrt(3)",
+       "answerKind": "number",
+       "verify": "2+2/tan(pi/6)"
+      },
+      {
+       "stem": "(3) $AB=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "2/sin(pi/6)"
+      }
+     ],
+     "answer": [
+      "2",
+      "2+2*sqrt(3)",
+      "4"
+     ],
+     "explain": "在 $\\mathrm{Rt}\\triangle ADC$ 中，$AD=CD=AC\\sin45^\\circ=2$。在 $\\mathrm{Rt}\\triangle ABD$ 中，$AB=\\frac{AD}{\\sin30^\\circ}=4$，$BD=\\frac{AD}{\\tan30^\\circ}=2\\sqrt3$，$BC=2+2\\sqrt3$。",
+     "difficulty": 2,
+     "form": "解答题（解三角形）"
     }
    ],
    "templates": [
@@ -533,6 +753,45 @@
      "verify": "12*sin(pi/3)",
      "explain": "$\\angle CAB=30^\\circ$，$\\angle ABC=120^\\circ$，所以 $\\angle ACB=30^\\circ$，$BC=AB=12$。作 $CD\\perp AB$ 于 D，$\\angle CBD=60^\\circ$，$CD=12\\sin60^\\circ=6\\sqrt3$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "为测量塔高 $AB$，在地面 $C$ 处测得塔顶 $A$ 的仰角为 $30^\\circ$，向塔前进 $20$ 米到达 $D$ 处，测得塔顶 $A$ 的仰角为 $60^\\circ$（$B$、$D$、$C$ 在同一直线上）。",
+     "parts": [
+      {
+       "stem": "(1) $D$ 到塔底 $B$ 的距离为 ____ 米",
+       "type": "fill",
+       "answer": "10",
+       "answerKind": "number",
+       "verify": "10"
+      },
+      {
+       "stem": "(2) 塔高 $AB=$ ____ 米",
+       "type": "fill",
+       "answer": "10*sqrt(3)",
+       "answerKind": "number",
+       "verify": "sqrt(3)*10"
+      }
+     ],
+     "answer": [
+      "10",
+      "10*sqrt(3)"
+     ],
+     "explain": "$\\angle ADB=60^\\circ$，$\\angle C=30^\\circ$，所以 $\\angle CAD=30^\\circ=\\angle C$，$AD=CD=20$。在 $\\mathrm{Rt}\\triangle ABD$ 中，$BD=20\\cos60^\\circ=10$，$AB=20\\sin60^\\circ=10\\sqrt3$。",
+     "difficulty": 3,
+     "form": "应用题（解直角三角形）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "一段斜坡的坡度 $i=1:\\sqrt3$，坡长为 $10$ 米，则斜坡的高度为 ____ 米",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "10*sin(pi/6)",
+     "explain": "坡度是铅直高度与水平宽度之比，$\\tan\\alpha=\\frac1{\\sqrt3}$，坡角 $30^\\circ$，高 $10\\sin30^\\circ=5$。",
+     "difficulty": 1,
+     "form": "应用题（解直角三角形）"
     }
    ],
    "templates": [

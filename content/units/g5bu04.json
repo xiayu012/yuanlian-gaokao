@@ -94,6 +94,74 @@
           "verify": "(1-Rational(1,4))*Rational(1,3)",
           "explain": "把蛋糕平均分成 4 份，小明吃 1 份，剩 3 份；小红吃了这 3 份中的 1 份，也就是整个蛋糕的 $\\frac{1}{4}$。",
           "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "numberline",
+          "stem": "在数轴上描出 $\\frac{3}{4}$ 和 $1\\frac{1}{2}$ 的位置。",
+          "range": [
+            0,
+            2
+          ],
+          "step": "1/4",
+          "answer": "{3/4,3/2}",
+          "explain": "把 0 到 1 平均分成 4 份，$\\frac34$ 在第 3 格；$1\\frac12$ 在 1 和 2 正中间。",
+          "difficulty": 2,
+          "form": "数轴"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "把一根绳子分成 5 段，每段是全长的 $\\frac{1}{5}$。",
+            "$\\frac{5}{8}$ 的分数单位是 $\\frac{1}{8}$，它有 5 个这样的分数单位。",
+            "单位“1”只能表示一个物体。"
+          ],
+          "answer": [
+            false,
+            true,
+            false
+          ],
+          "explain": "必须“平均”分；单位“1”也可以是一些物体组成的整体。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "一盒巧克力有 24 块，平均分给 6 个小朋友。",
+          "parts": [
+            {
+              "stem": "(1) 每人分得这盒巧克力的 ____（填分数）。",
+              "type": "fill",
+              "answer": "1/6",
+              "answerKind": "number",
+              "verify": "S(1)/S(6)"
+            },
+            {
+              "stem": "(2) 每人分得 ____ 块。",
+              "type": "fill",
+              "answer": "4",
+              "answerKind": "number",
+              "verify": "S(24)/S(6)"
+            },
+            {
+              "stem": "(3) 3 个小朋友一共分得这盒的 ____（填最简分数）。",
+              "type": "fill",
+              "answer": "1/2",
+              "answerKind": "number",
+              "verify": "S(3)/S(6)"
+            }
+          ],
+          "answer": [
+            "1/6",
+            "4",
+            "1/2"
+          ],
+          "explain": "平均分成 6 份，每份是 $\\frac16$，是 $24\\div6=4$ 块；3 份是 $\\frac36=\\frac12$。",
+          "difficulty": 2,
+          "form": "解决问题"
         }
       ]
     },
@@ -182,6 +250,104 @@
           "answer": 2,
           "explain": "都是最简分数，$20 = 2 \\times 2 \\times 5$ 只含质因数 2 和 5，$\\frac{7}{20} = 0.35$；3、6、9 都含有质因数 3。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "match",
+          "stem": "把相等的数连起来。",
+          "left": [
+            "$\\frac{3}{5}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{7}{8}$",
+            "$\\frac{3}{20}$"
+          ],
+          "right": [
+            "0.875",
+            "0.15",
+            "0.6",
+            "0.25"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explain": "分子除以分母：$3\\div5=0.6$，$1\\div4=0.25$，$7\\div8=0.875$，$3\\div20=0.15$。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stem": "下面的分数中，能化成有限小数的有哪些？",
+          "choices": [
+            "$\\frac{3}{8}$",
+            "$\\frac{5}{12}$",
+            "$\\frac{7}{25}$",
+            "$\\frac{4}{15}$",
+            "$\\frac{9}{12}$"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explain": "最简分数的分母只含质因数 2 和 5 才能化成有限小数。$\\frac{9}{12}=\\frac34$。",
+          "difficulty": 3,
+          "form": "填序号"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$7\\div 9=\\frac{9}{7}$",
+            "$0.45=\\frac{9}{20}$"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "被除数作分子，除数作分母：$7\\div9=\\frac79$。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "把 5 千克糖平均装在 8 个袋子里。",
+          "parts": [
+            {
+              "stem": "(1) 每袋装 ____ 千克（填分数）。",
+              "type": "fill",
+              "answer": "5/8",
+              "answerKind": "number",
+              "verify": "S(5)/S(8)"
+            },
+            {
+              "stem": "(2) 每袋装的糖占总量的 ____（填分数）。",
+              "type": "fill",
+              "answer": "1/8",
+              "answerKind": "number",
+              "verify": "S(1)/S(8)"
+            },
+            {
+              "stem": "(3) 每袋装的千克数化成小数是 ____",
+              "type": "fill",
+              "answer": "0.625",
+              "answerKind": "number",
+              "verify": "S(5)/S(8)"
+            }
+          ],
+          "answer": [
+            "5/8",
+            "1/8",
+            "0.625"
+          ],
+          "explain": "$5\\div8=\\frac58=0.625$（千克）；每袋是总量的 $\\frac18$。",
+          "difficulty": 2,
+          "form": "解决问题"
         }
       ],
       "templates": [
@@ -318,6 +484,58 @@
           "verify": "[k for k in range(1,20) if k<7 and k>=6][0]",
           "explain": "$\\frac{a}{7}$ 是真分数，$a<7$；$\\frac{a}{6}$ 是假分数，$a \\geq 6$。所以 $a=6$。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "multi",
+          "stem": "下面的分数中，是假分数的有哪些？",
+          "choices": [
+            "$\\frac{7}{7}$",
+            "$\\frac{5}{6}$",
+            "$\\frac{9}{4}$",
+            "$\\frac{11}{12}$",
+            "$\\frac{13}{10}$"
+          ],
+          "answer": [
+            0,
+            2,
+            4
+          ],
+          "explain": "分子大于或等于分母的分数是假分数。",
+          "difficulty": 1,
+          "form": "填序号"
+        },
+        {
+          "id": "q9",
+          "type": "numberline",
+          "stem": "在数轴上描出 $\\frac{5}{3}$ 和 $\\frac{7}{3}$ 的位置。",
+          "range": [
+            0,
+            3
+          ],
+          "step": "1/3",
+          "answer": "{5/3,7/3}",
+          "explain": "$\\frac53=1\\frac23$，$\\frac73=2\\frac13$。",
+          "difficulty": 2,
+          "form": "数轴"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "假分数都大于 1。",
+            "真分数都小于 1。",
+            "$3\\frac{1}{2}$ 化成假分数是 $\\frac{7}{2}$。"
+          ],
+          "answer": [
+            false,
+            true,
+            true
+          ],
+          "explain": "假分数大于或等于 1，如 $\\frac44=1$；$3\\frac12=\\frac{3\\times2+1}{2}=\\frac72$。",
+          "difficulty": 2,
+          "form": "判断"
         }
       ],
       "templates": [
@@ -466,6 +684,75 @@
           "verify": "gcd(24,18)",
           "explain": "边长既要是 24 的因数，又要是 18 的因数，最大是它们的最大公因数 6。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "match",
+          "stem": "把相等的分数连起来。",
+          "left": [
+            "$\\frac{2}{3}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{4}{5}$"
+          ],
+          "right": [
+            "$\\frac{16}{20}$",
+            "$\\frac{10}{15}$",
+            "$\\frac{15}{20}$"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "explain": "分子分母同时乘或除以同一个不为 0 的数，分数大小不变。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "分数的分子和分母同时加上同一个数，分数的大小不变。",
+            "$\\frac{14}{21}$ 约分后是 $\\frac{2}{3}$。",
+            "分子、分母都是质数的分数一定是最简分数。"
+          ],
+          "answer": [
+            false,
+            true,
+            false
+          ],
+          "explain": "如 $\\frac33$ 的分子分母都是质数但不是最简分数；约分要同时除以 7。",
+          "difficulty": 2,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "有 36 枝红花和 48 枝黄花，要扎成同样的花束，每束里红花和黄花的枝数分别相同，正好用完。",
+          "parts": [
+            {
+              "stem": "(1) 最多能扎 ____ 束。",
+              "type": "fill",
+              "answer": "12",
+              "answerKind": "number",
+              "verify": "gcd(36,48)"
+            },
+            {
+              "stem": "(2) 每束有红花 ____ 枝，黄花 ____ 枝。",
+              "type": "fill",
+              "answer": "3,4",
+              "answerKind": "tuple",
+              "verify": "[S(36)/gcd(36,48), S(48)/gcd(36,48)]"
+            }
+          ],
+          "answer": [
+            "12",
+            "3,4"
+          ],
+          "explain": "束数要同时是 36 和 48 的因数，最多是最大公因数 12；每束红花 3 枝、黄花 4 枝。",
+          "difficulty": 3,
+          "form": "解决问题"
         }
       ],
       "templates": [
@@ -620,6 +907,79 @@
           "verify": "lcm(4,6)+1",
           "explain": "这个数减去 1 后，既是 4 的倍数又是 6 的倍数，最小是 12，所以这个数最小是 $12+1=13$。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "choice",
+          "stem": "在 ○ 里应填什么？$\\frac{5}{6}$ ○ $\\frac{7}{9}$",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "通分：$\\frac{15}{18}>\\frac{14}{18}$。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q9",
+          "type": "choice",
+          "stem": "在 ○ 里应填什么？$\\frac{4}{7}$ ○ $\\frac{4}{9}$",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "分子相同，分母小的分数大。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "stem": "写出一个大于 $\\frac{2}{5}$ 而小于 $\\frac{3}{5}$ 的分数：____",
+          "answer": "1/2",
+          "answerKind": "number",
+          "accept": "v > 2/5 and v < 3/5",
+          "answerExample": "1/2",
+          "reject": [
+            "2/5",
+            "3/5",
+            "7/10"
+          ],
+          "explain": "通分成 $\\frac{4}{10}$ 和 $\\frac{6}{10}$，中间有 $\\frac{5}{10}=\\frac12$；也可以写 $\\frac{9}{20}$、$\\frac{11}{20}$ 等。",
+          "difficulty": 2,
+          "form": "答案不唯一"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "甲每 6 天去一次图书馆，乙每 9 天去一次。5 月 1 日两人在图书馆相遇。",
+          "parts": [
+            {
+              "stem": "(1) 至少再过 ____ 天两人再次在图书馆相遇。",
+              "type": "fill",
+              "answer": "18",
+              "answerKind": "number",
+              "verify": "lcm(6,9)"
+            },
+            {
+              "stem": "(2) 下一次相遇是 5 月 ____ 日。",
+              "type": "fill",
+              "answer": "19",
+              "answerKind": "number",
+              "verify": "1+lcm(6,9)"
+            }
+          ],
+          "answer": [
+            "18",
+            "19"
+          ],
+          "explain": "6 和 9 的最小公倍数是 18，再过 18 天，是 5 月 19 日。",
+          "difficulty": 2,
+          "form": "解决问题"
         }
       ],
       "templates": [

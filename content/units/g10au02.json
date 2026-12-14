@@ -110,6 +110,51 @@
      "answer": 0,
      "explain": "分子有理化：$a=\\frac{1}{\\sqrt6+\\sqrt5}$，$b=\\frac{1}{\\sqrt7+\\sqrt6}$，分母 $\\sqrt6+\\sqrt5<\\sqrt7+\\sqrt6$，所以 $a>b$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "已知 $a>b>0$，$c<0$，则下列不等式一定成立的是",
+     "choices": [
+      "$\\frac ac<\\frac bc$",
+      "$ac^2>bc^2$",
+      "$a-c<b-c$",
+      "$\\frac1a>\\frac1b$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "A：$a>b$ 两边同除以负数 $c$，不等号变向，正确。B：$c^2>0$，正确。C：$a-c>b-c$，错。D：$a>b>0$ 时 $\\frac1a<\\frac1b$，错。",
+     "difficulty": 2,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "已知 $1<a<3$，$-2<b<1$，则 $a-b$ 的取值范围是 ____",
+     "answer": "(0,5)",
+     "answerKind": "interval",
+     "explain": "$-1<-b<2$，与 $1<a<3$ 相加得 $0<a-b<5$。注意不能直接用 $a$ 的范围减 $b$ 的范围。",
+     "difficulty": 2,
+     "form": "填空（区间）"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "写出一组实数 $a,b$ 的值，说明命题“若 $a>b$，则 $\\frac1a<\\frac1b$”是假命题：$a=$ ____，$b=$ ____",
+     "answer": "1,-1",
+     "answerKind": "tuple",
+     "explain": "反例需要 $a>b$ 但 $\\frac1a\\ge\\frac1b$。取 $a>0>b$ 即可，如 $a=1$，$b=-1$：$\\frac11=1>-1$。",
+     "difficulty": 2,
+     "form": "答案不唯一（举反例）",
+     "accept": "v1 > v2 and v1 != 0 and v2 != 0 and 1/v1 >= 1/v2",
+     "answerExample": "1,-1",
+     "reject": [
+      "2,1",
+      "-1,-2"
+     ],
+     "acceptCount": 2
     }
    ],
    "templates": [
@@ -272,6 +317,63 @@
      "verify": "(lambda f: f.subs(x, [s for s in solve(diff(f,x),x) if s.is_real and 0<s<Rational(1,2)][0]))(1/(1-2*x)+1/x)",
      "explain": "$\\left(\\frac1a+\\frac1b\\right)(a+2b)=3+\\frac{2b}a+\\frac ab\\ge3+2\\sqrt2$，当 $a=\\sqrt2b$ 时取等号。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "已知 $a>0$，$b>0$，且 $a+b=1$，则",
+     "choices": [
+      "$ab\\le\\frac14$",
+      "$a^2+b^2\\ge\\frac12$",
+      "$\\frac1a+\\frac1b$ 的最小值为 $2$",
+      "$\\sqrt a+\\sqrt b\\le1$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "A：$ab\\le\\left(\\frac{a+b}2\\right)^2=\\frac14$。B：$a^2+b^2\\ge\\frac{(a+b)^2}{2}=\\frac12$。C：$\\frac1a+\\frac1b=\\frac{a+b}{ab}=\\frac1{ab}\\ge4$，最小值是 4。D：$(\\sqrt a+\\sqrt b)^2=1+2\\sqrt{ab}>1$，错，应为 $\\le\\sqrt2$。",
+     "difficulty": 2,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "已知 $x>1$，$f(x)=x+\\frac4{x-1}$。",
+     "parts": [
+      {
+       "stem": "(1) $f(x)$ 的最小值为 ____",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "minimum(x+4/(x-1),x,Interval.open(1,oo))"
+      },
+      {
+       "stem": "(2) 取得最小值时 $x=$ ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "3"
+      }
+     ],
+     "answer": [
+      "5",
+      "3"
+     ],
+     "explain": "$f(x)=(x-1)+\\frac4{x-1}+1\\ge2\\sqrt4+1=5$，当且仅当 $x-1=\\frac4{x-1}$ 即 $x=3$ 时取等号。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "已知 $x>0$，$y>0$，且 $2x+y=1$，则 $\\frac1x+\\frac1y$ 的最小值为 ____",
+     "answer": "3+2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "minimum(1/x+1/(1-2*x),x,Interval.open(0,Rational(1,2)))",
+     "explain": "$\\frac1x+\\frac1y=\\left(\\frac1x+\\frac1y\\right)(2x+y)=3+\\frac yx+\\frac{2x}y\\ge3+2\\sqrt2$，当 $y=\\sqrt2x$ 时取等号。",
+     "difficulty": 3,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -431,6 +533,53 @@
      "verify": "-12+(-2)",
      "explain": "$a<0$，且 $-\\frac12,\\frac13$ 为方程两根：$\\frac2a=-\\frac12\\times\\frac13=-\\frac16$，$a=-12$；$-\\frac ba=-\\frac12+\\frac13=-\\frac16$，$b=-2$。$a+b=-14$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "不等式 $\\frac{x-1}{x+2}\\le0$ 的解集是 ____",
+     "answer": "(-2,1]",
+     "answerKind": "interval",
+     "explain": "等价于 $(x-1)(x+2)\\le0$ 且 $x\\ne-2$，解集 $(-2,1]$。分母不能为 0，所以 $-2$ 处是开的。",
+     "difficulty": 2,
+     "form": "填空（区间）"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "已知关于 $x$ 的不等式 $ax^2+bx+2>0$ 的解集为 $\\left(-\\frac12,\\frac13\\right)$。",
+     "parts": [
+      {
+       "stem": "(1) $a=$ ____，$b=$ ____",
+       "type": "fill",
+       "answer": "-12,-2",
+       "answerKind": "tuple",
+       "verify": "[-12,-2]"
+      },
+      {
+       "stem": "(2) 不等式 $2x^2+bx+a<0$ 的解集是 ____",
+       "type": "fill",
+       "answer": "(-2,3)",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "-12,-2",
+      "(-2,3)"
+     ],
+     "explain": "(1) $-\\frac12$、$\\frac13$ 是方程 $ax^2+bx+2=0$ 的两根且 $a<0$。由韦达定理 $-\\frac ba=-\\frac16$，$\\frac2a=-\\frac16$，得 $a=-12$，$b=-2$。(2) $2x^2-2x-12<0$，即 $x^2-x-6<0$，解集 $(-2,3)$。",
+     "difficulty": 3,
+     "form": "解答题"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "关于 $x$ 的不等式 $x^2-(a+1)x+a<0$ 的解集中恰有 2 个整数，则实数 $a$ 的取值范围是 ____",
+     "answer": "[-2,-1)∪(3,4]",
+     "answerKind": "interval",
+     "explain": "不等式即 $(x-1)(x-a)<0$。$a>1$ 时解集 $(1,a)$，恰含整数 2、3，需 $3<a\\le4$；$a<1$ 时解集 $(a,1)$，恰含 0、$-1$，需 $-2\\le a<-1$；$a=1$ 时无解。",
+     "difficulty": 3,
+     "form": "填空（区间）"
     }
    ],
    "templates": [
@@ -607,6 +756,61 @@
      "verify": "solve(1+2+x, x)[0]",
      "explain": "$y=x^2+2x+a$ 在 $[1,2]$ 上递增（对称轴 $x=-1$），最小值为 $3+a\\ge0$，$a\\ge-3$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "若不等式 $mx^2-mx+1>0$ 对一切实数 $x$ 都成立，则实数 $m$ 的取值范围是 ____",
+     "answer": "[0,4)",
+     "answerKind": "interval",
+     "explain": "$m=0$ 时为 $1>0$，成立；$m\\ne0$ 时需 $m>0$ 且 $\\Delta=m^2-4m<0$，$0<m<4$。合起来 $0\\le m<4$。容易漏掉 $m=0$。",
+     "difficulty": 2,
+     "form": "填空（区间）"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "某商品进价每件 $10$ 元，售价定为每件 $x$ 元（$10\\le x\\le30$）时，每天能卖出 $(60-2x)$ 件。",
+     "parts": [
+      {
+       "stem": "(1) 每天的利润 $y$ 关于 $x$ 的解析式：$y=$ ____",
+       "type": "fill",
+       "answer": "(x-10)*(60-2*x)",
+       "answerKind": "expr",
+       "verify": "(x-10)*(60-2*x)"
+      },
+      {
+       "stem": "(2) 要使每天利润不少于 $150$ 元，售价 $x$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "[15,25]",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(3) 每天利润的最大值为 ____ 元",
+       "type": "fill",
+       "answer": "200",
+       "answerKind": "number",
+       "verify": "maximum((x-10)*(60-2*x),x,Interval(10,30))"
+      }
+     ],
+     "answer": [
+      "(x-10)*(60-2*x)",
+      "[15,25]",
+      "200"
+     ],
+     "explain": "(2) $(x-10)(60-2x)\\ge150$，整理得 $x^2-40x+375\\le0$，$(x-15)(x-25)\\le0$，$15\\le x\\le25$。(3) $y=-2(x-20)^2+200$，$x=20$ 时最大 200。",
+     "difficulty": 2,
+     "form": "解答题（实际应用）"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "若存在 $x\\in[1,3]$，使不等式 $x^2-ax+4<0$ 成立，则实数 $a$ 的取值范围是 ____",
+     "answer": "(4,+∞)",
+     "answerKind": "interval",
+     "explain": "分离参数：$a>x+\\frac4x$ 在 $[1,3]$ 上有解，只需 $a$ 大于 $x+\\frac4x$ 的最小值。$x+\\frac4x\\ge4$，$x=2$ 时取等号，所以 $a>4$。“存在”对应最小值，“任意”对应最大值。",
+     "difficulty": 3,
+     "form": "填空（区间）"
     }
    ],
    "templates": [

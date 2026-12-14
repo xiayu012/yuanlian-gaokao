@@ -98,6 +98,36 @@
      "verify": "sqrt(16-1)",
      "explain": "扇形弧长 $4\\times\\frac{\\pi}{2}=2\\pi$ 等于底面周长 $2\\pi r$，所以 $r=1$；母线 $l=4$，高 $=\\sqrt{16-1}=\\sqrt{15}$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "有两个面平行，其余各面都是平行四边形的几何体是棱柱",
+      "棱台的各侧棱延长后交于一点",
+      "用斜二测画法画直观图时，平行于 $x$ 轴的线段长度不变",
+      "圆锥的轴截面是等腰三角形"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ],
+     "explain": "A 错：还要求“相邻两个四边形的公共边都互相平行”，否则可能是两个棱柱拼成的几何体。B：棱台由棱锥截得，正确。C：斜二测画法中 $x$ 轴方向长度不变，$y$ 轴方向减半，正确。D 正确。",
+     "difficulty": 2,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "用斜二测画法画边长为 $2$ 的正三角形的直观图，直观图的面积为 ____",
+     "answer": "sqrt(6)/4",
+     "answerKind": "number",
+     "verify": "sqrt(3)/4*4*sqrt(2)/4",
+     "explain": "直观图面积是原图面积的 $\\frac{\\sqrt2}4$ 倍。原面积 $\\frac{\\sqrt3}4\\times2^2=\\sqrt3$，直观图面积 $\\sqrt3\\times\\frac{\\sqrt2}4=\\frac{\\sqrt6}4$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   },
@@ -192,6 +222,53 @@
      "verify": "2**3/(6*sqrt(2))",
      "explain": "底面积 $\\frac{\\sqrt3}{4}\\times4=\\sqrt3$，底面中心到顶点距离 $\\frac{2\\sqrt3}{3}$，高 $=\\sqrt{4-\\frac43}=\\frac{2\\sqrt6}{3}$，$V=\\frac13\\times\\sqrt3\\times\\frac{2\\sqrt6}{3}=\\frac{2\\sqrt2}{3}$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "正四棱锥的底面边长为 $6$，高为 $4$。",
+     "parts": [
+      {
+       "stem": "(1) 斜高为 ____",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "sqrt(4**2+3**2)"
+      },
+      {
+       "stem": "(2) 侧面积为 ____",
+       "type": "fill",
+       "answer": "60",
+       "answerKind": "number",
+       "verify": "4*Rational(1,2)*6*5"
+      },
+      {
+       "stem": "(3) 体积为 ____",
+       "type": "fill",
+       "answer": "48",
+       "answerKind": "number",
+       "verify": "Rational(1,3)*36*4"
+      }
+     ],
+     "answer": [
+      "5",
+      "60",
+      "48"
+     ],
+     "explain": "顶点、底面中心、底边中点构成直角三角形，斜高 $\\sqrt{4^2+3^2}=5$。侧面积 $4\\times\\frac12\\times6\\times5=60$；体积 $\\frac13\\times36\\times4=48$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "棱长为 $2$ 的正方体的外接球的表面积为 ____",
+     "answer": "12*pi",
+     "answerKind": "number",
+     "verify": "4*pi*3",
+     "explain": "外接球直径等于正方体的体对角线 $2\\sqrt3$，$R=\\sqrt3$，$S=4\\pi R^2=12\\pi$。",
+     "difficulty": 1,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -329,6 +406,35 @@
      "verify": "8",
      "explain": "像坐标系的三个坐标平面那样两两相交且交线不共面时，把空间分成 8 部分。",
      "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "multi",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "空间中任意三点确定一个平面",
+      "两条相交直线确定一个平面",
+      "如果两个不重合的平面有一个公共点，那么它们有且只有一条过该点的公共直线",
+      "空间中垂直于同一条直线的两条直线平行"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "A：三点共线时不能确定平面，要“不共线的三点”。D：在空间中，垂直于同一条直线的两条直线可能相交、平行或异面（如正方体中从一个顶点出发的三条棱）。",
+     "difficulty": 1,
+     "form": "多选"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，异面直线 $A_1B$ 与 $AD_1$ 所成的角为 ____°",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "acos(Rational(1,2))*180/pi",
+     "explain": "$AD_1\\parallel BC_1$，所以所成角就是 $\\angle A_1BC_1$。$A_1B$、$BC_1$、$A_1C_1$ 都是面对角线，$\\triangle A_1BC_1$ 是等边三角形，角为 $60^\\circ$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   },
@@ -429,6 +535,85 @@
      "verify": "Rational(3,2)*4",
      "explain": "平行平面截两条直线所得线段成比例：$\\frac{AB}{BC}=\\frac{DE}{EF}$，$EF=\\frac{3\\times4}{2}=6$。",
      "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "order",
+     "stem": "如图，四棱锥 $P\\text{-}ABCD$ 的底面 $ABCD$ 是平行四边形，$E$ 是 $PC$ 的中点。求证：$PA\\parallel$ 平面 $BDE$。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 217 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><path d=\"M26.0 148.0 L146.0 148.0\"/><path d=\"M146.0 148.0 L191.0 100.0\"/><path d=\"M95.0 22.0 L26.0 148.0\"/><path d=\"M95.0 22.0 L146.0 148.0\"/><path d=\"M95.0 22.0 L191.0 100.0\"/><path d=\"M146.0 148.0 L143.0 61.0\"/><path d=\"M26.0 148.0 L71.0 100.0\" stroke-dasharray=\"4 3\"/><path d=\"M71.0 100.0 L191.0 100.0\" stroke-dasharray=\"4 3\"/><path d=\"M95.0 22.0 L71.0 100.0\" stroke-dasharray=\"4 3\"/><path d=\"M146.0 148.0 L71.0 100.0\" stroke-dasharray=\"4 3\"/><path d=\"M71.0 100.0 L143.0 61.0\" stroke-dasharray=\"4 3\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"90.0\" y=\"17.0\">P</text><text x=\"9.0\" y=\"161.0\">A</text><text x=\"145.0\" y=\"167.0\">B</text><text x=\"196.0\" y=\"109.0\">C</text><text x=\"52.0\" y=\"103.0\">D</text><text x=\"146.0\" y=\"66.0\">E</text></g></svg>",
+     "steps": [
+      "连接 $AC$ 交 $BD$ 于点 $O$，连接 $OE$",
+      "$\\because$ 底面 $ABCD$ 是平行四边形，$\\therefore O$ 是 $AC$ 的中点",
+      "又 $E$ 是 $PC$ 的中点，$\\therefore OE\\parallel PA$",
+      "$OE\\subset$ 平面 $BDE$，$PA\\not\\subset$ 平面 $BDE$",
+      "$\\therefore PA\\parallel$ 平面 $BDE$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "证线面平行，关键是在平面 $BDE$ 内找一条与 $PA$ 平行的直线。$PA$ 和 $C$ 构成 $\\triangle PAC$，取 $AC$ 的中点 $O$（恰好是对角线交点），中位线 $OE\\parallel PA$。判定定理的三个条件（面外、面内、平行）缺一不可。",
+     "difficulty": 2,
+     "form": "立体几何证明",
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "平行四边形的对角线互相平分",
+       "三角形的中位线平行于第三边",
+       "直线与平面平行的判定定理",
+       "直线与平面平行的性质定理",
+       "平面与平面平行的判定定理"
+      ],
+      "answer": [
+       null,
+       0,
+       1,
+       null,
+       2
+      ]
+     }
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "设 $m$、$n$ 是两条不同的直线，$\\alpha$、$\\beta$ 是两个不同的平面，下列命题正确的是",
+     "choices": [
+      "若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$",
+      "若 $\\alpha\\parallel\\beta$，$m\\subset\\alpha$，则 $m\\parallel\\beta$",
+      "若 $m\\parallel n$，$n\\subset\\alpha$，$m\\not\\subset\\alpha$，则 $m\\parallel\\alpha$",
+      "若 $m\\subset\\alpha$，$n\\subset\\alpha$，$m\\parallel\\beta$，$n\\parallel\\beta$，则 $\\alpha\\parallel\\beta$"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "A：平行于同一平面的两条直线可能相交或异面。B：面面平行，一个平面内的直线平行于另一个平面。C：线面平行判定定理。D：缺少“$m$、$n$ 相交”，$m\\parallel n$ 时不能推出 $\\alpha\\parallel\\beta$。",
+     "difficulty": 2,
+     "form": "多选"
     }
    ]
   },
@@ -526,6 +711,125 @@
      "verify": "4",
      "explain": "$PA\\perp AB$，$PA\\perp AC$ 得 $\\triangle PAB,\\triangle PAC$；$\\triangle ABC$ 本身是；又 $BC\\perp AB$，$BC\\perp PA$，所以 $BC\\perp$ 平面 $PAB$，$BC\\perp PB$，$\\triangle PBC$ 也是。共 4 个。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "order",
+     "stem": "如图，在三棱锥 $P\\text{-}ABC$ 中，$PA\\perp$ 平面 $ABC$，$AB\\perp BC$。求证：平面 $PBC\\perp$ 平面 $PAB$。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 175 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><path d=\"M26.0 22.0 L26.0 118.5\"/><path d=\"M26.0 22.0 L101.1 148.0\"/><path d=\"M26.0 22.0 L149.3 91.7\"/><path d=\"M26.0 118.5 L101.1 148.0\"/><path d=\"M101.1 148.0 L149.3 91.7\"/><path d=\"M26.0 118.5 L149.3 91.7\" stroke-dasharray=\"4 3\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"21.0\" y=\"17.0\">P</text><text x=\"7.0\" y=\"129.5\">A</text><text x=\"96.1\" y=\"169.0\">B</text><text x=\"154.3\" y=\"100.7\">C</text></g></svg>",
+     "steps": [
+      "$\\because PA\\perp$ 平面 $ABC$，$BC\\subset$ 平面 $ABC$",
+      "$\\therefore PA\\perp BC$",
+      "又 $AB\\perp BC$",
+      "$PA\\cap AB=A$，$PA$、$AB\\subset$ 平面 $PAB$",
+      "$\\therefore BC\\perp$ 平面 $PAB$",
+      "$\\because BC\\subset$ 平面 $PBC$，$\\therefore$ 平面 $PBC\\perp$ 平面 $PAB$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "证面面垂直，先找线面垂直：$BC$ 同时垂直于平面 $PAB$ 内两条相交直线 $PA$、$AB$，所以 $BC\\perp$ 平面 $PAB$；再由“一个平面过另一个平面的垂线”得面面垂直。",
+     "difficulty": 2,
+     "form": "立体几何证明",
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "直线与平面垂直的定义",
+       "直线与平面垂直的判定定理",
+       "平面与平面垂直的判定定理",
+       "平面与平面垂直的性质定理"
+      ],
+      "answer": [
+       0,
+       1,
+       0,
+       null,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的棱长为 $2$，$E$ 是棱 $BB_1$ 的中点。以 $D$ 为原点，$DA$、$DC$、$DD_1$ 所在直线分别为 $x$、$y$、$z$ 轴建立空间直角坐标系。",
+     "parts": [
+      {
+       "stem": "(1) 点 $B_1$ 的坐标是 (____, ____, ____)",
+       "type": "fill",
+       "answer": "2,2,2",
+       "answerKind": "tuple",
+       "verify": "[2,2,2]"
+      },
+      {
+       "stem": "(2) 点 $E$ 的坐标是 (____, ____, ____)",
+       "type": "fill",
+       "answer": "2,2,1",
+       "answerKind": "tuple",
+       "verify": "[2,2,1]"
+      },
+      {
+       "stem": "(3) 向量 $\\overrightarrow{D_1E}$ 的坐标是 (____, ____, ____)",
+       "type": "fill",
+       "answer": "2,2,-1",
+       "answerKind": "tuple",
+       "verify": "[2,2,-1]"
+      },
+      {
+       "stem": "(4) $\\overrightarrow{D_1E}\\cdot\\overrightarrow{AC}=$ ____（由此可知 $D_1E\\perp AC$）",
+       "type": "fill",
+       "answer": "0",
+       "answerKind": "number",
+       "verify": "2*(-2)+2*2+(-1)*0"
+      }
+     ],
+     "answer": [
+      "2,2,2",
+      "2,2,1",
+      "2,2,-1",
+      "0"
+     ],
+     "explain": "$A(2,0,0)$，$C(0,2,0)$，$B(2,2,0)$，$B_1(2,2,2)$，$D_1(0,0,2)$，$E$ 为 $BB_1$ 中点 $(2,2,1)$。$\\overrightarrow{D_1E}=(2,2,-1)$，$\\overrightarrow{AC}=(-2,2,0)$，数量积 $-4+4+0=0$，所以 $D_1E\\perp AC$。",
+     "difficulty": 2,
+     "form": "立体几何（建系写坐标）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，直线 $A_1C$ 与平面 $ABCD$ 所成角的正切值为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "1/sqrt(2)",
+     "explain": "$A_1A\\perp$ 平面 $ABCD$，所以 $AC$ 是 $A_1C$ 在底面内的射影，所成角为 $\\angle A_1CA$。设棱长 1，$\\tan\\angle A_1CA=\\frac{A_1A}{AC}=\\frac1{\\sqrt2}=\\frac{\\sqrt2}2$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   }

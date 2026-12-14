@@ -5,60 +5,634 @@
       "id": "g5au07p01",
       "title": "两端都栽的植树问题",
       "prereq": [],
-      "keywords": ["植树问题 两端都栽", "棵数等于间隔数加1"],
+      "keywords": [
+        "植树问题 两端都栽",
+        "棵数等于间隔数加1"
+      ],
       "lesson": "在一条路上每隔一定距离栽一棵树，求要栽几棵，这就是**植树问题**。\n\n先弄清两个概念：\n- **间隔**：相邻两棵树之间的那一段。间隔数 = 全长 ÷ 间距。\n- **棵数**：树的数量。\n\n画一画就发现：20 米的路，每隔 5 米栽一棵，有 $20 \\div 5 = 4$ 个间隔。两端都栽，树比间隔多 1 棵，是 5 棵。\n\n**两端都栽：棵数 = 间隔数 + 1**\n\n**例题** 一条 100 米长的路，在**两侧**每隔 10 米栽一棵树（两端都栽），一共栽几棵？\n\n解：一侧有 $100 \\div 10 = 10$ 个间隔，栽 $10+1 = 11$ 棵；两侧共 $11 \\times 2 = 22$ 棵。\n\n**生活中的“植树问题”**：时钟敲钟、上楼梯也是这个道理。时钟敲 5 下，响声之间只有 4 个间隔；从 1 楼到 4 楼，只走 3 层楼梯。",
       "questions": [
-        {"id": "q1", "type": "choice", "stem": "在一条路上植树，两端都栽，棵数和间隔数的关系是（　）。", "choices": ["棵数 = 间隔数 + 1", "棵数 = 间隔数", "棵数 = 间隔数 − 1", "棵数 = 间隔数 × 2"], "answer": 0, "explain": "两端都栽时，树比间隔多 1 棵。", "difficulty": 1},
-        {"id": "q2", "type": "fill", "stem": "在一条 20 米长的小路一边，每隔 5 米栽一棵树（两端都栽），一共要栽 ____ 棵。", "answer": "5", "answerKind": "number", "verify": "20/5+1", "explain": "间隔数 $20 \\div 5 = 4$，棵数 $4+1=5$ 棵。", "difficulty": 1},
-        {"id": "q3", "type": "fill", "stem": "一条 400 米长的路，在一边每隔 8 米插一面彩旗（两端都插），一共要插 ____ 面。", "answer": "51", "answerKind": "number", "verify": "400/8+1", "explain": "间隔数 $400 \\div 8 = 50$，彩旗 $50+1=51$ 面。", "difficulty": 2},
-        {"id": "q4", "type": "fill", "stem": "一条 100 米长的路，在两侧每隔 10 米栽一棵树（两端都栽），一共要栽 ____ 棵。", "answer": "22", "answerKind": "number", "verify": "(100/10+1)*2", "explain": "一侧 $100 \\div 10 + 1 = 11$ 棵，两侧 $11 \\times 2 = 22$ 棵。", "difficulty": 2},
-        {"id": "q5", "type": "fill", "stem": "在一条路的一边栽树，两端都栽，一共栽了 21 棵，相邻两棵树相距 4 米。这条路长 ____ 米。", "answer": "80", "answerKind": "number", "verify": "(21-1)*4", "explain": "间隔数 $21-1=20$ 个，路长 $20 \\times 4 = 80$ 米。", "difficulty": 2},
-        {"id": "q6", "type": "fill", "stem": "时钟 5 点钟敲 5 下，用了 8 秒（每次敲响的时间忽略不计）。照这样，10 点钟敲 10 下要用 ____ 秒。", "answer": "18", "answerKind": "number", "verify": "Rational(8,5-1)*(10-1)", "explain": "敲 5 下有 4 个间隔，每个间隔 $8 \\div 4 = 2$ 秒。敲 10 下有 9 个间隔，用 $9 \\times 2 = 18$ 秒。", "difficulty": 3},
-        {"id": "q7", "type": "fill", "stem": "小明从 1 楼走到 4 楼共走了 48 级台阶，每层楼之间台阶数相同。照这样，他从 1 楼走到 7 楼要走 ____ 级台阶。", "answer": "96", "answerKind": "number", "verify": "Rational(48,4-1)*(7-1)", "explain": "1 楼到 4 楼走了 3 层，每层 $48 \\div 3 = 16$ 级；1 楼到 7 楼走 6 层，$16 \\times 6 = 96$ 级。", "difficulty": 3}
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "在一条路上植树，两端都栽，棵数和间隔数的关系是（　）。",
+          "choices": [
+            "棵数 = 间隔数 + 1",
+            "棵数 = 间隔数",
+            "棵数 = 间隔数 − 1",
+            "棵数 = 间隔数 × 2"
+          ],
+          "answer": 0,
+          "explain": "两端都栽时，树比间隔多 1 棵。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "在一条 20 米长的小路一边，每隔 5 米栽一棵树（两端都栽），一共要栽 ____ 棵。",
+          "answer": "5",
+          "answerKind": "number",
+          "verify": "20/5+1",
+          "explain": "间隔数 $20 \\div 5 = 4$，棵数 $4+1=5$ 棵。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "一条 400 米长的路，在一边每隔 8 米插一面彩旗（两端都插），一共要插 ____ 面。",
+          "answer": "51",
+          "answerKind": "number",
+          "verify": "400/8+1",
+          "explain": "间隔数 $400 \\div 8 = 50$，彩旗 $50+1=51$ 面。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "一条 100 米长的路，在两侧每隔 10 米栽一棵树（两端都栽），一共要栽 ____ 棵。",
+          "answer": "22",
+          "answerKind": "number",
+          "verify": "(100/10+1)*2",
+          "explain": "一侧 $100 \\div 10 + 1 = 11$ 棵，两侧 $11 \\times 2 = 22$ 棵。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "在一条路的一边栽树，两端都栽，一共栽了 21 棵，相邻两棵树相距 4 米。这条路长 ____ 米。",
+          "answer": "80",
+          "answerKind": "number",
+          "verify": "(21-1)*4",
+          "explain": "间隔数 $21-1=20$ 个，路长 $20 \\times 4 = 80$ 米。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "时钟 5 点钟敲 5 下，用了 8 秒（每次敲响的时间忽略不计）。照这样，10 点钟敲 10 下要用 ____ 秒。",
+          "answer": "18",
+          "answerKind": "number",
+          "verify": "Rational(8,5-1)*(10-1)",
+          "explain": "敲 5 下有 4 个间隔，每个间隔 $8 \\div 4 = 2$ 秒。敲 10 下有 9 个间隔，用 $9 \\times 2 = 18$ 秒。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "小明从 1 楼走到 4 楼共走了 48 级台阶，每层楼之间台阶数相同。照这样，他从 1 楼走到 7 楼要走 ____ 级台阶。",
+          "answer": "96",
+          "answerKind": "number",
+          "verify": "Rational(48,4-1)*(7-1)",
+          "explain": "1 楼到 4 楼走了 3 层，每层 $48 \\div 3 = 16$ 级；1 楼到 7 楼走 6 层，$16 \\times 6 = 96$ 级。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "在一条长 180 米的大路一侧，从头到尾每隔 6 米种一棵树（两端都种）。",
+          "parts": [
+            {
+              "stem": "(1) 一共有 ____ 个间隔。",
+              "type": "fill",
+              "answer": "30",
+              "answerKind": "number",
+              "verify": "S(180)/S(6)"
+            },
+            {
+              "stem": "(2) 一共要种 ____ 棵树。",
+              "type": "fill",
+              "answer": "31",
+              "answerKind": "number",
+              "verify": "S(180)/S(6)+1"
+            },
+            {
+              "stem": "(3) 如果大路两侧都这样种，一共要种 ____ 棵。",
+              "type": "fill",
+              "answer": "62",
+              "answerKind": "number",
+              "verify": "(180/S(6)+1)*2"
+            }
+          ],
+          "answer": [
+            "30",
+            "31",
+            "62"
+          ],
+          "explain": "间隔 $180\\div6=30$ 个；两端都种，棵数 $30+1=31$；两侧 $31\\times2=62$ 棵。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "在 50 米长的小路一边，每隔 5 米栽一棵树（两端都栽），一共栽 10 棵。",
+            "两端都栽时，棵数比间隔数多 1。"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "$50\\div5=10$ 个间隔，两端都栽要 11 棵。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "小明从 1 楼走到 3 楼用了 30 秒（每层楼梯用的时间相同）。",
+          "parts": [
+            {
+              "stem": "(1) 走一层楼梯要 ____ 秒。",
+              "type": "fill",
+              "answer": "15",
+              "answerKind": "number",
+              "verify": "S(30)/(3-1)"
+            },
+            {
+              "stem": "(2) 照这样，从 1 楼走到 6 楼要 ____ 秒。",
+              "type": "fill",
+              "answer": "75",
+              "answerKind": "number",
+              "verify": "S(30)/(3-1)*(6-1)"
+            }
+          ],
+          "answer": [
+            "15",
+            "75"
+          ],
+          "explain": "1 楼到 3 楼走了 2 层：$30\\div2=15$（秒）；到 6 楼走 5 层：$15\\times5=75$（秒）。",
+          "difficulty": 3,
+          "form": "解决问题"
+        }
       ],
       "templates": [
-        {"id": "t1", "stem": "在一条 {L} 米长的路的一边，每隔 {d} 米栽一棵树（两端都栽），一共要栽 ____ 棵。", "vars": {"d": {"choose": [2, 3, 4, 5, 6, 10, 15]}, "k": [4, 40]}, "let": {"L": "d*k"}, "answer": "k + 1", "answerKind": "number", "difficulty": 1},
-        {"id": "t2", "stem": "在一条 {L} 米长的路的两侧，每隔 {d} 米栽一棵树（两端都栽），一共要栽 ____ 棵。", "vars": {"d": {"choose": [4, 5, 6, 8, 10, 20]}, "k": [4, 30]}, "let": {"L": "d*k"}, "answer": "2*(k + 1)", "answerKind": "number", "difficulty": 2}
+        {
+          "id": "t1",
+          "stem": "在一条 {L} 米长的路的一边，每隔 {d} 米栽一棵树（两端都栽），一共要栽 ____ 棵。",
+          "vars": {
+            "d": {
+              "choose": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                10,
+                15
+              ]
+            },
+            "k": [
+              4,
+              40
+            ]
+          },
+          "let": {
+            "L": "d*k"
+          },
+          "answer": "k + 1",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "在一条 {L} 米长的路的两侧，每隔 {d} 米栽一棵树（两端都栽），一共要栽 ____ 棵。",
+          "vars": {
+            "d": {
+              "choose": [
+                4,
+                5,
+                6,
+                8,
+                10,
+                20
+              ]
+            },
+            "k": [
+              4,
+              30
+            ]
+          },
+          "let": {
+            "L": "d*k"
+          },
+          "answer": "2*(k + 1)",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     },
     {
       "id": "g5au07p02",
       "title": "两端都不栽和只栽一端",
-      "prereq": ["g5au07p01"],
-      "keywords": ["植树问题 两端都不栽", "植树问题 一端栽一端不栽 锯木头"],
+      "prereq": [
+        "g5au07p01"
+      ],
+      "keywords": [
+        "植树问题 两端都不栽",
+        "植树问题 一端栽一端不栽 锯木头"
+      ],
       "lesson": "如果路的两头有房子、柱子，就不能栽树了。情况不同，棵数和间隔数的关系也不同：\n\n| 情况 | 棵数与间隔数 |\n|---|---|\n| 两端都栽 | 棵数 = 间隔数 + 1 |\n| 只栽一端 | 棵数 = 间隔数 |\n| 两端都不栽 | 棵数 = 间隔数 − 1 |\n\n**例题 1** 两栋楼相距 60 米，在中间每隔 5 米栽一棵树（两端不栽），能栽几棵？\n\n解：间隔数 $60 \\div 5 = 12$，两端不栽，$12-1=11$ 棵。\n\n**例题 2** 一根木头锯成 5 段，要锯几次？\n\n解：锯口就像“两端都不栽”的树，5 段有 4 个锯口，锯 4 次。\n\n**例题 3** 每锯一次要 3 分钟，把木头锯成 6 段要几分钟？\n\n解：锯 $6-1=5$ 次，$5 \\times 3 = 15$ 分钟。\n\n做题时一定要先判断：两端栽不栽？画个简单的线段图最清楚。",
       "questions": [
-        {"id": "q1", "type": "choice", "stem": "在两栋楼之间植树，两端都不栽，棵数和间隔数的关系是（　）。", "choices": ["棵数 = 间隔数 + 1", "棵数 = 间隔数", "棵数 = 间隔数 − 1", "无法确定"], "answer": 2, "explain": "两端都不栽，树比间隔少 1 棵。", "difficulty": 1},
-        {"id": "q2", "type": "fill", "stem": "两栋楼相距 60 米，在它们中间每隔 5 米栽一棵树（靠楼的两端不栽），能栽 ____ 棵。", "answer": "11", "answerKind": "number", "verify": "60/5-1", "explain": "间隔数 $60 \\div 5 = 12$，两端不栽，$12-1=11$ 棵。", "difficulty": 1},
-        {"id": "q3", "type": "fill", "stem": "一条 50 米长的小路，从起点开始每隔 5 米栽一棵树，终点处是一堵墙，不栽。一共栽 ____ 棵。", "answer": "10", "answerKind": "number", "verify": "50/5", "explain": "只栽一端，棵数 = 间隔数 $= 50 \\div 5 = 10$ 棵。", "difficulty": 1},
-        {"id": "q4", "type": "fill", "stem": "两棵大树相距 30 米，在它们中间每隔 3 米放一盆花，一共要放 ____ 盆。", "answer": "9", "answerKind": "number", "verify": "30/3-1", "explain": "两端是大树，不放花。间隔数 $30 \\div 3 = 10$，花 $10-1=9$ 盆。", "difficulty": 2},
-        {"id": "q5", "type": "fill", "stem": "公路的一侧，从起点开始每隔 50 米立一根电线杆，终点不立。1 千米长的公路要立 ____ 根。", "answer": "20", "answerKind": "number", "verify": "1000/50", "explain": "1 千米 = 1000 米，间隔数 $1000 \\div 50 = 20$，只立一端，立 20 根。", "difficulty": 2},
-        {"id": "q6", "type": "fill", "stem": "把一根木头锯成 6 段，每锯一次要 3 分钟，一共要 ____ 分钟。", "answer": "15", "answerKind": "number", "verify": "(6-1)*3", "explain": "锯成 6 段只需锯 5 次，$5 \\times 3 = 15$ 分钟。", "difficulty": 2},
-        {"id": "q7", "type": "fill", "stem": "一根 12 米长的木头，要锯成每段 2 米的小段，每锯一次要 4 分钟，全部锯完一共要 ____ 分钟。", "answer": "20", "answerKind": "number", "verify": "(12/2-1)*4", "explain": "能锯成 $12 \\div 2 = 6$ 段，锯 $6-1=5$ 次，$5 \\times 4 = 20$ 分钟。", "difficulty": 3}
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "在两栋楼之间植树，两端都不栽，棵数和间隔数的关系是（　）。",
+          "choices": [
+            "棵数 = 间隔数 + 1",
+            "棵数 = 间隔数",
+            "棵数 = 间隔数 − 1",
+            "无法确定"
+          ],
+          "answer": 2,
+          "explain": "两端都不栽，树比间隔少 1 棵。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "两栋楼相距 60 米，在它们中间每隔 5 米栽一棵树（靠楼的两端不栽），能栽 ____ 棵。",
+          "answer": "11",
+          "answerKind": "number",
+          "verify": "60/5-1",
+          "explain": "间隔数 $60 \\div 5 = 12$，两端不栽，$12-1=11$ 棵。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "一条 50 米长的小路，从起点开始每隔 5 米栽一棵树，终点处是一堵墙，不栽。一共栽 ____ 棵。",
+          "answer": "10",
+          "answerKind": "number",
+          "verify": "50/5",
+          "explain": "只栽一端，棵数 = 间隔数 $= 50 \\div 5 = 10$ 棵。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "两棵大树相距 30 米，在它们中间每隔 3 米放一盆花，一共要放 ____ 盆。",
+          "answer": "9",
+          "answerKind": "number",
+          "verify": "30/3-1",
+          "explain": "两端是大树，不放花。间隔数 $30 \\div 3 = 10$，花 $10-1=9$ 盆。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "公路的一侧，从起点开始每隔 50 米立一根电线杆，终点不立。1 千米长的公路要立 ____ 根。",
+          "answer": "20",
+          "answerKind": "number",
+          "verify": "1000/50",
+          "explain": "1 千米 = 1000 米，间隔数 $1000 \\div 50 = 20$，只立一端，立 20 根。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "把一根木头锯成 6 段，每锯一次要 3 分钟，一共要 ____ 分钟。",
+          "answer": "15",
+          "answerKind": "number",
+          "verify": "(6-1)*3",
+          "explain": "锯成 6 段只需锯 5 次，$5 \\times 3 = 15$ 分钟。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一根 12 米长的木头，要锯成每段 2 米的小段，每锯一次要 4 分钟，全部锯完一共要 ____ 分钟。",
+          "answer": "20",
+          "answerKind": "number",
+          "verify": "(12/2-1)*4",
+          "explain": "能锯成 $12 \\div 2 = 6$ 段，锯 $6-1=5$ 次，$5 \\times 4 = 20$ 分钟。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "两座楼相距 84 米，在两楼中间每隔 7 米栽一棵树（靠楼的两端不栽）。",
+          "parts": [
+            {
+              "stem": "(1) 一共有 ____ 个间隔。",
+              "type": "fill",
+              "answer": "12",
+              "answerKind": "number",
+              "verify": "S(84)/S(7)"
+            },
+            {
+              "stem": "(2) 一共栽 ____ 棵树。",
+              "type": "fill",
+              "answer": "11",
+              "answerKind": "number",
+              "verify": "S(84)/S(7)-1"
+            }
+          ],
+          "answer": [
+            "12",
+            "11"
+          ],
+          "explain": "$84\\div7=12$ 个间隔，两端不栽，棵数 $12-1=11$。",
+          "difficulty": 1,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "把一根木头锯成 5 段，要锯 5 次。",
+            "只栽一端时，棵数等于间隔数。"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "锯成 5 段只要锯 4 次。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "一根 15 米长的钢管，要锯成每段 3 米的小段，每锯一次要 6 分钟。",
+          "parts": [
+            {
+              "stem": "(1) 能锯成 ____ 段。",
+              "type": "fill",
+              "answer": "5",
+              "answerKind": "number",
+              "verify": "S(15)/S(3)"
+            },
+            {
+              "stem": "(2) 要锯 ____ 次。",
+              "type": "fill",
+              "answer": "4",
+              "answerKind": "number",
+              "verify": "S(15)/S(3)-1"
+            },
+            {
+              "stem": "(3) 全部锯完要 ____ 分钟。",
+              "type": "fill",
+              "answer": "24",
+              "answerKind": "number",
+              "verify": "(15/S(3)-1)*6"
+            }
+          ],
+          "answer": [
+            "5",
+            "4",
+            "24"
+          ],
+          "explain": "$15\\div3=5$（段），锯 $5-1=4$ 次，$4\\times6=24$（分钟）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        }
       ],
       "templates": [
-        {"id": "t1", "stem": "两栋楼相距 {L} 米，在它们中间每隔 {d} 米栽一棵树（两端不栽），能栽 ____ 棵。", "vars": {"d": {"choose": [2, 3, 4, 5, 6, 10]}, "k": [3, 30]}, "let": {"L": "d*k"}, "answer": "k - 1", "answerKind": "number", "difficulty": 1},
-        {"id": "t2", "stem": "把一根木头锯成 {n} 段，每锯一次要 {m} 分钟，一共要 ____ 分钟。", "vars": {"n": [3, 12], "m": [2, 8]}, "answer": "(n - 1)*m", "answerKind": "number", "difficulty": 2}
+        {
+          "id": "t1",
+          "stem": "两栋楼相距 {L} 米，在它们中间每隔 {d} 米栽一棵树（两端不栽），能栽 ____ 棵。",
+          "vars": {
+            "d": {
+              "choose": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                10
+              ]
+            },
+            "k": [
+              3,
+              30
+            ]
+          },
+          "let": {
+            "L": "d*k"
+          },
+          "answer": "k - 1",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "把一根木头锯成 {n} 段，每锯一次要 {m} 分钟，一共要 ____ 分钟。",
+          "vars": {
+            "n": [
+              3,
+              12
+            ],
+            "m": [
+              2,
+              8
+            ]
+          },
+          "answer": "(n - 1)*m",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     },
     {
       "id": "g5au07p03",
       "title": "封闭图形上的植树问题",
-      "prereq": ["g5au07p01"],
-      "keywords": ["封闭图形植树问题 圆形 正方形", "方阵 每边个数 四角"],
+      "prereq": [
+        "g5au07p01"
+      ],
+      "keywords": [
+        "封闭图形植树问题 圆形 正方形",
+        "方阵 每边个数 四角"
+      ],
       "lesson": "在圆形花坛、正方形池塘一周栽树，首尾连在一起，就像“两端都栽”的路，把两端的两棵树合成了一棵。所以：\n\n**封闭图形上植树：棵数 = 间隔数 = 周长 ÷ 间距**\n\n**例题 1** 圆形花坛周长 60 米，每隔 3 米摆一盆花，摆几盆？\n\n解：$60 \\div 3 = 20$（盆）。\n\n**例题 2** 长方形操场长 100 米、宽 60 米，沿四周每隔 10 米插一面旗（四个角都插），插几面？\n\n解：周长 $(100+60) \\times 2 = 320$ 米，$320 \\div 10 = 32$（面）。\n\n**每边个数问题**：正方形每条边上摆 5 盆花，四个角都摆，一共几盆？\n\n解：如果直接算 $5 \\times 4 = 20$，四个角上的花被**重复数了一次**，要减去 4：$5 \\times 4 - 4 = 16$（盆）。\n\n小结：封闭图形先求周长，再除以间距；按“每边几个”给出时，注意角上的重复计算。",
       "questions": [
-        {"id": "q1", "type": "choice", "stem": "在一个圆形花坛四周摆花，棵数和间隔数的关系是（　）。", "choices": ["棵数 = 间隔数 + 1", "棵数 = 间隔数", "棵数 = 间隔数 − 1", "棵数 = 间隔数 × 2"], "answer": 1, "explain": "封闭图形首尾相连，花的盆数和间隔数相等。", "difficulty": 1},
-        {"id": "q2", "type": "fill", "stem": "一个圆形花坛周长 60 米，沿边每隔 3 米摆一盆花，一共摆 ____ 盆。", "answer": "20", "answerKind": "number", "verify": "60/3", "explain": "封闭图形：$60 \\div 3 = 20$ 盆。", "difficulty": 1},
-        {"id": "q3", "type": "fill", "stem": "一个正方形池塘边长 20 米，沿四周每隔 4 米栽一棵树（四个角都栽），一共栽 ____ 棵。", "answer": "20", "answerKind": "number", "verify": "20*4/4", "explain": "周长 $20 \\times 4 = 80$ 米，$80 \\div 4 = 20$ 棵。", "difficulty": 2},
-        {"id": "q4", "type": "fill", "stem": "一个长方形操场长 100 米、宽 60 米，沿四周每隔 10 米插一面彩旗（四个角都插），一共插 ____ 面。", "answer": "32", "answerKind": "number", "verify": "(100+60)*2/10", "explain": "周长 $(100+60) \\times 2 = 320$ 米，$320 \\div 10 = 32$ 面。", "difficulty": 2},
-        {"id": "q5", "type": "fill", "stem": "沿一个圆形水池四周栽了 36 棵树，相邻两棵树相距 5 米，这个水池的周长是 ____ 米。", "answer": "180", "answerKind": "number", "verify": "36*5", "explain": "封闭图形间隔数 = 棵数 = 36，周长 $36 \\times 5 = 180$ 米。", "difficulty": 2},
-        {"id": "q6", "type": "fill", "stem": "在一个正方形的四条边上摆花，每条边上摆 5 盆（四个角上都摆），一共要摆 ____ 盆。", "answer": "16", "answerKind": "number", "verify": "5*4-4", "explain": "$5 \\times 4 = 20$ 中四个角上的花各被数了两次，要减去 4：$20-4=16$ 盆。", "difficulty": 3},
-        {"id": "q7", "type": "fill", "stem": "用围棋子摆成一个三角形，每条边上都有 6 枚（三个顶点上都有），一共用了 ____ 枚棋子。", "answer": "15", "answerKind": "number", "verify": "6*3-3", "explain": "$6 \\times 3 = 18$，三个顶点各重复算了一次，$18-3=15$ 枚。", "difficulty": 3}
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "在一个圆形花坛四周摆花，棵数和间隔数的关系是（　）。",
+          "choices": [
+            "棵数 = 间隔数 + 1",
+            "棵数 = 间隔数",
+            "棵数 = 间隔数 − 1",
+            "棵数 = 间隔数 × 2"
+          ],
+          "answer": 1,
+          "explain": "封闭图形首尾相连，花的盆数和间隔数相等。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "一个圆形花坛周长 60 米，沿边每隔 3 米摆一盆花，一共摆 ____ 盆。",
+          "answer": "20",
+          "answerKind": "number",
+          "verify": "60/3",
+          "explain": "封闭图形：$60 \\div 3 = 20$ 盆。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "一个正方形池塘边长 20 米，沿四周每隔 4 米栽一棵树（四个角都栽），一共栽 ____ 棵。",
+          "answer": "20",
+          "answerKind": "number",
+          "verify": "20*4/4",
+          "explain": "周长 $20 \\times 4 = 80$ 米，$80 \\div 4 = 20$ 棵。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "一个长方形操场长 100 米、宽 60 米，沿四周每隔 10 米插一面彩旗（四个角都插），一共插 ____ 面。",
+          "answer": "32",
+          "answerKind": "number",
+          "verify": "(100+60)*2/10",
+          "explain": "周长 $(100+60) \\times 2 = 320$ 米，$320 \\div 10 = 32$ 面。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "沿一个圆形水池四周栽了 36 棵树，相邻两棵树相距 5 米，这个水池的周长是 ____ 米。",
+          "answer": "180",
+          "answerKind": "number",
+          "verify": "36*5",
+          "explain": "封闭图形间隔数 = 棵数 = 36，周长 $36 \\times 5 = 180$ 米。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "在一个正方形的四条边上摆花，每条边上摆 5 盆（四个角上都摆），一共要摆 ____ 盆。",
+          "answer": "16",
+          "answerKind": "number",
+          "verify": "5*4-4",
+          "explain": "$5 \\times 4 = 20$ 中四个角上的花各被数了两次，要减去 4：$20-4=16$ 盆。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "用围棋子摆成一个三角形，每条边上都有 6 枚（三个顶点上都有），一共用了 ____ 枚棋子。",
+          "answer": "15",
+          "answerKind": "number",
+          "verify": "6*3-3",
+          "explain": "$6 \\times 3 = 18$，三个顶点各重复算了一次，$18-3=15$ 枚。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "一个长方形花坛长 24 米、宽 16 米，沿四周每隔 4 米放一盆花（四个角都放）。",
+          "parts": [
+            {
+              "stem": "(1) 花坛的周长是 ____ 米。",
+              "type": "fill",
+              "answer": "80",
+              "answerKind": "number",
+              "verify": "(24+16)*2"
+            },
+            {
+              "stem": "(2) 一共要放 ____ 盆花。",
+              "type": "fill",
+              "answer": "20",
+              "answerKind": "number",
+              "verify": "(24+16)*S(2)/S(4)"
+            }
+          ],
+          "answer": [
+            "80",
+            "20"
+          ],
+          "explain": "周长 $(24+16)\\times2=80$（米），封闭图形棵数＝间隔数：$80\\div4=20$（盆）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "在封闭图形的一周植树，棵数等于间隔数。",
+            "一个圆形池塘周长 100 米，沿四周每隔 10 米栽一棵树，一共栽 11 棵。"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "$100\\div10=10$，封闭图形上棵数等于间隔数，栽 10 棵。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "用棋子摆一个正方形，每条边上都摆 8 枚（四个角上都有）。",
+          "parts": [
+            {
+              "stem": "(1) 一共用了 ____ 枚棋子。",
+              "type": "fill",
+              "answer": "28",
+              "answerKind": "number",
+              "verify": "(8-1)*4"
+            },
+            {
+              "stem": "(2) 在里面再摆一层正方形，每条边上 6 枚。两层一共用了 ____ 枚。",
+              "type": "fill",
+              "answer": "48",
+              "answerKind": "number",
+              "verify": "(8-1)*4+(6-1)*4"
+            }
+          ],
+          "answer": [
+            "28",
+            "48"
+          ],
+          "explain": "每边去掉一个角上的棋子：$(8-1)\\times4=28$；里层 $(6-1)\\times4=20$；共 $48$ 枚。",
+          "difficulty": 3,
+          "form": "解决问题"
+        }
       ],
       "templates": [
-        {"id": "t1", "stem": "一个圆形花坛周长 {P} 米，沿边每隔 {d} 米摆一盆花，一共摆 ____ 盆。", "vars": {"d": {"choose": [2, 3, 4, 5, 6]}, "k": [8, 50]}, "let": {"P": "d*k"}, "answer": "k", "answerKind": "number", "difficulty": 1},
-        {"id": "t2", "stem": "在一个正方形的四条边上摆花，每条边上摆 {n} 盆（四个角上都摆），一共要摆 ____ 盆。", "vars": {"n": [3, 20]}, "answer": "4*n - 4", "answerKind": "number", "difficulty": 2}
+        {
+          "id": "t1",
+          "stem": "一个圆形花坛周长 {P} 米，沿边每隔 {d} 米摆一盆花，一共摆 ____ 盆。",
+          "vars": {
+            "d": {
+              "choose": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            "k": [
+              8,
+              50
+            ]
+          },
+          "let": {
+            "P": "d*k"
+          },
+          "answer": "k",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "在一个正方形的四条边上摆花，每条边上摆 {n} 盆（四个角上都摆），一共要摆 ____ 盆。",
+          "vars": {
+            "n": [
+              3,
+              20
+            ]
+          },
+          "answer": "4*n - 4",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     }
   ]

@@ -93,6 +93,77 @@
      "verify": "(-2)**2-1**2",
      "explain": "y₁=4，y₂=1，差为 3。",
      "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "用描点法画 $y=\\frac12x^2$ 的图像：描出顶点和另外四个格点（横、纵坐标都是整数的点）。",
+     "grid": {
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -1,
+       8
+      ],
+      "axes": true
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "x^2/2",
+      "min": 5,
+      "mustX": [
+       0
+      ]
+     },
+     "explain": "列表：$x=0$ 时 $y=0$；$x=\\pm2$ 时 $y=2$；$x=\\pm4$ 时 $y=8$。$x$ 取奇数时 $y$ 不是整数，不是格点。描出 $(0,0)$、$(\\pm2,2)$、$(\\pm4,8)$，用光滑曲线连接。",
+     "difficulty": 2,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "用描点法画 $y=-x^2$ 的图像：描出顶点和另外至少四个点。",
+     "grid": {
+      "x": [
+       -3,
+       3
+      ],
+      "y": [
+       -9,
+       1
+      ],
+      "axes": true
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "-x^2",
+      "min": 5,
+      "mustX": [
+       0
+      ]
+     },
+     "explain": "顶点 $(0,0)$，开口向下。$x=\\pm1$ 时 $y=-1$；$x=\\pm2$ 时 $y=-4$；$x=\\pm3$ 时 $y=-9$。",
+     "difficulty": 1,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "抛物线 $y=ax^2$ 开口向下，且开口比 $y=x^2$ 的开口大（更宽），写出一个符合条件的 $a$：____",
+     "answer": "-1/2",
+     "answerKind": "number",
+     "explain": "开口向下要 $a<0$；$|a|$ 越小开口越大，比 $y=x^2$ 宽要 $|a|<1$。所以 $-1<a<0$，如 $a=-\\frac12$。",
+     "difficulty": 2,
+     "form": "答案不唯一",
+     "accept": "v < 0 and v > -1",
+     "answerExample": "-1/2",
+     "reject": [
+      "-1",
+      "1",
+      "-2"
+     ]
     }
    ],
    "templates": [
@@ -205,6 +276,108 @@
      "verify": "2*(0+1)**2-3",
      "explain": "得 $y=2(x+1)^2-3$，令 x=0，$y=2-3=-1$。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "用描点法画 $y=(x-1)^2-4$ 的图像：描出顶点、与 $x$ 轴的两个交点，再多描两个点。",
+     "grid": {
+      "x": [
+       -3,
+       5
+      ],
+      "y": [
+       -5,
+       6
+      ],
+      "axes": true
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "(x-1)^2-4",
+      "min": 5,
+      "mustX": [
+       1,
+       -1,
+       3
+      ]
+     },
+     "explain": "顶点 $(1,-4)$；令 $y=0$，$(x-1)^2=4$，$x=-1$ 或 $3$。再取 $x=0$、$x=2$，$y=-3$（关于对称轴 $x=1$ 对称）。",
+     "difficulty": 2,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "抛物线 $y=x^2$ 已画出。把它向右平移 $2$ 个单位，再向下平移 $1$ 个单位，用描点法画出平移后的抛物线（至少描 5 个点，必须包含顶点和与 $x$ 轴的交点）。",
+     "grid": {
+      "x": [
+       -3,
+       6
+      ],
+      "y": [
+       -2,
+       8
+      ],
+      "axes": true
+     },
+     "given": {
+      "curves": [
+       {
+        "f": "x^2",
+        "from": -2.8,
+        "to": 2.8
+       }
+      ]
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "(x-2)^2-1",
+      "min": 5,
+      "mustX": [
+       2,
+       1,
+       3
+      ]
+     },
+     "explain": "平移后的解析式是 $y=(x-2)^2-1$，顶点 $(2,-1)$，与 $x$ 轴交于 $(1,0)$、$(3,0)$；再取 $(0,3)$、$(4,3)$ 等。",
+     "difficulty": 2,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "已知抛物线的顶点为 $(1,-4)$，且经过点 $(3,0)$。",
+     "parts": [
+      {
+       "stem": "(1) 求抛物线的解析式。$y=$ ____",
+       "type": "fill",
+       "answer": "x^2-2*x-3",
+       "answerKind": "expr",
+       "verify": "expand((x-1)**2-4)"
+      },
+      {
+       "stem": "(2) 抛物线与 $x$ 轴的另一个交点的横坐标是 ____",
+       "type": "fill",
+       "answer": "-1",
+       "answerKind": "number",
+       "verify": "[r for r in solve(x**2-2*x-3,x) if r!=3][0]"
+      },
+      {
+       "stem": "(3) 当 $y<0$ 时，$x$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "(-1,3)",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "x^2-2*x-3",
+      "-1",
+      "(-1,3)"
+     ],
+     "explain": "(1) 设 $y=a(x-1)^2-4$，代入 $(3,0)$：$4a-4=0$，$a=1$，$y=(x-1)^2-4=x^2-2x-3$。(2) 由对称性，另一交点横坐标为 $2\\times1-3=-1$。(3) 抛物线开口向上，在两交点之间 $y<0$，即 $-1<x<3$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -351,6 +524,86 @@
      "verify": "minimum(x**2-4*x-1,x)",
      "explain": "$-\\frac b2=2$，b=−4；c=−1。$y=(x-2)^2-5$，最小值 −5。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "用描点法画 $y=-x^2+2x+3$ 的图像：描出顶点、与 $x$ 轴的两个交点，再多描两个点。",
+     "grid": {
+      "x": [
+       -2,
+       4
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "axes": true
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "-x^2+2x+3",
+      "min": 5,
+      "mustX": [
+       1,
+       -1,
+       3
+      ]
+     },
+     "explain": "配方 $y=-(x-1)^2+4$，顶点 $(1,4)$；令 $y=0$ 得 $x=-1$ 或 $3$；再取 $(0,3)$、$(2,3)$ 等。",
+     "difficulty": 2,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "已知二次函数 $y=x^2-4x+3$。",
+     "parts": [
+      {
+       "stem": "(1) 顶点坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "2,-1",
+       "answerKind": "tuple",
+       "verify": "[2,-1]"
+      },
+      {
+       "stem": "(2) 图象与 $y$ 轴交点的纵坐标是 ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "3"
+      },
+      {
+       "stem": "(3) 当 $0\\le x\\le3$ 时，$y$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "[-1,3]",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "2,-1",
+      "3",
+      "[-1,3]"
+     ],
+     "explain": "$y=(x-2)^2-1$，顶点 $(2,-1)$；$x=0$ 时 $y=3$。在 $0\\le x\\le3$ 上，最小值是顶点处的 $-1$，最大值在离对称轴最远的 $x=0$ 处，为 $3$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "抛物线 $y=x^2+bx+1$ 的对称轴在 $y$ 轴右侧，写出一个符合条件的 $b$ 的值：____",
+     "answer": "-2",
+     "answerKind": "number",
+     "explain": "对称轴 $x=-\\frac b2>0$，所以 $b<0$，如 $b=-2$。",
+     "difficulty": 1,
+     "form": "答案不唯一",
+     "accept": "v < 0",
+     "answerExample": "-2",
+     "reject": [
+      "0",
+      "2"
+     ]
     }
    ],
    "templates": [
@@ -493,6 +746,69 @@
      "verify": "solve(4-4*(a-1),a)[0]",
      "explain": "k=1 时为一次函数，有交点；k≠1 时需 $\\Delta=4-4(k-1)\\ge0$，即 $k\\le2$。综上 $k\\le2$，最大值为 2。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "已知抛物线 $y=x^2-2x-3$。",
+     "parts": [
+      {
+       "stem": "(1) 抛物线与 $x$ 轴交点的横坐标是 ____（用逗号隔开）",
+       "type": "fill",
+       "answer": "-1,3",
+       "answerKind": "set",
+       "verify": "solve(x**2-2*x-3,x)"
+      },
+      {
+       "stem": "(2) 根据图象，$y<0$ 时 $x$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "(-1,3)",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(3) 若关于 $x$ 的方程 $x^2-2x-3=k$ 有两个不相等的实数根，$k$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(-4,+∞)",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "-1,3",
+      "(-1,3)",
+      "(-4,+∞)"
+     ],
+     "explain": "(1) $(x+1)(x-3)=0$。(2) 开口向上，两交点之间的图象在 $x$ 轴下方。(3) 方程的根就是抛物线与直线 $y=k$ 的交点横坐标，顶点纵坐标是 $-4$，所以 $k>-4$ 时有两个交点。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "若抛物线 $y=x^2+2x+c$ 与 $x$ 轴没有公共点，写出一个符合条件的 $c$：____",
+     "answer": "2",
+     "answerKind": "number",
+     "explain": "$\\Delta=4-4c<0$，$c>1$，如 $c=2$。",
+     "difficulty": 1,
+     "form": "答案不唯一",
+     "accept": "v > 1",
+     "answerExample": "2",
+     "reject": [
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "q10",
+     "type": "numberline",
+     "stem": "根据二次函数 $y=-x^2+x+2$ 的图象，在数轴上表示 $y\\ge0$ 时 $x$ 的取值范围。",
+     "range": [
+      -4,
+      4
+     ],
+     "answer": "[-1,2]",
+     "explain": "令 $y=0$：$x^2-x-2=0$，$x=-1$ 或 $2$。开口向下，两交点之间（含交点）$y\\ge0$，即 $-1\\le x\\le2$，两端画实心点。",
+     "difficulty": 2,
+     "form": "数轴表示解集"
     }
    ],
    "templates": [
@@ -626,6 +942,81 @@
      "verify": "2*sqrt(6)",
      "explain": "以拱顶为原点，设 $y=ax^2$，过 (2,−2)，$a=-\\frac12$。y=−3 时 $x^2=6$，宽 $2\\sqrt6$。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "某商品进价每件 $40$ 元，售价 $60$ 元时每月可卖出 $300$ 件。经调查，售价每涨 $1$ 元，每月少卖 $10$ 件。设每件涨价 $x$ 元（$x$ 为整数，$0\\le x\\le30$），每月利润为 $y$ 元。",
+     "parts": [
+      {
+       "stem": "(1) $y$ 关于 $x$ 的函数解析式：$y=$ ____",
+       "type": "fill",
+       "answer": "(20+x)*(300-10*x)",
+       "answerKind": "expr",
+       "verify": "(20+x)*(300-10*x)"
+      },
+      {
+       "stem": "(2) 每件涨价 ____ 元时，每月利润最大",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "solve(diff((20+x)*(300-10*x),x),x)[0]"
+      },
+      {
+       "stem": "(3) 最大月利润是 ____ 元",
+       "type": "fill",
+       "answer": "6250",
+       "answerKind": "number",
+       "verify": "((20+x)*(300-10*x)).subs(x,5)"
+      }
+     ],
+     "answer": [
+      "(20+x)*(300-10*x)",
+      "5",
+      "6250"
+     ],
+     "explain": "(1) 每件利润 $20+x$ 元，销量 $300-10x$ 件，$y=(20+x)(300-10x)=-10x^2+100x+6000$。(2)(3) 对称轴 $x=-\\frac{100}{2\\times(-10)}=5$，$y_{最大}=25\\times250=6250$。",
+     "difficulty": 2,
+     "form": "应用题（二次函数）"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "一座拱桥的截面是抛物线形，水面宽 $4$ 米时，拱顶离水面 $2$ 米。以拱顶为原点、水平方向为 $x$ 轴建立平面直角坐标系，设抛物线为 $y=ax^2$。",
+     "parts": [
+      {
+       "stem": "(1) $a=$ ____",
+       "type": "fill",
+       "answer": "-1/2",
+       "answerKind": "number",
+       "verify": "Rational(-2,4)"
+      },
+      {
+       "stem": "(2) 水面下降 $1$ 米后，水面宽 ____ 米",
+       "type": "fill",
+       "answer": "2*sqrt(6)",
+       "answerKind": "number",
+       "verify": "2*sqrt(6)"
+      }
+     ],
+     "answer": [
+      "-1/2",
+      "2*sqrt(6)"
+     ],
+     "explain": "(1) 点 $(2,-2)$ 在抛物线上：$4a=-2$，$a=-\\frac12$。(2) 水面下降 1 米后 $y=-3$：$-\\frac12x^2=-3$，$x=\\pm\\sqrt6$，水面宽 $2\\sqrt6$ 米。",
+     "difficulty": 3,
+     "form": "应用题（二次函数）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "用长 $20$ 米的绳子围成一个矩形，矩形面积的最大值是 ____ 平方米",
+     "answer": "25",
+     "answerKind": "number",
+     "verify": "maximum(x*(10-x),x)",
+     "explain": "设一边长 $x$ 米，另一边 $10-x$ 米，$S=x(10-x)=-(x-5)^2+25$，最大值 25。",
+     "difficulty": 1,
+     "form": "应用题（二次函数）"
     }
    ],
    "templates": [

@@ -85,6 +85,79 @@
           "verify": "[floor(Rational(230,40)), Mod(230,40)]",
           "explain": "40 × 5 = 200，230 - 200 = 30，余数 30 比除数 40 小，所以是 5……30。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "match",
+          "stem": "把算式和得数连起来。",
+          "left": [
+            "$80\\div 20$",
+            "$240\\div 30$",
+            "$420\\div 70$",
+            "$600\\div 20$"
+          ],
+          "right": [
+            "$6$",
+            "$30$",
+            "$4$",
+            "$8$"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explain": "8÷2=4；24÷3=8；42÷7=6；60÷2=30。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "stem": "估算 $358\\div 62$，商大约是____。",
+          "answer": "6",
+          "answerKind": "number",
+          "accept": "v == 5 or v == 6",
+          "answerExample": "6",
+          "reject": [
+            "60",
+            "7",
+            "4"
+          ],
+          "explain": "358≈360，62≈60，360÷60=6。",
+          "difficulty": 1,
+          "form": "估算"
+        },
+        {
+          "id": "q10",
+          "type": "choice",
+          "stem": "比较大小：$560\\div 80$ 〇 $7$，〇里应填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 2,
+          "explain": "56÷8=7。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$720\\div 90=8$",
+            "$150\\div 30$ 的商是 $50$。"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "72÷9=8，所以 720÷90=8；150÷30=5，不是 50。",
+          "difficulty": 1,
+          "form": "判断"
         }
       ],
       "templates": [
@@ -241,6 +314,86 @@
           "verify": "24*7+23",
           "explain": "余数最大是 23，被除数 = 24 × 7 + 23 = 191。",
           "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "vertical",
+          "stem": "用竖式计算 $92\\div23$。",
+          "op": "/",
+          "a": "92",
+          "b": "23",
+          "answer": "4",
+          "explain": "$92\\div23=4$。",
+          "difficulty": 1,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q10",
+          "type": "vertical",
+          "stem": "用竖式计算 $252\\div36$。",
+          "op": "/",
+          "a": "252",
+          "b": "36",
+          "answer": "7",
+          "explain": "$252\\div36=7$。",
+          "difficulty": 2,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q11",
+          "type": "vertical",
+          "stem": "用竖式计算 $315\\div42$。",
+          "op": "/",
+          "a": "315",
+          "b": "42",
+          "answer": "7……21",
+          "explain": "$315\\div42=7$……$21$。",
+          "difficulty": 2,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q12",
+          "type": "steps",
+          "stem": "计算 $245\\div 34$，并验算。",
+          "parts": [
+            {
+              "stem": "(1) 用竖式计算 $245\\div 34$。",
+              "type": "vertical",
+              "op": "/",
+              "a": "245",
+              "b": "34",
+              "answer": "7……7"
+            },
+            {
+              "stem": "(2) 验算：$7\\times 34+7=$____",
+              "type": "fill",
+              "answer": "245",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "7……7",
+            "245"
+          ],
+          "explain": "34 看作 30 试商 8，34×8=272 > 245，商大了，调成 7：34×7=238，245−238=7。验算 7×34+7=245。",
+          "difficulty": 2,
+          "form": "计算并验算"
+        },
+        {
+          "id": "q13",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "除数是 $45$，余数最大是 $44$。",
+            "试商后余数比除数大，说明商小了。"
+          ],
+          "answer": [
+            true,
+            true
+          ],
+          "explain": "余数要比除数小，除数是 45 时余数最大 44；试商后余数比除数大（或相等），说明商小了，要调大。",
+          "difficulty": 2,
+          "form": "判断"
         }
       ],
       "templates": [
@@ -357,6 +510,82 @@
           "verify": "max([d for d in range(1,10) if 572//(10*d+2) >= 10])",
           "explain": "商是两位数，要求被除数前两位 57 ≥ □2，所以 □2 最大是 52，□ 最大填 5。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "vertical",
+          "stem": "用竖式计算 $912\\div38$。",
+          "op": "/",
+          "a": "912",
+          "b": "38",
+          "answer": "24",
+          "explain": "$912\\div38=24$。",
+          "difficulty": 2,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q9",
+          "type": "vertical",
+          "stem": "用竖式计算 $845\\div26$。",
+          "op": "/",
+          "a": "845",
+          "b": "26",
+          "answer": "32……13",
+          "explain": "$845\\div26=32$……$13$。",
+          "difficulty": 2,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q10",
+          "type": "vertical",
+          "stem": "用竖式计算 $960\\div32$。",
+          "op": "/",
+          "a": "960",
+          "b": "32",
+          "answer": "30",
+          "explain": "$960\\div32=30$。",
+          "difficulty": 2,
+          "form": "竖式计算"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "图书室有 $875$ 本书。",
+          "parts": [
+            {
+              "stem": "(1) 每个书架放 $35$ 本，正好需要____个书架。",
+              "type": "fill",
+              "answer": "25",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 如果每个书架放 $40$ 本，至少需要____个书架。",
+              "type": "fill",
+              "answer": "22",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "25",
+            "22"
+          ],
+          "explain": "875÷35=25（个）；875÷40=21……35，剩下的 35 本还要一个书架，21+1=22（个）。",
+          "difficulty": 3,
+          "form": "解决问题"
+        },
+        {
+          "id": "q12",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$540\\div 18=30$"
+          ],
+          "answer": [
+            true
+          ],
+          "explain": "18×30=540，所以 540÷18=30。",
+          "difficulty": 1,
+          "form": "判断"
         }
       ],
       "templates": [
@@ -498,6 +727,97 @@
           "verify": "12*3*2",
           "explain": "被除数乘 3，商乘 3；除数除以 2，商又乘 2。12 × 3 × 2 = 72。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "已知 $720\\div 24=30$，根据商的变化规律直接写出得数。",
+          "parts": [
+            {
+              "stem": "(1) $1440\\div 24=$____",
+              "type": "fill",
+              "answer": "60",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) $720\\div 48=$____",
+              "type": "fill",
+              "answer": "15",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(3) $7200\\div 240=$____",
+              "type": "fill",
+              "answer": "30",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "60",
+            "15",
+            "30"
+          ],
+          "explain": "(1) 被除数乘 2，商也乘 2：60；(2) 除数乘 2，商除以 2：15；(3) 被除数和除数同时乘 10，商不变：30。",
+          "difficulty": 1,
+          "form": "填空（商的变化规律）"
+        },
+        {
+          "id": "q9",
+          "type": "match",
+          "stem": "已知 $360\\div 12=30$。把算式和商连起来（一个商可以连多个算式）。",
+          "left": [
+            "$360\\div 12$",
+            "$3600\\div 120$",
+            "$180\\div 12$",
+            "$360\\div 6$"
+          ],
+          "right": [
+            "$30$",
+            "$15$",
+            "$60$"
+          ],
+          "multi": true,
+          "answer": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "explain": "被除数和除数同时乘 10，商不变；被除数除以 2，商也除以 2；除数除以 2，商乘 2。",
+          "difficulty": 2,
+          "form": "连线"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "被除数和除数同时除以 $5$，商不变。",
+            "被除数乘 $10$，除数不变，商也乘 $10$。",
+            "被除数不变，除数乘 $2$，商也乘 $2$。"
+          ],
+          "answer": [
+            true,
+            true,
+            false
+          ],
+          "explain": "被除数和除数同时除以同一个数（0 除外），商不变；除数不变，被除数乘 10，商也乘 10；被除数不变，除数乘 2，商要除以 2。",
+          "difficulty": 2,
+          "form": "判断"
+        },
+        {
+          "id": "q11",
+          "type": "choice",
+          "stem": "比较大小：$4800\\div 600$ 〇 $48\\div 6$，〇里应填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 2,
+          "explain": "被除数和除数同时除以 100，商不变，都等于 8。",
+          "difficulty": 1,
+          "form": "比较大小"
         }
       ],
       "templates": [

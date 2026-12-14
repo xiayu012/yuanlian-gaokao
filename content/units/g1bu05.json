@@ -5,62 +5,595 @@
       "id": "g1bu05p01",
       "title": "认识人民币",
       "prereq": [],
-      "keywords": ["认识人民币 一年级下册", "元 角 分 人民币单位", "纸币 硬币 面值"],
+      "keywords": [
+        "认识人民币 一年级下册",
+        "元 角 分 人民币单位",
+        "纸币 硬币 面值"
+      ],
       "lesson": "买东西要用钱。我们国家的钱叫**人民币**。\n\n**人民币的单位**：元、角、分。\n\n**常见的人民币**\n\n- 以“元”为单位：1 元、5 元、10 元、20 元、50 元、100 元。\n- 以“角”为单位：1 角、5 角。\n- 以“分”为单位：1 分、2 分、5 分（现在很少用了）。\n\n人民币有**纸币**，也有**硬币**。比如 1 元有纸币也有硬币。\n\n**看面值**：钱上印着的数和单位告诉我们它是多少钱。“5 角”和“5 元”数一样，单位不一样，5 元比 5 角多得多。\n\n**例1** 一张 10 元、一张 5 元、一张 1 元，一共几元？\n\n$10+5+1=16$（元）。\n\n**例2** 3 个 5 角的硬币是几角？$5+5+5=15$（角）。\n\n**爱护人民币**：不乱写乱画，不随意折。",
       "questions": [
-        { "id": "q1", "type": "choice", "stem": "人民币的单位有", "choices": ["元、角、分", "米、厘米", "时、分", "个、十、百"], "answer": 0, "explain": "人民币的单位是元、角、分。", "difficulty": 1 },
-        { "id": "q2", "type": "choice", "stem": "下面哪一种钱最多？", "choices": ["5 角", "5 分", "5 元", "1 元"], "answer": 2, "explain": "元比角大，角比分大。5 元最多。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "一张 10 元、一张 5 元、一张 1 元，一共是 ____ 元。", "answer": "16", "answerKind": "number", "verify": "10+5+1", "explain": "$10+5+1=16$（元）。", "difficulty": 1 },
-        { "id": "q4", "type": "fill", "stem": "3 个 5 角的硬币一共是 ____ 角。", "answer": "15", "answerKind": "number", "verify": "5+5+5", "explain": "$5+5+5=15$（角）。", "difficulty": 2 },
-        { "id": "q5", "type": "fill", "stem": "两张 20 元和一张 5 元，一共是 ____ 元。", "answer": "45", "answerKind": "number", "verify": "20+20+5", "explain": "$20+20=40$，$40+5=45$（元）。", "difficulty": 2 },
-        { "id": "q6", "type": "fill", "stem": "用 5 元和 1 元的钱付 8 元，最少要 ____ 张。", "answer": "4", "answerKind": "number", "verify": "1+3", "explain": "1 张 5 元，再加 3 张 1 元，共 4 张。", "difficulty": 3 },
-        { "id": "q7", "type": "fill", "stem": "一张 50 元可以换 ____ 张 10 元。", "answer": "5", "answerKind": "number", "verify": "50/10", "explain": "$10+10+10+10+10=50$，换 5 张。", "difficulty": 2 }
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "人民币的单位有",
+          "choices": [
+            "元、角、分",
+            "米、厘米",
+            "时、分",
+            "个、十、百"
+          ],
+          "answer": 0,
+          "explain": "人民币的单位是元、角、分。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "choice",
+          "stem": "下面哪一种钱最多？",
+          "choices": [
+            "5 角",
+            "5 分",
+            "5 元",
+            "1 元"
+          ],
+          "answer": 2,
+          "explain": "元比角大，角比分大。5 元最多。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "一张 10 元、一张 5 元、一张 1 元，一共是 ____ 元。",
+          "answer": "16",
+          "answerKind": "number",
+          "verify": "10+5+1",
+          "explain": "$10+5+1=16$（元）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "3 个 5 角的硬币一共是 ____ 角。",
+          "answer": "15",
+          "answerKind": "number",
+          "verify": "5+5+5",
+          "explain": "$5+5+5=15$（角）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "两张 20 元和一张 5 元，一共是 ____ 元。",
+          "answer": "45",
+          "answerKind": "number",
+          "verify": "20+20+5",
+          "explain": "$20+20=40$，$40+5=45$（元）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "用 5 元和 1 元的钱付 8 元，最少要 ____ 张。",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "1+3",
+          "explain": "1 张 5 元，再加 3 张 1 元，共 4 张。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一张 50 元可以换 ____ 张 10 元。",
+          "answer": "5",
+          "answerKind": "number",
+          "verify": "50/10",
+          "explain": "$10+10+10+10+10=50$，换 5 张。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "match",
+          "stem": "把一样多的钱连起来。",
+          "left": [
+            "1 张 5 元",
+            "1 张 1 元",
+            "1 枚 5 角"
+          ],
+          "right": [
+            "5 张 1 角",
+            "5 张 1 元",
+            "2 枚 5 角"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "explain": "5 元 = 5 个 1 元；1 元 = 2 个 5 角；5 角 = 5 个 1 角。",
+          "difficulty": 1,
+          "form": "连线（人民币）"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "1 元比 9 角多。",
+            "人民币的单位有元、角、分。",
+            "5 角比 1 元多。"
+          ],
+          "answer": [
+            true,
+            true,
+            false
+          ],
+          "explain": "1 元 = 10 角，5 角比 1 元少。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "stem": "一张 20 元可以换 ____ 张 5 元。",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "20//5",
+          "explain": "$5+5+5+5=20$，换 4 张。",
+          "difficulty": 2,
+          "form": "换钱"
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "stem": "用 10 元、5 元、1 元的纸币凑出 16 元，最少要 ____ 张。",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "3",
+          "explain": "$10+5+1=16$，最少 3 张。",
+          "difficulty": 2,
+          "form": "换钱"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "{a} 张 10 元和 {b} 张 1 元，一共是 ____ 元。", "vars": {"a": [1, 9], "b": [1, 9]}, "answer": "10*a + b", "answerKind": "number", "difficulty": 1 }
+        {
+          "id": "t1",
+          "stem": "{a} 张 10 元和 {b} 张 1 元，一共是 ____ 元。",
+          "vars": {
+            "a": [
+              1,
+              9
+            ],
+            "b": [
+              1,
+              9
+            ]
+          },
+          "answer": "10*a + b",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
     },
     {
       "id": "g1bu05p02",
       "title": "元、角、分的换算",
-      "prereq": ["g1bu05p01"],
-      "keywords": ["1元=10角 1角=10分", "人民币换算 一年级", "元角分 简单换算"],
+      "prereq": [
+        "g1bu05p01"
+      ],
+      "keywords": [
+        "1元=10角 1角=10分",
+        "人民币换算 一年级",
+        "元角分 简单换算"
+      ],
       "lesson": "钱可以换开，也可以合起来。\n\n**两个最重要的关系：**\n\n$$1\\text{ 元}=10\\text{ 角}$$\n\n$$1\\text{ 角}=10\\text{ 分}$$\n\n也就是说，相邻的两个单位之间是“10 个换 1 个”。\n\n**例1** 3 元是多少角？\n\n1 元是 10 角，3 元就是 3 个 10 角：$10+10+10=30$（角）。\n\n**例2** 20 角是多少元？\n\n10 角是 1 元，20 角里有 2 个 10 角，是 **2 元**。\n\n**例3** 15 角是几元几角？\n\n15 角里有 1 个 10 角和 5 角，是 **1 元 5 角**。\n\n**例4** 1 元可以换几个 5 角？\n\n$5+5=10$，10 角是 1 元，可以换 **2 个**。\n\n**记住**：大单位换成小单位，数变大；小单位换成大单位，数变小。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "1 元 = ____ 角", "answer": "10", "answerKind": "number", "verify": "10", "explain": "1 元是 10 角。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "3 元 = ____ 角", "answer": "30", "answerKind": "number", "verify": "3*10", "explain": "3 个 10 角是 30 角。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "20 分 = ____ 角", "answer": "2", "answerKind": "number", "verify": "20/10", "explain": "10 分是 1 角，20 分是 2 角。", "difficulty": 1 },
-        { "id": "q4", "type": "fill", "stem": "15 角 = ____ 元 ____ 角（依次填，用逗号隔开）", "answer": "1,5", "answerKind": "tuple", "verify": "[1, 5]", "explain": "15 角里有 10 角（1 元）和 5 角。", "difficulty": 2 },
-        { "id": "q5", "type": "fill", "stem": "1 元可以换 ____ 个 5 角。", "answer": "2", "answerKind": "number", "verify": "10/5", "explain": "$5+5=10$（角），10 角是 1 元，换 2 个。", "difficulty": 2 },
-        { "id": "q6", "type": "fill", "stem": "2 元 6 角 = ____ 角", "answer": "26", "answerKind": "number", "verify": "2*10+6", "explain": "2 元是 20 角，再加 6 角，是 26 角。", "difficulty": 2 },
-        { "id": "q7", "type": "choice", "stem": "下面哪个和 1 元不一样多？", "choices": ["10 角", "2 个 5 角", "5 个 2 角", "100 角"], "answer": 3, "explain": "10 角、2 个 5 角、5 个 2 角都是 10 角，等于 1 元；100 角是 10 元。", "difficulty": 3 },
-        { "id": "q8", "type": "choice", "stem": "$4$ 元 ○ $38$ 角，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "4 元是 40 角，40 角比 38 角多。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "1 元 = ____ 角",
+          "answer": "10",
+          "answerKind": "number",
+          "verify": "10",
+          "explain": "1 元是 10 角。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "3 元 = ____ 角",
+          "answer": "30",
+          "answerKind": "number",
+          "verify": "3*10",
+          "explain": "3 个 10 角是 30 角。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "20 分 = ____ 角",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "20/10",
+          "explain": "10 分是 1 角，20 分是 2 角。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "15 角 = ____ 元 ____ 角（依次填，用逗号隔开）",
+          "answer": "1,5",
+          "answerKind": "tuple",
+          "verify": "[1, 5]",
+          "explain": "15 角里有 10 角（1 元）和 5 角。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "1 元可以换 ____ 个 5 角。",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "10/5",
+          "explain": "$5+5=10$（角），10 角是 1 元，换 2 个。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "2 元 6 角 = ____ 角",
+          "answer": "26",
+          "answerKind": "number",
+          "verify": "2*10+6",
+          "explain": "2 元是 20 角，再加 6 角，是 26 角。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "choice",
+          "stem": "下面哪个和 1 元不一样多？",
+          "choices": [
+            "10 角",
+            "2 个 5 角",
+            "5 个 2 角",
+            "100 角"
+          ],
+          "answer": 3,
+          "explain": "10 角、2 个 5 角、5 个 2 角都是 10 角，等于 1 元；100 角是 10 元。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "choice",
+          "stem": "$4$ 元 ○ $38$ 角，○ 里填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "4 元是 40 角，40 角比 38 角多。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "match",
+          "stem": "把一样多的钱连起来。",
+          "left": [
+            "2 元",
+            "25 角",
+            "1 元 2 角",
+            "50 分"
+          ],
+          "right": [
+            "12 角",
+            "5 角",
+            "20 角",
+            "2 元 5 角"
+          ],
+          "answer": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "explain": "2 元 = 20 角；25 角 = 2 元 5 角；1 元 2 角 = 12 角；50 分 = 5 角。",
+          "difficulty": 2,
+          "form": "连线（单位换算）"
+        },
+        {
+          "id": "q10",
+          "type": "choice",
+          "stem": "$3$ 元 ○ $29$ 角，○ 里应该填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "3 元 = 30 角，30 角比 29 角多。",
+          "difficulty": 2,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "1 元 = 100 分",
+            "8 角比 1 元多。"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "1 元 = 10 角，8 角比 1 元少。",
+          "difficulty": 1,
+          "form": "判断"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "{y} 元 = ____ 角", "vars": {"y": [1, 9]}, "answer": "10*y", "answerKind": "number", "difficulty": 1 },
-        { "id": "t2", "stem": "{j} 角 = ____ 元 ____ 角", "vars": {"y": [1, 5], "r": [1, 9]}, "let": {"j": "10*y + r"}, "answer": ["y", "r"], "answerKind": "tuple", "difficulty": 2 },
-        { "id": "t3", "stem": "{y} 元 {r} 角 = ____ 角", "vars": {"y": [1, 9], "r": [1, 9]}, "answer": "10*y + r", "answerKind": "number", "difficulty": 2 }
+        {
+          "id": "t1",
+          "stem": "{y} 元 = ____ 角",
+          "vars": {
+            "y": [
+              1,
+              9
+            ]
+          },
+          "answer": "10*y",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "{j} 角 = ____ 元 ____ 角",
+          "vars": {
+            "y": [
+              1,
+              5
+            ],
+            "r": [
+              1,
+              9
+            ]
+          },
+          "let": {
+            "j": "10*y + r"
+          },
+          "answer": [
+            "y",
+            "r"
+          ],
+          "answerKind": "tuple",
+          "difficulty": 2
+        },
+        {
+          "id": "t3",
+          "stem": "{y} 元 {r} 角 = ____ 角",
+          "vars": {
+            "y": [
+              1,
+              9
+            ],
+            "r": [
+              1,
+              9
+            ]
+          },
+          "answer": "10*y + r",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     },
     {
       "id": "g1bu05p03",
       "title": "简单的计算和购物",
-      "prereq": ["g1bu05p02"],
-      "keywords": ["人民币 简单计算 购物", "元角加减 找回多少钱", "一年级下册 认识人民币 解决问题"],
+      "prereq": [
+        "g1bu05p02"
+      ],
+      "keywords": [
+        "人民币 简单计算 购物",
+        "元角加减 找回多少钱",
+        "一年级下册 认识人民币 解决问题"
+      ],
       "lesson": "买东西时，要算一共多少钱，还要算找回多少钱。\n\n**单位相同才能直接加减。**\n\n**例1** $3\\text{ 元}+5\\text{ 元}=8\\text{ 元}$；$7\\text{ 角}-4\\text{ 角}=3\\text{ 角}$。\n\n**例2** 1 元 5 角 + 2 元 = ?\n\n元和元加：$1+2=3$（元），角不变，是 **3 元 5 角**。\n\n**例3（凑够 10 角要换成 1 元）** 6 角 + 8 角 = 14 角 = **1 元 4 角**。\n\n**例4（找钱）** 一支笔 6 元，付了 10 元，找回多少？\n\n$10-6=4$（元）。\n\n**例5** 1 元 - 3 角 = ?\n\n把 1 元换成 10 角，$10-3=7$（角）。\n\n**购物小技巧**：先算总价，再和带的钱比，够不够、找多少就清楚了。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "$3$ 元 $+5$ 元 $=$ ____ 元", "answer": "8", "answerKind": "number", "verify": "3+5", "explain": "单位相同，直接加：$3+5=8$（元）。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "一支笔 6 元，付了 10 元，应找回 ____ 元。", "answer": "4", "answerKind": "number", "verify": "10-6", "explain": "$10-6=4$（元）。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "1 元 5 角 + 2 元 = ____ 元 ____ 角（依次填，用逗号隔开）", "answer": "3,5", "answerKind": "tuple", "verify": "[1+2, 5]", "explain": "元加元：$1+2=3$（元），角不变，是 3 元 5 角。", "difficulty": 2 },
-        { "id": "q4", "type": "fill", "stem": "1 元 − 3 角 = ____ 角", "answer": "7", "answerKind": "number", "verify": "10-3", "explain": "1 元是 10 角，$10-3=7$（角）。", "difficulty": 2 },
-        { "id": "q5", "type": "fill", "stem": "6 角 + 8 角 = ____ 元 ____ 角（依次填，用逗号隔开）", "answer": "1,4", "answerKind": "tuple", "verify": "[1, 4]", "explain": "$6+8=14$（角），14 角是 1 元 4 角。", "difficulty": 2 },
-        { "id": "q6", "type": "fill", "stem": "一个本子 3 元，一支铅笔 1 元。买 2 个本子和 1 支铅笔，一共要 ____ 元。", "answer": "7", "answerKind": "number", "verify": "3+3+1", "explain": "$3+3+1=7$（元）。", "difficulty": 3 },
-        { "id": "q7", "type": "choice", "stem": "小红带了 10 元，想买一个 6 元的文具盒和一把 5 元的尺子。钱够吗？", "choices": ["够，还剩 1 元", "正好够", "不够，还差 1 元", "不够，还差 5 元"], "answer": 2, "explain": "$6+5=11$（元），$11-10=1$，不够，还差 1 元。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$3$ 元 $+5$ 元 $=$ ____ 元",
+          "answer": "8",
+          "answerKind": "number",
+          "verify": "3+5",
+          "explain": "单位相同，直接加：$3+5=8$（元）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "一支笔 6 元，付了 10 元，应找回 ____ 元。",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "10-6",
+          "explain": "$10-6=4$（元）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "1 元 5 角 + 2 元 = ____ 元 ____ 角（依次填，用逗号隔开）",
+          "answer": "3,5",
+          "answerKind": "tuple",
+          "verify": "[1+2, 5]",
+          "explain": "元加元：$1+2=3$（元），角不变，是 3 元 5 角。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "1 元 − 3 角 = ____ 角",
+          "answer": "7",
+          "answerKind": "number",
+          "verify": "10-3",
+          "explain": "1 元是 10 角，$10-3=7$（角）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "6 角 + 8 角 = ____ 元 ____ 角（依次填，用逗号隔开）",
+          "answer": "1,4",
+          "answerKind": "tuple",
+          "verify": "[1, 4]",
+          "explain": "$6+8=14$（角），14 角是 1 元 4 角。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "一个本子 3 元，一支铅笔 1 元。买 2 个本子和 1 支铅笔，一共要 ____ 元。",
+          "answer": "7",
+          "answerKind": "number",
+          "verify": "3+3+1",
+          "explain": "$3+3+1=7$（元）。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "choice",
+          "stem": "小红带了 10 元，想买一个 6 元的文具盒和一把 5 元的尺子。钱够吗？",
+          "choices": [
+            "够，还剩 1 元",
+            "正好够",
+            "不够，还差 1 元",
+            "不够，还差 5 元"
+          ],
+          "answer": 2,
+          "explain": "$6+5=11$（元），$11-10=1$，不够，还差 1 元。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "一个书包 28 元，一个文具盒 9 元。",
+          "parts": [
+            {
+              "stem": "(1) 买这两样一共要 ____ 元。",
+              "type": "fill",
+              "answer": "37",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 书包比文具盒贵 ____ 元。",
+              "type": "fill",
+              "answer": "19",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "37",
+            "19"
+          ],
+          "explain": "$28+9=37$（元），$28-9=19$（元）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "steps",
+          "stem": "小明带了 10 元，买了一个 4 元的本子。",
+          "parts": [
+            {
+              "stem": "(1) 还剩 ____ 元。",
+              "type": "fill",
+              "answer": "6",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 剩下的钱够买一个 7 元的球吗？",
+              "type": "choice",
+              "choices": [
+                "够",
+                "不够"
+              ],
+              "answer": 1
+            }
+          ],
+          "answer": [
+            "6",
+            1
+          ],
+          "explain": "$10-4=6$（元），6 元比 7 元少，不够。",
+          "difficulty": 2,
+          "form": "解决问题（够不够）"
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "stem": "一个面包 3 元 5 角，一瓶牛奶 2 元。一共 ____ 元 ____ 角。（依次填，用逗号隔开）",
+          "answer": "5,5",
+          "answerKind": "tuple",
+          "verify": "[5, 5]",
+          "explain": "3 元 + 2 元 = 5 元，再加 5 角：5 元 5 角。",
+          "difficulty": 2,
+          "form": "填空"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "付 20 元买一个 13 元的玩具，应找回 7 元。",
+          "answer": true,
+          "explain": "$20-13=7$（元）。",
+          "difficulty": 1,
+          "form": "判断"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "一支笔 {p} 元，付了 10 元，应找回 ____ 元。", "vars": {"p": [1, 9]}, "answer": "10 - p", "answerKind": "number", "difficulty": 1 },
-        { "id": "t2", "stem": "一个本子 {a} 元，一个文具盒 {b} 元。两样一共 ____ 元。", "vars": {"a": [2, 9], "b": [5, 20]}, "answer": "a + b", "answerKind": "number", "difficulty": 1 },
-        { "id": "t3", "stem": "1 元 − {j} 角 = ____ 角", "vars": {"j": [1, 9]}, "answer": "10 - j", "answerKind": "number", "difficulty": 2 }
+        {
+          "id": "t1",
+          "stem": "一支笔 {p} 元，付了 10 元，应找回 ____ 元。",
+          "vars": {
+            "p": [
+              1,
+              9
+            ]
+          },
+          "answer": "10 - p",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "一个本子 {a} 元，一个文具盒 {b} 元。两样一共 ____ 元。",
+          "vars": {
+            "a": [
+              2,
+              9
+            ],
+            "b": [
+              5,
+              20
+            ]
+          },
+          "answer": "a + b",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t3",
+          "stem": "1 元 − {j} 角 = ____ 角",
+          "vars": {
+            "j": [
+              1,
+              9
+            ]
+          },
+          "answer": "10 - j",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     }
   ]

@@ -1,367 +1,634 @@
 {
- "unit": "g7bu02",
- "points": [
-  {
-   "id": "g7bu02p01",
-   "title": "平方根与算术平方根",
-   "prereq": [],
-   "keywords": [
-    "算术平方根",
-    "平方根 开平方 估算"
-   ],
-   "lesson": "已知一个正方形面积是 49，求边长，就是找一个正数，它的平方等于 49。\n\n**算术平方根**：如果一个**正数** $x$ 的平方等于 $a$，即 $x^2=a$，那么 $x$ 叫 $a$ 的算术平方根，记作 $\\sqrt{a}$。规定 0 的算术平方根是 0。所以 $\\sqrt{49}=7$，$\\sqrt{\\frac{9}{25}}=\\frac{3}{5}$。\n\n**平方根**：如果 $x^2=a$，那么 $x$ 叫 $a$ 的平方根，记作 $\\pm\\sqrt{a}$。\n- 正数有两个平方根，它们互为相反数：16 的平方根是 $\\pm4$；\n- 0 的平方根是 0；\n- **负数没有平方根**。\n\n**双重非负性**：$\\sqrt{a}$ 中 $a\\ge0$，且 $\\sqrt{a}\\ge0$。因此若 $\\sqrt{a-3}+|b+2|=0$，必有 $a=3$，$b=-2$。\n\n**易错**：$\\sqrt{(-3)^2}=\\sqrt{9}=3$，不是 $-3$。\n\n**估算**：因为 $25<30<36$，所以 $5<\\sqrt{30}<6$。\n\n**例** 一个正数的两个平方根是 $2m-1$ 和 $m-5$，它们互为相反数：$2m-1+m-5=0$，$m=2$，平方根为 $\\pm3$，这个正数是 9。",
-   "questions": [
+  "unit": "g7bu02",
+  "points": [
     {
-     "id": "q1",
-     "type": "fill",
-     "stem": "49 的算术平方根是 ____",
-     "answer": "7",
-     "answerKind": "number",
-     "verify": "sqrt(49)",
-     "explain": "$7^2=49$，且 7 是正数，所以 $\\sqrt{49}=7$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "16 的平方根是 ____（两个数用逗号隔开）",
-     "answer": "4,-4",
-     "answerKind": "set",
-     "verify": "[4,-4]",
-     "explain": "$(\\pm4)^2=16$，16 的平方根是 $\\pm4$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "$\\sqrt{\\frac{9}{25}}=$ ____",
-     "answer": "3/5",
-     "answerKind": "number",
-     "verify": "sqrt(Rational(9,25))",
-     "explain": "$\\left(\\frac{3}{5}\\right)^2=\\frac{9}{25}$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "$\\sqrt{(-3)^2}=$ ____",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "sqrt((-3)**2)",
-     "explain": "$(-3)^2=9$，$\\sqrt{9}=3$。算术平方根不能是负数。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "choice",
-     "stem": "下列说法正确的是",
-     "choices": [
-      "$-4$ 的平方根是 $\\pm2$",
-      "0 的平方根是 0",
-      "$\\sqrt{16}$ 的平方根是 $\\pm4$",
-      "1 的算术平方根是 $\\pm1$"
-     ],
-     "answer": 1,
-     "explain": "负数没有平方根；$\\sqrt{16}=4$，4 的平方根是 $\\pm2$；算术平方根是非负的，1 的算术平方根是 1。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "若 $\\sqrt{30}$ 在两个连续整数 $n$ 和 $n+1$ 之间，则 $n=$ ____",
-     "answer": "5",
-     "answerKind": "number",
-     "verify": "floor(sqrt(30))",
-     "explain": "$25<30<36$，所以 $5<\\sqrt{30}<6$，$n=5$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "若 $\\sqrt{a-3}+|b+2|=0$，则 $a+b=$ ____",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "3+(-2)",
-     "explain": "两个非负数的和为 0，各自为 0：$a=3$，$b=-2$，$a+b=1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "一个正数的两个平方根分别是 $2m-1$ 和 $m-5$，这个正数是 ____",
-     "answer": "9",
-     "answerKind": "number",
-     "verify": "(2*solve(Eq(2*x-1+x-5,0),x)[0]-1)**2",
-     "explain": "两个平方根互为相反数：$3m-6=0$，$m=2$，平方根是 $\\pm3$，这个正数是 $9$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "${s}$ 的算术平方根是 ____",
-     "vars": {
-      "a": [
-       1,
-       25
-      ]
-     },
-     "let": {
-      "s": "a^2"
-     },
-     "answer": "a",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "$\\sqrt{{s}}$ 在两个连续整数之间，其中较小的整数是 ____",
-     "vars": {
-      "n": [
-       1,
-       11
+      "id": "g7bu02p01",
+      "title": "平方根与算术平方根",
+      "prereq": [],
+      "keywords": [
+        "算术平方根",
+        "平方根 开平方 估算"
       ],
-      "r": [
-       1,
-       22
+      "lesson": "已知一个正方形面积是 49，求边长，就是找一个正数，它的平方等于 49。\n\n**算术平方根**：如果一个**正数** $x$ 的平方等于 $a$，即 $x^2=a$，那么 $x$ 叫 $a$ 的算术平方根，记作 $\\sqrt{a}$。规定 0 的算术平方根是 0。所以 $\\sqrt{49}=7$，$\\sqrt{\\frac{9}{25}}=\\frac{3}{5}$。\n\n**平方根**：如果 $x^2=a$，那么 $x$ 叫 $a$ 的平方根，记作 $\\pm\\sqrt{a}$。\n- 正数有两个平方根，它们互为相反数：16 的平方根是 $\\pm4$；\n- 0 的平方根是 0；\n- **负数没有平方根**。\n\n**双重非负性**：$\\sqrt{a}$ 中 $a\\ge0$，且 $\\sqrt{a}\\ge0$。因此若 $\\sqrt{a-3}+|b+2|=0$，必有 $a=3$，$b=-2$。\n\n**易错**：$\\sqrt{(-3)^2}=\\sqrt{9}=3$，不是 $-3$。\n\n**估算**：因为 $25<30<36$，所以 $5<\\sqrt{30}<6$。\n\n**例** 一个正数的两个平方根是 $2m-1$ 和 $m-5$，它们互为相反数：$2m-1+m-5=0$，$m=2$，平方根为 $\\pm3$，这个正数是 9。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "49 的算术平方根是 ____",
+          "answer": "7",
+          "answerKind": "number",
+          "verify": "sqrt(49)",
+          "explain": "$7^2=49$，且 7 是正数，所以 $\\sqrt{49}=7$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "16 的平方根是 ____（两个数用逗号隔开）",
+          "answer": "4,-4",
+          "answerKind": "set",
+          "verify": "[4,-4]",
+          "explain": "$(\\pm4)^2=16$，16 的平方根是 $\\pm4$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$\\sqrt{\\frac{9}{25}}=$ ____",
+          "answer": "3/5",
+          "answerKind": "number",
+          "verify": "sqrt(Rational(9,25))",
+          "explain": "$\\left(\\frac{3}{5}\\right)^2=\\frac{9}{25}$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "$\\sqrt{(-3)^2}=$ ____",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "sqrt((-3)**2)",
+          "explain": "$(-3)^2=9$，$\\sqrt{9}=3$。算术平方根不能是负数。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "choice",
+          "stem": "下列说法正确的是",
+          "choices": [
+            "$-4$ 的平方根是 $\\pm2$",
+            "0 的平方根是 0",
+            "$\\sqrt{16}$ 的平方根是 $\\pm4$",
+            "1 的算术平方根是 $\\pm1$"
+          ],
+          "answer": 1,
+          "explain": "负数没有平方根；$\\sqrt{16}=4$，4 的平方根是 $\\pm2$；算术平方根是非负的，1 的算术平方根是 1。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "若 $\\sqrt{30}$ 在两个连续整数 $n$ 和 $n+1$ 之间，则 $n=$ ____",
+          "answer": "5",
+          "answerKind": "number",
+          "verify": "floor(sqrt(30))",
+          "explain": "$25<30<36$，所以 $5<\\sqrt{30}<6$，$n=5$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "若 $\\sqrt{a-3}+|b+2|=0$，则 $a+b=$ ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "3+(-2)",
+          "explain": "两个非负数的和为 0，各自为 0：$a=3$，$b=-2$，$a+b=1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "一个正数的两个平方根分别是 $2m-1$ 和 $m-5$，这个正数是 ____",
+          "answer": "9",
+          "answerKind": "number",
+          "verify": "(2*solve(Eq(2*x-1+x-5,0),x)[0]-1)**2",
+          "explain": "两个平方根互为相反数：$3m-6=0$，$m=2$，平方根是 $\\pm3$，这个正数是 $9$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "steps",
+          "stem": "已知 $2a-1$ 的平方根是 $\\pm3$，$3a+b-1$ 的算术平方根是 $4$。",
+          "parts": [
+            {
+              "stem": "(1) $a=$ ____",
+              "type": "fill",
+              "answer": "5",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) $b=$ ____",
+              "type": "fill",
+              "answer": "2",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(3) $a+2b$ 的平方根是 ____（两个数，用逗号隔开）",
+              "type": "fill",
+              "answer": "3,-3",
+              "answerKind": "set"
+            }
+          ],
+          "answer": [
+            "5",
+            "2",
+            "3,-3"
+          ],
+          "explain": "$2a-1=9$，$a=5$；$3a+b-1=16$，$b=2$；$a+2b=9$，平方根是 $\\pm3$。",
+          "difficulty": 2,
+          "form": "解答题"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "解下列方程：",
+          "parts": [
+            {
+              "stem": "(1) $(x-1)^2=9$，$x=$ ____（两个解，用逗号隔开）",
+              "type": "fill",
+              "answer": "4,-2",
+              "answerKind": "set"
+            },
+            {
+              "stem": "(2) $4x^2-25=0$，$x=$ ____（两个解，用逗号隔开）",
+              "type": "fill",
+              "answer": "5/2,-5/2",
+              "answerKind": "set"
+            }
+          ],
+          "answer": [
+            "4,-2",
+            "5/2,-5/2"
+          ],
+          "explain": "(1) $x-1=\\pm3$，$x=4$ 或 $-2$。(2) $x^2=\\frac{25}{4}$，$x=\\pm\\frac{5}{2}$。",
+          "difficulty": 2,
+          "form": "解方程"
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "stem": "写出一个整数 $a$，使 $\\sqrt{a}$ 在 $3$ 和 $4$ 之间：$a=$ ____",
+          "answerKind": "number",
+          "accept": "v == floor(v) and v > 9 and v < 16",
+          "answerExample": "10",
+          "answer": "10",
+          "reject": [
+            "9",
+            "16",
+            "20"
+          ],
+          "explain": "$3=\\sqrt{9}$，$4=\\sqrt{16}$，所以 $a$ 是 $10$ 到 $15$ 之间的整数。",
+          "difficulty": 1,
+          "form": "答案不唯一"
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "stem": "下列说法中，正确的是（填序号）",
+          "choices": [
+            "① $-4$ 没有平方根",
+            "② $\\sqrt{16}$ 的平方根是 $\\pm4$",
+            "③ $0$ 的平方根是 $0$",
+            "④ $\\frac{1}{9}$ 的算术平方根是 $\\frac{1}{3}$"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explain": "② $\\sqrt{16}=4$，$4$ 的平方根是 $\\pm2$。",
+          "difficulty": 2,
+          "form": "填序号"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "${s}$ 的算术平方根是 ____",
+          "vars": {
+            "a": [
+              1,
+              25
+            ]
+          },
+          "let": {
+            "s": "a^2"
+          },
+          "answer": "a",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "$\\sqrt{{s}}$ 在两个连续整数之间，其中较小的整数是 ____",
+          "vars": {
+            "n": [
+              1,
+              11
+            ],
+            "r": [
+              1,
+              22
+            ]
+          },
+          "let": {
+            "s": "n^2 + r"
+          },
+          "where": "r <= 2*n",
+          "answer": "n",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
-     },
-     "let": {
-      "s": "n^2 + r"
-     },
-     "where": "r <= 2*n",
-     "answer": "n",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "g7bu02p02",
-   "title": "立方根",
-   "prereq": [
-    "g7bu02p01"
-   ],
-   "keywords": [
-    "立方根 开立方",
-    "立方根 性质 负数的立方根"
-   ],
-   "lesson": "如果一个数的立方等于 $a$，那么这个数叫 $a$ 的**立方根**，记作 $\\sqrt[3]{a}$。\n\n**性质**：每个数都有**唯一**的立方根。\n- 正数的立方根是正数：$\\sqrt[3]{27}=3$；\n- 负数的立方根是负数：$\\sqrt[3]{-8}=-2$；\n- 0 的立方根是 0。\n\n和平方根不同：负数也有立方根，而且立方根只有一个。立方根等于它本身的数是 $-1$、$0$、$1$。\n\n**符号法则**：$\\sqrt[3]{-a}=-\\sqrt[3]{a}$。例如 $\\sqrt[3]{-\\frac{64}{125}}=-\\frac{4}{5}$。\n\n**例1** 计算 $\\sqrt[3]{-27}+\\sqrt{16}-\\sqrt[3]{8}=-3+4-2=-1$。\n\n**例2** 一个正方体的体积由 64 cm³ 增大到 125 cm³，棱长由 $\\sqrt[3]{64}=4$ cm 变为 $\\sqrt[3]{125}=5$ cm，增加了 1 cm。\n\n**例3** 若 $\\sqrt[3]{2x-1}=-3$，则 $2x-1=(-3)^3=-27$，$x=-13$。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "27 的立方根是 ____",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "27**Rational(1,3)",
-     "explain": "$3^3=27$。",
-     "difficulty": 1
     },
     {
-     "id": "q2",
-     "type": "fill",
-     "stem": "$\\sqrt[3]{-8}=$ ____",
-     "answer": "-2",
-     "answerKind": "number",
-     "verify": "-8**Rational(1,3)",
-     "explain": "$(-2)^3=-8$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "$\\sqrt[3]{-\\frac{64}{125}}=$ ____",
-     "answer": "-4/5",
-     "answerKind": "number",
-     "verify": "Rational(-4,5)",
-     "explain": "$\\left(-\\frac{4}{5}\\right)^3=-\\frac{64}{125}$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "choice",
-     "stem": "下列说法正确的是",
-     "choices": [
-      "负数没有立方根",
-      "一个数的立方根有两个",
-      "立方根等于它本身的数是 0 和 1",
-      "任何数都有唯一的立方根"
-     ],
-     "answer": 3,
-     "explain": "负数有立方根；立方根只有一个；立方根等于本身的数还有 $-1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "计算：$\\sqrt[3]{-27}+\\sqrt{16}-\\sqrt[3]{8}=$ ____",
-     "answer": "-1",
-     "answerKind": "number",
-     "verify": "-3+4-2",
-     "explain": "$-3+4-2=-1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "一个正方体的体积由 64 cm³ 增大到 125 cm³，它的棱长增加了 ____ cm",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "5-4",
-     "explain": "$\\sqrt[3]{125}-\\sqrt[3]{64}=5-4=1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "若 $\\sqrt[3]{2x-1}=-3$，则 $x=$ ____",
-     "answer": "-13",
-     "answerKind": "number",
-     "verify": "solve(Eq(2*x-1,-27),x)[0]",
-     "explain": "$2x-1=-27$，$x=-13$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "若 $x$ 的立方根是 2，则 $x+1$ 的平方根是 ____（两个数用逗号隔开）",
-     "answer": "3,-3",
-     "answerKind": "set",
-     "verify": "[3,-3]",
-     "explain": "$x=2^3=8$，$x+1=9$，9 的平方根是 $\\pm3$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "$\\sqrt[3]{{c}}=$ ____",
-     "vars": {
-      "a": [
-       -10,
-       10
+      "id": "g7bu02p02",
+      "title": "立方根",
+      "prereq": [
+        "g7bu02p01"
+      ],
+      "keywords": [
+        "立方根 开立方",
+        "立方根 性质 负数的立方根"
+      ],
+      "lesson": "如果一个数的立方等于 $a$，那么这个数叫 $a$ 的**立方根**，记作 $\\sqrt[3]{a}$。\n\n**性质**：每个数都有**唯一**的立方根。\n- 正数的立方根是正数：$\\sqrt[3]{27}=3$；\n- 负数的立方根是负数：$\\sqrt[3]{-8}=-2$；\n- 0 的立方根是 0。\n\n和平方根不同：负数也有立方根，而且立方根只有一个。立方根等于它本身的数是 $-1$、$0$、$1$。\n\n**符号法则**：$\\sqrt[3]{-a}=-\\sqrt[3]{a}$。例如 $\\sqrt[3]{-\\frac{64}{125}}=-\\frac{4}{5}$。\n\n**例1** 计算 $\\sqrt[3]{-27}+\\sqrt{16}-\\sqrt[3]{8}=-3+4-2=-1$。\n\n**例2** 一个正方体的体积由 64 cm³ 增大到 125 cm³，棱长由 $\\sqrt[3]{64}=4$ cm 变为 $\\sqrt[3]{125}=5$ cm，增加了 1 cm。\n\n**例3** 若 $\\sqrt[3]{2x-1}=-3$，则 $2x-1=(-3)^3=-27$，$x=-13$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "27 的立方根是 ____",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "27**Rational(1,3)",
+          "explain": "$3^3=27$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$\\sqrt[3]{-8}=$ ____",
+          "answer": "-2",
+          "answerKind": "number",
+          "verify": "-8**Rational(1,3)",
+          "explain": "$(-2)^3=-8$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$\\sqrt[3]{-\\frac{64}{125}}=$ ____",
+          "answer": "-4/5",
+          "answerKind": "number",
+          "verify": "Rational(-4,5)",
+          "explain": "$\\left(-\\frac{4}{5}\\right)^3=-\\frac{64}{125}$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "choice",
+          "stem": "下列说法正确的是",
+          "choices": [
+            "负数没有立方根",
+            "一个数的立方根有两个",
+            "立方根等于它本身的数是 0 和 1",
+            "任何数都有唯一的立方根"
+          ],
+          "answer": 3,
+          "explain": "负数有立方根；立方根只有一个；立方根等于本身的数还有 $-1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "计算：$\\sqrt[3]{-27}+\\sqrt{16}-\\sqrt[3]{8}=$ ____",
+          "answer": "-1",
+          "answerKind": "number",
+          "verify": "-3+4-2",
+          "explain": "$-3+4-2=-1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "一个正方体的体积由 64 cm³ 增大到 125 cm³，它的棱长增加了 ____ cm",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "5-4",
+          "explain": "$\\sqrt[3]{125}-\\sqrt[3]{64}=5-4=1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "若 $\\sqrt[3]{2x-1}=-3$，则 $x=$ ____",
+          "answer": "-13",
+          "answerKind": "number",
+          "verify": "solve(Eq(2*x-1,-27),x)[0]",
+          "explain": "$2x-1=-27$，$x=-13$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "若 $x$ 的立方根是 2，则 $x+1$ 的平方根是 ____（两个数用逗号隔开）",
+          "answer": "3,-3",
+          "answerKind": "set",
+          "verify": "[3,-3]",
+          "explain": "$x=2^3=8$，$x+1=9$，9 的平方根是 $\\pm3$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "steps",
+          "stem": "解下列方程：",
+          "parts": [
+            {
+              "stem": "(1) $x^3=-64$，$x=$ ____",
+              "type": "fill",
+              "answer": "-4",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) $8(x+1)^3=-27$，$x=$ ____",
+              "type": "fill",
+              "answer": "-5/2",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "-4",
+            "-5/2"
+          ],
+          "explain": "(1) $x=\\sqrt[3]{-64}=-4$。(2) $(x+1)^3=-\\frac{27}{8}$，$x+1=-\\frac{3}{2}$，$x=-\\frac{5}{2}$。",
+          "difficulty": 2,
+          "form": "解方程"
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "stem": "下列说法中，正确的是（填序号）",
+          "choices": [
+            "① 负数没有立方根",
+            "② 一个数的立方根只有一个",
+            "③ 立方根等于它本身的数是 $0$ 和 $1$",
+            "④ $\\sqrt[3]{-a}=-\\sqrt[3]{a}$"
+          ],
+          "answer": [
+            1,
+            3
+          ],
+          "explain": "① 负数有一个负的立方根；③ 立方根等于本身的数是 $-1$、$0$、$1$。",
+          "difficulty": 2,
+          "form": "填序号"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "已知 $x-2$ 的平方根是 $\\pm2$，$2x+y+7$ 的立方根是 $3$。",
+          "parts": [
+            {
+              "stem": "(1) $x=$ ____",
+              "type": "fill",
+              "answer": "6",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) $y=$ ____",
+              "type": "fill",
+              "answer": "8",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(3) $x^2+y^2$ 的算术平方根是 ____",
+              "type": "fill",
+              "answer": "10",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "6",
+            "8",
+            "10"
+          ],
+          "explain": "$x-2=4$，$x=6$；$2x+y+7=27$，$y=8$；$\\sqrt{36+64}=10$。",
+          "difficulty": 2,
+          "form": "解答题"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "$\\sqrt[3]{{c}}=$ ____",
+          "vars": {
+            "a": [
+              -10,
+              10
+            ]
+          },
+          "let": {
+            "c": "a^3"
+          },
+          "where": "a != 0",
+          "answer": "a",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
-     },
-     "let": {
-      "c": "a^3"
-     },
-     "where": "a != 0",
-     "answer": "a",
-     "answerKind": "number",
-     "difficulty": 1
+    },
+    {
+      "id": "g7bu02p03",
+      "title": "实数",
+      "prereq": [
+        "g7bu02p01",
+        "g7bu02p02"
+      ],
+      "keywords": [
+        "无理数 实数分类",
+        "实数 比较大小 运算 整数部分"
+      ],
+      "lesson": "无限不循环小数叫**无理数**，如 $\\sqrt{2}=1.414\\ldots$、$\\pi$、$\\sqrt[3]{3}$。有理数和无理数统称**实数**。\n注意：$\\frac{22}{7}$ 是分数，$0.\\dot{3}$ 是循环小数，$\\sqrt{9}=3$ 是整数，它们都是有理数。\n\n**实数与数轴**：实数与数轴上的点一一对应。有理数中的相反数、绝对值、运算律在实数中同样适用：\n- $\\sqrt{3}$ 的相反数是 $-\\sqrt{3}$；\n- $|1-\\sqrt{2}|=\\sqrt{2}-1$（因为 $\\sqrt{2}>1$）；\n- $\\sqrt{2}(\\sqrt{2}+1)-\\sqrt{2}=2+\\sqrt{2}-\\sqrt{2}=2$。\n\n**比较大小**：可以估算近似值，或比较平方：$\\sqrt{5}\\approx2.236>2$。\n\n**整数部分与小数部分**：因为 $2<\\sqrt{5}<3$，$\\sqrt{5}$ 的整数部分是 2，小数部分是 $\\sqrt{5}-2$。\n\n**例** $\\sqrt[3]{-64}+|\\sqrt{3}-2|+\\sqrt{3}=-4+(2-\\sqrt{3})+\\sqrt{3}=-2$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "下列各数中，是无理数的是",
+          "choices": [
+            "$\\frac{22}{7}$",
+            "$\\sqrt{9}$",
+            "$\\pi$",
+            "$0.\\dot{3}$"
+          ],
+          "answer": 2,
+          "explain": "$\\pi$ 是无限不循环小数；其余分别是分数、整数 3、循环小数，都是有理数。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$\\sqrt{3}$ 的相反数是 ____",
+          "answer": "-sqrt(3)",
+          "answerKind": "number",
+          "verify": "-sqrt(3)",
+          "explain": "只改变符号：$-\\sqrt{3}$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "choice",
+          "stem": "下列各数中，最大的是",
+          "choices": [
+            "$\\sqrt{5}$",
+            "$2$",
+            "$-\\sqrt{10}$",
+            "$\\frac{\\pi}{2}$"
+          ],
+          "answer": 0,
+          "explain": "$\\sqrt{5}\\approx2.24$，$\\frac{\\pi}{2}\\approx1.57$，$-\\sqrt{10}$ 是负数，所以 $\\sqrt{5}$ 最大。",
+          "difficulty": 1,
+          "verify": "sqrt(5)",
+          "choiceValues": [
+            "sqrt(5)",
+            "2",
+            "-sqrt(10)",
+            "pi/2"
+          ]
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "$|1-\\sqrt{2}|=$ ____",
+          "answer": "sqrt(2)-1",
+          "answerKind": "number",
+          "verify": "Abs(1-sqrt(2))",
+          "explain": "$\\sqrt{2}>1$，$1-\\sqrt{2}<0$，绝对值是它的相反数 $\\sqrt{2}-1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "计算：$\\sqrt{2}(\\sqrt{2}+1)-\\sqrt{2}=$ ____",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "sqrt(2)*(sqrt(2)+1)-sqrt(2)",
+          "explain": "$2+\\sqrt{2}-\\sqrt{2}=2$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "数轴上表示 $-\\sqrt{3}$ 的点与表示 $\\sqrt{3}$ 的点之间（不含端点）共有 ____ 个整数点",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "3",
+          "explain": "$1<\\sqrt{3}<2$，之间的整数有 $-1$、$0$、$1$，共 3 个。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "计算：$\\sqrt[3]{-64}+|\\sqrt{3}-2|+\\sqrt{3}=$ ____",
+          "answer": "-2",
+          "answerKind": "number",
+          "verify": "-4+Abs(sqrt(3)-2)+sqrt(3)",
+          "explain": "$-4+(2-\\sqrt{3})+\\sqrt{3}=-2$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "$\\sqrt{5}$ 的整数部分是 $a$，小数部分是 $b$，则 $a-b=$ ____",
+          "answer": "4-sqrt(5)",
+          "answerKind": "number",
+          "verify": "2-(sqrt(5)-2)",
+          "explain": "$2<\\sqrt{5}<3$，$a=2$，$b=\\sqrt{5}-2$，$a-b=2-\\sqrt{5}+2=4-\\sqrt{5}$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "stem": "在 ① $\\frac{22}{7}$，② $\\sqrt{9}$，③ $\\pi$，④ $\\sqrt[3]{4}$，⑤ $0.\\dot{3}$，⑥ $-\\sqrt{2}$，⑦ $1.010010001\\cdots$（每两个 1 之间依次多一个 0）中，无理数是（填序号）",
+          "choices": [
+            "①",
+            "②",
+            "③",
+            "④",
+            "⑤",
+            "⑥",
+            "⑦"
+          ],
+          "answer": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "explain": "$\\frac{22}{7}$ 是分数，$\\sqrt{9}=3$，$0.\\dot3$ 是循环小数，它们都是有理数。",
+          "difficulty": 2,
+          "form": "填序号（分类）"
+        },
+        {
+          "id": "q10",
+          "type": "order",
+          "stem": "把 $\\sqrt{5}$，$2$，$-\\sqrt{3}$，$\\pi$，$0$ 按从小到大的顺序排列（依次点出）。",
+          "steps": [
+            "$-\\sqrt{3}$",
+            "$0$",
+            "$2$",
+            "$\\sqrt{5}$",
+            "$\\pi$"
+          ],
+          "answer": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "explain": "$\\sqrt{3}\\approx1.73$，$\\sqrt{5}\\approx2.24$，$\\pi\\approx3.14$，所以 $-\\sqrt{3}<0<2<\\sqrt{5}<\\pi$。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "stem": "写出一个大于 $-\\sqrt{5}$ 且小于 $\\sqrt{3}$ 的负整数：____",
+          "answerKind": "number",
+          "accept": "v == floor(v) and v < 0 and v > -sqrt(5)",
+          "answerExample": "-1",
+          "answer": "-1",
+          "reject": [
+            "-3",
+            "1",
+            "0"
+          ],
+          "explain": "$-\\sqrt{5}\\approx-2.24$，所以符合的负整数是 $-1$、$-2$。",
+          "difficulty": 2,
+          "form": "答案不唯一"
+        },
+        {
+          "id": "q12",
+          "type": "steps",
+          "stem": "计算：$\\sqrt{16}+\\sqrt[3]{-27}-|1-\\sqrt{2}|$。",
+          "parts": [
+            {
+              "stem": "(1) $\\sqrt{16}+\\sqrt[3]{-27}=$ ____",
+              "type": "fill",
+              "answer": "1",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) $|1-\\sqrt{2}|=$ ____",
+              "type": "fill",
+              "answer": "sqrt(2)-1",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(3) 原式 $=$ ____",
+              "type": "fill",
+              "answer": "2-sqrt(2)",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "1",
+            "sqrt(2)-1",
+            "2-sqrt(2)"
+          ],
+          "explain": "$1-\\sqrt{2}<0$，绝对值是 $\\sqrt{2}-1$；原式 $=1-(\\sqrt{2}-1)=2-\\sqrt{2}$。",
+          "difficulty": 2,
+          "form": "实数运算"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "g7bu02p03",
-   "title": "实数",
-   "prereq": [
-    "g7bu02p01",
-    "g7bu02p02"
-   ],
-   "keywords": [
-    "无理数 实数分类",
-    "实数 比较大小 运算 整数部分"
-   ],
-   "lesson": "无限不循环小数叫**无理数**，如 $\\sqrt{2}=1.414\\ldots$、$\\pi$、$\\sqrt[3]{3}$。有理数和无理数统称**实数**。\n注意：$\\frac{22}{7}$ 是分数，$0.\\dot{3}$ 是循环小数，$\\sqrt{9}=3$ 是整数，它们都是有理数。\n\n**实数与数轴**：实数与数轴上的点一一对应。有理数中的相反数、绝对值、运算律在实数中同样适用：\n- $\\sqrt{3}$ 的相反数是 $-\\sqrt{3}$；\n- $|1-\\sqrt{2}|=\\sqrt{2}-1$（因为 $\\sqrt{2}>1$）；\n- $\\sqrt{2}(\\sqrt{2}+1)-\\sqrt{2}=2+\\sqrt{2}-\\sqrt{2}=2$。\n\n**比较大小**：可以估算近似值，或比较平方：$\\sqrt{5}\\approx2.236>2$。\n\n**整数部分与小数部分**：因为 $2<\\sqrt{5}<3$，$\\sqrt{5}$ 的整数部分是 2，小数部分是 $\\sqrt{5}-2$。\n\n**例** $\\sqrt[3]{-64}+|\\sqrt{3}-2|+\\sqrt{3}=-4+(2-\\sqrt{3})+\\sqrt{3}=-2$。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "choice",
-     "stem": "下列各数中，是无理数的是",
-     "choices": [
-      "$\\frac{22}{7}$",
-      "$\\sqrt{9}$",
-      "$\\pi$",
-      "$0.\\dot{3}$"
-     ],
-     "answer": 2,
-     "explain": "$\\pi$ 是无限不循环小数；其余分别是分数、整数 3、循环小数，都是有理数。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "$\\sqrt{3}$ 的相反数是 ____",
-     "answer": "-sqrt(3)",
-     "answerKind": "number",
-     "verify": "-sqrt(3)",
-     "explain": "只改变符号：$-\\sqrt{3}$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "choice",
-     "stem": "下列各数中，最大的是",
-     "choices": [
-      "$\\sqrt{5}$",
-      "$2$",
-      "$-\\sqrt{10}$",
-      "$\\frac{\\pi}{2}$"
-     ],
-     "answer": 0,
-     "explain": "$\\sqrt{5}\\approx2.24$，$\\frac{\\pi}{2}\\approx1.57$，$-\\sqrt{10}$ 是负数，所以 $\\sqrt{5}$ 最大。",
-     "difficulty": 1,
-     "verify": "sqrt(5)",
-     "choiceValues": [
-      "sqrt(5)",
-      "2",
-      "-sqrt(10)",
-      "pi/2"
-     ]
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "$|1-\\sqrt{2}|=$ ____",
-     "answer": "sqrt(2)-1",
-     "answerKind": "number",
-     "verify": "Abs(1-sqrt(2))",
-     "explain": "$\\sqrt{2}>1$，$1-\\sqrt{2}<0$，绝对值是它的相反数 $\\sqrt{2}-1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "计算：$\\sqrt{2}(\\sqrt{2}+1)-\\sqrt{2}=$ ____",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "sqrt(2)*(sqrt(2)+1)-sqrt(2)",
-     "explain": "$2+\\sqrt{2}-\\sqrt{2}=2$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "数轴上表示 $-\\sqrt{3}$ 的点与表示 $\\sqrt{3}$ 的点之间（不含端点）共有 ____ 个整数点",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "3",
-     "explain": "$1<\\sqrt{3}<2$，之间的整数有 $-1$、$0$、$1$，共 3 个。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "计算：$\\sqrt[3]{-64}+|\\sqrt{3}-2|+\\sqrt{3}=$ ____",
-     "answer": "-2",
-     "answerKind": "number",
-     "verify": "-4+Abs(sqrt(3)-2)+sqrt(3)",
-     "explain": "$-4+(2-\\sqrt{3})+\\sqrt{3}=-2$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "$\\sqrt{5}$ 的整数部分是 $a$，小数部分是 $b$，则 $a-b=$ ____",
-     "answer": "4-sqrt(5)",
-     "answerKind": "number",
-     "verify": "2-(sqrt(5)-2)",
-     "explain": "$2<\\sqrt{5}<3$，$a=2$，$b=\\sqrt{5}-2$，$a-b=2-\\sqrt{5}+2=4-\\sqrt{5}$。",
-     "difficulty": 3
-    }
-   ]
-  }
- ]
+  ]
 }

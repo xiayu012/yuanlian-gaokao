@@ -100,6 +100,47 @@
      "answer": 0,
      "explain": "零向量方向任意，规定与任意向量共线。单位向量只是长度为 1，方向可以不同；平行向量可以反向；模相等方向不一定相同。",
      "difficulty": 1
+    },
+    {
+     "id": "q8",
+     "type": "multi",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$",
+      "$\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}$",
+      "若 $\\boldsymbol a\\parallel\\boldsymbol b$，$\\boldsymbol b\\parallel\\boldsymbol c$，则 $\\boldsymbol a\\parallel\\boldsymbol c$",
+      "零向量与任意向量平行"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "A 是三角形法则；B：$\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}$（共起点，指向被减向量）；C：若 $\\boldsymbol b=\\boldsymbol0$，$\\boldsymbol a$、$\\boldsymbol c$ 可以不平行；D 是规定。",
+     "difficulty": 1,
+     "form": "多选"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "在 $\\triangle ABC$ 中，点 $D$ 在边 $BC$ 上，且 $BD=2DC$。若 $\\overrightarrow{AD}=x\\overrightarrow{AB}+y\\overrightarrow{AC}$，则 $x=$ ____，$y=$ ____",
+     "answer": "1/3,2/3",
+     "answerKind": "tuple",
+     "verify": "[Rational(1,3),Rational(2,3)]",
+     "explain": "$\\overrightarrow{AD}=\\overrightarrow{AB}+\\frac23\\overrightarrow{BC}=\\overrightarrow{AB}+\\frac23(\\overrightarrow{AC}-\\overrightarrow{AB})=\\frac13\\overrightarrow{AB}+\\frac23\\overrightarrow{AC}$。",
+     "difficulty": 2,
+     "form": "填空"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "已知向量 $\\boldsymbol a$、$\\boldsymbol b$ 不共线，若 $k\\boldsymbol a+\\boldsymbol b$ 与 $\\boldsymbol a+k\\boldsymbol b$ 共线，则 $k$ 的所有可能取值为 ____（用逗号隔开）",
+     "answer": "1,-1",
+     "answerKind": "set",
+     "verify": "solve(x**2-1,x)",
+     "explain": "设 $k\\boldsymbol a+\\boldsymbol b=\\lambda(\\boldsymbol a+k\\boldsymbol b)$，由 $\\boldsymbol a$、$\\boldsymbol b$ 不共线得 $k=\\lambda$，$1=\\lambda k$，所以 $k^2=1$，$k=\\pm1$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   },
@@ -194,6 +235,64 @@
      "verify": "solve(0*(2-x)-(4+x)*3,x)[0]",
      "explain": "$2\\vec a+\\vec b=(0,4+k)$，$\\vec a-\\vec b=(3,2-k)$。由共线的坐标条件 $0\\times(2-k)-3(4+k)=0$，得 $k=-4$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "已知 $\\boldsymbol a=(1,2)$，$\\boldsymbol b=(-3,1)$，则 $2\\boldsymbol a-\\boldsymbol b=$ (____, ____)",
+     "answer": "5,3",
+     "answerKind": "tuple",
+     "verify": "[2*1+3, 2*2-1]",
+     "explain": "$2\\boldsymbol a=(2,4)$，$2\\boldsymbol a-\\boldsymbol b=(2+3,4-1)=(5,3)$。",
+     "difficulty": 1,
+     "form": "填空（坐标）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "已知 $\\boldsymbol a=(2,1)$，$\\boldsymbol b=(m,3)$，若 $(\\boldsymbol a+\\boldsymbol b)\\parallel(\\boldsymbol a-2\\boldsymbol b)$，则 $m=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve((2+a)*(-5)-4*(2-2*a),a)[0]",
+     "explain": "$\\boldsymbol a+\\boldsymbol b=(2+m,4)$，$\\boldsymbol a-2\\boldsymbol b=(2-2m,-5)$。共线：$(2+m)(-5)-4(2-2m)=0$，$3m=18$，$m=6$。",
+     "difficulty": 2,
+     "form": "填空"
+    },
+    {
+     "id": "q11",
+     "type": "steps",
+     "stem": "已知 $A(1,1)$，$B(3,2)$，$C(2,4)$。",
+     "parts": [
+      {
+       "stem": "(1) $\\overrightarrow{AB}=$ (____, ____)",
+       "type": "fill",
+       "answer": "2,1",
+       "answerKind": "tuple",
+       "verify": "[2,1]"
+      },
+      {
+       "stem": "(2) 若四边形 $ABCD$ 是平行四边形，则点 $D$ 的坐标为 (____, ____)",
+       "type": "fill",
+       "answer": "0,3",
+       "answerKind": "tuple",
+       "verify": "[1+2-3, 1+4-2]"
+      },
+      {
+       "stem": "(3) $|\\overrightarrow{AC}|=$ ____",
+       "type": "fill",
+       "answer": "sqrt(10)",
+       "answerKind": "number",
+       "verify": "sqrt(1**2+3**2)"
+      }
+     ],
+     "answer": [
+      "2,1",
+      "0,3",
+      "sqrt(10)"
+     ],
+     "explain": "(1) $\\overrightarrow{AB}=(3-1,2-1)=(2,1)$。(2) 平行四边形 $ABCD$ 中 $\\overrightarrow{AD}=\\overrightarrow{BC}=(-1,2)$，$D=(0,3)$。(3) $\\overrightarrow{AC}=(1,3)$，长度 $\\sqrt{10}$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -354,6 +453,72 @@
      "verify": "solve(1*(1-x)+2*(2-1),x)[0]",
      "explain": "$\\vec a-\\vec b=(1-k,1)$，$\\vec a\\cdot(\\vec a-\\vec b)=1-k+2=0$，得 $k=3$。",
      "difficulty": 2
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "已知 $|\\boldsymbol a|=1$，$|\\boldsymbol b|=2$，$\\boldsymbol a\\cdot\\boldsymbol b=1$，则",
+     "choices": [
+      "$\\boldsymbol a$ 与 $\\boldsymbol b$ 的夹角为 $\\frac\\pi3$",
+      "$|\\boldsymbol a+\\boldsymbol b|=\\sqrt7$",
+      "$\\boldsymbol a\\perp(\\boldsymbol a-\\boldsymbol b)$",
+      "$\\boldsymbol b$ 在 $\\boldsymbol a$ 上的投影向量为 $2\\boldsymbol a$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$\\cos\\theta=\\frac{1}{1\\times2}=\\frac12$，$\\theta=\\frac\\pi3$。$|\\boldsymbol a+\\boldsymbol b|^2=1+4+2=7$。$\\boldsymbol a\\cdot(\\boldsymbol a-\\boldsymbol b)=1-1=0$。投影向量 $\\frac{\\boldsymbol a\\cdot\\boldsymbol b}{|\\boldsymbol a|^2}\\boldsymbol a=\\boldsymbol a$，D 错。",
+     "difficulty": 2,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "已知 $\\boldsymbol a=(1,2)$，$\\boldsymbol b=(3,-1)$，则 $\\boldsymbol a$ 与 $\\boldsymbol b$ 夹角的余弦值为 ____",
+     "answer": "sqrt(2)/10",
+     "answerKind": "number",
+     "verify": "(1*3+2*(-1))/(sqrt(5)*sqrt(10))",
+     "explain": "$\\boldsymbol a\\cdot\\boldsymbol b=3-2=1$，$|\\boldsymbol a|=\\sqrt5$，$|\\boldsymbol b|=\\sqrt{10}$，$\\cos\\theta=\\frac1{\\sqrt{50}}=\\frac{\\sqrt2}{10}$。",
+     "difficulty": 2,
+     "form": "填空"
+    },
+    {
+     "id": "q11",
+     "type": "steps",
+     "stem": "已知 $|\\boldsymbol a|=2$，$|\\boldsymbol b|=3$，$\\boldsymbol a$ 与 $\\boldsymbol b$ 的夹角为 $\\frac{2\\pi}3$。",
+     "parts": [
+      {
+       "stem": "(1) $\\boldsymbol a\\cdot\\boldsymbol b=$ ____",
+       "type": "fill",
+       "answer": "-3",
+       "answerKind": "number",
+       "verify": "2*3*cos(2*pi/3)"
+      },
+      {
+       "stem": "(2) $|2\\boldsymbol a+\\boldsymbol b|=$ ____",
+       "type": "fill",
+       "answer": "sqrt(13)",
+       "answerKind": "number",
+       "verify": "sqrt(4*4+9+4*(-3))"
+      },
+      {
+       "stem": "(3) 若 $(\\boldsymbol a+k\\boldsymbol b)\\perp\\boldsymbol a$，则 $k=$ ____",
+       "type": "fill",
+       "answer": "4/3",
+       "answerKind": "number",
+       "verify": "solve(4+a*(-3),a)[0]"
+      }
+     ],
+     "answer": [
+      "-3",
+      "sqrt(13)",
+      "4/3"
+     ],
+     "explain": "(1) $2\\times3\\times\\cos\\frac{2\\pi}3=-3$。(2) $|2\\boldsymbol a+\\boldsymbol b|^2=4|\\boldsymbol a|^2+|\\boldsymbol b|^2+4\\boldsymbol a\\cdot\\boldsymbol b=16+9-12=13$。(3) $(\\boldsymbol a+k\\boldsymbol b)\\cdot\\boldsymbol a=4-3k=0$，$k=\\frac43$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -489,6 +654,63 @@
      "verify": "sqrt(4+12-2*2*2*sqrt(3)*cos(pi/6))",
      "explain": "$b^2=4+12-2\\times2\\times2\\sqrt3\\times\\frac{\\sqrt3}{2}=4$，$b=2$。",
      "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "在 $\\triangle ABC$ 中，$b=3$，$c=5$，$A=120^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) $a=$ ____",
+       "type": "fill",
+       "answer": "7",
+       "answerKind": "number",
+       "verify": "sqrt(9+25-2*3*5*cos(2*pi/3))"
+      },
+      {
+       "stem": "(2) $\\cos B=$ ____",
+       "type": "fill",
+       "answer": "13/14",
+       "answerKind": "number",
+       "verify": "Rational(49+25-9,70)"
+      },
+      {
+       "stem": "(3) $\\triangle ABC$ 的面积为 ____",
+       "type": "fill",
+       "answer": "15*sqrt(3)/4",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*3*5*sin(2*pi/3)"
+      }
+     ],
+     "answer": [
+      "7",
+      "13/14",
+      "15*sqrt(3)/4"
+     ],
+     "explain": "(1) $a^2=9+25-2\\times3\\times5\\times\\left(-\\frac12\\right)=49$，$a=7$。(2) $\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac{65}{70}=\\frac{13}{14}$。(3) $S=\\frac12bc\\sin A=\\frac{15\\sqrt3}4$。",
+     "difficulty": 2,
+     "form": "解答题（解三角形）"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "在 $\\triangle ABC$ 中，$a^2+c^2-b^2=ac$，则 $B=$ ____°",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "acos(Rational(1,2))*180/pi",
+     "explain": "$\\cos B=\\frac{a^2+c^2-b^2}{2ac}=\\frac12$，$B=60^\\circ$。",
+     "difficulty": 1,
+     "form": "填空"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "钝角三角形的三边长为 $a$、$a+1$、$a+2$，则 $a$ 的取值范围是 ____",
+     "answer": "(1,3)",
+     "answerKind": "interval",
+     "explain": "能构成三角形：$a+(a+1)>a+2$，$a>1$。最大边 $a+2$ 所对的角为钝角：$a^2+(a+1)^2<(a+2)^2$，$a^2-2a-3<0$，$-1<a<3$。所以 $1<a<3$。",
+     "difficulty": 3,
+     "form": "填空（取值范围）"
     }
    ],
    "templates": [
@@ -607,6 +829,72 @@
      "verify": "sqrt(4+3*4)",
      "explain": "$\\frac12ac\\sin60^\\circ=\\sqrt3$ 得 $ac=4$；$4=a^2+c^2-ac=(a+c)^2-3ac$，所以 $(a+c)^2=16$，$a+c=4$。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$，且 $2b\\cos A=c\\cos A+a\\cos C$。",
+     "parts": [
+      {
+       "stem": "(1) 求角 $A$（用弧度表示）。$A=$ ____",
+       "type": "fill",
+       "answer": "pi/3",
+       "answerKind": "number",
+       "verify": "acos(Rational(1,2))"
+      },
+      {
+       "stem": "(2) 若 $a=\\sqrt7$，$b+c=5$，求 $\\triangle ABC$ 的面积。$S=$ ____",
+       "type": "fill",
+       "answer": "3*sqrt(3)/2",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*6*sin(pi/3)"
+      },
+      {
+       "stem": "(3) 在 (2) 的条件下，$\\triangle ABC$ 的周长为 ____",
+       "type": "fill",
+       "answer": "5+sqrt(7)",
+       "answerKind": "number",
+       "verify": "5+sqrt(7)"
+      }
+     ],
+     "answer": [
+      "pi/3",
+      "3*sqrt(3)/2",
+      "5+sqrt(7)"
+     ],
+     "explain": "(1) 由正弦定理，$2\\sin B\\cos A=\\sin C\\cos A+\\sin A\\cos C=\\sin(A+C)=\\sin B$。$\\sin B\\ne0$，$\\cos A=\\frac12$，$A=\\frac\\pi3$。(2) 余弦定理：$7=b^2+c^2-bc=(b+c)^2-3bc=25-3bc$，$bc=6$，$S=\\frac12bc\\sin A=\\frac{3\\sqrt3}2$。(3) 周长 $5+\\sqrt7$。",
+     "difficulty": 2,
+     "form": "解答题（解三角形）"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$，下列说法正确的是",
+     "choices": [
+      "若 $A>B$，则 $\\sin A>\\sin B$",
+      "若 $\\sin2A=\\sin2B$，则 $a=b$",
+      "若 $a=2$，$b=3$，$A=30^\\circ$，则这样的三角形有两个",
+      "若 $a^2+b^2<c^2$，则 $\\triangle ABC$ 是钝角三角形"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "A：$A>B\\Leftrightarrow a>b\\Leftrightarrow\\sin A>\\sin B$。B：$2A=2B$ 或 $2A+2B=\\pi$，也可能是直角三角形。C：$\\sin B=\\frac{3\\sin30^\\circ}2=\\frac34$，且 $b\\sin A<a<b$，$B$ 有锐角、钝角两解。D：$\\cos C<0$，$C$ 是钝角。",
+     "difficulty": 2,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "在 $\\triangle ABC$ 中，$A=45^\\circ$，$B=60^\\circ$，$a=2$，则 $b=$ ____",
+     "answer": "sqrt(6)",
+     "answerKind": "number",
+     "verify": "2*sin(pi/3)/sin(pi/4)",
+     "explain": "正弦定理：$b=\\frac{a\\sin B}{\\sin A}=\\frac{2\\times\\frac{\\sqrt3}2}{\\frac{\\sqrt2}2}=\\sqrt6$。",
+     "difficulty": 1,
+     "form": "填空"
     }
    ],
    "templates": [

@@ -98,6 +98,57 @@
      "verify": "Rational(8,3+1)",
      "explain": "设 $y=\\frac{k}{x+1}$，代入得 $4=\\frac k2$，$k=8$；$x=3$ 时 $y=\\frac84=2$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "写出一个图象位于第二、四象限的反比例函数 $y=\\frac kx$ 中 $k$ 的值：____",
+     "answer": "-2",
+     "answerKind": "number",
+     "explain": "$k<0$ 时双曲线的两支分别位于第二、四象限，如 $k=-2$。",
+     "difficulty": 1,
+     "form": "答案不唯一",
+     "accept": "v < 0",
+     "answerExample": "-2",
+     "reject": [
+      "0",
+      "2"
+     ]
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "已知反比例函数 $y=\\frac kx$ 的图象经过点 $A(2,3)$。",
+     "parts": [
+      {
+       "stem": "(1) $k=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "2*3"
+      },
+      {
+       "stem": "(2) 若点 $B(-3,m)$ 在该函数图象上，则 $m=$ ____",
+       "type": "fill",
+       "answer": "-2",
+       "answerKind": "number",
+       "verify": "Rational(6,-3)"
+      },
+      {
+       "stem": "(3) 当 $1\\le x\\le3$ 时，$y$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "[2,6]",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "6",
+      "-2",
+      "[2,6]"
+     ],
+     "explain": "(1) $k=2\\times3=6$。(2) $m=\\frac6{-3}=-2$。(3) $k>0$，在第一象限 $y$ 随 $x$ 增大而减小，$x=1$ 时 $y=6$，$x=3$ 时 $y=2$，所以 $2\\le y\\le6$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -248,6 +299,80 @@
      "verify": "Rational(1,2)*2*4",
      "explain": "$m=4$，$A(1,4)$。$OA=AB$，A 在 OB 的垂直平分线上，所以 $B(2,0)$，面积 $=\\frac12\\times2\\times4=4$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "用描点法画反比例函数 $y=\\frac6x$ 的图象：在两个分支上各描出至少 3 个点（必须包含横坐标为 $2$ 和 $-2$ 的点）。",
+     "grid": {
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "axes": true
+     },
+     "answer": {
+      "kind": "plot",
+      "f": "6/x",
+      "min": 6,
+      "mustX": [
+       2,
+       -2
+      ],
+      "breaks": [
+       0
+      ]
+     },
+     "explain": "列表：$x=\\pm1,\\pm2,\\pm3,\\pm6$ 时 $y=\\pm6,\\pm3,\\pm2,\\pm1$。两个分支分别在第一、三象限，不能连到一起，也不与坐标轴相交。",
+     "difficulty": 2,
+     "form": "描点画函数图像"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "一次函数 $y=x+1$ 的图象与反比例函数 $y=\\frac2x$ 的图象交于 $A$、$B$ 两点，点 $A$ 在第一象限。",
+     "parts": [
+      {
+       "stem": "(1) 点 $A$ 的坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "1,2",
+       "answerKind": "tuple",
+       "verify": "[1,2]"
+      },
+      {
+       "stem": "(2) 点 $B$ 的坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "-2,-1",
+       "answerKind": "tuple",
+       "verify": "[-2,-1]"
+      },
+      {
+       "stem": "(3) 根据图象，$x+1>\\frac2x$ 时 $x$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "(-2,0)∪(1,+∞)",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(4) $\\triangle AOB$ 的面积是 ____",
+       "type": "fill",
+       "answer": "3/2",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*1*(1+2)"
+      }
+     ],
+     "answer": [
+      "1,2",
+      "-2,-1",
+      "(-2,0)∪(1,+∞)",
+      "3/2"
+     ],
+     "explain": "(1)(2) 联立 $x+1=\\frac2x$，$x^2+x-2=0$，$x=1$ 或 $-2$，$A(1,2)$，$B(-2,-1)$。(3) 直线在双曲线上方的部分：$-2<x<0$ 或 $x>1$。(4) 直线与 $y$ 轴交于 $(0,1)$，$S=\\frac12\\times1\\times(1+2)=\\frac32$。",
+     "difficulty": 3,
+     "form": "解答题（函数综合）"
     }
    ],
    "templates": [
@@ -374,6 +499,53 @@
      "answer": 1,
      "explain": "直线在双曲线上方的部分：$-3<x<0$ 或 $x>1$。可代值检验：$x=-1$ 时 $1>-3$ 成立；$x=\\frac12$ 时 $2.5>6$ 不成立。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "一个蓄水池有水 $48$ 立方米，设每小时排水 $x$ 立方米，排完水需要 $y$ 小时。",
+     "parts": [
+      {
+       "stem": "(1) $y$ 关于 $x$ 的函数解析式：$y=$ ____",
+       "type": "fill",
+       "answer": "48/x",
+       "answerKind": "expr",
+       "verify": "48/x"
+      },
+      {
+       "stem": "(2) 要在 $6$ 小时内排完，每小时至少排水 ____ 立方米",
+       "type": "fill",
+       "answer": "8",
+       "answerKind": "number",
+       "verify": "Rational(48,6)"
+      },
+      {
+       "stem": "(3) 若每小时最多排水 $12$ 立方米，排完水至少需要 ____ 小时",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "Rational(48,12)"
+      }
+     ],
+     "answer": [
+      "48/x",
+      "8",
+      "4"
+     ],
+     "explain": "(1) $xy=48$，$y=\\frac{48}x$。(2) $y\\le6$ 即 $\\frac{48}x\\le6$，$x\\ge8$。(3) $x\\le12$ 时 $y=\\frac{48}x\\ge4$。",
+     "difficulty": 2,
+     "form": "应用题（反比例函数）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "用撬棍撬石头，阻力为 $1200$ 牛，阻力臂为 $0.5$ 米。若动力臂为 $1.5$ 米，则所需动力为 ____ 牛",
+     "answer": "400",
+     "answerKind": "number",
+     "verify": "1200*Rational(1,2)/Rational(3,2)",
+     "explain": "杠杆原理：动力 $\\times$ 动力臂 $=$ 阻力 $\\times$ 阻力臂，$F=\\frac{1200\\times0.5}{1.5}=400$。",
+     "difficulty": 1,
+     "form": "应用题（反比例函数）"
     }
    ],
    "templates": [

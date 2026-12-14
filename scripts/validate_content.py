@@ -52,7 +52,12 @@ def check_q(q, where):
         if not isinstance(ch, list) or len(ch) < 3: errs.append(f'{where}: choices')
         elif not isinstance(a, list) or not a or len(set(a)) != len(a) or not all(isinstance(i, int) and 0 <= i < len(ch) for i in a): errs.append(f'{where}: multi answer')
     elif q['type'] in WIDGET_TYPES:
-        pass  # 交互题型由 scripts/validate_interactive.mjs 用 JS 判题代码核对
+        # 多问解答题里的填空/选择小问，照样用 SymPy 核对
+        if q['type'] == 'steps':
+            for i, pt in enumerate(q.get('parts') or []):
+                if pt.get('type') in ('fill', 'choice'):
+                    pp = dict(pt); pp.setdefault('id', f'part{i+1}'); pp.setdefault('stem', q['stem'])
+                    errs += check_q(pp, f'{where}:part{i+1}')  # 交互题型由 scripts/validate_interactive.mjs 用 JS 判题代码核对
     elif q['type'] == 'fill':
         kind = q.get('answerKind', 'number')
         if kind not in ('number', 'set', 'tuple', 'expr', 'interval'): errs.append(f'{where}: answerKind {kind}'); return errs

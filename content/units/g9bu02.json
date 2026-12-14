@@ -95,6 +95,45 @@
      "verify": "[s for s in solve(x**2-2*(2-x), x) if s>0][0]",
      "explain": "$AC=\\frac{\\sqrt5-1}{2}\\times2=\\sqrt5-1$。也可设 $AC=x$，由 $x^2=2(2-x)$ 解得正根 $x=\\sqrt5-1$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "点 $P$ 是线段 $AB$ 的黄金分割点（$AP>PB$），$AB=2$，则 $AP=$ ____",
+     "answer": "sqrt(5)-1",
+     "answerKind": "number",
+     "verify": "2*(sqrt(5)-1)/2",
+     "explain": "$AP=\\frac{\\sqrt5-1}{2}AB=\\sqrt5-1$。",
+     "difficulty": 2,
+     "form": "填空"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，$D$、$E$ 分别在 $AB$、$AC$ 上，$AD=2$，$DB=3$，$AE=4$。",
+     "parts": [
+      {
+       "stem": "(1) $EC=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "Rational(3*4,2)"
+      },
+      {
+       "stem": "(2) 若 $BC=10$，则 $DE=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "10*Rational(2,5)"
+      }
+     ],
+     "answer": [
+      "6",
+      "4"
+     ],
+     "explain": "(1) 平行线分线段成比例：$\\frac{AD}{DB}=\\frac{AE}{EC}$，$EC=\\frac{3\\times4}{2}=6$。(2) $\\triangle ADE\\sim\\triangle ABC$，$\\frac{DE}{BC}=\\frac{AD}{AB}=\\frac25$，$DE=4$。",
+     "difficulty": 1,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -247,6 +286,93 @@
      "verify": "Rational(2*2,4)",
      "explain": "一线三等角：$\\angle B=\\angle AEF=\\angle C=90^\\circ$，得 $\\triangle ABE\\sim\\triangle ECF$，$\\frac{AB}{EC}=\\frac{BE}{CF}$，$\\frac42=\\frac{2}{CF}$，$CF=1$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "order",
+     "stem": "如图，在 $\\triangle ABC$ 中，点 $D$ 在边 $AB$ 上，$\\angle ACD=\\angle B$。求证：$AC^2=AD\\cdot AB$。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 272 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><path d=\"M183.5 22.0 L26.0 148.0\"/><path d=\"M26.0 148.0 L246.5 148.0\"/><path d=\"M246.5 148.0 L183.5 22.0\"/><path d=\"M246.5 148.0 L106.7 83.5\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"184.7\" y=\"15.6\">A</text><text x=\"9.0\" y=\"158.0\">B</text><text x=\"253.4\" y=\"158.3\">C</text><text x=\"85.7\" y=\"90.5\">D</text></g></svg>",
+     "steps": [
+      "$\\because \\angle ACD=\\angle B$",
+      "$\\angle A=\\angle A$",
+      "$\\therefore \\triangle ACD\\sim\\triangle ABC$",
+      "$\\therefore \\frac{AC}{AB}=\\frac{AD}{AC}$",
+      "$\\therefore AC^2=AD\\cdot AB$",
+      "$\\therefore \\triangle ACD\\cong\\triangle ABC$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "两个三角形有两组角分别相等（已知一组，公共角一组），所以相似。注意对应关系：$C\\leftrightarrow B$，$D\\leftrightarrow C$，于是 $\\frac{AC}{AB}=\\frac{AD}{AC}$，交叉相乘得结论。",
+     "difficulty": 2,
+     "form": "几何证明",
+     "alternatives": [
+      [
+       1,
+       0,
+       2,
+       3,
+       4
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "公共角",
+       "两角分别相等的两个三角形相似",
+       "相似三角形的对应边成比例",
+       "比例的基本性质",
+       "SAS"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       null
+      ]
+     }
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$CD\\perp AB$ 于点 $D$，$AD=4$，$BD=9$。",
+     "parts": [
+      {
+       "stem": "(1) $CD=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "sqrt(4*9)"
+      },
+      {
+       "stem": "(2) $AC=$ ____",
+       "type": "fill",
+       "answer": "2*sqrt(13)",
+       "answerKind": "number",
+       "verify": "sqrt(4*13)"
+      },
+      {
+       "stem": "(3) $BC=$ ____",
+       "type": "fill",
+       "answer": "3*sqrt(13)",
+       "answerKind": "number",
+       "verify": "sqrt(9*13)"
+      }
+     ],
+     "answer": [
+      "6",
+      "2*sqrt(13)",
+      "3*sqrt(13)"
+     ],
+     "explain": "$\\triangle ACD\\sim\\triangle CBD$，$CD^2=AD\\cdot BD=36$，$CD=6$。$\\triangle ACD\\sim\\triangle ABC$，$AC^2=AD\\cdot AB=4\\times13$，$AC=2\\sqrt{13}$；同理 $BC^2=BD\\cdot AB=9\\times13$，$BC=3\\sqrt{13}$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -397,6 +523,53 @@
      "answer": 1,
      "explain": "$AE\\parallel BC$，$\\triangle AEF\\sim\\triangle CBF$，相似比 $AE:CB=1:2$，面积比 $1:4$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "两个相似三角形的相似比为 $2:3$。",
+     "parts": [
+      {
+       "stem": "(1) 它们的周长比是 ____（写成分数）",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "Rational(2,3)"
+      },
+      {
+       "stem": "(2) 它们的面积比是 ____（写成分数）",
+       "type": "fill",
+       "answer": "4/9",
+       "answerKind": "number",
+       "verify": "Rational(4,9)"
+      },
+      {
+       "stem": "(3) 若较小三角形的面积为 $8$，则较大三角形的面积为 ____",
+       "type": "fill",
+       "answer": "18",
+       "answerKind": "number",
+       "verify": "8*Rational(9,4)"
+      }
+     ],
+     "answer": [
+      "2/3",
+      "4/9",
+      "18"
+     ],
+     "explain": "周长比等于相似比 $\\frac23$，面积比等于相似比的平方 $\\frac49$，较大的面积为 $8\\times\\frac94=18$。",
+     "difficulty": 1,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$ 分别交 $AB$、$AC$ 于 $D$、$E$，$AD:DB=1:2$，$S_{\\triangle ADE}=2$，则四边形 $DBCE$ 的面积是 ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "2*9-2",
+     "explain": "$\\triangle ADE\\sim\\triangle ABC$，相似比 $\\frac{AD}{AB}=\\frac13$，面积比 $\\frac19$，$S_{\\triangle ABC}=18$，四边形面积 $18-2=16$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -538,6 +711,159 @@
      "verify": "[-2,-1]",
      "explain": "异侧缩小：$\\left(-\\frac12\\times4,-\\frac12\\times2\\right)=(-2,-1)$，在第三象限。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "以原点 $O$ 为位似中心，在第一象限内把 $\\triangle ABC$ 放大为原来的 $2$ 倍，画出放大后的三角形。",
+     "grid": {
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       7
+      ],
+      "axes": true
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         1,
+         1
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         3,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         2,
+         3
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        2,
+        2
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        4,
+        6
+       ]
+      ]
+     },
+     "explain": "以原点为位似中心、位似比为 2（同侧）时，对应点坐标都乘以 2：$A(1,1)\\to(2,2)$，$B(3,1)\\to(6,2)$，$C(2,3)\\to(4,6)$。",
+     "difficulty": 2,
+     "form": "网格作图（位似）"
+    },
+    {
+     "id": "q10",
+     "type": "grid",
+     "stem": "以点 $O$ 为位似中心，在点 $O$ 的另一侧画出 $\\triangle ABC$ 的位似图形，使位似比为 $1:2$（新图形是原图形的一半）。",
+     "grid": {
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "O",
+        "at": [
+         6,
+         4
+        ]
+       },
+       {
+        "name": "A",
+        "at": [
+         2,
+         2
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         4,
+         0
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         2,
+         0
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        8,
+        5
+       ],
+       [
+        7,
+        6
+       ],
+       [
+        8,
+        6
+       ]
+      ]
+     },
+     "explain": "对应点在 $O$ 的两侧，且到 $O$ 的距离是原来的一半。$A$ 在 $O$ 左 4、下 2，对应点在 $O$ 右 2、上 1，即 $(8,5)$；同理 $B\\to(7,6)$，$C\\to(8,6)$。",
+     "difficulty": 3,
+     "form": "网格作图（位似）"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "同一时刻，身高 $1.6$ 米的小明影长 $1.2$ 米，旗杆的影长为 $9$ 米，则旗杆高 ____ 米",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "9*Rational(16,12)",
+     "explain": "同一时刻物高与影长成正比：$\\frac{h}{9}=\\frac{1.6}{1.2}$，$h=12$。",
+     "difficulty": 1,
+     "form": "应用题（相似）"
     }
    ],
    "templates": [

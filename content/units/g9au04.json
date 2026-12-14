@@ -110,6 +110,170 @@
      ],
      "explain": "过 P 且垂直于 OP 的弦最短，弦心距为 3，弦长 $=2\\sqrt{5^2-3^2}=8$。（最长的是过 P 的直径 10。）",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "如图，$\\odot O$ 的半径为 $5$，弦 $AB=6$。",
+     "parts": [
+      {
+       "stem": "(1) 作出圆心 $O$ 到弦 $AB$ 的垂线段 $OM$（$M$ 为垂足）。",
+       "type": "grid",
+       "grid": {
+        "x": [
+         -1,
+         9
+        ],
+        "y": [
+         -1,
+         9
+        ]
+       },
+       "given": {
+        "points": [
+         {
+          "name": "O",
+          "at": [
+           4,
+           4
+          ]
+         },
+         {
+          "name": "A",
+          "at": [
+           1,
+           0
+          ]
+         },
+         {
+          "name": "B",
+          "at": [
+           7,
+           0
+          ]
+         }
+        ],
+        "segments": [
+         [
+          "A",
+          "B"
+         ]
+        ],
+        "curves": [
+         {
+          "f": "4+sqrt(25-(x-4)^2)",
+          "from": -1,
+          "to": 9
+         },
+         {
+          "f": "4-sqrt(25-(x-4)^2)",
+          "from": -1,
+          "to": 9
+         }
+        ]
+       },
+       "answer": {
+        "kind": "segment",
+        "segments": [
+         [
+          "O",
+          [
+           4,
+           0
+          ]
+         ]
+        ]
+       }
+      },
+      {
+       "stem": "(2) 圆心 $O$ 到弦 $AB$ 的距离 $OM=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "sqrt(5**2-3**2)"
+      }
+     ],
+     "answer": [
+      {
+       "kind": "segment",
+       "segments": [
+        [
+         "O",
+         [
+          4,
+          0
+         ]
+        ]
+       ]
+      },
+      "4"
+     ],
+     "explain": "(1) 过圆心作弦的垂线，垂足 $M$ 是 $AB$ 的中点。(2) 由垂径定理 $AM=\\frac12AB=3$，在 $\\mathrm{Rt}\\triangle OAM$ 中 $OM=\\sqrt{5^2-3^2}=4$。",
+     "difficulty": 2,
+     "form": "作辅助线 + 计算"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "一个圆形水管内有水，水面宽 $AB=8$ 分米，水的最大深度（弓形高）为 $2$ 分米。",
+     "parts": [
+      {
+       "stem": "(1) 水管截面圆的半径为 ____ 分米",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "solve(Eq(a**2,16+(a-2)**2),a)[0]"
+      },
+      {
+       "stem": "(2) 圆心到水面的距离为 ____ 分米",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "5-2"
+      }
+     ],
+     "answer": [
+      "5",
+      "3"
+     ],
+     "explain": "设半径为 $r$，圆心到水面的距离为 $r-2$。由垂径定理，$r^2=4^2+(r-2)^2$，解得 $r=5$，距离 $5-2=3$。",
+     "difficulty": 2,
+     "form": "应用题"
+    },
+    {
+     "id": "q11",
+     "type": "order",
+     "stem": "如图，$AB$ 是 $\\odot O$ 的直径，弦 $CD\\perp AB$ 于点 $E$。求证：$AC=AD$。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 178 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"89.0\" cy=\"85.0\" r=\"63.0\"/><path d=\"M26.0 85.0 L152.0 85.0\"/><path d=\"M110.0 25.6 L110.0 144.4\"/><path d=\"M26.0 85.0 L110.0 25.6\"/><path d=\"M26.0 85.0 L110.0 144.4\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"78.0\" y=\"106.0\">O</text><text x=\"8.0\" y=\"90.0\">A</text><text x=\"160.0\" y=\"90.0\">B</text><text x=\"107.3\" y=\"17.8\">C</text><text x=\"107.3\" y=\"162.2\">D</text><text x=\"113.0\" y=\"104.0\">E</text></g></svg>",
+     "steps": [
+      "$\\because AB$ 是 $\\odot O$ 的直径，$AB\\perp CD$",
+      "$\\therefore CE=DE$",
+      "又 $AE\\perp CD$，即 $AB$ 垂直平分 $CD$",
+      "$\\therefore AC=AD$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "垂直于弦的直径平分这条弦，所以 $AB$ 是 $CD$ 的垂直平分线，$A$ 在这条线上，所以 $AC=AD$。",
+     "difficulty": 2,
+     "form": "几何证明",
+     "reasons": {
+      "options": [
+       "已知",
+       "垂径定理",
+       "线段垂直平分线上的点到线段两端的距离相等",
+       "同弧所对的圆周角相等"
+      ],
+      "answer": [
+       0,
+       1,
+       null,
+       2
+      ]
+     }
     }
    ],
    "templates": [
@@ -265,6 +429,97 @@
      "verify": "2*2*sin(pi/3)",
      "explain": "圆心角 $\\angle AOB=120^\\circ$。作 $OM\\perp AB$，$\\angle AOM=60^\\circ$，$AM=2\\sin60^\\circ=\\sqrt3$，所以 $AB=2\\sqrt3$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "$AB$ 是 $\\odot O$ 的直径，点 $C$ 在 $\\odot O$ 上（不与 $A$、$B$ 重合），$\\angle ABC=35^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) $\\angle ACB=$ ____°",
+       "type": "fill",
+       "answer": "90",
+       "answerKind": "number",
+       "verify": "90"
+      },
+      {
+       "stem": "(2) $\\angle BAC=$ ____°",
+       "type": "fill",
+       "answer": "55",
+       "answerKind": "number",
+       "verify": "90-35"
+      },
+      {
+       "stem": "(3) $\\angle AOC=$ ____°",
+       "type": "fill",
+       "answer": "70",
+       "answerKind": "number",
+       "verify": "2*35"
+      }
+     ],
+     "answer": [
+      "90",
+      "55",
+      "70"
+     ],
+     "explain": "直径所对的圆周角是直角，$\\angle ACB=90^\\circ$，$\\angle BAC=90^\\circ-35^\\circ=55^\\circ$。$\\angle AOC$ 与 $\\angle ABC$ 对同一条弧 $AC$，圆心角是圆周角的 2 倍，为 $70^\\circ$。",
+     "difficulty": 1,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "order",
+     "stem": "如图，四边形 $ABCD$ 内接于 $\\odot O$，$E$ 是 $BC$ 延长线上一点。求证：$\\angle DCE=\\angle A$。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 219 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"89.0\" cy=\"85.0\" r=\"63.0\"/><path d=\"M34.4 53.5 L67.5 144.2\"/><path d=\"M67.5 144.2 L193.1 110.5\"/><path d=\"M137.3 125.5 L120.5 30.4\"/><path d=\"M120.5 30.4 L34.4 53.5\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"17.9\" y=\"52.5\">A</text><text x=\"54.7\" y=\"159.6\">B</text><text x=\"141.0\" y=\"140.2\">C</text><text x=\"118.3\" y=\"22.7\">D</text><text x=\"200.8\" y=\"118.3\">E</text><text x=\"88.0\" y=\"94.0\">O</text></g></svg>",
+     "steps": [
+      "$\\because$ 四边形 $ABCD$ 内接于 $\\odot O$",
+      "$\\therefore \\angle A+\\angle BCD=180^\\circ$",
+      "$\\because \\angle BCD+\\angle DCE=180^\\circ$",
+      "$\\therefore \\angle DCE=\\angle A$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "圆内接四边形对角互补，$\\angle DCE$ 与 $\\angle BCD$ 也互补，两个角都是 $\\angle BCD$ 的补角，所以相等。",
+     "difficulty": 2,
+     "form": "几何证明",
+     "alternatives": [
+      [
+       2,
+       0,
+       1,
+       3
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "圆内接四边形的对角互补",
+       "平角的定义",
+       "同角的补角相等",
+       "同弧所对的圆周角相等"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "圆内接四边形 $ABCD$ 中，$\\angle A:\\angle B:\\angle C=2:3:4$，则 $\\angle D=$ ____°",
+     "answer": "90",
+     "answerKind": "number",
+     "verify": "360-60-90-120",
+     "explain": "对角互补：$\\angle A+\\angle C=180^\\circ$，$2k+4k=180^\\circ$，$k=30^\\circ$。$\\angle B=90^\\circ$，$\\angle D=180^\\circ-90^\\circ=90^\\circ$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -397,6 +652,129 @@
      "verify": "Rational(9+13-14,2)",
      "explain": "由切线长定理，设 $AD=AF=x$，则 $BD=BE=9-x$，$CF=CE=13-x$，$(9-x)+(13-x)=14$，得 $x=4$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "order",
+     "stem": "如图，$AB$ 是 $\\odot O$ 的直径，点 $C$ 在 $\\odot O$ 上，点 $D$ 在 $AB$ 的延长线上，且 $\\angle DCB=\\angle A$。求证：$CD$ 是 $\\odot O$ 的切线。按顺序点出证明步骤，并选出理由。",
+     "svg": "<svg viewBox=\"0 0 241 170\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"89.0\" cy=\"85.0\" r=\"63.0\"/><path d=\"M26.0 85.0 L215.0 85.0\"/><path d=\"M26.0 85.0 L120.5 30.4\"/><path d=\"M152.0 85.0 L120.5 30.4\"/><path d=\"M120.5 30.4 L215.0 85.0\"/><path d=\"M89.0 85.0 L120.5 30.4\" stroke-dasharray=\"4 3\"/><g fill=\"#1d2320\" stroke=\"none\"><text x=\"7.0\" y=\"94.0\">A</text><text x=\"80.0\" y=\"108.0\">O</text><text x=\"149.0\" y=\"108.0\">B</text><text x=\"216.0\" y=\"94.0\">D</text><text x=\"115.5\" y=\"25.4\">C</text></g></svg>",
+     "steps": [
+      "连接 $OC$",
+      "$\\because AB$ 是直径，$\\therefore \\angle ACB=90^\\circ$",
+      "$\\because OA=OC$，$\\therefore \\angle A=\\angle OCA$",
+      "又 $\\angle DCB=\\angle A$，$\\therefore \\angle DCB=\\angle OCA$",
+      "$\\therefore \\angle OCD=\\angle OCB+\\angle DCB=\\angle OCB+\\angle OCA=\\angle ACB=90^\\circ$",
+      "$\\therefore CD$ 是 $\\odot O$ 的切线"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "证切线的常用思路：“连半径，证垂直”。由直径得 $\\angle ACB=90^\\circ$，由半径相等和已知把 $\\angle DCB$ 换成 $\\angle OCA$，于是 $\\angle OCD=\\angle ACB=90^\\circ$。",
+     "difficulty": 3,
+     "form": "几何证明",
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "直径所对的圆周角是直角",
+       "等边对等角",
+       "等量代换",
+       "经过半径外端并且垂直于这条半径的直线是圆的切线",
+       "圆的切线垂直于经过切点的半径"
+      ],
+      "answer": [
+       null,
+       1,
+       2,
+       3,
+       null,
+       4
+      ]
+     }
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "$PA$、$PB$ 分别切 $\\odot O$ 于点 $A$、$B$，$\\angle APB=60^\\circ$，$PA=6$。",
+     "parts": [
+      {
+       "stem": "(1) $PB=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "6"
+      },
+      {
+       "stem": "(2) $\\angle AOB=$ ____°",
+       "type": "fill",
+       "answer": "120",
+       "answerKind": "number",
+       "verify": "360-90-90-60"
+      },
+      {
+       "stem": "(3) $\\odot O$ 的半径为 ____",
+       "type": "fill",
+       "answer": "2*sqrt(3)",
+       "answerKind": "number",
+       "verify": "6*tan(pi/6)"
+      },
+      {
+       "stem": "(4) 弦 $AB=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "6"
+      }
+     ],
+     "answer": [
+      "6",
+      "120",
+      "2*sqrt(3)",
+      "6"
+     ],
+     "explain": "切线长定理：$PA=PB=6$，$OP$ 平分 $\\angle APB$。$\\angle OAP=\\angle OBP=90^\\circ$，$\\angle AOB=120^\\circ$。在 $\\mathrm{Rt}\\triangle OAP$ 中 $\\angle APO=30^\\circ$，$OA=PA\\tan30^\\circ=2\\sqrt3$。$PA=PB$ 且 $\\angle APB=60^\\circ$，$\\triangle PAB$ 是等边三角形，$AB=6$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "$\\odot O$ 的半径为 $3$，直线 $l$ 与 $\\odot O$ 相交，则圆心 $O$ 到直线 $l$ 的距离 $d$ 的取值范围是 ____（写成区间）",
+     "answer": "[0,3)",
+     "answerKind": "interval",
+     "explain": "直线与圆相交 $\\Leftrightarrow d<r$，而距离 $d\\ge0$，所以 $0\\le d<3$。",
+     "difficulty": 1,
+     "form": "填空（取值范围）"
     }
    ],
    "templates": [
@@ -545,6 +923,59 @@
      "verify": "Rational(1,2)",
      "explain": "正三角形的中心把高分成 $2:1$，外接圆半径是高的 $\\frac23$，内切圆半径是高的 $\\frac13$，比为 $\\frac12$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "正六边形 $ABCDEF$ 的外接圆半径为 $4$。",
+     "parts": [
+      {
+       "stem": "(1) 边长为 ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "4"
+      },
+      {
+       "stem": "(2) 边心距为 ____",
+       "type": "fill",
+       "answer": "2*sqrt(3)",
+       "answerKind": "number",
+       "verify": "4*cos(pi/6)"
+      },
+      {
+       "stem": "(3) 面积为 ____",
+       "type": "fill",
+       "answer": "24*sqrt(3)",
+       "answerKind": "number",
+       "verify": "6*sqrt(3)/4*16"
+      }
+     ],
+     "answer": [
+      "4",
+      "2*sqrt(3)",
+      "24*sqrt(3)"
+     ],
+     "explain": "正六边形被半径分成 6 个全等的等边三角形，边长等于半径 4；边心距是等边三角形的高 $2\\sqrt3$；面积 $6\\times\\frac{\\sqrt3}{4}\\times4^2=24\\sqrt3$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "正 $n$ 边形的中心角是整数度，且小于 $50^\\circ$，写出一个符合条件的 $n$：____",
+     "answer": "8",
+     "answerKind": "number",
+     "explain": "中心角 $\\frac{360^\\circ}{n}<50^\\circ$，$n>7.2$；又要 $360$ 能被 $n$ 整除，$n$ 可以是 $8,9,10,12,15,\\dots$",
+     "difficulty": 2,
+     "form": "答案不唯一",
+     "accept": "v > 7.2 and v == floor(v) and mod(360, v) == 0",
+     "answerExample": "8",
+     "reject": [
+      "6",
+      "7",
+      "11"
+     ]
     }
    ],
    "templates": [
@@ -702,6 +1133,78 @@
      ],
      "explain": "扇形面积 $\\frac{90\\pi\\times4}{360}=\\pi$，$\\triangle OAB$ 面积 $\\frac12\\times2\\times2=2$，弓形面积 $\\pi-2$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "一个圆锥的母线长为 $6$，底面半径为 $2$。",
+     "parts": [
+      {
+       "stem": "(1) 侧面展开图（扇形）的圆心角为 ____°",
+       "type": "fill",
+       "answer": "120",
+       "answerKind": "number",
+       "verify": "360*2/6"
+      },
+      {
+       "stem": "(2) 侧面积为 ____",
+       "type": "fill",
+       "answer": "12*pi",
+       "answerKind": "number",
+       "verify": "pi*2*6"
+      },
+      {
+       "stem": "(3) 全面积为 ____",
+       "type": "fill",
+       "answer": "16*pi",
+       "answerKind": "number",
+       "verify": "pi*2*6+pi*4"
+      }
+     ],
+     "answer": [
+      "120",
+      "12*pi",
+      "16*pi"
+     ],
+     "explain": "扇形弧长等于底面周长：$\\frac{n\\pi\\times6}{180}=2\\pi\\times2$，$n=120$。侧面积 $\\pi rl=12\\pi$，加底面积 $4\\pi$，全面积 $16\\pi$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "一个扇形的半径为 $3$，圆心角为 $120^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) 弧长为 ____",
+       "type": "fill",
+       "answer": "2*pi",
+       "answerKind": "number",
+       "verify": "120*pi*3/180"
+      },
+      {
+       "stem": "(2) 面积为 ____",
+       "type": "fill",
+       "answer": "3*pi",
+       "answerKind": "number",
+       "verify": "120*pi*9/360"
+      },
+      {
+       "stem": "(3) 用它围成一个圆锥的侧面，圆锥底面半径为 ____",
+       "type": "fill",
+       "answer": "1",
+       "answerKind": "number",
+       "verify": "2*pi/(2*pi)"
+      }
+     ],
+     "answer": [
+      "2*pi",
+      "3*pi",
+      "1"
+     ],
+     "explain": "弧长 $\\frac{120\\pi\\times3}{180}=2\\pi$；面积 $\\frac{120\\pi\\times9}{360}=3\\pi$；底面周长 $2\\pi r=2\\pi$，$r=1$。",
+     "difficulty": 1,
+     "form": "解答题"
     }
    ],
    "templates": [

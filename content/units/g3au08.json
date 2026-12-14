@@ -1,601 +1,875 @@
 {
- "unit": "g3au08",
- "points": [
-  {
-   "id": "g3au08p01",
-   "title": "认识几分之一",
-   "prereq": [],
-   "keywords": [
-    "几分之一 认识",
-    "分数的初步认识 平均分 比较几分之一的大小"
-   ],
-   "lesson": "把一个月饼**平均分**成 2 份，每份是它的**二分之一**，写作 $\\frac{1}{2}$。\n把一个圆平均分成 4 份，每份是它的**四分之一**，写作 $\\frac{1}{4}$（见图）。\n\n像 $\\frac{1}{2}$、$\\frac{1}{4}$ 这样的数叫做**分数**。\n- 中间的横线叫**分数线**，表示\"平均分\"；\n- 分数线下面的数叫**分母**，表示平均分成了几份；\n- 分数线上面的数叫**分子**，表示取了几份。\n$\\frac{1}{4}$ 读作\"四分之一\"，先读分母，再读分子。\n\n**一定要平均分！** 如果分得不一样大，就不能说每份是几分之一。\n\n**比大小**：分子都是 1 时，**分母越大，分数越小**。因为分的份数越多，每一份就越小。\n**例** 比较 $\\frac{1}{3}$ 和 $\\frac{1}{6}$。\n解：同一块蛋糕，平均分给 3 人比分给 6 人每人分得多，所以 $\\frac{1}{3}>\\frac{1}{6}$。",
-   "diagram": "<svg viewBox=\"0 0 340 160\" width=\"340\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"70\" r=\"55\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M80,70 L80,15 A55,55 0 0,1 135,70 Z\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"25\" y1=\"70\" x2=\"135\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"125\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"80\" y=\"148\" font-size=\"14\" text-anchor=\"middle\">涂色部分是 1/4</text><rect x=\"180\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"210\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"240\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"270\" y=\"40\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"300\" y=\"40\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"255\" y=\"148\" font-size=\"14\" text-anchor=\"middle\">涂色部分是 3/5</text></svg>",
-   "questions": [
+  "unit": "g3au08",
+  "points": [
     {
-     "id": "q1",
-     "type": "choice",
-     "stem": "把一个月饼平均分成 4 份，每份是它的几分之一？",
-     "choices": [
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{4}{1}$",
-      "$\\frac{1}{3}$"
-     ],
-     "answer": 0,
-     "verify": "Rational(1,4)",
-     "choiceValues": [
-      "1/4",
-      "1/2",
-      "4",
-      "1/3"
-     ],
-     "explain": "平均分成 4 份，每份是它的四分之一。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "把一张纸平均分成 8 份，每份是它的____。（填分数，如 1/2）",
-     "answer": "1/8",
-     "answerKind": "number",
-     "verify": "Rational(1,8)",
-     "explain": "平均分成 8 份，每份是它的八分之一，写作 1/8。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "choice",
-     "stem": "$\\frac{1}{5}$ 读作什么？",
-     "choices": [
-      "五分之一",
-      "一分之五",
-      "一五",
-      "五分一"
-     ],
-     "answer": 0,
-     "explain": "读分数时先读分母，再读分子，读作五分之一。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "choice",
-     "stem": "比较大小：$\\frac{1}{3}$ ○ $\\frac{1}{6}$，○里应填什么？",
-     "choices": [
-      "＞",
-      "＜",
-      "＝"
-     ],
-     "answer": 0,
-     "explain": "分子都是 1，分母越大分数越小，所以 1/3 ＞ 1/6。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "choice",
-     "stem": "下面的分数中，最大的是哪一个？",
-     "choices": [
-      "$\\frac{1}{2}$",
-      "$\\frac{1}{5}$",
-      "$\\frac{1}{8}$",
-      "$\\frac{1}{10}$"
-     ],
-     "answer": 0,
-     "verify": "Rational(1,2)",
-     "choiceValues": [
-      "1/2",
-      "1/5",
-      "1/8",
-      "1/10"
-     ],
-     "explain": "分子都是 1，分母最小的分数最大，是 1/2。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "choice",
-     "stem": "把一个西瓜切成两块，其中一块一定是这个西瓜的二分之一吗？",
-     "choices": [
-      "一定是",
-      "不一定，只有平均分成两块才是"
-     ],
-     "answer": 1,
-     "explain": "只有平均分，每块才是二分之一。两块不一样大时就不是。",
-     "difficulty": 3
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "一根绳子对折，再对折，每段是全长的____。（填分数）",
-     "answer": "1/4",
-     "answerKind": "number",
-     "verify": "Rational(1,4)",
-     "explain": "对折一次分成 2 段，再对折分成 4 段，每段是全长的 1/4。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "把一个蛋糕平均分成 {n} 份，每份是它的____。（填分数）",
-     "vars": {
-      "n": [
-       2,
-       12
-      ]
-     },
-     "answer": "1/n",
-     "answerKind": "number",
-     "difficulty": 1
-    }
-   ]
-  },
-  {
-   "id": "g3au08p02",
-   "title": "认识几分之几",
-   "prereq": [
-    "g3au08p01"
-   ],
-   "keywords": [
-    "几分之几 认识",
-    "同分母分数比较大小"
-   ],
-   "lesson": "把一个长方形平均分成 5 份，涂了其中的 3 份，涂色部分就是它的**五分之三**，写作 $\\frac{3}{5}$。\n\n$\\frac{3}{5}$ 里面有 3 个 $\\frac{1}{5}$。反过来，3 个 $\\frac{1}{5}$ 就是 $\\frac{3}{5}$。\n\n在 $\\frac{3}{5}$ 中，分母 5 表示平均分成 5 份，分子 3 表示取了 3 份。\n\n**同分母分数比大小**：分母相同，**分子大的分数大**。\n- $\\frac{2}{7}$ 和 $\\frac{5}{7}$：都是把一个东西平均分成 7 份，5 份比 2 份多，所以 $\\frac{5}{7}>\\frac{2}{7}$。\n\n**例 1** 一块饼平均分成 6 份，吃了 5 份，吃了这块饼的几分之几？\n解：吃了 $\\frac{5}{6}$。\n\n**例 2** 一个长方形平均分成 5 份，涂色 2 份，没涂色的部分占几分之几？\n解：没涂色的有 5−2=3 份，占 $\\frac{3}{5}$。\n\n**注意**：把一个东西平均分成几份，全部取完就是 $\\frac{5}{5}$ 这样的分数，它等于 1。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "$\\frac{3}{5}$ 里面有____个 $\\frac{1}{5}$。",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "3",
-     "explain": "分子是 3，就有 3 个 1/5。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "把一块饼平均分成 6 份，吃了 5 份，吃了这块饼的____。（填分数）",
-     "answer": "5/6",
-     "answerKind": "number",
-     "verify": "Rational(5,6)",
-     "explain": "平均分成 6 份，吃了 5 份，就是 5/6。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "choice",
-     "stem": "分数 $\\frac{3}{8}$ 的分母是几？",
-     "choices": [
-      "3",
-      "8",
-      "11",
-      "5"
-     ],
-     "answer": 1,
-     "explain": "分数线下面的数是分母，是 8。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "choice",
-     "stem": "比较大小：$\\frac{2}{7}$ ○ $\\frac{5}{7}$，○里应填什么？",
-     "choices": [
-      "＞",
-      "＜",
-      "＝"
-     ],
-     "answer": 1,
-     "explain": "分母相同，分子大的分数大，2 比 5 小，所以 2/7 ＜ 5/7。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "7 个 $\\frac{1}{9}$ 是____。（填分数）",
-     "answer": "7/9",
-     "answerKind": "number",
-     "verify": "Rational(7,9)",
-     "explain": "7 个 1/9 就是 7/9。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "choice",
-     "stem": "一个长方形平均分成 5 份，涂色 2 份，没涂色的部分占这个长方形的几分之几？",
-     "choices": [
-      "$\\frac{2}{5}$",
-      "$\\frac{3}{5}$",
-      "$\\frac{1}{5}$",
-      "$\\frac{5}{3}$"
-     ],
-     "answer": 1,
-     "verify": "Rational(3,5)",
-     "choiceValues": [
-      "2/5",
-      "3/5",
-      "1/5",
-      "5/3"
-     ],
-     "explain": "没涂色的有 5−2=3 份，占 3/5。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "choice",
-     "stem": "下面的分数中，最小的是哪一个？",
-     "choices": [
-      "$\\frac{5}{9}$",
-      "$\\frac{8}{9}$",
-      "$\\frac{2}{9}$",
-      "$\\frac{9}{9}$"
-     ],
-     "answer": 2,
-     "verify": "Rational(2,9)",
-     "choiceValues": [
-      "5/9",
-      "8/9",
-      "2/9",
-      "1"
-     ],
-     "explain": "分母相同，分子最小的分数最小，是 2/9。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "一个分数的分母是 10，分子比分母小 3，这个分数是____。（填分数）",
-     "answer": "7/10",
-     "answerKind": "number",
-     "verify": "Rational(10-3,10)",
-     "explain": "分子是 10−3=7，这个分数是 7/10。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "把一张饼平均分成 {n} 份，吃了 {k} 份，吃了这张饼的____。（填分数）",
-     "vars": {
-      "n": [
-       4,
-       10
+      "id": "g3au08p01",
+      "title": "认识几分之一",
+      "prereq": [],
+      "keywords": [
+        "几分之一 认识",
+        "分数的初步认识 平均分 比较几分之一的大小"
       ],
-      "k": [
-       1,
-       6
+      "lesson": "把一个月饼**平均分**成 2 份，每份是它的**二分之一**，写作 $\\frac{1}{2}$。\n把一个圆平均分成 4 份，每份是它的**四分之一**，写作 $\\frac{1}{4}$（见图）。\n\n像 $\\frac{1}{2}$、$\\frac{1}{4}$ 这样的数叫做**分数**。\n- 中间的横线叫**分数线**，表示\"平均分\"；\n- 分数线下面的数叫**分母**，表示平均分成了几份；\n- 分数线上面的数叫**分子**，表示取了几份。\n$\\frac{1}{4}$ 读作\"四分之一\"，先读分母，再读分子。\n\n**一定要平均分！** 如果分得不一样大，就不能说每份是几分之一。\n\n**比大小**：分子都是 1 时，**分母越大，分数越小**。因为分的份数越多，每一份就越小。\n**例** 比较 $\\frac{1}{3}$ 和 $\\frac{1}{6}$。\n解：同一块蛋糕，平均分给 3 人比分给 6 人每人分得多，所以 $\\frac{1}{3}>\\frac{1}{6}$。",
+      "diagram": "<svg viewBox=\"0 0 340 160\" width=\"340\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"70\" r=\"55\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><path d=\"M80,70 L80,15 A55,55 0 0,1 135,70 Z\" fill=\"#ffcc80\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"25\" y1=\"70\" x2=\"135\" y2=\"70\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"80\" y1=\"15\" x2=\"80\" y2=\"125\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"80\" y=\"148\" font-size=\"14\" text-anchor=\"middle\">涂色部分是 1/4</text><rect x=\"180\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"210\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"240\" y=\"40\" width=\"30\" height=\"60\" fill=\"#90caf9\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"270\" y=\"40\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"300\" y=\"40\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"255\" y=\"148\" font-size=\"14\" text-anchor=\"middle\">涂色部分是 3/5</text></svg>",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "把一个月饼平均分成 4 份，每份是它的几分之一？",
+          "choices": [
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{4}{1}$",
+            "$\\frac{1}{3}$"
+          ],
+          "answer": 0,
+          "verify": "Rational(1,4)",
+          "choiceValues": [
+            "1/4",
+            "1/2",
+            "4",
+            "1/3"
+          ],
+          "explain": "平均分成 4 份，每份是它的四分之一。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "把一张纸平均分成 8 份，每份是它的____。（填分数，如 1/2）",
+          "answer": "1/8",
+          "answerKind": "number",
+          "verify": "Rational(1,8)",
+          "explain": "平均分成 8 份，每份是它的八分之一，写作 1/8。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "choice",
+          "stem": "$\\frac{1}{5}$ 读作什么？",
+          "choices": [
+            "五分之一",
+            "一分之五",
+            "一五",
+            "五分一"
+          ],
+          "answer": 0,
+          "explain": "读分数时先读分母，再读分子，读作五分之一。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "choice",
+          "stem": "比较大小：$\\frac{1}{3}$ ○ $\\frac{1}{6}$，○里应填什么？",
+          "choices": [
+            "＞",
+            "＜",
+            "＝"
+          ],
+          "answer": 0,
+          "explain": "分子都是 1，分母越大分数越小，所以 1/3 ＞ 1/6。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "choice",
+          "stem": "下面的分数中，最大的是哪一个？",
+          "choices": [
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{5}$",
+            "$\\frac{1}{8}$",
+            "$\\frac{1}{10}$"
+          ],
+          "answer": 0,
+          "verify": "Rational(1,2)",
+          "choiceValues": [
+            "1/2",
+            "1/5",
+            "1/8",
+            "1/10"
+          ],
+          "explain": "分子都是 1，分母最小的分数最大，是 1/2。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "把一个西瓜切成两块，其中一块一定是这个西瓜的二分之一吗？",
+          "choices": [
+            "一定是",
+            "不一定，只有平均分成两块才是"
+          ],
+          "answer": 1,
+          "explain": "只有平均分，每块才是二分之一。两块不一样大时就不是。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一根绳子对折，再对折，每段是全长的____。（填分数）",
+          "answer": "1/4",
+          "answerKind": "number",
+          "verify": "Rational(1,4)",
+          "explain": "对折一次分成 2 段，再对折分成 4 段，每段是全长的 1/4。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "numberline",
+          "stem": "在数轴上描出表示 $\\frac{1}{4}$ 的点。",
+          "range": [
+            0,
+            1
+          ],
+          "step": "1/4",
+          "answer": "{1/4}",
+          "explain": "把 0 到 1 平均分成 4 份，第 1 份的末端就是 $\\frac{1}{4}$。",
+          "difficulty": 1,
+          "form": "在数轴上表示"
+        },
+        {
+          "id": "q9",
+          "type": "choice",
+          "stem": "比较大小：$\\frac{1}{5}$ 〇 $\\frac{1}{8}$，〇里应填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "分子都是 1，分母越大，每份越小，所以 $\\frac{1}{5}>\\frac{1}{8}$。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q10",
+          "type": "order",
+          "stem": "把下面的分数按从小到大的顺序排列。",
+          "steps": [
+            "$\\frac{1}{3}$",
+            "$\\frac{1}{8}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{1}{6}$"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explain": "分子都是 1，分母越大分数越小：$\\frac{1}{8}<\\frac{1}{6}<\\frac{1}{3}<\\frac{1}{2}$。",
+          "difficulty": 2,
+          "form": "排序"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "把一张纸分成 $4$ 份，每份是它的 $\\frac{1}{4}$。",
+            "$\\frac{1}{7}$ 的分母是 $7$。"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "必须平均分成 4 份，每份才是 $\\frac{1}{4}$；$\\frac{1}{7}$ 的分母是 7。",
+          "difficulty": 1,
+          "form": "判断"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "把一个蛋糕平均分成 {n} 份，每份是它的____。（填分数）",
+          "vars": {
+            "n": [
+              2,
+              12
+            ]
+          },
+          "answer": "1/n",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
-     },
-     "where": "k < n and gcd(k, n) == 1",
-     "answer": "k/n",
-     "answerKind": "number",
-     "difficulty": 1
     },
     {
-     "id": "t2",
-     "stem": "{k} 个 $\\frac{1}{{n}}$ 是____。（填分数）",
-     "vars": {
-      "n": {
-       "choose": [
-        5,
-        7,
-        8,
-        9
-       ]
-      },
-      "k": [
-       2,
-       6
+      "id": "g3au08p02",
+      "title": "认识几分之几",
+      "prereq": [
+        "g3au08p01"
+      ],
+      "keywords": [
+        "几分之几 认识",
+        "同分母分数比较大小"
+      ],
+      "lesson": "把一个长方形平均分成 5 份，涂了其中的 3 份，涂色部分就是它的**五分之三**，写作 $\\frac{3}{5}$。\n\n$\\frac{3}{5}$ 里面有 3 个 $\\frac{1}{5}$。反过来，3 个 $\\frac{1}{5}$ 就是 $\\frac{3}{5}$。\n\n在 $\\frac{3}{5}$ 中，分母 5 表示平均分成 5 份，分子 3 表示取了 3 份。\n\n**同分母分数比大小**：分母相同，**分子大的分数大**。\n- $\\frac{2}{7}$ 和 $\\frac{5}{7}$：都是把一个东西平均分成 7 份，5 份比 2 份多，所以 $\\frac{5}{7}>\\frac{2}{7}$。\n\n**例 1** 一块饼平均分成 6 份，吃了 5 份，吃了这块饼的几分之几？\n解：吃了 $\\frac{5}{6}$。\n\n**例 2** 一个长方形平均分成 5 份，涂色 2 份，没涂色的部分占几分之几？\n解：没涂色的有 5−2=3 份，占 $\\frac{3}{5}$。\n\n**注意**：把一个东西平均分成几份，全部取完就是 $\\frac{5}{5}$ 这样的分数，它等于 1。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$\\frac{3}{5}$ 里面有____个 $\\frac{1}{5}$。",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "3",
+          "explain": "分子是 3，就有 3 个 1/5。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "把一块饼平均分成 6 份，吃了 5 份，吃了这块饼的____。（填分数）",
+          "answer": "5/6",
+          "answerKind": "number",
+          "verify": "Rational(5,6)",
+          "explain": "平均分成 6 份，吃了 5 份，就是 5/6。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "choice",
+          "stem": "分数 $\\frac{3}{8}$ 的分母是几？",
+          "choices": [
+            "3",
+            "8",
+            "11",
+            "5"
+          ],
+          "answer": 1,
+          "explain": "分数线下面的数是分母，是 8。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "choice",
+          "stem": "比较大小：$\\frac{2}{7}$ ○ $\\frac{5}{7}$，○里应填什么？",
+          "choices": [
+            "＞",
+            "＜",
+            "＝"
+          ],
+          "answer": 1,
+          "explain": "分母相同，分子大的分数大，2 比 5 小，所以 2/7 ＜ 5/7。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "7 个 $\\frac{1}{9}$ 是____。（填分数）",
+          "answer": "7/9",
+          "answerKind": "number",
+          "verify": "Rational(7,9)",
+          "explain": "7 个 1/9 就是 7/9。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "一个长方形平均分成 5 份，涂色 2 份，没涂色的部分占这个长方形的几分之几？",
+          "choices": [
+            "$\\frac{2}{5}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{1}{5}$",
+            "$\\frac{5}{3}$"
+          ],
+          "answer": 1,
+          "verify": "Rational(3,5)",
+          "choiceValues": [
+            "2/5",
+            "3/5",
+            "1/5",
+            "5/3"
+          ],
+          "explain": "没涂色的有 5−2=3 份，占 3/5。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "choice",
+          "stem": "下面的分数中，最小的是哪一个？",
+          "choices": [
+            "$\\frac{5}{9}$",
+            "$\\frac{8}{9}$",
+            "$\\frac{2}{9}$",
+            "$\\frac{9}{9}$"
+          ],
+          "answer": 2,
+          "verify": "Rational(2,9)",
+          "choiceValues": [
+            "5/9",
+            "8/9",
+            "2/9",
+            "1"
+          ],
+          "explain": "分母相同，分子最小的分数最小，是 2/9。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "一个分数的分母是 10，分子比分母小 3，这个分数是____。（填分数）",
+          "answer": "7/10",
+          "answerKind": "number",
+          "verify": "Rational(10-3,10)",
+          "explain": "分子是 10−3=7，这个分数是 7/10。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "numberline",
+          "stem": "在数轴上描出表示 $\\frac{3}{5}$ 的点。",
+          "range": [
+            0,
+            1
+          ],
+          "step": "1/5",
+          "answer": "{3/5}",
+          "explain": "把 0 到 1 平均分成 5 份，从 0 往右数 3 份就是 $\\frac{3}{5}$。",
+          "difficulty": 1,
+          "form": "在数轴上表示"
+        },
+        {
+          "id": "q10",
+          "type": "match",
+          "stem": "把分数和它的读法连起来。",
+          "left": [
+            "$\\frac{2}{5}$",
+            "$\\frac{5}{8}$",
+            "$\\frac{3}{4}$"
+          ],
+          "right": [
+            "四分之三",
+            "五分之二",
+            "八分之五"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "explain": "读分数先读分母，再读\"分之\"，最后读分子。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q11",
+          "type": "order",
+          "stem": "把下面的分数按从小到大的顺序排列。",
+          "steps": [
+            "$\\frac{5}{9}$",
+            "$\\frac{2}{9}$",
+            "$\\frac{8}{9}$",
+            "$\\frac{4}{9}$"
+          ],
+          "answer": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "explain": "分母相同，分子越大分数越大：$\\frac{2}{9}<\\frac{4}{9}<\\frac{5}{9}<\\frac{8}{9}$。",
+          "difficulty": 2,
+          "form": "排序"
+        },
+        {
+          "id": "q12",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$\\frac{4}{7}$ 里面有 $4$ 个 $\\frac{1}{7}$。",
+            "$\\frac{6}{6}=1$",
+            "$\\frac{2}{3}$ 的分子是 $3$。"
+          ],
+          "answer": [
+            true,
+            true,
+            false
+          ],
+          "explain": "$\\frac{4}{7}$ 是 4 个 $\\frac{1}{7}$；$\\frac{6}{6}$ 表示把整体平均分成 6 份取全部 6 份，就是 1；$\\frac{2}{3}$ 的分子是 2，分母是 3。",
+          "difficulty": 2,
+          "form": "判断"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "把一张饼平均分成 {n} 份，吃了 {k} 份，吃了这张饼的____。（填分数）",
+          "vars": {
+            "n": [
+              4,
+              10
+            ],
+            "k": [
+              1,
+              6
+            ]
+          },
+          "where": "k < n and gcd(k, n) == 1",
+          "answer": "k/n",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "{k} 个 $\\frac{1}{{n}}$ 是____。（填分数）",
+          "vars": {
+            "n": {
+              "choose": [
+                5,
+                7,
+                8,
+                9
+              ]
+            },
+            "k": [
+              2,
+              6
+            ]
+          },
+          "where": "k < n and gcd(k, n) == 1",
+          "answer": "k/n",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
-     },
-     "where": "k < n and gcd(k, n) == 1",
-     "answer": "k/n",
-     "answerKind": "number",
-     "difficulty": 1
+    },
+    {
+      "id": "g3au08p03",
+      "title": "简单的同分母分数加减法",
+      "prereq": [
+        "g3au08p02"
+      ],
+      "keywords": [
+        "同分母分数加减法 三年级",
+        "1减几分之几"
+      ],
+      "lesson": "同分母分数相加减，想一想它们是**几个几分之一**就会算了。\n\n**例 1** $\\frac{2}{5}+\\frac{1}{5}=?$\n解：2 个 $\\frac{1}{5}$ 加 1 个 $\\frac{1}{5}$ 是 3 个 $\\frac{1}{5}$，就是 $\\frac{3}{5}$。\n\n**例 2** $\\frac{5}{7}-\\frac{2}{7}=?$\n解：5 个 $\\frac{1}{7}$ 减 2 个 $\\frac{1}{7}$ 是 3 个 $\\frac{1}{7}$，就是 $\\frac{3}{7}$。\n\n**方法**：分母相同的分数相加减，**分母不变，分子相加减**。\n\n**1 减几分之几**：先把 1 看成分母相同的分数。\n**例 3** $1-\\frac{1}{3}=?$\n解：1 = $\\frac{3}{3}$，$\\frac{3}{3}-\\frac{1}{3}=\\frac{2}{3}$。\n\n**例 4** 一根绳子用去 $\\frac{3}{10}$，还剩这根绳子的几分之几？\n解：把整根绳子看作 1，$1-\\frac{3}{10}=\\frac{10}{10}-\\frac{3}{10}=\\frac{7}{10}$。\n\n**注意**：分母不能相加！$\\frac{1}{5}+\\frac{2}{5}$ 不等于 $\\frac{3}{10}$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$\\frac{1}{4}+\\frac{2}{4}=$____（填分数）",
+          "answer": "3/4",
+          "answerKind": "number",
+          "verify": "Rational(1,4)+Rational(2,4)",
+          "explain": "1 个 1/4 加 2 个 1/4 是 3 个 1/4，就是 3/4。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$\\frac{5}{7}-\\frac{2}{7}=$____（填分数）",
+          "answer": "3/7",
+          "answerKind": "number",
+          "verify": "Rational(5,7)-Rational(2,7)",
+          "explain": "分母不变，分子 5−2=3，得 3/7。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$1-\\frac{1}{3}=$____（填分数）",
+          "answer": "2/3",
+          "answerKind": "number",
+          "verify": "1-Rational(1,3)",
+          "explain": "1=3/3，3/3−1/3=2/3。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "$\\frac{3}{8}+\\frac{5}{8}=$____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "Rational(3,8)+Rational(5,8)",
+          "explain": "3/8+5/8=8/8，8/8 就是 1。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "一块蛋糕，哥哥吃了 $\\frac{2}{9}$，弟弟吃了 $\\frac{5}{9}$，两人一共吃了这块蛋糕的____。（填分数）",
+          "answer": "7/9",
+          "answerKind": "number",
+          "verify": "Rational(2,9)+Rational(5,9)",
+          "explain": "2/9+5/9=7/9。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "一根绳子，用去了全长的 $\\frac{3}{10}$，还剩全长的____。（填分数）",
+          "answer": "7/10",
+          "answerKind": "number",
+          "verify": "1-Rational(3,10)",
+          "explain": "把全长看作 1，1−3/10=10/10−3/10=7/10。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "choice",
+          "stem": "下面的计算，正确的是哪一个？",
+          "choices": [
+            "$\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{10}$",
+            "$\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{5}$",
+            "$\\frac{3}{5}-\\frac{1}{5}=\\frac{2}{0}$",
+            "$1-\\frac{2}{5}=\\frac{1}{5}$"
+          ],
+          "answer": 1,
+          "explain": "同分母分数相加，分母不变，分子相加：1/5+2/5=3/5。1−2/5 应该等于 3/5。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "一本书，第一天看了全书的 $\\frac{1}{5}$，第二天看了全书的 $\\frac{2}{5}$，还剩全书的____没看。（填分数）",
+          "answer": "2/5",
+          "answerKind": "number",
+          "verify": "1-Rational(1,5)-Rational(2,5)",
+          "explain": "两天看了 1/5+2/5=3/5，还剩 1−3/5=2/5。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "match",
+          "stem": "把算式和得数连起来。",
+          "left": [
+            "$\\frac{1}{6}+\\frac{4}{6}$",
+            "$\\frac{7}{8}-\\frac{3}{8}$",
+            "$1-\\frac{2}{5}$"
+          ],
+          "right": [
+            "$\\frac{3}{5}$",
+            "$\\frac{5}{6}$",
+            "$\\frac{4}{8}$"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "explain": "分母不变，分子相加减：1+4=5，7−3=4；1 = $\\frac{5}{5}$，5−2=3。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q10",
+          "type": "choice",
+          "stem": "比较大小：$\\frac{2}{7}+\\frac{3}{7}$ 〇 $\\frac{6}{7}$，〇里应填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 1,
+          "explain": "$\\frac{2}{7}+\\frac{3}{7}=\\frac{5}{7}$，$\\frac{5}{7}<\\frac{6}{7}$。",
+          "difficulty": 1,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "steps",
+          "stem": "一桶油，第一天用去 $\\frac{3}{10}$，第二天用去 $\\frac{4}{10}$。",
+          "parts": [
+            {
+              "stem": "(1) 两天一共用去这桶油的____。（填分数）",
+              "type": "fill",
+              "answer": "7/10",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 还剩这桶油的____。（填分数）",
+              "type": "fill",
+              "answer": "3/10",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "7/10",
+            "3/10"
+          ],
+          "explain": "$\\frac{3}{10}+\\frac{4}{10}=\\frac{7}{10}$，$1-\\frac{7}{10}=\\frac{3}{10}$。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q12",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$\\frac{2}{5}+\\frac{1}{5}=\\frac{3}{10}$",
+            "$1-\\frac{3}{4}=\\frac{1}{4}$"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "同分母分数相加，分母不变，$\\frac{2}{5}+\\frac{1}{5}=\\frac{3}{5}$；$1-\\frac{3}{4}=\\frac{4}{4}-\\frac{3}{4}=\\frac{1}{4}$。",
+          "difficulty": 2,
+          "form": "判断"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "$\\frac{{a}}{{n}}+\\frac{{b}}{{n}}=$____（填分数）",
+          "vars": {
+            "n": {
+              "choose": [
+                9,
+                10,
+                11
+              ]
+            },
+            "a": [
+              1,
+              4
+            ],
+            "b": [
+              1,
+              4
+            ]
+          },
+          "where": "gcd(a+b, n) == 1",
+          "answer": "(a+b)/n",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "$\\frac{{a}}{{n}}-\\frac{{b}}{{n}}=$____（填分数）",
+          "vars": {
+            "n": {
+              "choose": [
+                7,
+                9,
+                11
+              ]
+            },
+            "a": [
+              4,
+              6
+            ],
+            "b": [
+              1,
+              3
+            ]
+          },
+          "where": "gcd(a-b, n) == 1",
+          "answer": "(a-b)/n",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t3",
+          "stem": "$1-\\frac{{a}}{{n}}=$____（填分数）",
+          "vars": {
+            "n": [
+              5,
+              10
+            ],
+            "a": [
+              1,
+              6
+            ]
+          },
+          "where": "a < n and gcd(a, n) == 1",
+          "answer": "1-a/n",
+          "answerKind": "number",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "g3au08p04",
+      "title": "分数的简单应用",
+      "prereq": [
+        "g3au08p02"
+      ],
+      "keywords": [
+        "一个整体的几分之一",
+        "求一个数的几分之几是多少 三年级"
+      ],
+      "lesson": "分数不只能表示一个东西的一部分，还能表示**一些东西**的一部分。把这些东西看作一个**整体**来平均分。\n\n**例 1** 把 12 个桃平均分成 3 份，每份是 4 个。每份是这些桃的 $\\frac{1}{3}$，所以 12 个的 $\\frac{1}{3}$ 是 4 个。\n\n**求一个数的几分之一**：用这个数除以分母。\n- 18 的 $\\frac{1}{3}$：18÷3=6。\n\n**求一个数的几分之几**：先求出 1 份是多少，再求几份是多少。\n**例 2** 20 的 $\\frac{3}{5}$ 是多少？\n解：把 20 平均分成 5 份，1 份是 20÷5=4，3 份是 4×3=12。\n\n**例 3** 一盒巧克力有 24 块，小明吃了 $\\frac{3}{8}$，还剩多少块？\n解：1 份：24÷8=3（块），吃了 3 份：3×3=9（块），还剩：24−9=15（块）。\n\n**注意**：整体不同，同一个分数表示的数量也不同。6 个苹果的 $\\frac{1}{2}$ 是 3 个，10 个苹果的 $\\frac{1}{2}$ 是 5 个。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "把 12 个苹果平均分成 4 份，每份是____个。",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "Rational(12,4)",
+          "explain": "12÷4=3（个）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "把 8 个桃平均分给 4 只小猴，每只小猴分得这些桃的____。（填分数）",
+          "answer": "1/4",
+          "answerKind": "number",
+          "verify": "Rational(1,4)",
+          "explain": "把 8 个桃看作一个整体，平均分成 4 份，每份是 1/4。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "18 的 $\\frac{1}{3}$ 是____。",
+          "answer": "6",
+          "answerKind": "number",
+          "verify": "18*Rational(1,3)",
+          "explain": "18÷3=6。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "20 的 $\\frac{3}{5}$ 是____。",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "20*Rational(3,5)",
+          "explain": "20÷5=4，4×3=12。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "三（1）班有 40 人，其中 $\\frac{1}{4}$ 参加合唱队，参加合唱队的有____人。",
+          "answer": "10",
+          "answerKind": "number",
+          "verify": "40*Rational(1,4)",
+          "explain": "40÷4=10（人）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "6 个苹果的 $\\frac{1}{2}$ 和 10 个苹果的 $\\frac{1}{2}$ 比，哪个多？",
+          "choices": [
+            "一样多",
+            "6 个苹果的 $\\frac{1}{2}$ 多",
+            "10 个苹果的 $\\frac{1}{2}$ 多"
+          ],
+          "answer": 2,
+          "explain": "6 个的一半是 3 个，10 个的一半是 5 个，10 个苹果的 1/2 多。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一盒巧克力有 24 块，小明吃了 $\\frac{3}{8}$，还剩____块。",
+          "answer": "15",
+          "answerKind": "number",
+          "verify": "24-24*Rational(3,8)",
+          "explain": "24÷8=3，吃了 3×3=9（块），还剩 24−9=15（块）。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "一盒彩笔有 $24$ 支。",
+          "parts": [
+            {
+              "stem": "(1) 这盒彩笔的 $\\frac{1}{4}$ 是____支。",
+              "type": "fill",
+              "answer": "6",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 这盒彩笔的 $\\frac{3}{4}$ 是____支。",
+              "type": "fill",
+              "answer": "18",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "6",
+            "18"
+          ],
+          "explain": "24÷4=6（支），6×3=18（支）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "choice",
+          "stem": "比较大小：$12$ 的 $\\frac{1}{3}$ 〇 $15$ 的 $\\frac{1}{5}$，〇里应填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "12 的 $\\frac{1}{3}$ 是 4，15 的 $\\frac{1}{5}$ 是 3，4 > 3。",
+          "difficulty": 2,
+          "form": "比较大小"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$20$ 的 $\\frac{1}{4}$ 是 $5$。",
+            "$\\frac{1}{2}$ 个西瓜一定比 $\\frac{1}{3}$ 个西瓜大。"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "20÷4=5；两个西瓜不一样大时，$\\frac{1}{2}$ 个小西瓜可能比 $\\frac{1}{3}$ 个大西瓜还小。",
+          "difficulty": 2,
+          "form": "判断"
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "{c} 的 $\\frac{1}{{n}}$ 是____。",
+          "vars": {
+            "n": [
+              2,
+              9
+            ],
+            "m": [
+              2,
+              9
+            ]
+          },
+          "let": {
+            "c": "n*m"
+          },
+          "answer": "m",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "{c} 的 $\\frac{{k}}{{n}}$ 是____。",
+          "vars": {
+            "n": [
+              3,
+              9
+            ],
+            "m": [
+              2,
+              6
+            ],
+            "k": [
+              2,
+              8
+            ]
+          },
+          "let": {
+            "c": "n*m"
+          },
+          "where": "k < n",
+          "answer": "m*k",
+          "answerKind": "number",
+          "difficulty": 2
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "g3au08p03",
-   "title": "简单的同分母分数加减法",
-   "prereq": [
-    "g3au08p02"
-   ],
-   "keywords": [
-    "同分母分数加减法 三年级",
-    "1减几分之几"
-   ],
-   "lesson": "同分母分数相加减，想一想它们是**几个几分之一**就会算了。\n\n**例 1** $\\frac{2}{5}+\\frac{1}{5}=?$\n解：2 个 $\\frac{1}{5}$ 加 1 个 $\\frac{1}{5}$ 是 3 个 $\\frac{1}{5}$，就是 $\\frac{3}{5}$。\n\n**例 2** $\\frac{5}{7}-\\frac{2}{7}=?$\n解：5 个 $\\frac{1}{7}$ 减 2 个 $\\frac{1}{7}$ 是 3 个 $\\frac{1}{7}$，就是 $\\frac{3}{7}$。\n\n**方法**：分母相同的分数相加减，**分母不变，分子相加减**。\n\n**1 减几分之几**：先把 1 看成分母相同的分数。\n**例 3** $1-\\frac{1}{3}=?$\n解：1 = $\\frac{3}{3}$，$\\frac{3}{3}-\\frac{1}{3}=\\frac{2}{3}$。\n\n**例 4** 一根绳子用去 $\\frac{3}{10}$，还剩这根绳子的几分之几？\n解：把整根绳子看作 1，$1-\\frac{3}{10}=\\frac{10}{10}-\\frac{3}{10}=\\frac{7}{10}$。\n\n**注意**：分母不能相加！$\\frac{1}{5}+\\frac{2}{5}$ 不等于 $\\frac{3}{10}$。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "$\\frac{1}{4}+\\frac{2}{4}=$____（填分数）",
-     "answer": "3/4",
-     "answerKind": "number",
-     "verify": "Rational(1,4)+Rational(2,4)",
-     "explain": "1 个 1/4 加 2 个 1/4 是 3 个 1/4，就是 3/4。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "$\\frac{5}{7}-\\frac{2}{7}=$____（填分数）",
-     "answer": "3/7",
-     "answerKind": "number",
-     "verify": "Rational(5,7)-Rational(2,7)",
-     "explain": "分母不变，分子 5−2=3，得 3/7。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "$1-\\frac{1}{3}=$____（填分数）",
-     "answer": "2/3",
-     "answerKind": "number",
-     "verify": "1-Rational(1,3)",
-     "explain": "1=3/3，3/3−1/3=2/3。",
-     "difficulty": 2
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "$\\frac{3}{8}+\\frac{5}{8}=$____",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "Rational(3,8)+Rational(5,8)",
-     "explain": "3/8+5/8=8/8，8/8 就是 1。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "一块蛋糕，哥哥吃了 $\\frac{2}{9}$，弟弟吃了 $\\frac{5}{9}$，两人一共吃了这块蛋糕的____。（填分数）",
-     "answer": "7/9",
-     "answerKind": "number",
-     "verify": "Rational(2,9)+Rational(5,9)",
-     "explain": "2/9+5/9=7/9。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "一根绳子，用去了全长的 $\\frac{3}{10}$，还剩全长的____。（填分数）",
-     "answer": "7/10",
-     "answerKind": "number",
-     "verify": "1-Rational(3,10)",
-     "explain": "把全长看作 1，1−3/10=10/10−3/10=7/10。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "choice",
-     "stem": "下面的计算，正确的是哪一个？",
-     "choices": [
-      "$\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{10}$",
-      "$\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{5}$",
-      "$\\frac{3}{5}-\\frac{1}{5}=\\frac{2}{0}$",
-      "$1-\\frac{2}{5}=\\frac{1}{5}$"
-     ],
-     "answer": 1,
-     "explain": "同分母分数相加，分母不变，分子相加：1/5+2/5=3/5。1−2/5 应该等于 3/5。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "一本书，第一天看了全书的 $\\frac{1}{5}$，第二天看了全书的 $\\frac{2}{5}$，还剩全书的____没看。（填分数）",
-     "answer": "2/5",
-     "answerKind": "number",
-     "verify": "1-Rational(1,5)-Rational(2,5)",
-     "explain": "两天看了 1/5+2/5=3/5，还剩 1−3/5=2/5。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "$\\frac{{a}}{{n}}+\\frac{{b}}{{n}}=$____（填分数）",
-     "vars": {
-      "n": {
-       "choose": [
-        9,
-        10,
-        11
-       ]
-      },
-      "a": [
-       1,
-       4
-      ],
-      "b": [
-       1,
-       4
-      ]
-     },
-     "where": "gcd(a+b, n) == 1",
-     "answer": "(a+b)/n",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "$\\frac{{a}}{{n}}-\\frac{{b}}{{n}}=$____（填分数）",
-     "vars": {
-      "n": {
-       "choose": [
-        7,
-        9,
-        11
-       ]
-      },
-      "a": [
-       4,
-       6
-      ],
-      "b": [
-       1,
-       3
-      ]
-     },
-     "where": "gcd(a-b, n) == 1",
-     "answer": "(a-b)/n",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t3",
-     "stem": "$1-\\frac{{a}}{{n}}=$____（填分数）",
-     "vars": {
-      "n": [
-       5,
-       10
-      ],
-      "a": [
-       1,
-       6
-      ]
-     },
-     "where": "a < n and gcd(a, n) == 1",
-     "answer": "1-a/n",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "g3au08p04",
-   "title": "分数的简单应用",
-   "prereq": [
-    "g3au08p02"
-   ],
-   "keywords": [
-    "一个整体的几分之一",
-    "求一个数的几分之几是多少 三年级"
-   ],
-   "lesson": "分数不只能表示一个东西的一部分，还能表示**一些东西**的一部分。把这些东西看作一个**整体**来平均分。\n\n**例 1** 把 12 个桃平均分成 3 份，每份是 4 个。每份是这些桃的 $\\frac{1}{3}$，所以 12 个的 $\\frac{1}{3}$ 是 4 个。\n\n**求一个数的几分之一**：用这个数除以分母。\n- 18 的 $\\frac{1}{3}$：18÷3=6。\n\n**求一个数的几分之几**：先求出 1 份是多少，再求几份是多少。\n**例 2** 20 的 $\\frac{3}{5}$ 是多少？\n解：把 20 平均分成 5 份，1 份是 20÷5=4，3 份是 4×3=12。\n\n**例 3** 一盒巧克力有 24 块，小明吃了 $\\frac{3}{8}$，还剩多少块？\n解：1 份：24÷8=3（块），吃了 3 份：3×3=9（块），还剩：24−9=15（块）。\n\n**注意**：整体不同，同一个分数表示的数量也不同。6 个苹果的 $\\frac{1}{2}$ 是 3 个，10 个苹果的 $\\frac{1}{2}$ 是 5 个。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "把 12 个苹果平均分成 4 份，每份是____个。",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "Rational(12,4)",
-     "explain": "12÷4=3（个）。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "把 8 个桃平均分给 4 只小猴，每只小猴分得这些桃的____。（填分数）",
-     "answer": "1/4",
-     "answerKind": "number",
-     "verify": "Rational(1,4)",
-     "explain": "把 8 个桃看作一个整体，平均分成 4 份，每份是 1/4。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "18 的 $\\frac{1}{3}$ 是____。",
-     "answer": "6",
-     "answerKind": "number",
-     "verify": "18*Rational(1,3)",
-     "explain": "18÷3=6。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "20 的 $\\frac{3}{5}$ 是____。",
-     "answer": "12",
-     "answerKind": "number",
-     "verify": "20*Rational(3,5)",
-     "explain": "20÷5=4，4×3=12。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "三（1）班有 40 人，其中 $\\frac{1}{4}$ 参加合唱队，参加合唱队的有____人。",
-     "answer": "10",
-     "answerKind": "number",
-     "verify": "40*Rational(1,4)",
-     "explain": "40÷4=10（人）。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "choice",
-     "stem": "6 个苹果的 $\\frac{1}{2}$ 和 10 个苹果的 $\\frac{1}{2}$ 比，哪个多？",
-     "choices": [
-      "一样多",
-      "6 个苹果的 $\\frac{1}{2}$ 多",
-      "10 个苹果的 $\\frac{1}{2}$ 多"
-     ],
-     "answer": 2,
-     "explain": "6 个的一半是 3 个，10 个的一半是 5 个，10 个苹果的 1/2 多。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "一盒巧克力有 24 块，小明吃了 $\\frac{3}{8}$，还剩____块。",
-     "answer": "15",
-     "answerKind": "number",
-     "verify": "24-24*Rational(3,8)",
-     "explain": "24÷8=3，吃了 3×3=9（块），还剩 24−9=15（块）。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "{c} 的 $\\frac{1}{{n}}$ 是____。",
-     "vars": {
-      "n": [
-       2,
-       9
-      ],
-      "m": [
-       2,
-       9
-      ]
-     },
-     "let": {
-      "c": "n*m"
-     },
-     "answer": "m",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "{c} 的 $\\frac{{k}}{{n}}$ 是____。",
-     "vars": {
-      "n": [
-       3,
-       9
-      ],
-      "m": [
-       2,
-       6
-      ],
-      "k": [
-       2,
-       8
-      ]
-     },
-     "let": {
-      "c": "n*m"
-     },
-     "where": "k < n",
-     "answer": "m*k",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  }
- ]
+  ]
 }

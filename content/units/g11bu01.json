@@ -1,632 +1,1037 @@
 {
- "unit": "g11bu01",
- "points": [
-  {
-   "id": "g11bu01p01",
-   "title": "导数的概念及其几何意义",
-   "prereq": [],
-   "keywords": [
-    "平均变化率 瞬时变化率",
-    "导数的定义 极限",
-    "导数的几何意义 切线方程"
-   ],
-   "lesson": "**导数刻画的是函数在某一点\"变化的快慢\"**，是研究函数单调性、极值的核心工具。\n\n**1. 平均变化率**：$\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$，就是割线的斜率。\n\n**2. 导数（瞬时变化率）**：\n$$f'(x_0)=\\lim_{\\Delta x\\to0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$$\n分子里的增量必须和分母一致。例如 $\\lim\\limits_{\\Delta x\\to0}\\dfrac{f(x_0+2\\Delta x)-f(x_0)}{\\Delta x}=2f'(x_0)$。\n\n**3. 几何意义**：$f'(x_0)$ 是曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处切线的斜率，切线方程\n$$y-f(x_0)=f'(x_0)(x-x_0)$$\n\n**区分\"在点\"和\"过点\"**：\n- \"在点 $P$ 处的切线\"：$P$ 是切点，直接代公式；\n- \"过点 $P$ 的切线\"：$P$ 不一定是切点，要设切点 $(t,f(t))$，列方程求 $t$。\n\n**例** 求曲线 $y=x^3$ 在点 $(1,1)$ 处的切线方程。\n解：$y'=3x^2$，$k=3$，切线 $y-1=3(x-1)$，即 $y=3x-2$。",
-   "questions": [
+  "unit": "g11bu01",
+  "points": [
     {
-     "id": "q1",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^2$ 从 $x=1$ 到 $x=3$ 的平均变化率为 ____",
-     "answer": "4",
-     "answerKind": "number",
-     "verify": "Rational(9-1,3-1)",
-     "explain": "$\\frac{f(3)-f(1)}{3-1}=\\frac{9-1}{2}=4$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^2$ 在 $x=2$ 处的瞬时变化率为 ____",
-     "answer": "4",
-     "answerKind": "number",
-     "verify": "diff(x**2,x).subs(x,2)",
-     "explain": "$f'(x)=2x$，$f'(2)=4$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "曲线 $y=x^3$ 在点 $(1,1)$ 处的切线方程为 $y=$ ____",
-     "answer": "3*x-2",
-     "answerKind": "expr",
-     "verify": "diff(x**3,x).subs(x,1)*(x-1)+1",
-     "explain": "$y'=3x^2$，$k=3$，$y-1=3(x-1)$，即 $y=3x-2$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "若 $f'(x_0)=2$，则 $\\lim\\limits_{\\Delta x\\to0}\\dfrac{f(x_0+2\\Delta x)-f(x_0)}{\\Delta x}=$ ____",
-     "answer": "4",
-     "answerKind": "number",
-     "verify": "2*2",
-     "explain": "原式 $=2\\lim\\limits_{\\Delta x\\to0}\\frac{f(x_0+2\\Delta x)-f(x_0)}{2\\Delta x}=2f'(x_0)=4$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "曲线 $y=e^x$ 过原点的切线的斜率为 ____",
-     "answer": "E",
-     "answerKind": "number",
-     "verify": "exp(solve(Eq(exp(t)*(0-t)+exp(t),0),t)[0])",
-     "explain": "原点不在曲线上，设切点 $(t,e^t)$，切线斜率 $e^t$，切线过原点：$e^t=\\frac{e^t-0}{t-0}$，得 $t=1$，斜率为 $e$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "若直线 $y=2x+b$ 是曲线 $y=\\ln x$ 的一条切线，则 $b=$ ____",
-     "answer": "-log(2)-1",
-     "answerKind": "number",
-     "verify": "log(Rational(1,2))-2*Rational(1,2)",
-     "explain": "$y'=\\frac1x=2$，切点横坐标 $x=\\frac12$，切点 $\\left(\\frac12,-\\ln2\\right)$。代入直线：$-\\ln2=1+b$，$b=-\\ln2-1$。",
-     "difficulty": 3
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "曲线 $y=x\\ln x$ 在 $x=e$ 处的切线在 $y$ 轴上的截距为 ____",
-     "answer": "-E",
-     "answerKind": "number",
-     "verify": "(lambda f: f.subs(x,E)-diff(f,x).subs(x,E)*E)(x*log(x))",
-     "explain": "$y'=\\ln x+1$，$k=2$，切点 $(e,e)$。切线 $y-e=2(x-e)$，即 $y=2x-e$，截距为 $-e$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "曲线 $f(x)={a}x^2+{b}x$ 在 $x={x0}$ 处的切线斜率为 ____",
-     "vars": {
-      "a": [
-       2,
-       5
+      "id": "g11bu01p01",
+      "title": "导数的概念及其几何意义",
+      "prereq": [],
+      "keywords": [
+        "平均变化率 瞬时变化率",
+        "导数的定义 极限",
+        "导数的几何意义 切线方程"
       ],
-      "b": [
-       1,
-       9
+      "lesson": "**导数刻画的是函数在某一点\"变化的快慢\"**，是研究函数单调性、极值的核心工具。\n\n**1. 平均变化率**：$\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$，就是割线的斜率。\n\n**2. 导数（瞬时变化率）**：\n$$f'(x_0)=\\lim_{\\Delta x\\to0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$$\n分子里的增量必须和分母一致。例如 $\\lim\\limits_{\\Delta x\\to0}\\dfrac{f(x_0+2\\Delta x)-f(x_0)}{\\Delta x}=2f'(x_0)$。\n\n**3. 几何意义**：$f'(x_0)$ 是曲线 $y=f(x)$ 在点 $(x_0,f(x_0))$ 处切线的斜率，切线方程\n$$y-f(x_0)=f'(x_0)(x-x_0)$$\n\n**区分\"在点\"和\"过点\"**：\n- \"在点 $P$ 处的切线\"：$P$ 是切点，直接代公式；\n- \"过点 $P$ 的切线\"：$P$ 不一定是切点，要设切点 $(t,f(t))$，列方程求 $t$。\n\n**例** 求曲线 $y=x^3$ 在点 $(1,1)$ 处的切线方程。\n解：$y'=3x^2$，$k=3$，切线 $y-1=3(x-1)$，即 $y=3x-2$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^2$ 从 $x=1$ 到 $x=3$ 的平均变化率为 ____",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "Rational(9-1,3-1)",
+          "explain": "$\\frac{f(3)-f(1)}{3-1}=\\frac{9-1}{2}=4$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^2$ 在 $x=2$ 处的瞬时变化率为 ____",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "diff(x**2,x).subs(x,2)",
+          "explain": "$f'(x)=2x$，$f'(2)=4$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "曲线 $y=x^3$ 在点 $(1,1)$ 处的切线方程为 $y=$ ____",
+          "answer": "3*x-2",
+          "answerKind": "expr",
+          "verify": "diff(x**3,x).subs(x,1)*(x-1)+1",
+          "explain": "$y'=3x^2$，$k=3$，$y-1=3(x-1)$，即 $y=3x-2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "若 $f'(x_0)=2$，则 $\\lim\\limits_{\\Delta x\\to0}\\dfrac{f(x_0+2\\Delta x)-f(x_0)}{\\Delta x}=$ ____",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "2*2",
+          "explain": "原式 $=2\\lim\\limits_{\\Delta x\\to0}\\frac{f(x_0+2\\Delta x)-f(x_0)}{2\\Delta x}=2f'(x_0)=4$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "曲线 $y=e^x$ 过原点的切线的斜率为 ____",
+          "answer": "E",
+          "answerKind": "number",
+          "verify": "exp(solve(Eq(exp(t)*(0-t)+exp(t),0),t)[0])",
+          "explain": "原点不在曲线上，设切点 $(t,e^t)$，切线斜率 $e^t$，切线过原点：$e^t=\\frac{e^t-0}{t-0}$，得 $t=1$，斜率为 $e$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "若直线 $y=2x+b$ 是曲线 $y=\\ln x$ 的一条切线，则 $b=$ ____",
+          "answer": "-log(2)-1",
+          "answerKind": "number",
+          "verify": "log(Rational(1,2))-2*Rational(1,2)",
+          "explain": "$y'=\\frac1x=2$，切点横坐标 $x=\\frac12$，切点 $\\left(\\frac12,-\\ln2\\right)$。代入直线：$-\\ln2=1+b$，$b=-\\ln2-1$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "曲线 $y=x\\ln x$ 在 $x=e$ 处的切线在 $y$ 轴上的截距为 ____",
+          "answer": "-E",
+          "answerKind": "number",
+          "verify": "(lambda f: f.subs(x,E)-diff(f,x).subs(x,E)*E)(x*log(x))",
+          "explain": "$y'=\\ln x+1$，$k=2$，切点 $(e,e)$。切线 $y-e=2(x-e)$，即 $y=2x-e$，截距为 $-e$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "form": "填空（切线方程）",
+          "stem": "曲线 $y=x^3-2x+1$ 在点 $(1,0)$ 处的切线方程为 $y=$ ____",
+          "answer": "x-1",
+          "answerKind": "expr",
+          "explain": "$y'=3x^2-2$，$x=1$ 时斜率 $k=1$，切线 $y-0=1\\cdot(x-1)$，即 $y=x-1$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "form": "填空（坐标）",
+          "stem": "曲线 $y=x^2-3x$ 上切线斜率为 $1$ 的点的坐标为 ____（按 $x,y$ 顺序填写）",
+          "answer": "2,-2",
+          "answerKind": "tuple",
+          "verify": "[2, -2]",
+          "explain": "$y'=2x-3=1$，得 $x=2$，$y=4-6=-2$，切点为 $(2,-2)$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q10",
+          "type": "multi",
+          "form": "多选",
+          "stem": "（多选）关于曲线 $y=e^x$，下列说法正确的是",
+          "choices": [
+            "在点 $(0,1)$ 处的切线方程为 $y=x+1$",
+            "过原点的切线方程为 $y=ex$",
+            "曲线上任意一点处的切线斜率都大于 $0$",
+            "存在与 $x$ 轴平行的切线"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explain": "A：$y'=e^x$，$k=e^0=1$，切线 $y=x+1$，正确。B：设切点 $(x_0,e^{x_0})$，切线 $y-e^{x_0}=e^{x_0}(x-x_0)$ 过原点，得 $x_0=1$，切线 $y=ex$，正确。C：$e^x>0$，正确。D：斜率恒正，不可能为 $0$，错误。",
+          "difficulty": 2
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "form": "填空（答案不唯一）",
+          "stem": "写出曲线 $y=x^3$ 的一条斜率为 $3$ 的切线在 $y$ 轴上的截距：____",
+          "answer": "2",
+          "answerKind": "number",
+          "accept": "v == 2 or v == -2",
+          "answerExample": "2",
+          "reject": [
+            "3",
+            "0",
+            "1"
+          ],
+          "explain": "$y'=3x^2=3$，切点横坐标 $x_0=\\pm1$。切点 $(1,1)$ 时切线 $y=3x-2$，截距 $-2$；切点 $(-1,-1)$ 时切线 $y=3x+2$，截距 $2$。写 $2$ 或 $-2$ 都对。",
+          "difficulty": 2
+        },
+        {
+          "id": "q12",
+          "type": "fill",
+          "form": "填空",
+          "stem": "若曲线 $y=\\ln x+ax$ 在 $x=1$ 处的切线与直线 $x+2y-1=0$ 垂直，则 $a=$ ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "solve(1+a-2,a)[0]",
+          "explain": "$y'=\\frac1x+a$，$x=1$ 处斜率 $1+a$。直线 $x+2y-1=0$ 的斜率为 $-\\frac12$，垂直则 $1+a=2$，$a=1$。",
+          "difficulty": 2
+        }
       ],
-      "x0": [
-       -4,
-       4
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "曲线 $f(x)={a}x^2+{b}x$ 在 $x={x0}$ 处的切线斜率为 ____",
+          "vars": {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              1,
+              9
+            ],
+            "x0": [
+              -4,
+              4
+            ]
+          },
+          "answer": "2*a*x0+b",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "曲线 $y=x^2$ 在 $x={x0}$ 处的切线在 $y$ 轴上的截距为 ____",
+          "vars": {
+            "x0": [
+              -6,
+              6
+            ]
+          },
+          "where": "x0 != 0",
+          "answer": "-x0^2",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
-     },
-     "answer": "2*a*x0+b",
-     "answerKind": "number",
-     "difficulty": 1
     },
     {
-     "id": "t2",
-     "stem": "曲线 $y=x^2$ 在 $x={x0}$ 处的切线在 $y$ 轴上的截距为 ____",
-     "vars": {
-      "x0": [
-       -6,
-       6
-      ]
-     },
-     "where": "x0 != 0",
-     "answer": "-x0^2",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "g11bu01p02",
-   "title": "导数的运算",
-   "prereq": [
-    "g11bu01p01"
-   ],
-   "keywords": [
-    "基本初等函数的导数公式",
-    "导数的四则运算法则",
-    "简单复合函数求导"
-   ],
-   "lesson": "**求导是后面所有应用的基本功，公式必须熟练**。\n\n**基本公式**：\n- $(C)'=0$，$(x^\\alpha)'=\\alpha x^{\\alpha-1}$；\n- $(\\sin x)'=\\cos x$，$(\\cos x)'=-\\sin x$；\n- $(a^x)'=a^x\\ln a$，$(e^x)'=e^x$；\n- $(\\log_ax)'=\\dfrac{1}{x\\ln a}$，$(\\ln x)'=\\dfrac1x$。\n\n**运算法则**：\n- $[f\\pm g]'=f'\\pm g'$；\n- $[fg]'=f'g+fg'$；\n- $\\left[\\dfrac fg\\right]'=\\dfrac{f'g-fg'}{g^2}$（分子\"前导后不导减前不导后导\"）。\n\n**复合函数**：$y=f(g(x))$，$y'=f'(u)\\cdot g'(x)$，即\"外层求导×内层求导\"。如 $(\\sin2x)'=2\\cos2x$，$[\\ln(2x+1)]'=\\dfrac{2}{2x+1}$。\n\n**例** 已知 $f(x)=x^2+2xf'(1)$，求 $f'(1)$。\n解：$f'(1)$ 是一个常数。求导 $f'(x)=2x+2f'(1)$，令 $x=1$：$f'(1)=2+2f'(1)$，所以 $f'(1)=-2$。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "函数 $y=x^3+2x$ 的导数 $y'=$ ____",
-     "answer": "3*x^2+2",
-     "answerKind": "expr",
-     "verify": "diff(x**3+2*x,x)",
-     "explain": "$(x^3)'+(2x)'=3x^2+2$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "choice",
-     "stem": "下列求导运算正确的是",
-     "choices": [
-      "$(\\cos x)'=\\sin x$",
-      "$(3^x)'=3^x$",
-      "$\\left(\\dfrac1x\\right)'=-\\dfrac1{x^2}$",
-      "$(\\log_2x)'=\\dfrac1x$"
-     ],
-     "answer": 2,
-     "explain": "$(\\cos x)'=-\\sin x$；$(3^x)'=3^x\\ln3$；$(\\log_2x)'=\\frac{1}{x\\ln2}$；只有 $\\left(x^{-1}\\right)'=-x^{-2}$ 正确。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "函数 $y=xe^x$ 的导数 $y'=$ ____",
-     "answer": "(x+1)*exp(x)",
-     "answerKind": "expr",
-     "verify": "diff(x*exp(x),x)",
-     "explain": "乘积法则：$y'=e^x+xe^x=(x+1)e^x$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "函数 $y=\\dfrac{\\ln x}{x}$ 的导数 $y'=$ ____",
-     "answer": "(1-log(x))/x^2",
-     "answerKind": "expr",
-     "verify": "diff(log(x)/x,x)",
-     "explain": "商的法则：$y'=\\frac{\\frac1x\\cdot x-\\ln x\\cdot1}{x^2}=\\frac{1-\\ln x}{x^2}$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "函数 $y=\\sin2x$ 的导数 $y'=$ ____",
-     "answer": "2*cos(2*x)",
-     "answerKind": "expr",
-     "verify": "diff(sin(2*x),x)",
-     "explain": "复合函数：$y'=\\cos2x\\cdot(2x)'=2\\cos2x$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "已知 $f(x)=\\ln(2x+1)$，则 $f'(0)=$ ____",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "diff(log(2*x+1),x).subs(x,0)",
-     "explain": "$f'(x)=\\frac{2}{2x+1}$，$f'(0)=2$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "已知 $f(x)=x^2+2xf'(1)$，则 $f'(1)=$ ____",
-     "answer": "-2",
-     "answerKind": "number",
-     "verify": "solve(Eq(a,2+2*a),a)[0]",
-     "explain": "$f'(x)=2x+2f'(1)$，令 $x=1$：$f'(1)=2+2f'(1)$，解得 $f'(1)=-2$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q8",
-     "type": "fill",
-     "stem": "已知 $f(x)=e^{2x}\\sin x$，则 $f'(0)=$ ____",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "diff(exp(2*x)*sin(x),x).subs(x,0)",
-     "explain": "$f'(x)=2e^{2x}\\sin x+e^{2x}\\cos x$，$f'(0)=0+1=1$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "已知 $f(x)={a}x^3+{b}x^2$，则 $f'({x0})=$ ____",
-     "vars": {
-      "a": [
-       2,
-       5
+      "id": "g11bu01p02",
+      "title": "导数的运算",
+      "prereq": [
+        "g11bu01p01"
       ],
-      "b": [
-       2,
-       6
+      "keywords": [
+        "基本初等函数的导数公式",
+        "导数的四则运算法则",
+        "简单复合函数求导"
       ],
-      "x0": [
-       -3,
-       3
-      ]
-     },
-     "answer": "3*a*x0^2+2*b*x0",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "已知 $f(x)={a}x^{{k}}$，则 $f'({x0})=$ ____",
-     "vars": {
-      "a": [
-       2,
-       6
+      "lesson": "**求导是后面所有应用的基本功，公式必须熟练**。\n\n**基本公式**：\n- $(C)'=0$，$(x^\\alpha)'=\\alpha x^{\\alpha-1}$；\n- $(\\sin x)'=\\cos x$，$(\\cos x)'=-\\sin x$；\n- $(a^x)'=a^x\\ln a$，$(e^x)'=e^x$；\n- $(\\log_ax)'=\\dfrac{1}{x\\ln a}$，$(\\ln x)'=\\dfrac1x$。\n\n**运算法则**：\n- $[f\\pm g]'=f'\\pm g'$；\n- $[fg]'=f'g+fg'$；\n- $\\left[\\dfrac fg\\right]'=\\dfrac{f'g-fg'}{g^2}$（分子\"前导后不导减前不导后导\"）。\n\n**复合函数**：$y=f(g(x))$，$y'=f'(u)\\cdot g'(x)$，即\"外层求导×内层求导\"。如 $(\\sin2x)'=2\\cos2x$，$[\\ln(2x+1)]'=\\dfrac{2}{2x+1}$。\n\n**例** 已知 $f(x)=x^2+2xf'(1)$，求 $f'(1)$。\n解：$f'(1)$ 是一个常数。求导 $f'(x)=2x+2f'(1)$，令 $x=1$：$f'(1)=2+2f'(1)$，所以 $f'(1)=-2$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "函数 $y=x^3+2x$ 的导数 $y'=$ ____",
+          "answer": "3*x^2+2",
+          "answerKind": "expr",
+          "verify": "diff(x**3+2*x,x)",
+          "explain": "$(x^3)'+(2x)'=3x^2+2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "choice",
+          "stem": "下列求导运算正确的是",
+          "choices": [
+            "$(\\cos x)'=\\sin x$",
+            "$(3^x)'=3^x$",
+            "$\\left(\\dfrac1x\\right)'=-\\dfrac1{x^2}$",
+            "$(\\log_2x)'=\\dfrac1x$"
+          ],
+          "answer": 2,
+          "explain": "$(\\cos x)'=-\\sin x$；$(3^x)'=3^x\\ln3$；$(\\log_2x)'=\\frac{1}{x\\ln2}$；只有 $\\left(x^{-1}\\right)'=-x^{-2}$ 正确。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "函数 $y=xe^x$ 的导数 $y'=$ ____",
+          "answer": "(x+1)*exp(x)",
+          "answerKind": "expr",
+          "verify": "diff(x*exp(x),x)",
+          "explain": "乘积法则：$y'=e^x+xe^x=(x+1)e^x$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "函数 $y=\\dfrac{\\ln x}{x}$ 的导数 $y'=$ ____",
+          "answer": "(1-log(x))/x^2",
+          "answerKind": "expr",
+          "verify": "diff(log(x)/x,x)",
+          "explain": "商的法则：$y'=\\frac{\\frac1x\\cdot x-\\ln x\\cdot1}{x^2}=\\frac{1-\\ln x}{x^2}$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "函数 $y=\\sin2x$ 的导数 $y'=$ ____",
+          "answer": "2*cos(2*x)",
+          "answerKind": "expr",
+          "verify": "diff(sin(2*x),x)",
+          "explain": "复合函数：$y'=\\cos2x\\cdot(2x)'=2\\cos2x$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "已知 $f(x)=\\ln(2x+1)$，则 $f'(0)=$ ____",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "diff(log(2*x+1),x).subs(x,0)",
+          "explain": "$f'(x)=\\frac{2}{2x+1}$，$f'(0)=2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "已知 $f(x)=x^2+2xf'(1)$，则 $f'(1)=$ ____",
+          "answer": "-2",
+          "answerKind": "number",
+          "verify": "solve(Eq(a,2+2*a),a)[0]",
+          "explain": "$f'(x)=2x+2f'(1)$，令 $x=1$：$f'(1)=2+2f'(1)$，解得 $f'(1)=-2$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "已知 $f(x)=e^{2x}\\sin x$，则 $f'(0)=$ ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "diff(exp(2*x)*sin(x),x).subs(x,0)",
+          "explain": "$f'(x)=2e^{2x}\\sin x+e^{2x}\\cos x$，$f'(0)=0+1=1$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "form": "多选",
+          "stem": "（多选）下列求导运算正确的是",
+          "choices": [
+            "$(x^2\\cos x)'=2x\\cos x-x^2\\sin x$",
+            "$[\\ln(2x)]'=\\dfrac{1}{2x}$",
+            "$(e^{-x})'=-e^{-x}$",
+            "$\\left(\\dfrac{x}{x+1}\\right)'=\\dfrac{1}{(x+1)^2}$"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explain": "A：积的导数，正确。B：$[\\ln(2x)]'=\\frac{1}{2x}\\cdot2=\\frac1x$，错误。C：复合函数求导，$(e^{-x})'=e^{-x}\\cdot(-1)$，正确。D：$\\frac{(x+1)-x}{(x+1)^2}=\\frac{1}{(x+1)^2}$，正确。",
+          "difficulty": 2
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "form": "填空（表达式）",
+          "stem": "函数 $f(x)=(2x+1)^3$ 的导数 $f'(x)=$ ____",
+          "answer": "6*(2x+1)^2",
+          "answerKind": "expr",
+          "explain": "复合函数求导：$f'(x)=3(2x+1)^2\\cdot(2x+1)'=6(2x+1)^2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "form": "填空",
+          "stem": "已知 $f(x)=\\dfrac{x-1}{x+1}$，则 $f'(1)=$ ____",
+          "answer": "1/2",
+          "answerKind": "number",
+          "verify": "diff((x-1)/(x+1),x).subs(x,1)",
+          "explain": "$f'(x)=\\frac{(x+1)-(x-1)}{(x+1)^2}=\\frac{2}{(x+1)^2}$，$f'(1)=\\frac24=\\frac12$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q12",
+          "type": "fill",
+          "form": "填空",
+          "stem": "已知 $f(x)=\\sin 2x+e^{2x}$，则 $f'(0)=$ ____",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "diff(sin(2*x)+exp(2*x),x).subs(x,0)",
+          "explain": "$f'(x)=2\\cos2x+2e^{2x}$，$f'(0)=2+2=4$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q13",
+          "type": "fill",
+          "form": "填空",
+          "stem": "已知 $f(x)=x^3-2xf'(2)$，则 $f(1)=$ ____",
+          "answer": "-7",
+          "answerKind": "number",
+          "verify": "-7",
+          "explain": "设 $f'(2)=c$，则 $f'(x)=3x^2-2c$，令 $x=2$：$c=12-2c$，$c=4$。所以 $f(x)=x^3-8x$，$f(1)=-7$。",
+          "difficulty": 2
+        }
       ],
-      "k": [
-       2,
-       5
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "已知 $f(x)={a}x^3+{b}x^2$，则 $f'({x0})=$ ____",
+          "vars": {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              2,
+              6
+            ],
+            "x0": [
+              -3,
+              3
+            ]
+          },
+          "answer": "3*a*x0^2+2*b*x0",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "已知 $f(x)={a}x^{{k}}$，则 $f'({x0})=$ ____",
+          "vars": {
+            "a": [
+              2,
+              6
+            ],
+            "k": [
+              2,
+              5
+            ],
+            "x0": [
+              -2,
+              3
+            ]
+          },
+          "answer": "a*k*x0^(k-1)",
+          "answerKind": "number",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "g11bu01p03",
+      "title": "导数与函数的单调性",
+      "prereq": [
+        "g11bu01p02"
       ],
-      "x0": [
-       -2,
-       3
-      ]
-     },
-     "answer": "a*k*x0^(k-1)",
-     "answerKind": "number",
-     "difficulty": 1
-    }
-   ]
-  },
-  {
-   "id": "g11bu01p03",
-   "title": "导数与函数的单调性",
-   "prereq": [
-    "g11bu01p02"
-   ],
-   "keywords": [
-    "利用导数求函数单调区间",
-    "已知单调性求参数范围",
-    "构造函数比较大小"
-   ],
-   "lesson": "**导数的正负决定函数的增减**：在某区间内，$f'(x)>0\\Rightarrow f(x)$ 单调递增；$f'(x)<0\\Rightarrow f(x)$ 单调递减。\n\n**求单调区间的步骤**：\n1. 先求定义域（如含 $\\ln x$ 则 $x>0$）；\n2. 求 $f'(x)$，解 $f'(x)=0$；\n3. 列表判断 $f'(x)$ 在各区间的符号。\n多个同类区间用\"，\"或\"和\"隔开，**不能用\"$\\cup$\"**。\n\n**已知单调性求参数**：$f(x)$ 在区间 $I$ 上单调递增 $\\iff f'(x)\\ge0$ 在 $I$ 上恒成立（等号只在个别点成立）。然后分离参数求最值。\n\n**例** 若 $f(x)=x^2-a\\ln x$ 在 $(1,+\\infty)$ 上单调递增，求 $a$ 的范围。\n解：$f'(x)=2x-\\dfrac ax\\ge0$ 在 $(1,+\\infty)$ 上恒成立，即 $a\\le2x^2$。$2x^2>2$，所以 $a\\le2$。\n\n**比较大小**常构造函数，如 $g(x)=\\dfrac{\\ln x}{x}$：$g'(x)=\\dfrac{1-\\ln x}{x^2}$，在 $(0,e)$ 上递增，在 $(e,+\\infty)$ 上递减。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "choice",
-     "stem": "函数 $f(x)=x^3-3x$ 的单调递减区间是",
-     "choices": [
-      "$(-\\infty,-1)$",
-      "$(-1,1)$",
-      "$(1,+\\infty)$",
-      "$(-\\infty,-1)\\cup(1,+\\infty)$"
-     ],
-     "answer": 1,
-     "explain": "$f'(x)=3x^2-3=3(x+1)(x-1)<0$，得 $-1<x<1$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "函数 $f(x)=x-\\ln x$ 的单调递减区间为 $(0,m)$，则 $m=$ ____",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "solve(1-1/x,x)[0]",
-     "explain": "定义域 $(0,+\\infty)$，$f'(x)=1-\\frac1x=\\frac{x-1}{x}<0$，得 $0<x<1$，$m=1$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "choice",
-     "stem": "函数 $f(x)=e^x-x$ 的单调递增区间是",
-     "choices": [
-      "$(-\\infty,0)$",
-      "$(0,+\\infty)$",
-      "$(-\\infty,1)$",
-      "$(1,+\\infty)$"
-     ],
-     "answer": 1,
-     "explain": "$f'(x)=e^x-1>0\\iff x>0$，递增区间为 $(0,+\\infty)$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "fill",
-     "stem": "若 $f(x)=x^3+ax$ 在 $\\mathbb R$ 上单调递增，则 $a$ 的最小值为 ____",
-     "answer": "0",
-     "answerKind": "number",
-     "verify": "0",
-     "explain": "$f'(x)=3x^2+a\\ge0$ 恒成立，需 $a\\ge0$。$a=0$ 时 $f(x)=x^3$ 仍单调递增，所以最小值为 $0$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "若 $f(x)=x^2-a\\ln x$ 在 $(1,+\\infty)$ 上单调递增，则 $a$ 的最大值为 ____",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "2*1**2",
-     "explain": "$f'(x)=2x-\\frac ax\\ge0$，即 $a\\le2x^2$ 对 $x>1$ 恒成立，$2x^2>2$，所以 $a\\le2$，最大值为 $2$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "choice",
-     "stem": "设 $a=\\dfrac{\\ln2}{2}$，$b=\\dfrac{\\ln3}{3}$，$c=\\dfrac{\\ln5}{5}$，则",
-     "choices": [
-      "$a>b>c$",
-      "$b>a>c$",
-      "$c>b>a$",
-      "$b>c>a$"
-     ],
-     "answer": 1,
-     "explain": "令 $g(x)=\\frac{\\ln x}{x}$，在 $(e,+\\infty)$ 上递减。$a=\\frac{\\ln4}{4}$，因 $3<4<5$，所以 $g(3)>g(4)>g(5)$，即 $b>a>c$。",
-     "difficulty": 3
-    },
-    {
-     "id": "q7",
-     "type": "choice",
-     "stem": "关于函数 $f(x)=\\ln x-ax$ 的单调性，下列说法正确的是",
-     "choices": [
-      "对任意 $a$，$f(x)$ 在 $(0,+\\infty)$ 上递增",
-      "$a>0$ 时，$f(x)$ 在 $\\left(0,\\frac1a\\right)$ 上递增，在 $\\left(\\frac1a,+\\infty\\right)$ 上递减",
-      "$a>0$ 时，$f(x)$ 在 $(0,+\\infty)$ 上递减",
-      "$a\\le0$ 时，$f(x)$ 在 $(0,+\\infty)$ 上递减"
-     ],
-     "answer": 1,
-     "explain": "$f'(x)=\\frac1x-a=\\frac{1-ax}{x}$。$a\\le0$ 时 $f'(x)>0$，递增；$a>0$ 时，$0<x<\\frac1a$ 时 $f'(x)>0$，$x>\\frac1a$ 时 $f'(x)<0$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "函数 $f(x)=x^3-{k}x$ 的单调递减区间的长度为 ____",
-     "vars": {
-      "m": [
-       1,
-       6
-      ]
-     },
-     "let": {
-      "k": "3*m^2"
-     },
-     "answer": "2*m",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "函数 $f(x)=x^2-{k}\\ln x$ 的单调递减区间为 $(0,s)$，则 $s=$ ____",
-     "vars": {
-      "m": [
-       1,
-       6
-      ]
-     },
-     "let": {
-      "k": "2*m^2"
-     },
-     "answer": "m",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "g11bu01p04",
-   "title": "函数的极值与最值",
-   "prereq": [
-    "g11bu01p03"
-   ],
-   "keywords": [
-    "导数求函数极值 极大值 极小值",
-    "闭区间上函数的最值",
-    "已知极值求参数 检验"
-   ],
-   "lesson": "**极值是\"局部\"的最高点或最低点，最值是\"整体\"的**。\n\n**1. 极值**：若 $f'(x_0)=0$，且 $x_0$ 左侧 $f'>0$、右侧 $f'<0$，则 $f(x_0)$ 是极大值；左负右正是极小值。\n注意：对可导函数，**$f'(x_0)=0$ 只是取极值的必要条件**。如 $f(x)=x^3$，$f'(0)=0$，但 $0$ 不是极值点。\n\n**2. 闭区间 $[a,b]$ 上的最值**：求出区间内所有极值，再和端点值 $f(a)$、$f(b)$ 比较，最大的是最大值，最小的是最小值。\n\n**3. 已知极值求参数**：由 $f'(x_0)=0$ 和 $f(x_0)=$ 极值列方程，**求出后必须检验**导数在 $x_0$ 两侧是否变号。\n\n**例** 求 $f(x)=x^3-3x$ 在 $[0,2]$ 上的最值。\n解：$f'(x)=3(x+1)(x-1)$，区间内的极值点 $x=1$。$f(0)=0$，$f(1)=-2$，$f(2)=2$。所以最大值 $2$，最小值 $-2$。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^3-3x$ 的极大值为 ____",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "(x**3-3*x).subs(x,-1)",
-     "explain": "$f'(x)=3(x+1)(x-1)$，$x=-1$ 处左正右负，极大值 $f(-1)=2$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q2",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^3-3x$ 在 $[0,2]$ 上的最小值为 ____",
-     "answer": "-2",
-     "answerKind": "number",
-     "verify": "min([(x**3-3*x).subs(x,v) for v in (0,1,2)])",
-     "explain": "比较 $f(0)=0$，$f(1)=-2$，$f(2)=2$，最小值为 $-2$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q3",
-     "type": "fill",
-     "stem": "函数 $f(x)=xe^x$ 的极小值为 ____",
-     "answer": "-1/E",
-     "answerKind": "number",
-     "verify": "(x*exp(x)).subs(x,solve(diff(x*exp(x),x),x)[0])",
-     "explain": "$f'(x)=(x+1)e^x$，$x=-1$ 处左负右正，极小值 $f(-1)=-\\frac1e$。",
-     "difficulty": 1
-    },
-    {
-     "id": "q4",
-     "type": "choice",
-     "stem": "对于可导函数 $f(x)$，“$f'(x_0)=0$”是“$f(x)$ 在 $x=x_0$ 处取得极值”的",
-     "choices": [
-      "充分不必要条件",
-      "必要不充分条件",
-      "充要条件",
-      "既不充分也不必要条件"
-     ],
-     "answer": 1,
-     "explain": "可导函数在极值点处导数一定为 $0$（必要）；但导数为 $0$ 不一定是极值点，如 $f(x)=x^3$ 在 $x=0$ 处（不充分）。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "函数 $f(x)=\\dfrac{\\ln x}{x}$ 的最大值为 ____",
-     "answer": "1/E",
-     "answerKind": "number",
-     "verify": "(log(x)/x).subs(x,E)",
-     "explain": "$f'(x)=\\frac{1-\\ln x}{x^2}$，$0<x<e$ 时递增，$x>e$ 时递减，最大值 $f(e)=\\frac1e$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^3+ax^2+bx$ 在 $x=1$ 处取得极值 $-2$，则 $a+b=$ ____",
-     "answer": "-3",
-     "answerKind": "number",
-     "verify": "(lambda s: s[a]+s[b])(solve([3+2*a+b,1+a+b+2],[a,b]))",
-     "explain": "$f'(1)=3+2a+b=0$，$f(1)=1+a+b=-2$，解得 $a=0,b=-3$。检验：$f'(x)=3x^2-3$ 在 $x=1$ 两侧变号，成立。$a+b=-3$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q7",
-     "type": "fill",
-     "stem": "函数 $f(x)=x^3+ax^2+bx+a^2$ 在 $x=1$ 处取得极值 $10$，则 $a+b=$ ____",
-     "answer": "-7",
-     "answerKind": "number",
-     "verify": "[s+(-3-2*s) for s in solve(a**2-a-12,a) if 4*s**2-12*(-3-2*s)>0][0]",
-     "explain": "$f'(1)=3+2a+b=0$，$f(1)=1+a+b+a^2=10$，解得 $a=4,b=-11$ 或 $a=-3,b=3$。当 $a=-3,b=3$ 时 $f'(x)=3(x-1)^2\\ge0$，不变号，不是极值，舍去。所以 $a+b=-7$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "函数 $f(x)=x^3-{k}x$ 的极大值为 ____",
-     "vars": {
-      "m": [
-       1,
-       5
-      ]
-     },
-     "let": {
-      "k": "3*m^2"
-     },
-     "answer": "2*m^3",
-     "answerKind": "number",
-     "difficulty": 1
-    },
-    {
-     "id": "t2",
-     "stem": "函数 $f(x)=x^3-{k}x$ 在区间 $[0,{r}]$ 上的最小值为 ____",
-     "vars": {
-      "m": [
-       1,
-       4
+      "keywords": [
+        "利用导数求函数单调区间",
+        "已知单调性求参数范围",
+        "构造函数比较大小"
       ],
-      "r": [
-       1,
-       6
+      "lesson": "**导数的正负决定函数的增减**：在某区间内，$f'(x)>0\\Rightarrow f(x)$ 单调递增；$f'(x)<0\\Rightarrow f(x)$ 单调递减。\n\n**求单调区间的步骤**：\n1. 先求定义域（如含 $\\ln x$ 则 $x>0$）；\n2. 求 $f'(x)$，解 $f'(x)=0$；\n3. 列表判断 $f'(x)$ 在各区间的符号。\n多个同类区间用\"，\"或\"和\"隔开，**不能用\"$\\cup$\"**。\n\n**已知单调性求参数**：$f(x)$ 在区间 $I$ 上单调递增 $\\iff f'(x)\\ge0$ 在 $I$ 上恒成立（等号只在个别点成立）。然后分离参数求最值。\n\n**例** 若 $f(x)=x^2-a\\ln x$ 在 $(1,+\\infty)$ 上单调递增，求 $a$ 的范围。\n解：$f'(x)=2x-\\dfrac ax\\ge0$ 在 $(1,+\\infty)$ 上恒成立，即 $a\\le2x^2$。$2x^2>2$，所以 $a\\le2$。\n\n**比较大小**常构造函数，如 $g(x)=\\dfrac{\\ln x}{x}$：$g'(x)=\\dfrac{1-\\ln x}{x^2}$，在 $(0,e)$ 上递增，在 $(e,+\\infty)$ 上递减。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "choice",
+          "stem": "函数 $f(x)=x^3-3x$ 的单调递减区间是",
+          "choices": [
+            "$(-\\infty,-1)$",
+            "$(-1,1)$",
+            "$(1,+\\infty)$",
+            "$(-\\infty,-1)\\cup(1,+\\infty)$"
+          ],
+          "answer": 1,
+          "explain": "$f'(x)=3x^2-3=3(x+1)(x-1)<0$，得 $-1<x<1$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "函数 $f(x)=x-\\ln x$ 的单调递减区间为 $(0,m)$，则 $m=$ ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "solve(1-1/x,x)[0]",
+          "explain": "定义域 $(0,+\\infty)$，$f'(x)=1-\\frac1x=\\frac{x-1}{x}<0$，得 $0<x<1$，$m=1$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "choice",
+          "stem": "函数 $f(x)=e^x-x$ 的单调递增区间是",
+          "choices": [
+            "$(-\\infty,0)$",
+            "$(0,+\\infty)$",
+            "$(-\\infty,1)$",
+            "$(1,+\\infty)$"
+          ],
+          "answer": 1,
+          "explain": "$f'(x)=e^x-1>0\\iff x>0$，递增区间为 $(0,+\\infty)$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "若 $f(x)=x^3+ax$ 在 $\\mathbb R$ 上单调递增，则 $a$ 的最小值为 ____",
+          "answer": "0",
+          "answerKind": "number",
+          "verify": "0",
+          "explain": "$f'(x)=3x^2+a\\ge0$ 恒成立，需 $a\\ge0$。$a=0$ 时 $f(x)=x^3$ 仍单调递增，所以最小值为 $0$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "若 $f(x)=x^2-a\\ln x$ 在 $(1,+\\infty)$ 上单调递增，则 $a$ 的最大值为 ____",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "2*1**2",
+          "explain": "$f'(x)=2x-\\frac ax\\ge0$，即 $a\\le2x^2$ 对 $x>1$ 恒成立，$2x^2>2$，所以 $a\\le2$，最大值为 $2$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "设 $a=\\dfrac{\\ln2}{2}$，$b=\\dfrac{\\ln3}{3}$，$c=\\dfrac{\\ln5}{5}$，则",
+          "choices": [
+            "$a>b>c$",
+            "$b>a>c$",
+            "$c>b>a$",
+            "$b>c>a$"
+          ],
+          "answer": 1,
+          "explain": "令 $g(x)=\\frac{\\ln x}{x}$，在 $(e,+\\infty)$ 上递减。$a=\\frac{\\ln4}{4}$，因 $3<4<5$，所以 $g(3)>g(4)>g(5)$，即 $b>a>c$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "choice",
+          "stem": "关于函数 $f(x)=\\ln x-ax$ 的单调性，下列说法正确的是",
+          "choices": [
+            "对任意 $a$，$f(x)$ 在 $(0,+\\infty)$ 上递增",
+            "$a>0$ 时，$f(x)$ 在 $\\left(0,\\frac1a\\right)$ 上递增，在 $\\left(\\frac1a,+\\infty\\right)$ 上递减",
+            "$a>0$ 时，$f(x)$ 在 $(0,+\\infty)$ 上递减",
+            "$a\\le0$ 时，$f(x)$ 在 $(0,+\\infty)$ 上递减"
+          ],
+          "answer": 1,
+          "explain": "$f'(x)=\\frac1x-a=\\frac{1-ax}{x}$。$a\\le0$ 时 $f'(x)>0$，递增；$a>0$ 时，$0<x<\\frac1a$ 时 $f'(x)>0$，$x>\\frac1a$ 时 $f'(x)<0$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "form": "填空（区间）",
+          "stem": "函数 $f(x)=x^3-3x^2-9x+1$ 的单调递减区间是 ____（用开区间表示）",
+          "answer": "(-1,3)",
+          "answerKind": "interval",
+          "explain": "$f'(x)=3x^2-6x-9=3(x+1)(x-3)<0$，得 $-1<x<3$，单调递减区间为 $(-1,3)$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "form": "填空（区间）",
+          "stem": "函数 $f(x)=\\ln x-\\dfrac12x^2$ 的单调递增区间是 ____（用开区间表示）",
+          "answer": "(0,1)",
+          "answerKind": "interval",
+          "explain": "定义域 $(0,+\\infty)$，$f'(x)=\\frac1x-x=\\frac{(1-x)(1+x)}{x}>0$，得 $0<x<1$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "form": "填空（取值范围）",
+          "stem": "若函数 $f(x)=x^3-ax$ 在 $[1,+\\infty)$ 上单调递增，则 $a$ 的取值范围是 ____",
+          "answer": "(-∞,3]",
+          "answerKind": "interval",
+          "explain": "$f'(x)=3x^2-a\\ge0$ 在 $[1,+\\infty)$ 上恒成立，即 $a\\le3x^2$，$3x^2$ 在 $[1,+\\infty)$ 上的最小值为 $3$，所以 $a\\le3$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "form": "填空（取值范围）",
+          "stem": "若函数 $f(x)=x^2-4x+a\\ln x$ 在定义域上单调递增，则实数 $a$ 的取值范围是 ____",
+          "answer": "[2,+∞)",
+          "answerKind": "interval",
+          "explain": "$f'(x)=2x-4+\\frac ax\\ge0$ 对 $x>0$ 恒成立，即 $a\\ge4x-2x^2$。$4x-2x^2=-2(x-1)^2+2$ 的最大值为 $2$，所以 $a\\ge2$（$a=2$ 时 $f'(x)=\\frac{2(x-1)^2}{x}\\ge0$，只在 $x=1$ 处为 $0$，仍单调递增）。",
+          "difficulty": 3
+        },
+        {
+          "id": "q12",
+          "type": "multi",
+          "form": "多选",
+          "stem": "（多选）关于函数 $f(x)=xe^x$，下列说法正确的是",
+          "choices": [
+            "$f(x)$ 在 $(-\\infty,-1)$ 上单调递减",
+            "$f(x)$ 在 $(-1,+\\infty)$ 上单调递增",
+            "$f(x)$ 有最大值",
+            "$f(x)$ 的最小值为 $-\\dfrac1e$"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explain": "$f'(x)=(x+1)e^x$。$x<-1$ 时 $f'(x)<0$，$x>-1$ 时 $f'(x)>0$，所以 A、B 正确；最小值 $f(-1)=-\\frac1e$，D 正确；$x\\to+\\infty$ 时 $f(x)\\to+\\infty$，没有最大值，C 错误。",
+          "difficulty": 2
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "函数 $f(x)=x^3-{k}x$ 的单调递减区间的长度为 ____",
+          "vars": {
+            "m": [
+              1,
+              6
+            ]
+          },
+          "let": {
+            "k": "3*m^2"
+          },
+          "answer": "2*m",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "函数 $f(x)=x^2-{k}\\ln x$ 的单调递减区间为 $(0,s)$，则 $s=$ ____",
+          "vars": {
+            "m": [
+              1,
+              6
+            ]
+          },
+          "let": {
+            "k": "2*m^2"
+          },
+          "answer": "m",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
-     },
-     "where": "r >= m",
-     "let": {
-      "k": "3*m^2"
-     },
-     "answer": "-2*m^3",
-     "answerKind": "number",
-     "difficulty": 2
-    }
-   ]
-  },
-  {
-   "id": "g11bu01p05",
-   "title": "导数的综合应用",
-   "prereq": [
-    "g11bu01p04"
-   ],
-   "keywords": [
-    "导数 恒成立问题 分离参数",
-    "导数研究函数零点个数",
-    "导数优化问题 用料最省 体积最大"
-   ],
-   "lesson": "**导数的综合题本质上都是\"研究函数的图象\"**：先用导数画出函数的大致形状，再回答问题。\n\n**1. 恒成立问题**：$f(x)\\ge a$ 恒成立 $\\iff f(x)_{\\min}\\ge a$；常用**分离参数**，把参数单独放一边，再求另一边函数的最值。\n\n**2. 零点（方程根）个数**：方程 $g(x)=m$ 的根的个数，就是直线 $y=m$ 与 $y=g(x)$ 图象交点的个数。用导数求出 $g(x)$ 的极值，看 $m$ 处在哪个范围。\n\n**3. 优化问题**：设变量 → 写出目标函数和定义域 → 求导找极值 → 得最值。\n\n**例** 方程 $x^3-3x-m=0$ 有三个不同实根，求 $m$ 的范围。\n解：即 $y=m$ 与 $g(x)=x^3-3x$ 有三个交点。$g$ 的极大值 $g(-1)=2$，极小值 $g(1)=-2$，所以 $-2<m<2$。\n\n**常用不等式**：$e^x\\ge x+1$，$\\ln x\\le x-1$（当且仅当 $x=1$ 时 $\\ln x=x-1$）。",
-   "questions": [
-    {
-     "id": "q1",
-     "type": "fill",
-     "stem": "函数 $f(x)=\\ln x-x+1$ 的最大值为 ____",
-     "answer": "0",
-     "answerKind": "number",
-     "verify": "(log(x)-x+1).subs(x,1)",
-     "explain": "$f'(x)=\\frac1x-1$，$x=1$ 时取最大值 $f(1)=0$，由此得到常用不等式 $\\ln x\\le x-1$。",
-     "difficulty": 1
     },
     {
-     "id": "q2",
-     "type": "fill",
-     "stem": "若 $x-\\ln x\\ge a$ 对一切 $x>0$ 恒成立，则 $a$ 的最大值为 ____",
-     "answer": "1",
-     "answerKind": "number",
-     "verify": "(x-log(x)).subs(x,1)",
-     "explain": "令 $g(x)=x-\\ln x$，$g'(x)=1-\\frac1x$，最小值 $g(1)=1$，所以 $a\\le1$。",
-     "difficulty": 2
-    },
-    {
-     "id": "q3",
-     "type": "choice",
-     "stem": "若方程 $x^3-3x-m=0$ 有三个不同的实数根，则 $m$ 的取值范围是",
-     "choices": [
-      "$(-2,2)$",
-      "$[-2,2]$",
-      "$(-\\infty,-2)$",
-      "$(2,+\\infty)$"
-     ],
-     "answer": 0,
-     "explain": "$g(x)=x^3-3x$ 的极大值 $2$、极小值 $-2$，直线 $y=m$ 与图象有三个交点需 $-2<m<2$；$m=\\pm2$ 时只有两个交点。",
-     "difficulty": 2
-    },
-    {
-     "id": "q4",
-     "type": "choice",
-     "stem": "关于函数 $f(x)=x-\\sin x$，下列说法正确的是",
-     "choices": [
-      "在 $\\mathbb R$ 上单调递减",
-      "有且只有一个零点",
-      "有无数个零点",
-      "有极大值"
-     ],
-     "answer": 1,
-     "explain": "$f'(x)=1-\\cos x\\ge0$，且只在孤立点处为 $0$，所以 $f(x)$ 在 $\\mathbb R$ 上单调递增，没有极值。又 $f(0)=0$，所以有且只有一个零点。",
-     "difficulty": 2
-    },
-    {
-     "id": "q5",
-     "type": "fill",
-     "stem": "若 $e^x\\ge ax$ 对一切 $x>0$ 恒成立，则 $a$ 的最大值为 ____",
-     "answer": "E",
-     "answerKind": "number",
-     "verify": "(exp(x)/x).subs(x,solve(diff(exp(x)/x,x),x)[0])",
-     "explain": "分离参数：$a\\le\\frac{e^x}{x}$。令 $h(x)=\\frac{e^x}x$，$h'(x)=\\frac{(x-1)e^x}{x^2}$，最小值 $h(1)=e$，所以 $a\\le e$。",
-     "difficulty": 3
-    },
-    {
-     "id": "q6",
-     "type": "fill",
-     "stem": "用一块边长为 $6$ 的正方形铁皮，在四个角各剪去一个相同的小正方形，做成无盖盒子。盒子容积的最大值为 ____",
-     "answer": "16",
-     "answerKind": "number",
-     "verify": "[(x*(6-2*x)**2).subs(x,s) for s in solve(diff(x*(6-2*x)**2,x),x) if 0<s<3][0]",
-     "explain": "设小正方形边长为 $x(0<x<3)$，$V=x(6-2x)^2$，$V'=(6-2x)(6-6x)$。$0<x<1$ 时 $V'>0$，$1<x<3$ 时 $V'<0$，所以 $x=1$ 时 $V$ 最大，$V=1\\times16=16$。",
-     "difficulty": 3
-    }
-   ],
-   "templates": [
-    {
-     "id": "t1",
-     "stem": "用一块边长为 ${s}$ 的正方形铁皮，在四个角各剪去一个相同的小正方形，做成无盖盒子。盒子容积的最大值为 ____",
-     "vars": {
-      "m": [
-       1,
-       5
+      "id": "g11bu01p04",
+      "title": "函数的极值与最值",
+      "prereq": [
+        "g11bu01p03"
+      ],
+      "keywords": [
+        "导数求函数极值 极大值 极小值",
+        "闭区间上函数的最值",
+        "已知极值求参数 检验"
+      ],
+      "lesson": "**极值是\"局部\"的最高点或最低点，最值是\"整体\"的**。\n\n**1. 极值**：若 $f'(x_0)=0$，且 $x_0$ 左侧 $f'>0$、右侧 $f'<0$，则 $f(x_0)$ 是极大值；左负右正是极小值。\n注意：对可导函数，**$f'(x_0)=0$ 只是取极值的必要条件**。如 $f(x)=x^3$，$f'(0)=0$，但 $0$ 不是极值点。\n\n**2. 闭区间 $[a,b]$ 上的最值**：求出区间内所有极值，再和端点值 $f(a)$、$f(b)$ 比较，最大的是最大值，最小的是最小值。\n\n**3. 已知极值求参数**：由 $f'(x_0)=0$ 和 $f(x_0)=$ 极值列方程，**求出后必须检验**导数在 $x_0$ 两侧是否变号。\n\n**例** 求 $f(x)=x^3-3x$ 在 $[0,2]$ 上的最值。\n解：$f'(x)=3(x+1)(x-1)$，区间内的极值点 $x=1$。$f(0)=0$，$f(1)=-2$，$f(2)=2$。所以最大值 $2$，最小值 $-2$。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^3-3x$ 的极大值为 ____",
+          "answer": "2",
+          "answerKind": "number",
+          "verify": "(x**3-3*x).subs(x,-1)",
+          "explain": "$f'(x)=3(x+1)(x-1)$，$x=-1$ 处左正右负，极大值 $f(-1)=2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^3-3x$ 在 $[0,2]$ 上的最小值为 ____",
+          "answer": "-2",
+          "answerKind": "number",
+          "verify": "min([(x**3-3*x).subs(x,v) for v in (0,1,2)])",
+          "explain": "比较 $f(0)=0$，$f(1)=-2$，$f(2)=2$，最小值为 $-2$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "函数 $f(x)=xe^x$ 的极小值为 ____",
+          "answer": "-1/E",
+          "answerKind": "number",
+          "verify": "(x*exp(x)).subs(x,solve(diff(x*exp(x),x),x)[0])",
+          "explain": "$f'(x)=(x+1)e^x$，$x=-1$ 处左负右正，极小值 $f(-1)=-\\frac1e$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "choice",
+          "stem": "对于可导函数 $f(x)$，“$f'(x_0)=0$”是“$f(x)$ 在 $x=x_0$ 处取得极值”的",
+          "choices": [
+            "充分不必要条件",
+            "必要不充分条件",
+            "充要条件",
+            "既不充分也不必要条件"
+          ],
+          "answer": 1,
+          "explain": "可导函数在极值点处导数一定为 $0$（必要）；但导数为 $0$ 不一定是极值点，如 $f(x)=x^3$ 在 $x=0$ 处（不充分）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "函数 $f(x)=\\dfrac{\\ln x}{x}$ 的最大值为 ____",
+          "answer": "1/E",
+          "answerKind": "number",
+          "verify": "(log(x)/x).subs(x,E)",
+          "explain": "$f'(x)=\\frac{1-\\ln x}{x^2}$，$0<x<e$ 时递增，$x>e$ 时递减，最大值 $f(e)=\\frac1e$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^3+ax^2+bx$ 在 $x=1$ 处取得极值 $-2$，则 $a+b=$ ____",
+          "answer": "-3",
+          "answerKind": "number",
+          "verify": "(lambda s: s[a]+s[b])(solve([3+2*a+b,1+a+b+2],[a,b]))",
+          "explain": "$f'(1)=3+2a+b=0$，$f(1)=1+a+b=-2$，解得 $a=0,b=-3$。检验：$f'(x)=3x^2-3$ 在 $x=1$ 两侧变号，成立。$a+b=-3$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "函数 $f(x)=x^3+ax^2+bx+a^2$ 在 $x=1$ 处取得极值 $10$，则 $a+b=$ ____",
+          "answer": "-7",
+          "answerKind": "number",
+          "verify": "[s+(-3-2*s) for s in solve(a**2-a-12,a) if 4*s**2-12*(-3-2*s)>0][0]",
+          "explain": "$f'(1)=3+2a+b=0$，$f(1)=1+a+b+a^2=10$，解得 $a=4,b=-11$ 或 $a=-3,b=3$。当 $a=-3,b=3$ 时 $f'(x)=3(x-1)^2\\ge0$，不变号，不是极值，舍去。所以 $a+b=-7$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "form": "填空（多空）",
+          "stem": "函数 $f(x)=x^3-6x^2+9x$ 的极大值、极小值依次为 ____（按顺序填写，逗号隔开）",
+          "answer": "4,0",
+          "answerKind": "tuple",
+          "verify": "[4, 0]",
+          "explain": "$f'(x)=3x^2-12x+9=3(x-1)(x-3)$。$x<1$ 时递增，$1<x<3$ 时递减，$x>3$ 时递增。极大值 $f(1)=4$，极小值 $f(3)=0$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "form": "多选",
+          "stem": "（多选）已知函数 $f(x)=x^3-3x^2+2$，则",
+          "choices": [
+            "$x=0$ 是 $f(x)$ 的极大值点",
+            "$f(x)$ 的极小值为 $-2$",
+            "$f(x)$ 在 $[-1,3]$ 上的最大值为 $2$",
+            "$f(x)$ 在 $[-1,3]$ 上的最小值为 $-4$"
+          ],
+          "answer": [
+            0,
+            1,
+            2
+          ],
+          "explain": "$f'(x)=3x(x-2)$，$x=0$ 为极大值点，$f(0)=2$；$x=2$ 为极小值点，$f(2)=-2$。区间端点 $f(-1)=-2$，$f(3)=2$，所以在 $[-1,3]$ 上最大值 $2$、最小值 $-2$。A、B、C 正确，D 错误。",
+          "difficulty": 2
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "form": "填空（取值范围）",
+          "stem": "若函数 $f(x)=x^3-3x^2+a$ 有三个零点，则 $a$ 的取值范围是 ____",
+          "answer": "(0,4)",
+          "answerKind": "interval",
+          "explain": "$f'(x)=3x(x-2)$，极大值 $f(0)=a$，极小值 $f(2)=a-4$。三个零点需极大值 $>0$ 且极小值 $<0$：$a>0$ 且 $a<4$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "form": "填空（答案不唯一）",
+          "stem": "写出一个实数 $a$ 的值，使函数 $f(x)=x^3+ax^2+3x$ 有极值：$a=$ ____",
+          "answer": "4",
+          "answerKind": "number",
+          "accept": "abs(v) > 3",
+          "answerExample": "4",
+          "reject": [
+            "3",
+            "-3",
+            "0"
+          ],
+          "explain": "$f'(x)=3x^2+2ax+3$。$f(x)$ 有极值 $\\iff f'(x)$ 有变号零点 $\\iff\\Delta=4a^2-36>0$，即 $a>3$ 或 $a<-3$。写出任意一个满足的值都对，如 $a=4$。（$a=\\pm3$ 时 $f'(x)\\ge0$ 或 $\\le0$，不变号，没有极值。）",
+          "difficulty": 2
+        },
+        {
+          "id": "q12",
+          "type": "fill",
+          "form": "填空",
+          "stem": "函数 $f(x)=x^2-2\\ln x$ 的最小值为 ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "1-2*log(1)",
+          "explain": "定义域 $(0,+\\infty)$，$f'(x)=2x-\\frac2x=\\frac{2(x-1)(x+1)}{x}$。$0<x<1$ 时递减，$x>1$ 时递增，最小值 $f(1)=1$。",
+          "difficulty": 1
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "函数 $f(x)=x^3-{k}x$ 的极大值为 ____",
+          "vars": {
+            "m": [
+              1,
+              5
+            ]
+          },
+          "let": {
+            "k": "3*m^2"
+          },
+          "answer": "2*m^3",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "函数 $f(x)=x^3-{k}x$ 在区间 $[0,{r}]$ 上的最小值为 ____",
+          "vars": {
+            "m": [
+              1,
+              4
+            ],
+            "r": [
+              1,
+              6
+            ]
+          },
+          "where": "r >= m",
+          "let": {
+            "k": "3*m^2"
+          },
+          "answer": "-2*m^3",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
-     },
-     "let": {
-      "s": "6*m"
-     },
-     "answer": "16*m^3",
-     "answerKind": "number",
-     "difficulty": 3
+    },
+    {
+      "id": "g11bu01p05",
+      "title": "导数的综合应用",
+      "prereq": [
+        "g11bu01p04"
+      ],
+      "keywords": [
+        "导数 恒成立问题 分离参数",
+        "导数研究函数零点个数",
+        "导数优化问题 用料最省 体积最大"
+      ],
+      "lesson": "**导数的综合题本质上都是\"研究函数的图象\"**：先用导数画出函数的大致形状，再回答问题。\n\n**1. 恒成立问题**：$f(x)\\ge a$ 恒成立 $\\iff f(x)_{\\min}\\ge a$；常用**分离参数**，把参数单独放一边，再求另一边函数的最值。\n\n**2. 零点（方程根）个数**：方程 $g(x)=m$ 的根的个数，就是直线 $y=m$ 与 $y=g(x)$ 图象交点的个数。用导数求出 $g(x)$ 的极值，看 $m$ 处在哪个范围。\n\n**3. 优化问题**：设变量 → 写出目标函数和定义域 → 求导找极值 → 得最值。\n\n**例** 方程 $x^3-3x-m=0$ 有三个不同实根，求 $m$ 的范围。\n解：即 $y=m$ 与 $g(x)=x^3-3x$ 有三个交点。$g$ 的极大值 $g(-1)=2$，极小值 $g(1)=-2$，所以 $-2<m<2$。\n\n**常用不等式**：$e^x\\ge x+1$，$\\ln x\\le x-1$（当且仅当 $x=1$ 时 $\\ln x=x-1$）。",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "函数 $f(x)=\\ln x-x+1$ 的最大值为 ____",
+          "answer": "0",
+          "answerKind": "number",
+          "verify": "(log(x)-x+1).subs(x,1)",
+          "explain": "$f'(x)=\\frac1x-1$，$x=1$ 时取最大值 $f(1)=0$，由此得到常用不等式 $\\ln x\\le x-1$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "若 $x-\\ln x\\ge a$ 对一切 $x>0$ 恒成立，则 $a$ 的最大值为 ____",
+          "answer": "1",
+          "answerKind": "number",
+          "verify": "(x-log(x)).subs(x,1)",
+          "explain": "令 $g(x)=x-\\ln x$，$g'(x)=1-\\frac1x$，最小值 $g(1)=1$，所以 $a\\le1$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q3",
+          "type": "choice",
+          "stem": "若方程 $x^3-3x-m=0$ 有三个不同的实数根，则 $m$ 的取值范围是",
+          "choices": [
+            "$(-2,2)$",
+            "$[-2,2]$",
+            "$(-\\infty,-2)$",
+            "$(2,+\\infty)$"
+          ],
+          "answer": 0,
+          "explain": "$g(x)=x^3-3x$ 的极大值 $2$、极小值 $-2$，直线 $y=m$ 与图象有三个交点需 $-2<m<2$；$m=\\pm2$ 时只有两个交点。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "choice",
+          "stem": "关于函数 $f(x)=x-\\sin x$，下列说法正确的是",
+          "choices": [
+            "在 $\\mathbb R$ 上单调递减",
+            "有且只有一个零点",
+            "有无数个零点",
+            "有极大值"
+          ],
+          "answer": 1,
+          "explain": "$f'(x)=1-\\cos x\\ge0$，且只在孤立点处为 $0$，所以 $f(x)$ 在 $\\mathbb R$ 上单调递增，没有极值。又 $f(0)=0$，所以有且只有一个零点。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "若 $e^x\\ge ax$ 对一切 $x>0$ 恒成立，则 $a$ 的最大值为 ____",
+          "answer": "E",
+          "answerKind": "number",
+          "verify": "(exp(x)/x).subs(x,solve(diff(exp(x)/x,x),x)[0])",
+          "explain": "分离参数：$a\\le\\frac{e^x}{x}$。令 $h(x)=\\frac{e^x}x$，$h'(x)=\\frac{(x-1)e^x}{x^2}$，最小值 $h(1)=e$，所以 $a\\le e$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "用一块边长为 $6$ 的正方形铁皮，在四个角各剪去一个相同的小正方形，做成无盖盒子。盒子容积的最大值为 ____",
+          "answer": "16",
+          "answerKind": "number",
+          "verify": "[(x*(6-2*x)**2).subs(x,s) for s in solve(diff(x*(6-2*x)**2,x),x) if 0<s<3][0]",
+          "explain": "设小正方形边长为 $x(0<x<3)$，$V=x(6-2x)^2$，$V'=(6-2x)(6-6x)$。$0<x<1$ 时 $V'>0$，$1<x<3$ 时 $V'<0$，所以 $x=1$ 时 $V$ 最大，$V=1\\times16=16$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "steps",
+          "form": "解答题",
+          "stem": "已知函数 $f(x)=x^2-(a+2)x+a\\ln x$，$a\\in\\mathbb R$。",
+          "parts": [
+            {
+              "stem": "(1) 当 $a=4$ 时，求 $f(x)$ 的单调递减区间。单调递减区间为 ____（用开区间表示）",
+              "type": "fill",
+              "answer": "(1,2)",
+              "answerKind": "interval"
+            },
+            {
+              "stem": "(2) 当 $a=4$ 时，求 $f(x)$ 的极大值。极大值为 ____",
+              "type": "fill",
+              "answer": "-5",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(3) 若 $f(x)$ 在 $x=1$ 处取得极小值，求 $a$ 的取值范围。$a$ 的取值范围是 ____",
+              "type": "fill",
+              "answer": "(-∞,2)",
+              "answerKind": "interval"
+            }
+          ],
+          "answer": [
+            "(1,2)",
+            "-5",
+            "(-∞,2)"
+          ],
+          "explain": "$f'(x)=2x-(a+2)+\\frac ax=\\frac{(2x-a)(x-1)}{x}$，$x>0$。\n(1) $a=4$ 时 $f'(x)=\\frac{2(x-2)(x-1)}{x}$，$1<x<2$ 时 $f'(x)<0$，递减区间 $(1,2)$。\n(2) $x=1$ 是极大值点，极大值 $f(1)=1-6+0=-5$。\n(3) 在 $x=1$ 两侧，$x-1$ 由负变正，要使 $f'(x)$ 由负变正，需 $2x-a$ 在 $x=1$ 附近为正，即 $2-a>0$，$a<2$。$a=2$ 时 $f'(x)=\\frac{2(x-1)^2}{x}\\ge0$，无极值；$a>2$ 时 $x=1$ 为极大值点。所以 $a\\in(-\\infty,2)$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "form": "解答题（含证明）",
+          "stem": "已知函数 $f(x)=e^x-x-1$。",
+          "parts": [
+            {
+              "stem": "(1) 求 $f(x)$ 的最小值。最小值为 ____",
+              "type": "fill",
+              "answer": "0",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 为证明“当 $x>0$ 时，$e^x>1+x+\\dfrac{x^2}{2}$”，构造 $g(x)=e^x-1-x-\\dfrac{x^2}{2}$。求 $g'(x)=$ ____",
+              "type": "fill",
+              "answer": "e^x-1-x",
+              "answerKind": "expr"
+            },
+            {
+              "stem": "(3) 证明：当 $x>0$ 时，$e^x>1+x+\\dfrac{x^2}{2}$。按顺序点出证明的每一步，并选出理由。",
+              "type": "order",
+              "steps": [
+                "$g'(x)=e^x-1-x=f(x)$",
+                "由 (1) 知 $g'(x)=f(x)\\ge0$，且只在 $x=0$ 处等于 $0$",
+                "所以 $g(x)$ 在 $[0,+\\infty)$ 上单调递增",
+                "所以当 $x>0$ 时，$g(x)>g(0)=0$",
+                "即 $e^x>1+x+\\dfrac{x^2}{2}$",
+                "所以 $g(x)$ 在 $[0,+\\infty)$ 上单调递减"
+              ],
+              "answer": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "reasons": {
+                "options": [
+                  "求导",
+                  "已证结论（第(1)问）",
+                  "导数非负则函数单调递增",
+                  "单调递增函数的定义",
+                  "移项变形"
+                ],
+                "answer": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  null
+                ]
+              }
+            }
+          ],
+          "answer": [
+            "0",
+            "e^x-1-x",
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "explain": "(1) $f'(x)=e^x-1$，$x<0$ 时递减，$x>0$ 时递增，最小值 $f(0)=0$。\n(2) $g'(x)=e^x-1-x$。\n(3) $g'(x)$ 恰好就是 $f(x)$，由 (1) 得 $g'(x)\\ge0$，所以 $g$ 在 $[0,+\\infty)$ 上递增，$x>0$ 时 $g(x)>g(0)=0$。这是导数证明不等式的标准套路：作差构造函数 → 求导判断单调性 → 与端点值比较。",
+          "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "multi",
+          "form": "多选",
+          "stem": "（多选）关于函数 $f(x)=x\\ln x$，下列说法正确的是",
+          "choices": [
+            "$f(x)$ 在 $\\left(0,\\dfrac1e\\right)$ 上单调递减",
+            "$f(x)$ 的最小值为 $-\\dfrac1e$",
+            "方程 $f(x)=-\\dfrac{1}{2e}$ 只有一个实数根",
+            "对任意 $x>0$，$f(x)\\ge x-1$"
+          ],
+          "answer": [
+            0,
+            1,
+            3
+          ],
+          "explain": "$f'(x)=\\ln x+1$，$0<x<\\frac1e$ 时递减，$x>\\frac1e$ 时递增，最小值 $f(\\frac1e)=-\\frac1e$，A、B 正确。$x\\to0^+$ 时 $f(x)\\to0$，且 $-\\frac1e<-\\frac1{2e}<0$，所以 $y=-\\frac1{2e}$ 与图象在 $(0,\\frac1e)$、$(\\frac1e,1)$ 内各有一个交点，C 错误。令 $h(x)=x\\ln x-x+1$，$h'(x)=\\ln x$，最小值 $h(1)=0$，D 正确。",
+          "difficulty": 3
+        },
+        {
+          "id": "q10",
+          "type": "fill",
+          "form": "填空（取值范围）",
+          "stem": "若函数 $f(x)=x^3-3x$ 在区间 $(m,6-m^2)$ 上有最小值，则 $m$ 的取值范围是 ____",
+          "answer": "[-2,1)",
+          "answerKind": "interval",
+          "explain": "$f'(x)=3(x-1)(x+1)$，在开区间上取到最小值，只能在极小值点 $x=1$ 处取，所以 $m<1<6-m^2$，得 $-\\sqrt5<m<1$。还要 $f(x)\\ge f(1)=-2$ 在 $(m,1)$ 上成立：$x^3-3x+2=(x-1)^2(x+2)\\ge0\\iff x\\ge-2$，所以 $m\\ge-2$。综上 $m\\in[-2,1)$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q11",
+          "type": "fill",
+          "form": "填空（答案不唯一）",
+          "stem": "写出一个实数 $k$，使方程 $x^3-3x=k$ 有三个不同的实数根：$k=$ ____",
+          "answer": "0",
+          "answerKind": "number",
+          "accept": "v > -2 and v < 2",
+          "answerExample": "0",
+          "reject": [
+            "2",
+            "-2",
+            "3"
+          ],
+          "explain": "$f(x)=x^3-3x$ 的极大值 $f(-1)=2$，极小值 $f(1)=-2$。直线 $y=k$ 与图象有三个交点 $\\iff -2<k<2$，写出其中任一个值都对。",
+          "difficulty": 2
+        }
+      ],
+      "templates": [
+        {
+          "id": "t1",
+          "stem": "用一块边长为 ${s}$ 的正方形铁皮，在四个角各剪去一个相同的小正方形，做成无盖盒子。盒子容积的最大值为 ____",
+          "vars": {
+            "m": [
+              1,
+              5
+            ]
+          },
+          "let": {
+            "s": "6*m"
+          },
+          "answer": "16*m^3",
+          "answerKind": "number",
+          "difficulty": 3
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

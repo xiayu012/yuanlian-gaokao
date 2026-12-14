@@ -74,6 +74,53 @@
      "verify": "[s for s in solve(x**2-5*x+6,x) if s**2-3*s!=0][0]",
      "explain": "实部 $m^2-5m+6=0$ 得 $m=2$ 或 $3$；虚部 $m^2-3m\\ne0$ 排除 $m=3$，所以 $m=2$。",
      "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "若复数 $z=(m^2-m-2)+(m+1)\\mathrm i$ 是纯虚数，则实数 $m=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "纯虚数要求实部为 0、虚部不为 0：$m^2-m-2=0$，$m=2$ 或 $-1$；又 $m+1\\ne0$，所以 $m=2$。",
+     "difficulty": 1,
+     "form": "填空"
+    },
+    {
+     "id": "q8",
+     "type": "multi",
+     "stem": "下列说法正确的是",
+     "choices": [
+      "若 $z\\in\\mathbb R$，则 $\\bar z=z$",
+      "$\\mathrm i^2=-1$",
+      "若 $a\\in\\mathbb R$，则 $a\\mathrm i$ 是纯虚数",
+      "$1+\\mathrm i>\\mathrm i$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "实数的共轭复数是它本身；$a=0$ 时 $a\\mathrm i=0$ 不是纯虚数；两个虚数不能比较大小。",
+     "difficulty": 1,
+     "form": "多选"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "写出一个复数 $z=a+b\\mathrm i$（$a,b\\in\\mathbb R$），使 $z$ 在复平面内对应的点在第二象限，且 $|z|=5$：$a=$ ____，$b=$ ____",
+     "answer": "-3,4",
+     "answerKind": "tuple",
+     "explain": "第二象限：$a<0$，$b>0$；$|z|=5$：$a^2+b^2=25$。如 $a=-3$，$b=4$，或 $a=-4$，$b=3$。",
+     "difficulty": 2,
+     "form": "答案不唯一",
+     "accept": "v1 < 0 and v2 > 0 and abs(v1^2 + v2^2 - 25) < 1e-9",
+     "answerExample": "-3,4",
+     "reject": [
+      "3,4",
+      "-3,-4",
+      "-1,1"
+     ],
+     "acceptCount": 2
     }
    ]
   },
@@ -174,6 +221,38 @@
      "verify": "2+1",
      "explain": "$|z-2i|=1$ 表示以点 $(0,2)$ 为圆心、1 为半径的圆。$|z|$ 是圆上点到原点的距离，最大值为圆心到原点距离加半径：$2+1=3$。",
      "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "复数 $z=\\frac{2-\\mathrm i}{1+\\mathrm i}$ 在复平面内对应的点的坐标是 (____, ____)",
+     "answer": "1/2,-3/2",
+     "answerKind": "tuple",
+     "verify": "[re((2-I)/(1+I)), im((2-I)/(1+I))]",
+     "explain": "$z=\\frac{(2-\\mathrm i)(1-\\mathrm i)}{(1+\\mathrm i)(1-\\mathrm i)}=\\frac{1-3\\mathrm i}{2}$，对应点 $\\left(\\frac12,-\\frac32\\right)$。",
+     "difficulty": 2,
+     "form": "填空（坐标）"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "若复数 $z=(m-2)+(m+1)\\mathrm i$ 在复平面内对应的点在第二象限，则实数 $m$ 的取值范围是 ____",
+     "answer": "(-1,2)",
+     "answerKind": "interval",
+     "explain": "第二象限：实部 $m-2<0$，虚部 $m+1>0$，所以 $-1<m<2$。",
+     "difficulty": 1,
+     "form": "填空（取值范围）"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "若复数 $z$ 满足 $|z-\\mathrm i|=1$，则 $|z|$ 的最大值为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "1+1",
+     "explain": "$z$ 对应的点在以 $(0,1)$ 为圆心、1 为半径的圆上，到原点的最大距离为 $1+1=2$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   },
@@ -268,6 +347,47 @@
      "verify": "solve(re(expand((1+Symbol('s',real=True)*I)*(2+I))),Symbol('s',real=True))[0]",
      "explain": "展开得 $(2-a)+(1+2a)i$。纯虚数要求 $2-a=0$ 且 $1+2a\\ne0$，所以 $a=2$。",
      "difficulty": 2
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "已知复数 $z=1+\\mathrm i$，则",
+     "choices": [
+      "$\\bar z=1-\\mathrm i$",
+      "$z^2=2\\mathrm i$",
+      "$|z|=2$",
+      "$\\frac z{\\bar z}=\\mathrm i$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$z^2=1+2\\mathrm i+\\mathrm i^2=2\\mathrm i$；$|z|=\\sqrt2$；$\\frac{1+\\mathrm i}{1-\\mathrm i}=\\frac{(1+\\mathrm i)^2}{2}=\\mathrm i$。",
+     "difficulty": 1,
+     "form": "多选"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "$(1+2\\mathrm i)(3-\\mathrm i)$ 的实部和虚部依次为 ____（用逗号隔开）",
+     "answer": "5,5",
+     "answerKind": "tuple",
+     "verify": "[re((1+2*I)*(3-I)), im((1+2*I)*(3-I))]",
+     "explain": "$(1+2\\mathrm i)(3-\\mathrm i)=3-\\mathrm i+6\\mathrm i-2\\mathrm i^2=5+5\\mathrm i$。",
+     "difficulty": 1,
+     "form": "填空"
+    },
+    {
+     "id": "q11",
+     "type": "fill",
+     "stem": "若复数 $z$ 满足 $z(1+\\mathrm i)=2\\mathrm i$，则 $|z|=$ ____",
+     "answer": "sqrt(2)",
+     "answerKind": "number",
+     "verify": "Abs(2*I/(1+I))",
+     "explain": "$z=\\frac{2\\mathrm i}{1+\\mathrm i}=\\frac{2\\mathrm i(1-\\mathrm i)}2=1+\\mathrm i$，$|z|=\\sqrt2$。也可以直接用 $|z|=\\frac{|2\\mathrm i|}{|1+\\mathrm i|}=\\frac2{\\sqrt2}$。",
+     "difficulty": 1,
+     "form": "填空"
     }
    ],
    "templates": [
@@ -431,6 +551,28 @@
      "verify": "[re(expand((sqrt(3)+I)*I)),im(expand((sqrt(3)+I)*I))]",
      "explain": "逆时针旋转 $\\frac{\\pi}{2}$ 相当于乘以 $\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}=i$：$(\\sqrt3+i)i=-1+\\sqrt3i$。",
      "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "复数 $-1+\\sqrt3\\mathrm i$ 的辐角主值（在 $[0,2\\pi)$ 内）为 ____",
+     "answer": "2*pi/3",
+     "answerKind": "number",
+     "verify": "arg(-1+sqrt(3)*I)",
+     "explain": "模为 2，$\\cos\\theta=-\\frac12$，$\\sin\\theta=\\frac{\\sqrt3}2$，$\\theta=\\frac{2\\pi}3$。",
+     "difficulty": 1,
+     "form": "填空"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "$2\\left(\\cos\\frac\\pi6+\\mathrm i\\sin\\frac\\pi6\\right)\\cdot3\\left(\\cos\\frac\\pi3+\\mathrm i\\sin\\frac\\pi3\\right)$ 的实部和虚部依次为 ____（用逗号隔开）",
+     "answer": "0,6",
+     "answerKind": "tuple",
+     "verify": "[0,6]",
+     "explain": "三角形式相乘：模相乘、辐角相加，$6\\left(\\cos\\frac\\pi2+\\mathrm i\\sin\\frac\\pi2\\right)=6\\mathrm i$。",
+     "difficulty": 2,
+     "form": "填空"
     }
    ]
   }

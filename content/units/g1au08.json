@@ -5,79 +5,797 @@
       "id": "g1au08p01",
       "title": "9加几（凑十法）",
       "prereq": [],
-      "keywords": ["9加几 凑十法", "20以内进位加法 一年级", "看大数分小数 凑十"],
+      "keywords": [
+        "9加几 凑十法",
+        "20以内进位加法 一年级",
+        "看大数分小数 凑十"
+      ],
       "lesson": "9 加几，得数会超过 10。怎样算得快？用**凑十法**。\n\n**例** $9+4=?$\n\n盒子里有 9 个桃，外面有 4 个。\n\n从外面拿 1 个放进盒子，盒子里就满 10 个了。外面还剩 3 个。\n\n10 和 3 合起来是 13。\n\n**写成步骤：**\n\n1. 9 和 1 凑成 10，所以把 4 分成 **1 和 3**。\n2. $9+1=10$。\n3. $10+3=13$。\n\n所以 $9+4=13$。\n\n**小口诀：看大数，分小数，凑成十，再加几。**\n\n**发现规律：** 9 加几，得数就是“十几”，个位比加上的数少 1。\n\n$9+5=14$，$9+7=16$，$9+8=17$。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "$9+4=$ ____", "answer": "13", "answerKind": "number", "verify": "9+4", "explain": "把 4 分成 1 和 3，$9+1=10$，$10+3=13$。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "$9+7=$ ____", "answer": "16", "answerKind": "number", "verify": "9+7", "explain": "把 7 分成 1 和 6，$9+1=10$，$10+6=16$。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "$5+9=$ ____", "answer": "14", "answerKind": "number", "verify": "5+9", "explain": "看大数 9，把 5 分成 1 和 4，$9+1=10$，$10+4=14$。", "difficulty": 1 },
-        { "id": "q4", "type": "fill", "stem": "算 $9+6$ 时，先把 6 分成 1 和 ____，凑成 10。", "answer": "5", "answerKind": "number", "verify": "6-1", "explain": "9 要和 1 凑成 10，6 分成 1 和 5。", "difficulty": 2 },
-        { "id": "q5", "type": "fill", "stem": "$9+$ ____ $=17$", "answer": "8", "answerKind": "number", "verify": "17-9", "explain": "9 加几得 17？个位 7 比加数少 1，加数是 8。$9+8=17$。", "difficulty": 2 },
-        { "id": "q6", "type": "choice", "stem": "$9+3$ ○ $13$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 1, "explain": "$9+3=12$，12 比 13 小。", "difficulty": 2 },
-        { "id": "q7", "type": "fill", "stem": "一个盒子能装 10 个鸡蛋，已经装了 9 个，桌上还有 5 个。装满这盒后，桌上还剩 ____ 个。", "answer": "4", "answerKind": "number", "verify": "5-(10-9)", "explain": "盒子还差 1 个就满，从 5 个里拿 1 个，剩 4 个。这正是凑十的道理：$9+5=14$。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$9+4=$ ____",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "9+4",
+          "explain": "把 4 分成 1 和 3，$9+1=10$，$10+3=13$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$9+7=$ ____",
+          "answer": "16",
+          "answerKind": "number",
+          "verify": "9+7",
+          "explain": "把 7 分成 1 和 6，$9+1=10$，$10+6=16$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$5+9=$ ____",
+          "answer": "14",
+          "answerKind": "number",
+          "verify": "5+9",
+          "explain": "看大数 9，把 5 分成 1 和 4，$9+1=10$，$10+4=14$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "算 $9+6$ 时，先把 6 分成 1 和 ____，凑成 10。",
+          "answer": "5",
+          "answerKind": "number",
+          "verify": "6-1",
+          "explain": "9 要和 1 凑成 10，6 分成 1 和 5。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "$9+$ ____ $=17$",
+          "answer": "8",
+          "answerKind": "number",
+          "verify": "17-9",
+          "explain": "9 加几得 17？个位 7 比加数少 1，加数是 8。$9+8=17$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "$9+3$ ○ $13$，○ 里填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 1,
+          "explain": "$9+3=12$，12 比 13 小。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一个盒子能装 10 个鸡蛋，已经装了 9 个，桌上还有 5 个。装满这盒后，桌上还剩 ____ 个。",
+          "answer": "4",
+          "answerKind": "number",
+          "verify": "5-(10-9)",
+          "explain": "盒子还差 1 个就满，从 5 个里拿 1 个，剩 4 个。这正是凑十的道理：$9+5=14$。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "$9+8=$ ____",
+          "answer": "17",
+          "answerKind": "number",
+          "verify": "9+8",
+          "explain": "$9+8=17$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "stem": "$9+9=$ ____",
+          "answer": "18",
+          "answerKind": "number",
+          "verify": "9+9",
+          "explain": "$9+9=18$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$9+5=14$",
+            "$9+7=15$"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "$9+7$：把 7 分成 1 和 6，$9+1=10$，$10+6=16$。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q11",
+          "type": "match",
+          "stem": "把算式和得数连起来。",
+          "left": [
+            "$9+2$",
+            "$9+6$",
+            "$9+4$",
+            "$9+8$"
+          ],
+          "right": [
+            "11",
+            "13",
+            "15",
+            "17"
+          ],
+          "answer": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "explain": "$9+2=11$；$9+6=15$；$9+4=13$；$9+8=17$。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q12",
+          "type": "steps",
+          "stem": "盒子里有 9 个乒乓球，又放进 6 个。",
+          "parts": [
+            {
+              "stem": "(1) 现在盒子里有 ____ 个。",
+              "type": "fill",
+              "answer": "15",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 拿出 5 个后，还剩 ____ 个。",
+              "type": "fill",
+              "answer": "10",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "15",
+            "10"
+          ],
+          "explain": "$9+6=15$（个），$15-5=10$（个）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "$9+{b}=$ ____", "vars": {"b": [2, 9]}, "answer": "9 + b", "answerKind": "number", "difficulty": 1 },
-        { "id": "t2", "stem": "${b}+9=$ ____", "vars": {"b": [2, 9]}, "answer": "9 + b", "answerKind": "number", "difficulty": 1 }
+        {
+          "id": "t1",
+          "stem": "$9+{b}=$ ____",
+          "vars": {
+            "b": [
+              2,
+              9
+            ]
+          },
+          "answer": "9 + b",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "${b}+9=$ ____",
+          "vars": {
+            "b": [
+              2,
+              9
+            ]
+          },
+          "answer": "9 + b",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
     },
     {
       "id": "g1au08p02",
       "title": "8、7、6加几",
-      "prereq": ["g1au08p01"],
-      "keywords": ["8加几 7加几 6加几", "凑十法 进位加法", "20以内进位加法 计算"],
+      "prereq": [
+        "g1au08p01"
+      ],
+      "keywords": [
+        "8加几 7加几 6加几",
+        "凑十法 进位加法",
+        "20以内进位加法 计算"
+      ],
       "lesson": "8、7、6 加几，也用凑十法。关键是：**它和几凑成 10？**\n\n- 8 和 **2** 凑成 10。\n- 7 和 **3** 凑成 10。\n- 6 和 **4** 凑成 10。\n\n**例1** $8+5=?$\n\n8 和 2 凑成 10，把 5 分成 2 和 3。\n\n$8+2=10$，$10+3=13$。所以 $8+5=13$。\n\n**例2** $7+6=?$\n\n7 和 3 凑成 10，把 6 分成 3 和 3。\n\n$7+3=10$，$10+3=13$。所以 $7+6=13$。\n\n**也可以拆大数**：$7+6$，把 7 分成 4 和 3，$6+4=10$，$10+3=13$。哪个方便用哪个。\n\n**例3** $6+6=?$ 把 6 分成 4 和 2，$6+4=10$，$10+2=12$。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "$8+5=$ ____", "answer": "13", "answerKind": "number", "verify": "8+5", "explain": "把 5 分成 2 和 3，$8+2=10$，$10+3=13$。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "$7+6=$ ____", "answer": "13", "answerKind": "number", "verify": "7+6", "explain": "把 6 分成 3 和 3，$7+3=10$，$10+3=13$。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "$6+6=$ ____", "answer": "12", "answerKind": "number", "verify": "6+6", "explain": "把 6 分成 4 和 2，$6+4=10$，$10+2=12$。", "difficulty": 1 },
-        { "id": "q4", "type": "fill", "stem": "$8+9=$ ____", "answer": "17", "answerKind": "number", "verify": "8+9", "explain": "看大数 9，把 8 分成 1 和 7，$9+1=10$，$10+7=17$。", "difficulty": 2 },
-        { "id": "q5", "type": "fill", "stem": "算 $7+8$ 时，把 8 分成 3 和 ____，先算 $7+3=10$。", "answer": "5", "answerKind": "number", "verify": "8-3", "explain": "8 可以分成 3 和 5。", "difficulty": 2 },
-        { "id": "q6", "type": "choice", "stem": "下面算式中，得数是 15 的是", "choices": ["$8+6$", "$7+8$", "$6+7$", "$9+5$"], "answer": 1, "explain": "$8+6=14$，$7+8=15$，$6+7=13$，$9+5=14$。", "difficulty": 2 },
-        { "id": "q7", "type": "fill", "stem": "$8+$ ____ $=7+9$", "answer": "8", "answerKind": "number", "verify": "7+9-8", "explain": "$7+9=16$，8 加几得 16？$8+8=16$，填 8。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$8+5=$ ____",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "8+5",
+          "explain": "把 5 分成 2 和 3，$8+2=10$，$10+3=13$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$7+6=$ ____",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "7+6",
+          "explain": "把 6 分成 3 和 3，$7+3=10$，$10+3=13$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$6+6=$ ____",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "6+6",
+          "explain": "把 6 分成 4 和 2，$6+4=10$，$10+2=12$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "$8+9=$ ____",
+          "answer": "17",
+          "answerKind": "number",
+          "verify": "8+9",
+          "explain": "看大数 9，把 8 分成 1 和 7，$9+1=10$，$10+7=17$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "算 $7+8$ 时，把 8 分成 3 和 ____，先算 $7+3=10$。",
+          "answer": "5",
+          "answerKind": "number",
+          "verify": "8-3",
+          "explain": "8 可以分成 3 和 5。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "下面算式中，得数是 15 的是",
+          "choices": [
+            "$8+6$",
+            "$7+8$",
+            "$6+7$",
+            "$9+5$"
+          ],
+          "answer": 1,
+          "explain": "$8+6=14$，$7+8=15$，$6+7=13$，$9+5=14$。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "$8+$ ____ $=7+9$",
+          "answer": "8",
+          "answerKind": "number",
+          "verify": "7+9-8",
+          "explain": "$7+9=16$，8 加几得 16？$8+8=16$，填 8。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "$8+7=$ ____",
+          "answer": "15",
+          "answerKind": "number",
+          "verify": "8+7",
+          "explain": "$8+7=15$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "stem": "$6+8=$ ____",
+          "answer": "14",
+          "answerKind": "number",
+          "verify": "6+8",
+          "explain": "$6+8=14$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q10",
+          "type": "choice",
+          "stem": "$7+5$ ○ $6+6$，○ 里应该填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 2,
+          "explain": "$7+5=12$，$6+6=12$，同样大。",
+          "difficulty": 2,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "$8+4=12$",
+            "$7+9=15$"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "$7+9=16$。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q12",
+          "type": "steps",
+          "stem": "小红折了 8 只纸鹤，小丽折了 6 只。",
+          "parts": [
+            {
+              "stem": "(1) 两人一共折了 ____ 只。",
+              "type": "fill",
+              "answer": "14",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 要折够 20 只，还要再折 ____ 只。",
+              "type": "fill",
+              "answer": "6",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "14",
+            "6"
+          ],
+          "explain": "$8+6=14$（只），$20-14=6$（只）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "${a}+{b}=$ ____", "vars": {"a": {"choose": [6, 7, 8]}, "b": [2, 9]}, "where": "a + b >= 11", "answer": "a + b", "answerKind": "number", "difficulty": 1 },
-        { "id": "t2", "stem": "${a}+$ ____ $={s}$", "vars": {"a": {"choose": [6, 7, 8]}, "b": [3, 9]}, "where": "a + b >= 11", "let": {"s": "a + b"}, "answer": "b", "answerKind": "number", "difficulty": 2 }
+        {
+          "id": "t1",
+          "stem": "${a}+{b}=$ ____",
+          "vars": {
+            "a": {
+              "choose": [
+                6,
+                7,
+                8
+              ]
+            },
+            "b": [
+              2,
+              9
+            ]
+          },
+          "where": "a + b >= 11",
+          "answer": "a + b",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "${a}+$ ____ $={s}$",
+          "vars": {
+            "a": {
+              "choose": [
+                6,
+                7,
+                8
+              ]
+            },
+            "b": [
+              3,
+              9
+            ]
+          },
+          "where": "a + b >= 11",
+          "let": {
+            "s": "a + b"
+          },
+          "answer": "b",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     },
     {
       "id": "g1au08p03",
       "title": "5、4、3、2加几",
-      "prereq": ["g1au08p02"],
-      "keywords": ["5 4 3 2加几 交换加数", "加法交换律 一年级", "小数加大数 凑十"],
+      "prereq": [
+        "g1au08p02"
+      ],
+      "keywords": [
+        "5 4 3 2加几 交换加数",
+        "加法交换律 一年级",
+        "小数加大数 凑十"
+      ],
       "lesson": "$4+9$ 怎样算？可以拆 4 凑十，也有更快的办法。\n\n**方法一：凑十。**\n\n看大数 9，把 4 分成 1 和 3。$9+1=10$，$10+3=13$。\n\n**方法二：交换两个数的位置。**\n\n$4+9$ 和 $9+4$ 得数一样。我们已经会算 $9+4=13$，所以 $4+9=13$。\n\n**规律：两个数相加，交换它们的位置，得数不变。**\n\n**例1** $3+8=?$ 想 $8+3=11$，所以 $3+8=11$。\n\n**例2** $5+7=?$ 想 $7+5=12$，所以 $5+7=12$。\n\n**例3** $2+9=?$ 想 $9+2=11$。\n\n小的数加大的数时，**交换位置想大数加小数**，算得又快又准。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "$4+9=$ ____", "answer": "13", "answerKind": "number", "verify": "4+9", "explain": "想 $9+4=13$，所以 $4+9=13$。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "$3+8=$ ____", "answer": "11", "answerKind": "number", "verify": "3+8", "explain": "想 $8+3=11$。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "$5+7=$ ____", "answer": "12", "answerKind": "number", "verify": "5+7", "explain": "想 $7+5=12$。", "difficulty": 1 },
-        { "id": "q4", "type": "fill", "stem": "$2+9=$ ____", "answer": "11", "answerKind": "number", "verify": "2+9", "explain": "想 $9+2=11$。", "difficulty": 1 },
-        { "id": "q5", "type": "fill", "stem": "已知 $8+5=13$，那么 $5+8=$ ____。", "answer": "13", "answerKind": "number", "verify": "5+8", "explain": "交换两个数的位置，得数不变。", "difficulty": 2 },
-        { "id": "q6", "type": "choice", "stem": "$4+8$ ○ $5+6$，○ 里填", "choices": ["$>$", "$<$", "$=$"], "answer": 0, "explain": "$4+8=12$，$5+6=11$，12 比 11 大。", "difficulty": 2 },
-        { "id": "q7", "type": "fill", "stem": "在 $\\square+6>12$ 中，□ 里能填的最小的数是 ____。", "answer": "7", "answerKind": "number", "verify": "7", "explain": "$6+6=12$ 不大于 12，$7+6=13>12$，最小填 7。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "$4+9=$ ____",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "4+9",
+          "explain": "想 $9+4=13$，所以 $4+9=13$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "$3+8=$ ____",
+          "answer": "11",
+          "answerKind": "number",
+          "verify": "3+8",
+          "explain": "想 $8+3=11$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "$5+7=$ ____",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "5+7",
+          "explain": "想 $7+5=12$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "$2+9=$ ____",
+          "answer": "11",
+          "answerKind": "number",
+          "verify": "2+9",
+          "explain": "想 $9+2=11$。",
+          "difficulty": 1
+        },
+        {
+          "id": "q5",
+          "type": "fill",
+          "stem": "已知 $8+5=13$，那么 $5+8=$ ____。",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "5+8",
+          "explain": "交换两个数的位置，得数不变。",
+          "difficulty": 2
+        },
+        {
+          "id": "q6",
+          "type": "choice",
+          "stem": "$4+8$ ○ $5+6$，○ 里填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 0,
+          "explain": "$4+8=12$，$5+6=11$，12 比 11 大。",
+          "difficulty": 2
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "在 $\\square+6>12$ 中，□ 里能填的最小的数是 ____。",
+          "answer": "7",
+          "answerKind": "number",
+          "verify": "7",
+          "explain": "$6+6=12$ 不大于 12，$7+6=13>12$，最小填 7。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "fill",
+          "stem": "$3+9=$ ____",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "3+9",
+          "explain": "$3+9=12$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q9",
+          "type": "fill",
+          "stem": "$5+8=$ ____",
+          "answer": "13",
+          "answerKind": "number",
+          "verify": "5+8",
+          "explain": "$5+8=13$。",
+          "difficulty": 1,
+          "form": "口算"
+        },
+        {
+          "id": "q10",
+          "type": "choice",
+          "stem": "$2+9$ ○ $4+8$，○ 里应该填",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 1,
+          "explain": "$2+9=11$，$4+8=12$，11 比 12 小。",
+          "difficulty": 2,
+          "form": "比较大小"
+        },
+        {
+          "id": "q11",
+          "type": "match",
+          "stem": "把算式和得数连起来。",
+          "left": [
+            "$5+9$",
+            "$4+7$",
+            "$3+9$",
+            "$2+8$"
+          ],
+          "right": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "answer": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "explain": "$5+9=14$；$4+7=11$；$3+9=12$；$2+8=10$。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q12",
+          "type": "fill",
+          "stem": "$\\square+5>12$，□ 里可以填一个一位数：____（写出一个）",
+          "answerKind": "number",
+          "accept": "v + 5 > 12 and v <= 9 and v == floor(v)",
+          "answerExample": "8",
+          "reject": [
+            "7",
+            "6",
+            "10"
+          ],
+          "answer": "8",
+          "explain": "$7+5=12$ 不比 12 大，所以要填 8 或 9。",
+          "difficulty": 3,
+          "form": "答案不唯一"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "${a}+{b}=$ ____", "vars": {"a": [2, 5], "b": [6, 9]}, "where": "a + b >= 11", "answer": "a + b", "answerKind": "number", "difficulty": 1 }
+        {
+          "id": "t1",
+          "stem": "${a}+{b}=$ ____",
+          "vars": {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              6,
+              9
+            ]
+          },
+          "where": "a + b >= 11",
+          "answer": "a + b",
+          "answerKind": "number",
+          "difficulty": 1
+        }
       ]
     },
     {
       "id": "g1au08p04",
       "title": "用进位加法解决问题",
-      "prereq": ["g1au08p03"],
-      "keywords": ["20以内进位加法 解决问题", "一年级 求一共 连加", "多余条件 一年级应用题"],
+      "prereq": [
+        "g1au08p03"
+      ],
+      "keywords": [
+        "20以内进位加法 解决问题",
+        "一年级 求一共 连加",
+        "多余条件 一年级应用题"
+      ],
       "lesson": "学会了进位加法，就能解决更多问题。\n\n**例1** 小明有 8 个皮球，小红有 6 个。两人一共有几个？\n\n求一共用加法：$8+6=14$（个）。\n\n**例2** 车上原来有 9 人，第一站上来 3 人，第二站上来 2 人。现在车上有几人？\n\n连加：$9+3+2$。先算 $9+3=12$，再算 $12+2=14$（人）。\n\n**例3（有多余的条件）** 一班有 7 名男生参加跑步，有 5 名女生参加跑步，有 4 名同学参加跳绳。参加跑步的一共几人？\n\n问的是“跑步”，跳绳的 4 人和问题无关，不用。\n\n$7+5=12$（人）。\n\n**做题时要先看清问的是什么**，只挑和问题有关的数来算。",
       "questions": [
-        { "id": "q1", "type": "fill", "stem": "小明有 8 个皮球，小红有 6 个。两人一共有 ____ 个。", "answer": "14", "answerKind": "number", "verify": "8+6", "explain": "$8+6=14$（个）。", "difficulty": 1 },
-        { "id": "q2", "type": "fill", "stem": "树上有 7 只小鸟，又飞来 5 只。现在有 ____ 只。", "answer": "12", "answerKind": "number", "verify": "7+5", "explain": "$7+5=12$（只）。", "difficulty": 1 },
-        { "id": "q3", "type": "fill", "stem": "车上原来有 9 人，第一站上来 3 人，第二站又上来 2 人。现在车上有 ____ 人。", "answer": "14", "answerKind": "number", "verify": "9+3+2", "explain": "$9+3=12$，$12+2=14$（人）。", "difficulty": 2 },
-        { "id": "q4", "type": "fill", "stem": "一班有 7 名男生、5 名女生参加跑步，还有 4 名同学参加跳绳。参加跑步的一共有 ____ 人。", "answer": "12", "answerKind": "number", "verify": "7+5", "explain": "问的是跑步，跳绳的 4 人不用算。$7+5=12$（人）。", "difficulty": 2 },
-        { "id": "q5", "type": "choice", "stem": "“左边有 6 朵花，右边有 9 朵花，一共有几朵？”列式正确的是", "choices": ["$9-6$", "$6+9$", "$6+6$", "$9+9$"], "answer": 1, "explain": "求一共，把两部分加起来：$6+9=15$（朵）。", "difficulty": 1 },
-        { "id": "q6", "type": "fill", "stem": "小红做了 8 朵花，小丽做的和小红同样多。两人一共做了 ____ 朵。", "answer": "16", "answerKind": "number", "verify": "8+8", "explain": "小丽也做了 8 朵，$8+8=16$（朵）。", "difficulty": 3 },
-        { "id": "q7", "type": "fill", "stem": "一盒彩笔 12 支。小明有 9 支，再买 ____ 支就和一盒同样多。", "answer": "3", "answerKind": "number", "verify": "12-9", "explain": "想：$9+3=12$，再买 3 支。", "difficulty": 3 }
+        {
+          "id": "q1",
+          "type": "fill",
+          "stem": "小明有 8 个皮球，小红有 6 个。两人一共有 ____ 个。",
+          "answer": "14",
+          "answerKind": "number",
+          "verify": "8+6",
+          "explain": "$8+6=14$（个）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "stem": "树上有 7 只小鸟，又飞来 5 只。现在有 ____ 只。",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "7+5",
+          "explain": "$7+5=12$（只）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "stem": "车上原来有 9 人，第一站上来 3 人，第二站又上来 2 人。现在车上有 ____ 人。",
+          "answer": "14",
+          "answerKind": "number",
+          "verify": "9+3+2",
+          "explain": "$9+3=12$，$12+2=14$（人）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q4",
+          "type": "fill",
+          "stem": "一班有 7 名男生、5 名女生参加跑步，还有 4 名同学参加跳绳。参加跑步的一共有 ____ 人。",
+          "answer": "12",
+          "answerKind": "number",
+          "verify": "7+5",
+          "explain": "问的是跑步，跳绳的 4 人不用算。$7+5=12$（人）。",
+          "difficulty": 2
+        },
+        {
+          "id": "q5",
+          "type": "choice",
+          "stem": "“左边有 6 朵花，右边有 9 朵花，一共有几朵？”列式正确的是",
+          "choices": [
+            "$9-6$",
+            "$6+9$",
+            "$6+6$",
+            "$9+9$"
+          ],
+          "answer": 1,
+          "explain": "求一共，把两部分加起来：$6+9=15$（朵）。",
+          "difficulty": 1
+        },
+        {
+          "id": "q6",
+          "type": "fill",
+          "stem": "小红做了 8 朵花，小丽做的和小红同样多。两人一共做了 ____ 朵。",
+          "answer": "16",
+          "answerKind": "number",
+          "verify": "8+8",
+          "explain": "小丽也做了 8 朵，$8+8=16$（朵）。",
+          "difficulty": 3
+        },
+        {
+          "id": "q7",
+          "type": "fill",
+          "stem": "一盒彩笔 12 支。小明有 9 支，再买 ____ 支就和一盒同样多。",
+          "answer": "3",
+          "answerKind": "number",
+          "verify": "12-9",
+          "explain": "想：$9+3=12$，再买 3 支。",
+          "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "一班有 8 人参加跳绳，二班有 7 人参加。",
+          "parts": [
+            {
+              "stem": "(1) 两班一共有 ____ 人参加。",
+              "type": "fill",
+              "answer": "15",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 又来了 3 人，现在一共有 ____ 人。",
+              "type": "fill",
+              "answer": "18",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "15",
+            "18"
+          ],
+          "explain": "$8+7=15$（人），$15+3=18$（人）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q9",
+          "type": "steps",
+          "stem": "停车场有 9 辆小汽车和 4 辆大客车。",
+          "parts": [
+            {
+              "stem": "(1) 一共有 ____ 辆车。",
+              "type": "fill",
+              "answer": "13",
+              "answerKind": "number"
+            },
+            {
+              "stem": "(2) 小汽车比大客车多 ____ 辆。",
+              "type": "fill",
+              "answer": "5",
+              "answerKind": "number"
+            }
+          ],
+          "answer": [
+            "13",
+            "5"
+          ],
+          "explain": "$9+4=13$（辆），$9-4=5$（辆）。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q10",
+          "type": "judge",
+          "stem": "“树上有 6 只鸟，又飞来 7 只，现在有几只？”列式是 $7-6$。",
+          "answer": false,
+          "explain": "又飞来，是合起来，用加法：$6+7=13$（只）。",
+          "difficulty": 1,
+          "form": "判断"
+        }
       ],
       "templates": [
-        { "id": "t1", "stem": "小明有 {a} 个皮球，小红有 {b} 个。两人一共有 ____ 个。", "vars": {"a": [3, 9], "b": [3, 9]}, "where": "a + b >= 11", "answer": "a + b", "answerKind": "number", "difficulty": 1 },
-        { "id": "t2", "stem": "车上原来有 {a} 人，第一站上来 {b} 人，第二站又上来 {c} 人。现在车上有 ____ 人。", "vars": {"a": [5, 9], "b": [2, 5], "c": [1, 4]}, "where": "a + b + c <= 18", "answer": "a + b + c", "answerKind": "number", "difficulty": 2 }
+        {
+          "id": "t1",
+          "stem": "小明有 {a} 个皮球，小红有 {b} 个。两人一共有 ____ 个。",
+          "vars": {
+            "a": [
+              3,
+              9
+            ],
+            "b": [
+              3,
+              9
+            ]
+          },
+          "where": "a + b >= 11",
+          "answer": "a + b",
+          "answerKind": "number",
+          "difficulty": 1
+        },
+        {
+          "id": "t2",
+          "stem": "车上原来有 {a} 人，第一站上来 {b} 人，第二站又上来 {c} 人。现在车上有 ____ 人。",
+          "vars": {
+            "a": [
+              5,
+              9
+            ],
+            "b": [
+              2,
+              5
+            ],
+            "c": [
+              1,
+              4
+            ]
+          },
+          "where": "a + b + c <= 18",
+          "answer": "a + b + c",
+          "answerKind": "number",
+          "difficulty": 2
+        }
       ]
     }
   ]

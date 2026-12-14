@@ -84,6 +84,187 @@
      "verify": "sqrt(2**2+4**2)",
      "explain": "AB=5，AC′=AC=3，所以 BC′=2；B′C′=BC=4 且 B′C′⊥AB。$BB'=\\sqrt{2^2+4^2}=2\\sqrt5$。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "将 $\\triangle ABC$ 绕点 $O$ 逆时针旋转 $90^\\circ$，画出旋转后的三角形。",
+     "grid": {
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       8
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "O",
+        "at": [
+         4,
+         3
+        ]
+       },
+       {
+        "name": "A",
+        "at": [
+         6,
+         3
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         7,
+         5
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         5,
+         6
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        4,
+        5
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        1,
+        4
+       ]
+      ]
+     },
+     "explain": "先看每个顶点相对 $O$ 的位置：$A$ 在 $O$ 右 2 格，逆时针转 $90^\\circ$ 后在 $O$ 上 2 格；$B$ 在 $O$ 右 3、上 2，转后在 $O$ 左 2、上 3；$C$ 在 $O$ 右 1、上 3，转后在 $O$ 左 3、上 1。依次连接即可。",
+     "difficulty": 2,
+     "form": "网格作图（旋转）"
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "将四边形 $PQRS$ 绕点 $P$ 顺时针旋转 $90^\\circ$，画出旋转后的四边形。",
+     "grid": {
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       -2,
+       6
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "P",
+        "at": [
+         2,
+         2
+        ]
+       },
+       {
+        "name": "Q",
+        "at": [
+         5,
+         2
+        ]
+       },
+       {
+        "name": "R",
+        "at": [
+         5,
+         4
+        ]
+       },
+       {
+        "name": "S",
+        "at": [
+         3,
+         4
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "P",
+        "Q",
+        "R",
+        "S"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        -1
+       ],
+       [
+        4,
+        -1
+       ],
+       [
+        4,
+        1
+       ]
+      ]
+     },
+     "explain": "旋转中心 $P$ 不动。$Q$ 在 $P$ 右 3 格，顺时针转 $90^\\circ$ 后在 $P$ 下 3 格；$R$ 在 $P$ 右 3、上 2，转后在 $P$ 右 2、下 3；$S$ 在 $P$ 右 1、上 2，转后在 $P$ 右 2、下 1。",
+     "difficulty": 2,
+     "form": "网格作图（旋转）"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "将 $\\triangle ABC$ 绕点 $A$ 顺时针旋转，得到 $\\triangle ADE$，点 $B$ 的对应点 $D$ 恰好落在边 $BC$ 上。已知 $\\angle B=70^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) 旋转角 $\\angle BAD=$ ____°",
+       "type": "fill",
+       "answer": "40",
+       "answerKind": "number",
+       "verify": "180-2*70"
+      },
+      {
+       "stem": "(2) $\\angle EDC=$ ____°",
+       "type": "fill",
+       "answer": "40",
+       "answerKind": "number",
+       "verify": "180-70-70"
+      }
+     ],
+     "answer": [
+      "40",
+      "40"
+     ],
+     "explain": "(1) 旋转前后对应线段相等，$AB=AD$，所以 $\\angle ADB=\\angle B=70^\\circ$，$\\angle BAD=180^\\circ-70^\\circ-70^\\circ=40^\\circ$。(2) 对应角相等，$\\angle ADE=\\angle B=70^\\circ$，所以 $\\angle EDC=180^\\circ-\\angle ADB-\\angle ADE=40^\\circ$。",
+     "difficulty": 2,
+     "form": "解答题"
     }
    ],
    "templates": [
@@ -201,6 +382,177 @@
      "verify": "6+4+2*Rational(3,2)",
      "explain": "E、F 关于 O 对称，ED=BF，EF=2OE=3。周长 $=ED+DC+CF+FE=BF+CF+4+3=6+4+3=13$。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "画出四边形 $ABCD$ 关于点 $O$ 成中心对称的四边形。",
+     "grid": {
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       8
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "O",
+        "at": [
+         5,
+         4
+        ]
+       },
+       {
+        "name": "A",
+        "at": [
+         1,
+         3
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         3,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         4,
+         3
+        ]
+       },
+       {
+        "name": "D",
+        "at": [
+         2,
+         5
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C",
+        "D"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        9,
+        5
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        8,
+        3
+       ]
+      ]
+     },
+     "explain": "中心对称就是绕 $O$ 旋转 $180^\\circ$：对应点连线经过 $O$ 且被 $O$ 平分。$A$ 在 $O$ 左 4、下 1，对应点在 $O$ 右 4、上 1，其余同理。",
+     "difficulty": 2,
+     "form": "网格作图（中心对称）"
+    },
+    {
+     "id": "q9",
+     "type": "grid",
+     "stem": "$\\triangle ABC$ 与 $\\triangle A'B'C'$ 关于某点成中心对称（$A$ 与 $A'$、$B$ 与 $B'$、$C$ 与 $C'$ 对应）。描出对称中心。",
+     "grid": {
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         1,
+         1
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         3,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         2,
+         3
+        ]
+       },
+       {
+        "name": "A'",
+        "at": [
+         7,
+         5
+        ]
+       },
+       {
+        "name": "B'",
+        "at": [
+         5,
+         5
+        ]
+       },
+       {
+        "name": "C'",
+        "at": [
+         6,
+         3
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ],
+       [
+        "A'",
+        "B'",
+        "C'"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "points",
+      "points": [
+       [
+        4,
+        3
+       ]
+      ]
+     },
+     "explain": "对称中心是对应点连线的中点。$A(1,1)$ 与 $A^\\prime(7,5)$ 的中点是 $(4,3)$；检验 $B(3,1)$ 与 $B^\\prime(5,5)$ 的中点也是 $(4,3)$。",
+     "difficulty": 2,
+     "form": "网格作图（中心对称）"
     }
    ]
   },
@@ -289,6 +641,127 @@
      "verify": "1",
      "explain": "对称点 (−m−1, 1−2m) 在第三象限，需 −m−1<0 且 1−2m<0，得 $m>\\frac12$，最小整数为 1。",
      "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "grid",
+     "stem": "在平面直角坐标系中，画出 $\\triangle ABC$ 关于原点 $O$ 对称的三角形。",
+     "grid": {
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "axes": true
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         -4,
+         1
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         -1,
+         2
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         -2,
+         4
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        4,
+        -1
+       ],
+       [
+        1,
+        -2
+       ],
+       [
+        2,
+        -4
+       ]
+      ]
+     },
+     "explain": "关于原点对称的点，横、纵坐标都互为相反数：$A(-4,1)\\to(4,-1)$，$B(-1,2)\\to(1,-2)$，$C(-2,4)\\to(2,-4)$。",
+     "difficulty": 1,
+     "form": "网格作图（中心对称）"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "已知点 $P(a+1,\\,2)$ 与点 $Q(3,\\,b-1)$ 关于原点对称。",
+     "parts": [
+      {
+       "stem": "(1) $a=$ ____",
+       "type": "fill",
+       "answer": "-4",
+       "answerKind": "number",
+       "verify": "-3-1"
+      },
+      {
+       "stem": "(2) $b=$ ____",
+       "type": "fill",
+       "answer": "-1",
+       "answerKind": "number",
+       "verify": "-2+1"
+      },
+      {
+       "stem": "(3) 点 $P$ 关于 $x$ 轴对称的点的坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "-3,-2",
+       "answerKind": "tuple",
+       "verify": "[-3,-2]"
+      }
+     ],
+     "answer": [
+      "-4",
+      "-1",
+      "-3,-2"
+     ],
+     "explain": "关于原点对称，横、纵坐标都互为相反数：$a+1=-3$，$a=-4$；$b-1=-2$，$b=-1$。$P(-3,2)$ 关于 $x$ 轴对称的点是 $(-3,-2)$。",
+     "difficulty": 2,
+     "form": "解答题"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "写出一个点的坐标，使它关于原点的对称点在第二象限：(____, ____)",
+     "answer": "1,-1",
+     "answerKind": "tuple",
+     "explain": "对称点在第二象限（横负纵正），原来的点横坐标为正、纵坐标为负，即在第四象限，如 $(1,-1)$。",
+     "difficulty": 1,
+     "form": "答案不唯一",
+     "accept": "v1 > 0 and v2 < 0",
+     "answerExample": "1,-1",
+     "reject": [
+      "-1,1",
+      "1,1"
+     ],
+     "acceptCount": 2
     }
    ],
    "templates": [

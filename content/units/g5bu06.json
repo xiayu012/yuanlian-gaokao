@@ -91,6 +91,73 @@
           "verify": "1-Rational(3,8)-Rational(1,8)",
           "explain": "$1 - \\frac{3}{8} - \\frac{1}{8} = \\frac{4}{8} = \\frac{1}{2}$。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "match",
+          "stem": "把得数相同的算式连起来。",
+          "left": [
+            "$\\frac{1}{9}+\\frac{5}{9}$",
+            "$\\frac{7}{8}-\\frac{3}{8}$",
+            "$\\frac{11}{12}-\\frac{2}{12}$"
+          ],
+          "right": [
+            "$\\frac{3}{4}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{2}$"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ],
+          "explain": "$\\frac69=\\frac23$，$\\frac48=\\frac12$，$\\frac{9}{12}=\\frac34$。",
+          "difficulty": 1,
+          "form": "连线"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的计算对不对。",
+          "statements": [
+            "$\\frac{2}{7}+\\frac{3}{7}=\\frac{5}{14}$",
+            "$1-\\frac{5}{9}=\\frac{4}{9}$"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "同分母分数相加，分母不变，只把分子相加。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "一堆沙子，第一天运走了 $\\frac{3}{10}$，第二天运走了 $\\frac{5}{10}$。",
+          "parts": [
+            {
+              "stem": "(1) 两天一共运走了这堆沙子的 ____（填最简分数）。",
+              "type": "fill",
+              "answer": "0.8",
+              "answerKind": "number",
+              "verify": "S(3)/S(10)+S(5)/S(10)"
+            },
+            {
+              "stem": "(2) 还剩这堆沙子的 ____",
+              "type": "fill",
+              "answer": "0.2",
+              "answerKind": "number",
+              "verify": "1-S(3)/S(10)-S(5)/S(10)"
+            }
+          ],
+          "answer": [
+            "0.8",
+            "0.2"
+          ],
+          "explain": "$\\frac{3}{10}+\\frac{5}{10}=\\frac{8}{10}=\\frac45$，$1-\\frac45=\\frac15$。",
+          "difficulty": 2,
+          "form": "解决问题"
         }
       ],
       "templates": [
@@ -245,6 +312,92 @@
           "verify": "solve(Eq(x+Rational(1,4)-Rational(2,3),Rational(1,6)),x)[0]",
           "explain": "倒着想：$\\frac{1}{6} + \\frac{2}{3} - \\frac{1}{4} = \\frac{2}{12} + \\frac{8}{12} - \\frac{3}{12} = \\frac{7}{12}$。",
           "difficulty": 3
+        },
+        {
+          "id": "q8",
+          "type": "steps",
+          "stem": "计算 $\\frac{5}{6}-\\frac{3}{8}$。",
+          "parts": [
+            {
+              "stem": "(1) 通分时用的公分母最小是 ____",
+              "type": "fill",
+              "answer": "24",
+              "answerKind": "number",
+              "verify": "lcm(6,8)"
+            },
+            {
+              "stem": "(2) $\\frac{5}{6}-\\frac{3}{8}=$ ____",
+              "type": "fill",
+              "answer": "11/24",
+              "answerKind": "number",
+              "verify": "S(5)/S(6)-S(3)/S(8)"
+            }
+          ],
+          "answer": [
+            "24",
+            "11/24"
+          ],
+          "explain": "$\\frac{20}{24}-\\frac{9}{24}=\\frac{11}{24}$。",
+          "difficulty": 2,
+          "form": "计算"
+        },
+        {
+          "id": "q9",
+          "type": "judge",
+          "stem": "判断下面的计算对不对。",
+          "statements": [
+            "$\\frac{1}{2}+\\frac{1}{3}=\\frac{2}{5}$",
+            "$\\frac{3}{4}-\\frac{1}{6}=\\frac{7}{12}$"
+          ],
+          "answer": [
+            false,
+            true
+          ],
+          "explain": "异分母分数要先通分：$\\frac12+\\frac13=\\frac36+\\frac26=\\frac56$；$\\frac{9}{12}-\\frac{2}{12}=\\frac{7}{12}$。",
+          "difficulty": 1,
+          "form": "判断"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "一本故事书，小明第一天读了全书的 $\\frac{2}{5}$，第二天读了全书的 $\\frac{1}{3}$。",
+          "parts": [
+            {
+              "stem": "(1) 第一天比第二天多读了全书的 ____",
+              "type": "fill",
+              "answer": "1/15",
+              "answerKind": "number",
+              "verify": "S(2)/S(5)-S(1)/S(3)"
+            },
+            {
+              "stem": "(2) 还剩全书的 ____ 没有读。",
+              "type": "fill",
+              "answer": "4/15",
+              "answerKind": "number",
+              "verify": "1-S(2)/S(5)-S(1)/S(3)"
+            }
+          ],
+          "answer": [
+            "1/15",
+            "4/15"
+          ],
+          "explain": "$\\frac25-\\frac13=\\frac{1}{15}$；$1-\\frac25-\\frac13=\\frac{4}{15}$。",
+          "difficulty": 2,
+          "form": "解决问题"
+        },
+        {
+          "id": "q11",
+          "type": "choice",
+          "stem": "在 ○ 里应填什么？$\\frac{1}{4}+\\frac{1}{5}$ ○ $\\frac{1}{2}$",
+          "choices": [
+            "$>$",
+            "$<$",
+            "$=$"
+          ],
+          "answer": 1,
+          "explain": "$\\frac14+\\frac15=\\frac{9}{20}<\\frac{10}{20}$。",
+          "difficulty": 2,
+          "form": "比较大小"
         }
       ],
       "templates": [
@@ -434,6 +587,81 @@
           "verify": "Rational(1,2)+Rational(1,6)+Rational(1,12)+Rational(1,20)",
           "explain": "通分（公分母 60）：$\\frac{30+10+5+3}{60} = \\frac{48}{60} = \\frac{4}{5}$。",
           "difficulty": 3
+        },
+        {
+          "id": "q9",
+          "type": "steps",
+          "stem": "简便计算：$\\frac{7}{9}-\\frac{3}{8}+\\frac{2}{9}-\\frac{5}{8}$",
+          "parts": [
+            {
+              "stem": "(1) 先把哪些数放在一起算最简便？",
+              "type": "choice",
+              "choices": [
+                "$\\frac79$ 和 $\\frac29$ 相加，$\\frac38$ 和 $\\frac58$ 相加",
+                "从左往右依次计算",
+                "$\\frac79$ 和 $\\frac38$ 先相减"
+              ],
+              "answer": 0
+            },
+            {
+              "stem": "(2) 原式 $=(\\frac{7}{9}+\\frac{2}{9})-(\\frac{3}{8}+\\frac{5}{8})=$ ____",
+              "type": "fill",
+              "answer": "0",
+              "answerKind": "number",
+              "verify": "S(7)/S(9)-S(3)/S(8)+S(2)/S(9)-S(5)/S(8)"
+            }
+          ],
+          "answer": [
+            0,
+            "0"
+          ],
+          "explain": "$1-1=0$。",
+          "difficulty": 2,
+          "form": "简便计算"
+        },
+        {
+          "id": "q10",
+          "type": "steps",
+          "stem": "脱式计算：$\\frac{5}{6}-\\left(\\frac{1}{3}-\\frac{1}{4}\\right)$",
+          "parts": [
+            {
+              "stem": "(1) 先算括号里：$\\frac{1}{3}-\\frac{1}{4}=$ ____",
+              "type": "fill",
+              "answer": "1/12",
+              "answerKind": "number",
+              "verify": "S(1)/S(3)-S(1)/S(4)"
+            },
+            {
+              "stem": "(2) 原式 $=$ ____",
+              "type": "fill",
+              "answer": "0.75",
+              "answerKind": "number",
+              "verify": "S(5)/S(6)-(1/S(3)-S(1)/S(4))"
+            }
+          ],
+          "answer": [
+            "1/12",
+            "0.75"
+          ],
+          "explain": "$\\frac{5}{6}-\\frac{1}{12}=\\frac{10}{12}-\\frac{1}{12}=\\frac{9}{12}=\\frac34$。",
+          "difficulty": 2,
+          "form": "脱式计算"
+        },
+        {
+          "id": "q11",
+          "type": "judge",
+          "stem": "判断下面的说法对不对。",
+          "statements": [
+            "整数加法的交换律、结合律对分数加法同样适用。",
+            "$\\frac{4}{5}-\\frac{1}{5}+\\frac{2}{5}=\\frac{4}{5}-\\frac{3}{5}$"
+          ],
+          "answer": [
+            true,
+            false
+          ],
+          "explain": "$\\frac45-\\frac15+\\frac25=\\frac55=1$，而 $\\frac45-\\frac35=\\frac15$。",
+          "difficulty": 2,
+          "form": "判断"
         }
       ],
       "templates": [
