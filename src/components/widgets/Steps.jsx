@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import Keypad from '../Keypad';
+import Keypad, { revealAboveKeypad } from '../Keypad';
 import { itemKeys, sortKeys, valueHtml, completeGroups } from '@/lib/mathinput';
 import s from './widgets.module.css';
 import Rich from '../Rich';
@@ -25,7 +25,7 @@ function PartFill({ p, keys, onDone }) {
   useEffect(() => {
     document.body.classList.toggle('kp-open', open);
     // 键盘弹出时把这一问的答题框滚到键盘上方，不被键盘挡住
-    if (open) setTimeout(() => bar.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' }), 60);
+    if (open) setTimeout(() => revealAboveKeypad(bar.current), 260);
     return () => document.body.classList.remove('kp-open');
   }, [open]);
   // 电脑上也能直接敲键盘

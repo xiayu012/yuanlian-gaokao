@@ -19,7 +19,7 @@ a { color: var(--g); text-decoration: none; }
 button { font: inherit; color: inherit; }
 
 .wrap { max-width: var(--col); margin: 0 auto; padding: 64px 20px 150px; min-height: 100vh; min-height: 100dvh; }
-body.kp-open .wrap { padding-bottom: 380px; }
+body.kp-open .wrap { padding-bottom: calc(var(--kp-h, 380px) + 24px); }
 
 /* 顶部一行 */
 .top { position: fixed; top: 0; left: 0; right: 0; z-index: 20; background: var(--page); transition: background-color .25s; }

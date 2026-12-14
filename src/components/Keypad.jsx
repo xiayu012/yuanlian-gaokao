@@ -3,6 +3,17 @@
 const LABEL = { '/': '分数', '^': 'xⁿ', '×': '×', '-': '−' };
 const INSERT = { '×': '*', ln: 'ln(', sin: 'sin(', cos: 'cos(', tan: 'tan(' };
 
+import { useEffect, useRef } from 'react';
+
+// 把答题框滚到键盘上方（键盘高度随按键行数变化，不能写死）
+export function revealAboveKeypad(el) {
+  if (!el || typeof window === 'undefined') return;
+  const kp = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--kp-h')) || 380;
+  const r = el.getBoundingClientRect();
+  const room = window.innerHeight - kp - 16;
+  if (r.bottom > room || r.top < 60) window.scrollBy({ top: r.bottom - room, behavior: 'smooth' });
+}
+
 export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel = '确定', onClose }) {
   const hasMinus = keys.includes('-'), hasDot = keys.includes('.');
   const extra = keys.filter(k => k !== '-' && k !== '.');
@@ -10,12 +21,22 @@ export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel =
   const rows = Math.ceil(extra.length / 7) || 1;
   const cols = Math.ceil(extra.length / rows);
   const press = k => onKey(INSERT[k] ?? k);
+  // 记下键盘实际高度，页面底部留出同样的空，答题框就不会被键盘挡住
+  const ref = useRef(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const set = () => { if (open) document.documentElement.style.setProperty('--kp-h', el.offsetHeight + 'px'); };
+    set();
+    const ro = new ResizeObserver(set); ro.observe(el);
+    return () => ro.disconnect();
+  }, [open, keys.length]);
   // 普通函数（不是组件），按键不会每次重新挂载，连点不会丢
   const K = (k, cls = '') => (
     <button key={k} type="button" className={`key ${cls}`} onPointerDown={e => e.preventDefault()} onClick={() => press(k)}>{LABEL[k] || k}</button>
   );
   return (
-    <div className={`kp ${open ? 'open' : ''}`} aria-hidden={!open}>
+    <div ref={ref} className={`kp ${open ? 'open' : ''}`} aria-hidden={!open}>
       <div className="kp-in">
         <button type="button" className="kp-close" aria-label="收起键盘" onClick={onClose}><span /></button>
         {extra.length > 0 && <div className="kp-extra" style={{ '--cols': cols }}>{extra.map(k => K(k, 'ex'))}</div>}

@@ -1,7 +1,7 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Rich, { renderRich } from './Rich';
-import Keypad from './Keypad';
+import Keypad, { revealAboveKeypad } from './Keypad';
 import { BottomBar, Loading } from './ui';
 import { WIDGETS, checkWidget } from '@/components/widgets';
 import { useApp, loadUnit, logEvent } from '@/lib/store';
@@ -197,8 +197,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
 
   useEffect(() => {
     if (!kp) return;
-    const el = box.current?.querySelector(`[data-slot="${active}"]`);
-    el?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+    const t = setTimeout(() => revealAboveKeypad(box.current?.querySelector(`[data-slot="${active}"]`)), 260);
+    return () => clearTimeout(t);
   }, [kp, active]);
 
   const slotHtml = i => {
