@@ -358,7 +358,7 @@
      "几分之几"
     ],
     "nums": "frac",
-    "ops": "*/",
+    "ops": "*",
     "maxOps": 2,
     "ans": "any"
    }

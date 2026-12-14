@@ -49,6 +49,50 @@
    {
     "id": "a5",
     "type": "fill",
+    "stem": "一辆汽车每分钟行$\\frac{4}{3}$千米，那么这辆车的时速是多少千米？____千米",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{3}\\times 60=80$",
+    "ref": "ape:1206041"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "一堆煤，每天用去$\\frac{1}{9}$吨，5天一共用去多少吨？____吨",
+    "answer": "5/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{9}\\times 5=\\frac{5}{9}$",
+    "ref": "ape:1009177"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "小明家每天吃大米$\\frac{3}{4}$千克，照这样计算，他家九月份共吃了多少千克大米？____千克",
+    "answer": "45/2",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times 30=\\frac{45}{2}$",
+    "ref": "ape:628410"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "一瓶洗发水有$\\frac{3}{4}$升，3瓶洗发水共有多少升？____升",
+    "answer": "9/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times 3=\\frac{9}{4}$",
+    "ref": "ape:627799"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
     "stem": "一辆汽车从甲地开往乙地，每小时行60千米，$\\frac{2}{5}$小时刚好行到全程的中点处，甲、乙两地相距多少千米？____千米",
     "answer": "24",
     "answerKind": "number",
@@ -58,7 +102,29 @@
     "ref": "ape:360213"
    },
    {
-    "id": "a6",
+    "id": "a10",
+    "type": "fill",
+    "stem": "一条绳子长$\\frac{2}{5}$米，10条绳子共长多少米？____米",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{5}\\times 10=4$",
+    "ref": "ape:822927"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "商店运来苹果和香蕉共120千克。其中香蕉占$\\frac{2}{5}$，香蕉有多少千克？____千克",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$120\\times \\frac{2}{5}=48$",
+    "ref": "ape:243803"
+   },
+   {
+    "id": "a12",
     "type": "fill",
     "stem": "足球和排球共买来100只，足球售价是15元，排球售价是20元，当足球全部售完，排球售出还剩下$\\frac{1}{4}$时，足球和排球一共售得多少元？____元",
     "answer": "1500",
@@ -69,7 +135,40 @@
     "ref": "ape:106623"
    },
    {
-    "id": "a7",
+    "id": "a13",
+    "type": "fill",
+    "stem": "学校有排球和篮球一共36个，其中$\\frac{4}{9}$是排球，排球有多少个？____个",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$36\\times \\frac{4}{9}=16$",
+    "ref": "ape:631830"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "甲、乙两筐苹果共重120千克，甲筐取出$\\frac{1}{4}$，乙筐取出$\\frac{1}{4}$。两次共取出苹果多少千克？____千克",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$120\\times \\frac{1}{4}=30$",
+    "ref": "ape:480788"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "一列火车每小时形驶180km，$\\frac{2}{3}$小时行驶多少千米？____千米",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$180\\times \\frac{2}{3}=120$",
+    "ref": "ape:888245"
+   },
+   {
+    "id": "a16",
     "type": "fill",
     "stem": "一台磨面机每小时磨面粉$\\frac{2}{3}$吨，$\\frac{3}{4}$小时磨面粉多少吨？____吨",
     "answer": "1/2",
@@ -80,7 +179,40 @@
     "ref": "ape:905703"
    },
    {
-    "id": "a8",
+    "id": "a17",
+    "type": "fill",
+    "stem": "一袋盐重$\\frac{11}{20}$千克，食堂里买了30袋这样的食盐，一共重多少千克？____千克",
+    "answer": "16.5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{11}{20}\\times 30=16.5$",
+    "ref": "ape:779321"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "刘洋妈妈在永辉超市看到一套衣服标价300元，如果上衣降价$\\frac{1}{6}$，裤子也降价$\\frac{1}{6}$，那么这套衣服共降价多少元元？____元",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$300\\times \\frac{1}{6}=50$",
+    "ref": "ape:462636"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "甲、乙两桶油共重15千克，从甲桶里取出$\\frac{1}{5}$，从乙桶里也取出$\\frac{1}{5}$，共取出多少千克？____千克",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$15\\times \\frac{1}{5}=3$",
+    "ref": "ape:127617"
+   },
+   {
+    "id": "a20",
     "type": "fill",
     "stem": "每吨花生可榨油$\\frac{8}{25}$吨，$\\frac{25}{39}$吨花生可以榨油多少吨？____吨",
     "answer": "8/39",
@@ -91,73 +223,73 @@
     "ref": "ape:83047"
    },
    {
-    "id": "a9",
+    "id": "a21",
     "type": "fill",
-    "stem": "小林骑自行车去郊游。去时平均每小时行24千米，$\\frac{3}{4}$小时到达。原路返回时只用了$\\frac{2}{3}$小时，返回时平均每小时行多少千米？____千米",
-    "answer": "27",
+    "stem": "小红每天用$\\frac{5}{6}$小时完成家庭作业，其中语文作业占了$\\frac{2}{5}$，语文作业用了多少时间？____时",
+    "answer": "1/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$24\\times \\frac{3}{4}\\div \\frac{2}{3}=27$",
-    "ref": "ape:1096625"
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{2}{5}=\\frac{1}{3}$",
+    "ref": "ape:73690"
    },
    {
-    "id": "a10",
+    "id": "a22",
     "type": "fill",
-    "stem": "小明家到学校有1500米，已经骑了$\\frac{7}{15}$，用了4分钟，平均每分钟骑多少米？____米",
-    "answer": "175",
+    "stem": "朝阳小学五年级共有学生135人参加植树造林活动。计划每个男生植树5棵，每个女生植树4棵，而实际上有$\\frac{1}{5}$的男生没有去，其他同学都按计划完成了自己的植树任务，同学们一共植树多少棵？____棵",
+    "answer": "540",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$1500\\times \\frac{7}{15}\\div 4=175$",
-    "ref": "ape:1025927"
+    "explain": "列式：135×4=540",
+    "ref": "ape:20806"
    },
    {
-    "id": "a11",
+    "id": "a23",
     "type": "fill",
-    "stem": "给一条$\\frac{4}{5}$千米的人行道铺地砖，4天完成了任务的一半，平均每天铺多少千米？____千米",
-    "answer": "0.1",
+    "stem": "某工厂有一堆煤共$\\frac{4}{5}$吨，用去$\\frac{2}{3}$。用去了多少吨？____吨",
+    "answer": "8/15",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{4}{5}\\times \\frac{1}{2}\\div 4=0.1$",
-    "ref": "ape:489036"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{2}{3}=\\frac{8}{15}$",
+    "ref": "ape:534097"
    },
    {
-    "id": "a12",
+    "id": "a24",
     "type": "fill",
-    "stem": "一桶油重10千克，倒出$\\frac{3}{4}$平均装到8个瓶子里。平均每个瓶子装多少千克？____千克",
-    "answer": "15/16",
+    "stem": "把$\\frac{3}{4}$吨煤平均分给4户农民，每户分得$\\frac{3}{4}$吨($\\frac{1}{4}$)，每户分得多少吨？____吨",
+    "answer": "3/16",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$10\\times \\frac{3}{4}\\div 8=\\frac{15}{16}$",
-    "ref": "ape:466309"
+    "explain": "列式：$\\frac{3}{4}\\times \\frac{1}{4}=\\frac{3}{16}$",
+    "ref": "ape:71437"
    },
    {
-    "id": "a13",
+    "id": "a25",
     "type": "fill",
-    "stem": "一辆货运车从甲港运货到乙港，每小时行65千米，$\\frac{4}{5}$小时到达。原路返回时用了$\\frac{3}{5}$小时，货轮返回时平均每小时行多少千米？____千米",
-    "answer": "260/3",
+    "stem": "每吨黄豆榨油$\\frac{13}{100}$吨，$\\frac{25}{39}$吨黄豆可以榨油多少吨？____吨",
+    "answer": "1/12",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$65\\times \\frac{4}{5}\\div \\frac{3}{5}=\\frac{260}{3}$",
-    "ref": "ape:630543"
+    "explain": "列式：$\\frac{25}{39}\\times \\frac{13}{100}=\\frac{1}{12}$",
+    "ref": "ape:420069"
    },
    {
-    "id": "a14",
+    "id": "a26",
     "type": "fill",
-    "stem": "一辆车$\\frac{1}{3}$小时行驶12千米，2小时共行驶多少千米？____千米",
-    "answer": "72",
+    "stem": "爸爸骑车去上班，每分钟行$\\frac{3}{5}$千米，他$\\frac{10}{3}$分钟共行多少千米？____千米",
+    "answer": "2",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$12\\div \\frac{1}{3}\\times 2=72$",
-    "ref": "ape:486047"
+    "explain": "列式：$\\frac{3}{5}\\times \\frac{10}{3}=2$",
+    "ref": "ape:630001"
    },
    {
-    "id": "a15",
+    "id": "a27",
     "type": "fill",
     "stem": "一辆汽车以每时45千米的速度从甲地驶往乙地，$\\frac{3}{4}$时正好走到两地的中点处，求甲、乙两地之间公路长多少千米？____千米",
     "answer": "67.5",
@@ -168,40 +300,7 @@
     "ref": "ape:626606"
    },
    {
-    "id": "a16",
-    "type": "fill",
-    "stem": "养鸡场有$\\frac{3}{4}$吨玉米需要磨成饲料。一台粉碎机$\\frac{2}{3}$小时才磨了$\\frac{1}{3}$。这台粉碎机平均每小时磨多少吨玉米？____吨",
-    "answer": "3/8",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{3}{4}\\times \\frac{1}{3}\\div \\frac{2}{3}=\\frac{3}{8}$",
-    "ref": "ape:536585"
-   },
-   {
-    "id": "a17",
-    "type": "fill",
-    "stem": "一种药片每次吃$\\frac{1}{4}$片，每天吃3次，一盒药片共24片，则这盒药共可以吃多少天？____天",
-    "answer": "32",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$24\\div (\\frac{1}{4}\\times 3)=32$",
-    "ref": "ape:24444"
-   },
-   {
-    "id": "a18",
-    "type": "fill",
-    "stem": "周村煎饼深得人们的青睐，10张煎饼重$\\frac{3}{4}$千克，每张煎饼重多少克？____克",
-    "answer": "75",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{3}{4}\\times 1000\\div 10=75$",
-    "ref": "ape:316882"
-   },
-   {
-    "id": "a19",
+    "id": "a28",
     "type": "fill",
     "stem": "学校食堂购进一批酸奶30盒，每盒有8杯，每杯酸奶$\\frac{4}{15}$升，这批酸奶共多少升？____升",
     "answer": "64",
@@ -212,51 +311,7 @@
     "ref": "ape:99179"
    },
    {
-    "id": "a20",
-    "type": "fill",
-    "stem": "一辆汽车行$1\\frac{1}{4}$千米用汽油$\\frac{1}{8}$升，这辆汽车平均每行一百千米耗油多少升？____升",
-    "answer": "10",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{1}{8}\\div 1\\frac{1}{4}\\times 100=10$",
-    "ref": "ape:224071"
-   },
-   {
-    "id": "a21",
-    "type": "fill",
-    "stem": "蜗牛每分爬行$\\frac{2}{5}$米，$\\frac{1}{2}$小时能爬行多少米？____米",
-    "answer": "12",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{2}{1}\\div 5\\times 30=12$",
-    "ref": "ape:1085855"
-   },
-   {
-    "id": "a22",
-    "type": "fill",
-    "stem": "马老师从家去学校，每分钟行$\\frac{1}{20}$千米，24分钟可以到达；如果他每分钟行$\\frac{3}{50}$千米，你知道他多少分钟可以到达吗？____分钟",
-    "answer": "20",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{1}{20}\\times 24\\div \\frac{3}{50}=20$",
-    "ref": "ape:416430"
-   },
-   {
-    "id": "a23",
-    "type": "fill",
-    "stem": "一间教室长$\\frac{32}{3}$米，宽$\\frac{27}{4}$米，教室里有55人上课，平均每人占地多少平方米？____平方米",
-    "answer": "72/55",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{32}{3}\\times \\frac{27}{4}\\div 55=\\frac{72}{55}$",
-    "ref": "ape:790069"
-   },
-   {
-    "id": "a24",
+    "id": "a29",
     "type": "fill",
     "stem": "某校共有学生1800人，其中少先队员占$\\frac{1}{3}$，少先队员中女队员占$\\frac{2}{5}$，女队员有多少人？____人",
     "answer": "240",
@@ -267,62 +322,18 @@
     "ref": "ape:880497"
    },
    {
-    "id": "a25",
-    "type": "fill",
-    "stem": "一辆汽车行$\\frac{3}{2}$千米用汽油$\\frac{1}{8}$升，这辆汽车平均每行一百千米耗油多少升？____升",
-    "answer": "25/3",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{1}{8}\\div \\frac{3}{2}\\times 100=\\frac{25}{3}$",
-    "ref": "ape:597291"
-   },
-   {
-    "id": "a26",
-    "type": "fill",
-    "stem": "某种药水每瓶可以装25毫升，现有这种药水$\\frac{1}{4}$升可以装多少瓶？____瓶",
-    "answer": "10",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{1}{4}\\times 1000\\div 25=10$",
-    "ref": "ape:302511"
-   },
-   {
-    "id": "a27",
-    "type": "fill",
-    "stem": "妈妈买回一袋重15kg的大米，每次煮$\\frac{1}{2}$kg，每天煮3次。这袋大米可以吃多少天？____天",
-    "answer": "10",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$15\\div (\\frac{1}{2}\\times 3)=10$",
-    "ref": "ape:700139"
-   },
-   {
-    "id": "a28",
-    "type": "fill",
-    "stem": "妈妈锻炼身体，沿着环湖路走一圈是$\\frac{21}{5}$千米。妈妈走2圈用了$\\frac{12}{5}$小时。算一算，妈妈平均每小时走多少千米？____千米",
-    "answer": "3.5",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{21}{5}\\times 2\\div \\frac{12}{5}=3.5$",
-    "ref": "ape:447550"
-   },
-   {
-    "id": "a29",
-    "type": "fill",
-    "stem": "一辆汽车从甲地开往乙地每小时行80千米，$\\frac{3}{4}$小时到达，原路返回时用了$\\frac{6}{7}$小时，求这辆汽车返回时每小时行多少千米？____千米",
-    "answer": "70",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$80\\times \\frac{3}{4}\\div \\frac{6}{7}=70$",
-    "ref": "ape:419098"
-   },
-   {
     "id": "a30",
+    "type": "fill",
+    "stem": "为了预防流感，洋洋妈妈买了一盒感冒冲剂共24包。儿童每次服用$\\frac{1}{48}$盒，成人每次服用$\\frac{1}{24}$盒，每日三次。洋洋每天服用多少包？____包",
+    "answer": "3/2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\times \\frac{1}{48}\\times 3=\\frac{3}{2}$",
+    "ref": "ape:875019"
+   },
+   {
+    "id": "a31",
     "type": "fill",
     "stem": "一辆汽车每小时行驶45千米，从甲地到乙地行驶了$\\frac{8}{15}$小时，正好到达了两地的中点。甲乙两地全程多少千米？____千米",
     "answer": "48",
@@ -333,7 +344,7 @@
     "ref": "ape:1201631"
    },
    {
-    "id": "a31",
+    "id": "a32",
     "type": "fill",
     "stem": "每千克花生仁约含油$\\frac{2}{5}$千克，1吨花生仁含油多少千克？____千克",
     "answer": "400",
@@ -344,7 +355,7 @@
     "ref": "ape:233929"
    },
    {
-    "id": "a32",
+    "id": "a33",
     "type": "fill",
     "stem": "爸爸、妈妈和小华喜欢喝汤。某顿晚饭平均每人喝汤$\\frac{1}{4}$升，他们三人共喝汤多少毫升？____毫升",
     "answer": "750",
@@ -353,17 +364,6 @@
     "src": "练习题库",
     "explain": "列式：$\\frac{1}{4}\\times 1000\\times 3=750$",
     "ref": "ape:152774"
-   },
-   {
-    "id": "a33",
-    "type": "fill",
-    "stem": "仓库里有180吨化肥，3天运走了$\\frac{5}{12}$，平均每天运走多少吨？____吨",
-    "answer": "25",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$180\\times \\frac{5}{12}\\div 3=25$",
-    "ref": "ape:417857"
    },
    {
     "id": "a34",
@@ -379,6 +379,17 @@
    {
     "id": "a35",
     "type": "fill",
+    "stem": "一辆汽车每小时行驶45千米，从甲地出发到乙地行驶了$1\\frac{1}{5}$小时，正好到达了两地的中点，甲乙两地相距多少千米？____千米",
+    "answer": "108",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$45\\times 1\\frac{1}{5}\\times 2=108$",
+    "ref": "ape:650937"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
     "stem": "幼儿园买来50箱酸奶，每箱8杯，每杯酸奶$\\frac{7}{25}$升。这些酸奶一共有多少升？____升",
     "answer": "112",
     "answerKind": "number",
@@ -388,51 +399,29 @@
     "ref": "ape:529078"
    },
    {
-    "id": "a36",
-    "type": "fill",
-    "stem": "从甲地去乙地，每分钟行$\\frac{2}{3}$千米，6分钟时恰好行到中点，甲乙两地的距离多少千米？____千米",
-    "answer": "8",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{2}{3}\\times 6\\div \\frac{1}{2}=8$",
-    "ref": "ape:834899"
-   },
-   {
     "id": "a37",
     "type": "fill",
-    "stem": "有12kg味精，每$\\frac{1}{20}$kg装一袋，已经包装了$\\frac{5}{6}$，已经包装了多少袋？____袋",
-    "answer": "200",
+    "stem": "书店新到一套古典名著《三国演义》，定价50元，为了促销，书店决定每套降价$\\frac{1}{5}$出售。如果买上两套，共便宜多少元？____元",
+    "answer": "20",
     "answerKind": "number",
     "difficulty": 2,
     "src": "练习题库",
-    "explain": "列式：$12\\div \\frac{1}{20}\\times \\frac{5}{6}=200$",
-    "ref": "ape:625795"
+    "explain": "列式：$50\\times \\frac{1}{5}\\times 2=20$",
+    "ref": "ape:998125"
    },
    {
     "id": "a38",
     "type": "fill",
-    "stem": "一共有240千克水果糖，每袋装$\\frac{1}{4}$kg。他们才装完了$\\frac{3}{4}$。他们已经装完了多少袋？____袋",
-    "answer": "720",
+    "stem": "一辆汽车以每小时72千米的速度从甲地到乙地，$\\frac{2}{3}$小时正好行驶到两地的中点处，甲、乙两地相距多远？____",
+    "answer": "96",
     "answerKind": "number",
     "difficulty": 2,
     "src": "练习题库",
-    "explain": "列式：$240\\div \\frac{1}{4}\\times \\frac{3}{4}=720$",
-    "ref": "ape:362723"
+    "explain": "列式：$72\\times \\frac{2}{3}\\times 2=96$",
+    "ref": "ape:1160831"
    },
    {
     "id": "a39",
-    "type": "fill",
-    "stem": "一辆汽车$\\frac{3}{4}$小时行驶60km，按这样的速度，它从甲地到乙地一共用了3小时。甲、乙两地相距多少千米？____千米",
-    "answer": "240",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$60\\div \\frac{3}{4}\\times 3=240$",
-    "ref": "ape:647917"
-   },
-   {
-    "id": "a40",
     "type": "fill",
     "stem": "一台粉碎机每小时可粉碎饲料$\\frac{1}{2}$吨，5台机器$\\frac{2}{3}$小时可粉碎饲料多少吨？____吨",
     "answer": "5/3",
@@ -441,6 +430,17 @@
     "src": "练习题库",
     "explain": "列式：$\\frac{1}{2}\\times \\frac{2}{3}\\times 5=\\frac{5}{3}$",
     "ref": "ape:196146"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "面对水资源缺乏的局面，某小区300户居民开展集体节水活动。若平均每户每月节约水$\\frac{5}{6}$吨，这个小区一年可节约水多少吨？____吨",
+    "answer": "3000",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{6}\\times 300\\times 12=3000$",
+    "ref": "ape:1206701"
    }
   ],
   "g6au01p02": [
