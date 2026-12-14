@@ -92,7 +92,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const oneSet = isFill && item.answerKind === 'set' && n === 1;
   const kpKeys = useMemo(() => { const k = item.keys || []; return oneSet && !k.includes(',') ? [...k, ','] : k; }, [item, oneSet]);
   const [active, setActive] = useState(0);
-  const [kp, setKp] = useState(() => isFill && !disabled); // 填空题直接弹出键盘，省一次点击
+  // 填空题直接弹出键盘，省一次点击；题目带图时先不弹，免得键盘盖住图（点空格再弹）
+  const [kp, setKp] = useState(() => isFill && !disabled && !item.svg && !/!\[[^\]]*\]\(/.test(item.stem || ''));
   const [sel, setSel] = useState(null);
   const [multi, setMulti] = useState([]);
   const [res, setRes] = useState(null);
