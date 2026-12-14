@@ -115,7 +115,10 @@ export async function runTool(name, args, ctx) {
     if (name === 'calc') {
       const op = args.op, e = String(args.expr || '').slice(0, 400);
       if (op === 'evaluate') return fmt(math.evaluate(e));
-      if (op === 'simplify') return math.simplify(e).toString();
+      if (op === 'simplify') {
+        // 多项式/分式先用 rationalize 展开约分（simplify 不会展开乘积），不行再用 simplify
+        try { return math.rationalize(e).toString(); } catch { return math.simplify(e).toString(); }
+      }
       if (op === 'derivative') return math.simplify(math.derivative(e, args.var || 'x')).toString();
       if (op === 'roots') {
         const node = math.rationalize(e, {}, true);
@@ -212,13 +215,14 @@ export function pickModel(ctx, lastUser) {
 }
 
 export async function callGateway(token, body) {
+  if (process.env.CHAT_MOCK === '1' && process.env.VERCEL_ENV !== 'production') return (await import('./chatmock.server.js')).mockGateway(body);
   const r = await fetch(`${GATEWAY}/chat/completions`, {
     method: 'POST',
     headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
     body: JSON.stringify(body),
   });
   const t = await r.text();
-  if (!r.ok) throw new Error(`gateway ${r.status}: ${t.slice(0, 300)}`);
+  if (!r.ok) { const e = new Error(`gateway ${r.status}: ${t.slice(0, 300)}`); e.status = r.status; throw e; }
   return JSON.parse(t);
 }
 

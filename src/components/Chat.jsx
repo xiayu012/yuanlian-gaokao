@@ -95,16 +95,17 @@ export default function Chat() {
     const c = getChatCtx();
     const mastery = c.pid && st?.pts?.[c.pid] ? (st.pts[c.pid].s === 'mastered' ? 1 : st.pts[c.pid].pL ?? 0) : undefined;
     const body = {
-      d: uid(), msgs: next.slice(-12),
+      d: uid(), msgs: next.filter(m => !m.off).slice(-12),
       ctx: { ...c, page: c.page || path, gradeName: GRADE_NAMES[st?.grade] || '', mastery },
     };
-    let reply;
+    let reply, off = false;
     try {
       const r = await fetch(asset('/api/chat'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
       const j = await r.json();
-      reply = j.text || '没收到回复，再发一次试试。';
-    } catch { reply = '网络断了，连上后再发一次。'; }
-    setMsgs(m => [...m, { r: 'a', t: reply }]);
+      reply = j.text || '没收到回复，再发一次试试。'; off = !!(j.off || j.err || j.limited);
+    } catch { reply = '网络断了，连上后再发一次。'; off = true; }
+    // 系统提示（老师不在、断网、到上限）不算对话内容，下次不发给老师
+    setMsgs(m => [...m, off ? { r: 'a', t: reply, off: true } : { r: 'a', t: reply }]);
     setBusy(false);
   };
   const start = s => {

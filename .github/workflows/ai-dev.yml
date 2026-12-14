@@ -1,0 +1,121 @@
+# AI 按学生反馈改代码：挑一条 from-chat issue → Claude 只读写文件（不能跑命令、不能上网）→ 另起一步跑校验和构建 →
+# 开一个 PR 等人审核。不会自动合并，也不会自动部署。不存任何密钥：模型通过网站的 /api/gh/llm 转发，
+# 网站用 GitHub 身份令牌认出本工作流，每天有请求上限。
+name: AI 按反馈改代码
+on:
+  schedule: [{ cron: '17 */3 * * *' }]
+  workflow_dispatch:
+    inputs:
+      issue: { description: 'issue 编号（不填就自动挑最早的一条）', required: false }
+permissions: {}
+concurrency: { group: ai-dev, cancel-in-progress: false }
+env:
+  SITE: https://willinglink.com/gaokao
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: read, issues: write, id-token: write }
+    outputs: { number: '${{ steps.p.outputs.number }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .github }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: p
+        run: node .github/scripts/ai-pick.mjs
+        env: { GITHUB_TOKEN: '${{ github.token }}', ISSUE: '${{ inputs.issue }}' }
+      - if: steps.p.outputs.number != ''
+        uses: actions/upload-artifact@v4
+        with: { name: issue, path: issue.txt }
+
+  agent:
+    needs: pick
+    if: needs.pick.outputs.number != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read, id-token: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: issue, path: /tmp/in }
+      - run: npm i -g @anthropic-ai/claude-code
+      - name: 让 Claude 改
+        env:
+          ANTHROPIC_BASE_URL: ${{ env.SITE }}/api/gh/llm
+          ANTHROPIC_DEFAULT_SONNET_MODEL: anthropic/claude-sonnet-5.5
+          ANTHROPIC_DEFAULT_OPUS_MODEL: anthropic/claude-sonnet-5.5
+          ANTHROPIC_DEFAULT_HAIKU_MODEL: anthropic/claude-haiku-5.5
+          ANTHROPIC_SMALL_FAST_MODEL: anthropic/claude-haiku-5.5
+          CLAUDE_CODE_API_KEY_HELPER_TTL_MS: '120000'
+          CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS: '1'
+          CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: '1'
+        run: |
+          mkdir -p ~/.claude
+          cp .github/scripts/oidc.mjs /tmp/oidc.mjs
+          printf '{"apiKeyHelper":"node /tmp/oidc.mjs"}' > ~/.claude/settings.json
+          { cat .github/scripts/ai-prompt.md; cat /tmp/in/issue.txt; echo; echo '</issue>'; } > /tmp/prompt.md
+          claude -p "$(cat /tmp/prompt.md)" --model sonnet --max-turns 40 \
+            --permission-mode acceptEdits \
+            --allowedTools Read Edit Write Glob Grep \
+            --disallowedTools Bash WebFetch WebSearch Task NotebookEdit \
+            > /tmp/summary.md || echo '（AI 这次没跑完）' >> /tmp/summary.md
+          cat /tmp/summary.md
+      - name: 打包改动
+        run: |
+          git add -A
+          git diff --cached --name-only > /tmp/files.txt
+          cat /tmp/files.txt
+          if grep -Eq '^(\.github/|package(-lock)?\.json$|vercel\.json$|next\.config\.mjs$|src/app/api/|src/lib/.*\.server\.js$)' /tmp/files.txt; then
+            echo '改了不允许的文件，丢弃' | tee -a /tmp/summary.md; git reset -q --hard; : > /tmp/files.txt
+          fi
+          git diff --cached --binary > /tmp/agent.patch || true
+          cp /tmp/summary.md /tmp/files.txt /tmp/agent.patch .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: change
+          path: |
+            summary.md
+            files.txt
+            agent.patch
+
+  test:
+    needs: agent
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: read }
+    outputs: { result: '${{ steps.t.outputs.result }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: change, path: /tmp/change }
+      - id: t
+        run: |
+          if [ ! -s /tmp/change/agent.patch ]; then echo 'result=没有改动' >> "$GITHUB_OUTPUT"; exit 0; fi
+          git apply /tmp/change/agent.patch
+          if npm ci && npm run validate && npm run build; then echo 'result=通过（内容校验 + 构建）' >> "$GITHUB_OUTPUT"
+          else echo 'result=没通过，见本次运行日志' >> "$GITHUB_OUTPUT"; fi
+
+  pr:
+    needs: [pick, agent, test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { contents: write, pull-requests: write, issues: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: change, path: /tmp/change }
+      - run: node .github/scripts/ai-pr.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ISSUE: ${{ needs.pick.outputs.number }}
+          TEST: ${{ needs.test.outputs.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

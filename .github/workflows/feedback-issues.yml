@@ -1,0 +1,22 @@
+# 每 30 分钟把学生在“问老师”里提的建议开成 issue。不存任何密钥：网站用 GitHub 的身份令牌认出本工作流。
+name: 聊天反馈转 issue
+on:
+  schedule: [{ cron: '*/30 * * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  id-token: write
+concurrency: { group: feedback-issues, cancel-in-progress: false }
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false, sparse-checkout: .github }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node .github/scripts/feedback-issues.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
