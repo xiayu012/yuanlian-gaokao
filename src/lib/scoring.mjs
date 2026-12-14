@@ -5,7 +5,7 @@ const STEPS_TOTAL = { 1: 10, 2: 13, 3: 17 };
 export function stepsTotal(q) {
   const parts = q.parts || [];
   if (parts.length && parts.every(p => p.score != null)) return parts.reduce((s, p) => s + Number(p.score), 0);
-  return q.score || STEPS_TOTAL[q.difficulty || 2] || 13;
+  return q.score || q.pts || STEPS_TOTAL[q.difficulty || 2] || 13; // 真题带卷面分 pts
 }
 // 每一问的分值：写了 score 用 score，否则把总分按整数平分（余数给后面的问）
 export function partScores(q) {
