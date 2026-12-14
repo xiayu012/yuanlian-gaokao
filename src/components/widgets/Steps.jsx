@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
 import Keypad from '../Keypad';
-import { itemKeys, sortKeys, valueHtml } from '@/lib/mathinput';
+import { itemKeys, sortKeys, valueHtml, completeGroups } from '@/lib/mathinput';
 import s from './widgets.module.css';
 import Rich from '../Rich';
 import { keyed, Submit, useMode, cx } from './common';
@@ -96,7 +96,7 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
   const keys = useMemo(() => {
     const set = new Set(q.keys || []);
     for (const p of parts) if (!p.type || p.type === 'fill') itemKeys(p, set);
-    return sortKeys(set);
+    return sortKeys(completeGroups(set));
   }, [parts]);
   const [done, setDone] = useState(false);
   const { ro } = useMode({ disabled, solution, value }, done);

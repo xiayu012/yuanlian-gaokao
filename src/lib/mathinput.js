@@ -38,6 +38,16 @@ export const sortKeys = arr => [...arr].sort((a, b) => {
   return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
 });
 
+// 成组的键要么全给要么不给：只给 ] 不给 [ 等于提示了答案，也让学生没法写别的区间
+const GROUPS = [['(', ')', '[', ']', ',', '∞'], ['<', '>', '≤', '≥']];
+export function completeGroups(s) {
+  const iv = ['[', ']', '∞', '∪'].some(k => s.has(k)) || (s.has('(') && s.has(','));
+  if (iv) GROUPS[0].forEach(k => s.add(k));
+  if (GROUPS[1].some(k => s.has(k))) GROUPS[1].forEach(k => s.add(k));
+  if (iv && s.has('∞')) s.add('-');
+  return s;
+}
+
 const keyCache = new Map();
 // 同一个知识点所有填空题（含模板随机生成的样本）答案用到的字符的并集——不会泄露某一道题的答案
 export function pointKeys(p) {
@@ -54,6 +64,7 @@ export function pointKeys(p) {
   for (const t of p.templates || []) {
     for (let i = 0; i < 12; i++) { try { const g = genFromTemplate(t); if (g) answerKeys(g.answer, s); } catch { break; } }
   }
+  completeGroups(s);
   const arr = sortKeys(s);
   keyCache.set(p.id, arr);
   return arr;
