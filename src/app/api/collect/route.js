@@ -1,9 +1,9 @@
 import { NextResponse } from 'next/server';
-import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { waitUntil } from '@vercel/functions';
 import { q, hasDB } from '@/lib/db.server';
+import { session, sign, UA } from '@/lib/bili.server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -11,29 +11,6 @@ export const maxDuration = 300;
 // 资源收集（维护用，需密钥）：在 B 站搜每个知识点的讲解视频，按口碑信号过滤、给默认排序；
 // 再找百度百科词条作为图文资源。只存链接，不存内容。结果存进独立库的 resources 表。
 const GRADE_Q = ['', '一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级', '高一', '高二', '高三'];
-const MIX = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5, 49, 33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13, 37, 48, 7, 16, 24, 55, 40, 61, 26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36, 20, 34, 44, 52];
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
-let sess = null;
-async function session() {
-  if (sess && Date.now() - sess.at < 20 * 60e3) return sess;
-  const home = await fetch('https://www.bilibili.com/', { headers: { 'user-agent': UA } });
-  const set = home.headers.getSetCookie?.() || [];
-  let cookie = set.map(c => c.split(';')[0]).join('; ');
-  try {
-    const spi = await (await fetch('https://api.bilibili.com/x/frontend/finger/spi', { headers: { 'user-agent': UA } })).json();
-    if (spi?.data?.b_3) cookie += `; buvid3=${spi.data.b_3}; buvid4=${encodeURIComponent(spi.data.b_4 || '')}`;
-  } catch {}
-  const nav = await (await fetch('https://api.bilibili.com/x/web-interface/nav', { headers: { 'user-agent': UA, cookie } })).json();
-  const k = u => u.split('/').pop().split('.')[0];
-  const raw = k(nav.data.wbi_img.img_url) + k(nav.data.wbi_img.sub_url);
-  sess = { cookie, mixin: MIX.map(i => raw[i]).join('').slice(0, 32), at: Date.now() };
-  return sess;
-}
-function sign(params, mixin) {
-  const p = { ...params, wts: Math.floor(Date.now() / 1000) };
-  const q = Object.keys(p).sort().map(k => `${encodeURIComponent(k)}=${encodeURIComponent(String(p[k]).replace(/[!'()*]/g, ''))}`).join('&');
-  return q + '&w_rid=' + crypto.createHash('md5').update(q + mixin).digest('hex');
-}
 const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, ' ').trim();
 const dur = s => String(s || '0').split(':').reduce((a, b) => a * 60 + (+b || 0), 0);
 async function biliSearch(keyword) {
@@ -77,7 +54,7 @@ async function collectUnit(unit) {
   const add = (pid, v, kws) => {
     if (seen.has(v.bvid)) return; seen.add(v.bvid);
     items.push({ id: 'bv:' + v.bvid, pid, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
-      embed: `https://player.bilibili.com/player.html?bvid=${v.bvid}&autoplay=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
+      embed: `https://player.bilibili.com/player.html?isOutside=true&bvid=${v.bvid}&p=1&autoplay=0&danmaku=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
       signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, score: vscore(v, kws) });
   };
   for (const p of unit.points) {

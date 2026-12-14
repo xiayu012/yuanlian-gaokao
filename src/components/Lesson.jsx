@@ -45,6 +45,45 @@ function splitLesson(md) {
   return out;
 }
 
+// B 站外链播放器：用新版（isOutside，手机上也能放）、不弹幕、不自动播；
+// 加载那几秒先显示“正在加载”，不让人对着一块黑屏；下面始终有“去哔哩哔哩看”兜底。
+const bvOf = it => (it?.id?.startsWith('bv:') ? it.id.slice(3) : (it?.embed?.match(/bvid=(BV\w+)/) || [])[1]);
+export function embedSrc(it) {
+  const bv = bvOf(it);
+  return bv ? `https://player.bilibili.com/player.html?isOutside=true&bvid=${bv}&p=1&autoplay=0&danmaku=0&high_quality=1` : it.embed;
+}
+export function appUrl(it) {
+  const bv = bvOf(it);
+  if (!bv) return it.url;
+  const mobile = typeof navigator !== 'undefined' && /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent);
+  return mobile ? `https://m.bilibili.com/video/${bv}` : `https://www.bilibili.com/video/${bv}/`;
+}
+function VideoOverlay({ it, canSwap, onClose, onSwap, onBroken }) {
+  const [ready, setReady] = useState(false);
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    setReady(false); setSlow(false);
+    const t = setTimeout(() => setSlow(true), 9000);
+    return () => clearTimeout(t);
+  }, [it.id]);
+  const loaded = () => setTimeout(() => setReady(true), 2500);
+  return (
+    <div className="ov" role="dialog" aria-label="视频">
+      <button type="button" className="ov-x" aria-label="关闭视频" onClick={onClose}>×</button>
+      <div className="player">
+        <iframe key={it.id} src={embedSrc(it)} onLoad={loaded} allowFullScreen allow="fullscreen; picture-in-picture; encrypted-media; autoplay" referrerPolicy="strict-origin-when-cross-origin" title={it.title} />
+        {!ready && <div className="ov-ld">{slow ? '视频加载有点慢，可以点下面去哔哩哔哩看' : '视频加载中…'}</div>}
+      </div>
+      <div className="ov-t">{it.title}</div>
+      <a className="ov-go" href={appUrl(it)} target="_blank" rel="noopener noreferrer">放不出来？去哔哩哔哩看</a>
+      <div className="ov-m">
+        {canSwap && <button type="button" onClick={onSwap}>换一个</button>}
+        <button type="button" onClick={onBroken}>这个放不了</button>
+      </div>
+    </div>
+  );
+}
+
 function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
   const [res, setRes] = useState(null);     // 已排序的资源
   const [cur, setCur] = useState(null);     // 当前推荐的资源
@@ -95,11 +134,13 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
     logEvent({ k: 'open', pid, r: it.id, type: it.type });
   };
   const shown = (res || []).filter(x => !hidden.includes(x.id));
-  const broken = it => {
+  // 放不出来：记一笔（很多人都这么说的视频会被整体拿掉），马上换下一个接着放
+  const broken = (it, keepPlaying) => {
     setHidden(h => [...h, it.id]); logEvent({ k: 'dead', pid, r: it.id });
     const rest = shown.filter(x => x.id !== it.id);
-    setCur(rest.find(x => x.embed) || rest[0] || null);
-    setPlaying(false);
+    const nx = rest.find(x => x.embed) || rest[0] || null;
+    setCur(nx);
+    setPlaying(!!(keepPlaying && nx?.embed));
   };
   const swap = () => {
     if (shown.length < 2) return;
@@ -198,15 +239,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
         </BottomBar>
       )}
       {playing && cur?.embed && (
-        <div className="ov" role="dialog" aria-label="视频">
-          <button type="button" className="ov-x" aria-label="关闭视频" onClick={() => setPlaying(false)}>×</button>
-          <div className="player"><iframe src={cur.embed} allowFullScreen referrerPolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation" title={cur.title} /></div>
-          <div className="ov-m">
-            {shown.length > 1 && <button type="button" onClick={swapPlay}>换一个</button>}
-            <a href={cur.url} target="_blank" rel="noopener noreferrer">原网页</a>
-            <button type="button" onClick={() => broken(cur)}>打不开</button>
-          </div>
-        </div>
+        <VideoOverlay it={cur} canSwap={shown.length > 1} onClose={() => setPlaying(false)} onSwap={swapPlay} onBroken={() => broken(cur, true)} />
       )}
     </>
   );
