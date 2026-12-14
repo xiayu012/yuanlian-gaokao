@@ -39,10 +39,14 @@ const HINT = /[（(][^（）()]*(逗号|隔开)[^（）()]*[）)]/g;
 const MATH_SPLIT = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/;
 
 // 题干里的 ____ 换成可点的空格：空格数 = 要填的值数时一一对应；只有一处 ____ 但要填几个值时，在那里放一组空格
+function countBlanks(stem) {
+  let blanks = 0;
+  String(stem || '').replace(HINT, '').split(MATH_SPLIT).forEach((s, i) => { if (i % 2 === 0) blanks += (s.match(/_{2,}/g) || []).length; });
+  return blanks;
+}
 function buildStem(stem, n) {
   const segs = String(stem || '').replace(HINT, '').split(MATH_SPLIT);
-  let blanks = 0;
-  segs.forEach((s, i) => { if (i % 2 === 0) blanks += (s.match(/_{2,}/g) || []).length; });
+  const blanks = countBlanks(stem);
   let mode = 'below';
   if (blanks === n && n > 0) mode = 'each';
   else if (blanks === 1 && n > 1) mode = 'group';
@@ -82,8 +86,11 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const W = WIDGETS?.[item.type];
   const isChoice = item.type === 'choice', isMulti = item.type === 'multi';
   const isFill = !W && !isChoice && !isMulti;
-  const n = isFill ? slotCount(item) : 0;
+  const n = isFill ? slotCount(item, countBlanks(item.stem)) : 0;
   const [slots, setSlots] = useState(() => Array(n).fill(''));
+  // 解集类题目只给一个空（不提前告诉有几个解），键盘上要有逗号
+  const oneSet = isFill && item.answerKind === 'set' && n === 1;
+  const kpKeys = useMemo(() => { const k = item.keys || []; return oneSet && !k.includes(',') ? [...k, ','] : k; }, [item, oneSet]);
   const [active, setActive] = useState(0);
   const [kp, setKp] = useState(() => isFill && !disabled); // 填空题直接弹出键盘，省一次点击
   const [sel, setSel] = useState(null);
@@ -197,7 +204,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const slotHtml = i => {
     const v = slots[i] || '';
     const cls = ['slot', v ? '' : 'empty', !res && i === active ? 'on' : '', res ? `done ${res}` : ''].filter(Boolean).join(' ');
-    return `<span class="${cls}" data-slot="${i}" role="button" tabindex="0">${v ? valueHtml(v) : ''}${!res && i === active ? '<i class="caret"></i>' : ''}</span>`;
+    const ph = !v && oneSet ? '<span class="ph">几个答案用逗号隔开</span>' : '';
+    return `<span class="${cls}" data-slot="${i}" role="button" tabindex="0">${v ? valueHtml(v) : ph}${!res && i === active ? '<i class="caret"></i>' : ''}</span>`;
   };
   const group = () => Array.from({ length: n }, (_, i) => slotHtml(i)).join('<span class="sep">,</span>');
   let html = stem.html;
@@ -285,7 +293,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
         <BottomBar><button type="button" className="btn" onClick={() => (isFill ? ok() : submit())}>确定</button></BottomBar>
       )}
       {isFill && !res && (
-        <Keypad open={kp} keys={item.keys || []} onKey={type} onBack={back} onOk={ok} okLabel={okLabel} onClose={() => setKp(false)} />
+        <Keypad open={kp} keys={kpKeys} onKey={type} onBack={back} onOk={ok} okLabel={okLabel} onClose={() => setKp(false)} />
       )}
     </div>
   );

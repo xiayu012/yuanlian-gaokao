@@ -4,19 +4,21 @@ import { genFromTemplate } from './templates.mjs';
 import { displayAnswer } from './check.mjs';
 import { parseSet, setToIneq } from './widgets.mjs';
 
-export const ORDER = ['-', '<', '>', '≤', '≥', '≠', '且', '或', '.', '/', '√', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '^', '(', ')', '[', ']', ',', '∞', '∪', '+', '×'];
+export const ORDER = ['-', '.', '/', '√', '^', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '+', '×', '(', ')', '[', ']', ',', '∞', '∪', '<', '>', '≤', '≥', '≠', '且', '或'];
 
 // 一个答案字符串里用到的非数字字符（学生要输入它们）
 export function answerKeys(ans, out = new Set()) {
   let t = String(ans ?? '')
+    .replace(/exp\(/g, 'E^(')
     .replace(/sqrt\(([0-9.]+|[a-z])\)/g, '√$1')
     .replace(/sqrt\(/g, '√(')
     .replace(/pi/g, 'π');
-  if (/[a-zA-Zπ)]\*[a-zA-Z(√]/.test(t)) out.add('×');
+  // 函数名整个作为一个键（ln、sin…），先于去掉乘号处理，免得 a*log(a) 变成 alog( 认不出 log
+  t = t.replace(/(?<![a-z])(log|ln|sin|cos|tan|abs)\(/g, (_, f) => { if (f !== 'abs') out.add(f === 'log' ? 'ln' : f); out.add('('); out.add(')'); return '('; });
+  // 乘号省不掉的地方要给 × 键：后面跟数字（2×3ⁿ⁻¹），或字母/括号/π 后面跟字母、括号、根号
+  if (/\*[0-9.]/.test(t) || /[a-zA-Zπ)]\*[a-zA-Z(√]/.test(t)) out.add('×');
   if (/^[\[(]/.test(t) && t.includes(',')) out.add(','); // 区间 [1,3) 要输逗号
-  t = t.replace(/\*/g, '');
-  // 函数名整个作为一个键（ln、sin…），自然常数 E 用 e 键
-  t = t.replace(/(?<![a-z])(log|ln|sin|cos|tan)\(/g, (_, f) => { out.add(f === 'log' ? 'ln' : f); out.add(')'); return ''; }).replace(/E/g, 'e');
+  t = t.replace(/\*/g, '').replace(/E/g, 'e');
   for (const c of t) if (!/[0-9,\s]/.test(c)) out.add(c);
   return out;
 }
@@ -39,31 +41,44 @@ export const sortKeys = arr => [...arr].sort((a, b) => {
 });
 
 // 成组的键要么全给要么不给：只给 ] 不给 [ 等于提示了答案，也让学生没法写别的区间
-const GROUPS = [['(', ')', '[', ']', ',', '∞'], ['<', '>', '≤', '≥']];
+const GROUPS = [['(', ')', '[', ']', ',', '∞'], ['<', '>', '≤', '≥'], ['sin', 'cos', 'tan']];
 export function completeGroups(s) {
   const iv = ['[', ']', '∞', '∪'].some(k => s.has(k)) || (s.has('(') && s.has(','));
   if (iv) GROUPS[0].forEach(k => s.add(k));
-  if (GROUPS[1].some(k => s.has(k))) GROUPS[1].forEach(k => s.add(k));
+  for (const g of GROUPS.slice(1)) if (g.some(k => s.has(k))) g.forEach(k => s.add(k));
   if (iv && s.has('∞')) s.add('-');
   // 答案是含字母的式子（如 3x−2）：加减号、括号都给，不让键盘暴露符号，也能写 3(x−1)
-  if ([...s].some(k => /^[a-zA-Z]$/.test(k) && k !== 'e')) ['+', '-', '(', ')'].forEach(k => s.add(k));
+  if ([...s].some(k => /^[a-zA-Z]$/.test(k) && k !== 'e')) ['+', '-', '×', '(', ')'].forEach(k => s.add(k));
   if (s.has('(') || s.has(')')) { s.add('('); s.add(')'); }
   return s;
 }
 
+// 每个学段一套固定的键：同一学段所有题的键盘长得一样，键盘本身不透露答案里有没有分数、根号、π、负号……
+// 学段按人教版课程：小学低年级只用整数；三年级起有小数、分数；六年级下学负数；
+// 初一上学乘方和整式；初一下起有实数（根号）、不等式（解集写成 x>2、x<-1 或 x>3）、圆周率；高中再加区间、并集、e、ln。
+export function baseKeys(pid) {
+  const m = String(pid || '').match(/^g(\d+)([ab])?/);
+  if (!m) return [];
+  const g = +m[1], late = m[2] === 'b';
+  if (g <= 2) return [];
+  if (g <= 5) return ['.', '/'];
+  if (g === 6) return late ? ['-', '.', '/'] : ['.', '/'];
+  if (g === 7 && !late) return ['-', '.', '/', '^', '(', ')', '+'];
+  if (g <= 9) return ['-', '.', '/', '√', '^', 'π', '(', ')', '+', '<', '>', '≤', '≥', '≠', '且', '或'];
+  return ['-', '.', '/', '√', 'π', '^', '(', ')', '+', '×', '[', ']', ',', '∞', '∪', 'e', 'ln'];
+}
+
 const keyCache = new Map();
-// 同一个知识点所有填空题（含模板随机生成的样本）答案用到的字符的并集——不会泄露某一道题的答案
+// 键盘 = 学段固定键 + 这个知识点所有填空题（含模板随机生成的样本）用到的其他符号（如题目里的字母）
 export function pointKeys(p) {
   if (!p) return [];
   if (keyCache.has(p.id)) return keyCache.get(p.id);
-  const s = new Set();
+  const s = new Set(baseKeys(p.id));
   const add = q => itemKeys(q, s);
   for (const q of p.questions || []) {
     if (q.type === 'fill') add(q);
     if (q.type === 'steps') for (const part of q.parts || []) if (!part.type || part.type === 'fill') add(part);
   }
-  // 学过负数（初一起）后负号键一直在，不让键盘暴露答案的正负
-  if (+((p.id || '').match(/^g(\d+)/) || [])[1] >= 7) s.add('-');
   for (const t of p.templates || []) {
     for (let i = 0; i < 12; i++) { try { const g = genFromTemplate(t); if (g) answerKeys(g.answer, s); } catch { break; } }
   }
@@ -73,12 +88,14 @@ export function pointKeys(p) {
   return arr;
 }
 
-// 几个空：tuple/set 每个值一个空，学生不用输入逗号
-export function slotCount(item) {
+// 几个空：tuple 每个值一个空；set（解集、所有的值）只有题目里本来就画了几个空时才分开，
+// 否则只给一个空、用逗号隔开——空格的个数不能先告诉学生有几个解
+export function slotCount(item, blanks = null) {
   const k = item.answerKind;
   if (k !== 'tuple' && k !== 'set') return 1;
-  if (Array.isArray(item.answer)) return item.answer.length;
-  return Math.max(1, String(item.answer).split(',').filter(x => x !== '').length);
+  const n = Array.isArray(item.answer) ? item.answer.length : Math.max(1, String(item.answer).split(',').filter(x => x !== '').length);
+  if (k === 'set' && blanks != null && blanks !== n) return 1;
+  return n;
 }
 
 // 输入串 → LaTeX（分数竖排、根号、乘方）
