@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useApp, logEvent } from '@/lib/store';
-import { createPlacement, placementNext, placementRecord, applyPlacement, markSeen } from '@/lib/engine.mjs';
+import { createPlacement, placementNext, placementRecord, applyPlacement, markSeen, nextLesson } from '@/lib/engine.mjs';
 import { makeItem, Question } from '@/components/Practice';
 import { gradeTerm } from '@/lib/labels';
 import { Progress, BottomBar, Loading } from '@/components/ui';
@@ -23,8 +23,9 @@ export default function Placement() {
     const idx = placementNext(pl.current);
     if (idx === null) {
       const first = pl.current.lo;
-      update(s => applyPlacement(s, graph, first));
-      setResult(first); logEvent({ k: 'placed', unit: first, g: st.grade, n: pl.current.asked });
+      let nl = null;
+      update(s => { applyPlacement(s, graph, first); nl = nextLesson(s, graph); });
+      setResult({ first, nl }); logEvent({ k: 'placed', unit: first, g: st.grade, n: pl.current.asked });
       return;
     }
     const u = graph.units[idx];
@@ -42,11 +43,13 @@ export default function Placement() {
 
   if (!graph || !st) return <Loading />;
   if (result !== null) {
-    const u = graph.units[result];
+    // 起点 = 系统排的第一节新课（基础课都会了就是高考题型课）
+    const p = result.nl;
+    const where = p ? (p.kind === 'type' ? `高考题型 · ${p.title}` : `${gradeTerm(p.unit)} · ${p.unit.title}`) : '全部学完了';
     return (
       <div className="center">
         <div className="line">起点</div>
-        <div className="ask">{u ? `${gradeTerm(u)} · ${u.title}` : '全部学完了'}</div>
+        <div className="ask">{where}</div>
         <BottomBar><button type="button" className="btn" onClick={() => router.push('/go')}>开始</button></BottomBar>
       </div>
     );

@@ -179,6 +179,8 @@ export function applyPlacement(st, graph, firstUnknownUnit, now = Date.now()) {
   for (let i = 0; i < firstUnknownUnit; i++) {
     const dist = firstUnknownUnit - i; // 越靠近当前位置的越早抽查
     units[i].points.forEach((p, j) => {
+      // 题型课（高考通法）定级测不到，不能跳过，照常上课
+      if (p.kind === 'type') return;
       const r = st.pts[p.id];
       if (r && (r.s === 'mastered' || r.s === 'learning')) return;
       // 离当前位置近的单元：几天内抽查确认；远的：一个月后抽查一次，答对就直接算掌握
@@ -203,7 +205,7 @@ export function buildTimetable(st, graph, days = 14, now = Date.now()) {
   if (isWeekend(d)) adv();
   const band = bandOf(st, graph);
   for (const p of order) {
-    if (p.unit.seq < (st.startSeq || 0)) continue;
+    if (p.unit.seq < (st.startSeq || 0) && p.kind !== 'type') continue;
     if (p.kind === 'type' && p.band > band) continue;
     const periods = Math.max(1, Math.round(p.unit.hours / p.unit.points.length));
     for (let k = 0; k < periods; k++) { slots.push({ date: d, pid: p.id, part: k + 1, of: periods }); adv(); }
@@ -230,10 +232,10 @@ export function predictScore(st, graph) {
   for (const u of graph.units) {
     if (!u.gaokao) continue;
     let m = 0, ev = 0;
-    // 定级时推断"会"的点（placed）不算分，复习中亲手做对确认后才算——分数只能靠真实作答涨
     // 题型课按 2 倍权重算（高考提分主要靠题型）
     let wsum = 0;
-    for (const p of u.points) { const w = p.kind === 'type' ? 2 : 1; const r = st.pts[p.id]; m += w * (r && r.s !== 'new' && r.s !== 'placed' ? r.pL : 0); wsum += w; ev += r ? r.n : 0; }
+    // 定级答对推断会的点先按一半算，复习时亲手做对确认后才算满
+    for (const p of u.points) { const w = p.kind === 'type' ? 2 : 1; const r = st.pts[p.id]; m += w * (!r || r.s === 'new' ? 0 : r.s === 'placed' ? 0.5 * r.pL : r.pL); wsum += w; ev += r ? r.n : 0; }
     m /= wsum || 1;
     // 用真题作答校准：做过 3 道以上真题后，掌握度掺进真题正确率
     const re = st.real?.[u.id];
