@@ -22,12 +22,12 @@ export function mapLayout(units) {
   const ud = new Map();
   const depth = u => { if (ud.has(u.id)) return ud.get(u.id); ud.set(u.id, 0); let d = 0; for (const pu of u.prereq || []) { const v = uById.get(pu); if (v) d = Math.max(d, depth(v) + 1); } ud.set(u.id, d); return d; };
   units.forEach(depth);
-  const nodes = pts.map((p, i) => { const u = unitOf.get(p.id); const k = u.points.indexOf(p); return { i, ty: -(ud.get(u.id) * 70 + k * 22), x: ((u.seq * 37) % 400) - 200, y: -(ud.get(u.id) * 70 + k * 22) }; });
+  const nodes = pts.map((p, i) => { const u = unitOf.get(p.id); const k = u.points.indexOf(p); return { i, ty: -(ud.get(u.id) * 150 + k * 46), x: ((u.seq * 37) % 400) * 2 - 400, y: -(ud.get(u.id) * 150 + k * 46) }; });
   let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
   const sim = forceSimulation(nodes).randomSource(rnd)
-    .force('link', forceLink(E.map(([s, t]) => ({ source: s, target: t }))).distance(34).strength(0.6))
-    .force('charge', forceManyBody().strength(-45).distanceMax(220))
-    .force('collide', forceCollide(13))
+    .force('link', forceLink(E.map(([s, t]) => ({ source: s, target: t }))).distance(72).strength(0.6))
+    .force('charge', forceManyBody().strength(-170).distanceMax(450))
+    .force('collide', forceCollide(30))
     .force('x', forceX(0).strength(0.015))
     .force('y', forceY(d => d.ty).strength(0.12))
     .stop();

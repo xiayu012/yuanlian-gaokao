@@ -10,7 +10,7 @@ import { nextLesson, known } from '@/lib/engine.mjs';
 import { Loading } from '@/components/ui';
 
 const STATE_NAME = { mastered: '已掌握', placed: '已掌握', learning: '在学', cur: '现在学', next: '接下来', ghost: '' };
-const short = t => (t.length > 9 ? t.slice(0, 8) + '…' : t);
+const short = t => (t.length > 7 ? t.slice(0, 6) + '…' : t);
 
 export default function MapPage() {
   const { graph, st } = useApp() || {};
@@ -46,13 +46,13 @@ export default function MapPage() {
   useEffect(() => {
     if (!data || !svgRef.current) return;
     const svg = select(svgRef.current);
-    const z = d3zoom().scaleExtent([0.15, 3]).on('zoom', e => {
+    const z = d3zoom().scaleExtent([0.06, 3]).on('zoom', e => {
       gRef.current?.setAttribute('transform', e.transform.toString());
       setK(e.transform.k);
     });
     svg.call(z).on('dblclick.zoom', null);
     zRef.current = z;
-    center(data.cur ? 1.3 : null);
+    center(data.cur ? 1 : null);
     return () => svg.on('.zoom', null);
   }, [data]); // eslint-disable-line
 
@@ -75,7 +75,7 @@ export default function MapPage() {
 
   if (!graph || !st) return <Loading />;
   if (!data) return <Loading />;
-  const label = id => { const s = data.state[id]; return s === 'cur' || sel === id || (k >= 1.1 && (s === 'next' || s === 'learning')) || (k >= 1.7 && s !== 'ghost'); };
+  const label = id => { const s = data.state[id]; return s === 'cur' || sel === id || (k >= 0.5 && (s === 'next' || s === 'learning')) || (k >= 0.8 && s !== 'ghost'); };
   const r = s => (s === 'cur' ? 11 : s === 'ghost' ? 4 : 8);
   return (
     <div className="kmap">
@@ -104,7 +104,7 @@ export default function MapPage() {
         </g>
       </svg>
       <div className="kmap-ctl">
-        <button type="button" onClick={() => center(1.3)}>回到现在</button>
+        <button type="button" onClick={() => center(1)}>回到现在</button>
         <button type="button" onClick={() => center(null)}>看全图</button>
       </div>
       {sel && (
