@@ -13,9 +13,15 @@ export function renderRich(src, inline = false) {
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
   // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首
   // 长公式（nwl）内部仍可在运算符处换行：换行与否看两侧的最近公共祖先，公式内部是 katex-html（可换），公式和标点之间是 nw（不换）
-  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => `<span class="${short[+i] ? 'nw' : 'nw nwl'}">${math[+i]}${p}</span>`);
+  // 长公式外面包 nw 不够（浏览器仍会在公式末尾和标点之间断行），所以把标点放进公式最后一段 base 里
+  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => short[+i] ? `<span class="nw">${math[+i]}${p}</span>` : `<span class="nwl">${glue(math[+i], p)}</span>`);
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
+}
+function glue(m, p) {
+  let at = m.length;
+  for (let n = 0; n < 3; n++) { at = m.lastIndexOf('</span>', at - 1); if (at < 0) return m + p; }
+  return m.slice(0, at) + `<span class="kp">${p}</span>` + m.slice(at);
 }
 // 手机上行内分数太小：含分数的行内公式按课本习惯用正常大小排
 function k(tex, display) {

@@ -19,7 +19,7 @@ const FEATURES = [
   { n: 10, name: '课表按重点高中节奏', what: '高三按一轮（9~2 月）、二轮（3~4 月）、三轮（5~6 月）排', preset: 's2', href: '/schedule' },
   { n: 11, name: '计算专项', what: '高中每天一组限时短计算（求导、韦达、三角化简）', preset: 'g10', href: '/go' },
   { n: 12, name: '整卷实战', what: '二轮每两周、三轮每周一套：用还没做过的新高考真卷，120 分钟，做完看分和时间分配', preset: 's3', mod: 'paperNow', href: '/go' },
-  { n: 13, name: '按方法刷高考真题', what: '13187 道往年真题按 181 个方法归类，挑还没练熟的方法出一道；做完看老师式拆解（套路、思路、易错、快法）', preset: 's2', mod: 'drillNow', href: '/go' },
+  { n: 13, name: '按方法刷高考真题', what: '1.3 万道往年真题按 181 个方法归类，挑还没练熟的方法出一道；做完看老师式拆解（套路、思路、易错、快法）', preset: 's2', mod: 'drillNow', href: '/go' },
   { n: 14, name: '错型重做', what: '某个方法做错，3 天后换一道同方法的别的真题；连对且够快才算熟，之后间隔复习', preset: 's2', mod: 'drillRedo', href: '/go' },
 ];
 
