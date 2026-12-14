@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { waitUntil } from '@vercel/functions';
 import { q, hasDB, kvGet, kvSet } from '@/lib/db.server';
-import { checkVideo } from '@/lib/bili.server';
+import { checkVideo, lessonLike } from '@/lib/bili.server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -54,6 +54,8 @@ export async function GET(req) {
     for (const it of items) {
       if (it.type !== 'video' || !it.id?.startsWith('bv:')) { keep.push(it); continue; }
       const bvid = it.id.slice(3);
+      const off = lessonLike(it.title, null);
+      if (off) { state.dead[bvid] = off; removed++; changed = true; continue; }
       const last = state.checked[bvid];
       if (last && last > day) { keep.push(it); continue; }
       if (Date.now() - t0 > 200e3) { left++; keep.push(it); continue; }

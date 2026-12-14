@@ -2,8 +2,8 @@ import { NextResponse } from 'next/server';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { waitUntil } from '@vercel/functions';
-import { q, hasDB } from '@/lib/db.server';
-import { session, sign, UA } from '@/lib/bili.server';
+import { q, hasDB, kvGet } from '@/lib/db.server';
+import { session, sign, UA, lessonLike } from '@/lib/bili.server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -26,7 +26,7 @@ async function biliSearch(keyword) {
 }
 // 口碑过滤：播放量、收藏率、时长合理、标题和知识点相关
 function goodVideo(v, kws) {
-  if (v.duration < 120 || v.duration > 3 * 3600) return false;
+  if (v.duration < 120 || v.duration > 3 * 3600 || lessonLike(v.title, v.duration)) return false;
   const rel = kws.some(k => k && v.title.includes(k));
   if (!rel) return false;
   const favRate = v.plays ? v.favs / v.plays : 0;
@@ -47,12 +47,12 @@ async function baike(term) {
   } catch { return null; }
 }
 
-async function collectUnit(unit) {
+async function collectUnit(unit, dead = {}) {
   const g = GRADE_Q[unit.grade];
   const items = []; const errors = [];
   const seen = new Set();
   const add = (pid, v, kws) => {
-    if (seen.has(v.bvid)) return; seen.add(v.bvid);
+    if (seen.has(v.bvid) || dead[v.bvid]) return; seen.add(v.bvid);
     items.push({ id: 'bv:' + v.bvid, pid, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
       embed: `https://player.bilibili.com/player.html?isOutside=true&bvid=${v.bvid}&p=1&autoplay=0&danmaku=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
       signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, score: vscore(v, kws) });
@@ -105,9 +105,10 @@ export async function GET(req) {
   const stale = Date.now() - 30 * 864e5;
   const pending = graph.units.filter(u => (only ? u.id === only : !done.has(u.id) || done.get(u.id) < stale));
   const out = [];
+  const dead = (await kvGet('vcheck:state'))?.dead || {}; // 体检判过放不了/不是讲课的，不再收回来
   for (const unit of pending) {
     if (Date.now() - t0 > 180e3) break;
-    const { items, errors } = await collectUnit(unit);
+    const { items, errors } = await collectUnit(unit, dead);
     const videos = items.filter(i => i.type === 'video').length;
     // 视频全军覆没（多半是被限流）：记一笔，但把时间往前拨，让它明天重试
     const at = !videos && errors.length ? new Date(Date.now() - 29 * 864e5) : new Date();

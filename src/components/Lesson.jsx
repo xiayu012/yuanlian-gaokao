@@ -53,6 +53,16 @@ export function embedSrc(it) {
   const bv = bvOf(it);
   return bv ? `https://player.bilibili.com/player.html?isOutside=true&bvid=${bv}&p=1&autoplay=0&danmaku=0&high_quality=1` : it.embed;
 }
+// 手机和 Safari 上，B 站外链播放器拿不到自己的登录信息（第三方 Cookie 被拦），常常只放一段 16 秒的“非常抱歉”，
+// 而且网页这边看不到它出错。所以这些设备不嵌播放器，直接在哔哩哔哩自己的页面（或 App）里放。
+export function embedOk() {
+  if (typeof navigator === 'undefined') return true;
+  const ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod|Android|Mobile|HarmonyOS/i.test(ua)) return false;
+  if (/Safari\//.test(ua) && !/Chrome|Chromium|CriOS|Edg|Firefox|FxiOS/.test(ua)) return false;
+  if (typeof navigator.maxTouchPoints === 'number' && navigator.maxTouchPoints > 1 && /Macintosh/.test(ua)) return false;
+  return true;
+}
 export function appUrl(it) {
   const bv = bvOf(it);
   if (!bv) return it.url;
@@ -155,10 +165,11 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
     pick(nx);
     if (!nx.embed) { setPlaying(false); window.open(nx.url, '_blank', 'noopener'); }
   };
+  const inline = useMemo(() => embedOk(), []);
   const play = () => {
     if (!cur) return;
     pick(cur);
-    if (cur.embed) setPlaying(true); else window.open(cur.url, '_blank', 'noopener');
+    if (cur.embed && inline) setPlaying(true); else window.open(cur.embed ? appUrl(cur) : cur.url, '_blank', 'noopener');
   };
 
   const chunks = useMemo(() => splitLesson(p.lesson), [p.lesson]);
@@ -221,6 +232,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
                 <span className="play" />
                 <span className="vid-l">看视频讲解</span>
               </button>
+              {!inline && cur.embed && <div className="vid-n">在哔哩哔哩打开，看完回来接着学</div>}
               <div className="vid-t">{cur.title}</div>
               <div className="vid-m">{cur.source}{cur.author ? ` · ${cur.author}` : ''}{shown.length > 1 && <> · <button type="button" className="link inline" onClick={swap}>换一个</button></>}</div>
             </>

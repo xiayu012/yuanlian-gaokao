@@ -100,6 +100,7 @@ body.kp-open .wrap { padding-bottom: 380px; }
 .ov-ld { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0 24px; text-align: center; color: #ccd; font-size: 15px; background: #000; pointer-events: none; }
 .ov-t { color: #dde; font-size: 14px; margin: 12px 20px 0; text-align: center; max-width: 900px; }
 .ov-go { display: block; margin-top: 16px; padding: 12px 22px; border-radius: 999px; background: #fff; color: #1f6b5a; font-size: 15px; font-weight: 600; text-decoration: none; }
+.vid-n { color: #8a8f98; font-size: 13px; text-align: center; margin-top: 8px; }
 .ov-m a, .ov-m button { color: #aab; border: 0; background: none; font-size: 14px; padding: 10px; cursor: pointer; }
 
 /* 题目 */
