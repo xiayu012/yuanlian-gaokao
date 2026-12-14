@@ -123,7 +123,7 @@ export default function Chat() {
           <div className="chat-top">
             <button type="button" className="icon" aria-label="关闭" onClick={() => setOpen(false)}>×</button>
             <div className="chat-h">问老师{about && <span className="chat-about">{about}</span>}</div>
-            <span className="chat-sp" />
+            {msgs.length ? <button type="button" className="chat-sp chat-idea" onClick={() => start({ k: 'idea' })}>提建议</button> : <span className="chat-sp" />}
           </div>
           <div className="chat-list" ref={list}>
             {!msgs.length && (
