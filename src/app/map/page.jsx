@@ -103,10 +103,10 @@ export default function MapPage() {
           })}
         </g>
       </svg>
-      <div className="kmap-ctl">
+      {!sel && <div className="kmap-ctl">
         <button type="button" onClick={() => center(1)}>回到现在</button>
         <button type="button" onClick={() => center(null)}>看全图</button>
-      </div>
+      </div>}
       {sel && (
         <div className="kmap-card">
           <div className="kmap-st">{STATE_NAME[data.state[sel]]}</div>

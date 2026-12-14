@@ -280,7 +280,7 @@ body.hs .fb-mark { font-size: 40px; }
 .kmap-svg .n { cursor: pointer; }
 .kmap-svg .n circle { fill: #fff; stroke: #c9d3ce; stroke-width: 2; }
 .kmap-svg .n.mastered circle { fill: var(--g); stroke: var(--g); }
-.kmap-svg .n.placed circle { fill: #8fc5b2; stroke: #8fc5b2; }
+.kmap-svg .n.placed circle { fill: var(--g); stroke: var(--g); }
 .kmap-svg .n.learning circle { fill: #ffe7a6; stroke: #d9a521; }
 .kmap-svg .n.next circle { fill: #fff; stroke: var(--g2); stroke-dasharray: 3 2.5; }
 .kmap-svg .n.cur circle { fill: var(--g2); stroke: #fff; stroke-width: 3; }
