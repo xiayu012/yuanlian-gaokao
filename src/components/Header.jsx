@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useApp } from '@/lib/store';
 import { predictScore } from '@/lib/engine.mjs';
 import Chat from '@/components/Chat';
@@ -14,6 +14,13 @@ export default function Header() {
   const [menu, setMenu] = useState(false);
   const [sure, setSure] = useState(false);
   const score = useMemo(() => (graph && st?.placedAt ? predictScore(st, graph) : null), [graph, st]);
+  // 菜单打开时按 Esc 关掉（点空白处也关）
+  useEffect(() => {
+    if (!menu) return;
+    const k = e => { if (e.key === 'Escape') { setMenu(false); setSure(false); } };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [menu]);
   const home = path === '/';
   if (home && !st?.placedAt) return null;
   const close = () => { setMenu(false); setSure(false); };
