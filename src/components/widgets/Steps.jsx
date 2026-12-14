@@ -86,7 +86,7 @@ function PartDone({ p, v, ok, solution }) {
             {open && !ok && Sol && <div style={{ marginTop: 8 }}><Sol q={p} /></div>}
           </>
         ) : (
-          <div className={s.pans}>{p.type === 'choice' ? <Rich inline text={mine} /> : <span dangerouslySetInnerHTML={{ __html: valueHtml(mine) }} />}{!ok && <> → <Rich inline text={right} /></>}</div>
+          <div className={s.pans}>{p.type === 'choice' ? <Rich inline text={mine} /> : <span dangerouslySetInnerHTML={{ __html: valueHtml(mine) }} />}{!ok && <> → {p.type === 'choice' ? <Rich inline text={right} /> : <span dangerouslySetInnerHTML={{ __html: valueHtml(displayAnswer(p)) }} />}</>}</div>
         )}
       </div>
     </div>
