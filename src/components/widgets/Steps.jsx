@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Keypad from '../Keypad';
 import { itemKeys, sortKeys, valueHtml, completeGroups } from '@/lib/mathinput';
 import s from './widgets.module.css';
@@ -16,6 +16,7 @@ const HINT = { set: '几个数用逗号隔开', tuple: '按顺序，用逗号隔
 function PartFill({ p, keys, onDone }) {
   const [v, setV] = useState('');
   const [open, setOpen] = useState(true);
+  const bar = useRef(null);
   const multi = p.answerKind === 'tuple' || p.answerKind === 'set';
   const ks = multi && !keys.includes(',') ? [...keys, ','] : keys;
   const go = () => { if (v.trim()) { setOpen(false); onDone(v.trim()); } };
@@ -23,6 +24,8 @@ function PartFill({ p, keys, onDone }) {
   const back = () => setV(x => x.replace(/(ln\(|sin\(|cos\(|tan\(|.)$/, ''));
   useEffect(() => {
     document.body.classList.toggle('kp-open', open);
+    // 键盘弹出时把这一问的答题框滚到键盘上方，不被键盘挡住
+    if (open) setTimeout(() => bar.current?.scrollIntoView?.({ block: 'center', behavior: 'smooth' }), 60);
     return () => document.body.classList.remove('kp-open');
   }, [open]);
   // 电脑上也能直接敲键盘
@@ -38,7 +41,7 @@ function PartFill({ p, keys, onDone }) {
     return () => window.removeEventListener('keydown', h);
   });
   return (
-    <div className={s.bar}>
+    <div className={s.bar} ref={bar}>
       <button type="button" className={cx('slot', 'pslot', open && 'on', !v && 'empty')} onClick={() => setOpen(true)} aria-label="答案">
         {v ? <span dangerouslySetInnerHTML={{ __html: valueHtml(v) }} /> : <span className="ph">{HINT[p.answerKind] || ''}</span>}
         {open && <i className="caret" />}
@@ -83,7 +86,7 @@ function PartDone({ p, v, ok, solution }) {
             {open && !ok && Sol && <div style={{ marginTop: 8 }}><Sol q={p} /></div>}
           </>
         ) : (
-          <div className={s.pans}>{p.type === 'choice' ? <Rich inline text={mine} /> : mine}{!ok && <> → <Rich inline text={right} /></>}</div>
+          <div className={s.pans}>{p.type === 'choice' ? <Rich inline text={mine} /> : <span dangerouslySetInnerHTML={{ __html: valueHtml(mine) }} />}{!ok && <> → <Rich inline text={right} /></>}</div>
         )}
       </div>
     </div>
