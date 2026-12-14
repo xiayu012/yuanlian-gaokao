@@ -4,12 +4,14 @@ const math = create(all, {});
 import { parseSet, setsEqual } from './widgets.mjs';
 
 export function normalize(s) {
-  let t = String(s ?? '').trim()
-    .replace(/[０-９]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+  // 先把上标换掉，再做全角转半角（中文输入法会打出 －４、（ ）、＋ 这类全角符号）
+  let t = String(s ?? '').replace(/²/g, '^2').replace(/³/g, '^3').normalize('NFKC').trim()
+    .replace(/^约/, '').replace(/(°|度|[\u4e00-\u9fff]+)$/, '') // 去掉末尾单位：-4千米、65°
     .replace(/[，、；;]/g, ',').replace(/（/g, '(').replace(/）/g, ')')
     .replace(/[×·]/g, '*').replace(/÷/g, '/').replace(/[−–—]/g, '-').replace(/＋/g, '+').replace(/／/g, '/')
     .replace(/π/g, 'pi').replace(/²/g, '^2').replace(/³/g, '^3').replace(/\s+/g, '')
-    .replace(/^[a-zA-Z]\s*=/, ''); // "x=5" → "5"
+    .replace(/^[a-zA-Z]\s*=/, '') // "x=5" → "5"
+    .replace(/ln\(/g, 'log('); // ln 就是 mathjs 的 log
   t = t.replace(/√\(/g, 'sqrt(').replace(/√([0-9.]+|[a-z])/g, 'sqrt($1)');
   t = t.replace(/(\d)(pi|sqrt|[a-z(])/g, '$1*$2').replace(/\)(\d|[a-z(])/g, ')*$1');
   return t;
@@ -40,7 +42,7 @@ export function checkAnswer(item, input) {
       return !!math.evaluate(item.accept, scope);
     }
     // 区间 / 解集：[1,3)、(-∞,2]∪(3,+∞)、{1,2}
-    if (kind === 'interval') return setsEqual(parseSet(String(input).replace(/\s+/g, '')), parseSet(String(item.answer)));
+    if (kind === 'interval') return setsEqual(parseSet(String(input).normalize('NFKC').replace(/\s+/g, '')), parseSet(String(item.answer)));
     if (kind === 'number') return close(num(input), num(item.answer));
     if (kind === 'tuple' || kind === 'set') {
       const a = parts(input).map(num), b = parts(item.answer).map(num);

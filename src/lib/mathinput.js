@@ -3,7 +3,7 @@ import katex from 'katex';
 import { genFromTemplate } from './templates.mjs';
 import { displayAnswer } from './check.mjs';
 
-const ORDER = ['-', '.', '/', '√', 'π', '^', '(', ')', '+', '×'];
+const ORDER = ['-', '.', '/', '√', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '^', '(', ')', '[', ']', ',', '∞', '∪', '+', '×'];
 
 // 一个答案字符串里用到的非数字字符（学生要输入它们）
 export function answerKeys(ans, out = new Set()) {
@@ -12,7 +12,10 @@ export function answerKeys(ans, out = new Set()) {
     .replace(/sqrt\(/g, '√(')
     .replace(/pi/g, 'π');
   if (/[a-zA-Zπ)]\*[a-zA-Z(√]/.test(t)) out.add('×');
+  if (/^[\[(]/.test(t) && t.includes(',')) out.add(','); // 区间 [1,3) 要输逗号
   t = t.replace(/\*/g, '');
+  // 函数名整个作为一个键（ln、sin…），自然常数 E 用 e 键
+  t = t.replace(/(?<![a-z])(log|ln|sin|cos|tan)\(/g, (_, f) => { out.add(f === 'log' ? 'ln' : f); out.add(')'); return ''; }).replace(/E/g, 'e');
   for (const c of t) if (!/[0-9,\s]/.test(c)) out.add(c);
   return out;
 }
@@ -49,12 +52,13 @@ const FRAC = new RegExp(`(${ATOM})\\/(${ATOM})?`, 'g');
 const unparen = s => (/^\([^()]*\)$/.test(s) ? s.slice(1, -1) : s);
 export function toTex(v) {
   let s = String(v ?? '').replace(/pi/g, 'π').replace(/sqrt\(/g, '√(').replace(/[{}\\]/g, '');
+  s = s.replace(/(?<![a-z])log\(/g, 'ln(');
   for (let i = 0; i < 4; i++) s = s.replace(/√\(([^()]*)\)/g, '\\sqrt{$1}');
   s = s.replace(/√([0-9.]+|[a-zA-Zπ])/g, '\\sqrt{$1}');
   s = s.replace(/√\(([^()]*)$/, '\\sqrt{$1\\,}').replace(/√$/, '\\sqrt{\\square}').replace(/√/g, '\\sqrt{}');
   s = s.replace(/\^(\([^()]*\)|-?[0-9.]+|[a-zA-Zπ])/g, (_, a) => `^{${unparen(a)}}`).replace(/\^$/, '^{\\square}');
   s = s.replace(FRAC, (_, a, b) => `\\frac{${unparen(a)}}{${b ? unparen(b) : '\\square'}}`);
-  s = s.replace(/π/g, '\\pi ').replace(/\*/g, '\\cdot ').replace(/,/g, ',\\ ');
+  s = s.replace(/π/g, '\\pi ').replace(/\*/g, '\\cdot ').replace(/,/g, ',\\ ').replace(/(?<![a-z\\])(ln|sin|cos|tan)\(/g, '\\$1(');
   return s;
 }
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

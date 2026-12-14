@@ -104,7 +104,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const okLabel = n > 1 && nextEmpty() >= 0 ? '下一个' : '确定';
   const ok = () => { const e = nextEmpty(); if (n > 1 && e >= 0) setActive(e); else submit(); };
   const type = s => setSlots(a => a.map((x, i) => (i === active ? (x + s).slice(0, 40) : x)));
-  const back = () => setSlots(a => a.map((x, i) => (i === active ? x.slice(0, -1) : x)));
+  const back = () => setSlots(a => a.map((x, i) => (i === active ? x.replace(/(ln\(|sin\(|cos\(|tan\(|.)$/, '') : x)));
 
   // 电脑上可以直接用键盘输入，回车提交；答完后回车继续
   useEffect(() => {

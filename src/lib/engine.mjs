@@ -197,7 +197,8 @@ export function predictScore(st, graph) {
   for (const u of graph.units) {
     if (!u.gaokao) continue;
     let m = 0, ev = 0;
-    for (const p of u.points) { const r = st.pts[p.id]; m += r ? (r.s === 'new' ? 0 : r.pL) : 0; ev += r ? r.n : 0; }
+    // 定级时推断"会"的点（placed）不算分，复习中亲手做对确认后才算——分数只能靠真实作答涨
+    for (const p of u.points) { const r = st.pts[p.id]; m += r && r.s !== 'new' && r.s !== 'placed' ? r.pL : 0; ev += r ? r.n : 0; }
     m /= u.points.length;
     const s = u.gaokao * m;
     const unc = u.gaokao * Math.min(m, 1 - m + 0.1) * (0.6 / Math.sqrt(1 + ev / 4));

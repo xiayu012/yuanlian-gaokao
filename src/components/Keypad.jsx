@@ -1,7 +1,7 @@
 'use client';
 // 自定义数字键盘：点答题空格时从底部滑出，只带这个知识点需要的额外按键
 const LABEL = { '/': '分数', '^': 'xⁿ', '×': '×' };
-const INSERT = { '×': '*' };
+const INSERT = { '×': '*', ln: 'ln(', sin: 'sin(', cos: 'cos(', tan: 'tan(' };
 
 export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel = '确定', onClose }) {
   const hasMinus = keys.includes('-'), hasDot = keys.includes('.');

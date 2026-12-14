@@ -53,10 +53,6 @@ export default function Placement() {
   // 进度：已答题数 / (已答 + 估计还要的题数)
   const c = pl.current;
   const left = c ? Math.ceil(Math.log2(Math.max(1, c.hi - c.lo) + 1)) * 2 : 10;
-  const skip = () => {
-    const i = graph.units.findIndex(u => u.grade >= st.grade);
-    update(s => applyPlacement(s, graph, Math.max(0, i))); setResult(Math.max(0, i));
-  };
   return (
     <>
       <Progress value={n / (n + left)} />
@@ -66,7 +62,6 @@ export default function Placement() {
         placementRecord(pl.current, ok);
         logEvent({ k: 'place', pid: item.pid, ok: ok ? 1 : 0 });
       }} /> : <Loading />}
-      <div className="skip"><button type="button" className="link" onClick={skip}>跳过</button></div>
     </>
   );
 }

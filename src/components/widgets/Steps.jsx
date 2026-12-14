@@ -1,5 +1,7 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import Keypad from '../Keypad';
+import { answerKeys, valueHtml } from '@/lib/mathinput';
 import s from './widgets.module.css';
 import Rich from '../Rich';
 import { keyed, Submit, useMode, cx } from './common';
@@ -8,16 +10,41 @@ import { checkPart, isWidgetType } from '@/lib/widgets.mjs';
 import { displayAnswer } from '@/lib/check.mjs';
 
 // 多问解答题：一次只显示一问；答完一问立刻知道对错（错了给出正确答案，后面的问可以接着做），全部答完才算交卷
-const HINT = { set: '几个数用逗号隔开', tuple: '按顺序，用逗号隔开', expr: '如 2x+1、x^2-1' };
+const HINT = { set: '几个数用逗号隔开', tuple: '按顺序，用逗号隔开' };
 
-function PartFill({ p, onDone }) {
+// 填空小问：用我们自己的数学键盘（不弹手机输入法），键位来自这道题所有小问的答案
+function PartFill({ p, keys, onDone }) {
   const [v, setV] = useState('');
-  const go = () => { if (v.trim()) onDone(v.trim()); };
+  const [open, setOpen] = useState(true);
+  const multi = p.answerKind === 'tuple' || p.answerKind === 'set';
+  const ks = multi && !keys.includes(',') ? [...keys, ','] : keys;
+  const go = () => { if (v.trim()) { setOpen(false); onDone(v.trim()); } };
+  const type = k => setV(x => (x + k).slice(0, 40));
+  const back = () => setV(x => x.replace(/(ln\(|sin\(|cos\(|tan\(|.)$/, ''));
+  useEffect(() => {
+    document.body.classList.toggle('kp-open', open);
+    return () => document.body.classList.remove('kp-open');
+  }, [open]);
+  // 电脑上也能直接敲键盘
+  useEffect(() => {
+    const h = e => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'Enter') { e.preventDefault(); go(); }
+      else if (e.key === 'Backspace') { e.preventDefault(); back(); }
+      else if (e.key === 'Escape') setOpen(false);
+      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+    };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  });
   return (
     <div className={s.bar}>
-      <input className={s.input} value={v} onChange={e => setV(e.target.value)} onKeyDown={e => { if (e.key === 'Enter') go(); }}
-        placeholder={HINT[p.answerKind] || '填答案'} autoComplete="off" autoCapitalize="off" spellCheck={false} aria-label="答案" />
-      <Submit disabled={!v.trim()} onClick={go} />
+      <button type="button" className={cx('slot', 'pslot', open && 'on', !v && 'empty')} onClick={() => setOpen(true)} aria-label="答案">
+        {v ? <span dangerouslySetInnerHTML={{ __html: valueHtml(v) }} /> : <span className="ph">{HINT[p.answerKind] || ''}</span>}
+        {open && <i className="caret" />}
+      </button>
+      {!open && <Submit disabled={!v.trim()} onClick={go} />}
+      <Keypad open={open} keys={ks} onKey={type} onBack={back} onOk={go} onClose={() => setOpen(false)} />
     </div>
   );
 }
@@ -32,10 +59,10 @@ function PartChoice({ p, onDone }) {
     </div>
   );
 }
-function PartInput({ p, onDone }) {
+function PartInput({ p, keys, onDone }) {
   if (isWidgetType(p.type)) { const W = REG.widgets[p.type]; return W ? <W q={p} onSubmit={onDone} /> : null; }
   if (p.type === 'choice') return <PartChoice p={p} onDone={onDone} />;
-  return <PartFill p={p} onDone={onDone} />;
+  return <PartFill p={p} keys={keys} onDone={onDone} />;
 }
 // 已答小问的简要显示
 function PartDone({ p, v, ok, solution }) {
@@ -65,6 +92,13 @@ function PartDone({ p, v, ok, solution }) {
 
 function StepsInner({ q, disabled, onSubmit, value, solution }) {
   const parts = q.parts || [];
+  // 整道题所有填空小问答案用到的符号的并集（不暴露某一问的答案）
+  const keys = useMemo(() => {
+    const set = new Set();
+    for (const p of parts) if (!p.type || p.type === 'fill') answerKeys(p.answer, set);
+    const order = ['-', '.', '/', '√', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '^', '(', ')', '[', ']', ',', '∞', '∪', '+', '×'];
+    return [...set].sort((a, b) => ((order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)) || a.localeCompare(b));
+  }, [parts]);
   const [done, setDone] = useState(false);
   const { ro } = useMode({ disabled, solution, value }, done);
   const [vals, setVals] = useState(() => (Array.isArray(value) ? value.slice() : []));
@@ -82,7 +116,7 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
         <div className={s.part} key={idx}>
           {parts[idx].stem && <div className={s.pstem}><Rich text={parts[idx].stem} /></div>}
           {parts[idx].svg && <div className={s.dsvg} dangerouslySetInnerHTML={{ __html: parts[idx].svg }} />}
-          <PartInput p={parts[idx]} onDone={commit} />
+          <PartInput p={parts[idx]} keys={keys} onDone={commit} />
         </div>
       )}
     </div>
