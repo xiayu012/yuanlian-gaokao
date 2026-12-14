@@ -1,0 +1,1099 @@
+{
+ "unit": "g10au02",
+ "points": {},
+ "challenge": {
+  "g10au02p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "若实数$a, b, c$满足：$a+b+c={{a}^{2}}+{{b}^{2}}+{{c}^{2}}$，则$a+b+c$的最大值是 （　　） .",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "提示：据柯西不等式， $3\\left( a+b+c \\right)=\\left( {{1}^{2}}+{{1}^{2}}+{{1}^{2}} \\right)\\left( {{a}^{2}}+{{b}^{2}}+{{c}^{2}} \\right)\\geqslant {{\\left( a+b+c \\right)}^{2}}$，所以$a+b+c\\leqslant 3$，当$a=b=c=1$时取得等号．",
+    "difficulty": 3,
+    "src": "2012年江西全国高中数学联赛竞赛初赛第4题10分",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知整数系数多项式$f\\left( x \\right)={{x}^{5}}+{{a}_{1}}{{x}^{4}}+{{a}_{2}}{{x}^{3}}+{{a}_{3}}{{x}^{2}}+{{a}_{4}}x+{{a}_{5}}$，若$f\\left( \\sqrt{3}+\\sqrt{2} \\right)=0$，$f\\left( 1 \\right)+f\\left( 3 \\right)=0$，则$f\\left( -1 \\right)=$ （　　） ．",
+    "choices": [
+     "$12$",
+     "$15$",
+     "$18$",
+     "$21$",
+     "$24$"
+    ],
+    "answer": 4,
+    "explain": "设${{x}_{0}}=\\sqrt{3}+\\sqrt{2}$，则${{x}_{0}}-\\sqrt{3}=\\sqrt{2}$，${{\\left( {{x}_{0}}-\\sqrt{3} \\right)}^{2}}=2$， 于是${{x}_{0}}^{2}-2\\sqrt{3}{{x}_{0}}+3=2$，$2\\sqrt{3}{{x}_{0}}={{x}_{0}}^{2}+1$．……",
+    "difficulty": 3,
+    "src": "2018年福建全国高中数学联赛竞赛初赛第9题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "已知实数$x,y$满足$17{}({{x}^{2}}+{{y}^{2}}){}-30xy-16=0$，则$\\sqrt{16{{x}^{2}}+4{{y}^{2}}-16xy-12x+6y+9}$的最大值是（　　）．",
+    "choices": [
+     "$7$",
+     "${}\\sqrt{29}$",
+     "${}\\sqrt{19}$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "答案：$7$",
+    "difficulty": 3,
+    "src": "2013年辽宁全国高中数学联赛竞赛初赛第6题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "求$y=\\sqrt{{{x}^{2}}-{{x}^{4}}}+\\sqrt{2{{x}^{2}}-{{x}^{4}}}$的最大值为 （　　）．",
+    "choices": [
+     "$2$",
+     "$\\sqrt{2}$",
+     "$2\\sqrt{2}$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "由柯西不等式，${{\\left( \\sqrt{{{x}^{2}}\\left( 1-{{x}^{2}} \\right)}+\\sqrt{\\left( 2-{{x}^{2}} \\right){{x}^{2}}} \\right)}^{2}}\\leqslant \\left( {{x}^{2}}+2-{{x}^{2}} \\right)\\left( 1-{{x}^{2}}+{{x}^{2}} \\right)=2$，当$x=\\pm \\frac{\\sqrt{6}}{3}$时取等号．……",
+    "difficulty": 3,
+    "src": "2016年河北全国高中数学联赛高三竞赛初赛第5题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "设$a=\\sqrt{3x+1}+\\sqrt{3y+1}+\\sqrt{3z+1}$，其中$x+y+z=1$，$x,y,z\\geqslant 0$，则$\\left[ a \\right]=$ （　　）．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 2,
+    "explain": "由柯西不等式，${{\\left( \\frac{a}{3} \\right)}^{2}}\\leqslant \\frac{\\left( 3x+1 \\right)+\\left( 3y+1 \\right)+\\left( 3z+1 \\right)}{3}=2$，所以$a\\leqslant 3\\sqrt{2}$；……",
+    "difficulty": 3,
+    "src": "2015年山西全国高中数学联赛竞赛初赛第7题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "设实数$x$，$y$满足不等式组$\\begin{cases} x-y\\leqslant 0 4x-y\\geqslant 0 x+y\\leqslant 3 \\end{cases}$，则$z=x+2y-\\frac{1}{x}$的最大值为（　　）．",
+    "choices": [
+     "$\\frac{77}{6}$",
+     "$\\frac{56}{15}$",
+     "$\\frac{23}{6}$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "$z=x+2y-\\frac{1}{x}=2(x+y)-\\left( x+\\frac{1}{x} \\right)\\leqslant 2\\times 3-\\left( x+\\frac{1}{x} \\right)\\leqslant 2\\times 3-2=4$当且仅当$\\begin{cases} x=1 y=2 \\end{cases}$时，等号成立",
+    "difficulty": 3,
+    "src": "2021年吉林全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "记$[x]$为不超过$x$的最大整数，若集合$S=\\left\\{ (x，y)\\left| |[x+y]|+|[x-y]|\\leqslant 1 \\right. \\right\\}$，则集合$S$所表示的平面区域的面积为（　　）．",
+    "choices": [
+     "$\\frac{5}{2}$",
+     "$3$",
+     "$\\frac{9}{2}$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "答案：$\\frac{5}{2}$",
+    "difficulty": 3,
+    "src": "2016年浙江全国高中数学联赛竞赛初赛第8题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "让$♣(x)$表示正整数$x$的所有数字之和．例如, $♣(8)=8$ ， $♣(123)=1+2+3=6$. 有多少个两位数 $x$ 满足 $♣(♣(x))=3$?",
+    "choices": [
+     "$3$",
+     "$4$",
+     "$6$",
+     "$9$",
+     "$10$"
+    ],
+    "answer": 4,
+    "explain": "Let $a$ and $b$ be the digits of $x$. ♣$($♣$(x))=a+b=3$. Clearly ♣$(x)$ can only be $3$, $12$, $21$, or $30$ and only $3$ and $12$ are possible to have two digits sum to. If ♣$(x)$ sums to $3$。……",
+    "difficulty": 3,
+    "src": "2003年AMC12竞赛B第8题",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "方程$\\left( {{x}^{2006}}+1 \\right)\\left( 1+{{x}^{2}}+{{x}^{4}}+\\cdots +{{x}^{2004}} \\right)=2006\\cdot {{x}^{2005}}$的实数解的个数为 （　　） ．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "$\\left( {{x}^{2006}}+1 \\right)\\left( 1+{{x}^{2}}+{{x}^{4}}+\\cdots +{{x}^{2004}} \\right)=2006\\cdot {{x}^{2005}}$。……",
+    "difficulty": 3,
+    "src": "2006年全国高中数学联赛竞赛一试第11题9分",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\sqrt{2x-7}+\\sqrt{12-x}+\\sqrt{44-x}$的最大值为 （　　） ．",
+    "choices": [
+     "$11$",
+     "$12$",
+     "$13$"
+    ],
+    "answer": 0,
+    "explain": "由柯西不等式，${{\\left( f\\left( x \\right) \\right)}^{2}}\\leqslant \\left( 3+2+6 \\right)\\left( \\frac{2x-7}{3}+\\frac{12-x}{2}+\\frac{44-x}{6} \\right)={{11}^{2}}$，所以$f\\left( x \\right)\\leqslant 11$，当且仅当$x=8$时等号成立．",
+    "difficulty": 3,
+    "src": "2017年福建全国高中数学联赛竞赛初赛第9题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\sqrt{2x-7}+\\sqrt{12-x}+\\sqrt{44-x}$的最大值为 （　　）．",
+    "choices": [
+     "$9$",
+     "$10$",
+     "$11$",
+     "$12$"
+    ],
+    "answer": 2,
+    "explain": "由柯西不等式，${{\\left( f\\left( x \\right) \\right)}^{2}}\\leqslant \\left( 3+2+6 \\right)\\left( \\frac{2x-7}{3}+\\frac{12-x}{2}+\\frac{44-x}{6} \\right)={{11}^{2}}$，所以$f\\left( x \\right)\\leqslant 11$，当且仅当$x=8$时等号成立．",
+    "difficulty": 3,
+    "src": "2017年福建全国高中数学联赛竞赛初赛第9题6分",
+    "challenge": 1
+   }
+  ],
+  "g10au02p02": [
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "设$x$，$y$是正实数，且$x+y=1$，则$\\frac{{{x}^{2}}}{x+2}+\\frac{{{y}^{2}}}{y+1}$的最小值是 （　　） ．",
+    "choices": [
+     "$\\frac{1}{4}$",
+     "$\\frac{1}{3}$",
+     "$\\frac{1}{2}$",
+     "$\\frac{2}{5}$"
+    ],
+    "answer": 0,
+    "explain": "设$x+2=s$，$y+1=t$，则$s+t=x+y+3=4$， 所以$\\frac{{{x}^{2}}}{x+2}+\\frac{{{y}^{2}}}{y+1}$ $=\\frac{{{(s-2)}^{2}}}{s}+\\frac{{{(t-1)}^{2}}}{t}$ $=\\left( s-4+\\frac{4}{s} \\right)+\\left( t-2+\\frac{1}{t} \\right)$ $=(s+t)+\\left( \\frac{4}{s}+\\frac{1}{t} \\right)-6$ $=\\left( \\frac{4}{s}+\\frac{1}{t} \\right)-2$．……",
+    "difficulty": 3,
+    "src": "2016年天津河北区高三二模文科第14题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "已知正数$a,b,c,d$满足$a+2b=1c+2d=1$，则$\\frac{1}{a}+\\frac{1}{bcd}$的最小值为（　　）．",
+    "choices": [
+     "$\\frac{1}{16}$",
+     "$8$",
+     "$\\frac{1}{5}$",
+     "$25$"
+    ],
+    "answer": 3,
+    "explain": "因为$c+2d=1\\geqslant 2\\sqrt{2cd}\\Rightarrow cd\\leqslant \\frac{1}{8}$，所以 $\\frac{1}{a}+\\frac{1}{bcd}\\geqslant \\frac{1}{a}+\\frac{8}{b}=\\left( \\frac{1}{a}+\\frac{8}{b} \\right)\\left( a+2b \\right)=17+\\frac{2b}{a}+\\frac{8a}{b}\\geqslant 17+8=25$．……",
+    "difficulty": 3,
+    "src": "2017年辽宁全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "实数$x, y, z$满足${{x}^{2}}+{{y}^{2}}+{{z}^{2}}=1$，则$xy+yz$的最大值为 （　　） .",
+    "choices": [
+     "$\\frac{\\sqrt{2}}{2}$",
+     "$\\frac{1}{2}$",
+     "$\\frac{\\sqrt{3}}{2}$",
+     "$\\frac{\\sqrt{5}}{2}$"
+    ],
+    "answer": 0,
+    "explain": "因为$1=\\left( {{x}^{2}}+\\frac{1}{2}{{y}^{2}} \\right)+\\left( \\frac{1}{2}{{y}^{2}}+{{z}^{2}} \\right)$ $\\geqslant 2\\sqrt{\\frac{1}{2}{{x}^{2}}{{y}^{2}}}+2\\sqrt{\\frac{1}{2}{{y}^{2}}{{z}^{2}}}$ $=\\sqrt{2}\\left( xy+yz \\right)$， 所以$xy+yz\\leqslant \\frac{\\sqrt{2}}{2}$．……",
+    "difficulty": 3,
+    "src": "2012年甘肃全国高中数学联赛竞赛初赛第8题10分",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "已知$a$，$b$，$c$，$d$为正数，且$a+2b=c+2d=1$．则$\\frac{1}{a}+\\frac{1}{bcd}$的最小值为 （　　） ．",
+    "choices": [
+     "$12$",
+     "$18$",
+     "$24$",
+     "$25$"
+    ],
+    "answer": 3,
+    "explain": "由均值不等式及题设条件知 $2cd\\leqslant {{\\left( \\frac{c+2d}{2} \\right)}^{2}}=\\frac{1}{4}\\Rightarrow cd\\leqslant \\frac{1}{8}$①． 当且仅当$c=\\frac{1}{2}$，$d=\\frac{1}{4}$时，以上两式的等号成立．……",
+    "difficulty": 3,
+    "src": "全国高中数学联赛竞赛模拟一试（十三）第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "设变量$x,y$满足约束条件$\\begin{cases}2x-y+2\\geqslant 0 8x-y-4\\leqslant 0 x\\geqslant 0,y\\geqslant 0 \\end{cases}$，目标函数$z=abx+y(a>0,b>0)$的最大值是$8$，则$a+b$的最小值是（　　）．",
+    "choices": [
+     "$3$",
+     "$4$",
+     "$5$",
+     "$6$"
+    ],
+    "answer": 1,
+    "explain": "$ab+4=8$，$ab=4$，所以$a+b\\geqslant 2\\sqrt{ab}=4$．",
+    "difficulty": 3,
+    "src": "2015年黑龙江全国高中数学联赛竞赛初赛第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "若正实数a，b满足lg a＋lg b＝1，则$\\frac{2}{a}+\\frac{5}{b}$的最小值为（　　）",
+    "choices": [
+     "$\\sqrt{2}$",
+     "2$\\sqrt{2}$",
+     "$\\frac{\\sqrt{10}}{2}$",
+     "2"
+    ],
+    "answer": 3,
+    "explain": "∵$\\lg a+\\lg b=1$，即$\\lg ab=1$， ∴$ab=10$，而$a>0,b>0$， ∴$\\frac{2}{a}+\\frac{5}{b}\\ge 2\\sqrt{\\frac{2}{a}\\cdot \\frac{5}{b}}=2$当且仅当$a=2,b=5$时等号成立. ∴$\\frac{2}{a}+\\frac{5}{b}$的最小值为2.",
+    "difficulty": 3,
+    "src": "2022~2023学年12月安徽滁州定远县安徽省定远县民族中学高一上学期月考第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "已知$x, y$均为正实数，则$\\frac{x}{2x+y}+\\frac{y}{x+2y}$的最大值为（　　）．",
+    "choices": [
+     "$2$",
+     "$\\frac{2}{3}$",
+     "$4$",
+     "$\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "explain": "解法一 令$s=2x+y,,t=x+2y$，则 $x=\\frac{1}{3}(2s-t), y=\\frac{1}{3}(2t-s)$ 所以$\\frac{x}{2x+y}+\\frac{y}{x+2y}=\\frac{4}{3}-\\frac{1}{3}(\\frac{t}{s}+\\frac{s}{t})\\leqslant \\frac{2}{3}$．……",
+    "difficulty": 3,
+    "src": "2011年山东全国高中数学联赛竞赛初赛第5题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "使得$5x+12\\sqrt{xy}\\leqslant a\\left( x+y \\right)$对所有正实数$x$，$y$都成立的实数$a$的最小值为（　　）．",
+    "choices": [
+     "$8$",
+     "$9$",
+     "$10$",
+     "前三个答案都不对"
+    ],
+    "answer": 1,
+    "explain": "$\\because x$，$y$均大于$0$， $\\therefore 5x+12\\sqrt{xy}\\leqslant a\\left( x+y \\right)\\Rightarrow 5+12\\sqrt{\\frac{y}{x}}\\leqslant a\\left( 1+\\frac{y}{x} \\right)$， 令$t=\\sqrt{\\frac{y}{x}}$，$t\\in {{\\mathbf{R}}^{*}}$。……",
+    "difficulty": 3,
+    "src": "2020~2021学年10月上海浦东新区华东师范大学第二附属中学高一上学期月考第16题",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "设$a,b,c,d$都是实数，$a+2b+3c+4d=\\sqrt{10}$，则${{a}^{2}}+{{b}^{2}}+{{c}^{2}}+{{d}^{2}}+{{\\left( a+b+c+d \\right)}^{2}}$的最小值是 （　　）",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "答案：$1$",
+    "difficulty": 3,
+    "src": "2015年天津全国高中数学联赛竞赛初赛第12题9分",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "若正数$xyz$使等式$\\frac{6}{xyz}\\left( \\frac{1}{x}+\\frac{2}{y}+\\frac{3}{z} \\right)=1$成立，则$\\left( \\frac{1}{x}+\\frac{3}{z} \\right)\\left( \\frac{2}{y}+\\frac{3}{z} \\right)$的最小值是（　　）．",
+    "choices": [
+     "$3$",
+     "$2$",
+     "$1$",
+     "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explain": "设$\\frac{1}{x}=a,\\frac{2}{y}=b,\\frac{3}{z}=c$，则已知条件化为$abc(a+b+c)=1$．……",
+    "difficulty": 3,
+    "src": "2009年第二十届全国希望杯高二竞赛复赛第10题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "使得$5x+12\\sqrt{xy}\\leqslant a\\left( x+y \\right)$对所有正实数$x$，$y$都成立的实数$a$的最小值为（　　）．",
+    "choices": [
+     "$8$",
+     "$9$",
+     "$10$",
+     "前三个答案都不对"
+    ],
+    "answer": 1,
+    "explain": "$\\because x$，$y$均大于$0$， $\\therefore 5x+12\\sqrt{xy}\\leqslant a\\left( x+y \\right)\\Rightarrow 5+12\\sqrt{\\frac{y}{x}}\\leqslant a\\left( 1+\\frac{y}{x} \\right)$， 令$t=\\sqrt{\\frac{y}{x}}$，$t\\in {{\\mathbf{R}}^{*}}$。……",
+    "difficulty": 3,
+    "src": "竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "设${{a}_{1}}$，${{a}_{2}}$，$\\cdots $，${{a}_{n}}$均为非负实数，若有：$\\frac{{{a}_{1}}}{a_{2}^{2}+\\cdots +a_{n}^{2}}+\\frac{{{a}_{2}}}{a_{1}^{2}+a_{3}^{2}\\cdots +a_{n}^{2}}+\\cdots +\\frac{{{a}_{n}}}{a_{1}^{2}+\\cdots +a_{n-1}^{2}}\\geqslant \\frac{k}{{{a}_{1}}+{{a}_{2}}+\\cdots +{{a}_{n}}}$恒成立，求实数$k$的最大值（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "答案：$4$",
+    "difficulty": 3,
+    "src": "2021年贵州全国高中数学联赛竞赛初赛第15题",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "设$a> b>0$，那么${{a}^{2}}+\\frac{1}{b(a-b)}$的最小值为（　　）．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 2,
+    "explain": "由$a> b>0$知$a-b>0$，故有$b(a-b)\\leqslant \\dfrac{{{a}^{2}}}{4}$． ∴${{a}^{2}}+\\dfrac{1}{b(a-b)}\\geqslant {{a}^{2}}+\\dfrac{4}{{{a}^{2}}}\\geqslant 4$．……",
+    "difficulty": 3,
+    "src": "高二上学期单元测试《不等式专题》自招",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "已知实数$x$，$y$，$z$满足${{x}^{2}}+2{{y}^{2}}+3{{z}^{2}}=24$，则$x+2y+3z$的最小值为 （　　）．",
+    "choices": [
+     "$-12$",
+     "$12$",
+     "$-16$",
+     "$16$"
+    ],
+    "answer": 0,
+    "explain": "由柯西不等式，${{\\left( x+2y+3z \\right)}^{2}}\\leqslant \\left( 1+2+3 \\right)\\left( {{x}^{2}}+2{{y}^{2}}+3{{z}^{2}} \\right)=144$， 所以$-12\\leqslant x+2y+3z\\leqslant 12$．",
+    "difficulty": 3,
+    "src": "2015年福建全国高中数学联赛竞赛初赛第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "设$\\frac{3}{2}\\leqslant x\\leqslant 5$，则下式$2\\sqrt{x+1}+\\sqrt{2x-3}+\\sqrt{15-3x}$最大不超过（　　）．",
+    "choices": [
+     "${}2\\sqrt{17}$",
+     "${}2\\sqrt{19}$",
+     "${}2\\sqrt{21}$",
+     "${}2\\sqrt{23}$"
+    ],
+    "answer": 1,
+    "explain": "由${{\\left( a+b+c+d \\right)}^{2}}={{a}^{2}}+{{b}^{2}}+{{c}^{2}}+{{d}^{2}}+2\\left( ab+bc+cd+da+ac+bd \\right)$可得 $a+b+c+d\\leqslant 2\\sqrt{{{a}^{2}}+{{b}^{2}}+{{c}^{2}}+{{d}^{2}}}$当且仅当$a=b=c=d$时取等号。……",
+    "difficulty": 3,
+    "src": "2019~2020学年上海浦东新区华东师范大学第二附属中学高一上学期单元测试第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "设非负实数$a$，$b$，$c$满足$ab+bc+ca=a+b+c>0$，则$\\sqrt{ab}+\\sqrt{bc}+\\sqrt{ca}$的最小值为（　　）．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$\\sqrt{3}$",
+     "$2\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explain": "答案：$2$",
+    "difficulty": 3,
+    "src": "2016年陕西全国高中数学联赛竞赛初赛第8题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t28",
+    "type": "choice",
+    "stem": "已知$x$，$y$都在区间$(-2,2)$内，且$xy=-1$，则函数$u=\\frac{4}{4-{{x}^{2}}}+\\frac{9}{9-{{y}^{2}}}$的最小值是（　　）．",
+    "choices": [
+     "$\\frac{8}{5}$",
+     "$\\frac{24}{11}$",
+     "$\\frac{12}{7}$",
+     "$\\frac{12}{5}$"
+    ],
+    "answer": 3,
+    "explain": "由已知得$y=-\\frac{1}{x}$，故$u=1+\\frac{35}{37-\\left( 9{{x}^{2}}+\\frac{4}{{{x}^{2}}} \\right)}$，而$x\\in \\left( -2,\\frac{1}{2} \\right)\\cup \\left( \\frac{1}{2},2 \\right)$。……",
+    "difficulty": 3,
+    "src": "2003年全国全国高中数学联赛竞赛一试第5题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t29",
+    "type": "choice",
+    "stem": "函数$f(x)=\\frac{5-4x+{{x}^{2}}}{2-x}$在$(-\\infty ,2)$上的最小值是（　　）．",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 2,
+    "explain": "当$x<2$时，$2-x>0$，因此$f(x)=\\frac{1+(4-4x+{{x}^{2}})}{2-x}=\\frac{1}{2-x}+(2-x)\\geqslant 2\\cdot \\sqrt{\\frac{1}{2-x}\\cdot (2-x)}=2$， 当且仅当$\\frac{1}{2-x}=2-x$时上式取等号， 而此方程有解$x=1\\in (-\\infty ,2)$，因此$f(x)$在$(-\\infty ,2)$上的最小值为$2$",
+    "difficulty": 3,
+    "src": "2018~2019学年四川成都青羊区成都市树德中学（光华校区）高一下学期期中理科第6题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t30",
+    "type": "choice",
+    "stem": "设$0<a<b$，已知$a$，$s$，$t$，$b$依次成等差数列，$a$，$u$，$v$，$b$依次成等比数列，记$x=st\\left( s+t \\right)$，$y=uv\\left( u+v \\right)$，则（　　）．",
+    "choices": [
+     "$x> y$",
+     "$x=y$",
+     "$x<y$",
+     "既有$x> y$的情形，也有$x<y$的情形"
+    ],
+    "answer": 0,
+    "explain": "由题设有$x=\\frac{2a+b}{3}\\cdot \\frac{a+2b}{3}\\left( a+b \\right)$，$y=ab\\left( \\sqrt[3]{{{a}^{2}}b}+\\sqrt[3]{a{{b}^{2}}} \\right)$， 由均值不等式，$\\frac{2a+b}{3}\\geqslant \\sqrt[3]{{{a}^{2}}b}$。……",
+    "difficulty": 3,
+    "src": "2016年高考真题天津卷",
+    "challenge": 1
+   },
+   {
+    "id": "t31",
+    "type": "choice",
+    "stem": "已知正数$a,b$满足：$a+3b=7$，则$\\frac{1}{1+a}+\\frac{4}{2+b}$的最小值为（　　）．",
+    "choices": [
+     "$\\frac{13+2\\sqrt{3}}{14}$",
+     "$\\frac{13+3\\sqrt{3}}{14}$",
+     "$\\frac{13+4\\sqrt{3}}{14}$",
+     "$\\frac{13+5\\sqrt{3}}{14}$"
+    ],
+    "answer": 2,
+    "explain": "由柯西不等式，$\\left[ 1+a+3\\left( 2+b \\right) \\right]\\left( \\frac{1}{1+a}+\\frac{4}{2+b} \\right)\\geqslant {{\\left( 1+2\\sqrt{3} \\right)}^{2}}$， 所以$\\frac{1}{1+a}+\\frac{4}{2+b}\\geqslant \\frac{13+4\\sqrt{3}}{14}$．……",
+    "difficulty": 3,
+    "src": "2015年河南全国高中数学联赛高二竞赛初赛第5题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t32",
+    "type": "choice",
+    "stem": "在平面区域$\\left\\{ (x,y)|\\left| x \\right|\\leqslant 1,\\left| y \\right|\\leqslant 1 \\right\\}$上恒有$ax-2by\\leqslant 2$，则动点$P(a,b)$所形成平面区域的面积为（　　）．",
+    "choices": [
+     "$4$",
+     "$8$",
+     "$16$",
+     "$32$"
+    ],
+    "answer": 0,
+    "explain": "平面区域$\\left\\{ (x,y)|\\left| x \\right|\\leqslant 1,\\left| y \\right|\\leqslant1 \\right\\}$的四个边界点$(-1,-1)$，$(-1,1)$，$(1,-1)$，$(1,1)$满足$ax-2by\\leqslant 2$，即有$a+2b\\leqslant 2,a-2b\\leqslant 2,-a-2b\\leqslant 2,-a+2b\\leqslant 2$。……",
+    "difficulty": 3,
+    "src": "2011年浙江全国高中数学联赛竞赛初赛第8题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t33",
+    "type": "choice",
+    "stem": "设$x$，$y$是正实数，且$x+y=1$，则$\\frac{{{x}^{2}}}{x+2}+\\frac{{{y}^{2}}}{y+1}$的最小值是 （　　） ．",
+    "choices": [
+     "$\\frac{1}{4}$",
+     "$\\frac{4}{15}$",
+     "$\\frac{1}{2}$",
+     "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explain": "设$x+2=s$，$y+1=t$，则$s+t=x+y+3=4$， 所以$\\frac{{{x}^{2}}}{x+2}+\\frac{{{y}^{2}}}{y+1}$ $=\\frac{{{(s-2)}^{2}}}{s}+\\frac{{{(t-1)}^{2}}}{t}$ $=\\left( s-4+\\frac{4}{s} \\right)+\\left( t-2+\\frac{1}{t} \\right)$ $=(s+t)+\\left( \\frac{4}{s}+\\frac{1}{t} \\right)-6$ $=\\left( \\frac{4}{s}+\\frac{1}{t} \\right)-2$．……",
+    "difficulty": 3,
+    "src": "2016年天津河北区高三一模理科第13题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t34",
+    "type": "choice",
+    "stem": "若$x$、$y$满足$| y| \\leqslant2-x$ ，且 $x\\geqslant -1$ ，则 $2x+y$ 的最小值为（　　）．",
+    "choices": [
+     "$-7$",
+     "$-5$",
+     "$1$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "答案：$-5$",
+    "difficulty": 3,
+    "src": "2019年吉林全国高中数学联赛竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t35",
+    "type": "choice",
+    "stem": "若正数$x$，$y$满足$x+3y=5xy$，则$3x+4y$的最小值为 （　　） ．",
+    "choices": [
+     "$5$",
+     "$\\frac{14}{3}$",
+     "$3$",
+     "$\\frac{\\sqrt{15}}{2}$"
+    ],
+    "answer": 0,
+    "explain": "由$x+3y=5xy$，$x>0$，$y>0$，可得$\\frac{1}{5y}+\\frac{3}{5x}=1$， 所以$3x+4y=\\left( 3x+4y \\right)\\left( \\frac{1}{5y}+\\frac{3}{5x} \\right)=\\frac{9}{5}+\\frac{4}{5}+\\frac{3x}{5y}+\\frac{12y}{5x}\\geqslant \\frac{13}{5}+2\\sqrt{\\frac{3x}{5y}\\cdot \\frac{12y}{5x}}=5$．……",
+    "difficulty": 3,
+    "src": "2016~2017学年北京海淀区中国人民大学附属中学高一下学期期中第20题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t36",
+    "type": "choice",
+    "stem": "实数$x$、$y$满足$1+{{\\cos }^{2}}(2x+3y-1)=\\frac{{{x}^{2}}+{{y}^{2}}+2(x+1)(1-y)}{x-y+1}$，则$xy$的最小值是（　　）．",
+    "choices": [
+     "$\\frac{1}{5}$",
+     "$\\frac{1}{25}$",
+     "$1$",
+     "$5$"
+    ],
+    "answer": 1,
+    "explain": "因为$1\\leqslant 1+{{\\cos }^{2}}(2x+3y-1)\\leqslant 2$， 且$\\frac{{{x}^{2}}+{{y}^{2}}+2(x+1)(1-y)}{x-y+1}=\\frac{1}{x-y+1}+x-y+1\\geqslant 2$， 所以$\\begin{cases}x-y+1=1 2x+3y-1=k \\pi ~\\end{cases}$， 即$x=y=\\frac{k \\pi +1}{5}$， 其中$k\\in Z$．……",
+    "difficulty": 3,
+    "src": "2008年黑龙江全国高中数学联赛竞赛初赛第12题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t37",
+    "type": "choice",
+    "stem": "已知$a$，$b$，$c$都是非负数，则$\\frac{c}{a}+\\frac{a}{b+c}+\\frac{b}{c}$的最小值为（　　）．",
+    "choices": [
+     "$2$",
+     "$1$",
+     "$4$",
+     "$0.5$"
+    ],
+    "answer": 0,
+    "explain": "$\\frac{c}{a}+\\frac{a}{b+c}+\\frac{b}{c}$ $=\\frac{c}{a}+\\frac{a}{b+c}+\\frac{b+c}{c}-1$ $\\geqslant 3\\sqrt[3]{\\frac{c}{a}\\cdot \\frac{a}{b+c}\\cdot \\frac{b+c}{c}}-1$ $=2$．",
+    "difficulty": 3,
+    "src": "2008年辽宁全国高中数学联赛竞赛初赛第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t38",
+    "type": "choice",
+    "stem": "设$a,b,c,d$都是实数，$a+2b+3c+4d=\\sqrt{10}$，则${{a}^{2}}+{{b}^{2}}+{{c}^{2}}+{{d}^{2}}+{{\\left( a+b+c+d \\right)}^{2}}$的最小值是 （　　）",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "答案：$1$",
+    "difficulty": 3,
+    "src": "2015年天津全国高中数学联赛竞赛初赛第12题9分",
+    "challenge": 1
+   },
+   {
+    "id": "t39",
+    "type": "choice",
+    "stem": "【2019辽南期中11】 设$f(x)$在$[0,1]$上有定义，要使函数$f(x-a)+f(x+a)$有定义，则$a$的取值范围为（　　）．",
+    "choices": [
+     "$\\left( -\\infty ,-\\frac{1}{2} \\right)$",
+     "$\\left[ -\\frac{1}{2},\\frac{1}{2} \\right]$",
+     "$\\left( \\frac{1}{2},+\\infty \\right)$",
+     "$\\left( -\\infty ,-\\frac{1}{2} \\right]\\cup \\left[ \\frac{1}{2},+\\infty \\right)$"
+    ],
+    "answer": 1,
+    "explain": "函数$f(x-a)+f(x+a)$的定义域为$[a,1+a]\\cap [-a,1-a]$． 当$a\\geqslant 0$时，应有$a\\leqslant 1-a$，即$a\\leqslant \\frac{1}{2}$； 当$a\\leqslant 0$时，应有$-a\\leqslant 1+a$，即$a\\geqslant -\\frac{1}{2}$",
+    "difficulty": 3,
+    "src": "2019~2020学年辽宁高一上学期期中（辽南协作体）第11题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t40",
+    "type": "choice",
+    "stem": "边长为$a$、$b$、$c$的三角形，其面积等于$\\frac{1}{4}$，而外接圆半径为$1$，若$s=\\sqrt{a}+\\sqrt{b}+\\sqrt{c}$，$t=\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}$，则$s$与$t$的大小关系是（　　）．",
+    "choices": [
+     "$s> t$",
+     "$s=t$",
+     "$s<t$",
+     "不确定"
+    ],
+    "answer": 2,
+    "explain": "答案：$s<t$",
+    "difficulty": 3,
+    "src": "1986年全国高中数学联赛竞赛一试第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t41",
+    "type": "choice",
+    "stem": "设$f(x)$在$[0,1]$上有定义，要使函数$f(x-a)+f(x+a)$有定义，则$a$的取值范围为（　　）．",
+    "choices": [
+     "$\\left( -\\infty ,-\\frac{1}{2} \\right)$",
+     "$\\left[ -\\frac{1}{2},\\frac{1}{2} \\right]$",
+     "$\\left( \\frac{1}{2},+\\infty \\right)$",
+     "$\\left( -\\infty ,-\\frac{1}{2} \\right]\\cup \\left[ \\frac{1}{2},+\\infty \\right)$"
+    ],
+    "answer": 1,
+    "explain": "函数$f(x-a)+f(x+a)$的定义域为$[a,1+a]\\cap [-a,1-a]$． 当$a\\geqslant 0$时，应有$a\\leqslant 1-a$，即$a\\leqslant \\frac{1}{2}$； 当$a\\leqslant 0$时，应有$-a\\leqslant 1+a$，即$a\\geqslant -\\frac{1}{2}$",
+    "difficulty": 3,
+    "src": "2008年浙江全国高中数学联赛竞赛初赛第3题6分",
+    "challenge": 1
+   }
+  ],
+  "g10au02p03": [
+   {
+    "id": "t42",
+    "type": "choice",
+    "stem": "如果对一切正实数$x$，$y$，不等式$\\frac{y}{4}-{{\\cos }^{2}}x\\geqslant a\\sin x-\\frac{9}{y}$恒成立，则实数$a$的取值范围是 （　　） ．",
+    "choices": [
+     "$【-3，3】$",
+     "$【-2，2】$",
+     "$【-3\\sqrt{2}，3\\sqrt{2}】$",
+     "$【-2\\sqrt{2}，2\\sqrt{2}】$"
+    ],
+    "answer": 0,
+    "explain": "答案：$【-3，3】$",
+    "difficulty": 3,
+    "src": "2012年天津全国高中数学联赛竞赛初赛第12题9分",
+    "challenge": 1
+   },
+   {
+    "id": "t43",
+    "type": "choice",
+    "stem": "已知$a$、$b$为正实数，记$P=\\sqrt{\\frac{{{a}^{2}}+{{b}^{2}}}{2}}-\\frac{a+b}{2}$，$Q=\\frac{a+b}{2}-\\sqrt{ab}$，$R=\\sqrt{ab}-\\frac{2ab}{a+b}$，则下列判断正确的是（　　）．",
+    "choices": [
+     "$P\\geqslant Q\\geqslant R$",
+     "$Q\\geqslant P\\geqslant R$",
+     "$Q\\geqslant R\\geqslant R$",
+     "$P$、$Q$、$R$的大小关系不能确定"
+    ],
+    "answer": 1,
+    "explain": "$P\\leqslant Q\\Leftrightarrow \\sqrt{\\frac{{{a}^{2}}+{{b}^{2}}}{2}}+\\sqrt{ab}\\leqslant a+b$ $\\Leftrightarrow 2\\sqrt{\\frac{{{a}^{2}}+{{b}^{2}}}{2}\\cdot ab}\\leqslant \\frac{{{a}^{2}}+{{b}^{2}}}{2}+ab$。……",
+    "difficulty": 3,
+    "src": "2014年四川全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t44",
+    "type": "choice",
+    "stem": "设实数$a$、$b$、$c$满足$\\begin{cases}{{a}^{2}}-bc-8a+7=0 {{b}^{2}}+{{c}^{2}}+bc-6a+6=0 \\end{cases}$，那么$a$的取值范围是（　　）．",
+    "choices": [
+     "$(-\\infty ,+\\infty )$",
+     "$(-\\infty ,1)\\cup [9,+\\infty ]$",
+     "$(0,7)$",
+     "$[1,9]$"
+    ],
+    "answer": 3,
+    "explain": "由$\\begin{cases}{{a}^{2}}-bc-8a+7=0 {{b}^{2}}+{{c}^{2}}+bc-6a+6=0 \\end{cases}$， 得$\\begin{cases}bc={{a}^{2}}-8a+7 {{b}^{2}}+{{c}^{2}}+bc=6a-6 \\end{cases}$， ∴${{b}^{2}}+{{c}^{2}}-2bc=-3({{a}^{2}}-10a+9)$。……",
+    "difficulty": 3,
+    "src": "1986年全国高中数学联赛竞赛一试第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t45",
+    "type": "choice",
+    "stem": "设$a>0,b>0$，则下列不等式中不恒成立的是（　　）．",
+    "choices": [
+     "$\\frac{2}{\\frac{1}{a}+\\frac{1}{b}}\\geqslant \\sqrt{ab}$",
+     "$\\frac{1}{a}+\\frac{1}{b}\\geqslant \\frac{4}{a+b}$",
+     "$\\sqrt{| a-b|}\\geqslant \\sqrt{a}-\\sqrt{b}$",
+     "${{a}^{2}}+{{b}^{2}}+1> a+b$"
+    ],
+    "answer": 0,
+    "explain": "$\\frac{1}{a}+\\frac{1}{b}\\geqslant 2\\sqrt{\\frac{1}{ab}}$，则$\\sqrt{ab}\\left( \\frac{1}{a}+\\frac{1}{b} \\right)\\geqslant 2$，即$\\frac{2}{\\frac{1}{a}+\\frac{1}{b}}\\leqslant \\sqrt{ab}$，当且仅当$a=b$时取等号，故不等式不恒成立.",
+    "difficulty": 3,
+    "src": "2015年黑龙江全国高中数学联赛竞赛初赛第8题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t46",
+    "type": "choice",
+    "stem": "若$p:({{x}^{2}}+x+1)\\sqrt{x+3}\\geqslant 0, q:x\\geqslant -2$，则$p$是$q$的（　　）．",
+    "choices": [
+     "充分而不必要条件",
+     "必要而不充分条件",
+     "充要条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 1,
+    "explain": "$p$成立$\\Leftrightarrow x\\geqslant -3$，所以$p $成立，推不出$q$一定成立．",
+    "difficulty": 3,
+    "src": "2010年浙江全国高中数学联赛竞赛初赛第2题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t47",
+    "type": "choice",
+    "stem": "已知实数$a$使得只有一个实数$x$满足不等式$\\left| {{x}^{2}}+2ax+3a \\right|\\leqslant 2$，则满足条件的所有的实数$a$的个数是（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "无穷多"
+    ],
+    "answer": 1,
+    "explain": "令$f(x)={{x}^{2}}+2ax+3a$，由$f\\left( -\\frac{3}{2} \\right)=\\frac{9}{4}$知， 函数$f(x)$的图象经过点$\\left( -\\frac{3}{2},\\frac{9}{4} \\right)$．……",
+    "difficulty": 3,
+    "src": "2008年福建全国高中数学联赛竞赛初赛第6题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t48",
+    "type": "choice",
+    "stem": "对于任意的整数$n\\left( n{\\geqslant }2 \\right)$，满足${{a}^{n}}=a+1$，${{b}^{2n}}=b+3a$的正数$a$与$b$的大小关系是（　　）",
+    "choices": [
+     "$a> b>1$",
+     "$b> a>1$",
+     "$a>1$，$0 < b < 1$",
+     "$0 < a < 1$，$b>1$"
+    ],
+    "answer": 0,
+    "explain": "首先，$a>1$，$b>1$．否则， 若$0 < a < 1$，则${{a}^{n}}=a+1>1$，从而$a>1$，矛盾； 若$0 < b < 1$，${{b}^{2n}}=b+3a>3a>3$，从而$b>1$，矛盾． 故$a$、$b$均大于1． 一方面，${{a}^{2n}}-{{b}^{2n}}={{\\left( a+1 \\right)}^{2}}-\\left( b+3a \\right)={{a}^{2}}-a-b+1$．……",
+    "difficulty": 3,
+    "src": "2010年河北全国高中数学联赛竞赛初赛第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t49",
+    "type": "choice",
+    "stem": "若函数$y={{\\log }_{a}}\\left( {{x}^{2}}-ax+1 \\right)$有最小值，则$a$的取值范围是 （　　）",
+    "choices": [
+     "$a<1$",
+     "$1<a<2$",
+     "$a>2$",
+     "以上选项都不对"
+    ],
+    "answer": 1,
+    "explain": "因为${{x}^{2}}-ax+1$无最大值，所以$a>1$．函数有最小值，则${{x}^{2}}-ax+1$有最小值，$\\Delta <0$．",
+    "difficulty": 3,
+    "src": "2015年广东全国高中数学联赛竞赛初赛第3题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t50",
+    "type": "choice",
+    "stem": "如果实数$xy$满足关系$\\left( \\sqrt{{{x}^{2}}+1}-x \\right)\\left( \\sqrt{{{y}^{2}}+1}-y \\right)\\leqslant 1$，那么（　　）．",
+    "choices": [
+     "$x+y\\geqslant 0$",
+     "$x+y\\leqslant 0$",
+     "$x-y\\geqslant 0$",
+     "$x-y\\leqslant 0$"
+    ],
+    "answer": 0,
+    "explain": "由$xy$的对称性，显然大小不能确定，即$C$、$\\text{D}$错误；……",
+    "difficulty": 3,
+    "src": "第二十届全国希望杯高二竞赛初赛邀请赛第6题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t51",
+    "type": "choice",
+    "stem": "使关于$x$的不等式$\\sqrt{x-3}+\\sqrt{6-x}\\geqslant k$有解的实数$k$的最大值是（　　）．",
+    "choices": [
+     "$\\sqrt{6}-\\sqrt{3}$",
+     "$\\sqrt{3}$",
+     "$\\sqrt{6}+\\sqrt{3}$",
+     "$\\sqrt{6}$"
+    ],
+    "answer": 3,
+    "explain": "令$y=\\sqrt{x-3}+\\sqrt{6-x}$，$3\\leqslant x\\leqslant 6$，则 ${{y}^{2}}=(x-3)+(6-x)+2\\sqrt{(x-3)(6-x)}\\leqslant 2[(x-3)+(6-x)]=6$． ∴$0<y\\leqslant \\sqrt{6}$，实数$k$的最大值为$\\sqrt{6}$",
+    "difficulty": 3,
+    "src": "2015年湖南全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t52",
+    "type": "choice",
+    "stem": "若集合$M=\\left\\{ x\\left| \\frac{\\left| 3-x \\right|}{\\left| 5-x \\right|}\\leqslant \\frac{1}{2} \\right. \\right\\}$和集合$N= {x|{{x}^{2}}-2x+c\\leqslant 0 }$满足$M\\cap N=M$，则实数$c$的取值范围是（　　）．",
+    "choices": [
+     "$c\\leqslant -\\frac{44}{9}$",
+     "$c\\leqslant -\\frac{55}{9}$",
+     "$c\\leqslant -\\frac{66}{9}$",
+     "$c\\leqslant -\\frac{77}{9}$"
+    ],
+    "answer": 1,
+    "explain": "因$x\\ne 5$，有$\\frac{\\left| 3-x \\right|}{\\left| 5-x \\right|}\\leqslant \\frac{1}{2}\\Leftrightarrow 2\\left| 3-x \\right|\\leqslant \\left| 5-x \\right|$． 当$x\\leqslant 3$时，$2(3-x)\\leqslant (5-x)$，解得$x\\geqslant 1$；……",
+    "difficulty": 3,
+    "src": "2010年山东全国高中数学联赛竞赛初赛第3题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t53",
+    "type": "choice",
+    "stem": "设实数$a$使得不等式$|2x-a|+|3x-2a|\\geqslant {{a}^{2}}$对任意实数$x$恒成立，则满足条件的$a$所组成的集合是（　　）．",
+    "choices": [
+     "$\\left[ -\\frac{1}{3}，\\frac{1}{3} \\right]$",
+     "$\\left[ -\\frac{1}{2}，\\frac{1}{2} \\right]$",
+     "$\\left[ -\\frac{1}{4}，\\frac{1}{3} \\right]$",
+     "$[-3，3]$"
+    ],
+    "answer": 0,
+    "explain": "令$x=\\frac{2}{3}a$，则有$| a|\\leqslant \\frac{1}{3}$，排除$\\text{B}$、$\\text{D}$，由对称性排除$\\text{C}$，从而只有$\\text{A}$正确．……",
+    "difficulty": 3,
+    "src": "2017~2018学年浙江温州瓯海区浙江省瓯海中学高三上学期期中理科第9题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t54",
+    "type": "choice",
+    "stem": "$f(x)=a{{x}^{3}}+{{x}^{2}}+x+da,d\\in \\bf R$，当$| x|\\leqslant 1$时，$| f(x)|\\leqslant 1$，则$a$、$d$一定属于（　　）．",
+    "choices": [
+     "$[-2,0]$",
+     "$[0,2]$",
+     "$[-1,0]$",
+     "$[0,1]$"
+    ],
+    "answer": 0,
+    "explain": "将$x=1$，$-1$分别代入$f(x)$可得 $| a+1+1+d|\\leqslant 1$和$|-a+d|\\leqslant 1$， 即$-1\\leqslant a+1+1+d\\leqslant 1$和$-1\\leqslant -a+d\\leqslant 1$．……",
+    "difficulty": 3,
+    "src": "2008年甘肃全国高中数学联赛竞赛初赛第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t55",
+    "type": "choice",
+    "stem": "平面直角坐标系中，纵、横坐标都是整数的点叫做整点，那么，满足不等式 ${{(\\left| x \\right|-1)}^{2}}+{{(\\left| y \\right|-1)}^{2}}<2$的整点$(x,y)$的个数是（　　）．",
+    "choices": [
+     "$16$",
+     "$17$",
+     "$18$",
+     "$25$"
+    ],
+    "answer": 0,
+    "explain": "由${{\\left( | x|-1 \\right)}^{2}}+{{\\left( | y|-1 \\right)}^{2}}<2$， 可得$\\left( \\left| x \\right|-1,\\left| y \\right|-1 \\right)$为$\\left( 0,0 \\right)$，$\\left( 0,1 \\right)$，$\\left( 0,-1 \\right)$，$\\left( 1,0 \\right)$或$\\left( -1,0 \\right)$．……",
+    "difficulty": 3,
+    "src": "1999年全国全国高中数学联赛竞赛一试第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t56",
+    "type": "choice",
+    "stem": "设$\\triangle ABC$的内角$A, B, C$所对的边$a, b, c$成等比数列，则$\\frac{\\sin A+\\cos A\\tan C}{\\sin B+\\cos B\\tan C}$的取值范围是（　　）．",
+    "choices": [
+     "$\\left(0, +\\infty \\right)$",
+     "$\\left( 0,\\frac{\\sqrt{5}+1}{2} \\right)$",
+     "$\\left( \\frac{\\sqrt{5}-1}{2},\\frac{\\sqrt{5}+1}{2} \\right)$",
+     "$\\left( \\frac{\\sqrt{5}-1}{2}, +\\infty \\right)$"
+    ],
+    "answer": 2,
+    "explain": "设$a, b, c$的公比为$q$，则$b=aq, c=a{{q}^{2}}$，而 $\\frac{\\sin A+\\cos A\\tan C}{\\sin B+\\cos B\\tan C}$ $=\\frac{\\sin A\\cos C+\\cos A\\sin C}{\\sin B\\cos C+\\cos B\\sin C}$ $=\\frac{\\sin (A+C)}{\\sin (B+C)}=\\frac{\\sin ( \\pi -B)}{\\sin ( \\pi -A)}$ $=\\frac{\\sin B}{\\sin A}=\\frac{b}{a}=q.$ 因此，只需求$q$的取值范围．……",
+    "difficulty": 3,
+    "src": "2010年河南全国高中数学联赛竞赛初赛第6题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t57",
+    "type": "choice",
+    "stem": "设$f(x)={{x}^{2}}- \\pi x$，$\\alpha =\\arcsin \\frac{1}{3}$，$\\beta =\\text{arctg}\\frac{5}{4}$，$\\gamma =\\arccos \\left( -\\frac{1}{3} \\right)$，$\\delta =\\text{arcctg}\\left( -\\frac{5}{4} \\right)$，则（　　）．",
+    "choices": [
+     "$f(\\alpha )> f(\\beta )> f(\\delta )> f(\\gamma )$",
+     "$f(\\alpha )> f(\\delta )> f(\\beta )> f(\\gamma )$",
+     "$f(\\delta )> f(\\alpha )> f(\\beta )> f(\\gamma )$",
+     "$f(\\delta )> f(\\alpha )> f(\\gamma )> f(\\beta )$"
+    ],
+    "answer": 1,
+    "explain": "由题意，$f(x)$的图像关于直线$x=\\frac{\\mathsf{\\pi }}{2}$对称，且在$\\left( -\\infty ,\\frac{ \\pi }{2} \\right)$单调减少，在$\\left( \\frac{ \\pi }{2},+\\infty \\right)$单调增加．……",
+    "difficulty": 3,
+    "src": "全国高中数学联赛竞赛复赛一试",
+    "challenge": 1
+   },
+   {
+    "id": "t58",
+    "type": "choice",
+    "stem": "已知$a\\in [-1, 1]$，则${{x}^{2}}+(a-4)x+4-2a>0$的解为（　　）．",
+    "choices": [
+     "$x>3$或$x<2$",
+     "$x>2$或$x<1$",
+     "$x>3$或$x<1$",
+     "$1<x<3$"
+    ],
+    "answer": 2,
+    "explain": "不等式的左端看成$a$的一次函数，$f(a)=(x-2)a+({{x}^{2}}-4x+4)$ 由$f(-1)={{x}^{2}}-5x+6>0, f(1)={{x}^{2}}-3x+2>0\\Rightarrow x<1$或$x>3$．",
+    "difficulty": 3,
+    "src": "2011年浙江全国高中数学联赛竞赛初赛第10题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t59",
+    "type": "choice",
+    "stem": "已知函数$f\\left( x \\right)=\\frac{a}{x}-x$，对任意$x\\in \\left( 0,1 \\right)$，有$f\\left( x \\right)\\cdot f\\left( 1-x \\right){\\geqslant }1$恒成立，则实数$a$的取值范围是 （　　） .",
+    "choices": [
+     "$\\left[-\\frac{1}{4},1\\right]$",
+     "$\\left[-1,\\frac{1}{4}\\right]$",
+     "$\\left(-\\infty,-\\frac{1}{4}\\right]\\cup\\left[1,+\\infty\\right)$",
+     "$\\left(-\\infty,-1\\right]\\cup\\left[\\frac{1}{4},+\\infty\\right)$"
+    ],
+    "answer": 2,
+    "explain": "答案：$\\left(-\\infty,-\\frac{1}{4}\\right]\\cup\\left[1,+\\infty\\right)$",
+    "difficulty": 3,
+    "src": "2013年四川全国高中数学联赛竞赛初赛第12题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t60",
+    "type": "choice",
+    "stem": "设命题$P$：关于$x$的不等式${{a}_{1}}{{x}^{2}}+{{b}_{1}}x+c{{}_{1}}>0$与${{a}_{2}}{{x}^{2}}+{{b}_{2}}x+{{c}_{2}}>0$的解集相同；命题$Q:\\frac{{{a}_{1}}}{{{a}_{2}}}=\\frac{{{b}_{1}}}{{{b}_{2}}}=\\frac{{{c}_{1}}}{{{c}_{2}}}$．则命题$Q$是命题$P$的（　　）．",
+    "choices": [
+     "充要条件",
+     "充分不必要条件",
+     "必要不充分条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 3,
+    "explain": "当两个不等式为${{x}^{2}}+x+1>0$和${{x}^{2}}+x+2>0$时，显然解集相同，但$Q$不成立； 反之，当$Q$成立，取$\\frac{{{a}_{1}}}{{{a}_{2}}}=\\frac{{{b}_{1}}}{{{b}_{2}}}=\\frac{{{c}_{1}}}{{{c}_{2}}}=-1$，显然两个不等式解集不同． 因此，$Q$既不是$P$的充分条件也不是必要条件．",
+    "difficulty": 3,
+    "src": "2009年黑龙江全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t61",
+    "type": "choice",
+    "stem": "实数$a,b$满足$\\left| a \\right|\\leqslant 1$，$\\left| a+b \\right|\\leqslant 1$，则$\\left( a+1 \\right)\\left( b+1 \\right)$的取值范围是（　　）．",
+    "choices": [
+     "$\\left[ 0,\\frac{9}{4} \\right]$",
+     "$\\left[ -2,\\frac{9}{4} \\right]$",
+     "$\\left[ 0,2 \\right]$",
+     "$\\left[ -2,2 \\right]$"
+    ],
+    "answer": 1,
+    "explain": "$\\left( a+1 \\right)\\left( b+1 \\right)\\leqslant \\frac{{{\\left[ \\left( a+1 \\right)+\\left( b+1 \\right) \\right]}^{2}}}{4}\\leqslant \\frac{{{3}^{2}}}{4}=\\frac{9}{4}$，当$a=b=\\frac{1}{2}$时取等号．……",
+    "difficulty": 3,
+    "src": "2017年天津全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t62",
+    "type": "choice",
+    "stem": "不等式$\\sqrt{{{\\log }_{2}}x-1}+\\frac{1}{2}{{\\log }_{\\frac{1}{2}}}{{x}^{3}}+2>0$的解集为（　　）．",
+    "choices": [
+     "$[2,3)$",
+     "$(2,3]$",
+     "$[2,4)$",
+     "$(2,4]$"
+    ],
+    "answer": 2,
+    "explain": "原不等式等价于$\\begin{cases}\\sqrt{{{\\log }_{2}}x-1}-\\dfrac{3}{2}{{\\log }_{2}}x+\\dfrac{3}{2}+\\dfrac{1}{2}>0 {{\\log }_{2}}x-1\\geqslant 0 \\end{cases}$， 设$\\sqrt{{{\\log }_{2}}x-1}=t$。……",
+    "difficulty": 3,
+    "src": "2004年全国高中数学联赛竞赛一试第3题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t63",
+    "type": "choice",
+    "stem": "已知函数$f(x)=\\frac{{{x}^{4}}+({{k}^{2}}+2k-4){{x}^{2}}+4}{{{x}^{4}}+2{{x}^{2}}+4}$的最小值是$0$，则非零实数$k$的值是（　　）．",
+    "choices": [
+     "$-4$",
+     "$-2$",
+     "$2$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "$f(x)=1+({{k}^{2}}+2k-6)\\frac{{{x}^{2}}}{{{x}^{4}}+2{{x}^{2}}+4}$， 因为${{x}^{4}}+4\\geqslant 4{{x}^{2}}$，故 $0\\leqslant \\frac{{{x}^{2}}}{{{x}^{4}}+2{{x}^{2}}+4}\\leqslant \\frac{1}{6}$．……",
+    "difficulty": 3,
+    "src": "2010年四川全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t64",
+    "type": "choice",
+    "stem": "当$x, y$满足条件$\\left| x \\right|+\\left| y \\right|\\leqslant 1$时，变量$z=x-y+2$的取值范围是（　　）．",
+    "choices": [
+     "$\\left[ \\frac{\\sqrt{2}}{2},\\frac{3\\sqrt{2}}{2} \\right]$",
+     "$\\left( 1, 3 \\right)$",
+     "$\\left[ 1, 3 \\right]$",
+     "$\\left( \\frac{\\sqrt{2}}{2},\\frac{3\\sqrt{2}}{2} \\right)$"
+    ],
+    "answer": 2,
+    "explain": "当$\\left| x \\right|+\\left| y \\right|\\leqslant 1$时， $-1\\leqslant x-y\\leqslant 1$， 所以$z=x-y+2$的取值范围是$\\left[ 1, 3 \\right],$",
+    "difficulty": 3,
+    "src": "2010年黑龙江全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t65",
+    "type": "choice",
+    "stem": "设$a$、$b$、$c$、$d$、$m$、$n$都是正实数．$P=\\sqrt{ab}+\\sqrt{cd}，Q=\\sqrt{ma+nc}\\cdot \\sqrt{\\frac{b}{m}+\\frac{d}{n}}$，那么（　　）．",
+    "choices": [
+     "$P\\mathsf{\\geqslant }Q$",
+     "$P\\mathsf{\\leqslant }Q$",
+     "$P ~< ~Q$",
+     "$P，Q$间的大小关系确定，而与$m，n$的大小有关"
+    ],
+    "answer": 1,
+    "explain": "$P=\\sqrt{ab}+\\sqrt{cd}$，$Q=\\sqrt{am+nc}\\cdot \\sqrt{\\frac{b}{m}+\\frac{d}{n}}$． ${{P}^{2}}=ab+cd+2\\sqrt{abcd}$． ${{Q}^{2}}=(am+nc)(\\frac{b}{m}+\\frac{d}{n})=ab+cd+\\frac{nbc}{m}+\\frac{mad}{n}$．……",
+    "difficulty": 3,
+    "src": "1983年全国高中数学联赛竞赛一试第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t66",
+    "type": "choice",
+    "stem": "已知不等式${{m}^{2}}+({{\\cos }^{2}}\\theta -5)m+4{{\\sin }^{2}}\\theta \\geqslant 0$恒成立，则实数$m$的取值范围是（　　）．",
+    "choices": [
+     "$0\\leqslant m\\leqslant 4$",
+     "$1\\leqslant m\\leqslant 4$",
+     "$m\\geqslant 4$或$x\\leqslant 0$",
+     "$m\\geqslant 1$或$m\\leqslant 0$"
+    ],
+    "answer": 2,
+    "explain": "${{m}^{2}}+({{\\cos }^{2}}\\theta -5)m+4{{\\sin }^{2}}\\theta ={{m}^{2}}+\\left( -4-{{\\sin }^{2}}\\theta \\right)m+4{{\\sin }^{2}}\\theta =\\left( m-4 \\right)\\left( m-{{\\sin }^{2}}\\theta \\right)\\geqslant 0$， 所以$m\\geqslant 4$或$m\\leqslant {{\\sin }^{2}}\\theta $恒成立，则$m\\geqslant 4$或$m\\leqslant 0$．……",
+    "difficulty": 3,
+    "src": "2009年黑龙江全国高中数学联赛竞赛初赛第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t67",
+    "type": "choice",
+    "stem": "设命题$P$：关于$x$的不等式${{a}_{1}}{{x}^{2}}+{{b}_{1}}{{x}}+{{c}_{1}}>0$与${{a}_{2}}{{x}^{2}}+{{b}_{2}}x+{{c}_{2}}>0$的解集相同；命题$Q$：$\\frac{{{a}_{1}}}{{{a}_{2}}}=\\frac{{{b}_{1}}}{{{b}_{2}}}=\\frac{{{c}_{1}}}{{{c}_{2}}}$． 则命题$Q$（　　）．",
+    "choices": [
+     "是命题$P$的充分必要条件",
+     "是命题$P$的充分条件但不是必要条件",
+     "是命题$P$的必要条件但不是充分条件",
+     "既不是是命题$P$的充分条件也不是命题$P$的必要条件"
+    ],
+    "answer": 3,
+    "explain": "若两个不等式的解集都是$\\mathbf{R}$，否定$\\text{A}$、$\\text{C}$，若比值为$-1$，否定$\\text{A}$、$\\text{B}$",
+    "difficulty": 3,
+    "src": "1998年全国高中数学联赛竞赛一试第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t68",
+    "type": "choice",
+    "stem": "设$f(x)={{x}^{2}}- \\pi x$，$\\alpha =\\arcsin \\frac{1}{3}$，$\\beta =\\arctan \\frac{5}{4}$，$\\gamma =\\arccos \\left( -\\frac{1}{3} \\right)$，$\\delta =\\text{arc}\\cot \\left( -\\frac{5}{4} \\right)$，则（　　）．",
+    "choices": [
+     "$f\\left( \\alpha \\right)> f\\left( \\beta \\right)> f\\left( \\delta \\right)> f\\left( \\gamma \\right)$",
+     "$f\\left( \\alpha \\right)> f\\left( \\delta \\right)> f\\left( \\beta \\right)> f\\left( \\gamma \\right)$",
+     "$f\\left( \\delta \\right)> f\\left( \\alpha \\right)> f\\left( \\beta \\right)> f\\left( \\gamma \\right)$",
+     "$f\\left( \\delta \\right)> f\\left( \\alpha \\right)> f\\left( \\gamma \\right)> f\\left( \\beta \\right)$"
+    ],
+    "answer": 1,
+    "explain": "$f(x)$的对称轴为$x=\\frac{ \\pi }{2}$， 易得$0<\\alpha <\\frac{ \\pi }{6}<\\frac{ \\pi }{4}<\\beta <\\frac{ \\pi }{3}<\\frac{ \\pi }{2}<\\gamma <\\frac{2 \\pi }{3}<\\frac{3 \\pi }{4}<\\delta <\\frac{5 \\pi }{6}$",
+    "difficulty": 3,
+    "src": "1997年全国高中数学联赛竞赛一试第5题6分",
+    "challenge": 1
+   }
+  ]
+ }
+}

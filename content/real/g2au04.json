@@ -1,0 +1,264 @@
+{
+ "unit": "g2au04",
+ "points": {
+  "g2au04p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "同学们去划船，每条船上有2人，5条船上一共有多少人？____人",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2×5=10",
+    "ref": "ape:1027957"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "5个小朋友在一起打雪仗，如果每人都向其他每个小朋友掷一个雪球，那么一共掷出多少个雪球？____个",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×4=20",
+    "ref": "ape:60517"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "芳芳和她的5位同学，每人扎了3朵花。她们一共扎了多少朵花？____朵",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：3×6=18",
+    "ref": "ape:1061659"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "一本故事，我平均每天看5页，一个星期看完，这本故事书有多少页？____页",
+    "answer": "35",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：7×5=35",
+    "ref": "ape:786849"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "小明栽树5棵，大强、李卫、大华和冬冬每个人栽的棵数和小明同样多。他们一共栽树多少棵？____棵",
+    "answer": "25",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×5=25",
+    "ref": "ape:615936"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "小东和爸爸妈妈打乒乓球，每两人打一局要5分钟，若每人打两局，至少要多少分钟？____分钟",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×3=15",
+    "ref": "ape:846869"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "把一根木头锯成5段，每锯一次用2分钟，一共要锯多少分钟？____分钟",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2×4=8",
+    "ref": "ape:533292"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "小君四月份每天做5道计算题，这个月他一共做了多少道计算题？____道",
+    "answer": "150",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：30×5=150",
+    "ref": "ape:342929"
+   }
+  ],
+  "g2au04p04": [
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "把一根木头平均分成5段。每锯下一段需要8分钟，锯完共要花多少分钟？____分钟",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8×(5−1)=32",
+    "ref": "ape:409212"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "-根铁丝剪了3次，平均每段长4米，原来这根铁丝长多少米？____米",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：4×(3+1)=16",
+    "ref": "ape:581093"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "有一根钢管，平均分成5小段，每锯一段要花5分钟，全部锯完要花多少分钟？____分钟",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(5−1)×5=20",
+    "ref": "ape:627560"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "一根木柴被锯了4次后，平均每段长4米，这根木柴原来总长多少米？____米",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：4×(4+1)=20",
+    "ref": "ape:353186"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "把24个面包和16瓶矿泉水平均分给运动员，如果面包和矿泉水都没有剩余，且保证每名运动员分到面包和矿泉水的数量相同，那么最多能分给多少名运动员？____名",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×2×2=8",
+    "ref": "ape:523597"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "一根绳子被剪了5次后，平均每段长4米，这根绳子原来长多少米？____米",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：4×(5+1)=24",
+    "ref": "ape:526317"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "三年一班站排时，平均每排站8人，站4排还多出6人，三年一班有多少人？____人",
+    "answer": "38",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8×4+6=38",
+    "ref": "ape:139838"
+   }
+  ],
+  "g2au04p05": [
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "中国女排和俄罗斯女排进行比赛。每队都有6人，如果每个队员和对方的所有队员握一次手，那么两队队员一共握了多少次手？____次",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×6=36",
+    "ref": "ape:664219"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "一本书，我每天看6页，一个星期可以看多少页？____页",
+    "answer": "42",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×7=42",
+    "ref": "ape:133599"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "果园正方形池塘边要种柳树，每边载6棵，最多栽多少棵？____棵",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×4=24",
+    "ref": "ape:224521"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "从3、4、5、6这四个数中每次取两个数组成分数，一共可以组成多少个分数？____个",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4×3=12",
+    "ref": "ape:212307"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "爸爸每工作4天休息一天，妈妈每工作6天休息一天，今天爸爸、妈妈一起休息，至少再过多少天他们又一次一起休息？____天",
+    "answer": "35",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×7=35",
+    "ref": "ape:229541"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "育才小学五年级学生在植树活动中，每五人一组或6人一组都正好分完，五年级至少有多少学生参加植树活动？____",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×6=30",
+    "ref": "ape:231118"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "妈妈买了3块蛋糕，每块6元，买蛋糕用去多少元？____元",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：3×6=18",
+    "ref": "cmath:dev:174"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "小涵的妈妈用1个平底锅煎荷包蛋，每次只能放三个鸡蛋，鸡蛋正反两面都要煎，煎一面要2分钟，煎6个鸡蛋最少要多少分钟？____分钟",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2×4=8",
+    "ref": "ape:450130"
+   }
+  ]
+ }
+}

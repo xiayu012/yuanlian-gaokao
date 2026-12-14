@@ -1,0 +1,170 @@
+{
+ "unit": "g1bu07",
+ "points": {
+  "g1bu07p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "按规律在9、16、25…后面填的第一个数应是多少？____",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$6^{2}=36$",
+    "ref": "ape:644885"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "找规律填数：1，2，4，8，16，多少？____",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：16×2=32",
+    "ref": "ape:234383"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "按规律填空：4，5，9，7，16，9，多少？____",
+    "answer": "25",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5^{2}=25$",
+    "ref": "ape:684815"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "找规律填空：1、4、9、16、多少、36、49…？____",
+    "answer": "25",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×5=25",
+    "ref": "ape:226789"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "按规律填空：1，1，2，6，24，多少…？____",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：24×5=120",
+    "ref": "ape:672141"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "找规律填数，3、1、6、2、12多少？____",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12÷3=4",
+    "ref": "ape:648395"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "按规律填数：2，6，18，多少？____",
+    "answer": "54",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：18×3=54",
+    "ref": "ape:256071"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "根据你发现的规律填空：1、8、27、64、多少…？____",
+    "answer": "125",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5^{3}=125$",
+    "ref": "ape:227500"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "找规律填数：1、4、9、16、25、36、多少？____",
+    "answer": "49",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$7^{2}=49$",
+    "ref": "ape:1190551"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "按规律填数：12，19，26，33，多少，47，…。____",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：33+7=40",
+    "ref": "ape:636877"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "按规律填数：49，多少，25，16，9，4，1。____",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×6=36",
+    "ref": "ape:453460"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "观察并找规律，在括号里填写适当的数，0，3，8，多少，24，35。____",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：8+7=15",
+    "ref": "ape:47366"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "找规律填数。2，8，5，20，7，28，11，44，多少，12。____",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12÷4=3",
+    "ref": "ape:245911"
+   }
+  ]
+ },
+ "challenge": {
+  "g1bu07p02": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "找规律填数： $6$，$12$，$18$，$24$， （　　） ，$36$， （　　） ．",
+    "choices": [
+     "28，40",
+     "28，42",
+     "30，40",
+     "30，42"
+    ],
+    "answer": 3,
+    "explain": "每个数之间差了一个6",
+    "difficulty": 3,
+    "src": "2017年环亚太杯一年级竞赛初赛第4题",
+    "challenge": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "unit": "g9au03",
+ "points": {
+  "g9au03p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "时钟的时针按顺时针方向从2点到6点旋转了多少度？____度",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：30×4=120",
+    "ref": "ape:12491"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "从3时到4时，时针按顺时针方向旋转了多少°？____°",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：360÷12=30",
+    "ref": "ape:58033"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "从9时到15时，时针绕中心顺时针方向旋转了多少度？____度",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：30×6=180",
+    "ref": "ape:527286"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "钟表上分针从\"3\"绕中心顺时针旋转多少度到\"5\"？____度",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2×30=60",
+    "ref": "ape:69700"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "钟表上分针从\"3\"绕中心点顺时针旋转多少°到\"6\"？____°",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：3×30=90",
+    "ref": "ape:238762"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "一个图形以中心点为旋转点顺时针旋转90°和逆时针旋转多少°的图形重合？____°",
+    "answer": "270",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：360−90=270",
+    "ref": "ape:527269"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "从6：45到7：15，钟面上的分针顺时针旋转了多少度？____度",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：360÷12×6=180",
+    "ref": "ape:50520"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "时钟的指针从\"3\"顺时针旋转到\"6\"，旋转了多少度？____度",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(6−3)×360÷12=90",
+    "ref": "ape:254577"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "从7：00到7：10，分针顺时针旋转多少度？____度",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：360÷12×2=60",
+    "ref": "ape:87465"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "时钟的指针从\"3\"顺时针旋转到\"7\"，旋转了多少度？____度",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(7−3)×360÷12=120",
+    "ref": "ape:404771"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "分针顺时针旋转3圈，时针顺时针旋转多少度？____度",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：360÷12×3=90",
+    "ref": "ape:251849"
+   }
+  ]
+ }
+}

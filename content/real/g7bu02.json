@@ -1,0 +1,300 @@
+{
+ "unit": "g7bu02",
+ "points": {},
+ "challenge": {
+  "g7bu02p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "$[x]$表示不大于$x$的最大整数，如$[3.15]=3$，$[-2.7]=-3$，$[4]=4$，则$\\frac{[\\sqrt{1\\times 2}]+[\\sqrt{2\\times 3}]+\\cdots +[\\sqrt{2003\\times 2004}]}{1002}=$（　　）．",
+    "choices": [
+     "$1001$",
+     "$2003$",
+     "$2004$",
+     "$1002$"
+    ],
+    "answer": 1,
+    "explain": "因为${{n}^{2}}<n(n+1)<{{(n+1)}^{2}}$， $n<\\sqrt{n(n+1)}<n+1$， 所以$[\\sqrt{n(n+1)}]=n$， $[\\sqrt{1\\times 2}]=1$，$[\\sqrt{2\\times 3}]=2$，$\\cdots $，$[\\sqrt{2003\\times 2004}]=2003$， 所以。……",
+    "difficulty": 3,
+    "src": "2004年第15届希望杯初二竞赛第1试第10题",
+    "challenge": 1
+   }
+  ],
+  "g7bu02p02": [
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知四个命题：①$-1$是$1$的平方根．②负数没有立方根．③无限小数不一定是无理数．④$\\sqrt{3a}$一定没有意义．其中正确的命题的个数是（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "命题①，③是正确的，②，④不正确",
+    "difficulty": 3,
+    "src": "1993年第4届希望杯初二竞赛第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "``$a$与$b$的和的立方''的代数式表示是（　　）．",
+    "choices": [
+     "${{a}^{3}}+{{b}^{3}}$",
+     "$a+{{b}^{3}}$",
+     "${{a}^{3}}+b$",
+     "${{(a+b)}^{3}}$"
+    ],
+    "answer": 3,
+    "explain": "${{a}^{3}}+{{b}^{3}}$的意义是$a$立方与$b$立方之和； $a+{{b}^{3}}$的意义是$a$与$b$立方之和； ${{a}^{3}}+b$的意义是$a$立方与$b$之和； ${{(a+b)}^{3}}$的意义是$a$与$b$的和的立方",
+    "difficulty": 3,
+    "src": "1998年第9届希望杯初一竞赛第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "有如下命题： ①负数没有立方根 ②一个实数的立方根不是正数就是负数 ③一个正数或负数的立方根和这个数同号，$0$的立方根是0 ④如果一个数的立方根是这个数本身，那么这个数必是$1$或0 其中错误的是（　　）．",
+    "choices": [
+     "①②③",
+     "①②④",
+     "②③④",
+     "①③④"
+    ],
+    "answer": 1,
+    "explain": "负数有立方根，$0$的立方根是$0$，又$-1$的立方根也是$-1$，所以错误命题是①②④",
+    "difficulty": 3,
+    "src": "1994年第5届希望杯初二竞赛第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "下列说法中正确的是（　　）．",
+    "choices": [
+     "$1$的平方根和$1$的立方根相同",
+     "$0$的平方根和$0$的立方根相同",
+     "$\\sqrt{4}$的平方根是$\\pm 2$",
+     "$8$的立方根是$\\pm 2$"
+    ],
+    "answer": 1,
+    "explain": "$\\text{A}$、$1$的平方根为$\\pm 1$，$1$的立方根为$1$，二者不相等，故$\\text{A}$选项错误； $\\text{B}$、$0$的平方根和立方根均为$0$，正确； $\\text{C}$、可知$\\sqrt{4}=2$，所以$2$的平方根为$\\pm \\sqrt{2}$，故$\\text{C}$选项错误； $\\text{D}$、$8$的立方根为$2$，故$\\text{D}$选项错误",
+    "difficulty": 3,
+    "src": "2008年第19届希望杯初二竞赛第1试第1题",
+    "challenge": 1
+   }
+  ],
+  "g7bu02p03": [
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "小明编制了一个计算程序．当输入任一有理数，显示屏的结果总等于所输入有理数的平方与$1$之和．若输入$-1$，并将所显示的结果再次输入，这时显示的结果应当是（　　）．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 3,
+    "explain": "∵当输入任一有理数，显示屏的结果总等于所输入有理数的平方与$1$之和， ∴若输入$-1$，则显示屏的结果为${{(-1)}^{2}}+1=2$，再将$2$输入，则显示屏的结果为${{2}^{2}}+1=5$．",
+    "difficulty": 3,
+    "src": "2017~2018学年广东深圳南山区南山实验教育集团麒麟中学初一下学期开学考试第9题",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "设$x=\\frac{4}{\\sqrt{5}+3}$，$y=\\sqrt{5}-3$，则$x$，$y$的大小关系是（　　）．",
+    "choices": [
+     "$x> y$",
+     "$x\\geqslant y$",
+     "$x<y$",
+     "$x=y$"
+    ],
+    "answer": 0,
+    "explain": "∵$x=\\frac{4}{\\sqrt{5}+3}=\\frac{4(\\sqrt{5}-3)}{(\\sqrt{5}+3)(\\sqrt{5}-3)}=-(\\sqrt{5}-3)=3-\\sqrt{5}>0$， $y=\\sqrt{5}-3<0$， ∴$x> y$",
+    "difficulty": 3,
+    "src": "2020~2021学年四川成都金牛区成都外国语学校初二上学期期中模拟第8题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "设$q=mn$，$p=\\sqrt{q+n}+\\sqrt{q-m}$，其中$m$，$n$是两个连续的自然数（$m<n$）．则$p$（　　）．",
+    "choices": [
+     "总是奇数",
+     "总是偶数",
+     "有时是奇数，有时是偶数",
+     "有时是有理数，有时是无理数"
+    ],
+    "answer": 0,
+    "explain": "由$m$，$n$是两个连续的自然数（$m<n$），得$n=m+1$， 所以$q=mn=m(m+1)={{m}^{2}}+m$． 从而$p=\\sqrt{q+n}+\\sqrt{q-m}$ $=\\sqrt{{{m}^{2}}+m+m+1}+\\sqrt{{{m}^{2}}+m-m}$ $=m+1+m$ $=2m+1$． 可知，$p$总是奇数．",
+    "difficulty": 3,
+    "src": "2013年第24届全国希望杯初二竞赛复赛第10题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "有下列三个命题： （甲）若$\\alpha $、$\\beta $是不相等的无理数，则$\\alpha \\beta +\\alpha -\\beta $是无理数； （乙）若$\\alpha $、$\\beta $是不相等的无理数，则$\\frac{\\alpha -\\beta }{\\alpha +\\beta }$是无理数； （丙）若$\\alpha $、$\\beta $是不相等的无理数，则$\\sqrt{\\alpha }+\\sqrt[3]{\\beta }$是无理数． 其中正确命题的个数是（　　）．",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "因为$\\alpha \\beta +\\alpha -\\beta =\\alpha \\beta +\\alpha -\\beta -1+1=\\left( \\alpha -1 \\right)\\left( \\beta +1 \\right)+1$， 只要令$\\alpha =1+\\sqrt{2}$，$\\beta =-1+\\sqrt{2}$，则$\\alpha \\beta +\\alpha -\\beta =3$为有理数，所以（甲）不对；……",
+    "difficulty": 3,
+    "src": "1999年第16届全国初中数学联赛竞赛第6题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "已知$b < 0$，$0 < | a| < | b| < | c|$，且$\\sqrt{\\frac{a{{b}^{2}}}{c}}=\\frac{b}{c}\\sqrt{ac}$，则$abc$的大小顺序是（　　）",
+    "choices": [
+     "$a < b < c$",
+     "$c < b < a$",
+     "$b < a < c$",
+     "$b < c < a$"
+    ],
+    "answer": 1,
+    "explain": "由题意$\\frac{b}{c}>0$，$b < 0$，所以得到$c < 0$，又$ac>0$，$c < 0$，可以得到$a < 0$ 所以$a$，$b$，$c < 0$而$0 < | a| < | b| < | c|$，故$c < b < a$",
+    "difficulty": 3,
+    "src": "2002年第13届希望杯初二竞赛第1试第8题",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "大于$-\\pi$并且不是自然数的整数有（　　）．",
+    "choices": [
+     "$2$个",
+     "$3$个",
+     "$4$个",
+     "无数个"
+    ],
+    "answer": 1,
+    "explain": "在数轴上容易看出：在$-\\pi$右边$0$的左边的整数只有$-3$，$-2$，$-1$，共$3$个．",
+    "difficulty": 3,
+    "src": "1990年第1届全国希望杯初一竞赛初赛第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "有下列三个命题： （甲）若$\\alpha $、$\\beta $是不相等的无理数，则$\\alpha \\beta +\\alpha -\\beta $是无理数； （乙）若$\\alpha $、$\\beta $是不相等的无理数，则$\\frac{\\alpha -\\beta }{\\alpha +\\beta }$是无理数； （丙）若$\\alpha $、$\\beta $是不相等的无理数，则$\\sqrt{\\alpha }+\\sqrt[3]{\\beta }$是无理数． 其中正确命题的个数是（　　）",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "因为$\\alpha \\beta +\\alpha -\\beta =\\alpha \\beta +\\alpha -\\beta -1+1=\\left( \\alpha -1 \\right)\\left( \\beta +1 \\right)+1$， 只要令$\\alpha =1+\\sqrt{2}$，$\\beta =-1+\\sqrt{2}$，则$\\alpha \\beta +\\alpha -\\beta =3$为有理数，故（甲）不对；……",
+    "difficulty": 3,
+    "src": "初三上学期其它",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "我国古代伟大的数学家祖冲之在$1500$年以前就已经相当精确地算出圆周率$\\pi $是在$3.1415926$和$3.1415927$之间，并取$\\frac{355}{113}$为密率、$\\frac{22}{7}$为约率，则（　　）．",
+    "choices": [
+     "$3.1415 < \\pi < \\frac{333}{106}$",
+     "$\\frac{355}{113} < \\pi < \\frac{22}{7}$",
+     "$\\frac{333}{106} < \\pi < \\frac{355}{113}$",
+     "$\\frac{22}{7} < \\pi < 1.429$"
+    ],
+    "answer": 2,
+    "explain": "对$\\text{A}$、$\\text{B}$、$\\text{C}$、$\\text{D}$四个答案进行比较分析即可得到",
+    "difficulty": 3,
+    "src": "2001年第12届希望杯初一竞赛第2试第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "如果$a+\\sqrt{2}ab+b=\\sqrt{2}$，且$b$是有理数，那么（　　）．",
+    "choices": [
+     "$a$是整数",
+     "$a$是有理数",
+     "$a$是无理数",
+     "$a$可能是有理数，也可能是无理数"
+    ],
+    "answer": 2,
+    "explain": "若$a$是有理数，由$a+\\sqrt{2}ab+b=\\sqrt{2}$，可知$a+b=0$，故$-{{a}^{2}}\\sqrt{2}=\\sqrt{2}$，$-{{a}^{2}}=1$，矛盾，$a$是无理数．",
+    "difficulty": 3,
+    "src": "2009年第20届希望杯初二竞赛第1试第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "若$a$，$b$和$\\sqrt{a}+\\sqrt{b}$都是有理数，则（　　）．",
+    "choices": [
+     "$\\sqrt{a}$，$\\sqrt{b}$都是有理数",
+     "$\\sqrt{a}$，$\\sqrt{b}$都是无理数",
+     "$\\sqrt{a}$，$\\sqrt{b}$都是有理数或都是无理数",
+     "$\\sqrt{a}$，$\\sqrt{b}$中有理数和无理数各有一个"
+    ],
+    "answer": 0,
+    "explain": "$a$，$b$都是有理数， ∴$a-b$是有理数． 又$\\sqrt{a}+\\sqrt{b}$是有理数， ∴$\\sqrt{a}-\\sqrt{b}=\\frac{a-b}{\\sqrt{a}+\\sqrt{b}}$是有理数．……",
+    "difficulty": 3,
+    "src": "2008年第19届希望杯初二竞赛第1试第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "$x$，$y$为实数，设$a=\\dfrac{\\sqrt{{{\\left( -x \\right)}^{2}}}}{\\left| -x \\right|}$，$b=\\dfrac{y}{{{\\left( \\sqrt{-y} \\right)}^{2}}}$，$c=\\dfrac{3+\\dfrac{1}{4}}{4-\\dfrac{1}{2}}$，则$a$，$b$，$c$的大小关系为（　　）．",
+    "choices": [
+     "$a<b<c$",
+     "$b<a<c$",
+     "$b<c<a$",
+     "$a=b> c$"
+    ],
+    "answer": 2,
+    "explain": "$a=\\frac{\\sqrt{{{\\left( -x \\right)}^{2}}}}{\\left| -x \\right|}=\\left| \\frac{-x}{-x} \\right|=1$， $b=\\frac{y}{{{\\left( \\sqrt{-y} \\right)}^{2}}}=\\frac{y}{-y}=-1$， $c=\\dfrac{3+\\dfrac{1}{4}}{4-\\dfrac{1}{2}}=\\frac{13}{14}$．……",
+    "difficulty": 3,
+    "src": "2019~2020学年4月四川绵阳游仙区绵阳中学英才学校初一下学期月考A卷第12题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "在无理数$\\sqrt{5}$，$\\sqrt{6}$，$\\sqrt{7}$，$\\sqrt{8}$中，介于$\\frac{\\sqrt{8}+1}{2}$与$\\frac{\\sqrt{26}+1}{2}$之间的数有（　　）．",
+    "choices": [
+     "$1$个",
+     "$2$个",
+     "$3$个",
+     "$4$个"
+    ],
+    "answer": 3,
+    "explain": "因为$\\sqrt{8}<\\sqrt{9}=3$， 所以$\\frac{\\sqrt{8}+1}{2}<\\frac{3+1}{2}=2$． 因为$\\sqrt{26}>\\sqrt{25}=5$， 所以$\\frac{\\sqrt{26}+1}{2}>\\frac{5+1}{2}=3$．……",
+    "difficulty": 3,
+    "src": "2013年第24届全国希望杯初二竞赛复赛第1题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "若$a\\ne b$，$a$，$b$，$\\sqrt{a}-\\sqrt{b}$都是有理数，那么$\\sqrt{a}$和$\\sqrt{b}$（　　）．",
+    "choices": [
+     "都是有理数",
+     "一个是有理数，另一个是无理数",
+     "都是无理数",
+     "是有理数还是无理数不能确定"
+    ],
+    "answer": 0,
+    "explain": "因为$a$，$b$，$\\sqrt{a}-\\sqrt{b}$都是有理数， 所以$\\sqrt{a}+\\sqrt{b}=\\frac{a-b}{\\sqrt{a}-\\sqrt{b}}$是有理数．……",
+    "difficulty": 3,
+    "src": "2002年第13届希望杯初二竞赛第2试第1题",
+    "challenge": 1
+   }
+  ]
+ }
+}

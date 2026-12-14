@@ -1,0 +1,1122 @@
+{
+ "unit": "g3au05",
+ "points": {
+  "g3au05p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "小松鼠和妈妈一起摘松果，妈妈摘了56个，是小松鼠的4倍。小松鼠摘了几个？____个",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：56÷4=14",
+    "ref": "ape:402783"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "体育室有排球32个，足球的个数是排球个数的5倍，足球有几个？____个",
+    "answer": "160",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：32×5=160",
+    "ref": "ape:337424"
+   }
+  ],
+  "g3au05p02": [
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "一副手套7元，一双运动鞋77元，一双运动鞋的价钱是一副手套的几倍？____倍",
+    "answer": "11",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：77÷7=11",
+    "ref": "ape:1160811"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "妈妈有3米蓝带子，12米红带子。红带子的长是兰带子的几倍？____倍",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12÷3=4",
+    "ref": "ape:136825"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "同学们做了30朵红花，6朵黄花。红花是黄花的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：30÷6=5",
+    "ref": "ape:460814"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "一头鲸重40吨，一头大象重5吨，鲸的重量是大象的几倍？____倍",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：40÷5=8",
+    "ref": "ape:1085525"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "小明今年8岁，爸爸今年32岁，爸爸的年龄是小明的几倍？____倍",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：32÷8=4",
+    "ref": "ape:999353"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "小明家三月份用水9吨，七、八两个月用水54吨。七、八两个月的用水量是三月份的几倍？____倍",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：54÷9=6",
+    "ref": "ape:83493"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "小敏今年3岁，妈妈今年27岁。妈妈的年龄是小敏的几倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：27÷3=9",
+    "ref": "ape:460958"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "山上有白羊56只，黑羊8只。白羊的只数是黑羊的几倍？____倍",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：56÷8=7",
+    "ref": "ape:480644"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "文文做了35颗星星，明明做了7颗。文文做的星星是明明的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：35÷7=5",
+    "ref": "ape:781275"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "妈妈今年36岁，丫丫今年9岁，妈妈的年龄是丫丫的几倍？____倍",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：36÷9=4",
+    "ref": "ape:458542"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "小红今年8岁，爷爷今年64岁，爷爷的岁数是小红的几倍？____倍",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：64÷8=8",
+    "ref": "ape:678609"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "鸭有24只，鹅有8只，鸭的只数是鹅的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：24÷8=3",
+    "ref": "ape:819271"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "妈妈买了45只苹果，9只生梨，苹果的只数是生梨的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：45÷9=5",
+    "ref": "ape:634551"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "一双皮鞋88元，一双袜子8元。一双皮鞋的价钱是一双袜子的几倍？____倍",
+    "answer": "11",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：88÷8=11",
+    "ref": "ape:937893"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "草地上有25只小鸡，5只小鸭，小鸡的只数是小鸭的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：25÷5=5",
+    "ref": "ape:698627"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "小军做了7朵花，小丽做了42朵，小丽做的花是小军的几倍？____倍",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：42÷7=6",
+    "ref": "ape:483717"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "二年级共有35人，其中女生7人，男生人数是女生人数的几倍？____倍",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(35−7)÷7=4",
+    "ref": "ape:525561"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "李老师要批改84篇作文，已经批改了80篇。已经批改的作文篇数是未批改的作文篇数的几倍？____倍",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：80÷(84−80)=20",
+    "ref": "ape:905067"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "停车场有54辆汽车，里边有大汽车45辆，其余的是小汽车，大汽车的辆数是小汽车的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45÷(54−45)=5",
+    "ref": "ape:783323"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "学校开展课外活动，美术组有50人，舞蹈组比美术组少26人，象棋组有8人，舞蹈组的人数是象棋组的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(50−26)÷8=3",
+    "ref": "ape:663127"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "一个西瓜重4千克，一个冬瓜比它重8千克，冬瓜的重量是西瓜的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(4+8)÷4=3",
+    "ref": "ape:129587"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "弟弟看一本故事书，已经看了72页，比没看的多63页，看的页数是没看的几倍？____倍",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：72÷(72−63)=8",
+    "ref": "ape:83135"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "小红4天看了32页故事书，小刚每天看24页，小刚每天看的页数是小红的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24÷(32÷4)=3",
+    "ref": "ape:1091535"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "停车场有63辆汽车。里边有大汽车54辆，其余的是小汽车。大汽车的辆数是小汽车的几倍？____倍",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：54÷(63−54)=6",
+    "ref": "ape:1084033"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "教室里摆放了36盆菊花，其中4盆是白菊花，其余的都是黄菊花，黄菊花是白菊花的几倍？____倍",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(36−4)÷4=8",
+    "ref": "ape:64436"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "一个文具盒8元，一个书包比一个文具盒贵40元。一个书包的价钱是一个文具盒的几倍？____倍",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(8+40)÷8=6",
+    "ref": "ape:1058549"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "油桶里原来有7千克油，又倒进去35千克油，现在油桶里油的质量是原来的几倍？____倍",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(35+7)÷7=6",
+    "ref": "ape:125747"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "停车场有24辆汽车，其中小汽车有6辆，其余的是大汽车。大汽车是小汽车的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(24−6)÷6=3",
+    "ref": "ape:784241"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "田径队有女生8人，男生比女生多16人。男生人数是女生的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(8+16)÷8=3",
+    "ref": "ape:1168873"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "同学们去弘阳广场，坐海盗船的男生有69人，女生有57人，坐旋转木马的有42人，坐海盗船的人数是旋转木马的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(69+57)÷42=3",
+    "ref": "ape:713711"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "黑天鹅有63只，白天鹅比黑天鹅少56只。黑天鹅的只数是白天鹅的几倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：63÷(63−56)=9",
+    "ref": "ape:1072987"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "妈妈今年32岁，比小玲大24岁，奶奶72岁。奶奶的年龄是小玲的几倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：72÷(32−24)=9",
+    "ref": "ape:241456"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "小李家有母鸡24只，比公鸡多18只，母鸡只数是公鸡的几倍？____倍",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24÷(24−18)=4",
+    "ref": "ape:1178245"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "池塘里有45只小鸭，鹅的只数比小鸭少36只。小鸭的只数是鹅的几倍？____倍",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45÷(45−36)=5",
+    "ref": "ape:878937"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "体育队有男生24人，比女生多16人，男生的人数是女生的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24÷(24−16)=3",
+    "ref": "ape:358148"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "山羊有54只，兔子比山羊少48只，山羊的只数是兔子的几倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：54÷(54−48)=9",
+    "ref": "ape:773215"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "学校美术小组一共有36个同学，其中有女同学27人。女同学人数是男同学的几倍？____倍",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：27÷(36−27)=3",
+    "ref": "ape:530010"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "一只啄木鸟每天吃24只害虫，一只麻雀3天吃2只害虫，啄木鸟每天吃的害虫是麻雀的几倍？____倍",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24÷(2÷3)=36",
+    "ref": "ape:229028"
+   },
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "爸爸24元钱买了3千克鱼，每千克牛肉的价钱是16元，牛肉的单价是鱼的几倍？____倍",
+    "answer": "2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：16÷(24÷3)=2",
+    "ref": "ape:1077995"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "黑天鹅有45只，黑天鹅比白天鹅多40只。黑天鹅的只数是白天鹅的几倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45÷(45−40)=9",
+    "ref": "ape:1060455"
+   }
+  ],
+  "g3au05p03": [
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "商店运来8吨苹果，运来的梨是苹果的7倍，运来梨多少吨？____吨",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：8×7=56",
+    "ref": "ape:1091331"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "学校种植杨树15棵，种植的柳树是杨树的3倍，种柳树多少棵？____棵",
+    "answer": "45",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×3=45",
+    "ref": "ape:59680"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "商店里有香皂78块，肥皂的块数是香皂的3倍，肥皂有多少块？____块",
+    "answer": "234",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：78×3=234",
+    "ref": "ape:529070"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "一支钢笔9元，一个书包的价钱是钢笔价钱的8倍，一个书包多少钱？____元",
+    "answer": "72",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：9×8=72",
+    "ref": "ape:987469"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "一个篮球65元，一台电脑的价钱是一个篮球的48倍，这台电脑多少元？____元",
+    "answer": "3120",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：65×48=3120",
+    "ref": "ape:709625"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "少年宫美术组有28人，书法组的人数是美术组的3倍。书法组的人数是多少人？____人",
+    "answer": "84",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：28×3=84",
+    "ref": "ape:485108"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "一个排球12元，一个篮球的价钱是一个排球价钱的21倍，一个篮球多少元？____元",
+    "answer": "252",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12×21=252",
+    "ref": "ape:1132415"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "一只山羊重64千克，一头牛的重量是山羊的6倍。这头牛重多少千克？____千克",
+    "answer": "384",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：64×6=384",
+    "ref": "ape:301590"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "一条裤子28元，一件上衣的价钱是一条裤子的2倍。买一件上衣需要多少钱？____元",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：28×2=56",
+    "ref": "ape:949443"
+   },
+   {
+    "id": "a52",
+    "type": "fill",
+    "stem": "小刚今年7岁，妈妈的年龄是小刚的5倍，妈妈今年多少岁？____岁",
+    "answer": "35",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：7×5=35",
+    "ref": "ape:690051"
+   },
+   {
+    "id": "a53",
+    "type": "fill",
+    "stem": "一台普通电扇89元，一台空调扇的价钱是一台普通风扇的6倍。一台空调扇多少钱？____元",
+    "answer": "534",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：89×6=534",
+    "ref": "ape:503433"
+   },
+   {
+    "id": "a54",
+    "type": "fill",
+    "stem": "一个果园里栽了38棵苹果树，梨树的棵数是苹果树的12倍。这个果园一共栽了多少棵梨树？____棵",
+    "answer": "456",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：38×12=456",
+    "ref": "ape:745935"
+   },
+   {
+    "id": "a55",
+    "type": "fill",
+    "stem": "一座水塔高25米，一座电视塔的高度是这座水塔的12倍，电视塔高多少米？____米",
+    "answer": "300",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：25×12=300",
+    "ref": "ape:311218"
+   },
+   {
+    "id": "a56",
+    "type": "fill",
+    "stem": "女生有9人，男生是女生的2倍，男生有多少人？____人",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：9×2=18",
+    "ref": "ape:500412"
+   },
+   {
+    "id": "a57",
+    "type": "fill",
+    "stem": "三年级植树38棵，四年级植树的棵数是三年级的2倍，四年级植树多少棵？____棵",
+    "answer": "76",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：38×2=76",
+    "ref": "ape:652943"
+   },
+   {
+    "id": "a58",
+    "type": "fill",
+    "stem": "学校科技组有56名同学，书法组的人数是科技组人数的4倍。书法组有多少人？____人",
+    "answer": "224",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：56×4=224",
+    "ref": "ape:810713"
+   },
+   {
+    "id": "a59",
+    "type": "fill",
+    "stem": "\"圣诞老爷爷\"送给小巧4件礼物，送给小胖的礼物是小巧的2倍，小胖收到多少件礼物？____件",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4×2=8",
+    "ref": "ape:434732"
+   },
+   {
+    "id": "a60",
+    "type": "fill",
+    "stem": "张大爷饲养了36只鸭，饲养的鸡是饲养的鸭的3倍，养的鸡是多少只？____只",
+    "answer": "108",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：36×3=108",
+    "ref": "ape:487130"
+   },
+   {
+    "id": "a61",
+    "type": "fill",
+    "stem": "果园里有杏树85棵，桃树是杏树的5倍，桃树有多少棵？____棵",
+    "answer": "425",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：85×5=425",
+    "ref": "ape:947851"
+   },
+   {
+    "id": "a62",
+    "type": "fill",
+    "stem": "快乐电影院儿童票每张26元，成人票的价钱是儿童票的3倍。成人票每张多少元？____元",
+    "answer": "78",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：26×3=78",
+    "ref": "ape:962179"
+   },
+   {
+    "id": "a63",
+    "type": "fill",
+    "stem": "公园有杨树7棵，柳树的棵数是杨树的9倍，柳树有多少棵？____棵",
+    "answer": "63",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：7×9=63",
+    "ref": "ape:703395"
+   },
+   {
+    "id": "a64",
+    "type": "fill",
+    "stem": "爸爸在空地上种了4棵梨树，种苹果树棵数是梨树的7倍。苹果树种多少棵？____棵",
+    "answer": "28",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4×7=28",
+    "ref": "ape:904815"
+   },
+   {
+    "id": "a65",
+    "type": "fill",
+    "stem": "小林今年9岁，爸爸年龄正好是他的4倍，爸爸今年多少岁？____岁",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：9×4=36",
+    "ref": "ape:676575"
+   },
+   {
+    "id": "a66",
+    "type": "fill",
+    "stem": "红领巾试验田里有西红柿56棵，茄子的棵数是西红柿的13倍，茄子有多少棵？____棵",
+    "answer": "728",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：56×13=728",
+    "ref": "ape:449679"
+   },
+   {
+    "id": "a67",
+    "type": "fill",
+    "stem": "电脑小组有18人，美术组人数是电脑组3倍，美术组有多少人？____人",
+    "answer": "54",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：18×3=54",
+    "ref": "ape:611352"
+   },
+   {
+    "id": "a68",
+    "type": "fill",
+    "stem": "小华有邮票28张，小刚的邮票张数是小华的14倍，小刚有多少张邮票？____张",
+    "answer": "392",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：28×14=392",
+    "ref": "ape:338093"
+   },
+   {
+    "id": "a69",
+    "type": "fill",
+    "stem": "一条草鱼能长到35千克，一条青鱼能长到草鱼的2倍。一条青鱼能长到多少千克？____千克",
+    "answer": "70",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：35×2=70",
+    "ref": "ape:487644"
+   },
+   {
+    "id": "a70",
+    "type": "fill",
+    "stem": "杨树有24棵，柳树的棵数是杨树的4倍，柳树有多少棵？____棵",
+    "answer": "96",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：24×4=96",
+    "ref": "ape:332960"
+   },
+   {
+    "id": "a71",
+    "type": "fill",
+    "stem": "三年级植树20棵，四年级植树棵树是三年级的3倍，四年级植树多少棵？____棵",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：20×3=60",
+    "ref": "ape:1033989"
+   },
+   {
+    "id": "a72",
+    "type": "fill",
+    "stem": "某电视机厂原来每天生产36台电视机，现在每天生产的台数是原来的16倍，现在每天能生产多少台电视机？____台",
+    "answer": "576",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：36×16=576",
+    "ref": "ape:1026769"
+   },
+   {
+    "id": "a73",
+    "type": "fill",
+    "stem": "停车场有面包车32辆，小轿车的辆数是面包车的4倍。小轿车有多少辆？____辆",
+    "answer": "128",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：32×4=128",
+    "ref": "ape:819817"
+   },
+   {
+    "id": "a74",
+    "type": "fill",
+    "stem": "松树苗有18棵，杨树苗的棵数是松树苗的4倍，杨树苗有多少棵？____棵",
+    "answer": "72",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：18×4=72",
+    "ref": "ape:956187"
+   },
+   {
+    "id": "a75",
+    "type": "fill",
+    "stem": "一块长方形的菜地，宽7米，长是宽的3倍，长多少米？____米",
+    "answer": "21",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：7×3=21",
+    "ref": "ape:640163"
+   },
+   {
+    "id": "a76",
+    "type": "fill",
+    "stem": "猪的体重是98千克，大象的体重是猪的35倍，大象的体重是多少千克？____千克",
+    "answer": "3430",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：98×35=3430",
+    "ref": "ape:940229"
+   },
+   {
+    "id": "a77",
+    "type": "fill",
+    "stem": "一台电风扇的价钱是96元，一台电视机的价钱是它的25倍，一台电视机的价钱是多少元？____元",
+    "answer": "2400",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：96×25=2400",
+    "ref": "ape:906503"
+   },
+   {
+    "id": "a78",
+    "type": "fill",
+    "stem": "有大汽车6辆，小汽车的数量是大汽车的30倍，小汽车有多少辆？____辆",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×30=180",
+    "ref": "ape:583638"
+   },
+   {
+    "id": "a79",
+    "type": "fill",
+    "stem": "一个计算器的价格为72元，一台洗衣机的价格是它的25倍，一台洗衣机的价格是多少元？____元",
+    "answer": "1800",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：72×25=1800",
+    "ref": "ape:1001355"
+   },
+   {
+    "id": "a80",
+    "type": "fill",
+    "stem": "小明开始练习打字时，每分钟只能打15个字，现在每分钟打字的个数是刚开始时的12倍，现在每分钟打多少字？____字",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×12=180",
+    "ref": "ape:101099"
+   },
+   {
+    "id": "a81",
+    "type": "fill",
+    "stem": "我有6元钱，姐姐的钱是我的5倍，姐姐有多少元钱？____元",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6×5=30",
+    "ref": "ape:703195"
+   },
+   {
+    "id": "a82",
+    "type": "fill",
+    "stem": "如果被除数扩大10倍，除数缩小10倍，它们的商多少？____",
+    "answer": "100",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：10×10=100",
+    "ref": "ape:219280"
+   }
+  ]
+ },
+ "challenge": {
+  "g3au05p02": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "两根同样长的绳子，第一根平均剪成$4$段，第二根平均剪成$6$段，已知第一根剪成的每段长度与第二根剪成的每段长度相差$2$米，那么，原来两根绳子的长度之和是（　　）米。",
+    "choices": [
+     "$12$",
+     "$24$",
+     "$36$",
+     "$48$"
+    ],
+    "answer": 3,
+    "explain": "第二根绳子的长度为： $(2\\times 4)\\div \\left( 6-4 \\right)\\times 6$ $=8\\div 2\\times 6$ $=4\\times 6$ $=24$（米） 原来两根绳子的长度之和是： $24\\times 2=48$（米） 答：原来两根绳子的长度之和是$48$米",
+    "difficulty": 3,
+    "src": "2014年迎春杯四年级竞赛复赛",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "王师傅搬$40$玻璃，每搬一块得$2$元，如果打碎一块玻璃不但没有搬运费，还要赔$8$元，最后王师傅拿到了$60$元，请问王师傅打碎了多少块玻璃？",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 1,
+    "explain": "假设王师傅没有打碎玻璃，则他应该拿到$2\\times 40=80$元，但他只拿到$60$元，所以他打碎了$(80-60)\\div (2+8)=2$块玻璃",
+    "difficulty": 3,
+    "src": "2014年IMAS小学中年级竞赛第一轮检测试题第17题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "某幼儿园的小朋友比老师多$40$人，每位老师管理$4$个还剩$1$个，那么这个幼儿园的老师人数是（　　）人",
+    "choices": [
+     "$40$",
+     "$20$",
+     "$13$",
+     "$10$"
+    ],
+    "answer": 2,
+    "explain": "$(40-1)\\div (4-1)=39\\div 3=13$人．",
+    "difficulty": 3,
+    "src": "2017年第15届湖北武汉创新杯五年级竞赛初赛第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "在一道没有余数的除法中，被除数、除数与商三个数的和是$103$，商是$3$。被除数是（　　）。",
+    "choices": [
+     "$25$",
+     "$50$",
+     "$75$"
+    ],
+    "answer": 2,
+    "explain": "因为除数$=$被除数$\\div3$ 所以被除数是： $100\\div (3+1)\\times3$ $=100\\div4\\times3$ $=75$  除数：$(103-3)\\div (3+1)=25$ 被除数：$25\\times3=75$",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛",
+    "challenge": 1
+   }
+  ],
+  "g3au05p03": [
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "今年，小军$5$岁，爸爸$31$岁，再过（　　）年，爸爸的年龄是小军的$3$倍。",
+    "choices": [
+     "$6$",
+     "$7$",
+     "$8$"
+    ],
+    "answer": 2,
+    "explain": "父子年龄差是：$31-5=26$（岁）， 爸爸的年龄是小军的$3$倍时， 小军的年龄是：$26\\div \\left( 3-1 \\right)$ $=26\\div 2$ $=13$（岁）， $13-5=8$（年）， 则再过$8$年，爸爸的年龄是小军的$3$倍。 故答案为：$8$。",
+    "difficulty": 3,
+    "src": "2017年希望杯四年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "长方形的周长是$18$厘米，已知长是宽的$2$倍，那么长方形的长是（　　）。",
+    "choices": [
+     "$3$厘米",
+     "$12$厘米",
+     "$6$厘米"
+    ],
+    "answer": 2,
+    "explain": "$18\\div 2\\div (1+2)\\times 2$ $=9\\div 3\\times 2$ $=6$ （厘米） 答：长方形的长是$6$厘米",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "大李和小李比赛吃包子，大李比小李多吃$20$个，大李比小李的$4$倍多$2$个，大李吃了个（　　）．",
+    "choices": [
+     "$20$",
+     "$24$",
+     "$26$",
+     "$30$"
+    ],
+    "answer": 2,
+    "explain": "根据题意大李比小李的$4$倍多$2$个， 则大李比小李多$3$倍加$2$个， 即小李吃的包子数$\\times3+2=20$（个）． 小李吃了$(20-2)\\div3=6$（个），大李吃了$6+20=26$（个）， 两个人一共吃了$26+6=32$（个）．",
+    "difficulty": 3,
+    "src": "2019年第23届广东世界少年奥林匹克数学竞赛三年级竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "两个正整数的和小于$100$，其中一个是另一个的两倍，则这两个正整数的和的最大值是（　　）",
+    "choices": [
+     "$83$",
+     "$99$",
+     "$96$",
+     "$98$"
+    ],
+    "answer": 1,
+    "explain": "根据$3$的倍数特征，不难判断$83$和$98$都不是$3$的倍数，$99$和$96$都是，但$99>96$，所以这两个数的最大值是$99$",
+    "difficulty": 3,
+    "src": "2014年华杯赛四年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "三年级二班的同学在上游泳课，男生戴蓝泳帽，女生戴红泳帽。 男体育委员说：``我看见的蓝泳帽比红泳帽的$4$倍多$1$个。'' 女体育委员说：``我看见的蓝泳帽比红泳帽多$24$个。'' 根据两位体育委员的话，算出三年级二班共有（　　）位同学。",
+    "choices": [
+     "$35$",
+     "$36$",
+     "$37$",
+     "$38$"
+    ],
+    "answer": 2,
+    "explain": "男体育委员少看到一个蓝色帽子，所以实际蓝泳帽比红泳帽的$4$倍多$2$个，女体育委员少看到一个红色帽子，所以实际蓝泳帽比红泳帽多$23$个，红泳帽有$\\left( 23-2 \\right)\\div \\left( 4-1 \\right)=7$个，蓝泳帽有$7+23=30$个，共有$30+7=37$位同学",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛复赛",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "大李和小李比赛吃包子，大李比小李多吃$20$个，大李比小李的$4$倍多$2$个，大李和小李一共吃了个（　　）．",
+    "choices": [
+     "$26$",
+     "$30$",
+     "$32$",
+     "$36$"
+    ],
+    "answer": 2,
+    "explain": "根据题意大李比小李的$4$倍多$2$个， 则大李比小李多$3$倍加$2$个， 即小李吃的包子数$\\times3+2=20$（个）． 小李吃了$(20-2)\\div3=6$（个），大李吃了$6+20=26$（个）， 两个人一共吃了$26+6=32$（个）．",
+    "difficulty": 3,
+    "src": "2019年第23届广东世界少年奥林匹克数学竞赛三年级竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "长方形的周长是$48$厘米，已知长是宽的$2$倍，那么长方形的长是（　　）。",
+    "choices": [
+     "$8$厘米",
+     "$16$厘米",
+     "$24$厘米"
+    ],
+    "answer": 1,
+    "explain": "暗和：周长是$48$厘米，那么长$+$宽：$48\\div$ 2=24（厘米） 宽：$24\\div$ （2+1）=8（厘米） 长：$8\\times$ 2=16（厘米）",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "长方形的周长是$48$厘米，已知长是宽的$2$倍，那么长方形的长是（　　）。",
+    "choices": [
+     "$8$厘米",
+     "$16$厘米",
+     "$24$厘米"
+    ],
+    "answer": 1,
+    "explain": "$48\\div 2\\div (1+2)\\times 2$ $=24\\div 3\\times 2$ $=16$ （厘米） 答：长方形的长是$16$厘米",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "长方形的周长是$48$厘米，已知长是宽的$2$倍，那么长方形的长是（　　）。",
+    "choices": [
+     "$8$厘米",
+     "$16$厘米",
+     "$24$厘米"
+    ],
+    "answer": 1,
+    "explain": "暗和型： 周长是$48$厘米，那么长$+$宽的和：$48\\div$ 2=24（厘米） 宽：$24\\div$ （2+1）=8（厘米） 长：$8\\times$ 2=16（厘米）",
+    "difficulty": 3,
+    "src": "2014年迎春杯三年级竞赛",
+    "challenge": 1
+   }
+  ]
+ }
+}

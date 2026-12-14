@@ -1,0 +1,643 @@
+{
+ "unit": "g2bu06",
+ "points": {
+  "g2bu06p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "玩具店的玩具每卖出一半就补充20个，到第十次卖出一半后，恰好余下20个，则玩具店原来有玩具多少个？____个",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：20×2=40",
+    "ref": "ape:1219689"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "明明看一本故事书，看了7天，还剩35页。以后每天看7页，还要看多少天才能看完？____天",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：35÷7=5",
+    "ref": "ape:33143"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "文具柜上的某种笔盒每次卖出一半时，就从仓库中调来15个补充。到第八次卖出一半后，恰好余下15个。文具柜原有这种笔盒的个数是多少？____",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×2=30",
+    "ref": "ape:201699"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "一本书有m页，小明每天看15页，看了6天，剩下多少页没看？____页",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×6=90",
+    "ref": "ape:133375"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "某班同学分糖果，如果每个同学一样多，最后剩下12颗，如果再买12颗，每个同学就刚好可以分12颗，这个班有多少个学生？____个",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12+12=24",
+    "ref": "ape:160077"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "粮库要运一批大米。每辆车要装80袋，已装满12车，还剩70袋。这批大米有多少袋？____袋",
+    "answer": "1030",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：80×12+70=1030",
+    "ref": "ape:496655"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "一根绳子长43米，用这根绳子剪成10根同样长的跳绳，还余3米，每根跳绳多少米？____米",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(43−3)÷10=4",
+    "ref": "ape:53662"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "足球队有队员69人，排成3排，每排21人，还剩多少人站在队伍外？____人",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：69−21×3=6",
+    "ref": "ape:1116801"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "李老师批改数学试卷，班上有48份试卷已经批改好12份，剩下要在2小时内完成，平均每小时要批改多少份？____份",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(48−12)÷2=18",
+    "ref": "ape:846993"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "一本故事书每天看16页，看了5天，还剩9页，这本故事书共多少页？____页",
+    "answer": "89",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：16×5+9=89",
+    "ref": "ape:16223"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "张敏看一本书，每天看18页，12天正好看了这本书的一半。剩下的要9天看完，每天要看多少页？____页",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18×12÷9=24",
+    "ref": "ape:867123"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "松鼠每天吃5个松果，吃了3天，还剩20个。原来一共有多少个松果？____个",
+    "answer": "35",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：20+5×3=35",
+    "ref": "cmath:dev:186"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "刘老师有5盒乒乓球，每盒装6个，同学们借走了23个，还剩多少个？____个",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：5×6−23=7",
+    "ref": "cmath:dev:138"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "幼儿园买来60颗糖果，分给5个小朋友，每个小朋友分9颗，还剩多少颗？____颗",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60−5×9=15",
+    "ref": "ape:919653"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "小红种了5行萝卜，每行9个，送给奶奶15个，还剩多少个萝卜？____个",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：9×5−15=30",
+    "ref": "ape:307440"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "小明看一本故事书，已经看了7天，平均每天看25页，剩下的5天可以看完，这本书有多少页？____页",
+    "answer": "300",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25×(7+5)=300",
+    "ref": "ape:501667"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "学校图书馆新买来图书1,000本，借给12个班，每班借75本，还剩下多少本？____本",
+    "answer": "100",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1000−75×12=100",
+    "ref": "ape:64070"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "宏远公司为24个办公室买花装点，每个办公室18盆，还剩下38盆，一共买来多少盆？____盆",
+    "answer": "470",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24×18+38=470",
+    "ref": "ape:457578"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "学校买回18箱粉笔，每箱6盒，用去了一半，还剩下多少盒？____盒",
+    "answer": "54",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18×6÷2=54",
+    "ref": "ape:1076831"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "书店要把一批儿童文学装箱，小刚说：\"每10本装一箱还余9本\"，小红说：\"每13本装一箱还差1本\"。这批儿童文学最少有多少本？____本",
+    "answer": "129",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：10×13−1=129",
+    "ref": "ape:236354"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "学校买回5箱皮球，如果从每箱中取出20个皮球，每箱剩下的比原来的一半多20个，原来每箱多少个皮球？____个",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(20+20)×2=80",
+    "ref": "ape:3894"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "一箱苹果，吃了28个，剩下的苹果每天吃5个，可以吃7天，这箱苹果一共有多少个？____个",
+    "answer": "63",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：28+5×7=63",
+    "ref": "ape:440101"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "学校买15盒彩色粉笔，每盒50枝，用去10盒。还剩多少枝没有用？____枝",
+    "answer": "250",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(15−10)×50=250",
+    "ref": "ape:1052497"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "李老师买来同样数量的跳绳和羽毛球分给五年级的各个班级，每个班分得5根跳绳和8个羽毛球，结果羽毛球全部分完。跳绳还剩21根。这个学校五年级有几个班级？____个",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：21÷(8−5)=7",
+    "ref": "ape:1215159"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "玩具店的玩具每卖出一半，就补充20个，到第十次卖出一半后恰好余下20个，则玩具店原有玩具多少个？____个",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：20÷(1÷2)=40",
+    "ref": "ape:295617"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "有43块糖，平均分给5个小朋友，每个小朋友8块，还剩多少块？____块",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：43−5×8=3",
+    "ref": "ape:724017"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "张大伯把收获的苹果运往外地，已经装满18车，每车25筐，剩下的还可以装12车。王大伯一共收获苹果多少筐？____筐",
+    "answer": "750",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25×(12+18)=750",
+    "ref": "ape:1224823"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "一些同学分一些书，若平均每人分若干本，还余14本，若每人分9本，则最后一人分得6本，那么共有学生多少人？____人",
+    "answer": "17",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(14+3)×1=17",
+    "ref": "ape:327"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "商店运来4盒铅笔，卖出20支，还剩28支，每盒有多少支铅笔？____支",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(20+28)÷4=12",
+    "ref": "ape:986951"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "王老师准备了一些礼物送给小朋友，每人分2件、每人分3件、或每人分5件，均无剩余，王老师最少准备了多少件礼物？____件",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×3×5=30",
+    "ref": "ape:1074211"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "有两段绳子，第一条长36米，第二条长48米，把它们剪成同样长的小段，都没有剩余。每小段最长是多少米？____米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3×2×2=12",
+    "ref": "ape:67268"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "裁缝有一段16米长的料子，每天减去2米，第多少天剪完剩下的最后一段。____",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：16÷2−1=7",
+    "ref": "ape:337025"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "同学们排队做广播体操，每排25人，站了24排后，还剩下36人。一共有多少人做操？____人",
+    "answer": "636",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25×24+36=636",
+    "ref": "ape:846625"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "有6束花，每束15朵，如果从每束里拿出2朵，剩下的一共有多少朵花？____朵",
+    "answer": "78",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(15−2)×6=78",
+    "ref": "ape:115681"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "在古代欧洲某个地方有这样一个规定：商人带着商品每经过一个关口，就要被没收一半的钱币，再退还一个。有一个商人，在经过10个关口之后，只剩下两个钱币了，这个商人最初共有多少个钱币？____个",
+    "answer": "2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2÷2+1=2",
+    "ref": "ape:107958"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "张阿姨把相同数量的苹果和橘子分给若干名小朋友，每名小朋友分得1个苹果和3个橘子。最后橘子分完了，苹果还剩下12个。那么一共分给了多少名小朋友？____名",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12÷(3−1)=6",
+    "ref": "ape:184552"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "刘老师搬一批书，每次搬15本，搬了12次，正好搬完这批书的一半。剩下的书每次搬20本，还要多少次才能搬完？____次",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12×15÷20=9",
+    "ref": "ape:333389"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "若干学生搬一堆砖。若每人搬8块，则剩下20块未搬走，若每人搬9块，则最后一名学生只搬6块，那么共有学生多少人？____人",
+    "answer": "23",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：20+9−6=23",
+    "ref": "ape:269043"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "幼儿园买来8盒皮球，分给小朋友72个，还剩24个。平均每盒有多少个皮球？____个",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(72+24)÷8=12",
+    "ref": "ape:91216"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "小丁丁有15个空的乒乓球盒，将40个乒乓球按每5个放一盒，小丁丁还剩下几个空的乒乓球盒？____个",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：15−40÷5=7",
+    "ref": "ape:918481"
+   }
+  ],
+  "g2bu06p02": [
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "一个数除27，商是4，余数是3，这个数是多少？____",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(27−3)÷4=6",
+    "ref": "ape:362282"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "一道除法算式，被除数和商都是40，余数是0，除数是多少？____",
+    "answer": "1",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(40−0)÷40=1",
+    "ref": "ape:1078559"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "在一个除法算式里，如果被除数增加15，商会增加3，余数不变，如果减少45，余数不变，商会减少多少？____",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45÷(15÷3)=9",
+    "ref": "ape:937457"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "被除数是56，商是9，余数是2，它的除数是多少？____",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(56−2)÷9=6",
+    "ref": "ape:858753"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "72除以一个数商是10，余数是2，求这个数。____",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(72−2)÷10=7",
+    "ref": "ape:1219989"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "被除数是54，商和余数都是6，除数是多少？____",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(54−6)÷6=8",
+    "ref": "ape:475017"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "被除数是24，除数是多少，商是3，余数是3。____",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(24−3)÷3=7",
+    "ref": "ape:513986"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "一道有余数除法版式的被除数是24，商和余数都是4，除数是多少？____",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(24−4)÷4=5",
+    "ref": "ape:339262"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "小马虎做除法题时，把除数5看成8，得的商是75，没有余数，正确的商应该是多少？____",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：75×8÷5=120",
+    "ref": "ape:474065"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "75里连续减去多少个9后余数是3？____个",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(75−3)÷9=8",
+    "ref": "ape:334148"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "84被一个数除，商和余数都是7，这个数是多少？____",
+    "answer": "11",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(84−7)÷7=11",
+    "ref": "ape:295767"
+   }
+  ]
+ },
+ "challenge": {
+  "g2bu06p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "童童在计算有余数的除法时，把被除数$472$错看成了$427$，结果商比原来小$5$，但余数恰好相同，那么这个余数是（　　）．",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 0,
+    "explain": "除数$=(472-427)\\div 5=9$，$472\\div 9$余$4$，所以余数是$4$．",
+    "difficulty": 3,
+    "src": "2014年全国迎春杯六年级竞赛复赛第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "将$86$除以一个数，商是一位数，余数是$6$．请问``除数''不可能是下列哪个选项的数值？",
+    "choices": [
+     "$10$",
+     "$20$",
+     "$30$",
+     "$40$",
+     "$80$"
+    ],
+    "answer": 2,
+    "explain": "$86\\div 10=8\\cdots \\cdots 6$，$\\text{A}$符合； $86\\div 20=4\\cdots \\cdots 6$，$\\text{B}$符合； $86\\div 30=2\\cdots \\cdots 26$，$\\text{C}$不符合； $86\\div 80=1\\cdots \\cdots 6$，$\\text{D}$符合．",
+    "difficulty": 3,
+    "src": "2013年IMAS小学中年级竞赛第二轮检测试题第1题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "请问$2017$除以$9$的余数为多少？",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "$3$",
+     "$7$"
+    ],
+    "answer": 1,
+    "explain": "$2017=9\\times 224+1$．  一个正整数除以$9$的余数等于这个正整数的各个数码之和除以$9$的余数，即$2017$除以$8$的余数等于$2+0+1+7=10$除以$9$的余数，因此所求之余数为$1$",
+    "difficulty": 3,
+    "src": "2017年IMAS小学高年级竞赛（第一轮）第2题3分",
+    "challenge": 1
+   }
+  ],
+  "g2bu06p03": [
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "小朋友玩游戏，老师让小朋友们站成一排，并从第一位开始依照$1$、$2$、$3$循环报数，最后一位小朋友报的数是$2$，请问这一排可能共有多少位小朋友？",
+    "choices": [
+     "$24$",
+     "$25$",
+     "$26$",
+     "$27$",
+     "$28$"
+    ],
+    "answer": 2,
+    "explain": "由题意可知这一派同学的人数除以$3$后所得的余数是$2$，在各个选项中只有选项$\\text{C}$符合要求",
+    "difficulty": 3,
+    "src": "2014年IMAS小学中年级竞赛第一轮检测试题第18题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

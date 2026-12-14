@@ -1,0 +1,86 @@
+{
+ "unit": "g1bu04",
+ "points": {
+  "g1bu04p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "最小的两位数乘以2得多少？____",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：10×2=20",
+    "ref": "ape:792499"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "用最小的两位数乘36，积是多少？____",
+    "answer": "360",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：10×36=360",
+    "ref": "ape:164310"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "最小的两位数与55的积是多少？____",
+    "answer": "550",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：10×55=550",
+    "ref": "ape:99613"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "8乘最小的两位数积是多少？____",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：8×10=80",
+    "ref": "ape:1103833"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "用最小的两位数乘以47，积是多少？____",
+    "answer": "470",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：10×47=470",
+    "ref": "ape:316008"
+   }
+  ],
+  "g1bu04p04": [
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "按规律填数：0，2，6，12，多少，30，…。____",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12+8=20",
+    "ref": "ape:1060561"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "找规填数。0，2，4，6，多少，10。____",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6+2=8",
+    "ref": "ape:644937"
+   }
+  ]
+ }
+}

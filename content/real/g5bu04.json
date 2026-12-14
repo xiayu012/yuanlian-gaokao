@@ -1,0 +1,1470 @@
+{
+ "unit": "g5bu04",
+ "points": {
+  "g5bu04p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "六年一班有学生45人，其中女生有20人。女生人数占全班的几分之几？____",
+    "answer": "4/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$20\\div 45=\\frac{4}{9}$",
+    "ref": "ape:1057645"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "妈妈买了5个苹果，小飞吃了2个，小飞吃的苹果个数占苹果总个数的几分之几？____",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2\\div 5=\\frac{2}{5}$",
+    "ref": "ape:368010"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "五4班有学生48人，三好学生有31人，三好学生的人数各占全班人数的几分之几？____",
+    "answer": "31/48",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$31\\div 48=\\frac{31}{48}$",
+    "ref": "ape:1210515"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "把2千克苹果平均分给4个同学，每个同学分得总数的几分之几？____",
+    "answer": "1/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 4=\\frac{1}{4}$",
+    "ref": "ape:809163"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "第29届奥运会中，中国获得金牌56枚，美国获得金牌36枚。美国获得的金牌枚数占中国的几分之几？____",
+    "answer": "9/14",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$36\\div 56=\\frac{9}{14}$",
+    "ref": "ape:14107"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "一本91页的科技书，小明看了80页，看过的页数占这本书总页数的几分之几？____",
+    "answer": "80/91",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$80\\div 91=\\frac{80}{91}$",
+    "ref": "ape:783289"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "某班有男生15人，女生27人，男生占女生总人数的几分之几？____",
+    "answer": "5/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$15\\div 27=\\frac{5}{9}$",
+    "ref": "ape:365287"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "把一块大圆饼平均分成10份，吃了7份，吃了这块饼的几分之几？____",
+    "answer": "7/10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$7\\div 10=\\frac{7}{10}$",
+    "ref": "ape:312566"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "5吨货物分8次运完。平均每次运几分之几吨？____吨",
+    "answer": "5/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5\\div 8=\\frac{5}{8}$",
+    "ref": "ape:567551"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "五4班有学生48人，三好学生有3人，三好学生的人数占全班人数的几分之几？____",
+    "answer": "1/16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 48=\\frac{1}{16}$",
+    "ref": "ape:1173841"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "小明15分钟走了1km，平均每分钟走几分之几km？____",
+    "answer": "1/15",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 15=\\frac{1}{15}$",
+    "ref": "ape:1154595"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "小敏用20分钟走了1千米路，平均每分钟走几分之几千米？____千米",
+    "answer": "1/20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 20=\\frac{1}{20}$",
+    "ref": "ape:1101645"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "小明收集了20枚邮票，其中7枚是纪念邮票。纪念邮票的枚数占邮票总枚数的几分之几？____",
+    "answer": "7/20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$7\\div 20=\\frac{7}{20}$",
+    "ref": "ape:1135163"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "某校五年级一班一共有40人，女生有25人。女生占全班人数的几分之几？____",
+    "answer": "5/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$25\\div 40=\\frac{5}{8}$",
+    "ref": "ape:300007"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "小明收集了30张邮票，其中19张是风景邮票，风景邮票占邮票总数的几分之几？____",
+    "answer": "19/30",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$19\\div 30=\\frac{19}{30}$",
+    "ref": "ape:417399"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "四月份，某校开展评选\"小书虫\"趣味阅读活动。明明选择了一本80页的童话故事书，他两天看了51页，看过的页数占这本书总页数的几分之几？____",
+    "answer": "51/80",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$51\\div 80=\\frac{51}{80}$",
+    "ref": "ape:370403"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "五年级学生在校园里栽树，一共栽了80棵，成活了75棵。成活的棵树占栽树总棵数的几分之几？____",
+    "answer": "15/16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$75\\div 80=\\frac{15}{16}$",
+    "ref": "ape:814077"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "鱼缸内有5尾金鱼，其中黒尾鱼有3尾。则黒尾鱼占这些金鱼的几分之几？____",
+    "answer": "3/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 5=\\frac{3}{5}$",
+    "ref": "ape:7425"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "李红买了一本故事书，他想7天看完，李红平均每天看故事书的几分之几？____",
+    "answer": "1/7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 7=\\frac{1}{7}$",
+    "ref": "ape:596695"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "把5米长的铁丝平均分成9份，每份是几分之几米？____米",
+    "answer": "5/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5\\div 9=\\frac{5}{9}$",
+    "ref": "ape:502506"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "小勇一天在校学习的时间是一共是6小时，占全天时间的几分之几？____",
+    "answer": "1/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$6\\div 24=\\frac{1}{4}$",
+    "ref": "ape:316667"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "一条公路21天修完，平均每天完成这条公路的几分之几？____",
+    "answer": "1/21",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 21=\\frac{1}{21}$",
+    "ref": "cmath:dev:438"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "一个面粉厂，用100千克小麦磨出75千克面粉。磨出的面粉占小麦总数的几分之几？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$75\\div 100=\\frac{3}{4}$",
+    "ref": "ape:73219"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "一批货物共60吨，第一次运走了40吨，运走的占总数的几分之几？____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$40\\div 60=\\frac{2}{3}$",
+    "ref": "ape:611994"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "某班有男生27人，女生25人，女生人数占男人数的几分之几？____",
+    "answer": "25/27",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$25\\div 27=\\frac{25}{27}$",
+    "ref": "ape:835495"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "五一班有学生50人，其中男生30人，男生占全班人数的几分之几？____",
+    "answer": "3/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$30\\div 50=\\frac{3}{5}$",
+    "ref": "ape:460584"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "在一次投篮比赛中，李明投了30次，投中了18次。投中的次数占投篮总次数的几分之几？____",
+    "answer": "3/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$18\\div 30=\\frac{3}{5}$",
+    "ref": "ape:932875"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "小明的体重52千克，体内血液有4千克。血液占体重的几分之几？____",
+    "answer": "1/13",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$4\\div 52=\\frac{1}{13}$",
+    "ref": "ape:488810"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "海盐厂用100kg海水可以晒盐26kg，晒出的盐的重量占海水重量的几分之几？____",
+    "answer": "13/50",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$26\\div 100=\\frac{13}{50}$",
+    "ref": "ape:566514"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "学校田径队共有学生41人，其中女生有21人，女生占田径队人数的几分之几？____",
+    "answer": "21/41",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$21\\div 41=\\frac{21}{41}$",
+    "ref": "ape:552740"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "王老师把一根1米长的绳子平均截成3段，每段占绳子全长的几分之几？____",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3=\\frac{1}{3}$",
+    "ref": "ape:530126"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "把一个蛋糕平均分成8份，每一份是原来的几分之几？____",
+    "answer": "1/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 8=\\frac{1}{8}$",
+    "ref": "ape:164697"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "小明骑自行车16分钟行了3千米，平均每分钟行几分之几千米？____千米",
+    "answer": "3/16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 16=\\frac{3}{16}$",
+    "ref": "ape:375066"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "学校象棋兴趣小组共有52名学生，其中有27位女生，女生占全班人数的几分之几？____",
+    "answer": "27/52",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$27\\div 52=\\frac{27}{52}$",
+    "ref": "ape:497152"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "五年级一班有30名学生，评出6名三好学生，三好学生的人数占全班人数的几分之几？____",
+    "answer": "1/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$6\\div 30=\\frac{1}{5}$",
+    "ref": "ape:570050"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "五年一班有学生65人，其中有女生30人，女生占全班总人数的几分之几？____",
+    "answer": "6/13",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$30\\div 65=\\frac{6}{13}$",
+    "ref": "ape:54341"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "一节课35分钟，做练习用了14分钟，做练习的时间占整节课的几分之几？____",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$14\\div 35=\\frac{2}{5}$",
+    "ref": "ape:1119457"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "五年级一班有学生40人，其中女生有21人，女生占全班人数的几分之几？____",
+    "answer": "21/40",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$21\\div 40=\\frac{21}{40}$",
+    "ref": "ape:373321"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "一堆煤用去24吨，还剩下36吨，用去的占剩下的几分之几？____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$24\\div 36=\\frac{2}{3}$",
+    "ref": "ape:299890"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "有32支龙舟队参见了今年龙舟比赛，最后有6支队进入决赛，进入决赛，进入决赛的队占所有参赛队的几分之几？____",
+    "answer": "3/16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$6\\div 32=\\frac{3}{16}$",
+    "ref": "ape:80594"
+   }
+  ],
+  "g5bu04p02": [
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "把1米长的钢管平均截成3段，每段长是多少米？____米",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3=\\frac{1}{3}$",
+    "ref": "ape:489869"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "把一根3米长的铁丝平均分成4段，每段长占这条铁丝的多少。(填分数)。____",
+    "answer": "1/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 4=\\frac{1}{4}$",
+    "ref": "ape:595637"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "从2、4、7、8中选两个数组成一个最简真分数，且这个分数能化成有限小数。这个最简真分数是多少？____",
+    "answer": "7/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$7\\div 8=\\frac{7}{8}$",
+    "ref": "ape:375826"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "学校食堂运来3吨大米，10天正好吃完，平均每天吃多少吨大米？____吨",
+    "answer": "3/10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 10=\\frac{3}{10}$",
+    "ref": "ape:515630"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "小数化分数：2.12=多少？____",
+    "answer": "53/25",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2+12\\div 100=\\frac{53}{25}$",
+    "ref": "ape:993763"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "蜜蜂酿10克蜜要采蜜50次，平均采一次蜜可以酿蜂蜜多少克？____克",
+    "answer": "1/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$10\\div 50=\\frac{1}{5}$",
+    "ref": "ape:780453"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "把一个蛋糕平均分成6份，1份用分数表示是多少？____",
+    "answer": "1/6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 6=\\frac{1}{6}$",
+    "ref": "ape:137276"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "写出一个最大的分数，使它的分子是1，并且它所改成的小数是循环节只有一位的纯循环小数。多少？____",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3=\\frac{1}{3}$",
+    "ref": "ape:521714"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "在2、3、5和7四个数中，任选两个可以组成一些真分数，其中能化成有限小数的占总数的多少？____",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2\\div 6=\\frac{1}{3}$",
+    "ref": "ape:822637"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "把11个苹果平均分给9个小朋友，每个小朋友分得多少个苹果？____个",
+    "answer": "11/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$11\\div 9=\\frac{11}{9}$",
+    "ref": "ape:321666"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "如果30千克煤可发电12度，那么平均每千克煤可发电多少度？____度",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$12\\div 30=\\frac{2}{5}$",
+    "ref": "ape:126262"
+   },
+   {
+    "id": "a52",
+    "type": "fill",
+    "stem": "把一个整体平均分成7份，这样的5份用分数表示是多少？____",
+    "answer": "5/7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5\\div 7=\\frac{5}{7}$",
+    "ref": "ape:782105"
+   },
+   {
+    "id": "a53",
+    "type": "fill",
+    "stem": "把一张长方形纸平均分成8份，做花用去其中的5份，用分数表示是多少？____",
+    "answer": "5/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$5\\div 8=\\frac{5}{8}$",
+    "ref": "ape:614131"
+   },
+   {
+    "id": "a54",
+    "type": "fill",
+    "stem": "将小数0.12化为最简分数是多少？____",
+    "answer": "3/25",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$12\\div 100=\\frac{3}{25}$",
+    "ref": "ape:25240"
+   },
+   {
+    "id": "a55",
+    "type": "fill",
+    "stem": "一本59页的书，平均每天看9页，多少天可以看完。(填带分数)。____天",
+    "answer": "59/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$59\\div 9=\\frac{59}{9}$",
+    "ref": "ape:15134"
+   },
+   {
+    "id": "a56",
+    "type": "fill",
+    "stem": "4月25日尼泊尔发生8.1级地震，如果救援队将10吨救灾物资运往受灾地区，用卡车分7次运完，平均每次运多少吨？____吨",
+    "answer": "10/7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$10\\div 7=\\frac{10}{7}$",
+    "ref": "ape:417707"
+   },
+   {
+    "id": "a57",
+    "type": "fill",
+    "stem": "幼儿园买来3千克糖果，平均分给5个班的小朋友，每个班分得多少千克？____千克",
+    "answer": "3/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 5=\\frac{3}{5}$",
+    "ref": "ape:535603"
+   },
+   {
+    "id": "a58",
+    "type": "fill",
+    "stem": "一列火车每小时行75千米，平均每分钟行多少千米？____千米",
+    "answer": "5/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$75\\div 60=\\frac{5}{4}$",
+    "ref": "ape:627797"
+   },
+   {
+    "id": "a59",
+    "type": "fill",
+    "stem": "五1班15名同学收集废电池，一天共收集废电池35节，这一天平均每人收集多少节？____节",
+    "answer": "7/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$35\\div 15=\\frac{7}{3}$",
+    "ref": "ape:471693"
+   },
+   {
+    "id": "a60",
+    "type": "fill",
+    "stem": "食堂买来8吨煤，11天烧完，平均每天烧煤多少吨？____吨",
+    "answer": "8/11",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$8\\div 11=\\frac{8}{11}$",
+    "ref": "ape:823851"
+   },
+   {
+    "id": "a61",
+    "type": "fill",
+    "stem": "一个整体平均分成9份，这样的7份用分数表示是多少？____",
+    "answer": "7/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$7\\div 9=\\frac{7}{9}$",
+    "ref": "ape:1036569"
+   },
+   {
+    "id": "a62",
+    "type": "fill",
+    "stem": "把一根绳子平均截成8段，每段绳长是这根绳长的多少(填分数)？____",
+    "answer": "1/8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 8=\\frac{1}{8}$",
+    "ref": "ape:1356"
+   },
+   {
+    "id": "a63",
+    "type": "fill",
+    "stem": "把5千克大米平均分成10份，每份是它的多少(写分数)？____",
+    "answer": "1/10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 10=\\frac{1}{10}$",
+    "ref": "ape:170194"
+   },
+   {
+    "id": "a64",
+    "type": "fill",
+    "stem": "五1班15名同学收集废电池，一天共收集废电池19节，这一天平均每人收集多少节？____节",
+    "answer": "19/15",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$19\\div 15=\\frac{19}{15}$",
+    "ref": "ape:125465"
+   },
+   {
+    "id": "a65",
+    "type": "fill",
+    "stem": "小熊3天长了4千克，小熊平均每天长了多少千克？____千克",
+    "answer": "4/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$4\\div 3=\\frac{4}{3}$",
+    "ref": "ape:542927"
+   },
+   {
+    "id": "a66",
+    "type": "fill",
+    "stem": "把一块蛋糕平均分成4份，取其中的3份，用分数表示是多少？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 4=\\frac{3}{4}$",
+    "ref": "ape:29660"
+   }
+  ],
+  "g5bu04p04": [
+   {
+    "id": "a67",
+    "type": "fill",
+    "stem": "一个最简分数的分子和分母的乘积是32，这个分数是多少？____",
+    "answer": "1/32",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 32=\\frac{1}{32}$",
+    "ref": "ape:186646"
+   },
+   {
+    "id": "a68",
+    "type": "fill",
+    "stem": "用最简分数表示：25分钟是1小时的多少？____",
+    "answer": "5/12",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$25\\div 60=\\frac{5}{12}$",
+    "ref": "ape:1196681"
+   },
+   {
+    "id": "a69",
+    "type": "fill",
+    "stem": "用最简分数表示：24分钟=多少小时？____小时",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2\\div 5=\\frac{2}{5}$",
+    "ref": "ape:1133451"
+   },
+   {
+    "id": "a70",
+    "type": "fill",
+    "stem": "24分钟是1小时的多少(填最简分数)？____",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$24\\div 60=\\frac{2}{5}$",
+    "ref": "ape:658417"
+   },
+   {
+    "id": "a71",
+    "type": "fill",
+    "stem": "108千克花生可榨油96千克，平均一千克花生能榨油多少千克？____千克",
+    "answer": "8/9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$96\\div 108=\\frac{8}{9}$",
+    "ref": "ape:526189"
+   },
+   {
+    "id": "a72",
+    "type": "fill",
+    "stem": "把一个最简分数的分子扩大7倍，得3，这个最简分数是多少？____",
+    "answer": "3/7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 7=\\frac{3}{7}$",
+    "ref": "ape:199768"
+   },
+   {
+    "id": "a73",
+    "type": "fill",
+    "stem": "35分=多少小时？____小时",
+    "answer": "7/12",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$35\\div 60=\\frac{7}{12}$",
+    "ref": "ape:2501"
+   },
+   {
+    "id": "a74",
+    "type": "fill",
+    "stem": "用最简分数表示：18分钟是1小时的几分之几：多少？____",
+    "answer": "3/10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$18\\div 60=\\frac{3}{10}$",
+    "ref": "ape:670315"
+   },
+   {
+    "id": "a75",
+    "type": "fill",
+    "stem": "铅笔每支3角，中性笔每支9角，铅笔的单价是中性笔的几分之几？____",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 9=\\frac{1}{3}$",
+    "ref": "ape:557048"
+   },
+   {
+    "id": "a76",
+    "type": "fill",
+    "stem": "某个最简分数的分子加上9，分母加上12，分数的大小不变。这个分数是多少？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$3\\div 4=\\frac{3}{4}$",
+    "ref": "ape:641769"
+   },
+   {
+    "id": "a77",
+    "type": "fill",
+    "stem": "填最简分数：45分钟=多少小时？____小时",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$45\\div 60=\\frac{3}{4}$",
+    "ref": "ape:134029"
+   },
+   {
+    "id": "a78",
+    "type": "fill",
+    "stem": "某公司在先进集体投票选举中，投票总数是104票，其中销售部获得56票，投票中销售部的得票数占总票数的几分之几？____",
+    "answer": "7/13",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$56\\div 104=\\frac{7}{13}$",
+    "ref": "ape:1053007"
+   },
+   {
+    "id": "a79",
+    "type": "fill",
+    "stem": "有一个最简分数，把它的分子与分母都加上分母，所得的新分数是原分数的3倍，这个最简分数是多少？____",
+    "answer": "1/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 5=\\frac{1}{5}$",
+    "ref": "ape:341525"
+   },
+   {
+    "id": "a80",
+    "type": "fill",
+    "stem": "一个最简分数的分子扩大4倍，分母缩小3倍后正好等于10，那么这个最简分数是多少？____",
+    "answer": "5/6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$10\\div (4\\times 3)=\\frac{5}{6}$",
+    "ref": "ape:189370"
+   },
+   {
+    "id": "a81",
+    "type": "fill",
+    "stem": "把一根铁丝平均剪成15段，用去5段，剩下的占全长的几分之几？____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(15-5)\\div 15=\\frac{2}{3}$",
+    "ref": "ape:528375"
+   },
+   {
+    "id": "a82",
+    "type": "fill",
+    "stem": "一个最简分数的分子是质数，分子与分母的积是48，这个最简分数是多少？____",
+    "answer": "3/16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3\\div (48\\div 3)=\\frac{3}{16}$",
+    "ref": "ape:187505"
+   },
+   {
+    "id": "a83",
+    "type": "fill",
+    "stem": "15厘米是2分米的多少(填最简分数)？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$15\\div (2\\times 10)=\\frac{3}{4}$",
+    "ref": "ape:643067"
+   },
+   {
+    "id": "a84",
+    "type": "fill",
+    "stem": "一本书共有80页，看了55页。请你用最简分数表示剩下的页数是这本书的几分之几？____",
+    "answer": "5/16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(80-55)\\div 80=\\frac{5}{16}$",
+    "ref": "ape:369893"
+   },
+   {
+    "id": "a85",
+    "type": "fill",
+    "stem": "一个最简分数，把它的分子乘8，分母除以4，等于24，这个最简分数是多少？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\div 8\\div (1\\times 4)=\\frac{3}{4}$",
+    "ref": "ape:187443"
+   },
+   {
+    "id": "a86",
+    "type": "fill",
+    "stem": "一个最简分数的分子加上10，分母加上14后大小却不变，这个最简分数是多少？____",
+    "answer": "5/7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$10\\div 2\\div (14\\div 2)=\\frac{5}{7}$",
+    "ref": "ape:190630"
+   },
+   {
+    "id": "a87",
+    "type": "fill",
+    "stem": "一个最简分数，把分子扩大2倍，分母缩小2倍后等于3。这个最简分数多少？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3\\div (2\\times 2)=\\frac{3}{4}$",
+    "ref": "ape:838441"
+   },
+   {
+    "id": "a88",
+    "type": "fill",
+    "stem": "用最简分数表示：1小时15分钟=多少小时？____小时",
+    "answer": "5/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1+15\\div 60=\\frac{5}{4}$",
+    "ref": "ape:134058"
+   },
+   {
+    "id": "a89",
+    "type": "fill",
+    "stem": "六年级1班共有22名男同学和24名女同学，那么男同学占全班人数的多少？____",
+    "answer": "11/23",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$22\\div (22+24)=\\frac{11}{23}$",
+    "ref": "ape:380123"
+   },
+   {
+    "id": "a90",
+    "type": "fill",
+    "stem": "一个最简分数的分子扩大5倍，分母缩小4倍后，分子是最小的质数，分母是小于10的最大合数，原来这个最简分数是多少？____",
+    "answer": "1/90",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$2\\div 5\\div (9\\times 4)=\\frac{1}{90}$",
+    "ref": "ape:190763"
+   },
+   {
+    "id": "a91",
+    "type": "fill",
+    "stem": "一个分数分子是最大的一位偶数，分母是12和18最大公因数，这个分数约分后是多少？____",
+    "answer": "4/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$8\\div (2\\times 3)=\\frac{4}{3}$",
+    "ref": "ape:1132259"
+   },
+   {
+    "id": "a92",
+    "type": "fill",
+    "stem": "一个最简分数，分子扩大2倍，分母缩小2倍后，等于223，原来的分数是多少？____",
+    "answer": "223/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$223\\div (2\\times 2)=\\frac{223}{4}$",
+    "ref": "ape:1142197"
+   },
+   {
+    "id": "a93",
+    "type": "fill",
+    "stem": "将一个最简分数的分子扩大6倍，分母缩小3倍后，可以化成12，这个最简分数是多少？____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$12\\div 6\\div (1\\times 3)=\\frac{2}{3}$",
+    "ref": "ape:192095"
+   },
+   {
+    "id": "a94",
+    "type": "fill",
+    "stem": "一个最简真分数，分子和分母的和是64，如果分母减去6，这个分数的值就等于1。这个最简分数是多少？____",
+    "answer": "29/35",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(64-6)\\div 2\\div ((64-6)\\div 2+6)=\\frac{29}{35}$",
+    "ref": "ape:221535"
+   },
+   {
+    "id": "a95",
+    "type": "fill",
+    "stem": "少年体校有三只容积不同的弹药箱，内装射击练习用的子弹。第一箱中装子弹303发，第二箱里的子弹占三箱子弹总数的五分之一，第三箱里的子弹占三箱子弹总数的七分之若干(七分之若干为最简分数)，这三箱里的子弹共有多少发？____",
+    "answer": "3535",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：303÷(1−1÷5−5÷7)=3535",
+    "ref": "ape:204360"
+   },
+   {
+    "id": "a96",
+    "type": "fill",
+    "stem": "用10以内的奇数可以组成若干个最简分数，这些最简分数的和是多少？____",
+    "answer": "2290/63",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div (3\\div 1)+1\\div (5\\div 1)+3\\div 1\\div (5\\div 1)+1\\div (7\\div 1)+3\\div 1\\div (7\\div 1)+5\\div 1\\div (7\\div 1)+1\\div (9\\div 1)+5\\div 1\\div (9\\div 1)+7\\div 1\\div (9\\div 1)+3\\div 1\\div 1+5\\div 1\\div 1+5\\div 1\\div (3\\div 1)+7\\div 1\\div 1+7\\div 1\\div (3\\div 1)+7\\div 1\\div (5\\div 1)+9\\div 1\\div 1+9\\div 1\\div (5\\div 1)+9\\div 1\\div (7\\div 1)=\\frac{2290}{63}$",
+    "ref": "ape:190995"
+   },
+   {
+    "id": "a97",
+    "type": "fill",
+    "stem": "一个最简分数的分子与分母的和是23，分子增加5后，得到的最简分数的分子与分母的和是4，原来的分类是多少？____",
+    "answer": "2/21",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$((23+5)\\div 4-5)\\div ((23+5)\\div 4\\times 3)=\\frac{2}{21}$",
+    "ref": "ape:178461"
+   },
+   {
+    "id": "a98",
+    "type": "fill",
+    "stem": "一个分数的分子是15、20、30、这三个数的最大公约数，而分母是这三个数的最小倍数，这个分数约成最简分数是多少？____",
+    "answer": "1/12",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$5\\div (2\\times 2\\times 3\\times 5)=\\frac{1}{12}$",
+    "ref": "ape:867219"
+   },
+   {
+    "id": "a99",
+    "type": "fill",
+    "stem": "有同样大小的红、蓝、白玻璃球共27个，按2个红球、3个蓝球，4个白球的顺序排列。蓝玻璃球的个数占总数的____。(填最简分数)",
+    "answer": "1/3",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$27\\div (2+3+4)\\times 3\\div 27=\\frac{1}{3}$",
+    "ref": "ape:437879"
+   }
+  ],
+  "g5bu04p05": [
+   {
+    "id": "a100",
+    "type": "fill",
+    "stem": "某装订车间的工人要将一批书打包后送往邮局，每包中所装书的数目一样多。第一次，他们领来这批书的十二分之七，结果打了14个包还多35本；第二次他们把剩下的书全部取来，连同第一次多的零头一起，刚好又打了11包。那么这批书共有多少本？____本",
+    "answer": "1500",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：35÷(7÷12−14÷(14+11))=1500",
+    "ref": "ape:295530"
+   },
+   {
+    "id": "a101",
+    "type": "fill",
+    "stem": "小红和小明从甲、乙两地同时相向而行，已知相遇时，小红比小明多走16千米，小红每小时比小明快四分之一，甲、乙两地相距多少千米？____千米",
+    "answer": "144",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：16÷(5÷(4÷1+5)−4÷1÷(4÷1+5))=144",
+    "ref": "ape:780675"
+   },
+   {
+    "id": "a102",
+    "type": "fill",
+    "stem": "两列火车从甲、乙两地相向而行，慢车从甲地到乙地需8时，比快车从快车从乙地到甲地多用三分之一的时间。如果两货车同时开出，那么相遇时快车比慢车多行40千米。甲、乙两地的距离为多少千米？____千米",
+    "answer": "280",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：40÷(1÷(8÷(1+1÷3))×1÷(1÷(8÷(1+1÷3))+1÷8)−(1−1÷(8÷(1+1÷3))×1÷(1÷(8÷(1+1÷3))+1÷8)))=280",
+    "ref": "ape:486858"
+   },
+   {
+    "id": "a103",
+    "type": "fill",
+    "stem": "快车和慢车同时从甲乙两地相对开出，快车每小时行33千米，相遇是已行了全程的七分之四，已知慢车行完全程需要8小时，求甲乙两地的路程。____",
+    "answer": "198",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：(1−4÷7)×8×33÷(4÷7)=198",
+    "ref": "ape:519459"
+   },
+   {
+    "id": "a104",
+    "type": "fill",
+    "stem": "快车和慢车同时从东西两站相对开出，第一次在距中点西侧10千米处相遇，相遇后两车以原速前进，到达东西两地后，两车立即返回，第二次相遇时离东站的距离占两站距离的七分之三。东西两站相距多少千米？____千米",
+    "answer": "420",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：10×2×3÷(1−3÷7−3÷7)=420",
+    "ref": "ape:756123"
+   }
+  ]
+ },
+ "challenge": {
+  "g5bu04p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "一根$5$米长的绳子，平均分成$3$段，每段是这根绳子的$\\frac{\\left( { } \\right)}{\\left( { } \\right)}$，每段长$\\frac{\\left( { } \\right)}{\\left( { } \\right)}$米（　　）．",
+    "choices": [
+     "$\\frac{1}{3}$，$\\frac{5}{3}$",
+     "$\\frac{1}{6}$，$\\frac{5}{3}$",
+     "$\\frac{1}{6}$，$\\frac{1}{5}$",
+     "$\\frac{1}{3}$，$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explain": "绳子总共分为$3$段，每段是全长的$\\frac{1}{3}$；每段长：$5\\div 3=\\frac{5}{3}$（米）．",
+    "difficulty": 3,
+    "src": "2017年河南郑州联合杯六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "三个分数$\\frac{20122012}{20132013}$，$\\frac{20132013}{20142014}$，$\\frac{20142014}{20152015}$中值最大的是（　　）．",
+    "choices": [
+     "$\\frac{20122012}{20132013}$",
+     "$\\frac{20132013}{20142014}$",
+     "$\\frac{20142014}{20152015}$",
+     "三个一样大"
+    ],
+    "answer": 2,
+    "explain": "因为$\\frac{20122012}{20132013}=\\frac{2012\\times 1001}{2013\\times 1001}=\\frac{2012}{2013}$， $\\frac{20132013}{20142014}=\\frac{2013\\times 1001}{2014\\times 1001}=\\frac{2013}{2014}$。……",
+    "difficulty": 3,
+    "src": "2017年第15届全国希望杯六年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "分数单位是$\\frac{1}{10}$的最简分数共有（　　）个．",
+    "choices": [
+     "$5$",
+     "$4$",
+     "$9$",
+     "无数"
+    ],
+    "answer": 3,
+    "explain": "依据分数单位的意义，即把单位``$1$''平均分成若干份取一份的数，叫做分数单位，以及最简分数的概念，即可进行解答． 因为$\\frac{9}{10}$、 $\\frac{7}{10}$、$\\frac{3}{10}$、$\\frac{11}{10}\\cdots $的分数单位都是$\\frac{1}{10}$，也就是说只要分母是$10$的最简分数，它的分数单位都是$\\frac{1}{10}$，这样的分数有无数个",
+    "difficulty": 3,
+    "src": "2019年第7届湖北长江杯五年级竞赛复赛A卷第8题3分",
+    "challenge": 1
+   }
+  ],
+  "g5bu04p03": [
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "将分数$\\frac{22}{7}$化成小数后，请问应取到小数点后第几位才能使得结果与$3.14159$的差最小（不需要做四舍五入且用大数减小数）？",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 2,
+    "explain": "$\\frac{22}{7}=3.\\overset{\\cdot }{\\mathop{1}} ,4285\\overset{\\cdot }{\\mathop{7}} ,$，逐一取小数点后的数，得到 $3.14159-3.1=0.04159$ $3.14159-3.14=0.00159$ $3.142-3.14159=0.00041$ $3.1428-3.14159=0.00121$ $3.14258-3.14159=0.00126$ $\\cdots$ 由上面可知，取到小数后第$3$位时结果与$3.14159$的差最小．……",
+    "difficulty": 3,
+    "src": "2013年IMAS小学高年级竞赛第一轮检测试题第8题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "要使$\\frac{x}{15}$是最简真分数，$\\frac{x}{7}$是假分数，则符合条件的所有自然数$x$的和是（　　）.",
+    "choices": [
+     "53",
+     "40",
+     "39",
+     "15"
+    ],
+    "answer": 0,
+    "explain": "$x$可取7，8，11，13，14.其和为53.",
+    "difficulty": 3,
+    "src": "2008年六年级竞赛创新杯",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "$\\frac{a}{b}$（$a>2$）是一个真分数，下面各分数中最大的一个是（　　）．",
+    "choices": [
+     "$\\frac{a\\times 2}{b\\times 2}$",
+     "$\\frac{a-2}{b-2}$",
+     "$\\frac{a\\div 2}{b\\div 2}$",
+     "$\\frac{a+2}{b+2}$"
+    ],
+    "answer": 3,
+    "explain": "根据分数的基本性质可知，$\\frac{a\\times 2}{b\\times 2}$和$\\frac{a\\div 2}{b\\div 2}$与$\\frac{a}{b}$的大小相等．$\\frac{a}{b}$的分子和分母同时加$2$得到的分数比$\\frac{a}{b}$大．$\\frac{a}{b}$的分子和分母同时减$2$得到的分数比$\\frac{a}{b}$小．所以$\\frac{a+2}{b+2}$最大．",
+    "difficulty": 3,
+    "src": "2014年陕西西安小升初西工大附中入学真卷（六）第1题3分",
+    "challenge": 1
+   }
+  ],
+  "g5bu04p05": [
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "今天是$2013$年$12$月$21$日，七位数$\\overline{ABCDEFG}$恰好满足：前五位数字组成的五位数$\\overline{ABCDE}$是$2013$的倍数，后五位数字组成的五位数$\\overline{CDEFG}$是$1221$的倍数。那么四位数$\\overline{ABFG}$的最小值是（　　）。",
+    "choices": [
+     "$1034$",
+     "$2021$",
+     "$2815$",
+     "$3036$"
+    ],
+    "answer": 3,
+    "explain": "依题意可知，$\\overline{ABFG}$最小，$\\overline{ABCDE}$就尽量小，还是$2013$的倍数，这个倍数是大于$10$的倍数。$2013\\times $$\\overline{mn}$$=2000\\times $$\\overline{mn}$$+13\\times $$\\overline{mn}$，同时发现$\\overline{CDE}$是$13$的倍数。……",
+    "difficulty": 3,
+    "src": "2014年迎春杯五年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "车间里，甲和乙每小时都能装配$1$辆汽车．甲装配$3$辆汽车要用$1$小时维护，乙装配$4$辆汽车要用$1.5$小时维护．甲、乙同时工作，装配$200$辆汽车最少要用小时（　　）．",
+    "choices": [
+     "$134$",
+     "$135$",
+     "$136$",
+     "$137$"
+    ],
+    "answer": 2,
+    "explain": "$3+1=4$与$4+1.5=5.5$的最小公倍数是$44$，前$44\\times 3=132$个小时共装配$\\frac{132}{4}\\times 3+\\frac{132}{5.5}\\times 4=195$辆，再过$4$小时，前$2.5$小时装$2.5\\times 2=5$辆，后$1.5$小时装完．共需$132+4=136$小时．",
+    "difficulty": 3,
+    "src": "2016年新希望杯六年级竞赛训练题（一）第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "一根长木棍上刻有三种刻度，第一种刻度将木棍十等分，第二种刻度将木棍十二等分，第三种刻度将木棍十五等分。如果沿刻度线将木棍锯开，木棍总共被锯成（　　）。",
+    "choices": [
+     "$20$段",
+     "$24$段",
+     "$28$段",
+     "$30$段"
+    ],
+    "answer": 2,
+    "explain": "在没有重合点时，内点数为$\\left( 10-1 \\right)+\\left( 12-1 \\right)+\\left( 15-1 \\right)=34$，$\\left[ 10,12,15 \\right]=60$，不妨设木棍长$60$厘米； 则第一种刻度线分割的长度为$6$厘米； 则第二种刻度线分割的长度为$5$厘米； 则第三种刻度线分割的长度为$4$厘米；……",
+    "difficulty": 3,
+    "src": "2006年五年级竞赛创新杯",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "甲乙加工一批零件，甲、乙合作$24$天可以完成．现在甲先做$16$天，然后乙再做$12$天，还剩下这批零件的$\\frac{2}{5}$，已知甲每天比乙多加工$3$个零件，求这批零件共多少个？",
+    "choices": [
+     "$240$",
+     "$280$",
+     "$300$",
+     "$360$"
+    ],
+    "answer": 3,
+    "explain": "解题关键在于①甲先做$16$天然后乙再做$12$天，还剩这批零件的$\\frac{2}{5}$，想成甲乙合干$12$天，甲独干$4$天完成全工程的$1-\\frac{2}{5}=\\frac{3}{5}$，从而分别求出甲、乙工作效率．②找出甲比乙每天多加工$3$个零件对应的甲乙工效差，即可使问题得解． 解：甲乙合作$12$天完成总工程几分之几．……",
+    "difficulty": 3,
+    "src": "2017年江苏南京小升初工程问题第27题",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "做家务是郝美女老师的兴趣．她每$8$天进行一次大扫除，每$11$天洗一次衣服．如果星期天她做了两件家务，那么下一次她做两件家务会是哪一天？",
+    "choices": [
+     "星期三",
+     "星期四",
+     "星期五",
+     "星期六"
+    ],
+    "answer": 1,
+    "explain": "$8\\times 11=88$，$88$除以$7$余$4$，所以正好是周四.",
+    "difficulty": 3,
+    "src": "2016年全国美国数学大联盟杯小学高年级六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "$15-18$这些数的平方的倒数乘，可约分的数最多（　　）．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 2,
+    "explain": "${{15}^{2}}=225$，${{16}^{2}}=256$，${{17}^{2}}=289$，${{18}^{2}}=324$， $\\text{A}$. $\\frac{1}{225}\\times 2=\\frac{2}{225}$，$\\frac{1}{256}\\times 2=\\frac{2}{256}=\\frac{1}{128}$， $\\frac{1}{289}\\times 2=\\frac{2}{289}$，$\\frac{1}{324}\\times 2=\\frac{2}{324}=\\frac{1}{162}$；……",
+    "difficulty": 3,
+    "src": "2018年第6届湖北长江杯六年级竞赛初赛A卷第1题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "一个电子钟，每9分钟亮一次灯，每到整点响一次铃，中午12点时，电子钟恰好又亮灯又响铃，问下次既亮灯又响铃是（　　）.",
+    "choices": [
+     "2点",
+     "3点",
+     "4点",
+     "5点"
+    ],
+    "answer": 1,
+    "explain": "整点的分钟数$60n$应为9的倍数，即$n$最小为3，所以12点后最早为3点时既亮灯又响铃.",
+    "difficulty": 3,
+    "src": "2006年第4届创新杯五年级竞赛初赛A卷第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "某校五年级同学分组展开课外活动，每组$5$人多$4$人；每组$6$人多$5$人；每组$7$人多$6$人．全年级至少有（　　）人．",
+    "choices": [
+     "$280$",
+     "$271$",
+     "$209$",
+     "$265$"
+    ],
+    "answer": 2,
+    "explain": "假如再多加$1$人，则按照每组$5$人，每组$6$人，每组$7$人都能刚好分， 而$5$、$6$、$7$的最小公倍数是$210$， 所以原来人数为：$210-1=209$人， 故全年级至少有$209$人．",
+    "difficulty": 3,
+    "src": "2019年第7届湖北长江杯五年级竞赛复赛A卷第3题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "某班有一个小图书馆，共有$300$多本书，从$1$开始，图书按自然数的顺序编号，即$1$，$2$，$3\\cdots $．小光看了这图书馆里都被$2$，$3$和$8$整除的书号，共$16$本，这个图书馆里至少有 本图书（　　）．",
+    "choices": [
+     "$381$",
+     "$382$",
+     "$383$",
+     "$384$"
+    ],
+    "answer": 3,
+    "explain": "$2$、$3$、$8$的最小公倍数是$24$，所以这些书号都是$24$的倍数， $24\\times 16=384$（本）",
+    "difficulty": 3,
+    "src": "2020年春蕾杯六年级竞赛第10题2分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "从$1\\sim 11$这$11$个整数中任意取出$6$个数，则下列结论正确的有（　　）个。 ①其中必有两个数互质； ②其中必有一个数是其中另一个数的倍数； ③其中必有一个数的$2$倍是其中另一个数的倍数。",
+    "choices": [
+     "$3$",
+     "$2$",
+     "$1$",
+     "$0$"
+    ],
+    "answer": 1,
+    "explain": "（$1$）根据互质数的意义，公因数只有$1$的两个数叫做互质数，在这$11$个中，质数有$2$、$3$、$5$、$7$、$11$，任何两个质数一定是互质数，又因为在这$11$个数中偶数有$2$、$4$、$6$、$8$、$10$五个，奇数有六个，所以任意取出$6$个数，其中必有两个数互质。……",
+    "difficulty": 3,
+    "src": "2013年华杯赛六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "张华、赵敏和钱勇三人隔不同的天数去图书馆一次：张华$4$天去一次；赵敏$5$天去一次；钱勇$6$天去一次．上次他们三人是星期天相遇的，再过（　　）天他们才能再次相遇．",
+    "choices": [
+     "$20$",
+     "$36$",
+     "$40$",
+     "$60$"
+    ],
+    "answer": 3,
+    "explain": "$4$、$5$、$6$的最小公倍数是$60$，即再过$60$天再次相遇．",
+    "difficulty": 3,
+    "src": "2017年河南郑州豫才杯六年级竞赛第3题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "$5$路和$9$路公共汽车早上$6$时$40$分同时发车，$5$路公共汽车每隔$10$分钟发一辆车，$9$路公共汽车每隔$8$分钟发一辆车，这两路车第$20$次同时发车是（　　）．",
+    "choices": [
+     "$8:00$",
+     "$18:40$",
+     "$19:20$",
+     "$20:00$"
+    ],
+    "answer": 3,
+    "explain": "$10$和$8$的最小公倍数是$40$， $40\\times20=800$（分钟）， $6$时$20$分再过$800$分钟为$20$时， 所以第$20$次同时发车为$20$时",
+    "difficulty": 3,
+    "src": "2018年第6届湖北长江杯五年级竞赛初赛A卷第6题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "$1$路、$2$路和$5$路公交车都从东站发车，$1$路车每隔$10$分钟发一辆，$2$路车每隔$15$分钟发一辆，而$5$路车每隔$20$分钟发一辆，当三种路线的车同时发车后，至少要经过分钟这三种路线的车再次同时发车（　　）．",
+    "choices": [
+     "$30$",
+     "$60$",
+     "$90$",
+     "$120$"
+    ],
+    "answer": 1,
+    "explain": "$10=2\\times 5$，$15=3\\times 5$，$20=2\\times 2\\times 5$， 所以$10$，$15$，$20$的最小公倍数为：$2\\times 2\\times 3\\times 5=60$， 所以至少经过$60$分钟这三种路线再次同时发车",
+    "difficulty": 3,
+    "src": "2018年第6届湖北长江杯五年级竞赛初赛B卷第5题3分",
+    "challenge": 1
+   }
+  ]
+ }
+}

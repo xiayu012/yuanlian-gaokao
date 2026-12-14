@@ -1,0 +1,2257 @@
+{
+ "unit": "g6au01",
+ "points": {
+  "g6au01p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "一列火车从甲城开往乙城，平均每时行120千米，经过$\\frac{7}{8}$时正好到达。甲乙两城的路程是多少千米？____千米",
+    "answer": "105",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$120\\times \\frac{7}{8}=105$",
+    "ref": "ape:1058501"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "李阳每分钟走$\\frac{1}{10}$千米，按照这样的速度，他一小时走多少千米？____千米",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{10}\\times 60=6$",
+    "ref": "ape:45067"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "做一个中国结需要$\\frac{3}{4}$m彩绳，小英做了6个，一共用了多少米彩绳？____米",
+    "answer": "9/2",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times 6=\\frac{9}{2}$",
+    "ref": "ape:475647"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "李师傅每小时能糊24个盒子，他$\\frac{2}{3}$小时能糊多少个盒子？____个",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$24\\times \\frac{2}{3}=16$",
+    "ref": "ape:234166"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "一辆汽车从甲地开往乙地，每小时行60千米，$\\frac{2}{5}$小时刚好行到全程的中点处，甲、乙两地相距多少千米？____千米",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12×2=24",
+    "ref": "ape:360213"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "足球和排球共买来100只，足球售价是15元，排球售价是20元，当足球全部售完，排球售出还剩下$\\frac{1}{4}$时，足球和排球一共售得多少元？____元",
+    "answer": "1500",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×100=1500",
+    "ref": "ape:106623"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "一台磨面机每小时磨面粉$\\frac{2}{3}$吨，$\\frac{3}{4}$小时磨面粉多少吨？____吨",
+    "answer": "1/2",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{3}\\times \\frac{3}{4}=\\frac{1}{2}$",
+    "ref": "ape:905703"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "每吨花生可榨油$\\frac{8}{25}$吨，$\\frac{25}{39}$吨花生可以榨油多少吨？____吨",
+    "answer": "8/39",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{25}{39}\\times \\frac{8}{25}=\\frac{8}{39}$",
+    "ref": "ape:83047"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "小林骑自行车去郊游。去时平均每小时行24千米，$\\frac{3}{4}$小时到达。原路返回时只用了$\\frac{2}{3}$小时，返回时平均每小时行多少千米？____千米",
+    "answer": "27",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\times \\frac{3}{4}\\div \\frac{2}{3}=27$",
+    "ref": "ape:1096625"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "小明家到学校有1500米，已经骑了$\\frac{7}{15}$，用了4分钟，平均每分钟骑多少米？____米",
+    "answer": "175",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1500\\times \\frac{7}{15}\\div 4=175$",
+    "ref": "ape:1025927"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "给一条$\\frac{4}{5}$千米的人行道铺地砖，4天完成了任务的一半，平均每天铺多少千米？____千米",
+    "answer": "0.1",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{1}{2}\\div 4=0.1$",
+    "ref": "ape:489036"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "一桶油重10千克，倒出$\\frac{3}{4}$平均装到8个瓶子里。平均每个瓶子装多少千克？____千克",
+    "answer": "15/16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$10\\times \\frac{3}{4}\\div 8=\\frac{15}{16}$",
+    "ref": "ape:466309"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "一辆货运车从甲港运货到乙港，每小时行65千米，$\\frac{4}{5}$小时到达。原路返回时用了$\\frac{3}{5}$小时，货轮返回时平均每小时行多少千米？____千米",
+    "answer": "260/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$65\\times \\frac{4}{5}\\div \\frac{3}{5}=\\frac{260}{3}$",
+    "ref": "ape:630543"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "一辆车$\\frac{1}{3}$小时行驶12千米，2小时共行驶多少千米？____千米",
+    "answer": "72",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$12\\div \\frac{1}{3}\\times 2=72$",
+    "ref": "ape:486047"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "一辆汽车以每时45千米的速度从甲地驶往乙地，$\\frac{3}{4}$时正好走到两地的中点处，求甲、乙两地之间公路长多少千米？____千米",
+    "answer": "67.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$45\\times \\frac{3}{4}\\times 2=67.5$",
+    "ref": "ape:626606"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "养鸡场有$\\frac{3}{4}$吨玉米需要磨成饲料。一台粉碎机$\\frac{2}{3}$小时才磨了$\\frac{1}{3}$。这台粉碎机平均每小时磨多少吨玉米？____吨",
+    "answer": "3/8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times \\frac{1}{3}\\div \\frac{2}{3}=\\frac{3}{8}$",
+    "ref": "ape:536585"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "一种药片每次吃$\\frac{1}{4}$片，每天吃3次，一盒药片共24片，则这盒药共可以吃多少天？____天",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\div (\\frac{1}{4}\\times 3)=32$",
+    "ref": "ape:24444"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "周村煎饼深得人们的青睐，10张煎饼重$\\frac{3}{4}$千克，每张煎饼重多少克？____克",
+    "answer": "75",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times 1000\\div 10=75$",
+    "ref": "ape:316882"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "学校食堂购进一批酸奶30盒，每盒有8杯，每杯酸奶$\\frac{4}{15}$升，这批酸奶共多少升？____升",
+    "answer": "64",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$30\\times 8\\times \\frac{4}{15}=64$",
+    "ref": "ape:99179"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "一辆汽车行$1\\frac{1}{4}$千米用汽油$\\frac{1}{8}$升，这辆汽车平均每行一百千米耗油多少升？____升",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{8}\\div 1\\frac{1}{4}\\times 100=10$",
+    "ref": "ape:224071"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "蜗牛每分爬行$\\frac{2}{5}$米，$\\frac{1}{2}$小时能爬行多少米？____米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{1}\\div 5\\times 30=12$",
+    "ref": "ape:1085855"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "马老师从家去学校，每分钟行$\\frac{1}{20}$千米，24分钟可以到达；如果他每分钟行$\\frac{3}{50}$千米，你知道他多少分钟可以到达吗？____分钟",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{20}\\times 24\\div \\frac{3}{50}=20$",
+    "ref": "ape:416430"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "一间教室长$\\frac{32}{3}$米，宽$\\frac{27}{4}$米，教室里有55人上课，平均每人占地多少平方米？____平方米",
+    "answer": "72/55",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{32}{3}\\times \\frac{27}{4}\\div 55=\\frac{72}{55}$",
+    "ref": "ape:790069"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "某校共有学生1800人，其中少先队员占$\\frac{1}{3}$，少先队员中女队员占$\\frac{2}{5}$，女队员有多少人？____人",
+    "answer": "240",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1800\\times \\frac{1}{3}\\times \\frac{2}{5}=240$",
+    "ref": "ape:880497"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "一辆汽车行$\\frac{3}{2}$千米用汽油$\\frac{1}{8}$升，这辆汽车平均每行一百千米耗油多少升？____升",
+    "answer": "25/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{8}\\div \\frac{3}{2}\\times 100=\\frac{25}{3}$",
+    "ref": "ape:597291"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "某种药水每瓶可以装25毫升，现有这种药水$\\frac{1}{4}$升可以装多少瓶？____瓶",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{4}\\times 1000\\div 25=10$",
+    "ref": "ape:302511"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "妈妈买回一袋重15kg的大米，每次煮$\\frac{1}{2}$kg，每天煮3次。这袋大米可以吃多少天？____天",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$15\\div (\\frac{1}{2}\\times 3)=10$",
+    "ref": "ape:700139"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "妈妈锻炼身体，沿着环湖路走一圈是$\\frac{21}{5}$千米。妈妈走2圈用了$\\frac{12}{5}$小时。算一算，妈妈平均每小时走多少千米？____千米",
+    "answer": "3.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{21}{5}\\times 2\\div \\frac{12}{5}=3.5$",
+    "ref": "ape:447550"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "一辆汽车从甲地开往乙地每小时行80千米，$\\frac{3}{4}$小时到达，原路返回时用了$\\frac{6}{7}$小时，求这辆汽车返回时每小时行多少千米？____千米",
+    "answer": "70",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$80\\times \\frac{3}{4}\\div \\frac{6}{7}=70$",
+    "ref": "ape:419098"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "一辆汽车每小时行驶45千米，从甲地到乙地行驶了$\\frac{8}{15}$小时，正好到达了两地的中点。甲乙两地全程多少千米？____千米",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$45\\times \\frac{8}{15}\\times 2=48$",
+    "ref": "ape:1201631"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "每千克花生仁约含油$\\frac{2}{5}$千克，1吨花生仁含油多少千克？____千克",
+    "answer": "400",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{5}\\times 1\\times 1000=400$",
+    "ref": "ape:233929"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "爸爸、妈妈和小华喜欢喝汤。某顿晚饭平均每人喝汤$\\frac{1}{4}$升，他们三人共喝汤多少毫升？____毫升",
+    "answer": "750",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{4}\\times 1000\\times 3=750$",
+    "ref": "ape:152774"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "仓库里有180吨化肥，3天运走了$\\frac{5}{12}$，平均每天运走多少吨？____吨",
+    "answer": "25",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$180\\times \\frac{5}{12}\\div 3=25$",
+    "ref": "ape:417857"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "一台拖拉机每小时耕地$\\frac{5}{7}$公顷，5台拖拉机工作$\\frac{28}{5}$小时，一共耕地多少公顷？____公顷",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{7}\\times 5\\times \\frac{28}{5}=20$",
+    "ref": "ape:534395"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "幼儿园买来50箱酸奶，每箱8杯，每杯酸奶$\\frac{7}{25}$升。这些酸奶一共有多少升？____升",
+    "answer": "112",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$50\\times 8\\times \\frac{7}{25}=112$",
+    "ref": "ape:529078"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "从甲地去乙地，每分钟行$\\frac{2}{3}$千米，6分钟时恰好行到中点，甲乙两地的距离多少千米？____千米",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{3}\\times 6\\div \\frac{1}{2}=8$",
+    "ref": "ape:834899"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "有12kg味精，每$\\frac{1}{20}$kg装一袋，已经包装了$\\frac{5}{6}$，已经包装了多少袋？____袋",
+    "answer": "200",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$12\\div \\frac{1}{20}\\times \\frac{5}{6}=200$",
+    "ref": "ape:625795"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "一共有240千克水果糖，每袋装$\\frac{1}{4}$kg。他们才装完了$\\frac{3}{4}$。他们已经装完了多少袋？____袋",
+    "answer": "720",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$240\\div \\frac{1}{4}\\times \\frac{3}{4}=720$",
+    "ref": "ape:362723"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "一辆汽车$\\frac{3}{4}$小时行驶60km，按这样的速度，它从甲地到乙地一共用了3小时。甲、乙两地相距多少千米？____千米",
+    "answer": "240",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$60\\div \\frac{3}{4}\\times 3=240$",
+    "ref": "ape:647917"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "一台粉碎机每小时可粉碎饲料$\\frac{1}{2}$吨，5台机器$\\frac{2}{3}$小时可粉碎饲料多少吨？____吨",
+    "answer": "5/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{2}\\times \\frac{2}{3}\\times 5=\\frac{5}{3}$",
+    "ref": "ape:196146"
+   }
+  ],
+  "g6au01p02": [
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "做一条裤子用布$\\frac{5}{6}$米，做的一件上衣用布量是做一条裤子用布量的$\\frac{8}{5}$。做一件上衣用布多少米？____米",
+    "answer": "4/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{8}{5}=\\frac{4}{3}$",
+    "ref": "ape:1071047"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "果园里有苹果树240棵，杏树的棵数相当于梨树的$\\frac{2}{5}$，梨树的棵数是苹果树的$\\frac{5}{8}$，梨树有多少棵？____棵",
+    "answer": "150",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$240\\times \\frac{5}{8}=150$",
+    "ref": "ape:1176983"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "如果把$\\frac{3}{7}$和$\\frac{7}{10}$通分，他们的公分母是多少？____",
+    "answer": "70",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：7×10=70",
+    "ref": "ape:188942"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "甲数是乙数的$\\frac{1}{2}$，丙数是乙数的$\\frac{1}{3}$，丙数是甲数的多少？____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{3}\\times 2=\\frac{2}{3}$",
+    "ref": "ape:222198"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "一本书280页，小华第一天看了这本书的$\\frac{1}{7}$，第二天看的页数是第一天的$\\frac{5}{4}$倍，小华第二天看了多少页？____页",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$280\\times \\frac{1}{7}\\times \\frac{5}{4}=50$",
+    "ref": "ape:1085157"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "学校图书室有连环画450本。故事书的本数是连环画的$\\frac{4}{5}$，又是科技书的$\\frac{1}{5}$，图书室有科技书多少本？____本",
+    "answer": "1800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$450\\times \\frac{4}{5}\\div \\frac{1}{5}=1800$",
+    "ref": "ape:1074275"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "花圊里茶花有24株，刚好占菊花的$\\frac{3}{8}$，桂花的数量是菊花的$\\frac{5}{4}$，桂花有多少棵？____棵",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\div \\frac{3}{8}\\times \\frac{5}{4}=80$",
+    "ref": "ape:1100167"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "一辆汽车从甲地到乙地送货，每小时行45千米，$\\frac{4}{3}$小时送到。返回时速度是原来的$\\frac{6}{5}$倍，几小时返回？____小时",
+    "answer": "10/9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$45\\times \\frac{4}{3}\\div (45\\times \\frac{6}{5})=\\frac{10}{9}$",
+    "ref": "ape:1205089"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "同学们去公园游玩，他们以每小时$\\frac{7}{2}$千米的速度步行，$\\frac{2}{5}$小时行了全程的$\\frac{7}{8}$。学校到公园的路程长多少千米？____千米",
+    "answer": "8/5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{2}\\times \\frac{2}{5}\\div \\frac{7}{8}=\\frac{8}{5}$",
+    "ref": "ape:1118199"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "停车场里有36辆小汽车，大汽车是小汽车的$\\frac{1}{4}$，又是货车的$\\frac{3}{5}$，货车有多少辆？____辆",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$36\\times \\frac{1}{4}\\div \\frac{3}{5}=15$",
+    "ref": "ape:30915"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "一个梯形上下两底之和为$\\frac{8}{9}$米，高$\\frac{2}{3}$米，求梯形的面积是多少平方米？____平方米",
+    "answer": "8/27",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{8}{9}\\times \\frac{2}{3}\\div 2=\\frac{8}{27}$",
+    "ref": "ape:580846"
+   },
+   {
+    "id": "a52",
+    "type": "fill",
+    "stem": "某牛奶厂的新鲜牛奶每$\\frac{1}{8}$升装一杯，照这样计算，如果每人喝$\\frac{1}{2}$杯，一壶有$\\frac{3}{4}$升的牛奶够多少个人喝？____个",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\div (\\frac{1}{8}\\times \\frac{1}{2})=12$",
+    "ref": "ape:504085"
+   },
+   {
+    "id": "a53",
+    "type": "fill",
+    "stem": "一个三角形的面积是$\\frac{4}{5}$平方米，已知三角形的高是$\\frac{4}{9}$米，它的底是多少米？____米",
+    "answer": "18/5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{5}\\times 2\\div \\frac{4}{9}=\\frac{18}{5}$",
+    "ref": "ape:357662"
+   },
+   {
+    "id": "a54",
+    "type": "fill",
+    "stem": "师徒俩人加工同样多的零件。当师傅完成了$\\frac{1}{2}$时，徒弟完成了120个。当师傅完成了任务时，徒弟完成了$\\frac{4}{5}$，这批零件共有多少个？____个",
+    "answer": "600",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$120\\div (\\frac{1}{2}\\times \\frac{4}{5})\\times 2=600$",
+    "ref": "ape:338410"
+   },
+   {
+    "id": "a55",
+    "type": "fill",
+    "stem": "实验小学六年级有6个班，每班有学生50人，占全校学生总人数的$\\frac{1}{6}$。五年级学生人数占全校学生总人数的$\\frac{2}{9}$，五年级有学生多少人？____人",
+    "answer": "400",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$50\\times 6\\div \\frac{1}{6}\\times \\frac{2}{9}=400$",
+    "ref": "ape:54333"
+   },
+   {
+    "id": "a56",
+    "type": "fill",
+    "stem": "某小区一块1200平方米的空地，种花的面积是这块地的$\\frac{2}{5}$，种树的面积是种花面积的$\\frac{5}{6}$，种树的面积是多少平方米？____平方米",
+    "answer": "400",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1200\\times \\frac{2}{5}\\times \\frac{5}{6}=400$",
+    "ref": "ape:103102"
+   },
+   {
+    "id": "a57",
+    "type": "fill",
+    "stem": "食堂运进一堆煤共重$\\frac{5}{8}$吨。第一天烧了这堆煤的$\\frac{1}{7}$，第二天烧的是第一天的$\\frac{1}{7}$，第二天烧了多少吨？____吨",
+    "answer": "5/392",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{8}\\times \\frac{1}{7}\\times \\frac{1}{7}=\\frac{5}{392}$",
+    "ref": "ape:649711"
+   },
+   {
+    "id": "a58",
+    "type": "fill",
+    "stem": "甲是乙的$\\frac{3}{5}$，乙是丙的$\\frac{2}{3}$，甲是丙的____。",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1\\times \\frac{3}{5}\\div (1\\div \\frac{2}{3})=\\frac{2}{5}$",
+    "ref": "ape:495432"
+   },
+   {
+    "id": "a59",
+    "type": "fill",
+    "stem": "甲班有学生50人，从甲班选出$\\frac{2}{5}$的人参加团体操，甲班选出的人数刚好是乙班选出人数的一半，如果从乙班选$\\frac{5}{8}$的学生参加排练，乙班应选出多少人？____人",
+    "answer": "25",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$50\\times \\frac{2}{5}\\times 2\\times \\frac{5}{8}=25$",
+    "ref": "ape:1056121"
+   },
+   {
+    "id": "a60",
+    "type": "fill",
+    "stem": "一个长方体的长和宽都是$\\frac{3}{8}$分米，高是宽的$\\frac{2}{3}$。这个长方体的体积是多少立方分米？____立方分米",
+    "answer": "9/256",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{8}\\times \\frac{3}{8}\\times \\frac{3}{8}\\times \\frac{2}{3}=\\frac{9}{256}$",
+    "ref": "ape:737109"
+   },
+   {
+    "id": "a61",
+    "type": "fill",
+    "stem": "猎豹是世界上跑的最快的哺乳动物，它每小时可跑120千米，狮子的时速相当于猎豹时速的$\\frac{1}{2}$，相当于鸵鸟时速的$\\frac{6}{7}$，鸵鸟每小时可跑多少米？____米",
+    "answer": "70000",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$120\\times \\frac{1}{2}\\div \\frac{6}{7}\\times 1000=70000$",
+    "ref": "ape:1110665"
+   },
+   {
+    "id": "a62",
+    "type": "fill",
+    "stem": "李晓东看一本132页的书，第一天看了全书的$\\frac{2}{3}$，第二天看的是第一天的$\\frac{3}{4}$，小华第二天看了多少页？____页",
+    "answer": "66",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$132\\times \\frac{2}{3}\\times \\frac{3}{4}=66$",
+    "ref": "ape:124540"
+   },
+   {
+    "id": "a63",
+    "type": "fill",
+    "stem": "$10\\frac{1}{41}$千克的金属铁熔化后可制成$8\\frac{2}{41}$千克的螺帽，$\\frac{4}{5}$千克的金属铁可以制成多少千克的螺帽？____千克",
+    "answer": "88/137",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$8\\frac{2}{41}\\div 10\\frac{1}{41}\\times \\frac{4}{5}=\\frac{88}{137}$",
+    "ref": "ape:605926"
+   },
+   {
+    "id": "a64",
+    "type": "fill",
+    "stem": "一个长方形沙坑，长是$\\frac{4}{5}$米，宽是长的$\\frac{1}{2}$，这个沙坑占地多少平方米？____平方米",
+    "answer": "8/25",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{4}{5}\\times \\frac{1}{2}=\\frac{8}{25}$",
+    "ref": "ape:131721"
+   },
+   {
+    "id": "a65",
+    "type": "fill",
+    "stem": "平行四边形的底是$\\frac{8}{3}$米，是高的$\\frac{2}{3}$，平行四边形的面积是多少平方米？____平方米",
+    "answer": "32/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{8}{3}\\times \\frac{8}{3}\\div \\frac{2}{3}=\\frac{32}{3}$",
+    "ref": "ape:485151"
+   },
+   {
+    "id": "a66",
+    "type": "fill",
+    "stem": "明明在一次100千米的自行车越野赛中，第一小时行了全程的$\\frac{8}{25}$，第二小时行的路程是第一小时的$\\frac{15}{16}$。第二小时行了多少米？____米",
+    "answer": "30000",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$100\\times \\frac{8}{25}\\times \\frac{15}{16}\\times 1000=30000$",
+    "ref": "ape:358852"
+   },
+   {
+    "id": "a67",
+    "type": "fill",
+    "stem": "黄豆中蛋白质含量约占$\\frac{9}{25}$。如果有黄豆$\\frac{5}{6}$吨，能从中提取多少千克的蛋白质？____千克",
+    "answer": "300",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{9}{25}\\times 1000=300$",
+    "ref": "ape:301223"
+   },
+   {
+    "id": "a68",
+    "type": "fill",
+    "stem": "东门小学学生总数的$\\frac{2}{5}$等于西门小学学生总数的$\\frac{1}{3}$，东门小学有学生320人，西门小学有学生多少人？____人",
+    "answer": "384",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$320\\times \\frac{2}{5}\\div \\frac{1}{3}=384$",
+    "ref": "ape:861829"
+   },
+   {
+    "id": "a69",
+    "type": "fill",
+    "stem": "信誉超市运来480千克水果，其中苹果占$\\frac{3}{8}$，3天卖出苹果总数的$\\frac{5}{6}$，求平均每天卖出苹果多少千克？____千克",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$480\\times \\frac{3}{8}\\times \\frac{5}{6}\\div 3=50$",
+    "ref": "ape:49506"
+   },
+   {
+    "id": "a70",
+    "type": "fill",
+    "stem": "笑笑看一本图画书，第一天看了全书的$\\frac{3}{8}$，第二天看的相当于第一天的$\\frac{2}{3}$，第二天正好看了48页，这本图画书有多少页？____页",
+    "answer": "192",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$48\\div (1\\times \\frac{3}{8}\\times \\frac{2}{3})=192$",
+    "ref": "ape:361952"
+   },
+   {
+    "id": "a71",
+    "type": "fill",
+    "stem": "商店售出2筐橙子，每筐24千克，占运来水果总数的$\\frac{3}{11}$，售出的苹果占水果总数的$\\frac{1}{4}$，售出的苹果多少千克？____千克",
+    "answer": "44",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$24\\times 2\\div \\frac{3}{11}\\times \\frac{1}{4}=44$",
+    "ref": "ape:529734"
+   },
+   {
+    "id": "a72",
+    "type": "fill",
+    "stem": "甲、乙两堆货物，甲堆货物的$\\frac{1}{4}$与乙堆货物的$\\frac{3}{5}$相等，已知甲堆货物重240千克，乙堆货物重多少千克？____千克",
+    "answer": "100",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$240\\times 1\\div (\\frac{3}{5}\\div \\frac{1}{4})=100$",
+    "ref": "ape:938283"
+   },
+   {
+    "id": "a73",
+    "type": "fill",
+    "stem": "一艘客轮和一艘货轮从甲乙两个码头同时相对开出，当客轮行了全程的$\\frac{3}{7}$时，货轮行了36千米，当客轮到达乙码头时，货轮行了全程的$\\frac{7}{10}$。甲乙两个码头相距多少千米？____千米",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$36\\div (\\frac{3}{7}\\times \\frac{7}{10})=120$",
+    "ref": "ape:1224051"
+   },
+   {
+    "id": "a74",
+    "type": "fill",
+    "stem": "汽车以每小时75千米的速度从甲地开往乙地，$\\frac{2}{3}$小时行了全程的$\\frac{2}{5}$。照这样计算，行完全程共要多少小时？____小时",
+    "answer": "5/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$75\\times \\frac{2}{3}\\div \\frac{2}{5}\\div 75=\\frac{5}{3}$",
+    "ref": "ape:1154525"
+   },
+   {
+    "id": "a75",
+    "type": "fill",
+    "stem": "一个三角形的面积是$\\frac{7}{5}$平方分米，底是$\\frac{1}{2}$分米，高是多少厘米？____厘米",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{5}\\times 2\\div \\frac{1}{2}\\times 10=56$",
+    "ref": "ape:27518"
+   },
+   {
+    "id": "a76",
+    "type": "fill",
+    "stem": "六沙果园有橙园$\\frac{5}{8}$公顷，占果园总面积的$\\frac{1}{4}$，果园总面积有多少平方米？____平方米",
+    "answer": "25000",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{8}\\div \\frac{1}{4}\\times 10000=25000$",
+    "ref": "ape:1224579"
+   },
+   {
+    "id": "a77",
+    "type": "fill",
+    "stem": "甲仓库有货物700吨，从甲仓库运出$\\frac{2}{3}$，运出的货物刚好是乙仓库的一半，如果从乙仓库运出$\\frac{3}{8}$，应运出多少吨？____吨",
+    "answer": "350",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$700\\times \\frac{2}{3}\\times 2\\times \\frac{3}{8}=350$",
+    "ref": "ape:998315"
+   },
+   {
+    "id": "a78",
+    "type": "fill",
+    "stem": "乐乐家所在小区有一块长52米、宽46米的长方形草坪，预计明年将草坪的长扩大到原来的$\\frac{9}{5}$倍，宽扩大到原来的$\\frac{3}{2}$倍，扩大后的草坪面积是多少平方米？____平方米",
+    "answer": "6458.4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$52\\times \\frac{9}{5}\\times 46\\times \\frac{3}{2}=6458.4$",
+    "ref": "ape:520995"
+   },
+   {
+    "id": "a79",
+    "type": "fill",
+    "stem": "食堂有一批面粉，蒸馒头用去$\\frac{1}{4}$吨，正好是做面条的$\\frac{2}{3}$，做面条用去的面粉是做糕点的$\\frac{3}{5}$，做糕点用去面粉多少千克？____千克",
+    "answer": "625",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{4}\\div \\frac{2}{3}\\div \\frac{3}{5}\\times 1000=625$",
+    "ref": "ape:56817"
+   },
+   {
+    "id": "a80",
+    "type": "fill",
+    "stem": "一个三角形的底是$\\frac{4}{7}$米，高是底的$\\frac{3}{4}$，这个三角形的面积是多少平方米？____平方米",
+    "answer": "6/49",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{7}\\times \\frac{4}{7}\\times \\frac{3}{4}\\div 2=\\frac{6}{49}$",
+    "ref": "ape:592034"
+   }
+  ],
+  "g6au01p03": [
+   {
+    "id": "a81",
+    "type": "fill",
+    "stem": "简便计算：2009×$\\frac{2009}{2010}$。____",
+    "answer": "4036081/2010",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2009\\times \\frac{2009}{2010}=\\frac{4036081}{2010}$",
+    "ref": "ape:585989"
+   },
+   {
+    "id": "a82",
+    "type": "fill",
+    "stem": "简便计算：$2011\\frac{2011}{2012}$×$\\frac{1}{2013}$。____",
+    "answer": "2011/2012",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2011\\frac{2011}{2012}\\times \\frac{1}{2013}=\\frac{2011}{2012}$",
+    "ref": "ape:254057"
+   },
+   {
+    "id": "a83",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{91}{100}$×99=多少？____",
+    "answer": "9009/100",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{91}{100}\\times 99=\\frac{9009}{100}$",
+    "ref": "ape:552951"
+   },
+   {
+    "id": "a84",
+    "type": "fill",
+    "stem": "简便计算：360/($\\frac{18}{6}$+3)。____",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：360÷9=40",
+    "ref": "ape:88168"
+   },
+   {
+    "id": "a85",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{300}{75}$+$\\frac{300}{25}$。____",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{300}{75}+\\frac{300}{25}=16$",
+    "ref": "ape:613317"
+   },
+   {
+    "id": "a86",
+    "type": "fill",
+    "stem": "简便计算：$1997\\frac{1997}{1998}$/1997。____",
+    "answer": "1999/1998",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$1997\\frac{1997}{1998}\\div 1997=\\frac{1999}{1998}$",
+    "ref": "ape:599825"
+   },
+   {
+    "id": "a87",
+    "type": "fill",
+    "stem": "简便计算：($\\frac{17}{99}$+$\\frac{1717}{9999}$)/$\\frac{171717}{979797}$。____",
+    "answer": "194/99",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{17}{99}+\\frac{1717}{9999})\\div \\frac{171717}{979797}=\\frac{194}{99}$",
+    "ref": "ape:253973"
+   },
+   {
+    "id": "a88",
+    "type": "fill",
+    "stem": "用简便计算：($\\frac{1}{2}$+$\\frac{1}{3}$+$\\frac{5}{18}$)/$\\frac{1}{36}$。____",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{1}{2}+\\frac{1}{3}+\\frac{5}{18})\\div \\frac{1}{36}=40$",
+    "ref": "ape:625378"
+   },
+   {
+    "id": "a89",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{7}{9}$×$\\frac{5}{8}$-$\\frac{7}{9}$/$\\frac{8}{5}$。____",
+    "answer": "0",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{9}\\times \\frac{5}{8}-\\frac{7}{9}\\div \\frac{8}{5}=0$",
+    "ref": "ape:559559"
+   },
+   {
+    "id": "a90",
+    "type": "fill",
+    "stem": "简便计算($\\frac{7}{8}$-$\\frac{5}{16}$)×($\\frac{2}{9}$+$\\frac{2}{3}$)。____",
+    "answer": "1/2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{7}{8}-\\frac{5}{16})\\times (\\frac{2}{9}+\\frac{2}{3})=\\frac{1}{2}$",
+    "ref": "ape:586904"
+   },
+   {
+    "id": "a91",
+    "type": "fill",
+    "stem": "简便计算：($\\frac{7}{13}$+$\\frac{7}{9}$)/($\\frac{4}{13}$+$\\frac{4}{9}$)。____",
+    "answer": "7/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{7}{13}+\\frac{7}{9})\\div (\\frac{4}{13}+\\frac{4}{9})=\\frac{7}{4}$",
+    "ref": "ape:617025"
+   },
+   {
+    "id": "a92",
+    "type": "fill",
+    "stem": "简便运算：(2011+$\\frac{1}{2009}$)×$\\frac{1}{2010}$。____",
+    "answer": "2010/2009",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(2011+\\frac{1}{2009})\\times \\frac{1}{2010}=\\frac{2010}{2009}$",
+    "ref": "ape:623657"
+   },
+   {
+    "id": "a93",
+    "type": "fill",
+    "stem": "$\\frac{7}{13}$×$\\frac{6}{29}$+$\\frac{6}{13}$×$\\frac{22}{29}$(简便运算)。____",
+    "answer": "6/13",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{13}\\times \\frac{6}{29}+\\frac{6}{13}\\times \\frac{22}{29}=\\frac{6}{13}$",
+    "ref": "ape:569730"
+   },
+   {
+    "id": "a94",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{19}{25}$×46+$\\frac{46}{25}$×6。____",
+    "answer": "46",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{19}{25}\\times 46+\\frac{46}{25}\\times 6=46$",
+    "ref": "ape:366632"
+   },
+   {
+    "id": "a95",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{2}{3}$+($\\frac{8}{7}$+$\\frac{1}{2}$)×$\\frac{7}{24}$。____",
+    "answer": "55/48",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{3}+(\\frac{8}{7}+\\frac{1}{2})\\times \\frac{7}{24}=\\frac{55}{48}$",
+    "ref": "ape:550291"
+   },
+   {
+    "id": "a96",
+    "type": "fill",
+    "stem": "简便运算。$\\frac{5}{36}$/(($\\frac{1}{2}$-$\\frac{1}{6}$)×$\\frac{5}{9}$)。____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{36}\\div ((\\frac{1}{2}-\\frac{1}{6})\\times \\frac{5}{9})=\\frac{3}{4}$",
+    "ref": "ape:604079"
+   },
+   {
+    "id": "a97",
+    "type": "fill",
+    "stem": "简便运算：(2013+$\\frac{2013}{2014}$)/2015。____",
+    "answer": "2013/2014",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(2013+\\frac{2013}{2014})\\div 2015=\\frac{2013}{2014}$",
+    "ref": "ape:605146"
+   },
+   {
+    "id": "a98",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{11}{23}$×$\\frac{7}{9}$/$\\frac{22}{23}$。____",
+    "answer": "7/18",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{11}{23}\\times \\frac{7}{9}\\div \\frac{22}{23}=\\frac{7}{18}$",
+    "ref": "ape:580896"
+   },
+   {
+    "id": "a99",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{40}{13}$×(26/$\\frac{40}{3}$)。____",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{40}{13}\\times 26\\div \\frac{40}{3}=6$",
+    "ref": "ape:588122"
+   },
+   {
+    "id": "a100",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{1}{3}$/(4×($\\frac{5}{6}$-$\\frac{3}{4}$))。____",
+    "answer": "1",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{3}\\div (4\\times (\\frac{5}{6}-\\frac{3}{4}))=1$",
+    "ref": "ape:537682"
+   },
+   {
+    "id": "a101",
+    "type": "fill",
+    "stem": "简便计算：240+$\\frac{360}{2}$。____",
+    "answer": "420",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：240+360÷2=420",
+    "ref": "ape:587364"
+   },
+   {
+    "id": "a102",
+    "type": "fill",
+    "stem": "简便计算：15×7×($\\frac{1}{3}$+$\\frac{1}{5}$)。____",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$15\\times 7\\times (\\frac{1}{3}+\\frac{1}{5})=56$",
+    "ref": "ape:436854"
+   },
+   {
+    "id": "a103",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{2}{9}$-$\\frac{7}{16}$×$\\frac{2}{9}$。____",
+    "answer": "1/8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{9}-\\frac{7}{16}\\times \\frac{2}{9}=\\frac{1}{8}$",
+    "ref": "ape:623616"
+   },
+   {
+    "id": "a104",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{3}{7}$×60−4×$\\frac{3}{7}$。____",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{7}\\times 60-4\\times \\frac{3}{7}=24$",
+    "ref": "ape:9048"
+   },
+   {
+    "id": "a105",
+    "type": "fill",
+    "stem": "简便计算：72×($\\frac{2}{3}$+$\\frac{1}{6}$-$\\frac{3}{4}$)。____",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$72\\times (\\frac{2}{3}+\\frac{1}{6}-\\frac{3}{4})=6$",
+    "ref": "ape:606438"
+   },
+   {
+    "id": "a106",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{5}{6}$×$\\frac{21}{5}$×16。____",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{21}{5}\\times 16=56$",
+    "ref": "ape:606490"
+   },
+   {
+    "id": "a107",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{9}{14}$/($\\frac{5}{6}$-$\\frac{3}{4}$)×$\\frac{7}{24}$。____",
+    "answer": "9/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{9}{14}\\div (\\frac{5}{6}-\\frac{3}{4})\\times \\frac{7}{24}=\\frac{9}{4}$",
+    "ref": "ape:591275"
+   },
+   {
+    "id": "a108",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{3}{4}$×2+$\\frac{2}{5}$/2。____",
+    "answer": "17/10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times 2+\\frac{2}{5}\\div 2=\\frac{17}{10}$",
+    "ref": "ape:559117"
+   },
+   {
+    "id": "a109",
+    "type": "fill",
+    "stem": "简便计算：1-$\\frac{4}{9}$/$\\frac{4}{5}$。____",
+    "answer": "4/9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$1-\\frac{4}{9}\\div \\frac{4}{5}=\\frac{4}{9}$",
+    "ref": "ape:620084"
+   },
+   {
+    "id": "a110",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{2}{3}$×(3-$\\frac{3}{11}$-$\\frac{8}{11}$)。____",
+    "answer": "4/3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{3}\\times (3-\\frac{3}{11}-\\frac{8}{11})=\\frac{4}{3}$",
+    "ref": "ape:600936"
+   },
+   {
+    "id": "a111",
+    "type": "fill",
+    "stem": "简便运算：49×$\\frac{3}{5}$+$\\frac{3}{5}$。____",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$49\\times \\frac{3}{5}+\\frac{3}{5}=30$",
+    "ref": "ape:568803"
+   },
+   {
+    "id": "a112",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{3}{4}$×(($\\frac{7}{15}$-$\\frac{1}{5}$)+$\\frac{2}{3}$)。____",
+    "answer": "7/10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{4}\\times (\\frac{7}{15}-\\frac{1}{5}+\\frac{2}{3})=\\frac{7}{10}$",
+    "ref": "ape:557444"
+   },
+   {
+    "id": "a113",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{7}{12}$/$\\frac{7}{8}$+$\\frac{1}{12}$×$\\frac{1}{8}$/$\\frac{1}{7}$。____",
+    "answer": "71/96",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{12}\\div \\frac{7}{8}+\\frac{1}{12}\\times \\frac{1}{8}\\div \\frac{1}{7}=\\frac{71}{96}$",
+    "ref": "ape:612734"
+   },
+   {
+    "id": "a114",
+    "type": "fill",
+    "stem": "简便计算：($\\frac{4}{13}$-$\\frac{2}{7}$+$\\frac{6}{17}$)/($\\frac{15}{17}$+$\\frac{10}{13}$-$\\frac{5}{7}$)。____",
+    "answer": "2/5",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{4}{13}-\\frac{2}{7}+\\frac{6}{17})\\div (\\frac{15}{17}+\\frac{10}{13}-\\frac{5}{7})=\\frac{2}{5}$",
+    "ref": "ape:111572"
+   },
+   {
+    "id": "a115",
+    "type": "fill",
+    "stem": "简便计算：1+$2\\frac{1}{6}$+$3\\frac{1}{12}$+$4\\frac{1}{20}$+$5\\frac{1}{30}$+$6\\frac{1}{42}$。____",
+    "answer": "299/14",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1+2\\frac{1}{6}+3\\frac{1}{12}+4\\frac{1}{20}+5\\frac{1}{30}+6\\frac{1}{42}=\\frac{299}{14}$",
+    "ref": "ape:930257"
+   },
+   {
+    "id": "a116",
+    "type": "fill",
+    "stem": "简便计算：6×$\\frac{7}{12}$-$\\frac{9}{20}$×6+$\\frac{11}{30}$×6。____",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$6\\times \\frac{7}{12}-\\frac{9}{20}\\times 6+\\frac{11}{30}\\times 6=3$",
+    "ref": "ape:561837"
+   },
+   {
+    "id": "a117",
+    "type": "fill",
+    "stem": "简便计算：($\\frac{8}{9}$+$1\\frac{3}{7}$+$\\frac{6}{11}$)/($\\frac{9}{11}$+$2\\frac{1}{7}$+$1\\frac{1}{3}$)。____",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(\\frac{8}{9}+1\\frac{3}{7}+\\frac{6}{11})\\div (\\frac{9}{11}+2\\frac{1}{7}+1\\frac{1}{3})=\\frac{2}{3}$",
+    "ref": "ape:890583"
+   },
+   {
+    "id": "a118",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{11}{18}$×9-$\\frac{11}{18}$×6-$\\frac{11}{18}$。____",
+    "answer": "11/9",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{11}{18}\\times 9-\\frac{11}{18}\\times 6-\\frac{11}{18}=\\frac{11}{9}$",
+    "ref": "ape:8952"
+   },
+   {
+    "id": "a119",
+    "type": "fill",
+    "stem": "简便计算：$\\frac{1}{2}$-$\\frac{1}{3}$+$\\frac{1}{4}$-$\\frac{1}{5}$+$\\frac{1}{6}$-$\\frac{1}{12}$。____",
+    "answer": "3/10",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{2}-\\frac{1}{3}+\\frac{1}{4}-\\frac{1}{5}+\\frac{1}{6}-\\frac{1}{12}=\\frac{3}{10}$",
+    "ref": "ape:919833"
+   },
+   {
+    "id": "a120",
+    "type": "fill",
+    "stem": "简便运算：$\\frac{5}{16}$×$\\frac{4}{7}$+1/$\\frac{16}{5}$+$\\frac{3}{7}$×$\\frac{5}{16}$。____",
+    "answer": "5/8",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{16}\\times \\frac{4}{7}+1\\div \\frac{16}{5}+\\frac{3}{7}\\times \\frac{5}{16}=\\frac{5}{8}$",
+    "ref": "ape:595739"
+   }
+  ],
+  "g6au01p04": [
+   {
+    "id": "a121",
+    "type": "fill",
+    "stem": "红旗汽车制造厂去年计划生产汽车18000辆，而实际产量是计划产量的$\\frac{13}{12}$，去年实际生产汽车多少辆？____辆",
+    "answer": "19500",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$18000\\times \\frac{13}{12}=19500$",
+    "ref": "ape:402292"
+   },
+   {
+    "id": "a122",
+    "type": "fill",
+    "stem": "一个分数的分子扩大3倍，分母缩小到原来的$\\frac{1}{3}$，这个分数就扩大到原来的多少倍？____倍",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{1}\\times \\frac{3}{1}=9$",
+    "ref": "ape:258796"
+   },
+   {
+    "id": "a123",
+    "type": "fill",
+    "stem": "除数变为原来的$\\frac{1}{4}$，被除数扩大8倍，商多少？____",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$8\\times \\frac{4}{1}=32$",
+    "ref": "ape:628115"
+   },
+   {
+    "id": "a124",
+    "type": "fill",
+    "stem": "甲班人数的$\\frac{1}{8}$调入乙班后两班人数相等，原来两班人数相差8人，原来甲班有多少人？____人",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4×8=32",
+    "ref": "ape:352655"
+   },
+   {
+    "id": "a125",
+    "type": "fill",
+    "stem": "两个不是0的因数，第一个因数缩小到它的$\\frac{1}{10}$，第二个因数扩大到它的100倍，他们的积就扩大多少倍？____倍",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{10}\\times 100=10$",
+    "ref": "ape:165895"
+   },
+   {
+    "id": "a126",
+    "type": "fill",
+    "stem": "一块长方形的地，长为80米，宽比长少$\\frac{1}{4}$，这块地的面积是多少平方米？____平方米",
+    "answer": "4800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$80\\times (80-80\\times \\frac{1}{4})=4800$",
+    "ref": "ape:1128697"
+   },
+   {
+    "id": "a127",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是20分米，它的底边长是周长的$\\frac{1}{5}$，它的一条腰长是多少分米？____分米",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(20-20\\times \\frac{1}{5})\\div 2=8$",
+    "ref": "ape:566098"
+   },
+   {
+    "id": "a128",
+    "type": "fill",
+    "stem": "一个植树队三月份计划植树3000棵，上半月完成了计划的$\\frac{3}{5}$，下半月完成了计划的$\\frac{7}{10}$。这个植树队三月份比计划多植树多少棵？____棵",
+    "answer": "900",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3000\\times (\\frac{3}{5}+\\frac{7}{10}-1)=900$",
+    "ref": "ape:877581"
+   },
+   {
+    "id": "a129",
+    "type": "fill",
+    "stem": "一块木板长4米，宽是长的$\\frac{9}{16}$。这块木板的面积是多少平方米？____平方米",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$4\\times 4\\times \\frac{9}{16}=9$",
+    "ref": "ape:816563"
+   },
+   {
+    "id": "a130",
+    "type": "fill",
+    "stem": "少年宫合唱兴趣小组男生人数占总人数的$\\frac{2}{5}$。已知女生有36人，男生有多少人？____人",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$36\\div (1-\\frac{2}{5})\\times \\frac{2}{5}=24$",
+    "ref": "ape:1182169"
+   },
+   {
+    "id": "a131",
+    "type": "fill",
+    "stem": "一根铁丝的$\\frac{4}{5}$是8米，这根铁丝的一半是多少米？____米",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$8\\div \\frac{4}{5}\\times \\frac{1}{2}=5$",
+    "ref": "ape:838137"
+   },
+   {
+    "id": "a132",
+    "type": "fill",
+    "stem": "甲乙两地相距380千米，一列动力火车从甲站出发行驶了全程的$\\frac{5}{19}$，离乙地还有多少千米？____千米",
+    "answer": "280",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$380\\times (1-\\frac{5}{19})=280$",
+    "ref": "ape:630812"
+   },
+   {
+    "id": "a133",
+    "type": "fill",
+    "stem": "小红看一本120页的故事书，第一天看了40页，第二天看了余下的$\\frac{1}{4}$。小红还有多少页故事书没有看？____页",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(120-40)\\times (1-\\frac{1}{4})=60$",
+    "ref": "ape:947463"
+   },
+   {
+    "id": "a134",
+    "type": "fill",
+    "stem": "长方形的地，长42米宽是长的$\\frac{5}{7}$，这块地的面积是多少平方米？____平方米",
+    "answer": "1260",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$42\\times 42\\times \\frac{5}{7}=1260$",
+    "ref": "ape:39300"
+   },
+   {
+    "id": "a135",
+    "type": "fill",
+    "stem": "一本故事书有260页，一本科技书的页数比故事书多$\\frac{2}{5}$，这本科技书有多少页？____页",
+    "answer": "364",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$260\\times (1+\\frac{2}{5})=364$",
+    "ref": "ape:467951"
+   },
+   {
+    "id": "a136",
+    "type": "fill",
+    "stem": "明明打一份16000字的稿件，第一天打了总数的$\\frac{1}{4}$，第二天打了余下的$\\frac{2}{5}$。第二天打了多少个字？____个",
+    "answer": "4800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(16000-16000\\times \\frac{1}{4})\\times \\frac{2}{5}=4800$",
+    "ref": "ape:1145009"
+   },
+   {
+    "id": "a137",
+    "type": "fill",
+    "stem": "六年五班有男生35人，女生37人。已知六年五班人数的$\\frac{5}{6}$比六年一班的人数少9人。六年一班有多少人？____人",
+    "answer": "69",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(35+37)\\times \\frac{5}{6}+9=69$",
+    "ref": "ape:530229"
+   },
+   {
+    "id": "a138",
+    "type": "fill",
+    "stem": "同学们为班级图书角捐书，故事书有126本，文艺书是故事书的$\\frac{5}{6}$，科技书比文艺书多$\\frac{1}{3}$，捐的科技书比文艺书多多少本？____本",
+    "answer": "35",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$126\\times \\frac{5}{6}\\times \\frac{1}{3}=35$",
+    "ref": "ape:53592"
+   },
+   {
+    "id": "a139",
+    "type": "fill",
+    "stem": "一辆汽车在公路上行驶，行了全长的$\\frac{1}{4}$，离中点还有14千米，行了多少千米？____千米",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$14\\div (\\frac{1}{2}-\\frac{1}{4})\\times \\frac{1}{4}=14$",
+    "ref": "ape:1167703"
+   },
+   {
+    "id": "a140",
+    "type": "fill",
+    "stem": "甲仓库比乙仓库多存粮20吨。如果把甲仓库所存粮食的$\\frac{1}{5}$运进乙仓库，那么两个仓库存粮的数量相等。甲仓库存粮多少吨？____吨",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$20\\div (\\frac{1}{5}\\times 2)=50$",
+    "ref": "ape:102009"
+   },
+   {
+    "id": "a141",
+    "type": "fill",
+    "stem": "\"六1班人数是六2班人数的$\\frac{6}{7}$\"是把(六2班人数)看作单位\"1\"，(六1班人数)占(六2班人数)的$\\frac{6}{7}$。如果六2班有42人，那两个班一共有多少人？____人",
+    "answer": "78",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$42\\times \\frac{6}{7}+42=78$",
+    "ref": "ape:975939"
+   },
+   {
+    "id": "a142",
+    "type": "fill",
+    "stem": "已知大正方形周长的$\\frac{1}{4}$等于小正方形的周长，小正方形的面积是4平方单位，那么大正方形的面积是多少平方单位？____",
+    "answer": "64",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×4×2×4=64",
+    "ref": "ape:219586"
+   },
+   {
+    "id": "a143",
+    "type": "fill",
+    "stem": "某人购到超市同时买了大米和面粉，已知购买的大米单位比面粉贵$\\frac{1}{4}$，大米的重量是面粉的$\\frac{8}{15}$。如果购买面粉花了120元，那么购买大米需花多少钱？____元",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$120\\times (1+\\frac{1}{4})\\times \\frac{8}{15}=80$",
+    "ref": "ape:1046243"
+   },
+   {
+    "id": "a144",
+    "type": "fill",
+    "stem": "桃树有40棵，杨树的棵数是桃树的$\\frac{5}{8}$，桃树的棵数是柳树的$\\frac{4}{5}$。三种树木共有多少棵？____棵",
+    "answer": "115",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$40\\times \\frac{5}{8}+40\\div \\frac{4}{5}+40=115$",
+    "ref": "ape:49009"
+   },
+   {
+    "id": "a145",
+    "type": "fill",
+    "stem": "一堆沙子，第一次运走$\\frac{4}{7}$，第二次运走余下的$\\frac{1}{9}$，第一次比第二次多运11吨，这堆沙子有多少吨？____吨",
+    "answer": "21",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$11\\div (\\frac{4}{7}-(1-\\frac{4}{7})\\times \\frac{1}{9})=21$",
+    "ref": "ape:1112539"
+   },
+   {
+    "id": "a146",
+    "type": "fill",
+    "stem": "有一批货物，第一天运走总数的$\\frac{3}{10}$，第二天比第一天多运14吨，第三天把剩下的28吨全部运完。这批货物共有多少吨？____吨",
+    "answer": "105",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(28+14)\\div (1-\\frac{3}{10}\\times 2)=105$",
+    "ref": "ape:533104"
+   },
+   {
+    "id": "a147",
+    "type": "fill",
+    "stem": "笑笑读一本故事书，第一天读了15页，占全书的$\\frac{1}{12}$，第二天读了全书的$\\frac{1}{9}$，还剩多少页没有看？____页",
+    "answer": "145",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$15\\div \\frac{1}{12}\\times (1-\\frac{1}{12}-\\frac{1}{9})=145$",
+    "ref": "ape:1162773"
+   },
+   {
+    "id": "a148",
+    "type": "fill",
+    "stem": "果园里有苹果树40棵，比梨树的棵数少$\\frac{1}{5}$，梨树的棵数比桃树的棵数多$\\frac{1}{4}$。桃树多少棵？____棵",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$40\\div ((1+\\frac{1}{4})\\times (1-\\frac{1}{5}))=40$",
+    "ref": "ape:1009997"
+   },
+   {
+    "id": "a149",
+    "type": "fill",
+    "stem": "修一条路，第一周修全长的$\\frac{3}{7}$，第二周修的是第一周修的$\\frac{1}{3}$，这时还剩60千米，这条路全长多少千米？____千米",
+    "answer": "140",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$60\\div (1-\\frac{3}{7}-\\frac{3}{7}\\times \\frac{1}{3})=140$",
+    "ref": "ape:306522"
+   },
+   {
+    "id": "a150",
+    "type": "fill",
+    "stem": "一根绳子，第一次剪去全长的$\\frac{1}{3}$，第二次剪去余下绳子的$\\frac{4}{5}$，两次共剪去26米，这根绳子全长多少米？____米",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$26\\div (\\frac{1}{3}+(1-\\frac{1}{3})\\times \\frac{4}{5})=30$",
+    "ref": "ape:805335"
+   },
+   {
+    "id": "a151",
+    "type": "fill",
+    "stem": "一个长方体的长是18厘米，宽是长的$\\frac{1}{3}$，高是长的$\\frac{1}{9}$，这个长方体的体积是多少立方厘米？____立方厘米",
+    "answer": "216",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$18\\times 18\\times \\frac{1}{3}\\times 18\\times \\frac{1}{9}=216$",
+    "ref": "ape:358345"
+   },
+   {
+    "id": "a152",
+    "type": "fill",
+    "stem": "港口有一批煤。先用8辆大卡车运，每辆装5吨；剩下的改用5辆小卡车运，每辆小卡车的装载量是大卡车的$\\frac{3}{5}$，恰好一次运完。这批煤共有多少吨？____吨",
+    "answer": "55",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$5\\times 8+5\\times \\frac{3}{5}\\times 5=55$",
+    "ref": "ape:115644"
+   },
+   {
+    "id": "a153",
+    "type": "fill",
+    "stem": "一本书360页，第一天看了$\\frac{1}{4}$，第二天看了余下的$\\frac{2}{3}$，还有多少页没看完？____页",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(360-360\\times \\frac{1}{4})\\times (1-\\frac{2}{3})=90$",
+    "ref": "ape:1196077"
+   },
+   {
+    "id": "a154",
+    "type": "fill",
+    "stem": "\"十一\"期间，某游乐场第一天的门票收入为960元，第二天的门票收入比第一天多$\\frac{1}{6}$，由于下雨，第三天的门票收入比第二天少$\\frac{1}{4}$，第三天的门票收入是多少钱？____元",
+    "answer": "840",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$960\\times (1+\\frac{1}{6})\\times (1-\\frac{1}{4})=840$",
+    "ref": "ape:822869"
+   },
+   {
+    "id": "a155",
+    "type": "fill",
+    "stem": "打字室打印一篇稿件，第一天打了45页，第二天比第一天多打了$\\frac{1}{9}$，两天共打了这篇搞件的$\\frac{5}{6}$，这篇稿件共有多少页？____页",
+    "answer": "114",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(45+45\\times (1+\\frac{1}{9}))\\div \\frac{5}{6}=114$",
+    "ref": "ape:822467"
+   },
+   {
+    "id": "a156",
+    "type": "fill",
+    "stem": "学校九月份用水320吨，十月份计划用水是九月份的$\\frac{9}{10}$，而十月份实际用水比计划少用$\\frac{1}{12}$，十月份实际用水多少吨？____吨",
+    "answer": "264",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$320\\times \\frac{9}{10}-320\\times \\frac{9}{10}\\times \\frac{1}{12}=264$",
+    "ref": "ape:1024035"
+   },
+   {
+    "id": "a157",
+    "type": "fill",
+    "stem": "一根钢管用去他的$\\frac{1}{4}$还剩9米，如果用去它的$\\frac{1}{6}$还剩多少米？____米",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$9\\div (1-\\frac{1}{4})\\times (1-\\frac{1}{6})=10$",
+    "ref": "ape:818395"
+   },
+   {
+    "id": "a158",
+    "type": "fill",
+    "stem": "有50吨沙子先取出它的$\\frac{1}{5}$后，再增加它的$\\frac{1}{5}$，这时沙子有多少吨？____吨",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$50\\times (1-\\frac{1}{5})\\times (1+\\frac{1}{5})=48$",
+    "ref": "ape:72596"
+   },
+   {
+    "id": "a159",
+    "type": "fill",
+    "stem": "修一条公路，第一天修了120m，第二天修了180m，这时还剩全长的$\\frac{2}{5}$没有修。还剩多少米没有修？____米",
+    "answer": "200",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(120+180)\\div (1-\\frac{2}{5})\\times \\frac{2}{5}=200$",
+    "ref": "ape:114582"
+   },
+   {
+    "id": "a160",
+    "type": "fill",
+    "stem": "学校买来4张办公桌和9把椅子，共用252元。一把椅子的价钱正好是一张办公桌的$\\frac{1}{3}$。一张办公桌的单位是多少元？____元",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：252÷(4+9×1÷3)=36",
+    "ref": "ape:216494"
+   }
+  ]
+ },
+ "challenge": {
+  "g6au01p03": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "计算：$3\\frac{3}{5}\\times 2345+5555\\div \\frac{25}{256}+654.3\\times 36$（　　）",
+    "choices": [
+     "$8888$",
+     "$88880$",
+     "$88888$",
+     "$8880$"
+    ],
+    "answer": 1,
+    "explain": "答案：$88880$",
+    "difficulty": 3,
+    "src": "2017年第1届重庆华杯赛竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "$A$、$B$、$C$正整数，且$A+\\frac{1}{B+\\frac{1}{C+1}}=\\frac{24}{5}$,则$A+2B+3C=$（　　）．",
+    "choices": [
+     "$10$",
+     "$12$",
+     "$14$",
+     "$15$"
+    ],
+    "answer": 3,
+    "explain": "$A+\\frac{1}{B+\\frac{1}{C+1}}=4+\\frac{4}{5}=4+\\frac{1}{1+\\frac{1}{4}}=4+\\frac{1}{1+\\frac{1}{3+1}}$，那么$A=4$，$B=1$，$C=3$，则$A+2B+3C=4+2+9=15$．",
+    "difficulty": 3,
+    "src": "2012年第10届全国创新杯小学高年级六年级竞赛第6题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "算式$2014\\times \\left( \\frac{1}{19}-\\frac{1}{53} \\right)$的计算结果是（　　）．",
+    "choices": [
+     "$34$",
+     "$68$",
+     "$144$",
+     "$72$"
+    ],
+    "answer": 1,
+    "explain": "原式$=2014\\times \\frac{1}{19}-2014\\times \\frac{1}{53}=106-38=68$",
+    "difficulty": 3,
+    "src": "2014年迎春杯六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "算式$2013\\times \\frac{2015}{2014}+2014\\times\\frac{2016}{2015}+\\frac{4029}{2014\\times 2015}$计算结果是（　　）．",
+    "choices": [
+     "$4027$",
+     "$4029$",
+     "$2013$",
+     "$2015$"
+    ],
+    "answer": 1,
+    "explain": "$2013\\times \\frac{2015}{2014}>2013$，$2014\\times\\frac{2016}{2015}>2014$结果大于$4027$．结果",
+    "difficulty": 3,
+    "src": "2014年全国迎春杯六年级竞赛初赛第8题",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "$P$、$Q$、$R$、$S$四位小朋友在计算$\\frac{4}{5}+\\frac{5}{6}+\\frac{7}{9}+\\frac{9}{11}$时，$P$不小心把$\\frac{4}{5}$的分子、分母颠倒了，$Q$不小心把$\\frac{5}{6}$的分子、分母颠倒了，$R$不小心把$\\frac{7}{9}$的分子、分母颠倒了，$S$不小心把$\\frac{9}{11}$的分子、分母颠倒了．请问哪一位小朋友计算出来的结果与正确答案的值相差最小？",
+    "choices": [
+     "$P$",
+     "$Q$",
+     "$R$",
+     "$S$"
+    ],
+    "answer": 1,
+    "explain": "解法$1$：$P$不小心把$\\frac{4}{5}$的分子、分母颠倒了，所以他算出来的和比正确的值大$\\frac{5}{4}-\\frac{4}{5}=\\frac{9}{20}$； $Q$不小心把$\\frac{5}{6}$的分子、分母颠倒了，所以他算出来的和比正确的值大$\\frac{6}{5}-\\frac{5}{6}=\\frac{11}{30}$；……",
+    "difficulty": 3,
+    "src": "2013年IMAS小学高年级竞赛第一轮检测试题第20题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "脱式计算： $\\dfrac{9}{13}\\div7+\\dfrac{1}{7}\\times\\dfrac{4}{13}=$ （　　）",
+    "choices": [
+     "$\\dfrac{1}{5}$",
+     "$\\dfrac{1}{6}$",
+     "$\\dfrac{1}{7}$",
+     "$\\dfrac{2}{7}$"
+    ],
+    "answer": 2,
+    "explain": "$\\dfrac{1}{7}$",
+    "difficulty": 3,
+    "src": "2020年北京迎春杯六年级竞赛模拟初赛第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "计算$\\left[ \\left( 0.8+\\frac{1}{5} \\right)\\times 24+6.6 \\right]\\div \\frac{9}{14}-7.6=$（　　）．",
+    "choices": [
+     "$30$",
+     "$40$",
+     "$50$",
+     "$60$"
+    ],
+    "answer": 1,
+    "explain": "$\\left[ \\left( 0.8+\\frac{1}{5} \\right)\\times 24+6.6 \\right]\\div \\frac{9}{14}-7.6$ $=\\left[ (0.8+0.2)\\times 24+6.6 \\right]\\div \\frac{9}{14}-7.6$ $=\\left[ 1\\times 24+6.6 \\right]\\div \\frac{9}{14}-7.6$ $=30.6\\div \\frac{9}{14}-7.6$ $=30.6\\times \\frac{14}{9}-7.6$ $=47.6-7.6$ $=40$．……",
+    "difficulty": 3,
+    "src": "2012年全国华杯赛小学高年级竞赛初赛第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "用$2015$减去它的$\\frac{1}{2}$，再减去余下的$\\frac{1}{3}$，再减去余下的$\\frac{1}{4}$，$\\cdots $，以此类推，一直减去余下的$\\frac{1}{31}$，那么最后的得数为（　　）。",
+    "choices": [
+     "$31$",
+     "$65$",
+     "$62$"
+    ],
+    "answer": 1,
+    "explain": "$2015\\times \\left( 1-\\frac{1}{2} \\right)\\times \\left( 1-\\frac{1}{3} \\right)\\times \\left( 1-\\frac{1}{4} \\right)\\times \\cdots \\times \\left( 1-\\frac{1}{31} \\right)$ $=2015\\times \\frac{1}{2}\\times \\frac{2}{3}\\times \\frac{3}{4}\\times \\cdots \\times \\frac{30}{31}$ $=2015\\times \\frac{1}{31}$ $=65$ 故答案为：$65$。……",
+    "difficulty": 3,
+    "src": "2015年走美杯六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "计算：$(\\frac{9}{20}-\\frac{11}{30}+\\frac{13}{42}-\\frac{15}{56}+\\frac{17}{72})\\times 120-\\frac{1}{3}\\div \\frac{1}{4}=$（　　）",
+    "choices": [
+     "$42$",
+     "$43$",
+     "$15\\frac{1}{3}$",
+     "$16\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explain": "答案：$42$",
+    "difficulty": 3,
+    "src": "2015年华杯赛六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "请问算式$57.6\\times \\frac{8}{5}+28.8\\times \\frac{184}{5}-14.4\\times 80$的值为多少？",
+    "choices": [
+     "$0$",
+     "$8$",
+     "$14.4$",
+     "$38.8$",
+     "$57.6$"
+    ],
+    "answer": 0,
+    "explain": "答案：$0$",
+    "difficulty": 3,
+    "src": "2014年IMAS小学高年级竞赛第二轮检测试题第1题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "计算：$1007\\times \\dfrac{1\\dfrac{3}{4}\\div \\dfrac{3}{4}+3\\div 2\\dfrac{1}{4}+\\dfrac{1}{3}}{\\left( 1+2+3+4+5+6 \\right)\\times 6-73}\\div 19$（　　）",
+    "choices": [
+     "$3$",
+     "$4$",
+     "$5$",
+     "$6$"
+    ],
+    "answer": 1,
+    "explain": "答案：$4$",
+    "difficulty": 3,
+    "src": "2017年第1届重庆华杯赛竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "算式$\\frac{25\\times 8+1\\div \\frac{5}{7}}{2014-201.4\\times 2}$的计算结果是（　　）．",
+    "choices": [
+     "$\\frac{1}{5}$",
+     "$\\frac{1}{6}$",
+     "$\\frac{1}{7}$",
+     "$\\frac{1}{8}$"
+    ],
+    "answer": 3,
+    "explain": "$\\frac{25\\times 8+1\\div\\frac{5}{7}}{2014 -201.4\\times 2}=\\frac{200+1.4}{201.4\\times 10-201.4\\times2}=\\frac{201.4}{201.4\\times 8}=\\frac{1}{8}$",
+    "difficulty": 3,
+    "src": "2014年全国迎春杯六年级竞赛复赛第1题",
+    "challenge": 1
+   }
+  ],
+  "g6au01p04": [
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "有两根同样长的钢管，第一根用去$\\frac{3}{10}$米，第二根用去$\\frac{3}{10}$，比较这两根钢管剩下部分的长度，结果是（　　）",
+    "choices": [
+     "第一根钢管剩下的部分长些",
+     "第二根钢管剩下的部分长些",
+     "两根钢管剩下的部分同样长",
+     "以上三种结果都有可能"
+    ],
+    "answer": 3,
+    "explain": "当两根钢管都是$1$米时，则剩下的钢管相等；当两根钢管都大于$1$米时，则用去$\\frac{3}{10}$米的那一根剩下的多；当两根钢管都小于$1$米时，用去$\\frac{3}{10}$的那一根剩下的多。",
+    "difficulty": 3,
+    "src": "六年级竞赛创新杯",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "父亲的年龄是女儿现在的年龄时，女儿刚$4$岁；当父亲$79$岁时，女儿的年龄恰好是父亲现在的年龄，则父亲现在的年龄是（　　）岁．",
+    "choices": [
+     "$54$",
+     "$64$",
+     "$52$",
+     "$56$",
+     "$60$"
+    ],
+    "answer": 0,
+    "explain": "$\\left( 79-4 \\right)\\div 3=75\\div 3=25$（岁）， $79-25=54$（岁）， 答：父亲现在的年龄是$54$岁",
+    "difficulty": 3,
+    "src": "2021年春蕾杯六年级竞赛第2题2分",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "一根$4$米长的钢材，先截掉总长的$\\frac{1}{4}$，再截掉剩余长度的$\\frac{1}{4}$，还剩（　　）．",
+    "choices": [
+     "$2$米",
+     "$3$米",
+     "$2\\frac{3}{4}$米",
+     "$2\\frac{1}{4}$米"
+    ],
+    "answer": 3,
+    "explain": "$4\\times \\left( 1-\\frac{1}{4} \\right)\\times \\left( 1-\\frac{1}{4} \\right)=2\\frac{1}{4}$（米）",
+    "difficulty": 3,
+    "src": "2017年四川成都六年级竞赛“全能明星”选拔赛第3题2分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "甲、乙两根同样长的绳子，甲绳先剪去$\\frac{1}{3}$，再剪去$\\frac{1}{3}$米；乙绳先剪去$\\frac{1}{3}$米，再剪去剩下部分的$\\frac{1}{3}$．两根绳子剩下部分的长度相比较是（　　）．",
+    "choices": [
+     "甲绳剩下的部分长",
+     "乙绳剩下的部分长",
+     "甲绳与乙绳剩下的部分同样长"
+    ],
+    "answer": 1,
+    "explain": "设甲、乙两根绳子的长度都为$9$米，则： 甲剩下： $（　　）9\\times \\left( 1-\\frac{1}{3} \\right)-\\frac{1}{3}$ $=6-\\frac{1}{3}$ $=5\\frac{2}{3}$（米）， 乙剩下： $（　　）\\left( 9-\\frac{1}{3} \\right)\\times \\left( 1-\\frac{1}{3} \\right)$ $=\\frac{26}{3}\\times \\frac{2}{3}$ $=5\\frac{7}{9}$（米）， $5\\frac{2}{3}$米$ ~< ~5\\frac{7}{9}$米．……",
+    "difficulty": 3,
+    "src": "2021年广东广州番禺区执信中学附属小学小升初（分班考）第17题1分",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "甲、乙两根同样长的绳子，甲绳先剪去$\\frac{1}{3}$，再剪去$\\frac{1}{3}$米；乙绳先剪去$\\frac{1}{3}$米，再剪去剩下部分的$\\frac{1}{3}$．两根绳子剩下部分的长度相比较是（　　）．",
+    "choices": [
+     "甲绳剩下的部分长",
+     "乙绳剩下的部分长",
+     "甲绳与乙绳剩下的部分同样长"
+    ],
+    "answer": 1,
+    "explain": "设甲、乙两根绳子的长度都为$9x$米，则： 甲剩下： $（　　）9x\\times \\left( 1-\\frac{1}{3} \\right)-\\frac{1}{3}$ $=6x-\\frac{1}{3}$（米）， 乙剩下： $（　　）\\left( 9x-\\frac{1}{3} \\right)\\times \\left( 1-\\frac{1}{3} \\right)$ $=6x-\\frac{2}{9}$（米）， $6x-\\frac{1}{3}$米$ ~< ~6x-\\frac{2}{9}$米．……",
+    "difficulty": 3,
+    "src": "2004年第2届创新杯六年级竞赛初赛第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "有$4$个小于$60$的合数，且两两互质，那么这$4$个合数之和的最大值为（　　）．",
+    "choices": [
+     "$217$",
+     "$219$",
+     "$221$",
+     "$223$",
+     "$225$"
+    ],
+    "answer": 1,
+    "explain": "$4$个合数之和最大，需要每个合数都尽量大，小于$60$的合数最大是$58$， 且$58=2\\times 29$，因为$4$个合数要两两互质， 所以接下来找的合数不能含有质因数$2$和$29$， 可以依次找到符合要求且最大的合数分别为$58=2\\times 29$，$57=3\\times 19$，$55=5\\times 11$，$49=7\\times 7$， 所以这$4$个合数之和最大为$58+57+55+49=219$．",
+    "difficulty": 3,
+    "src": "2016年北京学而思杯六年级竞赛第14题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "足球友谊比赛的票价是$50$元，赛前一小时还有余票，于是决定降价，结果售出的票增加了三分之一，而票房收入增加了四分之一，那么每张票售价降了（　　）元。",
+    "choices": [
+     "$10$",
+     "$\\frac{25}{2}$",
+     "$\\frac{50}{3}$",
+     "$25$"
+    ],
+    "answer": 1,
+    "explain": "设原来卖出的票数为$1$，则每张票售价降了： $50-50\\times \\frac{1}{4}\\div \\frac{1}{3}$ $=50-\\frac{75}{2}$ $=\\frac{25}{2}$（元） 答：每张票售价降了$\\frac{25}{2}$元",
+    "difficulty": 3,
+    "src": "2015年华杯赛六年级竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "有三堆棋子，每堆棋子数一样多，并且都只有黑、白两色棋子．第一堆里的黑子和第二堆里的白子一样多，第三堆里的黑子占全部黑子的五分之二，把这三堆棋子集中在一起，问白子占全部的几分之几？",
+    "choices": [
+     "$\\dfrac{2}{9}$",
+     "$\\dfrac{4}{9}$",
+     "$\\dfrac{5}{9}$",
+     "$\\dfrac{1}{3}$"
+    ],
+    "answer": 1,
+    "explain": "不妨认为第二堆全是黑子，第一堆全是白子，（即将第一堆黑子与第二堆白子互换） 第二堆黑子是全部棋子的$\\dfrac{1}{3}$， 同时，又是黑子的$1-\\dfrac{2}{5}$， 所以黑子占全部棋子的：$\\dfrac{1}{3}\\div~ (1-\\dfrac{2}{5})=\\dfrac{5}{9}$， 白子占全部棋子的：$1-\\dfrac{5}{9}=\\dfrac{4}{9}$．",
+    "difficulty": 3,
+    "src": "1990年全国华杯赛竞赛复赛",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "一堆煤$2$吨，每天用去它的$\\frac{1}{25}$，$3$天后还剩（　　）吨．",
+    "choices": [
+     "$\\frac{6}{25}$",
+     "$\\frac{22}{25}$",
+     "$\\frac{44}{25}$",
+     "$1\\frac{22}{25}$"
+    ],
+    "answer": 2,
+    "explain": "根据题意得，一堆煤$2$吨，每天用去它的$\\frac{1}{25}$，$3$天后还剩（　　）吨，可列式$2-3\\times \\frac{1}{25}\\times 2=\\frac{44}{25}$",
+    "difficulty": 3,
+    "src": "2008年陈省身杯小学高年级六年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "熊大和熊二分一块蛋糕，熊二因为分的太少而哭闹，于是熊大把自己蛋糕的$\\frac{1}{3}$给了熊二，使熊二的蛋糕增加到原来的$3$倍．那么，最终熊二分得整块蛋糕的（　　）．",
+    "choices": [
+     "$\\frac{3}{5}$",
+     "$\\frac{4}{7}$",
+     "$\\frac{1}{2}$",
+     "$\\frac{3}{7}$"
+    ],
+    "answer": 3,
+    "explain": "找对数量之间的关系是本题的关键，熊大把自己蛋糕的$\\frac{1}{3}$给了熊二，使得熊二的蛋糕增加到原来的三倍，即熊大给熊二的相当于熊二原来的$2$倍．假设熊二原来分得了$1$份，那么熊大原来分得的$\\frac{1}{3}$就是$2$份，即熊大原来分得$6$份．所以熊二原来分得整块蛋糕的$\\frac{1}{7}$，最终熊二分的蛋糕的$\\frac{3}{7}$．",
+    "difficulty": 3,
+    "src": "2016年全国世奥赛竞赛A卷第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "两根$2$米长的铁丝，一根用去了$\\frac{1}{3}$，另一根用去$\\frac{1}{3}$米，剩下的铁丝（　　）．",
+    "choices": [
+     "第一根长",
+     "第二根长",
+     "同样长",
+     "无法比较哪根长"
+    ],
+    "answer": 1,
+    "explain": "第一根减去$\\dfrac{2}{3}m$，剩下$\\dfrac{4}{3}m$；第二根减去$\\dfrac{1}{3}m$，剩下$\\dfrac{5}{3}m$．所以选择",
+    "difficulty": 3,
+    "src": "2018~2019学年江西南昌湾里区六年级上学期期中第13题1分",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "有两根同样长的绳子，从第一根中先用去$\\frac{1}{3}$，再用去$\\frac{1}{3}$米；从第二根中先用去$\\frac{1}{3}$米，再用去余下长度的$\\frac{1}{3}$，仍都有剩余，第一根所剩部分与第二根所剩部分相比较（　　）.",
+    "choices": [
+     "第一根长",
+     "第二根长",
+     "两根一样长"
+    ],
+    "answer": 1,
+    "explain": "设两根绳都长$a$米，第一根绳剩下$a\\times \\left( 1-\\frac{1}{3} \\right)-\\frac{1}{3}=\\frac{2}{3}a-\\frac{1}{3}$（米）， 第二根绳剩下$\\left( a-\\frac{1}{3} \\right)\\times (1-\\frac{1}{3})=\\frac{2}{3}a-\\frac{2}{9}$（米），比较知第二根绳剩下的比第一根绳剩下的长.",
+    "difficulty": 3,
+    "src": "竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "甲、乙、丙、丁各戴了一顶帽子，帽子上写了一个$1\\sim9$中的自然数，且互不相同．每人能看到别人帽子上的数，但看不到自己的．他们有如下对话： 甲说：``我看到的三个数两两互质．'' 乙、丙同时说：``那我知道我帽子上的数了．'' 如果他们都聪明且诚实，那么丁帽子上的数是（　　）．",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$8$",
+     "$9$"
+    ],
+    "answer": 2,
+    "explain": "本题中，通过甲说出的``另外三个数两两互质''，乙丙就知道了自己的数，说明乙、丙、丁三个人的数字，在$1\\sim 9$当中是唯一固定的一组三个数明确的互质数即``$5$、$6$、$7$''三个数，而在这三个数中，只有``$6$''在$1$$\\sim 9$当中有且仅有$5$、$7$两个互质数，所以乙、丙两个人的数为$5$、$7$或$7$、$5$，丁为$6$． $1$$\\sim9$各个数字对应的互质数．……",
+    "difficulty": 3,
+    "src": "2021年迎春杯小学高年级六年级竞赛决赛C卷第7题10分",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "甲、乙两根同样长的绳子，甲绳先剪去$\\frac{1}{3}$，再剪去$\\frac{1}{3}$米；乙绳先剪去$\\frac{1}{3}$米，再剪去剩下部分的$\\frac{1}{3}$．两根绳子剩下部分的长度相比较，是（　　）．",
+    "choices": [
+     "甲绳剩下的部分长",
+     "乙绳剩下的部分长",
+     "同样长"
+    ],
+    "answer": 1,
+    "explain": "设甲、乙两根绳子的长度都为$9$米，则： 甲剩下： $（　　）9\\times \\left( 1-\\frac{1}{3} \\right)-\\frac{1}{3}$ $=6-\\frac{1}{3}$ $=5\\frac{2}{3}$（米）， 乙剩下： $（　　）\\left( 9-\\frac{1}{3} \\right)\\times \\left( 1-\\frac{1}{3} \\right)$ $=\\frac{26}{3}\\times \\frac{2}{3}$ $=5\\frac{7}{9}$（米）， $5\\frac{2}{3}$米$ ~< ~5\\frac{7}{9}$米．……",
+    "difficulty": 3,
+    "src": "2004年六年级竞赛创新杯",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "在甲、乙、丙三个数中，如果甲数是乙数的$\\frac{3}{5}$，乙数是丙数的$\\frac{2}{3}$，那么甲数与丙数的关系（　　）.",
+    "choices": [
+     "甲数是丙数的$\\frac{2}{5}$",
+     "甲数是丙数的$\\frac{2}{3}$",
+     "甲数是丙数的$\\frac{9}{10}$",
+     "甲数是丙数的$\\frac{10}{9}$"
+    ],
+    "answer": 0,
+    "explain": "由题干可得出：甲$=\\frac{3}{5}$乙，乙$=\\frac{2}{3}$丙， 所以甲$=\\frac{3}{5}\\times \\frac{2}{3}$丙，即甲$=\\frac{2}{5}$丙",
+    "difficulty": 3,
+    "src": "2004年第2届创新杯六年级竞赛初赛第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t28",
+    "type": "choice",
+    "stem": "中心小学六年级学生参加：``信息学奥林匹克竞赛''，获奖的学生占六年级学生总数的$\\frac{1}{40}$，其中获一等奖的占获奖学生人数的$\\frac{11}{17}$．已知六年级学生总人数是$680$人，求获一等奖的学生人数．下面列式中正确的有（　　）个？ （$1$）$680\\times \\frac{1}{40}\\times \\frac{11}{17}$（$2$）$680\\times \\left( \\frac{1}{40}\\times \\frac{11}{17} \\right)$（$3$）$680\\times \\frac{1}{40}$（$4$）$680\\times \\frac{11}{17}$",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "根据题意得，获奖的学生占六年级学生总数的$\\frac{1}{40}$，其中获一等奖的占获奖学生人数的$\\frac{11}{17}$．已知六年级学生总人数是$680$人，求获一等奖的学生人数．可列式 $680\\times \\frac{1}{40}\\times \\frac{11}{17}$即$680\\times \\left( \\frac{1}{40}\\times \\frac{11}{17} \\right)$",
+    "difficulty": 3,
+    "src": "2008年陈省身杯小学高年级六年级竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t29",
+    "type": "choice",
+    "stem": "甲、乙两根同样长的绳子，甲绳先剪去$\\frac{1}{3}$，再剪去$\\frac{1}{3}$米；乙绳先剪去$\\frac{1}{3}$米，再剪去剩下部分的$\\frac{1}{3}$．两根绳子剩下部分的长度相比较是（　　）．",
+    "choices": [
+     "甲绳剩下的部分长",
+     "乙绳剩下的部分长",
+     "甲绳与乙绳剩下的部分同样长"
+    ],
+    "answer": 1,
+    "explain": "假设甲、乙原来长度都是$a$米， 甲剩下($\\frac{2}{3}a-\\frac{1}{3}$)米； 乙剩下$\\frac{2}{3}（a-\\frac{1}{3})$=$\\frac{2}{3}a-\\frac{2}{9}$米 所以乙剩下的部分长.",
+    "difficulty": 3,
+    "src": "2004年六年级竞赛创新杯",
+    "challenge": 1
+   },
+   {
+    "id": "t30",
+    "type": "choice",
+    "stem": "新村小学有男生$480$人，比全校学生人数的$\\frac{3}{5}$少$60$人，这个学校女生的人数是（　　）",
+    "choices": [
+     "$220$人",
+     "$280$人",
+     "$360$人",
+     "$420$人"
+    ],
+    "answer": 3,
+    "explain": "由题意可知，$480$人加上$60$人正好是全校学生人数的$\\frac{3}{5}$，因此全校学生人数为：$\\left( 480+60 \\right)\\div \\frac{3}{5}$，然后减去男生人数，就是女生人数．据此解答． $\\left( 480+60 \\right)\\div \\frac{3}{5}-480=540\\times \\frac{5}{3}-480=900-480=420$（人）． 答：这个学校女生的人数是$420$人",
+    "difficulty": 3,
+    "src": "2004年第2届创新杯六年级竞赛初赛第4题",
+    "challenge": 1
+   }
+  ]
+ }
+}

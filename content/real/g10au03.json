@@ -1,0 +1,509 @@
+{
+ "unit": "g10au03",
+ "points": {},
+ "challenge": {
+  "g10au03p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)={{x}^{4}}-{{x}^{2}}-\\frac{1}{{{x}^{2}}}+\\frac{1}{{{x}^{4}}}$的值域为 （　　） ．",
+    "choices": [
+     "$\\left[ 2,+\\infty \\right)$",
+     "$\\left[ 0,+\\infty \\right)$",
+     "$\\left[ -2,+\\infty \\right)$",
+     "$\\left[ 1,+\\infty \\right)$"
+    ],
+    "answer": 1,
+    "explain": "注意到， $f\\left( x \\right)={{\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}} \\right)}^{2}}-\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}} \\right)-2$ $={{\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}}-\\frac{1}{2} \\right)}^{2}}-\\frac{9}{4}$．……",
+    "difficulty": 3,
+    "src": "全国高中数学联赛竞赛模拟一试（十五）第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知函数$f(x)=\\frac{x}{\\sqrt{{{x}^{2}}+2x+4}}$，则$f(x)$的值域为 （　　） ．",
+    "choices": [
+     "$\\left[ -\\sqrt{3}, 1 \\right)$",
+     "$\\left[ -\\frac{2\\sqrt{3}}{3}, 1 \\right)$",
+     "$\\left[ -\\frac{\\sqrt{3}}{2}, 1 \\right)$",
+     "$\\left[ 0, 1 \\right)$"
+    ],
+    "answer": 1,
+    "explain": "$x>0$时，$f\\left( x \\right)=\\frac{1}{\\sqrt{\\frac{4}{{{x}^{2}}}+\\frac{2}{x}+1}}<\\frac{1}{\\sqrt{1}}=1$； $x=0$时，$f\\left( x \\right)=0$；……",
+    "difficulty": 3,
+    "src": "2011年江苏全国高中数学联赛竞赛复赛第2题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "函数$f(x)={{\\log }_{\\frac{1}{2}}}(-{{x}^{2}}-2x+3)$的递增区间是 （　　）．",
+    "choices": [
+     "$(-3,-1)$",
+     "$[-1, 1)$",
+     "$(-3,-1]$",
+     "$(-1,1]$"
+    ],
+    "answer": 1,
+    "explain": "由$-{{x}^{2}}-2x+3>0$，得$-3<x<1$．抛物线$y=-{{x}^{2}}-2x+3$的顶点坐标为$(-1,4)$．所以函数$y=-{{x}^{2}}-2x+3$在$[-1,1)$上递减，又底数$\\frac{1}{2}<1$，从而知函数$f(x)={{\\log }_{\\frac{1}{2}}}(-{{x}^{2}}-2x+3)$的递增区间为$[-1,1)$．……",
+    "difficulty": 3,
+    "src": "2009年山东全国高中数学联赛竞赛初赛第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)={{\\log }_{\\frac{1}{2}}}({{x}^{2}}-2x-3)$的单调递增区间是（　　）",
+    "choices": [
+     "$(-\\infty ,-1)$",
+     "$(-\\infty ,1)$",
+     "$(1,+\\infty )$",
+     "$(3,+\\infty )$"
+    ],
+    "answer": 0,
+    "explain": "由${{x}^{2}}-2x-3>0\\Rightarrow x<-1$或$x>3$，令$f\\left( x \\right)={{\\log }_{\\frac{1}{2}}}u$，$u= {{x}^{2}}-2x-3$，$u$在$\\left( -\\infty ,1 \\right)$上单调减，结合$f\\left( x \\right)$的定义域",
+    "difficulty": 3,
+    "src": "2002年全国全国高中数学联赛竞赛一试第1题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)$对于任意实数$x$满足：$f\\left( x+3 \\right)=-\\frac{1}{f(x)}$，若$f\\left( 0 \\right)=2$，则$f\\left( 2013 \\right)=$（　　）．",
+    "choices": [
+     "${-}\\frac{1}{2}$",
+     "$\\frac{1}{2}$",
+     "$2$",
+     "$2013$"
+    ],
+    "answer": 0,
+    "explain": "$f\\left( x+6 \\right)=-\\frac{1}{f(x+3)}=f\\left( x \\right)$，所以，$f\\left( x \\right)$是以$6$为周期的函数. 所以，$f\\left( 2013 \\right)=f\\left( 3 \\right)=-\\frac{1}{f(0)}=-\\frac{1}{2}$.",
+    "difficulty": 3,
+    "src": "2013年四川全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "$[x]$ 表示不超过$x$的最大整数$.$ 例如, $[3]=3$, $\\left[\\frac 92\\right]=4$. 求$[\\sqrt 1]+[\\sqrt 2]+[\\sqrt 3]+\\cdots +[\\sqrt {16}]$的值（　　）.",
+    "choices": [
+     "$35$",
+     "$38$",
+     "$40$",
+     "$42$",
+     "$136$"
+    ],
+    "answer": 1,
+    "explain": "The first three values in the sum are equal to $1$, the next five equal to $2$, the next seven equal to $3$, and the last one equal to $4$, For example。……",
+    "difficulty": 3,
+    "src": "2003年AMC10竞赛B第7题",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\frac{1}{\\sqrt{-{{\\left( \\lg x \\right)}^{2}}+3\\lg x-2}}$的定义域是 （　　） ．",
+    "choices": [
+     "$(10,100)$",
+     "$(10,20)$",
+     "$(20,100)$",
+     "$(50,100)$"
+    ],
+    "answer": 0,
+    "explain": "$-{{(\\lg x)}^{2}}+3\\lg x-2>0$，$1<\\lg x<2$． 故答案为： $(10,100)$．",
+    "difficulty": 3,
+    "src": "2016年广西全国高中数学联赛竞赛初赛第1题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "有多少个小于$1000$的正整数$N$使得方程${{x}^{\\left[ x \\right]}}=N$有解（$\\left[ x \\right]$表示小于或等于$x$的最大整数）？",
+    "choices": [
+     "$412$",
+     "$415$",
+     "$418$",
+     "$421$",
+     "$425$"
+    ],
+    "answer": 0,
+    "explain": "对于正整数$k$、考虑当$\\left[ x \\right]=k$时方程${{x}^{\\left[ x \\right]}}=N$有解的$N$的个数．……",
+    "difficulty": 3,
+    "src": "2009年第27届美国数学邀请赛（AIME）竞赛第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\sqrt{x-3}+\\sqrt{12-3x}$的值域为（　　）．",
+    "choices": [
+     "$[1,\\sqrt{2}]$",
+     "$[1,\\sqrt{3}]$",
+     "$\\left[ 1,\\frac{3}{2} \\right]$",
+     "$[1,2]$"
+    ],
+    "answer": 3,
+    "explain": "对于$f(x)$，有$3\\leqslant x\\leqslant 4$，则$0\\leqslant x-3\\leqslant 1$， 令$x-3={{\\sin }^{2}}\\theta $，$0\\leqslant \\theta \\leqslant \\frac{ \\pi }{2}$。……",
+    "difficulty": 3,
+    "src": "2014~2015学年浙江杭州高一下学期期末理科第24题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "对任意正整数$n$与$k$（$k\\leqslant n$），$f(n,k)$表示不超过$\\left[ \\frac{n}{k} \\right]$，且与$n$互质的正整数的个数，则$f\\left( 100,3 \\right)=$（　　）．",
+    "choices": [
+     "$11$",
+     "$13$",
+     "$14$",
+     "$19$"
+    ],
+    "answer": 2,
+    "explain": "不超过$33$且与$100$互质的正整数，即$1$，$3$，$5$，$7$，$\\cdots $，$33$中去掉$5$的倍数$5$，$15$，$25$，有$14$个",
+    "difficulty": 3,
+    "src": "2017年湖南全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "已知集合$M= {1,2,3 }$，$N= {1,2,3,4 }$，定义函数$f:M\\to N$．若点 $A(1,f(1))$，$B(2,f(2))$，$C(3,f(3))$，$\\Delta ABC$的外接圆圆心为$D$，且$\\overrightarrow{DA}+\\overrightarrow{DC}=\\lambda \\overrightarrow{DB}(\\lambda\\in R)$ ，则满足条件的函数$f(x)$有（　　）",
+    "choices": [
+     "$6$个",
+     "$10$个",
+     "$12$个",
+     "$16$个"
+    ],
+    "answer": 2,
+    "explain": "由$\\overrightarrow{DA}+\\overrightarrow{DC}=\\overrightarrow{\\gamma DB}$（$\\gamma \\in \\mathbf{R}$），分析可得$\\triangle ABC$是等腰三角形， 且$BA=BC$，必有$f(1)=f(3)$，$f(1)\\ne f(2)$． 点$A(1,f(1))$、当$f(1)=1=f(3)$时$f(2)=2$、$3$、$4$，三种情况．……",
+    "difficulty": 3,
+    "src": "2010年黑龙江全国高中数学联赛竞赛初赛第12题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "若函数$y={{\\log }_{a}}({{x}^{2}}-ax+1)$有最小值，则$a$的取值范围是（　　）．",
+    "choices": [
+     "$0 < a < 1$",
+     "$0 < a < 2,a\\ne 1$",
+     "$1 < a < 2$",
+     "$a\\geqslant 2$"
+    ],
+    "answer": 2,
+    "explain": "当$a>1$时，$y$有最小值，则说明${{x}^{2}}-ax+1$有最小值，故${{x}^{2}}-ax+1=0$中$\\Delta ~~< ~0$， 即${{a}^{2}}-4 ~< ~0$，所以$2> a>1$． 当$0 ~< ~a ~< ~1$时，$y$有最小值， 则说明${{x}^{2}}-ax+1$有最大值，与二次函数性质相互矛盾，舍去",
+    "difficulty": 3,
+    "src": "2008年河北全国高中数学联赛竞赛初赛第3题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "(★★)若一系列函数的解析式相同，值域相同，但其定义域不同，则称这些函数为``同族函数''，那么函数解析式为$y=-{{x}^{2}}$，值域为$\\left\\{ 0, -1, -9 \\right\\}$的``同族函数''共有（　　）．",
+    "choices": [
+     "$7$个",
+     "$8$个",
+     "$9$个",
+     "$10$个"
+    ],
+    "answer": 2,
+    "explain": "$1\\times 3\\times 3=9$．",
+    "difficulty": 3,
+    "src": "2012年吉林全国高中数学联赛竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "若实数$x$满足$\\arcsin x>\\arccos x$，则关系式$f\\left( x \\right)=\\sqrt{2{{x}^{2}}-x+3}+{{2}^{\\sqrt{{{x}^{2}}-x}}}$的取值范围是 （　　） ．",
+    "choices": [
+     "$[3,+\\infty)$",
+     "$[2,+\\infty)$",
+     "$3$",
+     "$2$"
+    ],
+    "answer": 2,
+    "explain": "若$-1\\leqslant x\\leqslant 0$，则$\\arcsin x\\in \\left[ -\\frac{\\pi }{2},0 \\right]$，$\\arccos x\\in \\left[ \\frac{\\pi }{2},\\pi \\right]$， 此时$\\arcsin x < \\arccos x$，不合条件，故$0 < x\\leqslant 1$．……",
+    "difficulty": 3,
+    "src": "2016年高考真题山东卷文科",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "已知函数$y=(a{{\\cos }^{2}}x-3)\\sin x$的最小值为$-3$，则实数$a$的取值范围是 （　　） ．",
+    "choices": [
+     "$-\\frac{3}{2}\\leqslant a\\leqslant 12$",
+     "$\\frac{3}{2}\\leqslant a\\leqslant 12$",
+     "$-12\\leqslant a\\leqslant \\frac{3}{2}$",
+     "$-12\\leqslant a\\leqslant- \\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explain": "令$\\sin x=t$，则原函数化为$g(t)=(-a{{t}^{2}}+a-3)t$，即$g(t)=-a{{t}^{3}}+(a-3)t$， 由$-a{{t}^{3}}+(a-3)t\\geqslant -3$，$-at({{t}^{2}}-1)-3(t-1)\\geqslant 0$，$(t-1)(-at(t+1)-3)\\geqslant 0$及$t-1\\leqslant 0$，知$-at(t+1)-3\\leqslant 0$即$a({{t}^{2}}+t)\\geqslant -3$，（$1$） 当$t=0$，$1$时（$1$）总成立；……",
+    "difficulty": 3,
+    "src": "2010年全国全国高中数学联赛竞赛复赛一试第2题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\text{arctg}x+\\frac{1}{2}\\arcsin x$的值域是（　　）．",
+    "choices": [
+     "$(- \\pi , \\pi )$",
+     "$\\left[ -\\frac{3 \\pi }{4},\\frac{3 \\pi }{4} \\right]$",
+     "$\\left( -\\frac{3 \\pi }{4},\\frac{3 \\pi }{4} \\right)$",
+     "$\\left[ -\\frac{ \\pi }{2},\\frac{ \\pi }{2} \\right]$"
+    ],
+    "answer": 3,
+    "explain": "$f(x)$的定义域是$[-1,1]$，此时 $-\\frac{ \\pi }{4}\\mathsf{\\leqslant }\\text{arctg}x\\mathsf{\\leqslant }\\frac{ \\pi }{4}$，$-\\frac{ \\pi }{4}\\mathsf{\\leqslant }\\frac{1}{2}\\arcsin x\\mathsf{\\leqslant }\\frac{ \\pi }{4}$．……",
+    "difficulty": 3,
+    "src": "1989年全国高中数学联赛竞赛一试第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "函数$f(x)=\\begin{cases}\\sin (\\pi{{x}^{2}}),-1<x<0 {{\\text{e}}^{x-1}},x\\geqslant 0 \\end{cases}$若$f(1)+f(a)=2$，则$a$的所有可能值为（　　）．",
+    "choices": [
+     "$1$",
+     "$-\\frac{\\sqrt{2}}{2}$",
+     "$1$，$-\\frac{\\sqrt{2}}{2}$",
+     "$1$，$\\frac{\\sqrt{2}}{2}$"
+    ],
+    "answer": 2,
+    "explain": "由题意知，当$-1<x<0$时，$f(x)=\\sin (\\pi{{x}^{2}})$； 当$x\\geqslant 0$时，$f(x)={{\\text{e}}^{x-1}}$； ∴$f(1)={{\\text{e}}^{1-1}}=1$． 若$f(1)+f(a)=2$，则$f(a)=1$； 当$a\\geqslant 0$时，${{\\text{e}}^{a-1}}=1$， ∴$a=1$；……",
+    "difficulty": 3,
+    "src": "2011年黑龙江全国高中数学联赛竞赛初赛第8题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)={{x}^{4}}-{{x}^{2}}-\\frac{1}{{{x}^{2}}}+\\frac{1}{{{x}^{4}}}$的值域为 （　　） ．",
+    "choices": [
+     "$\\left[ 0,+\\infty \\right)$",
+     "$\\left[ 1,+\\infty \\right)$",
+     "$\\left[ 2,+\\infty \\right)$"
+    ],
+    "answer": 0,
+    "explain": "注意到， $f\\left( x \\right)={{\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}} \\right)}^{2}}-\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}} \\right)-2$ $={{\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}}-\\frac{1}{2} \\right)}^{2}}-\\frac{9}{4}$．……",
+    "difficulty": 3,
+    "src": "全国高中数学联赛竞赛模拟一试（十五）第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=\\text{arctan}x+\\frac{1}{2}\\arcsin x$的值域是（　　）．",
+    "choices": [
+     "$(- \\pi , \\pi )$",
+     "$\\left[ -\\frac{3 \\pi }{4},\\frac{3 \\pi }{4} \\right]$",
+     "$\\left( -\\frac{3 \\pi }{4},\\frac{3 \\pi }{4} \\right)$",
+     "$\\left[ -\\frac{ \\pi }{2},\\frac{ \\pi }{2} \\right]$"
+    ],
+    "answer": 3,
+    "explain": "$f(x)$的定义域是$[-1,1]$，此时 $-\\frac{ \\pi }{4}{\\leqslant }\\text{arctg}x{\\leqslant }\\frac{ \\pi }{4}$，$-\\frac{ \\pi }{4}{\\leqslant }\\frac{1}{2}\\arcsin x{\\leqslant }\\frac{ \\pi }{4}$．……",
+    "difficulty": 3,
+    "src": "1989年全国高中数学联赛竞赛一试第2题",
+    "challenge": 1
+   }
+  ],
+  "g10au03p03": [
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "若${{\\left( {{\\log }_{2}}3 \\right)}^{x}}-{{\\left( {{\\log }_{5}}3 \\right)}^{x}}\\geqslant {{\\left( {{\\log }_{2}}3 \\right)}^{-y}}-{{\\left( {{\\log }_{5}}3 \\right)}^{-y}}$，则（　　）．",
+    "choices": [
+     "$x-y\\geqslant 0$",
+     "$x+y\\geqslant 0$",
+     "$x-y\\leqslant 0$",
+     "$x+y\\leqslant 0$"
+    ],
+    "answer": 1,
+    "explain": "记$f\\left( t \\right)={{\\left( {{\\log }_{2}}3 \\right)}^{t}}-{{\\left( {{\\log }_{5}}3 \\right)}^{t}}$， 则$f\\left( t \\right)$在$\\mathbf{R}$上是严格增函数． 原不等式即$f\\left( x \\right)\\geqslant f\\left( -y \\right)$．……",
+    "difficulty": 3,
+    "src": "1999年全国全国高中数学联赛竞赛一试第3题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "定义在R上的偶函数f(x)满足:对任意的${{x}_{1}},{{x}_{2}}\\in [0,+\\infty ),{{x}_{1}}\\ne {{x}_{2}}$，有$({{x}_{2}}-{{x}_{1}})[f({{x}_{2}})-f({{x}_{1}})]< 0$，则（　　）",
+    "choices": [
+     "f(3)<f(-2)<f(1)",
+     "f(1)<f(-2)<f(3)",
+     "f(3)<f(1)<f(-2)",
+     "f(-2)<f(1)<f(3)"
+    ],
+    "answer": 0,
+    "explain": "∵对任意的${{x}_{1}},{{x}_{2}}\\in [0,+\\infty ),{{x}_{1}}\\ne {{x}_{2}}$，有$({{x}_{2}}-{{x}_{1}})[f({{x}_{2}})-f({{x}_{1}})]< 0$， ∴$f(x)$在$[0,+\\infty )$上是减函数． ∴$f(3) < f(2) < f(1)$， ∵$f(x)$是偶函数，∴$f(-2)=f(2)$ ∴$f(3)< f(-2)< f(1)$",
+    "difficulty": 3,
+    "src": "2022~2023学年湖南永州宁远县高一上学期月考（明德湘南中学基础知识竞赛）第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "(★★)已知$f(x)=x\\left| x \\right|$，若对任意的$x\\geqslant 1$有$f(x+m)+mf(x)<0$恒成立，则实数$m$的取值范围是（　　）．",
+    "choices": [
+     "$(-\\infty ,-1)$",
+     "$(-\\infty ,-1]$",
+     "$(-\\infty ,-2)$",
+     "$(-\\infty ,-2]$"
+    ],
+    "answer": 1,
+    "explain": "显然$m<0$，所以$f\\left( x+m \\right)<-mf\\left( x \\right)=f\\left( \\sqrt{-m}x \\right)$． 因为$f\\left( x \\right)$是单调增的奇函数，所以$x+m<\\sqrt{-m}x$，即$\\left( \\sqrt{-m}-1 \\right)x> m$． 所以必须$\\sqrt{-m}-1\\geqslant 0$，$m\\leqslant -1$．",
+    "difficulty": 3,
+    "src": "2015年吉林全国高中数学联赛竞赛初赛第5题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "已知$f(x)=2{{x}^{2}}+3px+2q$和$\\varphi (x)=x+\\frac{4}{x}$是定义在集合$M=\\left\\{ x\\left| 1\\leqslant x\\leqslant \\frac{9}{4} \\right. \\right\\}$上的函数，对任意的$x\\in M$，存在常数${{x}_{0}}\\in M$，使得$f(x)\\geqslant f({{x}_{0}}),\\varphi (x)\\geqslant \\varphi ({{x}_{0}})$，且$f({{x}_{0}})=\\varphi ({{x}_{0}})$，则函数$f(x)$在$M$上的最大值为（　　）．",
+    "choices": [
+     "$4$",
+     "$\\frac{33}{8}$",
+     "$6$",
+     "$8$"
+    ],
+    "answer": 2,
+    "explain": "易知$x=2$时，$\\varphi \\left( x \\right)$取得最小值$4$，所以${{x}_{0}}=2$． 在$\\left[ 1,\\frac{9}{4} \\right]$上，$f\\left( x \\right)$在$x=2$取得最小值，所以$-\\frac{3}{4}p=2$，解得$p=-\\frac{8}{3}$．……",
+    "difficulty": 3,
+    "src": "2011年黑龙江全国高中数学联赛竞赛初赛第12题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "已知函数$f(x)={{x}^{2}}-2tx+t$，当$x\\in [-1,1]$时，记$f(x)$的最小值为$m$，则$m$的最大值是（　　）．",
+    "choices": [
+     "$-2$",
+     "$0$",
+     "$\\frac{1}{4}$",
+     "$1$"
+    ],
+    "answer": 2,
+    "explain": "$f\\left( x \\right)={{\\left( x-t \\right)}^{2}}+t-{{t}^{2}}$，$m=\\begin{cases}t-{{t}^{2}},-1\\leqslant t\\leqslant 1 1-t,t>1 1+3t,t<-1 \\end{cases}$ 因此。……",
+    "difficulty": 3,
+    "src": "2016年四川全国高中数学联赛竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "$f\\left( x \\right)$是定义在$\\left( 0,+\\infty \\right)$上的非负可导函数，且满足$x{f}'\\left( x \\right)-f\\left( x \\right)\\leqslant 0$，对任意正数$a$、$b$，若$a< b$，则必有（　　）．",
+    "choices": [
+     "$af(b)\\leqslant bf(a)$",
+     "$bf(a)\\leqslant af(b)$",
+     "$af(a)\\leqslant f(b)$",
+     "$bf(b)\\leqslant f(a)$"
+    ],
+    "answer": 0,
+    "explain": "设$g(x)=\\frac{f(x)}{x}$， ∴ ${{g}^{\\prime }}(x)=\\frac{{{f}^{\\prime }}(x)x-f(x)}{{{x}^{2}}}\\leqslant 0$ ∴$g(x)$在$(0,+\\infty )$上单调递减或为常函数， ∵$0<a<b$，∴$g(a)\\geqslant g(b)$。……",
+    "difficulty": 3,
+    "src": "2015~2016学年湖北武汉武昌区华中师大一附中高二下学期期中理科第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "已知函数$f(x)=\\begin{cases}{{x}^{2}},x<0 -{{x}^{2}},x\\geqslant 0 \\end{cases}$，若对$\\forall x\\in ({{t}^{2}}-4,{{t}^{2}})$，不等式$f(x+t)<4f(x)$恒成立，则实数$t$的取值范围是（　　）．",
+    "choices": [
+     "$\\left( \\frac{1-\\sqrt{17}}{2},\\frac{1+\\sqrt{17}}{2} \\right)$",
+     "$(0,1)$",
+     "$\\left[ \\frac{1-\\sqrt{17}}{2},\\frac{1+\\sqrt{17}}{2} \\right]$",
+     "$[0,1]$"
+    ],
+    "answer": 3,
+    "explain": "函数$f(x)$在$\\mathbf{R}$上递减，且$4f(x)=f(2x)$， 所以$f(x+t)<4f(x)\\Leftrightarrow f(x+t)<f(2x)\\Leftrightarrow x+t>2x\\Leftrightarrow t> x$， 所以$t\\geqslant {{t}^{2}}$，解得$0\\leqslant t\\leqslant 1$",
+    "difficulty": 3,
+    "src": "2021年吉林全国高中数学联赛竞赛初赛第6题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "已知函数$f\\left( x \\right)=\\sqrt{x-2}$，若$f\\left( 2{{a}^{2}}-5a+4 \\right)< f\\left( {{a}^{2}}+a+4 \\right)$，则实数$a$的取值范围是（　　）",
+    "choices": [
+     "$\\left( -\\infty ,\\frac{1}{2} \\right)\\cup \\left( 2,+\\infty \\right)$",
+     "$\\left[ 2,6 \\right)$",
+     "$\\left( 0,\\frac{1}{2} \\right]\\cup \\left[ 2,6 \\right)$",
+     "$\\left( 0,6 \\right]$"
+    ],
+    "answer": 2,
+    "explain": "对$f\\left( x \\right)=\\sqrt{x-2}$，且定义域为$\\left[ 2,+\\infty \\right)$，由复合函数单调性可知其在定义域单调递增， 故$f\\left( 2{{a}^{2}}-5a+4 \\right)< f\\left( {{a}^{2}}+a+4 \\right)$，等价于$2\\le 2{{a}^{2}}-5a+4< {{a}^{2}}+a+4$， 由$2\\le 2{{a}^{2}}-5a+4$。……",
+    "difficulty": 3,
+    "src": "2022~2023学年湖南邵阳隆回县湖南省隆回县第二中学高一上学期月考（竞赛）第7题",
+    "challenge": 1
+   }
+  ],
+  "g10au03p04": [
+   {
+    "id": "t28",
+    "type": "choice",
+    "stem": "(★★)函数$f(x)$的定义域为$R$，若$f(x+1)$与$f(x-1)$都是奇函数，则（　　）．",
+    "choices": [
+     "$f(x)$是偶函数",
+     "$f(x)$是奇函数",
+     "$f(x+3)$是奇函数",
+     "$f(x+3)$是偶函数"
+    ],
+    "answer": 2,
+    "explain": "因为$f(x+1)$是奇函数，所以 $f(x+1)=-f(-x+1), f(x)=-f(-x+2)$．① 同理，由$f(x-1)$是奇函数，可得 $f(x)=-f(-x-2)$．② 由①、②可得，$f(-x+2)=f(-x-2)$，所以$f(x+2)=f(x-2), f(x+4)=f(x)$，即$f(x)$是周期为$4$的函数． 又因为$f(x-1)$是奇函数，所以$f(x+3)$是奇函数",
+    "difficulty": 3,
+    "src": "2009年湖南全国高中数学联赛竞赛初赛第2题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t29",
+    "type": "choice",
+    "stem": "设$f(x)$是连续的偶函数，且当$x>0$时$f(x)$是单调函数，则满足$f(x)=f\\left( \\frac{x+3}{x+4} \\right)$的所有$x$之和为（　　）．",
+    "choices": [
+     "$-3$",
+     "$3$",
+     "$-8$",
+     "$8$"
+    ],
+    "answer": 2,
+    "explain": "由$f(x)$的性质知$f(x)=f\\left( \\frac{x+3}{x+4} \\right)\\Rightarrow \\left| x \\right|=\\left| \\frac{x+3}{x+4} \\right|$，若$x=\\frac{x+3}{x+4}$，即${{x}^{2}}+3x-3=0$，有解，且两根之和为$-3$；……",
+    "difficulty": 3,
+    "src": "2017~2018学年10月北京海淀区清华大学附属中学高一上学期月考理科第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t30",
+    "type": "choice",
+    "stem": "已知$x$，$y\\in \\left[ -\\frac{\\pi }{4},\\frac{\\pi }{4} \\right]$，且${{x}^{3}}+\\sin x-2a=0$，$4{{y}^{3}}+\\frac{1}{2}\\sin 2y+a=0$，则$\\cos (x+2y)=$ （　　） ．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "解析：第二个式子可以化成${{(2y)}^{3}}+\\sin 2y+2a=0$，由于${{x}^{3}}+\\sin x$是奇函数，且$2y\\in \\left[ -\\frac{\\pi }{2},\\frac{\\pi }{2} \\right]$， 所以$x=-2y$，$\\cos (x+2y)=\\cos 0=1$． 故答案为：$1$．",
+    "difficulty": 3,
+    "src": "2015年黑龙江全国高中数学联赛竞赛初赛第15题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t31",
+    "type": "choice",
+    "stem": "下列函数中，既是奇函数又是增函数的为（　　）",
+    "choices": [
+     "$y=-\\frac{1}{x}$",
+     "$y=-{{x}^{3}}$",
+     "$y=x+1$",
+     "$y=x\\left| x \\right|$"
+    ],
+    "answer": 3,
+    "explain": "对于A：$y=-\\frac{1}{x}$为反比例函数，为奇函数，在区间$\\left( -\\infty ,0 \\right)$以及$\\left( 0,+\\infty \\right)$上都是增函数，但在定义域内不是增函数，故A错误； 对于B：$y=-{{x}^{3}}$为幂函数，既是奇函数又是减函数，不符合题意，故B错误； 对于C：$y=x+1$为一次函数，不是奇函数，不符合题意，故C错误；……",
+    "difficulty": 3,
+    "src": "2022~2023学年湖南永州宁远县高一上学期月考（明德湘南中学基础知识竞赛）第4题",
+    "challenge": 1
+   }
+  ]
+ }
+}

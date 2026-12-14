@@ -1,0 +1,946 @@
+{
+ "unit": "g10au01",
+ "points": {},
+ "challenge": {
+  "g10au01p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "点集$\\left\\{ \\left( x,y \\right)|\\lg \\left( {{x}^{3}}+\\frac{1}{3}{{y}^{3}}+\\frac{1}{9} \\right)=\\lg x+\\lg y \\right\\}$中元素的个数为（　　）．",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$2$",
+     "多于$2$"
+    ],
+    "answer": 1,
+    "explain": "$\\lg \\left( {{x}^{3}}+\\frac{1}{3}{{y}^{3}}+\\frac{1}{9} \\right)=\\lg x+\\lg y$， $\\Leftrightarrow {{x}^{3}}+\\frac{1}{3}{{y}^{3}}+\\frac{1}{9}=xy\\mathsf{}x>0\\mathsf{}y>0\\mathsf{}$， 由均值不等式。……",
+    "difficulty": 3,
+    "src": "1990年全国高中数学联赛竞赛一试第4题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知集合$M=\\left\\{ 1,2,3,\\cdots ,10 \\right\\}$，$A$是$M$的子集，且$A$中各元素的和为$8$，则满足条件的子集$A$共有（　　）．",
+    "choices": [
+     "$8$个",
+     "$7$个",
+     "$6$个",
+     "$5$个"
+    ],
+    "answer": 2,
+    "explain": "$8=1+7=2+6=3+5=1+2+5=1+3+4$",
+    "difficulty": 3,
+    "src": "2016年陕西全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "记集合$T= {0,1,2,3,4,5,6 },M= {\\frac{{{a}_{1}}}{7}+\\frac{{{a}_{2}}}{{{7}^{2}}}+\\frac{{{a}_{3}}}{{{7}^{3}}}+\\frac{{{a}_{4}}}{{{7}^{4}}}|{{a}_{i}}\\in T,i=1,2,3,4 }$，将$M$中的元素按从大到小顺序排列，则第$2015$个数是 （　　）",
+    "choices": [
+     "$\\frac{385}{2401}$",
+     "$\\frac{386}{2401}$",
+     "$\\frac{387}{2401}$",
+     "$\\frac{388}{2401}$",
+     "$\\frac{389}{2401}$"
+    ],
+    "answer": 1,
+    "explain": "$M$中总共${{7}^{4}}=2401$个数，所求的数从小到大是第$387$个数，所以为$\\frac{386}{2401}$．",
+    "difficulty": 3,
+    "src": "2015年湖南全国高中数学联赛竞赛初赛第11题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "设$a$是实数，要使得对任何$x\\in \\left( -\\infty ,1 \\right)\\cup \\left( 5,+\\infty \\right)$，都有${{x}^{2}}-2\\left( a-2 \\right)x+a>0$，所有满足上述要求的$a$组成的集合是（　　）",
+    "choices": [
+     "$\\left( -\\infty ,5 \\right]$",
+     "$\\left( 1,4 \\right)$",
+     "$\\left( 1,7 \\right]$",
+     "$\\left( 1,5 \\right]$"
+    ],
+    "answer": 3,
+    "explain": "设$f\\left( x \\right)={{x}^{2}}-2\\left( a-2 \\right)x+a$，则$\\Delta =4{{\\left( a-2 \\right)}^{2}}-4a=4\\left( {{a}^{2}}-5a+4 \\right)$， ①$\\Delta <0$，解得$1<a<4$，满足要求；……",
+    "difficulty": 3,
+    "src": "2016年天津全国高中数学联赛竞赛初赛第5题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "集合$A=\\left\\{ 1,3,5,7 \\right\\},B=\\left\\{ 2,4,6,8,20 \\right\\}$，若$C= {s\\left| s=a+b, a\\in A, b\\in B \\right. }$，则集合$C$的元素个数为（　　）．",
+    "choices": [
+     "$9$",
+     "$11$",
+     "$13$",
+     "$20$"
+    ],
+    "answer": 1,
+    "explain": "$s$是奇数，且最小值是$3$，最大值是$27$，中间缺少$17$、$19$，故集合$C$共有$11$个元素．",
+    "difficulty": 3,
+    "src": "2010年辽宁全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "设集合$A=\\left\\{ 2,0,1,3 \\right\\}$，$B=\\left\\{ x\\left| -x\\in A,2-{{x}^{2}}\\notin A \\right. \\right\\}$，则集合$B$中所有元素的积为（　　）．",
+    "choices": [
+     "$4$",
+     "$-5$",
+     "$6$",
+     "$-7$"
+    ],
+    "answer": 2,
+    "explain": "易知，$B=\\left\\{ -2,-3 \\right\\}$， 则集合$B$中所有元素的积为$6$",
+    "difficulty": 3,
+    "src": "2019年吉林全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "已知集合$M= {2,0,1,9 }$，$A$为$M$的子集，且$A$中各元素之和为$3$的倍数．则满足条件的子集$A$的个数为（　　）．",
+    "choices": [
+     "$8$",
+     "$7$",
+     "$6$",
+     "$5$"
+    ],
+    "answer": 1,
+    "explain": "经枚举，各元素之和为$3$的倍数的子集有： $ {0 }$、$ {9 }$、$ {2,1 }$、$ {0,9 }$、$ {2,0,1 }$、$ {2,1,9 }$、$ {2,0,1,9 }$，共$7$个．",
+    "difficulty": 3,
+    "src": "2019年北京高一竞赛初赛（中学生数学竞赛）第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "设集合$A= {-1,0,2 }$，集合$B= {-x| x\\in A,2-x\\notin A }$，则$B=$（　　）",
+    "choices": [
+     "$ {1 }$",
+     "$ {-2 }$",
+     "$ {-1,-2 }$",
+     "$ {-1,0 }$"
+    ],
+    "answer": 0,
+    "explain": "∵集合$A= {-1,0,2 }$，集合$B= {-x| x\\in A,2-x\\notin A }$， ∴$-1\\in A$，且$2-\\left( -1 \\right)=3\\notin A$，故$1\\in B$； $0\\in A$，但$2-0=2\\in A$，不满足题意； $2\\in A$，但$2-2=0\\in A$，不满足题意； 故$B= {1 }$",
+    "difficulty": 3,
+    "src": "2017年天津南开区高三二模文科第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "设全集$U$是实数，若$A=\\left\\{ x|\\sqrt{x-2}\\leqslant 0 \\right\\}$，$B=\\left\\{ x|{{10}^{{{x}^{2}}-2}}={{10}^{x}} \\right\\}$，则$A\\bigcap\\left( \\complement_{U}B\\right)$是（　　）．",
+    "choices": [
+     "$ {2 }$",
+     "$ {-1 }$",
+     "$\\left\\{ x| x\\leqslant 2 \\right\\}$",
+     "$\\varnothing $"
+    ],
+    "answer": 3,
+    "explain": "由$\\sqrt{x-2}\\leqslant 0$，得$x=2$，故$A=\\left\\{ 2 \\right\\}$；由${{10}^{{{x}^{2}}-2}}={{10}^{x}}$，得${{x}^{2}}-x-2=0$，故$B= {-1,2 }$．所以$A\\bigcap\\left( \\complement_{U}B\\right)=\\varnothing$",
+    "difficulty": 3,
+    "src": "2000年全国高中数学联赛竞赛一试第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "设集合$S=\\left\\{ {{A}_{0}},{{A}_{1}},{{A}_{2}},{{A}_{3}} \\right\\}$，在$S$上定义运算``$\\oplus $''为：${{A}_{i}}\\oplus {{A}_{j}}={{A}_{k}}$，其中$k$为$i+j$被$4$除的余数，$i,j=0,1,2,3$．则满足关系$\\left( x\\oplus x \\right)\\oplus {{A}_{2}}={{A}_{0}}$的$x\\left( x\\in S \\right)$的个数为（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 1,
+    "explain": "设$x={{A}_{i}}$，由题意，$2i+2$被$4$除余$0$，$i=1,3$，有$2$个．  当$x={{A}_{0}}$时，原式$=\\left( {{A}_{0}}\\oplus {{A}_{0}} \\right)\\oplus {{A}_{2}}={{A}_{0}}\\oplus {{A}_{2}}={{A}_{2}}$，不符合．……",
+    "difficulty": 3,
+    "src": "2016年湖南全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "设集合$A=\\left\\{ 2,0,1,3 \\right\\}$，$B=\\left\\{ x\\left| -x\\in A,2-{{x}^{2}}\\notin A \\right. \\right\\}$，则集合$B$中所有元素的和为（　　）．",
+    "choices": [
+     "$-4$",
+     "$-5$",
+     "$-6$",
+     "$-7$"
+    ],
+    "answer": 1,
+    "explain": "易知，$B=\\left\\{ -2,-3 \\right\\}$， 则集合$B$中所有元素的和为$-5$",
+    "difficulty": 3,
+    "src": "2019年吉林全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "在坐标平面上，纵横坐标都是整数的点叫做整点．我们用Ⅰ表示所有直线的集合，$M$表示恰好通过一个整点的直线的集合，$N$表示不通过任何整点的直线的集合，$P$表示通过无穷多个整点的直线的集合，那么表达式：． （1）$M{\\cup }N{\\cup }P=$Ⅰ；（3）$N\\ne \\varnothing $； （2）$M\\ne \\varnothing $； （4）$P\\ne \\varnothing $ 中正确的个数是（　　）",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "直线$y=\\frac{1}{2}$不通过任何整点，所以表达式（2）正确； 直线$y=\\sqrt{2}x$无穷多个，恰好通过一个整点$\\left( 0,0 \\right)$，所以表达式（$3$）正确， 直线$y=x$通过多个整点，所以表达式（$4$）正确；……",
+    "difficulty": 3,
+    "src": "1988年全国高中数学联赛竞赛一试第5题",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "设${{A}_{1}}, {{A}_{2}},\\cdots , {{A}_{n}}$为集合$S=\\left\\{ 1, 2,\\cdots , n \\right\\}$的$n$个不同子集$\\left( n\\geqslant 4 \\right)$，为了表示这些子集，作$n$行$n$列的数阵，规定第$i$行与第$j$列的数为${{a}_{ij}}=\\begin{cases}0, i\\notin {{A}_{j}}, ,1, i\\in {{A}_{j}},\\end{cases}$则下列说法错误的是（　　）",
+    "choices": [
+     "数阵中第一列的数全是$0$当且仅当${{A}_{1}}=\\varnothing $",
+     "数阵中第$n$列的数全是$1$当且仅当${{A}_{n}}=S$",
+     "数阵中第$j$行的数字和表明集合${{A}_{j}}$含有几个元素",
+     "数阵中所有的${{n}^{2}}$个数字之和不超过${{n}^{2}}-n+1$"
+    ],
+    "answer": 2,
+    "explain": "当${{A}_{1}}, {{A}_{2}},\\cdots , {{A}_{n}}$中一个为$S$本身，其余$n-1$个子集为$S$的互不相同的$n-1$元子集时，数阵中所有的${{n}^{2}}$个数字之和最大，为${{n}^{2}}-n+1$，因此，$D$是正确的．数阵中第$j$行的数字和表明元素$j$属于几个子集，因此，$C$是错误的．",
+    "difficulty": 3,
+    "src": "2012年吉林全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "记集合$T= {0,1,2,3,4,5,6 }$，$M=\\left\\{ \\frac{{{a}_{1}}}{7}+\\frac{{{a}_{2}}}{{{7}^{2}}}+\\frac{{{a}_{3}}}{{{7}^{3}}}+\\frac{{{a}_{4}}}{{{7}^{4}}}|{{a}_{i}}\\in T,i=1,2,3,4 \\right\\}$，将$M$中的元素按从大到小的顺序排列，则第$2005$个数是（　　）．",
+    "choices": [
+     "$\\frac{5}{7}+\\frac{5}{{{7}^{2}}}+\\frac{6}{{{7}^{3}}}+\\frac{3}{{{7}^{4}}}$",
+     "$\\frac{5}{7}+\\frac{5}{{{7}^{2}}}+\\frac{6}{{{7}^{3}}}+\\frac{2}{{{7}^{4}}}$",
+     "$\\frac{1}{7}+\\frac{1}{{{7}^{2}}}+\\frac{0}{{{7}^{3}}}+\\frac{4}{{{7}^{4}}}$",
+     "$\\frac{1}{7}+\\frac{1}{{{7}^{2}}}+\\frac{0}{{{7}^{3}}}+\\frac{3}{{{7}^{4}}}$"
+    ],
+    "answer": 2,
+    "explain": "用${{[{{a}_{1}}{{a}_{2}}\\ldots {{a}_{k}}]}_{p}}$表示$k$位$p$进制数，将集合$M$中的每个数乘以${{7}^{4}}$，得 ${{M}^{\\prime }}= {{{a}_{1}}\\cdot {{7}^{3}}+{{a}_{2}}\\cdot {{7}^{2}}+{{a}_{3}}\\cdot 7+{{a}_{4}}|{{a}_{i}}\\in T,i=1,2,3,4 }= {{{[{{a}_{1}}{{a}_{2}}{{a}_{3}}{{a}_{4}}]}_{7}}|{{a}_{i}}\\in T,i=1,2,3,4 }$．……",
+    "difficulty": 3,
+    "src": "2005年全国高中数学联赛竞赛一试第6题6分",
+    "challenge": 1
+   }
+  ],
+  "g10au01p02": [
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "不超过 $\\frac{4^{100}+3^{100}}{4^{96}+3^{96}}$ 的最大整数是? (改编自 2018 AMC10 A 第$14$题)",
+    "choices": [
+     "$255$",
+     "$256$",
+     "$270$",
+     "$264$",
+     "$265$"
+    ],
+    "answer": 0,
+    "explain": "答案：$255$",
+    "difficulty": 3,
+    "src": "2018年AMC10竞赛A第14题",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "若集合$A$满足：对任意$x\\in A$，都有$\\frac{1}{x}\\in A$，就称$A$是``和谐''集合，则在集合$M=\\left\\{ -1,0,\\frac{1}{3},\\frac{1}{2},1,2,3,4,5,6 \\right\\}$的所有非空子集中，``和谐''集合有 （　　） 个．",
+    "choices": [
+     "$14$",
+     "$15$",
+     "$16$",
+     "$17$"
+    ],
+    "answer": 1,
+    "explain": "题意为：互为倒数的两个数必须同时在一个集合或者同时不在一个集合中，所以需要将集合中的元素分组，$\\left\\{ 1 \\right\\}$，$\\left\\{ -1 \\right\\}$，$\\left\\{ 2,\\frac{1}{2} \\right\\}$，$\\left\\{ 3,\\frac{1}{3} \\right\\}$，所以和谐集有${{2}^{4}}-1=15$个． 故答案为：$15$．",
+    "difficulty": 3,
+    "src": "2009年河南全国高中数学联赛高一竞赛初赛第1题5分",
+    "challenge": 1
+   }
+  ],
+  "g10au01p03": [
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "已知集合$P=\\left\\{ x|1\\leqslant x\\leqslant 2 \\right\\}$，$M=\\left\\{ x|2-a\\leqslant x\\leqslant 1+a \\right\\}$，若$P\\cap M=P$，则实数$a$的取值范围是（　　）．",
+    "choices": [
+     "$\\left( -\\infty , 1 \\right]$",
+     "$\\left[ 1, +\\infty \\right)$",
+     "$\\left[ -1, 1 \\right]$",
+     "$\\left[ -1, +\\infty \\right)$"
+    ],
+    "answer": 1,
+    "explain": "由$P\\cap M=P\\Rightarrow P\\subseteq M\\Rightarrow 2-a\\leqslant 1$，$1+a\\geqslant 2\\Rightarrow a\\geqslant 1$．",
+    "difficulty": 3,
+    "src": "2012年浙江全国高中数学联赛竞赛初赛第4题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "设集合$A=\\left\\{ 1, 2, 3, 4, 5, 6 \\right\\}$，$B=\\left\\{ 4, 5, 6, 7 \\right\\}$，则满足$S\\subseteq A$且$S\\cap B\\ne \\varnothing $的集合$S$的个数为（　　）．",
+    "choices": [
+     "$57$",
+     "$56$",
+     "$49$",
+     "$8$"
+    ],
+    "answer": 1,
+    "explain": "$S\\subseteq A$，且$S\\cap B\\ne \\varnothing $，说明$S$是$A$的子集，且$S$与$B$有公共元素； ∴$A$的构成情况为：①含一个元素：从$4$，$5$，$6$中选一个元素，个数为$\\text{C}_{3}^{1}=3$；……",
+    "difficulty": 3,
+    "src": "2019~2020学年4月山西太原迎泽区太原市第五中学高二下学期周测C卷理科第6题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "若集合$M= {x-{{\\log }_{\\frac{1}{2}}}(x-1)>-1 }$，$N= {x|1<{{2}^{x}}<4 }$，则$M\\cap N$= （　　）．",
+    "choices": [
+     "$ {x|1<x<3 }$",
+     "$ {x|1<x<2 }$",
+     "$ {x|0<x<3 }$",
+     "$ {x|0<x<2 }$"
+    ],
+    "answer": 1,
+    "explain": "$x\\in M\\Leftrightarrow {{\\log }_{\\frac{1}{2}}}(x-1)>-1\\Leftrightarrow \\begin{cases}x-1>0 x-1<{{\\left( \\frac{1}{2} \\right)}^{-1}}=2 \\end{cases}\\Leftrightarrow 1<x<3$；……",
+    "difficulty": 3,
+    "src": "2009年山东全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "设集合$A=\\left\\{ {{a}_{1}},{{a}_{2}},{{a}_{3}} \\right\\}$是集合$\\left\\{ 1,2,\\cdots ,16 \\right\\}$的子集，满足${{a}_{1}}+7\\leqslant {{a}_{2}}+4\\leqslant {{a}_{3}}$，则这样的子集$A$共有 （　　） 个．",
+    "choices": [
+     "$86$",
+     "$102$",
+     "$144$",
+     "$165$"
+    ],
+    "answer": 3,
+    "explain": "因为$8\\leqslant {{a}_{1}}+7\\leqslant {{a}_{2}}+4\\leqslant {{a}_{3}}\\leqslant 16$，所以$8\\leqslant {{a}_{1}}+7<{{a}_{2}}+5<{{a}_{3}}+2\\leqslant 18$． 问题等价于从$89\\cdots 18$中取$3$个互不相同的数，有$\\text{C}_{11}^{3}=165$个．",
+    "difficulty": 3,
+    "src": "2017年上海全国高中数学联赛竞赛初赛第6题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "平面上有三个点集$M$，$N$，$P$：（　　）．$M=\\left\\{ \\left( x,y \\right)|| x|+| y|<1 \\right\\}$，$N=\\left\\{ \\left( x,y \\right)|\\sqrt{\\left( x-\\frac{1}{2} \\right)+{{\\left( y+\\frac{1}{2} \\right)}^{2}}},+\\sqrt{{{\\left( x+\\frac{1}{2} \\right)}^{2}}+{{\\left( y-\\frac{1}{2} \\right)}^{2}}}<2\\sqrt{2}, \\right\\}$，$P=\\left\\{ \\left( x,y \\right)|| x+y|<1,| x|<1,| y|<1 \\right\\}$则．",
+    "choices": [
+     "$M\\subset P\\subset N$；",
+     "$M\\subset N\\subset P$；",
+     "$P\\subset N\\subset M$；",
+     "$\\text{A,B,C}$都不成立"
+    ],
+    "answer": 0,
+    "explain": "$M$是正方形$BCEF$内部，$P$是六边形$ABCDEF$内部，$N$是从$AD$为长轴的椭圆内部，易知正方形顶点在椭圆内．故答Ａ．",
+    "difficulty": 3,
+    "src": "1988年全国高中数学联赛竞赛一试第3题",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "已知平面上点的集合$M= {(x,y)| y=\\sqrt{2x-{{x}^{2}}} }$，$N= {(x,y)| y=k(x+1) }$．当$M\\cap N\\ne \\varnothing $时，$k$的取值范围是（　　）．",
+    "choices": [
+     "$\\left[ -\\frac{\\sqrt{3}}{3},\\frac{\\sqrt{3}}{3} \\right]$",
+     "$\\left[ 0,\\frac{\\sqrt{3}}{3} \\right]$",
+     "$\\left[ -\\frac{\\sqrt{3}}{3},0 \\right]$",
+     "$\\left[ \\frac{\\sqrt{3}}{3},+\\infty \\right)$"
+    ],
+    "answer": 1,
+    "explain": "集合$M$的图形为以$\\left( 1,0 \\right)$为圆心、$1$为半径的圆的上半圆， 集合$N$的图形为过$\\left( -1,0 \\right)$的直线． 若直线与圆有公共点，则易得其倾斜角在$\\left[ 0,\\frac{ \\pi }{6} \\right]$内， 即$k\\in \\left[ 0,\\frac{\\sqrt{3}}{3} \\right]$",
+    "difficulty": 3,
+    "src": "2008年江苏全国高中数学联赛竞赛初赛第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "已知集合$M=\\left\\{ \\left( x,y \\right)|| x|+| y|\\leqslant 1 \\right\\}$，集合$N=\\left\\{ \\left( x,y \\right)|{{x}^{2}}+{{y}^{2}}\\leqslant | x|+| y| \\right\\}$，则（　　）．",
+    "choices": [
+     "$M=N$",
+     "$M\\subseteq N$",
+     "$N\\subseteq M$",
+     "前三个都不正确"
+    ],
+    "answer": 1,
+    "explain": "对于任意$\\left( x,y \\right)\\in M$，均有$| x|+| y|\\leqslant 1$，故$\\begin{cases}| x|\\leqslant 1 | y|\\leqslant 1 \\end{cases}$，故有$\\begin{cases}{{x}^{2}}\\leqslant | x| {{y}^{2}}\\leqslant | y| \\end{cases}\\Rightarrow {{x}^{2}}+{{y}^{2}}\\leqslant | x|+| y|$， 故$\\left( x,y \\right)\\in N$，所以$M\\subseteq N$；……",
+    "difficulty": 3,
+    "src": "2021年贵州全国高中数学联赛竞赛初赛第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "设$A$、$B$和$C$是三个集合，则$B$和$C$都是$A$的子集是$\\left( A\\cap B \\right)\\cup \\left( A\\cap C \\right)=B\\cup C$成立的（　　）．",
+    "choices": [
+     "充分条件但不是必要条件",
+     "必要条件但不是充分条件",
+     "充分必要条件",
+     "既非充分也非必要条件"
+    ],
+    "answer": 2,
+    "explain": "如果$B$和$C$都是$A$的子集，则$A\\cap B=B$，$A\\cap C=C$，从而$\\left( A\\cap B \\right)\\cup \\left( A\\cap C \\right)=B\\cup C$成立；……",
+    "difficulty": 3,
+    "src": "2015年天津全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "设$M=\\left\\{ a\\left| a={{x}^{2}}-{{y}^{2}}, x, y\\in Z \\right. \\right\\}$，则（　　）．",
+    "choices": [
+     "$9\\in M$，$10\\in M$",
+     "$9\\notin M$，$10\\in M$",
+     "$9\\in M$，$10\\notin M$",
+     "$9\\notin M$，$10\\notin M$"
+    ],
+    "answer": 2,
+    "explain": "因为$9={{3}^{2}}-{{0}^{2}}$，所以$9\\in M$；……",
+    "difficulty": 3,
+    "src": "2014年湖南全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "已知集合$A= {x{}|{{x}^{2}}-3x-10{\\leqslant }0 }{,}B= {x| m+1{\\leqslant }x{\\leqslant }2m-1 }$．当$A{\\cap }B=\\varnothing $时，实数$m$的取值范围是（　　）．",
+    "choices": [
+     "$2<m<4$",
+     "$m<2$或$m>4$",
+     "$\\frac{1}{2}<m<4$",
+     "$m<-\\frac{1}{2}$或$m>4$"
+    ],
+    "answer": 1,
+    "explain": "$A=\\left\\{ x|-2{\\leqslant }x{\\leqslant }5 \\right\\}$，$A{\\cap }B=\\varnothing $，当$B=\\varnothing $时，$2m-1<m+1$，即$m<2$;当$B\\ne \\varnothing $时，$m{\\geqslant }2$，$m+1>5$，即$m>4$．",
+    "difficulty": 3,
+    "src": "2013年辽宁全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "定义集合$M,N$的一种运算*：$M*N= {x| x={{x}_{1}}{{x}_{2}},{{x}_{1}}\\in M,{{x}_{2}}\\in N }$，若$M= {1,2,3 }$，$N= {0,1,2 }$，则$M*N$中的所有元素的和为（　　）．",
+    "choices": [
+     "$9$",
+     "$6$",
+     "$18$",
+     "$16$"
+    ],
+    "answer": 3,
+    "explain": "$M*N= {0,1,2,3,4,6 }$，故所求的和为$16$．",
+    "difficulty": 3,
+    "src": "第二十届全国希望杯高一竞赛复赛邀请赛第5题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t28",
+    "type": "choice",
+    "stem": "设集合$S=\\left\\{ x|{{x}^{2}}-5x-6<0 \\right\\}, T=\\left\\{ x|\\left| x+2 \\right|\\leqslant 3 \\right\\}$，则$S\\cap T=$（　　）．",
+    "choices": [
+     "$\\left\\{ x|-5\\leqslant x<-1 \\right\\}$",
+     "$\\left\\{ x|-5\\leqslant x<5 \\right\\}$",
+     "$\\left\\{ x|-1<x\\leqslant 1 \\right\\}$",
+     "$\\left\\{ x|1\\leqslant x<5 \\right\\}$"
+    ],
+    "answer": 2,
+    "explain": "$S=\\left\\{ x|-1<x<6 \\right\\}, T=\\left\\{ x|-5\\leqslant x\\leqslant 1 \\right\\}$，故$S\\cap T=\\left\\{ x|-1<x\\leqslant 1 \\right\\}$．",
+    "difficulty": 3,
+    "src": "2012年四川全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t29",
+    "type": "choice",
+    "stem": "已知集合$A=\\left\\{ \\frac{1}{9},\\frac{1}{3},1,3,9,27 \\right\\}$，$B= {y\\left| y={{\\log }_{3}}x,x\\in A \\right. }$，则$A\\cap B$=（　　）．",
+    "choices": [
+     "$1$或$3$",
+     "$\\left\\{ 1,3 \\right\\}$",
+     "$\\varnothing $",
+     "$\\left\\{ 0,1,2,3 \\right\\}$"
+    ],
+    "answer": 1,
+    "explain": "由题意知$B=\\left\\{ -2,-1,0,1,2,3 \\right\\}$所以$ A \\cap B= \\left\\{ 1,3\\right\\} $",
+    "difficulty": 3,
+    "src": "2021年第31届浙江绍兴上虞区希望杯高一竞赛复赛第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t30",
+    "type": "choice",
+    "stem": "已知平面区域$\\Omega = {(x,y)| x+y\\leqslant 6,x\\geqslant 0,y\\geqslant 0 }$，$A= {(x,y)| x\\leqslant 4,y\\geqslant 0,x-2y\\geqslant 0 }$，若向区域$\\Omega $上随机投一点$P$，则点$P$落入区域$A$的概率为（　　）．",
+    "choices": [
+     "$\\frac{2}{3}$",
+     "$\\frac{1}{3}$",
+     "$\\frac{2}{9}$",
+     "$\\frac{1}{9}$"
+    ],
+    "answer": 2,
+    "explain": "不难算出平面区域$\\Omega $的面积为$\\frac{1}{2}\\cdot 6\\cdot 6=18$，$A$的面积为$\\frac{1}{2}\\cdot 4\\cdot 2=4$， 所以所求概率为$\\frac{4}{18}=\\frac{2}{9}$．",
+    "difficulty": 3,
+    "src": "2009年黑龙江全国高中数学联赛竞赛初赛第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t31",
+    "type": "choice",
+    "stem": "已知集合$P=\\left\\{ 1,\\left| a \\right| \\right\\}$，$Q=\\left\\{ 2, {{b}^{2}} \\right\\}$为全集$U=\\left\\{ 1, 2, 3, {{a}^{2}}+{{b}^{2}}+a+b \\right\\}$的子集，且${{\\complement }_{U}}\\left\\{ P\\cup Q \\right\\}=\\left\\{ 6 \\right\\}$，则下面结论正确的是（　　）．",
+    "choices": [
+     "$a=3$，$b=1$",
+     "$a=3$，$b=-1$",
+     "$a=-3$，$b=1$",
+     "$a=-3$，$b=-1$"
+    ],
+    "answer": 3,
+    "explain": "由${{\\complement }_{U}}\\left\\{ P\\cup Q \\right\\}=\\left\\{ 6 \\right\\}\\Rightarrow {{a}^{2}}+{{b}^{2}}+a+b=6$，显然只有答案$D$符合．",
+    "difficulty": 3,
+    "src": "2014年浙江全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t32",
+    "type": "choice",
+    "stem": "已知$M= {(x,y)|{{x}^{2}}+2{{y}^{2}}=3 }$，$N= {(x,y)| y=mx+b }$．若对于所有的$m\\in R$，均有$M\\cap N\\ne \\varnothing $，则$b$的取值范围是（　　）．",
+    "choices": [
+     "$\\left[ -\\frac{\\sqrt{6}}{2},\\frac{\\sqrt{6}}{2} \\right]$",
+     "$\\left( -\\frac{\\sqrt{6}}{2},\\frac{\\sqrt{6}}{2} \\right)$",
+     "$\\left( -\\frac{2\\sqrt{3}}{3},\\frac{2\\sqrt{3}}{3} \\right]$",
+     "$\\left[ -\\frac{2\\sqrt{3}}{3},\\frac{2\\sqrt{3}}{3} \\right]$"
+    ],
+    "answer": 0,
+    "explain": "点$(0,b)$在椭圆内或椭圆上$\\Rightarrow 2{{b}^{2}}\\leqslant 3\\Rightarrow b\\in \\left[ -\\frac{\\sqrt{6}}{2},\\frac{\\sqrt{6}}{2} \\right]$",
+    "difficulty": 3,
+    "src": "2004年全国高中数学联赛竞赛一试第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t33",
+    "type": "choice",
+    "stem": "定义集合运算： $A\\otimes B=\\left\\{ z| z=xy,x\\in A,y\\in B \\right\\}$．设$A=\\left\\{ 2,0 \\right\\}$，$B=\\left\\{ 0,8 \\right\\}$，则集合$A\\otimes B$的所有元素之和为（　　）．",
+    "choices": [
+     "$16$",
+     "$18$",
+     "$20$",
+     "$22$"
+    ],
+    "answer": 0,
+    "explain": "集合$A\\otimes B$的元素：${{z}_{1}}=2\\times 0=0$，${{z}_{2}}=2\\times 8=16$， ${{z}_{3}}=0\\times 0=0$，${{z}_{4}}=0\\times 8=0$， 故集合$A\\otimes B$的所有元素之和为$16$",
+    "difficulty": 3,
+    "src": "2008年湖南全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t34",
+    "type": "choice",
+    "stem": "已知集合$A=\\left\\{ 1, b, a+b \\right\\}, B=\\left\\{ a-b, ab \\right\\}$，且$A\\cap B=\\left\\{ -1, 0 \\right\\}$，则$a, b$的值分别为（　　）．",
+    "choices": [
+     "$-1$，$0$",
+     "$0, -1$",
+     "$-1, 1$",
+     "$1, -1$"
+    ],
+    "answer": 0,
+    "explain": "提示：因为$1\\notin A\\cap B$，所以$b$和$a+b$中必有一个为$0$，一个为$-1$，但是$a\\ne 0$，否则集合$A$中有两个元素相同，因此必有$a=-1, b=0$．",
+    "difficulty": 3,
+    "src": "2012年山东全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t35",
+    "type": "choice",
+    "stem": "设集合$A=\\left\\{ 1, 2, 3, 4, 5, 6 \\right\\}$，$B=\\left\\{ 4, 5, 6, 7 ,8\\right\\}$，则满足$S\\subseteq A$且$S\\cap B\\ne \\varnothing $的集合$S$的个数为（　　）．",
+    "choices": [
+     "$57$",
+     "$56$",
+     "$49$",
+     "$8$"
+    ],
+    "answer": 1,
+    "explain": "$S\\subseteq A$，且$S\\cap B\\ne \\varnothing $，说明$S$是$A$的子集，且$S$与$B$有公共元素； ∴$A$的构成情况为：①含一个元素：从$4$，$5$，$6$中选一个元素，个数为$\\text{C}_{3}^{1}=3$；……",
+    "difficulty": 3,
+    "src": "2019~2020学年4月山西太原迎泽区太原市第五中学校高二下学期周测C卷理科第6题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t36",
+    "type": "choice",
+    "stem": "已知集合$M=\\left\\{ x|{{x}^{2}}-2x-3\\leqslant 0\\text{ },\\text{ }x\\in \\text{R} \\right\\}$，$N=\\left\\{ x|\\left| x \\right| < 2\\text{ },\\text{ }x\\in \\text{R} \\right\\}$，则$M\\cap N$等于（　　）",
+    "choices": [
+     "$\\varnothing $",
+     "$\\left\\{ x|-1\\leqslant x < 2 \\right\\}$",
+     "$\\left\\{ x|-2\\leqslant x < -1 \\right\\}$",
+     "$\\left\\{ x|2\\leqslant x < 3 \\right\\}$"
+    ],
+    "answer": 1,
+    "explain": "本题考查不等式的解法、集合的运算，难度较小. 化简集合后利用交集的定义求解.因为$M=\\left\\{ x|{{x}^{2}}-2x-3\\leqslant 0 \\right\\}=\\left\\{ x|-1\\leqslant x\\leqslant 3 \\right\\}$，$N=\\left\\{ x|\\left| x \\right| < 2 \\right\\}=\\left\\{ x|-2 < x < 2 \\right\\}$。……",
+    "difficulty": 3,
+    "src": "2008年贵州全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t37",
+    "type": "choice",
+    "stem": "若集合$A=\\left\\{ 1,2,\\cdots ,10 \\right\\}$，$B=\\left\\{ 1,2,3,4 \\right\\}$，$C$为$A$的子集，且$C\\cap B\\ne \\varnothing $， 则这样的子集$C$有（　　）个．",
+    "choices": [
+     "$256$",
+     "$959$",
+     "$960$",
+     "$961$"
+    ],
+    "answer": 2,
+    "explain": "由满足$C\\cap B=\\varnothing $的子集$C$有${{2}^{6}}$个， 知满足$C\\cap B\\ne \\varnothing $的子集$C$有${{2}^{10}}-{{2}^{6}}=960$个",
+    "difficulty": 3,
+    "src": "2018年天津全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t38",
+    "type": "choice",
+    "stem": "设${{A}_{k}}=\\left\\{ x| x=kt+\\frac{1}{kt},\\frac{1}{{{k}^{2}}}\\leqslant t\\leqslant 1 \\right\\}\\left( k=2, 3,\\cdots , 2012 \\right)$，则所有${{A}_{k}}$的交集为（　　）．",
+    "choices": [
+     "$\\varnothing $",
+     "$\\left\\{ 2 \\right\\}$",
+     "$\\left[ 2,\\frac{5}{2} \\right]$",
+     "$\\left[ 2,\\frac{{{2012}^{2}}+1}{2012} \\right]$"
+    ],
+    "answer": 2,
+    "explain": "由``对号''函数性质${{A}_{k}}=\\left[ 2, k+\\frac{1}{k} \\right]$，$k+\\frac{1}{k}$在$k\\in \\left[ 2, +\\infty \\right)$递增，因此所有${{A}_{k}}$的交集为${{A}_{2}}=\\left[ 2,\\frac{5}{2} \\right]$．",
+    "difficulty": 3,
+    "src": "2012年辽宁全国高中数学联赛竞赛初赛第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t39",
+    "type": "choice",
+    "stem": "若非空集合$A=\\left\\{ x|2a+1\\leqslant x\\leqslant 3a-5 \\right\\}$，$B=\\left\\{ x|3\\leqslant x\\leqslant 22 \\right\\}$，则能使$A\\subseteq A\\cap B$成立的所有$a$的集合是（　　）．",
+    "choices": [
+     "$\\left\\{ a| 1\\leqslant a\\leqslant 9 \\right\\}$",
+     "$\\left\\{ a| 6\\leqslant a\\leqslant 9 \\right\\}$",
+     "$\\left\\{ a| a\\leqslant 9 \\right\\}$",
+     "$\\varnothing $"
+    ],
+    "answer": 1,
+    "explain": "$A\\subseteq B$，$A\\ne \\varnothing $．$\\Rightarrow $$3\\leqslant 2a+1\\leqslant 3a-5\\leqslant 22$，$\\Rightarrow $$6\\leqslant a\\leqslant 9$",
+    "difficulty": 3,
+    "src": "1998年全国高中数学联赛竞赛一试第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t40",
+    "type": "choice",
+    "stem": "已知集合$M= {1, 2 }, N= {2a-1| a\\in M }$，则$M\\cap N=$（　　）．",
+    "choices": [
+     "$ {1 }$",
+     "$ {1,2 }$",
+     "$ {1,2,3 }$",
+     "空集"
+    ],
+    "answer": 0,
+    "explain": "由于$N= {2a-1| a\\in M }= {1,3 }$，所以$M\\cap N= {1 }$．",
+    "difficulty": 3,
+    "src": "2009年浙江全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t41",
+    "type": "choice",
+    "stem": "设集合$X=\\left\\{ 1,2,3,\\cdots ,2017 \\right\\}$，集合 $S=\\left\\{ \\left( x,y,z \\right)\\left| x,y,z\\in X,且三条件x<y<z,y<z<x,z<x<y 恰有一个成立\\right. \\right\\}$ 若$\\left( x,y,z \\right)\\in S$且$\\left( z,w,x \\right)\\in S$，则下列选项正确的是（　　）．",
+    "choices": [
+     "$\\left( y,z,w \\right)\\in S$且$\\left( x,y,w \\right)\\notin S$",
+     "$\\left( y,z,w \\right)\\in S$且$\\left( x,y,w \\right)\\in S$",
+     "$\\left( y,z,w \\right)\\notin S$且$\\left( x,y,w \\right)\\in S$",
+     "$\\left( y,z,w \\right)\\notin S$且$\\left( x,y,w \\right)\\notin S$"
+    ],
+    "answer": 1,
+    "explain": "特殊值排除法， 取$x=2$，$y=3$，$z=4$，$w=1$，显然满足$(x,y,z)$和$(z,w,x)$都在$S$中， 此时$(y ,z,w)=(3,4,1)\\in S$， $(x,y,w)=(2,3,1)\\in S$，故$\\text A$、$\\text C$、$\\text D$均错误； 只有$\\text B$成立",
+    "difficulty": 3,
+    "src": "2017年湖南全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t42",
+    "type": "choice",
+    "stem": "已知集合${{S}_{1}}=\\left\\{ \\left( x, y \\right)\\left| {{\\log }_{2}}\\left( 1+{{x}^{2}}+{{y}^{2}} \\right)\\leqslant 1+{{\\log }_{2}}\\left( x+y \\right) \\right. \\right\\}$，并且集合 ${{S}_{2}}=\\left\\{ \\left( x, y \\right)\\left| {{\\log }_{\\frac{1}{2}}}\\left( 2+{{x}^{2}}+{{y}^{2}} \\right)\\geqslant -2+{{\\log }_{\\frac{1}{2}}}\\left( x+y \\right) \\right. \\right\\}$，则${{S}_{2}}$与${{S}_{1}}$的面积比为（　　）．",
+    "choices": [
+     "$2:1$",
+     "$4:1$",
+     "$6:1$",
+     "$8:1$"
+    ],
+    "answer": 2,
+    "explain": "${{S}_{1}}$表示圆内部（包括圆周）：${{\\left( x-1 \\right)}^{2}}+{{\\left( y-1 \\right)}^{2}}\\leqslant 1$，面积为$ \\pi $．${{S}_{2}}$表示圆内部（包括圆周）：${{\\left( x-2 \\right)}^{2}}+{{\\left( y-1 \\right)}^{2}}\\leqslant 6$，面积为$6 \\pi $．……",
+    "difficulty": 3,
+    "src": "2014年辽宁全国高中数学联赛竞赛初赛第2题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t43",
+    "type": "choice",
+    "stem": "考虑集合$S=\\left\\{ 1 ,2 ,\\cdots , 10 \\right\\}$的所有非空子集，若一个非空子集中的偶数的数目不少于奇数的数目，称这个子集是``好子集''，则``好子集''的数目有（　　）个．",
+    "choices": [
+     "$631$",
+     "$633$",
+     "$635$",
+     "$637$"
+    ],
+    "answer": 3,
+    "explain": "答案：$637$",
+    "difficulty": 3,
+    "src": "2008年天津全国高中数学联赛竞赛初赛第5题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t44",
+    "type": "choice",
+    "stem": "设全集是实数，若$A=\\left\\{ x|\\sqrt{x-2}\\leqslant 0 \\right\\}$，$B=\\left\\{ x|{{10}^{{{x}^{2}}-2}}={{10}^{x}} \\right\\}$，则$A\\cap \\overline{B}$是（　　）．",
+    "choices": [
+     "$ {2 }$",
+     "$ {-1 }$",
+     "$\\left\\{ x| x\\leqslant 2 \\right\\}$",
+     "$\\varnothing $"
+    ],
+    "answer": 3,
+    "explain": "由$\\sqrt{x-2}\\leqslant 0$，得$x=2$，故$A=\\left\\{ 2 \\right\\}$；由${{10}^{{{x}^{2}}-2}}={{10}^{x}}$，得${{x}^{2}}-x-2=0$，故$B= {-1,2 }$．所以$A\\cap \\overline{B}=\\varnothing $",
+    "difficulty": 3,
+    "src": "2000年全国高中数学联赛竞赛一试第1题6分",
+    "challenge": 1
+   }
+  ],
+  "g10au01p04": [
+   {
+    "id": "t45",
+    "type": "choice",
+    "stem": "设$f(x)={{x}^{3}}+{{\\log }_{2}}(x+\\sqrt{{{x}^{2}}+1})$，则对任意实数$a$，$b$，$a+b\\geqslant 0$是$f(a)+f(b)\\geqslant 0$的（　　）．",
+    "choices": [
+     "充分必要条件",
+     "充分而不必要条件",
+     "必要而不充分条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 0,
+    "explain": "$f(x)$为单调递增函数，且$f(-x)=-{{x}^{3}}+{{\\log }_{2}}\\left( -x+\\sqrt{{{x}^{2}}+1} \\right)=-{{x}^{3}}+{{\\log }_{2}}\\left( \\frac{1}{x+\\sqrt{{{x}^{2}}+1}} \\right)=-f(x)$， $f(x)$为奇函数，则对任意实数$a$，$b$，由$a+b\\geqslant 0$，得$a\\geqslant -b$， ∴$f(a)\\geqslant f(-b)=-f(b)$，∴$f(a)+f(b)\\geqslant 0$；……",
+    "difficulty": 3,
+    "src": "2016~2017学年广东深圳福田区深圳市红岭中学高二下学期期中理科第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t46",
+    "type": "choice",
+    "stem": "已知$\\overrightarrow{a}$与$\\overrightarrow{b}$均为单位向量，其夹角为$\\theta $，则命题$P:|\\overrightarrow{a}-\\overrightarrow{b}|>1$是命题$Q:\\theta \\in \\left[ \\frac{ \\pi }{2},\\frac{5 \\pi }{6} \\right)$的（　　）．",
+    "choices": [
+     "充分非必要条件",
+     "必要非充分条件",
+     "充分且必要条件",
+     "非充分且非必要条件"
+    ],
+    "answer": 1,
+    "explain": "若$\\left| \\overrightarrow{a}-\\overrightarrow{b} \\right|>1$，则${{\\overrightarrow{a}}^{2}}-2\\overrightarrow{a}\\cdot \\overrightarrow{b}+{{\\overrightarrow{b}}^{2}}=2-2\\overrightarrow{a}\\cdot \\overrightarrow{b}>1$。……",
+    "difficulty": 3,
+    "src": "2020~2021学年浙江杭州萧山区杭州第二中学钱江学校高一下学期期中第5题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t47",
+    "type": "choice",
+    "stem": "已知三个平面$\\alpha $、$\\beta $、$\\lambda $，每两个平面之间的夹角都是$\\theta $，且$\\alpha \\cap \\beta =a$，$\\beta \\cap \\gamma =b$，$\\gamma \\cap \\alpha =c$．若有： 命题甲：$\\theta >\\frac{ \\pi }{3}$．命题乙：$a$，$b$，$c$相交于一点． 则（　　）．",
+    "choices": [
+     "甲是乙的充分非必要条件",
+     "甲是乙的必要非充分条件",
+     "甲是乙的充分必要条件",
+     "甲是乙的非充分非必要条件"
+    ],
+    "answer": 0,
+    "explain": "设$a$，$b$，$c$交于一点， 由所成三面角内部一点引三条射线分别垂直于$\\alpha $、$\\beta $、$\\lambda $， 其中每两条射线所成的角都是$ \\pi -\\varphi $， $\\varphi $为三面角中两两相等的二面角的平面角， 总和$3( \\pi -\\varphi )<2 \\pi $， ∴$\\varphi >\\frac{1}{3} \\pi $．……",
+    "difficulty": 3,
+    "src": "全国全国高中数学联赛竞赛一试",
+    "challenge": 1
+   },
+   {
+    "id": "t48",
+    "type": "choice",
+    "stem": "在$\\triangle ABC$中，设内角$A$、$B$、$C$的对边长分别为$a$，$b$，$c$．命题$p$：$B+C=2A$，且$b+c=2a$；命题$q$：$\\triangle ABC$是正三角形，则命题$p$是命题$q$的（　　）．",
+    "choices": [
+     "充要条件",
+     "充分不必要条件",
+     "必要不充分条件",
+     "既不是充分条件也不是必要条件"
+    ],
+    "answer": 0,
+    "explain": "当$B+C=2A$时，则$A=60{}^{}\\circ $． 由余弦定理，${{a}^{2}}={{b}^{2}}+{{c}^{2}}-2bc\\cos 60{}^{}\\circ ={{b}^{2}}+{{c}^{2}}-bc$．……",
+    "difficulty": 3,
+    "src": "2016年四川全国高中数学联赛竞赛初赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t49",
+    "type": "choice",
+    "stem": "已知$p:\\left| 1-\\frac{x-2}{3} \\right|\\leqslant 2, q:{{x}^{2}}-2x+1-{{m}^{2}}\\leqslant 0(m>0)$，而$\\neg p$是$\\neg q$的必要不充分条件，则实数$m$的取值范围为 （　　） ．",
+    "choices": [
+     "$[10,+\\infty)$",
+     "$(-\\infty,10]$",
+     "$[5,+\\infty)$",
+     "$(-\\infty,5]$"
+    ],
+    "answer": 0,
+    "explain": "$-2\\leqslant 1-\\frac{x-2}{3}\\leqslant 2$，解得$1\\leqslant x\\leqslant 13$，所以$\\neg p$是$x<1$或$x>11$． ${{\\left( x-1 \\right)}^{2}}\\leqslant {{m}^{2}}$，解得$1-m\\leqslant x\\leqslant 1+m$，所以$\\neg q$是$x<1-m$或$x>1+m$．……",
+    "difficulty": 3,
+    "src": "2011年黑龙江全国高中数学联赛竞赛初赛第16题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t50",
+    "type": "choice",
+    "stem": "关于非零向量$a$和$b$有两个命题．命题甲：$a\\bot b$；命题乙：函数$f(x)=(xa+b)\\cdot (xb-a)$为一次函数．则有（　　）．",
+    "choices": [
+     "甲是乙的充分不必要条件",
+     "甲是乙的必要不充分条件",
+     "甲是乙的充分必要条件",
+     "甲是乙的既不充分也不必要条件"
+    ],
+    "answer": 1,
+    "explain": "$f(x)=a\\cdot b{{x}^{2}}+$（$b^{2}-a^{2}$）$x-a\\cdot b$，$a\\bot b\\Leftrightarrow a\\cdot b=0$.$f(x)$为一次函数$\\Rightarrow a\\cdot b=0$，而$a·b=0$时$f(x)$有可能是常数函数，不一定为一次函数",
+    "difficulty": 3,
+    "src": "2010年湖南全国高中数学联赛竞赛初赛第2题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t51",
+    "type": "choice",
+    "stem": "已知$x>0$，$y>0$，设命题$p$：${{2}^{x}}+{{2}^{y}}\\ge 4$，命题$q$：$xy\\ge 1$，则$p$是$q$的（　　）",
+    "choices": [
+     "充分不必要条件",
+     "必要不充分条件",
+     "充要条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 1,
+    "explain": "当$x=\\frac{1}{3},y=2$时，${{2}^{\\frac{1}{3}}}+{{2}^{2}}\\ge 4$满足${{2}^{x}}+{{2}^{y}}\\ge 4$，但$xy=\\frac{1}{3}\\times 2=\\frac{2}{3}< 1$，不满足$xy\\ge 1$，所以$p$不是$q$的充分条件；……",
+    "difficulty": 3,
+    "src": "2023年江苏连云港灌南县灌南县中学高三竞赛（下学期3月解题能力竞赛）第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t52",
+    "type": "choice",
+    "stem": "已知命题$p:x>1$，命题$q:{{x}^{2}}> x$，则$\\neg q$是$\\neg p$的（　　）．",
+    "choices": [
+     "充分不必要条件",
+     "必要不充分条件",
+     "充要条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 0,
+    "explain": "∵$p:x>1$， 命题$q:{{x}^{2}}> x$，得$x<0$或$x>1$， ∴$\\neg p:x\\leqslant 1$，$\\neg q:0\\leqslant x\\leqslant 1$， 根据充分必要条件的定义可判断： $\\neg q$是$\\neg p$的充分不必要条件",
+    "difficulty": 3,
+    "src": "2020~2021学年河北石家庄新华区石家庄市第二中学高二上学期期中（竞赛班）第6题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t53",
+    "type": "choice",
+    "stem": "已知三个平面$\\alpha $、$\\beta $、$\\lambda $，每两个平面之间的夹角都是$\\theta $，且$\\alpha \\cap \\beta =a$，$\\beta \\cap \\gamma =b$，$\\gamma \\cap \\alpha =c$．若有： 命题甲：$\\theta >\\frac{ \\pi }{3}$． 命题乙：$a$，$b$，$c$相交于一点． 则（　　）．",
+    "choices": [
+     "甲是乙的充分非必要条件",
+     "甲是乙的必要非充分条件",
+     "甲是乙的充分必要条件",
+     "甲是乙的非充分非必要条件"
+    ],
+    "answer": 0,
+    "explain": "设$a$，$b$，$c$交于一点， 由所成三面角内部一点引三条射线分别垂直于$\\alpha $、$\\beta $、$\\lambda $， 其中每两条射线所成的角都是$ \\pi -\\varphi $， $\\varphi $为三面角中两两相等的二面角的平面角， 总和$3( \\pi -\\varphi )<2 \\pi $， ∴$\\varphi >\\frac{1}{3} \\pi $．……",
+    "difficulty": 3,
+    "src": "全国全国高中数学联赛竞赛一试",
+    "challenge": 1
+   },
+   {
+    "id": "t54",
+    "type": "choice",
+    "stem": "``$\\lg x$，$\\lg y$，$\\lg z$成等差数列''是``${{y}^{2}}=xz$''成立的（　　）．",
+    "choices": [
+     "充分不必要条件",
+     "必要不充分条件",
+     "充要条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 0,
+    "explain": "因为$\\lg x$，$\\lg y$，$\\lg z$成等差数列， 所以$2\\lg y=\\lg x+\\lg z$，所以${{y}^{2}}=xz$； 若${{y}^{2}}=xz$，当$x<0$，$z<0$时， $\\lg x$，$\\lg z$无意义． 所以``$\\lg x$，$\\lg y$，$\\lg z$成等差数列''是``${{y}^{2}}=xz$''成立的充分不必要条件",
+    "difficulty": 3,
+    "src": "2012年黑龙江全国高中数学联赛竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t55",
+    "type": "choice",
+    "stem": "``$a$，$b$，$c$，$d$成等差数列''是``$a+d=b+c$''的（　　）．",
+    "choices": [
+     "充分而不必要条件",
+     "必要而不充分条件",
+     "充分必要条件",
+     "既不充分也不必要条件"
+    ],
+    "answer": 0,
+    "explain": "由等差数列的性质可知命题的充分性，取$a=1$，$b=2$，$c=4$，$d=5$可知不满足必要性，即为充分不必要条件．",
+    "difficulty": 3,
+    "src": "2020~2021学年广东广州天河区广州中学高二上学期期中第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t56",
+    "type": "choice",
+    "stem": "已知三个平面$\\alpha $、$\\beta $、$\\lambda $，每两个平面之间的夹角都是$\\theta $，且$\\alpha \\cap \\beta =a$，$\\beta \\cap \\gamma =b$，$\\gamma \\cap \\alpha =c$．若有： 命题甲：$\\theta >\\frac{ \\pi }{3}$． 命题乙：$a$，$b$，$c$相交于一点． 则（　　）．",
+    "choices": [
+     "甲是乙的充分条件但不必要",
+     "甲是乙的必要条件但不充分",
+     "甲是乙的充分必要条件",
+     "$\\text{A}$、$\\text{B}$、$\\text{C}$都不对"
+    ],
+    "answer": 0,
+    "explain": "设$a$，$b$，$c$交于一点， 由所成三面角内部一点引三条射线分别垂直于$\\alpha $、$\\beta $、$\\lambda $， 其中每两条射线所成的角都是$ \\pi -\\varphi $， $\\varphi $为三面角中两两相等的二面角的平面角， 总和$3( \\pi -\\varphi )<2 \\pi $， ∴$\\varphi >\\frac{1}{3} \\pi $．……",
+    "difficulty": 3,
+    "src": "全国全国高中数学联赛竞赛一试",
+    "challenge": 1
+   }
+  ],
+  "g10au01p05": [
+   {
+    "id": "t57",
+    "type": "choice",
+    "stem": "命题``所有实数的平方都是正数''的否定为（　　）．",
+    "choices": [
+     "所有实数的平方都不是正数",
+     "有的实数的平方是正数",
+     "至少有一个实数的平方是正数",
+     "至少有一个实数的平方不是正数"
+    ],
+    "answer": 3,
+    "explain": "∵``全称命题''的否定一定是``存在性命题''， ∴命题``所有实数的平方都是正数''的否定是：``至少有一个实数的平方不是正数''",
+    "difficulty": 3,
+    "src": "2016年湖南郴州高三三模理科第2题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t58",
+    "type": "choice",
+    "stem": "命题``$\\exists x\\in\\text R,x^{3}-x^{2}+1>0$''的否定是（　　）",
+    "choices": [
+     "$\\exists x\\in\\mathrm R,x^{3}-x^{2}+1< 0$",
+     "$\\forall x\\in\\mathrm R,x^{3}-x^{2}+1\\leq0$",
+     "$\\exists x\\in\\mathrm R,x^{3}-x^{2}+1\\leq0$",
+     "不存在$x\\in\\mathrm R$，${{x}^{3}}-{{x}^{2}}+1>0$"
+    ],
+    "answer": 1,
+    "explain": "根据存在性命题的否定知，命题$\\exists x\\in R,{{x}^{3}}-{{x}^{2}}+1>0$的否定是$\\forall x\\in R,{{x}^{3}}-{{x}^{2}}+1\\leqslant 0$.",
+    "difficulty": 3,
+    "src": "2022~2023学年湖南邵阳隆回县湖南省隆回县第二中学高一上学期月考（竞赛）第1题",
+    "challenge": 1
+   }
+  ]
+ }
+}

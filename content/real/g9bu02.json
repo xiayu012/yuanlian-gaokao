@@ -1,0 +1,76 @@
+{
+ "unit": "g9bu02",
+ "points": {},
+ "challenge": {
+  "g9bu02p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知$\\frac{a}{3}=\\frac{b}{4}=\\frac{c}{5}\\ne 0$，则$\\frac{c-a}{b}$的值为（　　）．",
+    "choices": [
+     "$2$",
+     "$\\frac{1}{2}$",
+     "$3$",
+     "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explain": "设$k=\\frac{a}{3}=\\frac{b}{4}=\\frac{c}{5}\\ne 0$，由此得到$a=3k$，$b=4k$，$c=5k$ ∴$\\frac{c-a}{b}$ $=\\frac{5k-3k}{4k}$ $=\\frac{1}{2}$，故$\\text{B}$正确",
+    "difficulty": 3,
+    "src": "2017年河北石家庄裕华区石家庄外国语学校初三竞赛第1题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知$\\frac{a}{3}=\\frac{b}{4}=\\frac{c}{5}\\ne 0$，则$\\frac{c-a}{b}$的值为（　　）．",
+    "choices": [
+     "$2$",
+     "$\\frac{1}{2}$",
+     "$3$",
+     "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explain": "设$k=\\frac{a}{3}=\\frac{b}{4}=\\frac{c}{5}\\ne 0$，由此得到$a=3k$，$b=4k$，$c=5k$ ∴$\\frac{c-a}{b}$ $=\\frac{5k-3k}{4k}$ $=\\frac{1}{2}$，故$\\text{B}$正确",
+    "difficulty": 3,
+    "src": "2017年河北石家庄裕华区石家庄外国语学校初三竞赛第1题3分",
+    "challenge": 1
+   }
+  ],
+  "g9bu02p02": [
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "一个三角形木架三边长分别是$75\\text{cm}$，$100\\text{cm}$，$125\\text{cm}$，现要做一个与其相似的三角形木架，而只有长为$40\\text{cm}$和$120\\text{cm}$的两根木条．要求以其中一根为一边，从另一根截下两段作为另两边（允许有余料），则不同的截法有（　　）．",
+    "choices": [
+     "一种",
+     "两种",
+     "三种",
+     "四种"
+    ],
+    "answer": 2,
+    "explain": "由题知新形成的三角形钢架与原三角形钢架相似，则它们的对应边成比例．……",
+    "difficulty": 3,
+    "src": "2020年第22届浙江宁波余姚市余姚市实验学校初三竞赛（实验杯）第7题4分",
+    "challenge": 1
+   }
+  ],
+  "g9bu02p03": [
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "已知$\\triangle ABC$三边长分别为$a$，$b$，$c$，面积为$s$．$\\triangle {{A}^{\\prime }}{{B}^{\\prime }}{{C}^{\\prime }}$的三边长分别为${{a}^{\\prime }}$、${{b}^{\\prime }}$、${{c}^{\\prime }}$，面积为${{s}^{\\prime }}$，且$a>{{a}^{\\prime }}$，$b>{{b}^{\\prime }}$，$c>{{c}^{\\prime }}$，则$s$与${{s}^{\\prime }}$的大小关系一定是（　　）．",
+    "choices": [
+     "$s>{{s}^{\\prime }}$",
+     "$s<{{s}^{\\prime }}$",
+     "$s={{s}^{\\prime }}$",
+     "不确定"
+    ],
+    "answer": 3,
+    "explain": "分别构造$\\triangle ABC$与$\\triangle {{A}^{\\prime }}{{B}^{\\prime }}{{C}^{\\prime }}$如下： ①作$\\triangle ABC\\backsim \\triangle {{A}^{\\prime }}{{B}^{\\prime }}{{C}^{\\prime }}$，显然$\\frac{s}{{{s}^{\\prime }}}={{\\left( \\frac{a}{{{a}^{\\prime }}} \\right)}^{2}}>1$， ∴$s>{{s}^{\\prime }}$．……",
+    "difficulty": 3,
+    "src": "2015年四川成都金牛区成都外国语学校初三自主招生第14题3分",
+    "challenge": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "unit": "g11au02",
+ "points": {},
+ "challenge": {
+  "g11au02p03": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知集合$A=\\left\\{ \\left( x,y \\right)\\left| x+{{a}^{2}}y+6=0 \\right. \\right\\}$，集合$B=\\left\\{ \\left( x,y \\right)\\left| \\left( a-2 \\right)x+3ay+2a \\right.=0 \\right\\}$，若$A\\cap B=\\varnothing $，则$a$的值是（　　）．",
+    "choices": [
+     "$3$或$-1$",
+     "$0$",
+     "$-1$",
+     "$0$或$-1$"
+    ],
+    "answer": 3,
+    "explain": "由题意知$x+{{a}^{2}}y+6=0$与$\\left( a-2 \\right)x+3ay+2a=0$均为直线方程． 若$A\\cap B=\\varnothing $，则这两条直线斜率相同且两条直线不重合． 由斜率相同得${{a}^{2}}=\\frac{3a}{a-2}$． 从而，${{a}^{3}}-2{{a}^{2}}-3a=0$．① （1）当$a=0$时，经验证成立．……",
+    "difficulty": 3,
+    "src": "2018年黑龙江全国高中数学联赛竞赛初赛第2题5分",
+    "challenge": 1
+   }
+  ],
+  "g11au02p04": [
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "对于多少个整数$x$来说，点$(x,-x)$在以$(5.5)$为中心的半径为$10$的圆内或圆上？",
+    "choices": [
+     "$11$",
+     "$12$",
+     "$13$",
+     "$14$",
+     "$15$"
+    ],
+    "answer": 0,
+    "explain": "The equation of the circle is $(x-5)^{2}+(y-5)^{2}=100$. Plugging in the given conditions we have $(x-5)^{2}+(-x-5)^{2}\\leqslant 100$. Expanding gives: $x^{2}-10x+25+x^{2}+10x+25\\leqslant 100$。……",
+    "difficulty": 3,
+    "src": "2015年AMC10竞赛B第12题",
+    "challenge": 1
+   }
+  ],
+  "g11au02p05": [
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "已知直线$x+y-k=0\\left( k>0 \\right)$与圆${{x}^{2}}+{{y}^{2}}=4$交于不同的两点$A$，$B$，$O$是坐标原点，且有$\\left| \\overrightarrow{OA}+\\overrightarrow{OB}\\left| \\geqslant \\frac{\\sqrt{3}}{3} \\right|\\overrightarrow{AB} \\right|$，那么$k$的取值范围是（　　）．",
+    "choices": [
+     "$\\left( \\sqrt{3},+\\infty \\right)$",
+     "$\\left[ \\sqrt{2},+\\infty \\right)$",
+     "$\\left[ \\sqrt{2},2\\sqrt{2} \\right)$",
+     "$\\left[ \\sqrt{3},2\\sqrt{2} \\right)$"
+    ],
+    "answer": 2,
+    "explain": "设$AB$中点为$D$，则$OD\\bot AB$， ∵$\\left| \\overrightarrow{OA}+\\overrightarrow{OB}\\left| \\geqslant \\frac{\\sqrt{3}}{3} \\right|\\overrightarrow{AB} \\right|$。……",
+    "difficulty": 3,
+    "src": "2018~2019学年10月四川成都金牛区成都市实验外国语学校高二上学期周测C卷第9题5分",
+    "challenge": 1
+   }
+  ]
+ }
+}

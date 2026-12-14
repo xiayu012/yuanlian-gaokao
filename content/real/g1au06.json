@@ -1,0 +1,130 @@
+{
+ "unit": "g1au06",
+ "points": {
+  "g1au06p03": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "张东参加由18个人出席的联欢会，他与这些人一一握手，张东一共握了几次手？____次",
+    "answer": "17",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：18−1=17",
+    "ref": "ape:168703"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "公交车上有一些乘客，到了文峰大世界下去了18人后车上还剩16人。公交车上原有乘客多少人？____人",
+    "answer": "34",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：18+16=34",
+    "ref": "ape:41124"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "10个好朋友彼此住的很远，又没有电话，只能靠写信互通消息。这10个人每人知道一件好消息(这10个人各自知道的好消息不同)，为了让这10个人都知道所有好消息，他们至少让邮递员送几封信？____",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：9+9=18",
+    "ref": "ape:94773"
+   }
+  ],
+  "g1au06p04": [
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "一辆汽车从晚上8时从甲地出发，到第二天早上7时到达乙地，这辆汽车共行了多少小时？____小时",
+    "answer": "11",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12−8+7=11",
+    "ref": "ape:37819"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "今天小丽从第9页读到第13页，请问小丽读了多少页？____页",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：13−9+1=5",
+    "ref": "ape:697255"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "今天小明将一本故事书从第3页读到了第8页，明天该读第9页了，问小明今天读了几页？____页",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8−3+1=6",
+    "ref": "ape:679097"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "冬冬看一本故事书，第一天看了12页，第二天看了18页。第三天他应该从第多少页看起？____",
+    "answer": "31",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12+18+1=31",
+    "ref": "ape:789523"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "从晚上9时睡觉到第二天早上7时共多少时？____时",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12−9+7=10",
+    "ref": "ape:235705"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "一本书，小明从第2页看到第5页，他看了多少页？____页",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：5−2+1=4",
+    "ref": "ape:240818"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "美羊羊读一本书，她从第3页读到第9页，一共读了多少页？____页",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：9−3+1=7",
+    "ref": "ape:458096"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "有两盒糖果，第一盒糖果里面有糖果20颗，从第二盒里面拿出8颗糖果放进第一盒里面，两个盒子里的糖果正好一样多。第二盒里面原来有多少颗糖果？____颗",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：20+8+8=36",
+    "ref": "ape:182798"
+   }
+  ]
+ }
+}

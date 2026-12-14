@@ -1,0 +1,444 @@
+{
+ "unit": "g7bu04",
+ "points": {},
+ "challenge": {
+  "g7bu04p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知方程组$\\begin{cases}{{a}_{1}}x+{{b}_{1}}y={{c}_{1}} {{a}_{2}}x+{{b}_{2}}y={{c}_{1}} \\end{cases}$的解是$\\begin{cases}x=6 y=8 \\end{cases}$，则方程组$\\begin{cases}3{{a}_{1}}x+4{{b}_{1}}y=5{{c}_{1}} 3{{a}_{2}}x+4{{b}_{2}}y=5{{c}_{1}} \\end{cases}$的解是（　　）．",
+    "choices": [
+     "$\\begin{cases}x=6 y=8 \\end{cases}$",
+     "$\\begin{cases}x=8 y=6 \\end{cases}$",
+     "$\\begin{cases}x=8 y=10 \\end{cases}$",
+     "$\\begin{cases}x=10 y=10 \\end{cases}$"
+    ],
+    "answer": 3,
+    "explain": "答案：$\\begin{cases}x=10 y=10 \\end{cases}$",
+    "difficulty": 3,
+    "src": "2018~2019学年5月广东深圳罗湖区深圳中学初中部初一上学期周测A卷竞赛班初一第23次第6题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "使方程$3x+2y=200$成立的正整数对$(x,y)$有（　　）．",
+    "choices": [
+     "$66$个",
+     "$33$个",
+     "$30$个",
+     "$18$个"
+    ],
+    "answer": 1,
+    "explain": "因为$3x+2y=200$，$x$，$y$为正整数，所以 $y=\\frac{200-3x}{2}>0$， 因此$x<66\\frac{2}{3}$， 又因为$x$为正偶数，所以$x$可取$2$，$4$，$6$，$\\cdots $，$66$，共$33$个数， 故原方程的正整数解有$33$个",
+    "difficulty": 3,
+    "src": "2008年第19届希望杯初二竞赛第1试第9题",
+    "challenge": 1
+   }
+  ],
+  "g7bu04p03": [
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "若关于$x$，$y$的方程组$\\begin{cases}x+ay+1=0 bx-2y+a=0 \\end{cases}$无实数解，则（　　）．",
+    "choices": [
+     "$ab=-2$",
+     "$ab=-2$且$a\\ne 1$",
+     "$ab\\ne -2$",
+     "$ab=-2$且$a\\ne 2$"
+    ],
+    "answer": 0,
+    "explain": "题设方程组没有实数解得条件是$\\frac{1}{b}=\\frac{a}{-2}\\ne \\frac{1}{a}$， 即$\\begin{cases}ab=-2 {{a}^{2}}\\ne-2 a\\ne b \\end{cases}$． 当$ab=-2$时，$ab\\ne 0$，$a$，$b$异号，则$a\\ne b$， 又${{a}^{2}}\\ne -2$在实数范围内成立， 所以$ab=-2$．",
+    "difficulty": 3,
+    "src": "2011年第22届全国希望杯初二竞赛初赛第9题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "方程组$\\begin{cases}\\left| x \\right|+y=12 x+\\left| y \\right|=6 \\end{cases}$的解的个数为（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "①当$x>0$，$y>0$时，原方程组为$\\begin{cases}x+y=12 x+y=6 \\end{cases}$显然无解； ②当$x ~< ~0$，$y>0$时，原方程组为$\\begin{cases}-x+y=12 x+y=6 \\end{cases}$，解得$\\begin{cases}x=-3 y=9 \\end{cases}$；……",
+    "difficulty": 3,
+    "src": "2017~2018学年江苏无锡滨湖区无锡外国语学校初一下学期期中第10题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "已知整数$x$，$y$，$z$满足$x\\leqslant y< z$，且$\\begin{cases}\\left| x+y \\right|+\\left| y+z \\right|+\\left| z+x \\right|=4 ① \\left| x-y \\right|+\\left| y-z \\right|+\\left| z-x \\right|=2 ②\\end{cases}$，那么${{x}^{2}}+{{y}^{2}}+{{z}^{2}}$的值等于（　　）．",
+    "choices": [
+     "$2$",
+     "$14$",
+     "$2$或$14$",
+     "$14$或$17$"
+    ],
+    "answer": 0,
+    "explain": "由②可知$\\left| x-y \\right|$、$\\left| y-z \\right|$、$\\left| z-x \\right|$中必须有一个为$0$，只有$x-y=0$，$x=y$，代入②中得$\\left| z-x \\right|=1$，$z=x+1$． 将$x=y$，$z=x+1$代入①中，得$\\left| x \\right|+\\left| 2x+1 \\right|=2$，$\\left| x \\right|=0$，$1$，$2$．……",
+    "difficulty": 3,
+    "src": "初一下学期其它第17题",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "方程组$\\left\\{ \\begin{matrix}\\left| x \\right|+y=10 x+\\left| y \\right|=4 \\end{matrix} \\right.$的解有（　　）．",
+    "choices": [
+     "$1$组",
+     "$2$组",
+     "$3$组",
+     "$4$组"
+    ],
+    "answer": 0,
+    "explain": "当$x\\geqslant 0$，$y\\geqslant 0$时，方程组是$\\left\\{ \\begin{matrix}x+y=10 x+y=4 \\end{matrix} \\right.$，两个方程互相矛盾，无解； 当$x<0$，$y<0$时，方程组是$\\left\\{ \\begin{matrix}-x+y=10 x-y=4 \\end{matrix} \\right.$，两个方程互相矛盾，无解；……",
+    "difficulty": 3,
+    "src": "2014年第25届全国希望杯初二竞赛复赛第9题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "已知关于$x$，$y$的方程组$\\begin{cases}mx+ny=7 2mx-3ny=4 \\end{cases}$的解为$\\begin{cases}x=1 y=2 \\end{cases}$，则$m$，$n$的值是（　　）．",
+    "choices": [
+     "$\\begin{cases}m=5 n=1 \\end{cases}$",
+     "$\\begin{cases}m=1 n=5 \\end{cases}$",
+     "$\\begin{cases}m=3 n=2 \\end{cases}$",
+     "$\\begin{cases}m=2 n=3 \\end{cases}$"
+    ],
+    "answer": 0,
+    "explain": "关于$x$，$y$的方程组$\\begin{cases}mx+ny=7 2mx-3ny=4 \\end{cases}$的解为$\\begin{cases}x=1 y=2 \\end{cases}$， ∴$\\begin{cases}m+2n=7 2m-6n=4 \\end{cases}$， 解得$\\begin{cases}m=5 n=1 \\end{cases}$",
+    "difficulty": 3,
+    "src": "2020年湖南长沙天心区湘郡培粹实验中学初一竞赛初赛（9月）第4题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "已知$y=a{{x}^{7}}+b{{x}^{5}}+c{{x}^{3}}+dx+e$，其中$a,b,c,d,e$为常数，当$x=2$时，$y=23$；当$x=-2$时，$y=-35$，那么$e$的值是（　　）．",
+    "choices": [
+     "$6$",
+     "$-6$",
+     "$12$",
+     "$-12$"
+    ],
+    "answer": 1,
+    "explain": "由题设知，当$x=2$时， $23={{2}^{7}}a+{{2}^{5}}b+{{2}^{3}}c+2d+e$ 当$x=-2$时， $-35={{\\left( -2 \\right)}^{7}}a+{{\\left( -2 \\right)}^{5}}b+{{\\left( -2 \\right)}^{3}}c+\\left( -2 \\right)d+e$ 由①+②，则得$2e=-12$，所以$e=-6$．",
+    "difficulty": 3,
+    "src": "1994年第5届希望杯初二竞赛第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "方程组$\\begin{cases}3x+y=7 5x-8y=31 \\end{cases}$的解$(x,y)$是（　　）．",
+    "choices": [
+     "$(3,-2)$",
+     "$(2,1)$",
+     "$(4,-5)$",
+     "$(0,7)$"
+    ],
+    "answer": 0,
+    "explain": "以$(3,-2)$，$(2,1)$，$(4,-5)$，$(0,7)$代入方程组检验，只有$(3,-2)$满足方程组",
+    "difficulty": 3,
+    "src": "1998年第9届希望杯初一竞赛第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "方程组$\\begin{cases}\\left| x \\right|+y=12 x+\\left| y \\right|=6 \\end{cases}$的解的个数为（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 0,
+    "explain": "①当$x>0$，$y>0$时，原方程组为$\\begin{cases}x+y=12 x+y=6 \\end{cases}$显然无解； ②当$x ~< ~0$，$y>0$时，原方程组为$\\begin{cases}-x+y=12 x+y=6 \\end{cases}$，解得$\\begin{cases}x=-3 y=9 \\end{cases}$；……",
+    "difficulty": 3,
+    "src": "2020~2021学年北京北京汇文中学初一上学期期末第10题2分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "方程$1995x+6y=420000$的一组整数解$\\left( x,y \\right)$是（　　）．",
+    "choices": [
+     "$\\left( 61,48723 \\right)$",
+     "$\\left( 62,48725 \\right)$",
+     "$\\left( 63,48726 \\right)$",
+     "$\\left( 64,48720 \\right)$"
+    ],
+    "answer": 3,
+    "explain": "设$x$，$y$均为整数，且满足$1995x+6y=420000$． 则$5|1995x$，$5|420000$，所以$5|6y$． 但$\\left( 5,6 \\right)=1$，因此$5| y$．所以排除$\\text{A}$，$\\text{C}$． 对$\\text{B}$，$\\left( 62,48725 \\right)$不满足方程． 事实上，$1995\\times 64+6\\times 48720=420000$成立",
+    "difficulty": 3,
+    "src": "1995年第6届全国希望杯初一竞赛复赛第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "已知$p$为偶数，$q$为奇数，方程组$\\left\\{ \\begin{matrix}x-1992y=p 1993x+3y=q \\end{matrix} \\right.$的解是整数，那么（　　）．",
+    "choices": [
+     "$x$是奇数，$y$是偶数",
+     "$x$是偶数，$y$是奇数",
+     "$x$是偶数，$y$是偶数",
+     "$x$是奇数，$y$是奇数"
+    ],
+    "answer": 1,
+    "explain": "∵$p$为偶数，$q$为奇数，其解$x$，$y$又是整数， 由$x-1992y=p$可知$x$为偶数，由$1993x+3y=q$可知$y$是奇数",
+    "difficulty": 3,
+    "src": "1992年第3届全国希望杯初一竞赛复赛第7题",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "已知整数$x$，$y$，$z$满足$x\\leqslant y\\leqslant z$，且$\\begin{cases}\\left| x+y \\right|+\\left| y+z \\right|+\\left| z+x \\right|=4 ① \\left| x-y \\right|+\\left| y-z \\right|+\\left| z-x \\right|=2 ②\\end{cases}$，那么${{x}^{2}}+{{y}^{2}}+{{z}^{2}}$的值等于（　　）．",
+    "choices": [
+     "$2$",
+     "$14$",
+     "$2$或$14$",
+     "$14$或$17$"
+    ],
+    "answer": 0,
+    "explain": "由②可知$\\left| x-y \\right|$、$\\left| y-z \\right|$、$\\left| z-x \\right|$中必须有一个为$0$，只有$x-y=0$，$x=y$，代入②中得$\\left| z-x \\right|=1$ $z=x+1$将$x=y$，$z=x+1$代入①中，得$\\left| x \\right|+\\left| 2x+1 \\right|=2$，$\\left| x \\right|=0$，$1$，$2$．……",
+    "difficulty": 3,
+    "src": "2005年第16届希望杯初二竞赛复赛第10题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "关于$x$，$y$的方程组$\\begin{cases}x+ay+1=0 bx-2y+1=0 \\end{cases}$有无数组解，则$a$，$b$的值为（　　）．",
+    "choices": [
+     "$a=0$，$b=0$",
+     "$a=-2$，$b=1$",
+     "$a=2$，$b=-1$",
+     "$a=2$，$b=1$"
+    ],
+    "answer": 1,
+    "explain": "方程组有无数组解于是有$\\frac{{{a}_{1}}}{{{a}_{2}}}=\\frac{{{b}_{1}}}{{{b}_{2}}}=\\frac{{{c}_{1}}}{{{c}_{2}}}$， 于是$\\frac{1}{b}=\\frac{a}{-2}=\\frac{1}{1}$， ∴$a=-2$，$b=1$．",
+    "difficulty": 3,
+    "src": "2016~2017学年陕西西安高新区西安高新第一中学初二上学期期末第24题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "若关于$x$，$y$的方程组$\\begin{cases}x+ay+1=0 bx-2y+a=0 \\end{cases}$没有实数解，则（　　）．",
+    "choices": [
+     "$ab=-2$",
+     "$ab=-2$且$a\\ne 1$",
+     "$ab\\ne -2$",
+     "$ab=-2$且$a\\ne 2$"
+    ],
+    "answer": 0,
+    "explain": "整理方程得$\\begin{cases}bx+aby+b=0 bx-2y+a=0 \\end{cases}$， 则$\\left( ab+2 \\right)y=a-b$， 要使方程组没有实数解，则$\\begin{cases}ab=-2 a-b\\ne 0 \\end{cases}$， ∵$ab=-2<0$， ∴$a$不可能等于$b$， ∴满足$ab=-2$即可．",
+    "difficulty": 3,
+    "src": "2011年第22届全国希望杯初二竞赛初赛第9题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "关于$x$，$y$的方程组$\\begin{cases}x+ay+1=0 bx-2y+1=0 \\end{cases}$有无数组解，则$a$，$b$的值为（　　）．",
+    "choices": [
+     "$a=0$，$b=0$",
+     "$a=-2$，$b=1$",
+     "$a=2$，$b=-1$",
+     "$a=2$，$b=1$"
+    ],
+    "answer": 1,
+    "explain": "方程组有无数组解于是有$\\frac{{{a}_{1}}}{{{a}_{2}}}=\\frac{{{b}_{1}}}{{{b}_{2}}}=\\frac{{{c}_{1}}}{{{c}_{2}}}$， 于是$\\frac{1}{b}=\\frac{a}{-2}=\\frac{1}{1}$， ∴$a=-2$，$b=1$．",
+    "difficulty": 3,
+    "src": "初一下学期其它第18题",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "已知整数$x$，$y$，$z$满足$x\\leqslant y< z$，且$\\begin{cases}\\left| x+y \\right|+\\left| y+z \\right|+\\left| z+x \\right|=4 ① \\left| x-y \\right|+\\left| y-z \\right|+\\left| z-x \\right|=2 ②\\end{cases}$，那么${{x}^{2}}+{{y}^{2}}+{{z}^{2}}$的值等于（　　）．",
+    "choices": [
+     "$2$",
+     "$14$",
+     "$2$或$14$",
+     "$14$或$17$"
+    ],
+    "answer": 0,
+    "explain": "由②可知$\\left| x-y \\right|$、$\\left| y-z \\right|$、$\\left| z-x \\right|$中必须有一个为$0$，只有$x-y=0$，$x=y$，代入②中得$\\left| z-x \\right|=1$ $z=x+1$将$x=y$，$z=x+1$代入①中，得$\\left| x \\right|+\\left| 2x+1 \\right|=2$，$\\left| x \\right|=0$，$1$，$2$．……",
+    "difficulty": 3,
+    "src": "2005年第16届希望杯初二竞赛复赛第10题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "已知整数$x$，$y$，$z$满足$x\\leqslant y\\leqslant z$，且$\\begin{cases}\\left| x+y \\right|+\\left| y+z \\right|+\\left| z+x \\right|=4 ① \\left| x-y \\right|+\\left| y-z \\right|+\\left| z-x \\right|=2 ②\\end{cases}$，那么${{x}^{2}}+{{y}^{2}}+{{z}^{2}}$的值等于（　　）．",
+    "choices": [
+     "$2$",
+     "$14$",
+     "$2$或$14$",
+     "$14$或$17$"
+    ],
+    "answer": 0,
+    "explain": "由②可知$\\left| x-y \\right|$、$\\left| y-z \\right|$、$\\left| z-x \\right|$中必须有一个为$0$，只有$x-y=0$，$x=y$，代入②中得$\\left| z-x \\right|=1$ $z=x+1$将$x=y$，$z=x+1$代入①中，得$\\left| x \\right|+\\left| 2x+1 \\right|=2$，$\\left| x \\right|=0$，$1$，$2$．……",
+    "difficulty": 3,
+    "src": "2005年第16届希望杯初二竞赛复赛第10题4分",
+    "challenge": 1
+   }
+  ],
+  "g7bu04p04": [
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "小王沿街匀速行走，发现每隔$6$分钟从背后驶过一辆$18$路公交车，每隔$3$分钟从迎面驶来一辆$18$路公交车．假设每辆$18$路公交车行驶速度相同，而且$18$路公交车总站每隔固定时间发一辆车，那么发车间隔的时间是 （　　） 分钟．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$6$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "设$18$路公交车的速度是$x$米/分，小王行走的速度是$y$米/分，同向行驶的相邻两车的间距为$s$米． 每隔$6$分钟从背后开过一辆$18$路公交车，则 $6x-6y=s$．① 每隔$3$分钟从迎面驶来一辆$18$路公交车，则 $3x+3y=s$．② 由①②得，$s=4x$，所以$\\frac{s}{x}=4$. 即$18$路公交车总站发车间隔的时间是$4$分钟．",
+    "difficulty": 3,
+    "src": "2016~2017学年10月河南郑州二七区郑州实验外国语中学初一上学期月考第11题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "$A$、$B$两班共有$112$名学生，且各班男生、女生的人数比分别是$5:6$，$12:11$，那么两班混合后男生、女生的人数比是（　　）．",
+    "choices": [
+     "$1:1$",
+     "$12:11$",
+     "$27:29$",
+     "$25:31$"
+    ],
+    "answer": 2,
+    "explain": "答案：$27:29$",
+    "difficulty": 3,
+    "src": "2016年第27届全国希望杯初二竞赛初赛第3题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "甲、乙两种茶叶，以$x:y$ （重量比）相混合制成一种混合茶，甲种茶叶的价格每公斤$50$元，乙种茶叶的价格每公斤$40$元，现在甲种茶叶的价格上调了$10 \\%$，乙种茶叶的价格下调了$10 \\%$，但混合茶的价格不变，则$x:y$等于（　　）．",
+    "choices": [
+     "$1:1$",
+     "$5:4$",
+     "$4:5$",
+     "$5:6$"
+    ],
+    "answer": 2,
+    "explain": "$50x+40y=50(1+10 \\%)x+40(1-10 \\%)y$， 化简后得到$\\frac{x}{y}=\\frac{4}{5}$",
+    "difficulty": 3,
+    "src": "1997年第8届希望杯初二竞赛第1试第10题",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "将$2013$表示成两个三位数的正整数的平方的差，这两个三位数中较大的一个是（　　）．",
+    "choices": [
+     "$671$",
+     "$337$",
+     "$183$",
+     "$107$"
+    ],
+    "answer": 1,
+    "explain": "设$x$为较大的数，$y$为较小的数， 则$2013={{x}^{2}}-{{y}^{2}}=(x+y)(x-y)$．……",
+    "difficulty": 3,
+    "src": "2014年第25届全国希望杯初一竞赛复赛第6题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "小倩和小玲每人都有若干面值为整数元的人民币，小倩对小玲说：``你若给我$2$元，我的钱数将是你的$n$倍''，小玲对小倩说：``你若给我$n$元，我的钱数将是你的$2$倍''，其中$n$为正整数，则$n$的可能值的个数是（　　）．",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "设小倩所有的钱数为$x$元，小玲所有的钱数为$y$元，$x$，$y$均为非负整数，由题设可得$\\begin{cases}x+2=n(y-2) y+n=2\\left( x-n \\right) \\end{cases}$， 消去$x$得$\\left( 2y-7 \\right)n=y+4$， $2n=\\frac{\\left( 2y-7 \\right)+15}{2y-7}=1+\\frac{15}{2y-7}$。……",
+    "difficulty": 3,
+    "src": "2018年湖南长沙初二竞赛长郡教育集团（觉园杯）第4题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "小王沿街匀速行走，发现每隔$6$分钟从背后驶过一辆$18$路公交车，每隔$3$分钟从迎面驶来一辆$18$路公交车．假设每辆$18$路公交车行驶速度相同，而且$18$路公交车总站每隔固定时间发一辆车，那么发车间隔的时间是（　　）分钟．",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$6$",
+     "$4$"
+    ],
+    "answer": 3,
+    "explain": "设$18$路公交车的速度是$x$米/分，小王行走的速度是$y$米/分，同向行驶的相邻两车的间距为$s$米． 每隔$6$分钟从背后开过一辆$18$路公交车，则 $6x-6y=s$．① 每隔$3$分钟从迎面驶来一辆$18$路公交车，则 $3x+3y=s$．② 由①②得，$s=4x$，所以$\\frac{s}{x}=4$. 即$18$路公交车总站发车间隔的时间是$4$分钟．",
+    "difficulty": 3,
+    "src": "2008年竞赛第7题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "某同学到集贸市场买苹果，买每公斤$3$元的苹果用去所带钱数的一半，而其余的钱都买了每公斤$2$元的苹果，则该同学所买的苹果的平均价格是每公斤（　　）元．",
+    "choices": [
+     "$2.6$",
+     "$2.5$",
+     "$2.4$",
+     "$2.3$"
+    ],
+    "answer": 2,
+    "explain": "设该同学买了$3$元一公斤的苹果$x$公斤，$2$元一公斤的苹果$y$公斤， 所用的钱数都是所带钱数的一半，所以$3x=2y$，即$y=\\frac{3}{2}x$． 因此该同学共买了$x+y$公斤苹果，花去了$3x+2y=6x$元． 所以所买的苹果平均价格是每公斤$\\frac{3x+2y}{x+y}=\\frac{6x}{\\frac{5}{2}x}=\\frac{12}{5}=2.4$元",
+    "difficulty": 3,
+    "src": "1995年第6届全国希望杯初一竞赛复赛第7题",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "在某浓度的盐水中加入一杯水后，得到新盐水，它的浓度为$20 \\%$，又在新盐水中加入与前述一杯水的重量相等的纯盐合，盐水浓度变为$33\\frac{1}{3} \\%$，那么原来盐水的浓度是（　　）．",
+    "choices": [
+     "$23 \\%$",
+     "$25 \\%$",
+     "$30 \\%$",
+     "$32 \\%$"
+    ],
+    "answer": 1,
+    "explain": "设原盐水溶液为$a$克，其中含纯盐$m$克，后加入``一杯水''为$x$克， 依题意得$\\begin{cases}(a+x)\\times 20 \\%=m (a+x+x)\\times 33\\dfrac{1}{3} \\%=m+x \\end{cases}$， 整理得$\\begin{cases}a+x=5m a-x=3m \\end{cases}$， 解得$2a=8m$，∴$a=4m$．……",
+    "difficulty": 3,
+    "src": "1996年第7届全国希望杯初一竞赛复赛第10题",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "在一家水果店，小明买了$1$斤苹果，$4$斤西瓜，$2$斤橙子，$1$斤葡萄，共付$27.6$元；小惠买了$2$斤苹果，$6$斤西瓜，$2$斤橙子，$2$斤葡萄，共付$32.2$元，则买$1$斤西瓜和$1$斤橙子需付（　　）．",
+    "choices": [
+     "$16$元",
+     "$14.8$元",
+     "$11.5$元",
+     "$10.7$元"
+    ],
+    "answer": 2,
+    "explain": "设$1$斤苹果$x$元，$1$斤西瓜$y$元，$1$斤橙子$z$元，$1$斤葡萄$w$元． 由题意，得$\\left\\{ \\begin{matrix}x+4y+2z+w=27.6\\&① 2x+6y+2z+2w=32.2 \\&② \\end{matrix} \\right.\\begin{matrix} \\end{matrix}$， $2\\times $①$-$②，得$2y+2z=23$， ∴$y+z=11.5$．……",
+    "difficulty": 3,
+    "src": "2016年第27届全国希望杯初一竞赛复赛第3题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

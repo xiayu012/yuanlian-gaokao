@@ -1,0 +1,1726 @@
+{
+ "unit": "g11au03",
+ "points": {
+  "g11au03p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖着点 P 走一圈：两段距离的和不变",
+     "body": "图上是椭圆 $\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$，两个焦点 $F_1(-4,0)$、$F_2(4,0)$。\n\n拖动椭圆上的点 $P$ 绕一圈，盯住 $|PF_1|$ 和 $|PF_2|$：一段变长，另一段就同样多地变短，**两段的和始终是 $10$**，也就是 $2a$。\n\n把 $P$ 拖到长轴端点 $(5,0)$：两段是 $9$ 和 $1$，正好是 $a+c$ 和 $a-c$。再拖到短轴端点 $(0,3)$：两段相等，各是 $5$。这时 $P$、原点、$F_2$ 围成直角三角形，三边是 $b=3$、$c=4$、斜边 $a=5$。\n\n所以：**短轴端点到焦点的距离就是 $a$**，$a^2=b^2+c^2$ 就是从这个直角三角形来的。看到 $a,b,c$，脑子里先画出这个三角形。",
+     "explore": {
+      "kind": "conic",
+      "type": "ellipse",
+      "a": 5,
+      "b": 3,
+      "show": [
+       "foci",
+       "sum"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}{7}=1$ 的短轴端点到一个焦点的距离是",
+      "choices": [
+       "$4$",
+       "$3$",
+       "$\\sqrt7$",
+       "$\\sqrt{23}$"
+      ],
+      "answer": 0,
+      "explain": "短轴端点到焦点的距离等于 $a$，这里 $a^2=16$，所以是 $4$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "从定义推出标准方程",
+     "body": "以 $F_1F_2$ 所在直线为 $x$ 轴、中点为原点建系，$F_1(-c,0)$，$F_2(c,0)$。点 $P(x,y)$ 满足\n$$\\sqrt{(x+c)^2+y^2}+\\sqrt{(x-c)^2+y^2}=2a.$$\n**第一步**，移项再平方，消掉一个根号：$a\\sqrt{(x-c)^2+y^2}=a^2-cx$。\n\n**第二步**，再平方整理：$(a^2-c^2)x^2+a^2y^2=a^2(a^2-c^2)$。\n\n**第三步**，因为 $2a>2c$，所以 $a^2-c^2>0$，记作 $b^2$，两边除以 $a^2b^2$ 得 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$。\n\n两个副产品值得记住：\n- 第一步的式子可以写成 $|PF_2|=a-\\dfrac cax$，同理 $|PF_1|=a+\\dfrac cax$。点越靠右，离右焦点越近。\n- 条件 $2a>2c$ 正是为了让 $b^2>0$；若 $2a=2c$，第三步无法进行，轨迹退化成线段。\n\n焦点在 $y$ 轴上时，只是把 $x,y$ 的角色交换。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "字母 a 只能给长半轴",
+     "body": "题目：椭圆的中心在原点，经过点 $(2,0)$ 和 $(0,3)$，求焦点坐标。\n\n小明：设 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$，代入得 $a=2$，$b=3$，于是 $c^2=a^2-b^2=4-9=-5$……算不下去了。\n\n**错在哪？** 在椭圆里，$a$ 专指**长半轴**，必须 $a>b$。这里 $3>2$，长轴在 $y$ 轴上，应该设 $\\dfrac{y^2}{a^2}+\\dfrac{x^2}{b^2}=1$，$a=3$，$b=2$，$c=\\sqrt{9-4}=\\sqrt5$，焦点是 $(0,\\pm\\sqrt5)$。\n\n**怎么避免**：\n- 先比较两个分母，大的那个是 $a^2$，焦点就在它对应的轴上；\n- 不知道焦点在哪条轴上时，设 $mx^2+ny^2=1$（$m>0,n>0,m\\ne n$），解出 $m,n$ 再判断，一次把两种情况都包含进去。",
+     "check": {
+      "type": "fill",
+      "stem": "中心在原点的椭圆经过点 $(0,-5)$ 和 $(4,0)$，则它的焦距为 ____",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "2*sqrt(25-16)",
+      "explain": "$5>4$，长轴在 $y$ 轴上，$a=5$，$b=4$，$c=3$，焦距 $2c=6$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "焦点在 $x$ 轴上的椭圆 $\\dfrac{x^2}{m}+\\dfrac{y^2}{16}=1$ 的焦距为 $6$，则 $m=$",
+     "choices": [
+      "$25$",
+      "$7$",
+      "$22$",
+      "$34$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "25",
+      "7",
+      "22",
+      "34"
+     ],
+     "verify": "16+3**2",
+     "explain": "焦点在 $x$ 轴上，$m$ 是 $a^2$，$c=3$，$m=16+9=25$。若误以为 $m-16$ 之外还要减，就会得到 $7$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "平面内到两定点 $F_1(-2,0)$、$F_2(2,0)$ 的距离之和为 $4$ 的点的轨迹是椭圆。",
+      "方程 $\\dfrac{x^2}{4}+\\dfrac{y^2}{4}=1$ 表示椭圆。",
+      "椭圆 $\\dfrac{y^2}{9}+\\dfrac{x^2}{5}=1$ 的焦点在 $y$ 轴上。",
+      "椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的短轴端点到焦点的距离等于 $a$。"
+     ],
+     "answer": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "explain": "①距离之和等于 $|F_1F_2|$，轨迹是线段 $F_1F_2$。②两分母相等，表示圆。③ $9>5$，焦点在 $y$ 轴上。④由 $b^2+c^2=a^2$ 可得。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $F_1(-3,0)$，$F_2(3,0)$，动点 $P$ 满足 $|PF_1|+|PF_2|=10$，则点 $P$ 的轨迹方程为 $\\dfrac{x^2}{25}+\\dfrac{y^2}{k}=1$，其中 $k=$ ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "25-9",
+     "explain": "$2a=10>6=|F_1F_2|$，轨迹是椭圆，$a=5$，$c=3$，$b^2=25-9=16$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设 $F_1,F_2$ 是椭圆 $\\dfrac{y^2}{25}+\\dfrac{x^2}{16}=1$ 的两个焦点，$P$ 是椭圆上一点，则 $\\triangle PF_1F_2$ 的周长为",
+     "choices": [
+      "$16$",
+      "$18$",
+      "$20$",
+      "$13$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "16",
+      "18",
+      "20",
+      "13"
+     ],
+     "verify": "2*5+2*3",
+     "explain": "$a=5$，$c=\\sqrt{25-16}=3$。周长 $=|PF_1|+|PF_2|+|F_1F_2|=2a+2c=16$。注意这不是过焦点的弦围成的三角形，不是 $4a$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $\\triangle ABC$ 的顶点 $B(-4,0)$，$C(4,0)$，周长为 $18$，则顶点 $A$ 的轨迹方程是",
+     "choices": [
+      "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1(y\\ne0)$",
+      "$\\dfrac{x^2}{25}+\\dfrac{y^2}{9}=1$",
+      "$\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1(y\\ne0)$",
+      "$\\dfrac{y^2}{25}+\\dfrac{x^2}{9}=1(x\\ne0)$"
+     ],
+     "answer": 0,
+     "explain": "$|AB|+|AC|=18-8=10>8$，$A$ 在以 $B,C$ 为焦点的椭圆上，$a=5$，$c=4$，$b^2=9$。$A$ 在 $x$ 轴上时三点共线，构不成三角形，要去掉 $y=0$ 的两点。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "椭圆 $\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1$ 上一点 $P$ 到左焦点 $F_1$ 的距离为 $2$，$M$ 是线段 $PF_1$ 的中点，$O$ 为原点，则 $|OM|=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "(10-2)/Integer(2)",
+     "explain": "$|PF_2|=2a-2=8$。$O$ 是 $F_1F_2$ 的中点，$M$ 是 $PF_1$ 的中点，$OM$ 是 $\\triangle PF_1F_2$ 的中位线，$|OM|=\\frac12|PF_2|=4$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "中心在原点、焦点在坐标轴上的椭圆经过点 $(2,\\sqrt2)$ 和 $(\\sqrt6,1)$，其方程为 $\\dfrac{x^2}{m}+\\dfrac{y^2}{n}=1$，则 $m,n$ 依次为 ____（逗号隔开）",
+     "answer": "8,4",
+     "answerKind": "tuple",
+     "verify": "(lambda s: [1/s[a], 1/s[b]])(solve([4*a+2*b-1, 6*a+b-1], [a, b]))",
+     "explain": "设 $px^2+qy^2=1$，代入得 $4p+2q=1$，$6p+q=1$，解得 $p=\\frac18$，$q=\\frac14$。所以 $m=8$，$n=4$，焦点在 $x$ 轴上。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "$P$ 为椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 上的动点，$F_1,F_2$ 为它的两个焦点，则 $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}$ 的最大值为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "4/Integer(4)+2",
+     "explain": "设 $P(x,y)$，$\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}=(-1-x)(1-x)+y^2=x^2+y^2-1$。由 $y^2=3-\\frac34x^2$ 得原式 $=\\frac14x^2+2$，$x^2\\le4$，最大值为 $3$（在长轴端点取到）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）已知 $F_1,F_2$ 是椭圆 $C:\\dfrac{x^2}{16}+\\dfrac{y^2}{12}=1$ 的左、右焦点，$P$ 是 $C$ 上一点，则",
+     "choices": [
+      "焦距为 $4$",
+      "$|PF_1|\\cdot|PF_2|$ 的最大值为 $16$",
+      "存在点 $P$，使 $PF_1\\perp PF_2$",
+      "$\\triangle PF_1F_2$ 面积的最大值为 $4\\sqrt3$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$a=4$，$b=2\\sqrt3$，$c=2$。A：$2c=4$。B：$|PF_1|\\cdot|PF_2|\\le\\left(\\frac{|PF_1|+|PF_2|}{2}\\right)^2=16$，在短轴端点取等。C：$PF_1\\perp PF_2$ 要求 $P$ 在圆 $x^2+y^2=4$ 上，但椭圆上的点到原点的距离至少为 $b=2\\sqrt3>2$，不存在。D：面积 $=\\frac12\\cdot2c\\cdot|y_P|\\le c\\cdot b=4\\sqrt3$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知圆 $C_1:(x+1)^2+y^2=1$ 和圆 $C_2:(x-1)^2+y^2=25$。动圆 $P$ 与圆 $C_1$ 外切，与圆 $C_2$ 内切，记动圆圆心 $P$ 的轨迹为曲线 $E$。",
+     "parts": [
+      {
+       "stem": "(1) 设动圆半径为 $r$，则 $|PC_1|+|PC_2|=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "(1)+(5)"
+      },
+      {
+       "stem": "(2) 曲线 $E$ 的方程为 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$，则 $a^2,b^2$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "9,8",
+       "answerKind": "tuple",
+       "verify": "[9, 9-1]"
+      },
+      {
+       "stem": "(3) $Q$ 是 $E$ 上一点，则 $\\triangle QC_1C_2$ 面积的最大值为 ____",
+       "type": "fill",
+       "answer": "2*sqrt(2)",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*2*sqrt(8)"
+      }
+     ],
+     "answer": [
+      "6",
+      "9,8",
+      "2*sqrt(2)"
+     ],
+     "explain": "(1) 外切：$|PC_1|=r+1$；内切：$|PC_2|=5-r$。相加得 $6$，与 $r$ 无关。(2) $6>|C_1C_2|=2$，轨迹是以 $C_1,C_2$ 为焦点的椭圆，$a=3$，$c=1$，$b^2=8$。(3) 底边 $|C_1C_2|=2$，高最大为 $b=2\\sqrt2$，面积最大 $\\frac12\\times2\\times2\\sqrt2=2\\sqrt2$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "椭圆 $\\dfrac{x^2}{{A2}}+\\dfrac{y^2}{{B2}}=1$ 上一点 $P$ 到左焦点的距离为 ${d}$，则 $P$ 到右焦点的距离为 ____",
+     "vars": {
+      "a": [
+       4,
+       9
+      ],
+      "b": [
+       2,
+       3
+      ],
+      "s": [
+       0,
+       3
+      ],
+      "g": {
+       "choose": [
+        -1,
+        1
+       ]
+      }
+     },
+     "where": "s^2 <= a^2-b^2",
+     "let": {
+      "A2": "a^2",
+      "B2": "b^2",
+      "d": "a+g*s"
+     },
+     "answer": "2*a-d",
+     "answerKind": "number",
+     "explain": "两段距离之和等于 $2a=2\\times{a}$，所以另一段是 $2\\times{a}-{d}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "椭圆 $\\dfrac{x^2}{{P}}+\\dfrac{y^2}{{Q}}=1$ 的焦点坐标是",
+     "vars": {
+      "b": [
+       1,
+       6
+      ],
+      "c": [
+       1,
+       6
+      ],
+      "w": [
+       0,
+       1
+      ]
+     },
+     "where": "b != c",
+     "let": {
+      "P": "w==0 ? b^2+c^2 : b^2",
+      "Q": "w==0 ? b^2 : b^2+c^2",
+      "X": "w==0 ? c : 0",
+      "Y": "w==0 ? 0 : c",
+      "X2": "w==0 ? -c : 0",
+      "Y2": "w==0 ? 0 : -c",
+      "U": "w==0 ? b : 0",
+      "V": "w==0 ? 0 : b",
+      "U2": "w==0 ? -b : 0",
+      "V2": "w==0 ? 0 : -b"
+     },
+     "choices": [
+      "$({X},{Y})$ 和 $({X2},{Y2})$",
+      "$({Y},{X})$ 和 $({Y2},{X2})$",
+      "$({U},{V})$ 和 $({U2},{V2})$"
+     ],
+     "explain": "分母大的那一项对应的轴上有焦点，$c^2=$ 大分母 $-$ 小分母。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "焦点在 $x$ 轴上的椭圆，焦距为 ${c2}$，且经过点 $\\left({x0:tex},{y0:tex}\\right)$，则 $a^2=$ ____",
+     "vars": {
+      "k": [
+       0,
+       7
+      ],
+      "g": {
+       "choose": [
+        -1,
+        1
+       ]
+      },
+      "h": {
+       "choose": [
+        -1,
+        1
+       ]
+      }
+     },
+     "let": {
+      "a": "k<2 ? 5 : (k<4 ? 13 : (k<6 ? 10 : 17))",
+      "b": "k==0 ? 4 : (k==1 ? 3 : (k==2 ? 12 : (k==3 ? 5 : (k==4 ? 8 : (k==5 ? 6 : (k==6 ? 15 : 8))))))",
+      "c2": "2*(k==0 ? 3 : (k==1 ? 4 : (k==2 ? 5 : (k==3 ? 12 : (k==4 ? 6 : (k==5 ? 8 : (k==6 ? 8 : 15)))))))",
+      "x0": "g*3*a/5",
+      "y0": "h*4*b/5"
+     },
+     "answer": "a^2",
+     "answerKind": "number",
+     "explain": "设 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{a^2-c^2}=1$，把点代入得关于 $a^2$ 的方程，舍去 $a^2\\le c^2$ 的根。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "$\\triangle ABC$ 中，$B(-{c},0)$，$C({c},0)$，周长为 ${L}$，则顶点 $A$ 的轨迹方程为 $\\dfrac{x^2}{m}+\\dfrac{y^2}{n}=1(y\\ne0)$，其中 $n=$ ____",
+     "vars": {
+      "c": [
+       1,
+       6
+      ],
+      "a": [
+       2,
+       10
+      ]
+     },
+     "where": "a > c",
+     "let": {
+      "L": "2*a+2*c"
+     },
+     "answer": "a^2-c^2",
+     "answerKind": "number",
+     "explain": "$|AB|+|AC|={L}-2\\times{c}=2a$，所以 $a={a}$，$n=b^2=a^2-c^2$。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g11au03p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "把 b 拖小：椭圆怎样变扁",
+     "body": "先让 $a=5$ 不动，只拖 $b$。\n\n$b$ 从接近 $5$ 往下拖：两个焦点从中心慢慢往外跑，椭圆被\"压扁\"。因为 $c=\\sqrt{a^2-b^2}$，$b$ 越小 $c$ 越大，$e=\\dfrac ca$ 就越接近 $1$。\n\n$b$ 拖到接近 $5$：两个焦点几乎重合在中心，椭圆几乎是圆，$e$ 接近 $0$。\n\n再试试同时把 $a,b$ 都放大一倍（如 $a=4,b=3$ 换成 $a=8,b=6$）：椭圆变大，但**形状完全一样**，焦点位置也按比例变，$e$ 不变。\n\n所以：**离心率只由 $\\dfrac ba$ 决定**，$e^2=1-\\left(\\dfrac ba\\right)^2$。$\\dfrac ba$ 越小越扁。",
+     "explore": {
+      "kind": "conic",
+      "type": "ellipse",
+      "a": 5,
+      "b": 4,
+      "show": [
+       "foci"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "下列椭圆中，最扁的是",
+      "choices": [
+       "$\\dfrac{x^2}{16}+\\dfrac{y^2}{7}=1$",
+       "$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$",
+       "$\\dfrac{x^2}{9}+\\dfrac{y^2}{8}=1$",
+       "$\\dfrac{x^2}{25}+\\dfrac{y^2}{24}=1$"
+      ],
+      "answer": 0,
+      "explain": "四个离心率依次是 $\\frac34,\\frac12,\\frac13,\\frac15$，$\\frac34$ 最大，所以第一个最扁。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "焦半径公式：最大、最小值从哪来",
+     "body": "设 $P(x_0,y_0)$ 在 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ 上，左焦点 $F_1(-c,0)$。\n$$|PF_1|^2=(x_0+c)^2+y_0^2=(x_0+c)^2+b^2-\\frac{b^2}{a^2}x_0^2.$$\n把 $b^2=a^2-c^2$ 代入，整理得\n$$|PF_1|^2=\\frac{c^2}{a^2}x_0^2+2cx_0+a^2=\\left(a+\\frac ca x_0\\right)^2.$$\n因为 $|x_0|\\le a$，$a+ex_0\\ge a-c>0$，所以 $|PF_1|=a+ex_0$，同理 $|PF_2|=a-ex_0$。\n\n由这两个式子立刻得到：\n- $x_0$ 从 $-a$ 变到 $a$，$|PF_1|$ 从 $a-c$ 增到 $a+c$，**最值在长轴端点取到**；\n- $e$ 越大，同一椭圆上点到焦点的距离变化越剧烈，也说明了 $e$ 刻画扁的程度；\n- 已知焦半径求点的横坐标，一步就能写出来。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "离心率范围：等号要不要",
+     "body": "题目：椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 上存在点 $P$，使 $\\angle F_1PF_2=90^\\circ$，求离心率的范围。\n\n小明：$\\angle F_1PF_2=90^\\circ$ 说明 $P$ 在以 $F_1F_2$ 为直径的圆 $x^2+y^2=c^2$ 上，要与椭圆有交点，需 $c>b$，所以 $c^2>a^2-c^2$，$e\\in\\left(\\dfrac{\\sqrt2}{2},1\\right)$。\n\n**错在哪？** $c=b$ 时，圆正好经过短轴端点，交点存在，这时 $\\angle F_1PF_2=90^\\circ$ 恰好成立。正确条件是 $c\\ge b$，答案 $e\\in\\left[\\dfrac{\\sqrt2}{2},1\\right)$。\n\n**怎么避免**：$\\angle F_1PF_2$ 在短轴端点处最大。\"存在 $P$ 使角等于 $\\theta$\" 就是\"最大角 $\\ge\\theta$\"，相切、恰好过端点这类临界情况都要代回去检查。",
+     "check": {
+      "type": "choice",
+      "stem": "椭圆上存在点 $P$ 使 $\\angle F_1PF_2=120^\\circ$，则离心率的取值范围是",
+      "choices": [
+       "$\\left[\\frac{\\sqrt3}{2},1\\right)$",
+       "$\\left(\\frac{\\sqrt3}{2},1\\right)$",
+       "$\\left(0,\\frac{\\sqrt3}{2}\\right]$",
+       "$\\left[\\frac12,1\\right)$"
+      ],
+      "answer": 0,
+      "explain": "$\\angle F_1PF_2$ 在短轴端点 $B$ 处最大，只需 $\\angle F_1BF_2\\ge120^\\circ$，即 $\\sin\\frac{\\angle F_1BF_2}{2}=\\frac ca\\ge\\sin60^\\circ=\\frac{\\sqrt3}{2}$，等号可以取到。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}{25}=1$ 的离心率和焦点坐标分别是",
+     "choices": [
+      "$\\dfrac35$，$(0,\\pm3)$",
+      "$\\dfrac35$，$(\\pm3,0)$",
+      "$\\dfrac45$，$(0,\\pm4)$",
+      "$\\dfrac34$，$(0,\\pm3)$"
+     ],
+     "answer": 0,
+     "explain": "$25>16$，焦点在 $y$ 轴上，$a=5$，$c=3$，$e=\\frac35$，焦点 $(0,\\pm3)$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "椭圆 $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$ 的短轴长为 $2$。",
+      "椭圆的离心率越大，椭圆越扁。",
+      "椭圆 $\\dfrac{x^2}{4}+y^2=1$ 与 $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$ 的离心率相等。",
+      "椭圆上到中心距离最近的点是长轴的端点。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "①短轴长 $2b=4$。③两个椭圆的 $\\frac ba$ 都是 $\\frac12$，形状相同。④到中心最近的是短轴端点，距离为 $b$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "椭圆 $x^2+4y^2=16$ 的离心率为 ____",
+     "answer": "sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "sqrt(16-4)/4",
+     "explain": "化为 $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$，$a=4$，$c=\\sqrt{12}=2\\sqrt3$，$e=\\frac{\\sqrt3}{2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "椭圆的一个焦点 $F$ 与短轴的两个端点 $B_1,B_2$ 构成 $\\angle B_1FB_2=120^\\circ$，则椭圆的离心率为",
+     "choices": [
+      "$\\dfrac12$",
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$\\dfrac{\\sqrt2}{2}$",
+      "$\\dfrac{\\sqrt3}{3}$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "1/2",
+      "sqrt(3)/2",
+      "sqrt(2)/2",
+      "sqrt(3)/3"
+     ],
+     "verify": "cos(pi/3)",
+     "explain": "在直角三角形 $OFB_1$ 中，$\\angle OFB_1=60^\\circ$，$|FB_1|=a$，$|OF|=c$，所以 $e=\\frac ca=\\cos60^\\circ=\\frac12$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "中心在原点、焦点在 $x$ 轴上的椭圆，长轴长为 $12$，一个焦点与短轴两端点的连线互相垂直，则椭圆方程为 $\\dfrac{x^2}{m}+\\dfrac{y^2}{n}=1$，$m,n$ 依次为 ____（逗号隔开）",
+     "answer": "36,18",
+     "answerKind": "tuple",
+     "verify": "[36, 36/Integer(2)]",
+     "explain": "连线互相垂直，等腰直角三角形中 $b=c$，于是 $a^2=2b^2$。$a=6$，$b^2=18$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac12$，且经过点 $\\left(1,\\dfrac32\\right)$，则它的长轴长为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "2*sqrt([s for s in solve(1/a+Rational(9,4)/(Rational(3,4)*a)-1, a)][0])",
+     "explain": "$e=\\frac12$ 得 $b^2=\\frac34a^2$。代入点：$\\frac1{a^2}+\\frac{9/4}{\\frac34a^2}=1$，即 $\\frac{4}{a^2}=1$，$a=2$，长轴长 $4$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）关于椭圆 $C_1:\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$ 与曲线 $C_2:\\dfrac{x^2}{9-k}+\\dfrac{y^2}{4-k}=1(0<k<4)$，下列说法正确的是",
+     "choices": [
+      "焦距相等",
+      "离心率相等",
+      "长轴长相等",
+      "有相同的焦点"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "$C_2$ 中 $9-k>4-k>0$，焦点在 $x$ 轴上，$c^2=(9-k)-(4-k)=5$，与 $C_1$ 相同，所以焦距、焦点都相同。长轴长 $2\\sqrt{9-k}\\ne6$，离心率 $\\frac{\\sqrt5}{\\sqrt{9-k}}\\ne\\frac{\\sqrt5}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点为 $F_1,F_2$，过 $F_1$ 且垂直于 $x$ 轴的直线交椭圆于 $A,B$。若 $\\triangle ABF_2$ 是正三角形，则离心率 $e=$ ____",
+     "answer": "sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "[s for s in solve(sqrt(3)*t**2+2*t-sqrt(3), t) if s > 0][0]",
+     "explain": "$|AF_1|=\\frac{b^2}{a}$，$|F_1F_2|=2c$。正三角形中 $\\tan30^\\circ=\\frac{|AF_1|}{|F_1F_2|}$，得 $\\sqrt3b^2=2ac$，即 $\\sqrt3(a^2-c^2)=2ac$，$\\sqrt3e^2+2e-\\sqrt3=0$，取正根 $e=\\frac{\\sqrt3}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "$F_1,F_2$ 是椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点。若椭圆上存在点 $P$ 使 $|PF_1|=2|PF_2|$，则离心率的取值范围是 ____",
+     "answer": "[1/3,1)",
+     "answerKind": "interval",
+     "explain": "$|PF_1|+|PF_2|=2a$，得 $|PF_2|=\\frac{2a}{3}$。而 $a-c\\le|PF_2|\\le a+c$，只需 $\\frac{2a}3\\ge a-c$，即 $c\\ge\\frac a3$，$e\\ge\\frac13$。又 $e<1$，所以 $e\\in\\left[\\frac13,1\\right)$（$e=\\frac13$ 时 $P$ 是右顶点）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac{\\sqrt2}{2}$，右焦点为 $F_2(1,0)$，左焦点为 $F_1$，$P$ 是 $C$ 上的动点。",
+     "parts": [
+      {
+       "stem": "(1) $a^2,b^2$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "2,1",
+       "answerKind": "tuple",
+       "verify": "[2, 1]"
+      },
+      {
+       "stem": "(2) $|PF_2|$ 的最大值为 ____",
+       "type": "fill",
+       "answer": "sqrt(2)+1",
+       "answerKind": "number",
+       "verify": "sqrt(2)+1"
+      },
+      {
+       "stem": "(3) $\\triangle PF_1F_2$ 面积的最大值为 ____",
+       "type": "fill",
+       "answer": "1",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*2*1"
+      },
+      {
+       "stem": "(4) 使 $\\angle F_1PF_2=90^\\circ$ 的点 $P$ 共有 ____ 个",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "2"
+      }
+     ],
+     "answer": [
+      "2,1",
+      "sqrt(2)+1",
+      "1",
+      "2"
+     ],
+     "explain": "(1) $c=1$，$a=\\sqrt2$，$b=1$。(2) 最大值 $a+c=\\sqrt2+1$，在左顶点取到。(3) 面积 $=c\\cdot|y_P|\\le cb=1$。(4) $b=c=1$，圆 $x^2+y^2=1$ 与椭圆只在短轴两端点相交，所以只有 $2$ 个。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "椭圆 $\\dfrac{x^2}{{P}}+\\dfrac{y^2}{{Q}}=1$ 上的点到焦点距离的最小值为 ____",
+     "vars": {
+      "s": [
+       1,
+       4
+      ],
+      "k": [
+       0,
+       1
+      ],
+      "w": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "a": "5*s",
+      "c": "s*(k==0 ? 3 : 4)",
+      "b": "s*(k==0 ? 4 : 3)",
+      "P": "w==0 ? a^2 : b^2",
+      "Q": "w==0 ? b^2 : a^2"
+     },
+     "answer": "a-c",
+     "answerKind": "number",
+     "explain": "先看大分母定 $a={a}$，再算 $c={c}$，最小值是 $a-c$，在离焦点近的长轴端点处取到。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "椭圆的短轴长与焦距之比为 ${b}:{c}$，则它的离心率为",
+     "vars": {
+      "k": [
+       0,
+       7
+      ]
+     },
+     "let": {
+      "a": "k<2 ? 5 : (k<4 ? 13 : (k<6 ? 17 : 25))",
+      "b": "k==0 ? 4 : (k==1 ? 3 : (k==2 ? 12 : (k==3 ? 5 : (k==4 ? 15 : (k==5 ? 8 : (k==6 ? 24 : 7))))))",
+      "c": "k==0 ? 3 : (k==1 ? 4 : (k==2 ? 5 : (k==3 ? 12 : (k==4 ? 8 : (k==5 ? 15 : (k==6 ? 7 : 24))))))"
+     },
+     "choices": [
+      "=c/a",
+      "=b/a",
+      "=c/b"
+     ],
+     "explain": "设 $b={b}t$，$c={c}t$，则 $a=\\sqrt{b^2+c^2}={a}t$，$e=\\frac ca$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "$F_1,F_2$ 是椭圆的左、右焦点，若椭圆上存在点 $P$ 使 $|PF_1|={k}|PF_2|$，则离心率 $e$ 的最小值为 ____",
+     "vars": {
+      "k": [
+       2,
+       9
+      ]
+     },
+     "answer": "(k-1)/(k+1)",
+     "answerKind": "number",
+     "explain": "$|PF_2|=\\frac{2a}{{k}+1}$，需 $\\frac{2a}{{k}+1}\\ge a-c$，得 $e\\ge\\frac{{k}-1}{{k}+1}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "中心在原点、焦点在 $x$ 轴上的椭圆，长轴长为 ${L}$，离心率为 ${e:tex}$，则 $b^2=$ ____",
+     "vars": {
+      "s": [
+       1,
+       4
+      ],
+      "k": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "a": "5*s",
+      "c": "s*(k==0 ? 3 : 4)",
+      "L": "2*a",
+      "e": "c/a"
+     },
+     "answer": "a^2-c^2",
+     "answerKind": "number",
+     "explain": "$a={a}$，$c=ae={c}$，$b^2=a^2-c^2$。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g11au03p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看差不变，看渐近线怎么转",
+     "body": "图上是双曲线 $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$，$a=3$，$b=4$，$c=5$。\n\n**先拖点 $P$** 在右支上移动：$|PF_1|$ 和 $|PF_2|$ 都在变，但 $|PF_1|-|PF_2|$ 始终是 $6=2a$。把 $P$ 拖到左支，差变成 $-6$。所以定义里要写\"差的**绝对值**\"，两支合起来才是整条双曲线。\n\n**再拖 $b$**（$a$ 不动）：$b$ 变大，渐近线 $y=\\pm\\dfrac bax$ 变陡，双曲线\"张开\"得更大，焦点也往外跑。由 $c^2=a^2+b^2$，$e^2=1+\\left(\\dfrac ba\\right)^2$，**开口越大，$e$ 越大**。\n\n注意和椭圆对照：椭圆是 $a^2=b^2+c^2$（$a$ 最大），双曲线是 $c^2=a^2+b^2$（$c$ 最大）。",
+     "explore": {
+      "kind": "conic",
+      "type": "hyperbola",
+      "a": 3,
+      "b": 4,
+      "show": [
+       "foci",
+       "sum",
+       "asym"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "双曲线 $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ 左支上一点 $P$，则 $|PF_1|-|PF_2|=$（$F_1,F_2$ 为左、右焦点）",
+      "choices": [
+       "$-6$",
+       "$6$",
+       "$10$",
+       "$-10$"
+      ],
+      "answer": 0,
+      "explain": "左支上的点离左焦点更近，$|PF_2|-|PF_1|=2a=6$，所以 $|PF_1|-|PF_2|=-6$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "渐近线是怎么来的",
+     "body": "从 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ 解出第一象限的部分：\n$$y=\\frac bax\\sqrt{1-\\frac{a^2}{x^2}}.$$\n$x$ 越大，$\\dfrac{a^2}{x^2}$ 越接近 $0$，根号越接近 $1$，曲线就越贴近直线 $y=\\dfrac bax$；但根号总小于 $1$，所以曲线**永远在直线下方，不相交**。这就是渐近线。\n\n两个由此得到的实用结论：\n- **快速写渐近线**：把方程右边的 $1$ 换成 $0$，$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=0$，因式分解就是两条渐近线。焦点在 $y$ 轴上也照样成立，不用死记 $\\pm\\dfrac ab$。\n- **共渐近线的双曲线**都可以写成 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=\\lambda(\\lambda\\ne0)$，$\\lambda>0$ 焦点在 $x$ 轴上，$\\lambda<0$ 在 $y$ 轴上。\n\n另外，焦点 $(c,0)$ 到 $bx-ay=0$ 的距离 $=\\dfrac{bc}{\\sqrt{a^2+b^2}}=b$，所以焦点到渐近线的距离恰好是 $b$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "只给渐近线，焦点在哪条轴上？",
+     "body": "题目：双曲线的一条渐近线方程为 $y=2x$，求离心率。\n\n小明：$\\dfrac ba=2$，$e=\\sqrt{1+\\dfrac{b^2}{a^2}}=\\sqrt5$。\n\n**错在哪？** 题目没说焦点在哪条轴上。若焦点在 $y$ 轴上，渐近线是 $y=\\pm\\dfrac abx$，这时 $\\dfrac ab=2$，$\\dfrac{b^2}{a^2}=\\dfrac14$，$e=\\dfrac{\\sqrt5}{2}$。正确答案是 $\\sqrt5$ 或 $\\dfrac{\\sqrt5}{2}$。\n\n**怎么避免**：\n- 只知道渐近线时，设 $x^2-\\dfrac{y^2}{4}=\\lambda(\\lambda\\ne0)$，按 $\\lambda$ 的正负分两种情况；\n- 记住渐近线斜率 $k$ 与离心率的关系：焦点在 $x$ 轴上 $e^2=1+k^2$，在 $y$ 轴上 $e^2=1+\\dfrac1{k^2}$。",
+     "check": {
+      "type": "fill",
+      "stem": "双曲线的渐近线方程为 $y=\\pm\\dfrac34x$，则它的离心率的所有可能值为 ____（逗号隔开）",
+      "answer": "5/4,5/3",
+      "answerKind": "set",
+      "verify": "[sqrt(1+Rational(9,16)), sqrt(1+Rational(16,9))]",
+      "explain": "焦点在 $x$ 轴上：$e^2=1+\\frac9{16}$，$e=\\frac54$；焦点在 $y$ 轴上：$e^2=1+\\frac{16}9$，$e=\\frac53$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "双曲线 $\\dfrac{y^2}{16}-\\dfrac{x^2}{9}=1$ 的焦点坐标是",
+     "choices": [
+      "$(0,\\pm5)$",
+      "$(\\pm5,0)$",
+      "$(0,\\pm\\sqrt7)$",
+      "$(\\pm\\sqrt7,0)$"
+     ],
+     "answer": 0,
+     "explain": "$y^2$ 项系数为正，焦点在 $y$ 轴上；$c^2=16+9=25$，焦点 $(0,\\pm5)$。用椭圆的 $c^2=a^2-b^2$ 就会错成 $\\sqrt7$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "双曲线 $\\dfrac{x^2}{4}-\\dfrac{y^2}{9}=1$ 中，$a=2$，$b=3$，$c=\\sqrt5$。",
+      "双曲线的离心率一定大于 $1$。",
+      "等轴双曲线 $x^2-y^2=1$ 的两条渐近线互相垂直。",
+      "平面内到两个定点的距离之差为常数的点的轨迹是双曲线。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "①$c^2=a^2+b^2=13$，$c=\\sqrt{13}$。③渐近线 $y=\\pm x$，斜率之积为 $-1$。④要求距离之差的**绝对值**为常数，且常数小于两定点间距离；只写“差”只能得到一支。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{9}=1(a>0)$ 的一个焦点为 $(5,0)$，则 $a=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "sqrt(25-9)",
+     "explain": "$c=5$，$a^2=c^2-b^2=25-9=16$，$a=4$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "与双曲线 $\\dfrac{x^2}{4}-y^2=1$ 有相同的渐近线，且经过点 $(2,2)$ 的双曲线方程为 $\\dfrac{y^2}{m}-\\dfrac{x^2}{n}=1$，则 $m,n$ 依次为 ____（逗号隔开）",
+     "answer": "3,12",
+     "answerKind": "tuple",
+     "verify": "[3, 12]",
+     "explain": "设 $\\frac{x^2}{4}-y^2=\\lambda$，代入 $(2,2)$ 得 $\\lambda=1-4=-3$。方程 $\\frac{x^2}{4}-y^2=-3$，即 $\\frac{y^2}{3}-\\frac{x^2}{12}=1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的离心率为 $2$，则它的渐近线方程为",
+     "choices": [
+      "$y=\\pm\\sqrt3x$",
+      "$y=\\pm\\dfrac{\\sqrt3}{3}x$",
+      "$y=\\pm2x$",
+      "$y=\\pm\\dfrac12x$"
+     ],
+     "answer": 0,
+     "explain": "$e^2=1+\\frac{b^2}{a^2}=4$，$\\frac ba=\\sqrt3$，渐近线 $y=\\pm\\sqrt3x$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "$P$ 是双曲线 $\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$ 上一点，$F_1,F_2$ 是焦点，且 $\\angle F_1PF_2=90^\\circ$，则 $\\triangle F_1PF_2$ 的面积为 ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "((10**2-6**2)/Integer(2))/2",
+     "explain": "设 $|PF_1|=m$，$|PF_2|=n$，$|m-n|=6$，$m^2+n^2=(2c)^2=100$。所以 $2mn=100-36=64$，面积 $\\frac12mn=16$。（一般地，双曲线焦点三角形面积为 $\\frac{b^2}{\\tan\\frac\\theta2}$。）",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）已知双曲线 $C:\\dfrac{x^2}{4}-\\dfrac{y^2}{5}=1$ 的左、右焦点为 $F_1,F_2$，点 $P$ 在 $C$ 的右支上，则",
+     "choices": [
+      "离心率为 $\\dfrac32$",
+      "$|PF_1|-|PF_2|=4$",
+      "$|PF_2|$ 的最小值为 $1$",
+      "渐近线方程为 $y=\\pm\\dfrac{2\\sqrt5}{5}x$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$a=2$，$b=\\sqrt5$，$c=3$。$e=\\frac32$；右支上 $|PF_1|-|PF_2|=2a=4$；右支上的点到右焦点的最小距离为 $c-a=1$（在右顶点）。渐近线是 $y=\\pm\\frac{\\sqrt5}{2}x$，D 把 $\\frac ba$ 写反了。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的右焦点为 $F$，过 $F$ 作一条渐近线的垂线，垂足为 $M$，$O$ 为原点。若 $|FM|=2|OM|$，则离心率为",
+     "choices": [
+      "$\\sqrt5$",
+      "$\\sqrt3$",
+      "$2$",
+      "$\\dfrac{\\sqrt5}{2}$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "sqrt(5)",
+      "sqrt(3)",
+      "2",
+      "sqrt(5)/2"
+     ],
+     "verify": "sqrt(1+2**2)",
+     "explain": "焦点到渐近线的距离 $|FM|=b$，而 $|OF|=c$，所以 $|OM|=\\sqrt{c^2-b^2}=a$。由 $b=2a$ 得 $e^2=1+4=5$，$e=\\sqrt5$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "$F_1,F_2$ 是双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点。若右支上存在点 $P$ 使 $|PF_1|=3|PF_2|$，则离心率的取值范围是 ____",
+     "answer": "(1,2]",
+     "answerKind": "interval",
+     "explain": "$|PF_1|-|PF_2|=2|PF_2|=2a$，$|PF_2|=a$。右支上的点满足 $|PF_2|\\ge c-a$，所以 $a\\ge c-a$，$c\\le2a$，$e\\le2$。又 $e>1$，得 $(1,2]$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的离心率为 $\\dfrac{\\sqrt5}{2}$，且经过点 $(2\\sqrt2,1)$，$F_1,F_2$ 为它的左、右焦点。",
+     "parts": [
+      {
+       "stem": "(1) $a^2,b^2$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "4,1",
+       "answerKind": "tuple",
+       "verify": "[4, 1]"
+      },
+      {
+       "stem": "(2) 斜率为正的那条渐近线方程为 $y=$ ____",
+       "type": "fill",
+       "answer": "x/2",
+       "answerKind": "expr",
+       "verify": "x/2"
+      },
+      {
+       "stem": "(3) 点 $P$ 在 $C$ 上且 $|PF_1|=5$，则 $|PF_2|$ 的所有可能值为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "1,9",
+       "answerKind": "set",
+       "verify": "[1, 9]"
+      },
+      {
+       "stem": "(4) 若点 $Q$ 在 $C$ 上且 $\\angle F_1QF_2=60^\\circ$，则 $\\triangle F_1QF_2$ 的面积为 ____",
+       "type": "fill",
+       "answer": "sqrt(3)",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*4*sin(pi/3)"
+      }
+     ],
+     "answer": [
+      "4,1",
+      "x/2",
+      "1,9",
+      "sqrt(3)"
+     ],
+     "explain": "(1) $e^2=1+\\frac{b^2}{a^2}=\\frac54$，$a^2=4b^2$；代入点 $\\frac{8}{4b^2}-\\frac1{b^2}=1$，$b^2=1$，$a^2=4$。(2) $y=\\frac12x$。(3) $\\big||PF_1|-|PF_2|\\big|=4$，$|PF_2|=1$ 或 $9$。$c-a=\\sqrt5-2<1$，两个值都能取到（分别在右支、左支上），这次一个都不能舍。(4) 设两边为 $m,n$，$(m-n)^2=16$，$m^2+n^2-mn=4c^2=20$，得 $mn=4$，面积 $\\frac12\\cdot4\\cdot\\sin60^\\circ=\\sqrt3$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "双曲线 $\\dfrac{y^2}{{A2}}-\\dfrac{x^2}{{B2}}=1$ 的焦距为 ____",
+     "vars": {
+      "k": [
+       0,
+       7
+      ]
+     },
+     "let": {
+      "a": "k==0 ? 3 : (k==1 ? 4 : (k==2 ? 5 : (k==3 ? 12 : (k==4 ? 6 : (k==5 ? 8 : (k==6 ? 8 : 15))))))",
+      "b": "k==0 ? 4 : (k==1 ? 3 : (k==2 ? 12 : (k==3 ? 5 : (k==4 ? 8 : (k==5 ? 6 : (k==6 ? 15 : 8))))))",
+      "A2": "a^2",
+      "B2": "b^2",
+      "c": "k<2 ? 5 : (k<4 ? 13 : (k<6 ? 10 : 17))"
+     },
+     "answer": "2*c",
+     "answerKind": "number",
+     "explain": "双曲线中 $c^2=a^2+b^2={A2}+{B2}$，$c={c}$，焦距 $2c$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "双曲线 $\\dfrac{{U}^2}{{A2}}-\\dfrac{{V}^2}{{B2}}=1$ 的渐近线方程是",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "w": [
+       0,
+       1
+      ]
+     },
+     "where": "a != b",
+     "let": {
+      "U": "w==0 ? \"x\" : \"y\"",
+      "V": "w==0 ? \"y\" : \"x\"",
+      "A2": "a^2",
+      "B2": "b^2",
+      "r": "w==0 ? b/a : a/b",
+      "r2": "w==0 ? a/b : b/a",
+      "r3": "w==0 ? b^2/a^2 : a^2/b^2"
+     },
+     "choices": [
+      "$y=\\pm{r:tex}x$",
+      "$y=\\pm{r2:tex}x$",
+      "$y=\\pm{r3:tex}x$"
+     ],
+     "explain": "把右边的 $1$ 换成 $0$：$\\frac{{U}^2}{{A2}}=\\frac{{V}^2}{{B2}}$，开方后解出 $y$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "$F_1,F_2$ 是双曲线的左、右焦点，若右支上存在点 $P$ 使 $|PF_1|={k}|PF_2|$，则离心率 $e$ 的最大值为 ____",
+     "vars": {
+      "k": [
+       2,
+       9
+      ]
+     },
+     "answer": "(k+1)/(k-1)",
+     "answerKind": "number",
+     "explain": "$({k}-1)|PF_2|=2a$，$|PF_2|=\\frac{2a}{{k}-1}\\ge c-a$，得 $e\\le\\frac{{k}+1}{{k}-1}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "与双曲线 $\\dfrac{x^2}{{A2}}-\\dfrac{y^2}{{B2}}=1$ 有相同渐近线、且经过点 $({x0},{y0})$ 的双曲线方程可写成 $\\dfrac{x^2}{{A2}}-\\dfrac{y^2}{{B2}}=\\lambda$，则 $\\lambda=$ ____",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "b": [
+       2,
+       5
+      ],
+      "x0": [
+       -6,
+       6
+      ],
+      "y0": [
+       -6,
+       6
+      ]
+     },
+     "let": {
+      "A2": "a^2",
+      "B2": "b^2",
+      "lam": "x0^2/a^2-y0^2/b^2"
+     },
+     "where": "lam != 0 and a != b",
+     "answer": "lam",
+     "answerKind": "number",
+     "explain": "把点代入左边即得 $\\lambda$；$\\lambda>0$ 时焦点在 $x$ 轴上，$\\lambda<0$ 时在 $y$ 轴上。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g11au03p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "到焦点的距离 = 到准线的距离",
+     "body": "图上是抛物线 $y^2=2px$，开始 $p=2$，焦点 $F(1,0)$，准线 $x=-1$。\n\n**拖动点 $P$**：图上同时显示 $|PF|$ 和 $P$ 到准线的距离 $d$。不管 $P$ 走到哪里，两个数始终一样。所以\"到焦点的距离\"随时可以换成\"到准线的距离\"，也就是 $x_0+\\dfrac p2$——这是抛物线所有计算的出发点。\n\n**把 $P$ 拖到和焦点一样高的位置**（横坐标 $\\dfrac p2$）：$d=\\dfrac p2+\\dfrac p2=p$，所以这时 $|PF|=p$，过焦点且垂直于对称轴的弦（通径）长 $2p$。\n\n**再拖 $p$ 变大**：焦点离顶点越来越远，开口越来越大，通径也跟着变长。$p$ 的几何意义就是**焦点到准线的距离**。",
+     "explore": {
+      "kind": "conic",
+      "type": "parabola",
+      "p": 2,
+      "show": [
+       "foci",
+       "directrix"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "抛物线 $y^2=6x$ 的通径（过焦点且垂直于对称轴的弦）长为 ____",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "2*3",
+      "explain": "$2p=6$，通径长就是 $2p=6$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：焦点弦的两段",
+     "body": "**例** 过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$，若 $|AF|=3$，求 $|BF|$。\n\n**第一步，用定义求 $A$**：$p=2$，$|AF|=x_A+1=3$，所以 $x_A=2$，$y_A=\\pm2\\sqrt2$。\n\n**第二步，写直线**：取 $A(2,2\\sqrt2)$，$F(1,0)$，斜率 $2\\sqrt2$，直线 $y=2\\sqrt2(x-1)$。\n\n**第三步，联立**：$8(x-1)^2=4x$，即 $2x^2-5x+2=0$，$x=2$ 或 $\\dfrac12$，所以 $x_B=\\dfrac12$。\n\n**第四步，再用定义**：$|BF|=\\dfrac12+1=\\dfrac32$。\n\n其实有一个结论：$\\dfrac1{|AF|}+\\dfrac1{|BF|}=\\dfrac2p$。这里 $\\dfrac13+\\dfrac23=1=\\dfrac22$，正好验证。\n\n**接着做**：同一条抛物线，若 $|AF|=4$，$|BF|$ 是多少？（想好再往下看）$\\dfrac14+\\dfrac1{|BF|}=1$，$|BF|=\\dfrac43$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "只设了一种形式",
+     "body": "题目：顶点在原点、对称轴为坐标轴的抛物线经过点 $(-2,4)$，求它的标准方程。\n\n小明：设 $y^2=-2px$，代入 $16=4p$，$p=4$，方程 $y^2=-8x$。\n\n**错在哪？** 对称轴可能是 $x$ 轴，也可能是 $y$ 轴。点 $(-2,4)$ 在第二象限，开口向左或开口向上的抛物线都能经过它：\n- 开口向左：$y^2=-2px$，$p=4$，得 $y^2=-8x$；\n- 开口向上：$x^2=2py$，$4=8p$，$p=\\dfrac12$，得 $x^2=y$。\n\n两个都对，漏一个就只得一半分。\n\n**怎么避免**：先看点在哪个象限，列出所有可能的开口方向；或者直接设 $y^2=mx$ 和 $x^2=ny$ 两种（$m,n$ 可正可负），各代入一次。",
+     "check": {
+      "type": "choice",
+      "stem": "顶点在原点、对称轴为坐标轴，且经过点 $(-3,2)$ 的抛物线方程是",
+      "choices": [
+       "$y^2=-\\frac43x$ 或 $x^2=\\frac92y$",
+       "$y^2=-\\frac43x$",
+       "$x^2=\\frac92y$",
+       "$y^2=-\\frac43x$ 或 $x^2=-\\frac92y$"
+      ],
+      "answer": 0,
+      "explain": "设 $y^2=mx$：$4=-3m$，$m=-\\frac43$；设 $x^2=ny$：$9=2n$，$n=\\frac92$。两种都成立。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "抛物线 $x^2=-12y$ 的焦点坐标和准线方程分别是",
+     "choices": [
+      "$(0,-3)$，$y=3$",
+      "$(0,3)$，$y=-3$",
+      "$(-3,0)$，$x=3$",
+      "$(0,-6)$，$y=6$"
+     ],
+     "answer": 0,
+     "explain": "$2p=12$，$p=6$，开口向下，焦点 $\\left(0,-\\frac p2\\right)=(0,-3)$，准线 $y=3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "抛物线 $y^2=2px(p>0)$ 中，$p$ 是焦点到准线的距离。",
+      "抛物线 $y=\\dfrac14x^2$ 的准线方程是 $y=-\\dfrac1{16}$。",
+      "抛物线上任意一点到焦点的距离，等于它到准线的距离。",
+      "平面内到定点 $F$ 和定直线 $l$ 距离相等的点的轨迹一定是抛物线。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "②化为 $x^2=4y$，$p=2$，准线 $y=-1$。④若 $F$ 在 $l$ 上，轨迹是过 $F$ 且垂直于 $l$ 的直线。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "准线方程为 $x=-3$ 的抛物线的标准方程为 $y^2=$ ____$x$",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "2*6",
+     "explain": "准线在 $y$ 轴左侧，开口向右，$\\frac p2=3$，$p=6$，方程 $y^2=12x$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "抛物线 $x^2=4y$ 上一点 $P$ 到焦点的距离为 $5$，且 $P$ 在第一象限，则点 $P$ 的坐标为 ____（按 $x,y$ 顺序填写）",
+     "answer": "4,4",
+     "answerKind": "tuple",
+     "verify": "[sqrt(4*4), 5-1]",
+     "explain": "准线 $y=-1$，由定义 $y_P+1=5$，$y_P=4$；$x_P^2=16$，第一象限取 $x_P=4$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "抛物线 $y^2=8x$ 的焦点为 $F$，准线为 $l$，$P$ 是抛物线上一点，$PA\\perp l$，$A$ 为垂足。若直线 $AF$ 的斜率为 $-\\sqrt3$，则 $|PF|=$",
+     "choices": [
+      "$8$",
+      "$4\\sqrt3$",
+      "$16$",
+      "$4$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "8",
+      "4*sqrt(3)",
+      "16",
+      "4"
+     ],
+     "verify": "(4*sqrt(3))**2/8 + 2",
+     "explain": "$F(2,0)$，$l:x=-2$。设 $A(-2,t)$，$k_{AF}=\\frac{-t}{4}=-\\sqrt3$，$t=4\\sqrt3$。$P$ 的纵坐标也是 $4\\sqrt3$，$x_P=\\frac{48}{8}=6$，$|PF|=6+2=8$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "过抛物线 $y^2=4x$ 的焦点作倾斜角为 $60^\\circ$ 的直线，交抛物线于 $A,B$ 两点，则 $|AB|=$ ____",
+     "answer": "16/3",
+     "answerKind": "number",
+     "verify": "(lambda r: r[0]+r[1]+2)(solve(3*(x-1)**2-4*x, x))",
+     "explain": "直线 $y=\\sqrt3(x-1)$，代入得 $3x^2-10x+3=0$，$x_1+x_2=\\frac{10}3$，$|AB|=x_1+x_2+p=\\frac{16}3$。（也可用 $|AB|=\\frac{2p}{\\sin^2\\theta}$。）",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）已知抛物线 $C:y^2=4x$ 的焦点为 $F$，则",
+     "choices": [
+      "点 $(1,2)$ 在 $C$ 上",
+      "以 $C$ 上任意一点 $P$ 为圆心、$|PF|$ 为半径的圆都与直线 $x=-1$ 相切",
+      "$C$ 上的点到直线 $y=x+2$ 的距离的最小值为 $\\dfrac{\\sqrt2}{2}$",
+      "$C$ 上横坐标为 $2$ 的点到焦点的距离为 $2$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "A：$2^2=4\\times1$。B：$|PF|$ 等于 $P$ 到准线 $x=-1$ 的距离，所以圆与准线相切。C：设点 $\\left(\\frac{t^2}4,t\\right)$，距离 $=\\frac{\\frac{(t-2)^2}{4}+1}{\\sqrt2}\\ge\\frac{1}{\\sqrt2}=\\frac{\\sqrt2}2$。D：距离为 $2+1=3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "$P$ 是抛物线 $y^2=4x$ 上的动点，则 $P$ 到直线 $l:4x-3y+6=0$ 的距离与 $P$ 到 $y$ 轴的距离之和的最小值为 ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "Abs(4*1-0+6)/5 - 1",
+     "explain": "$P$ 到 $y$ 轴的距离 $=$ 到准线 $x=-1$ 的距离 $-1=|PF|-1$。所求 $=d_l+|PF|-1\\ge$（$F$ 到 $l$ 的距离）$-1=\\frac{|4+6|}{5}-1=1$。（$l$ 与抛物线不相交，垂线与抛物线的交点处取到。）",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，若 $|AF|=2|BF|$，则直线 $AB$ 的斜率为",
+     "choices": [
+      "$\\pm2\\sqrt2$",
+      "$2\\sqrt2$",
+      "$\\pm\\sqrt2$",
+      "$\\pm2$"
+     ],
+     "answer": 0,
+     "explain": "由 $\\frac1{|AF|}+\\frac1{|BF|}=\\frac2p=1$ 及 $|AF|=2|BF|$ 得 $|BF|=\\frac32$，$|AF|=3$。$x_A+1=3$，$A(2,\\pm2\\sqrt2)$，斜率 $\\frac{\\pm2\\sqrt2}{2-1}=\\pm2\\sqrt2$。两条直线都满足，不要漏掉负的。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知抛物线 $C:y^2=2px(p>0)$ 上一点 $M(3,m)$ 到焦点 $F$ 的距离为 $4$。",
+     "parts": [
+      {
+       "stem": "(1) $p=$ ____",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "2*(4-3)"
+      },
+      {
+       "stem": "(2) 若 $m>0$，则 $m=$ ____",
+       "type": "fill",
+       "answer": "2*sqrt(3)",
+       "answerKind": "number",
+       "verify": "sqrt(12)"
+      },
+      {
+       "stem": "(3) 过 $F$ 的直线 $l$ 交 $C$ 于 $A,B$，线段 $AB$ 中点的横坐标为 $2$，则 $|AB|=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "4+2"
+      },
+      {
+       "stem": "(4) 在 (3) 中，若 $l$ 的斜率 $k>0$，则 $k=$ ____",
+       "type": "fill",
+       "answer": "sqrt(2)",
+       "answerKind": "number",
+       "verify": "[s for s in solve(2+4/t**2-4, t) if s > 0][0]"
+      }
+     ],
+     "answer": [
+      "2",
+      "2*sqrt(3)",
+      "6",
+      "sqrt(2)"
+     ],
+     "explain": "(1) $3+\\frac p2=4$，$p=2$。(2) $m^2=4\\times3=12$。(3) $x_1+x_2=4$，$|AB|=x_1+x_2+p=6$。(4) 设 $y=k(x-1)$，代入得 $k^2x^2-(2k^2+4)x+k^2=0$，$x_1+x_2=2+\\frac4{k^2}=4$，$k^2=2$，$k=\\sqrt2$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "抛物线 $x^2={k:c}y$ 的准线方程为 $y=$ ____",
+     "vars": {
+      "k": [
+       -16,
+       16
+      ]
+     },
+     "where": "k != 0",
+     "answer": "-k/4",
+     "answerKind": "number",
+     "explain": "$y$ 前面的系数就是 $\\pm2p$，准线 $y=-\\frac{系数}{4}$。系数为负时开口向下，准线在 $x$ 轴上方。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "过抛物线 $y^2={k}x$ 的焦点作直线交抛物线于 $A,B$ 两点，若线段 $AB$ 中点的横坐标为 ${m}$，则 $|AB|=$ ____",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        4,
+        6,
+        8,
+        12,
+        16
+       ]
+      },
+      "m": [
+       1,
+       10
+      ]
+     },
+     "where": "m >= k/4",
+     "answer": "2*m+k/4",
+     "answerKind": "number",
+     "explain": "$x_1+x_2=2\\times{m}$，$p=\\frac{{k}}2$，$|AB|=x_1+x_2+p$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "过抛物线 $y^2={k}x$ 焦点 $F$ 的直线交抛物线于 $A,B$ 两点，若 $|AF|={u}$，则 $|BF|=$ ____",
+     "vars": {
+      "k": {
+       "choose": [
+        4,
+        8,
+        12
+       ]
+      },
+      "u": [
+       2,
+       12
+      ]
+     },
+     "where": "u > k/4",
+     "answer": "u*k/(4*u-k)",
+     "answerKind": "number",
+     "explain": "焦点弦满足 $\\frac1{|AF|}+\\frac1{|BF|}=\\frac2p$，这里 $p=\\frac{{k}}2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "抛物线 $y={n:c}x^2$ 的焦点坐标是",
+     "vars": {
+      "n": {
+       "choose": [
+        2,
+        4,
+        8,
+        -2,
+        -4,
+        -8,
+        1,
+        -1
+       ]
+      }
+     },
+     "let": {
+      "f": "1/(4*n)",
+      "g": "n/4",
+      "h": "1/(2*n)"
+     },
+     "choices": [
+      "$\\left(0,{f:tex}\\right)$",
+      "$\\left(0,{g:tex}\\right)$",
+      "$\\left({f:tex},0\\right)$",
+      "$\\left(0,{h:tex}\\right)$"
+     ],
+     "explain": "先化成标准形式 $x^2=my$（$m$ 是 $x^2$ 系数的倒数），由 $2p=|m|$ 读出 $\\frac p2$，再看开口方向。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g11au03p05": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "平移直线：两个交点怎样变成一个",
+     "body": "图上是抛物线 $y=\\dfrac14x^2$（即 $x^2=4y$）和直线 $y=kx+m$。\n\n先固定 $k=1$，把 $m$ 从 $2$ 慢慢往下拖：开始直线和抛物线有**两个**交点；拖到 $m=-1$ 时，两个交点挤到一起变成**一个**，直线刚好贴着抛物线（相切）；再往下就**没有**交点了。\n\n为什么是 $-1$？联立 $\\dfrac14x^2=kx+m$，得 $x^2-4kx-4m=0$，$\\Delta=16k^2+16m$。$\\Delta=0$ 就是 $m=-k^2$。把 $k$ 改成 $2$，验证相切时 $m=-4$。\n\n所以：**交点个数 = 联立后一元二次方程的实根个数**，看 $\\Delta$ 的符号。不过要小心：竖直的直线 $x=1$ 也只和这条抛物线交于一点，但它不是切线——那时联立后不是二次方程。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2/4",
+        "color": 0
+       },
+       {
+        "f": "k*x+m",
+        "color": 1
+       }
+      ],
+      "params": {
+       "k": [
+        -3,
+        3,
+        0.5,
+        1
+       ],
+       "m": [
+        -5,
+        3,
+        0.5,
+        2
+       ]
+      },
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -4,
+       8
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "直线 $y=2x+m$ 与抛物线 $x^2=4y$ 相切，则 $m=$ ____",
+      "answer": "-4",
+      "answerKind": "number",
+      "verify": "solve(Eq(16*4+16*a, 0), a)[0]",
+      "explain": "联立得 $x^2-8x-4m=0$，$\\Delta=64+16m=0$，$m=-4$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "弦长公式和点差法，各是怎么来的",
+     "body": "**弦长公式**：$A(x_1,y_1)$，$B(x_2,y_2)$ 在直线 $y=kx+m$ 上，则 $y_1-y_2=k(x_1-x_2)$，\n$$|AB|=\\sqrt{(x_1-x_2)^2+k^2(x_1-x_2)^2}=\\sqrt{1+k^2}\\,|x_1-x_2|.$$\n而联立得 $Ax^2+Bx+C=0$ 后，$|x_1-x_2|=\\dfrac{\\sqrt\\Delta}{|A|}$，所以根本不用求出交点——这就是\"**设而不求**\"。直线写成 $x=ty+n$ 时，同理 $|AB|=\\sqrt{1+t^2}\\,|y_1-y_2|$，过 $x$ 轴上定点的直线用这种设法更省事。\n\n**点差法**：$A,B$ 都在 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$ 上，两式相减：\n$$\\frac{(x_1+x_2)(x_1-x_2)}{a^2}+\\frac{(y_1+y_2)(y_1-y_2)}{b^2}=0.$$\n设中点 $M(x_0,y_0)$，两边除以 $x_1-x_2$，得 $k_{AB}\\cdot k_{OM}=-\\dfrac{b^2}{a^2}$。点差法只用到\"两点在曲线上\"，并没有保证直线真的和曲线有两个交点，所以在双曲线里用完必须回代检验 $\\Delta>0$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "“只有一个公共点”的直线有几条",
+     "body": "题目：过点 $P(0,1)$ 且与抛物线 $y^2=4x$ 只有一个公共点的直线有几条？\n\n小明：设 $y=kx+1$，代入得 $k^2x^2+(2k-4)x+1=0$，令 $\\Delta=(2k-4)^2-4k^2=0$，$k=1$。所以只有一条：$y=x+1$。\n\n**错在哪？** 漏了两种情况：\n- $k=0$ 时，方程变成 $-4x+1=0$，不是二次方程，只有一个解。直线 $y=1$ 平行于对称轴，与抛物线只有一个交点（相交，不是相切）。\n- 斜率不存在的直线 $x=0$（即 $y$ 轴），与抛物线只交于原点，而且是切线。\n\n所以共有 **3 条**。\n\n**怎么避免**：设 $y=kx+m$ 前先单独看斜率不存在的直线；联立后先讨论二次项系数是否为 $0$，再用 $\\Delta$。",
+     "check": {
+      "type": "fill",
+      "stem": "过点 $(0,2)$ 且与双曲线 $x^2-y^2=1$ 只有一个公共点的直线共有 ____ 条",
+      "answer": "4",
+      "answerKind": "number",
+      "verify": "2+2",
+      "explain": "设 $y=kx+2$，得 $(1-k^2)x^2-4kx-5=0$。$k=\\pm1$ 时（平行于渐近线）各有一个交点；$k\\ne\\pm1$ 时 $\\Delta=20-4k^2=0$，$k=\\pm\\sqrt5$，两条切线。$x=0$ 与双曲线无交点。共 $4$ 条。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "直线 $y=kx+1$ 与椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的位置关系是",
+     "choices": [
+      "相交",
+      "相切",
+      "相离",
+      "与 $k$ 的取值有关"
+     ],
+     "answer": 0,
+     "explain": "直线恒过 $(0,1)$，$\\frac04+\\frac13<1$，这个点在椭圆内部，所以直线与椭圆一定相交。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "直线与双曲线只有一个公共点，则直线与双曲线相切。",
+      "直线与椭圆只有一个公共点，则直线与椭圆相切。",
+      "直线 $x=1$ 与抛物线 $y^2=4x$ 相交所得的弦长为 $4$。",
+      "过椭圆内一点的直线与椭圆一定有两个公共点。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      true
+     ],
+     "explain": "①平行于渐近线的直线与双曲线只有一个公共点，但不相切。③$x=1$ 时 $y=\\pm2$，弦长 $4$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "直线 $y=x$ 被椭圆 $\\dfrac{x^2}{4}+y^2=1$ 截得的弦长为 ____",
+     "answer": "4*sqrt(10)/5",
+     "answerKind": "number",
+     "verify": "(lambda r: sqrt(2)*Abs(r[0]-r[1]))(solve(x**2/4+x**2-1, x))",
+     "explain": "代入得 $\\frac54x^2=1$，$x=\\pm\\frac{2}{\\sqrt5}$，$|AB|=\\sqrt{1+1}\\cdot\\frac{4}{\\sqrt5}=\\frac{4\\sqrt{10}}{5}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "抛物线 $y^2=8x$ 的一条弦被点 $(2,1)$ 平分，则这条弦所在直线的方程为 $y=$ ____",
+     "answer": "4x-7",
+     "answerKind": "expr",
+     "verify": "1+Rational(8,2)*(x-2)",
+     "explain": "设端点 $(x_1,y_1),(x_2,y_2)$，$y_1^2=8x_1$，$y_2^2=8x_2$，相减得 $(y_1+y_2)(y_1-y_2)=8(x_1-x_2)$，$k=\\frac{8}{y_1+y_2}=\\frac82=4$。直线 $y-1=4(x-2)$，即 $y=4x-7$。（点 $(2,1)$ 在抛物线内部，弦存在。）",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "直线 $y=kx-1$ 与双曲线 $x^2-y^2=1$ 有且只有一个公共点，则 $k$ 的值为",
+     "choices": [
+      "$\\pm1$ 或 $\\pm\\sqrt2$",
+      "$\\pm\\sqrt2$",
+      "$\\pm1$",
+      "$\\pm\\sqrt2$ 或 $0$"
+     ],
+     "answer": 0,
+     "explain": "代入得 $(1-k^2)x^2+2kx-2=0$。$k=\\pm1$ 时是一次方程，恰有一解；$k\\ne\\pm1$ 时 $\\Delta=4k^2+8(1-k^2)=0$，$k=\\pm\\sqrt2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "直线 $y=x+1$ 与椭圆 $\\dfrac{x^2}{3}+y^2=1$ 交于 $A,B$ 两点，则 $|AB|=$ ____",
+     "answer": "3*sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "(lambda r: sqrt(2)*Abs(r[0]-r[1]))(solve(x**2/3+(x+1)**2-1, x))",
+     "explain": "代入得 $\\frac{x^2}3+(x+1)^2=1$，即 $4x^2+6x=0$，$x_1=0$，$x_2=-\\frac32$。$|AB|=\\sqrt2\\cdot\\frac32=\\frac{3\\sqrt2}2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）已知椭圆 $C:\\dfrac{x^2}{4}+y^2=1$ 与直线 $l:y=kx+m$，则",
+     "choices": [
+      "当 $k=0$，$m=1$ 时，$l$ 与 $C$ 相切",
+      "当 $m=0$ 时，$l$ 被 $C$ 截得的弦的中点是原点",
+      "以 $P\\left(1,\\dfrac12\\right)$ 为中点的弦所在直线的斜率为 $-\\dfrac12$",
+      "当 $k=1$ 时，$l$ 与 $C$ 有公共点的充要条件是 $|m|\\le2$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "A：$y=1$ 过上顶点且与椭圆只有一个公共点。B：$l$ 过原点，交点关于原点对称。C：点差法 $k=-\\frac{b^2x_0}{a^2y_0}=-\\frac{1}{4\\times\\frac12}=-\\frac12$。D：代入得 $5x^2+8mx+4m^2-4=0$，$\\Delta\\ge0\\iff m^2\\le5$，应为 $|m|\\le\\sqrt5$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "斜率为 $1$ 的直线 $l$ 与椭圆 $\\dfrac{x^2}{3}+y^2=1$ 交于 $A,B$ 两点，则 $|AB|$ 的最大值为 ____",
+     "answer": "sqrt(6)",
+     "answerKind": "number",
+     "verify": "(lambda r: sqrt(2)*Abs(r[0]-r[1]))(solve(x**2/3+x**2-1, x))",
+     "explain": "设 $y=x+m$，代入得 $4x^2+6mx+3m^2-3=0$，$\\Delta=48-12m^2>0$。$|AB|=\\sqrt2\\cdot\\frac{\\sqrt{48-12m^2}}{4}$，$m=0$ 时最大，为 $\\sqrt2\\cdot\\sqrt3=\\sqrt6$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "过椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的左焦点 $F$ 作直线交椭圆于 $A,B$ 两点，$O$ 为原点，则 $\\triangle OAB$ 面积的最大值为",
+     "choices": [
+      "$\\dfrac32$",
+      "$\\sqrt3$",
+      "$3$",
+      "$\\dfrac{\\sqrt3}{2}$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "3/2",
+      "sqrt(3)",
+      "3",
+      "sqrt(3)/2"
+     ],
+     "verify": "Rational(1,2)*1*12/4",
+     "explain": "设 $AB:x=ty-1$，代入得 $(3t^2+4)y^2-6ty-9=0$，$|y_1-y_2|=\\frac{12\\sqrt{t^2+1}}{3t^2+4}$。面积 $=\\frac12|OF|\\cdot|y_1-y_2|=\\frac{6u}{3u^2+1}$（$u=\\sqrt{t^2+1}\\ge1$），在 $u\\ge1$ 上递减，$u=1$（即 $AB\\perp x$ 轴）时最大，为 $\\frac32$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac12$，且经过点 $\\left(1,\\dfrac32\\right)$。过右焦点 $F_2$、斜率为 $1$ 的直线 $l$ 交 $C$ 于 $A,B$ 两点，$F_1$ 为左焦点，$O$ 为原点。",
+     "parts": [
+      {
+       "stem": "(1) $a^2,b^2$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "4,3",
+       "answerKind": "tuple",
+       "verify": "[4, 3]"
+      },
+      {
+       "stem": "(2) $|AB|=$ ____",
+       "type": "fill",
+       "answer": "24/7",
+       "answerKind": "number",
+       "verify": "(lambda r: sqrt(2)*Abs(r[0]-r[1]))(solve(3*x**2+4*(x-1)**2-12, x))"
+      },
+      {
+       "stem": "(3) $\\triangle F_1AB$ 的周长为 ____",
+       "type": "fill",
+       "answer": "8",
+       "answerKind": "number",
+       "verify": "4*2"
+      },
+      {
+       "stem": "(4) $\\triangle OAB$ 的面积为 ____",
+       "type": "fill",
+       "answer": "6*sqrt(2)/7",
+       "answerKind": "number",
+       "verify": "(lambda r: Rational(1,2)*1*Abs(r[0]-r[1]))(solve(3*(x+1)**2+4*x**2-12, x))"
+      }
+     ],
+     "answer": [
+      "4,3",
+      "24/7",
+      "8",
+      "6*sqrt(2)/7"
+     ],
+     "explain": "(1) $b^2=\\frac34a^2$，代入点得 $a^2=4$，$b^2=3$。(2) $l:y=x-1$，代入得 $7x^2-8x-8=0$，$x_1+x_2=\\frac87$，$x_1x_2=-\\frac87$，$|AB|=\\sqrt2\\sqrt{\\frac{64}{49}+\\frac{32}7}=\\frac{24}7$。(3) 周长 $=4a=8$。(4) 写成 $x=y+1$，代入得 $7y^2+6y-9=0$，$|y_1-y_2|=\\frac{12\\sqrt2}{7}$，面积 $=\\frac12\\cdot|OF_2|\\cdot|y_1-y_2|=\\frac{6\\sqrt2}7$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "直线 $y={k:c}x{m:+}$ 与抛物线 $x^2=4y$ 的公共点个数为 ____",
+     "vars": {
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+       ]
+      },
+      "m": [
+       -9,
+       4
+      ]
+     },
+     "answer": "k^2+m > 0 ? 2 : (k^2+m == 0 ? 1 : 0)",
+     "answerKind": "number",
+     "explain": "联立得 $x^2-4kx-4m=0$，$\\Delta=16(k^2+m)$，看 $k^2+m$ 的符号。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "抛物线 $y^2={p2}x$ 的一条弦被点 $({x0},{y0})$ 平分，则这条弦所在直线的斜率为 ____",
+     "vars": {
+      "p2": {
+       "choose": [
+        2,
+        4,
+        6,
+        8,
+        12
+       ]
+      },
+      "x0": [
+       1,
+       6
+      ],
+      "y0": [
+       -4,
+       4
+      ]
+     },
+     "where": "y0 != 0 and y0^2 < p2*x0",
+     "answer": "p2/(2*y0)",
+     "answerKind": "number",
+     "explain": "两端点方程相减：$(y_1+y_2)(y_1-y_2)={p2}(x_1-x_2)$，$k=\\frac{{p2}}{y_1+y_2}$，而 $y_1+y_2$ 等于中点纵坐标的 $2$ 倍。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "直线 $y={k:c}x+m$ 与椭圆 $\\dfrac{x^2}{{A2}}+\\dfrac{y^2}{{B2}}=1$ 相切，则 $m^2=$ ____",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "b": [
+       2,
+       4
+      ],
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+       ]
+      }
+     },
+     "where": "a != b",
+     "let": {
+      "A2": "a^2",
+      "B2": "b^2"
+     },
+     "answer": "A2*k^2+B2",
+     "answerKind": "number",
+     "explain": "联立消去 $y$ 得关于 $x$ 的二次方程，令 $\\Delta=0$，化简得 $m^2=a^2k^2+b^2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "过抛物线 $y^2={q}x$ 的焦点、斜率为 ${k}$ 的直线交抛物线于 $A,B$ 两点，则 $|AB|=$ ____",
+     "vars": {
+      "q": {
+       "choose": [
+        2,
+        4,
+        6,
+        8,
+        12,
+        16
+       ]
+      },
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3
+       ]
+      }
+     },
+     "answer": "q*(1+1/k^2)",
+     "answerKind": "number",
+     "explain": "$p=\\frac{{q}}2$，联立得 $x_1+x_2=p+\\frac{2p}{k^2}$，$|AB|=x_1+x_2+p=2p\\left(1+\\frac1{k^2}\\right)$。",
+     "difficulty": 2
+    }
+   ]
+  }
+ }
+}

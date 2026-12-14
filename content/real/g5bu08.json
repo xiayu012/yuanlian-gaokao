@@ -1,0 +1,18 @@
+{
+ "unit": "g5bu08",
+ "points": {
+  "g5bu08p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "28个零件中有一个是次品，如果用天平称，至少几次能找出次品？____次",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4+1=5",
+    "ref": "ape:630159"
+   }
+  ]
+ }
+}

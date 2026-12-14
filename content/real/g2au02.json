@@ -1,0 +1,1058 @@
+{
+ "unit": "g2au02",
+ "points": {
+  "g2au02p03": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "马场上有20匹马，又来了21匹，现在马场上有多少匹？____匹",
+    "answer": "41",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：20+21=41",
+    "ref": "cmath:dev:40"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "两数相除的商是56，如果在被除数上再加上一个除数，商多少？____",
+    "answer": "57",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：56+1=57",
+    "ref": "ape:1150683"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "把12拆分成两个自然数的和，再求出这两个自然数的积，要使这个积最大，应该拆分成多少？____",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：6+6=12",
+    "ref": "ape:93391"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "学校原有科技书75本，今年又新买来58本。学校现在有科技书多少本？____本",
+    "answer": "133",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：75+58=133",
+    "ref": "ape:691545"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "在数轴上，从表示0的点出发，向右移动3个单位长度到A点，再从A点出发向左移动6个单位长度到B点，B点表示的数是多少？____",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：0+3=3",
+    "ref": "ape:973369"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "星期天广场上有78人在做运动操，中途又来了46人，中午时走了69人。现在广场上还有多少人？____人",
+    "answer": "55",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：78+46−69=55",
+    "ref": "ape:419148"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "美术班先买来42盒画笔，发给同学们29盒，又买来27盒。现在美术班有多少盒画笔？____盒",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：42−29+27=40",
+    "ref": "ape:1205669"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "公共汽车靠站了，下去8人，又上来3人，现在公共汽车里共有24人。公共汽车里原来有多少人？____人",
+    "answer": "29",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24−3+8=29",
+    "ref": "ape:385832"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "一辆公共汽车上原来有25位乘客，到人民公园后，下去9人，又上了17人，现在公共汽车上有多少位乘客？____位",
+    "answer": "33",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25−9+17=33",
+    "ref": "ape:886831"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "车上有乘客46人，到站后下车了19人，又上来了15人。现在车上有多少人？____人",
+    "answer": "42",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：46−19+15=42",
+    "ref": "ape:863937"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "有16位小朋友在玩游戏，后来有3位小朋友加入，又有6位小朋友回家去了，现在有多少位小朋友在玩？____位",
+    "answer": "13",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：16+3−6=13",
+    "ref": "ape:551867"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "小明有一些邮票，送给小红12张，他又收集了18张，现在他身边正好50张。他原来有多少张？____张",
+    "answer": "44",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12+50−18=44",
+    "ref": "ape:295561"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "小明把自己的邮票送掉15张后又收集了20张，这时他有49张邮票，小明原来有邮票的张数是多少张？____张",
+    "answer": "44",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：49−20+15=44",
+    "ref": "ape:148301"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "刚刚有9本书，爸爸又给他买了5本，小明借去2本，刚刚还有几本书？____本",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：9+5−2=12",
+    "ref": "ape:478870"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "书店原有10个人，刚进来了7个人，又走出去9个人，现在有多少人？____人",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：10+7−9=8",
+    "ref": "ape:1097443"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "原来有95张白纸，上星期用了67张，这星期又买来53张。小方现在有几张白纸？____张",
+    "answer": "81",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：95−67+53=81",
+    "ref": "ape:111208"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "一辆汽车里有乘客32人，到邮电大楼站下去9人。又上来13人，这时车上有乘客多少人？____人",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：32−9+13=36",
+    "ref": "ape:883215"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "一辆公交车坐了27人、到前方车站下去9人，后来又上来18人，车上现在又有多少人？____人",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：27−9+18=36",
+    "ref": "ape:345258"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "某超市有48箱可乐，上午卖出19箱，下午又运来27箱，超市现在有多少箱？____箱",
+    "answer": "56",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：48−19+27=56",
+    "ref": "ape:1136027"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "一辆公共汽车上原来有43人。到中心站下去24人，到花园站又下去了5人。车上现在还有多少人？____人",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：43−24−5=14",
+    "ref": "ape:924049"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "食堂买来60棵白菜，吃了56棵，又买来30棵，现在有多少棵？____棵",
+    "answer": "34",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60−56+30=34",
+    "ref": "ape:35103"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "公共汽车上原有一些人，又上来25人，然后再下去了8人，这时还剩34人。公共汽车上原来有多少人？____人",
+    "answer": "17",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：34+8−25=17",
+    "ref": "ape:203021"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "草地上有10只羊，跑走了3只白山羊，又来了7只黑山羊，现在共有几只羊？____只",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：10−3+7=14",
+    "ref": "ape:478876"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "猴子和大象的年龄加起来一共22岁，再过6年，猴子和大象的年龄加起来共多少岁？____岁",
+    "answer": "34",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：22+6+6=34",
+    "ref": "ape:121638"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "小明原有一些邮票，今年又收集了28张，送给小飞19张后，还剩35张。小明原有多少张邮票？____张",
+    "answer": "26",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：35+19−28=26",
+    "ref": "ape:67866"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "家里原来有43个苹果，妈妈又买来15个，小明吃了19个。现在还有多少个苹果？____个",
+    "answer": "39",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：43+15−19=39",
+    "ref": "ape:809161"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "老年舞蹈队需要80人，原来有36人，又有24人报名参加了，还需要多少人？____人",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：80−(36+24)=20",
+    "ref": "ape:1132577"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "某人乘电梯从地下2层上升18层后，发现自己走错了楼层，又下降了3层，此人现在在第多少层？____",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18−1−3=14",
+    "ref": "ape:229694"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "65减去26，再减去25，得数是多少？____",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：65−26−25=14",
+    "ref": "ape:940013"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "小英看一本72页的故事书。第一天看了26页，第二天看了28页，再看多少页才能看完？____页",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：72−26−28=18",
+    "ref": "ape:847821"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "一辆公共汽车到大桥站有7人下车，又上来8人，现在车上一共有39人，车上原来有多少人？____人",
+    "answer": "38",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：39+7−8=38",
+    "ref": "ape:795605"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "体育商店原来有20个足球，又运来15个，卖出26个，还剩多少个？____个",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：20+15−26=9",
+    "ref": "ape:438303"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "小明今天做了14朵花，小芳做了9朵。小芳至少再做几朵才能超过小明？____朵",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：14+1−9=6",
+    "ref": "ape:827793"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "寒假时，小明去外婆家玩儿，从家出发时，小明看了一下钟，从外婆家回来后，又看了一下钟，此时恰好是12时整，而且小明恰好离家40小时，小明从家出发去外婆家时钟面是几时？____时",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24−(40−24)=8",
+    "ref": "ape:528396"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "将点A先向右移动4个单位长度，再向左移动6个单位长度，终点表示的数是3，那么点A表示数是多少？____",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6+3−4=5",
+    "ref": "ape:90863"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "小华和妈妈今年的年龄和是48岁，再过3年，两个人的年龄和是多少岁？____岁",
+    "answer": "54",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：48+3+3=54",
+    "ref": "ape:936301"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "汽车上原来有50人，到站后下去一些人后又上来13人，这时车上共有39人，问下去多少人？____人",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：50+13−39=24",
+    "ref": "ape:77581"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "一辆公交车上原有30名乘客，到甲站后，下去了一些又上来12名，这时车上正好有20名。在甲站下去了几名乘客？____名",
+    "answer": "22",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：30+12−20=22",
+    "ref": "ape:125098"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "盼盼有24本故事，玲玲又送给她4本，这时两人的故事书同样多，玲玲原来有故事书多少本？____本",
+    "answer": "32",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：24+4+4=32",
+    "ref": "ape:542254"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "现在钟面上是整时，再过19小时，钟面上正好是十二时整。请问：现在钟面上是多少时整？____时",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12−(19−12)=5",
+    "ref": "ape:249288"
+   }
+  ],
+  "g2au02p04": [
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "小红和小明去钓鱼，小红钓了27条鱼，小明钓的比小红多钓9条鱼，小明钓了多少条？____条",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：27+9=36",
+    "ref": "cmath:dev:196"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "一张课桌70元，一把椅子比一张课桌便宜25元，一把椅子多少元？____元",
+    "answer": "45",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：70−25=45",
+    "ref": "ape:811443"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "朝春小学评\"朝春之星\"，三年级有25名，比四年级少8名，四年级共有几名？____名",
+    "answer": "33",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：25+8=33",
+    "ref": "ape:634723"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "同学们做纸花，做了36朵黄花，做的红花比黄花和紫花的总数还多12朵，红花比紫花多几朵？____朵",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：36+12=48",
+    "ref": "ape:537324"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "琪琪买零食花了17元，妹妹花了7元，琪琪比妹妹多花了几元？____元",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：17−7=10",
+    "ref": "cmath:dev:13"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "白金鱼64条，比红金鱼多19条。红金鱼有多少条？____条",
+    "answer": "45",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：64−19=45",
+    "ref": "ape:383423"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "在17个银元中，有一个是假的，除比真银元稍轻而外，其外表与真银元无任何差别；用一架无砝码的天平至少称多少次就可保证找出假银元。____次",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2+1=3",
+    "ref": "ape:42071"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "体育室里有足球98个，篮球个数比足球少14个，两种球共多少个？____个",
+    "answer": "182",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：98−14+98=182",
+    "ref": "ape:1083775"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "春节的时间，爸爸带小红去商场买新衣服，买一件上衣比一条裤子贵35元，一条裤子的价格是85元。小红买一套衣服需要多少钱？____元",
+    "answer": "205",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：85+35+85=205",
+    "ref": "ape:63887"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "鸡有78只，比鸭少25只，鸡、鸭一共有多少只？____只",
+    "answer": "181",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：78+25+78=181",
+    "ref": "ape:723909"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "女生种了25棵向日葵，男生种的比女生多19棵，男女生一共种了多少棵向日葵？____棵",
+    "answer": "69",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25+19+25=69",
+    "ref": "ape:940413"
+   },
+   {
+    "id": "a52",
+    "type": "fill",
+    "stem": "小明有5本故事书，他比小华少3本故事书，小明和小华共有多少本故事书？____本",
+    "answer": "13",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3+5+5=13",
+    "ref": "ape:319549"
+   },
+   {
+    "id": "a53",
+    "type": "fill",
+    "stem": "去年供销社收核桃45袋，收的板栗比核桃少21袋，收的红果比板栗多48袋，收了多少袋红果？____袋",
+    "answer": "72",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45−21+48=72",
+    "ref": "ape:843283"
+   },
+   {
+    "id": "a54",
+    "type": "fill",
+    "stem": "小玲家养了46只鸭子，24只鸡，养的鸡和鹅的总数比鸭多5只。小玲家养了多少只鹅？____只",
+    "answer": "27",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：46+5−24=27",
+    "ref": "ape:477988"
+   },
+   {
+    "id": "a55",
+    "type": "fill",
+    "stem": "小红有42张邮票，小明的邮票张数比小红少15张，他们一共有邮票多少张？____张",
+    "answer": "69",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：42−15+42=69",
+    "ref": "ape:1124063"
+   },
+   {
+    "id": "a56",
+    "type": "fill",
+    "stem": "某商店第一天上午卖出14辆自行车，下午卖出17辆，第二天卖出40辆。第二天比第一天多卖出多少辆？____辆",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：40−(14+17)=9",
+    "ref": "ape:1079121"
+   },
+   {
+    "id": "a57",
+    "type": "fill",
+    "stem": "学校器材室有足球35个，篮球个数比足球少6个，两种球共有多少个？____个",
+    "answer": "64",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：35−6+35=64",
+    "ref": "ape:307482"
+   },
+   {
+    "id": "a58",
+    "type": "fill",
+    "stem": "一件上衣60元，一条长裤比一件上衣贵16元，一条裙子比一条长裤便宜28元，一条裙子多少钱？____元",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60+16−28=48",
+    "ref": "ape:666839"
+   },
+   {
+    "id": "a59",
+    "type": "fill",
+    "stem": "同学们做习题，小华做了75道，小明做了85道，小青比小华和小明的总数少30道，小青做了多少道？____道",
+    "answer": "130",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：75+85−30=130",
+    "ref": "ape:1197945"
+   },
+   {
+    "id": "a60",
+    "type": "fill",
+    "stem": "大汽车有38辆，比小汽车多8辆，大汽车和小汽车一共有多少辆？____辆",
+    "answer": "68",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：38−8+38=68",
+    "ref": "ape:1099753"
+   },
+   {
+    "id": "a61",
+    "type": "fill",
+    "stem": "草地上原来有灰兔47只，白兔比灰兔少13只，草地上一共有多少只兔子？____只",
+    "answer": "81",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：47−13+47=81",
+    "ref": "ape:301802"
+   },
+   {
+    "id": "a62",
+    "type": "fill",
+    "stem": "柳树和杨树一共有46棵，杨树有18棵。杨树比柳树少多少棵？____棵",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：46−18−18=10",
+    "ref": "ape:614413"
+   },
+   {
+    "id": "a63",
+    "type": "fill",
+    "stem": "参加春游活动的老师和同学共有96人，其中老师4人。老师人数比学生少多少人？____人",
+    "answer": "88",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：96−4−4=88",
+    "ref": "ape:919317"
+   },
+   {
+    "id": "a64",
+    "type": "fill",
+    "stem": "妈妈买了一些奶糖和38粒水果糖，如果奶糖吃掉24粒，就比水果糖少9粒，妈妈买了多少粒奶糖？____粒",
+    "answer": "53",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：38+24−9=53",
+    "ref": "ape:35766"
+   },
+   {
+    "id": "a65",
+    "type": "fill",
+    "stem": "少年宫的舞蹈队有48人，乐器队共有27人，合唱队的人数比舞蹈队和乐器队的总数多10人，合唱队有多少人？____人",
+    "answer": "85",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：48+27+10=85",
+    "ref": "ape:296540"
+   },
+   {
+    "id": "a66",
+    "type": "fill",
+    "stem": "同学们做了80朵纸花，其中红花有60朵，其余的都是黄花，红花比黄花多多少朵？____朵",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60−(80−60)=40",
+    "ref": "ape:766423"
+   },
+   {
+    "id": "a67",
+    "type": "fill",
+    "stem": "三年级学生观世博，参观法国馆的有36人，比参观沙特馆的少12人，参观中国馆的比参观沙特馆的多82人，参观中国馆的学生共有多少人？____人",
+    "answer": "130",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：36+12+82=130",
+    "ref": "ape:856611"
+   },
+   {
+    "id": "a68",
+    "type": "fill",
+    "stem": "操场上有一些人在做操和跳绳。其中做操的有28人，如果再来6人参加跳绳，那么参加跳绳的人数比做操的多4人。原来跳绳的有多少人？____人",
+    "answer": "26",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：28+4−6=26",
+    "ref": "ape:569969"
+   },
+   {
+    "id": "a69",
+    "type": "fill",
+    "stem": "湖面上有84只鹅，其中有29只是灰鹅，其余的都是白鹅。白鹅比灰鹅多多少只？____只",
+    "answer": "26",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：84−29−29=26",
+    "ref": "ape:90335"
+   },
+   {
+    "id": "a70",
+    "type": "fill",
+    "stem": "一个筐里装有52个苹果，另一个筐里装有一些梨。如果从梨筐里取走18个梨，那么梨就比苹果少12个。原来梨筐里有多少个梨？____个",
+    "answer": "58",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18+52−12=58",
+    "ref": "ape:307598"
+   },
+   {
+    "id": "a71",
+    "type": "fill",
+    "stem": "红黄两盒小棒，红盒里比蓝盒里多5根，从红盒子里拿出1根放进蓝盒子里后，红盒子里的小棒比蓝盒子里的多几根？____根",
+    "answer": "3",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：5−1−1=3",
+    "ref": "ape:865249"
+   },
+   {
+    "id": "a72",
+    "type": "fill",
+    "stem": "小军有46张邮票，小红比小军少19张，两位小朋友一共有多少张邮票？____张",
+    "answer": "73",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：46+46−19=73",
+    "ref": "ape:1053465"
+   },
+   {
+    "id": "a73",
+    "type": "fill",
+    "stem": "三年级男生42人，女生比男生少8人，三年级一共有多少人？____人",
+    "answer": "76",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：42+42−8=76",
+    "ref": "ape:894253"
+   },
+   {
+    "id": "a74",
+    "type": "fill",
+    "stem": "一条裤子85元，一件上衣比裤子贵98元，买这样的一件上衣和裤子共需多少元？____元",
+    "answer": "268",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：85+85+98=268",
+    "ref": "ape:126487"
+   },
+   {
+    "id": "a75",
+    "type": "fill",
+    "stem": "希望小学有32人参加围棋和象棋比赛，其中18人参加围棋比赛，23人参加象棋比赛，即参加围棋比赛有参加象棋比赛的有多少人？____人",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18+23−32=9",
+    "ref": "ape:817723"
+   },
+   {
+    "id": "a76",
+    "type": "fill",
+    "stem": "商店有黄气球75个，红气球63个，花气球的个数比黄气球和红气球的总数少30个，花气球有多少个？____个",
+    "answer": "108",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：75+63−30=108",
+    "ref": "ape:125148"
+   },
+   {
+    "id": "a77",
+    "type": "fill",
+    "stem": "体育室里有足球45个，比篮球少8个，两种球共多少个？____个",
+    "answer": "98",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：45+45+8=98",
+    "ref": "ape:1177059"
+   },
+   {
+    "id": "a78",
+    "type": "fill",
+    "stem": "哥哥有48张邮票，给弟弟6张后，还比弟弟多2张邮票，弟弟原来有多少张邮票？____张",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：48−(6+2)=40",
+    "ref": "ape:582502"
+   },
+   {
+    "id": "a79",
+    "type": "fill",
+    "stem": "小红和哥哥的年龄加起来是20岁。哥哥今年12岁，哥哥比小红大多少岁？____岁",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12−(20−12)=4",
+    "ref": "ape:1217809"
+   },
+   {
+    "id": "a80",
+    "type": "fill",
+    "stem": "一个筐里装着38个苹果，另一个筐里装着一些梨。如果从梨筐里取走6个梨，那么梨就比苹果少10个。原来梨筐里有多少个梨？____个",
+    "answer": "34",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6+38−10=34",
+    "ref": "ape:569190"
+   }
+  ]
+ },
+ "challenge": {
+  "g2au02p02": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "在算式$\\square +5=13-6$中，请问$\\square $中应填入什么数才能使算式正确？",
+    "choices": [
+     "$1$",
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 1,
+    "explain": "$2+5=13-6$．",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "请问算式$101010-10101$之值为何？",
+    "choices": [
+     "$90909$",
+     "$10101$",
+     "$100000$",
+     "$900000$",
+     "$10000$"
+    ],
+    "answer": 0,
+    "explain": "$101010-10101=90909$．",
+    "difficulty": 3,
+    "src": "2012年IMAS小学高年级竞赛第一轮检测试题第1题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "在算式$\\square +5=13-2$中，$\\square $中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "在算式$（　　）+5=13-2$中，括号中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "在算式$ +5=13-2$中，括号中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "在算式$+5=13-2$中，括号中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "在算式$+5=13-2$中，括号中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "在算式$+5=13-2$中，括号中应填入什么数才能使算式成立？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "在算式$\\square +5=13-2$中，请问$\\square $中应填入什么数才能使算式正确？",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 2,
+    "explain": "13-2=11；11-5=6",
+    "difficulty": 3,
+    "src": "2012年IMAS小学中年级竞赛第一轮检测试题第2题3分",
+    "challenge": 1
+   }
+  ],
+  "g2au02p03": [
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "小王从家到学校只有两种方式可供选择：（$a$）步行$3$分钟到离家较近的公车站，然后乘$15$分钟的公车到学校；（$b$）步行$5$分钟到离家较近的地铁站，然后乘$6$分钟的地铁到离学校较近的地铁站，再步行$5$分钟到学校．如果不计等车的时间，请问小王从家到学校至少需要多少分钟？",
+    "choices": [
+     "$15$",
+     "$16$",
+     "$17$",
+     "$18$",
+     "$19$"
+    ],
+    "answer": 1,
+    "explain": "从家到学校，若小王选择第一种方式需要$3+15=18$分钟，选择第二种方式则需要$5+6+5=16$分钟，所以小王从家到学校至少需要$16$分钟",
+    "difficulty": 3,
+    "src": "2013年IMAS小学高年级竞赛第一轮检测试题第3题3分",
+    "challenge": 1
+   }
+  ]
+ }
+}

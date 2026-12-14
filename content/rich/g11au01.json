@@ -1,0 +1,2014 @@
+{
+ "unit": "g11au01",
+ "points": {
+  "g11au01p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转：三条棱怎样合成体对角线",
+     "body": "把正方体转一转，盯住从顶点 $A$ 出发的三条棱 $AB$、$AD$、$AA_1$ 和体对角线 $AC_1$。\n\n从 $A$ 出发：先走 $\\overrightarrow{AB}$，再走 $\\overrightarrow{BC}$（它和 $\\overrightarrow{AD}$ 相等），最后走 $\\overrightarrow{CC_1}$（它和 $\\overrightarrow{AA_1}$ 相等）。三段首尾相接，正好到 $C_1$，所以 $\\overrightarrow{AC_1}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA_1}$。\n\n换一条路线：先往上，再往右，再往前。路线变了，终点还是 $C_1$——加法的交换律、结合律在空间里照样成立。\n\n再随便挑两条棱，比如 $AB$ 和 $AA_1$：它们总躺在同一个面里。**任意两个空间向量都能平移到同一个平面内**，所以两向量的夹角、数量积，和平面向量的算法一模一样。",
+     "explore": {
+      "kind": "solid",
+      "shape": "cube",
+      "show": [
+       "diagonal"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在平行六面体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$\\overrightarrow{AB}+\\overrightarrow{B_1C_1}+\\overrightarrow{D_1D}$ 等于",
+      "choices": [
+       "$\\overrightarrow{A_1C}$",
+       "$\\overrightarrow{AC_1}$",
+       "$\\overrightarrow{AC}$",
+       "$\\overrightarrow{C_1A}$"
+      ],
+      "answer": 0,
+      "explain": "$\\overrightarrow{B_1C_1}=\\overrightarrow{AD}$，$\\overrightarrow{D_1D}=-\\overrightarrow{AA_1}$，原式 $=\\overrightarrow{AC}-\\overrightarrow{AA_1}=\\overrightarrow{A_1C}$（共起点，指向被减向量的终点 $C$）。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "为什么基向量法总能算出来",
+     "body": "数量积满足交换律 $\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$ 和分配律 $\\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c$，所以两个向量式相乘，可以像多项式那样展开。\n\n把 $(\\vec a+\\vec b+\\vec c)\\cdot(\\vec a+\\vec b+\\vec c)$ 展开，一共 9 项：三个平方 $|\\vec a|^2,|\\vec b|^2,|\\vec c|^2$；$\\vec a\\cdot\\vec b$、$\\vec b\\cdot\\vec c$、$\\vec a\\cdot\\vec c$ 各出现**两次**。于是\n$$|\\vec a+\\vec b+\\vec c|^2=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec a\\cdot\\vec c)$$\n这说明：只要知道三条基向量的**长度**和**两两夹角**（一共 6 个数），图形里任意两个向量的数量积、任意线段的长度都能算出来。所以做题第一步永远是“选基底、列出这 6 个数”。\n\n**和旧知识的联系**：在 $\\triangle ABC$ 中，$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$，两边平方得 $a^2=b^2+c^2-2bc\\cos A$，这正是余弦定理。数量积把“长度、角度”变成了可以展开计算的代数。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "夹角找错了：起点不同的两个向量",
+     "body": "题：正四面体 $ABCD$ 的棱长为 $1$，求 $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$。\n\n小林：正四面体每个面都是正三角形，$\\angle ABC=60^\\circ$，所以 $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=1\\times1\\times\\cos60^\\circ=\\frac12$。\n\n**错在哪？** 向量的夹角要把两个向量**平移到同一个起点**再量。$\\overrightarrow{AB}$ 和 $\\overrightarrow{BC}$ 是首尾相接的，把 $\\overrightarrow{AB}$ 平移到 $B$ 点，它是沿 $AB$ 的延长线方向，与 $\\overrightarrow{BC}$ 夹的是 $\\angle ABC$ 的**补角** $120^\\circ$。\n\n| 写法 | 夹角 | 结果 |\n|---|---|---|\n| $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}$（同起点） | $60^\\circ$ | $\\frac12$ |\n| $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}$（首尾相接） | $120^\\circ$ | $-\\frac12$ |\n\n记法：**同起点量夹角**；首尾相接时先改写成 $\\overrightarrow{AB}=-\\overrightarrow{BA}$ 再算。",
+     "check": {
+      "type": "fill",
+      "stem": "正四面体 $ABCD$ 的棱长为 $2$，则 $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=$ ____",
+      "answer": "-2",
+      "answerKind": "number",
+      "verify": "2*2*cos(2*pi/3)",
+      "explain": "$\\overrightarrow{AB}$ 与 $\\overrightarrow{BC}$ 首尾相接，夹角是 $120^\\circ$，结果为 $2\\times2\\times\\left(-\\frac12\\right)=-2$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "空间任意两个向量都可以平移到同一个平面内。",
+      "若 $\\vec a\\cdot\\vec b=0$，则 $\\vec a=\\vec 0$ 或 $\\vec b=\\vec 0$。",
+      "对任意向量，$(\\vec a\\cdot\\vec b)\\vec c=\\vec a(\\vec b\\cdot\\vec c)$ 都成立。",
+      "$|\\vec a\\cdot\\vec b|\\le|\\vec a||\\vec b|$。"
+     ],
+     "answer": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "explain": "$\\vec a\\cdot\\vec b=0$ 也可能是两个非零向量垂直；$(\\vec a\\cdot\\vec b)\\vec c$ 与 $\\vec c$ 共线，$\\vec a(\\vec b\\cdot\\vec c)$ 与 $\\vec a$ 共线，一般不相等；由 $|\\cos\\theta|\\le1$ 得最后一句成立。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "在四面体 $OABC$ 中，$G$ 是 $\\triangle ABC$ 的重心，则 $\\overrightarrow{OG}=$",
+     "choices": [
+      "$\\frac13(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$",
+      "$\\frac12(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$",
+      "$\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}$",
+      "$\\frac23(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$"
+     ],
+     "answer": 0,
+     "explain": "设 $M$ 为 $BC$ 中点，$\\overrightarrow{OG}=\\overrightarrow{OA}+\\frac23\\overrightarrow{AM}=\\overrightarrow{OA}+\\frac23\\left[\\frac12(\\overrightarrow{OB}+\\overrightarrow{OC})-\\overrightarrow{OA}\\right]=\\frac13(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $|\\vec a|=2$，$|\\vec b|=3$，$\\vec a\\cdot\\vec b=-3\\sqrt3$，则 $\\vec a$ 与 $\\vec b$ 的夹角为 ____$^\\circ$",
+     "answer": "150",
+     "answerKind": "number",
+     "verify": "acos(-3*sqrt(3)/6)*180/pi",
+     "explain": "$\\cos\\langle\\vec a,\\vec b\\rangle=\\frac{-3\\sqrt3}{2\\times3}=-\\frac{\\sqrt3}{2}$，夹角在 $[0^\\circ,180^\\circ]$ 内，所以是 $150^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $|\\vec a|=|\\vec b|=1$，且 $(2\\vec a+\\vec b)\\perp\\vec b$，则 $\\vec a$ 与 $\\vec b$ 的夹角为 ____$^\\circ$",
+     "answer": "120",
+     "answerKind": "number",
+     "verify": "acos(Rational(-1,2))*180/pi",
+     "explain": "$(2\\vec a+\\vec b)\\cdot\\vec b=2\\vec a\\cdot\\vec b+|\\vec b|^2=0$，得 $\\vec a\\cdot\\vec b=-\\frac12$，$\\cos\\theta=-\\frac12$，夹角为 $120^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在平行六面体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB=AD=1$，$AA_1=2$，$\\angle BAD=90^\\circ$，$\\angle BAA_1=\\angle DAA_1=60^\\circ$，则 $|\\overrightarrow{AC_1}|=$ ____",
+     "answer": "sqrt(10)",
+     "answerKind": "number",
+     "verify": "sqrt(1+1+4+2*(0+1+1))",
+     "explain": "$\\overrightarrow{AC_1}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA_1}$，平方得 $1+1+4+2(0+1\\times2\\times\\frac12+1\\times2\\times\\frac12)=10$，所以 $|\\overrightarrow{AC_1}|=\\sqrt{10}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）正四面体 $ABCD$ 的棱长为 $1$，$E$ 为 $CD$ 的中点，则",
+     "choices": [
+      "$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\frac12$",
+      "$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=\\frac12$",
+      "$|\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}|=\\sqrt6$",
+      "$\\overrightarrow{AB}\\cdot\\overrightarrow{AE}=\\frac12$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "A：$1\\times1\\times\\cos60^\\circ=\\frac12$。B：首尾相接，夹角 $120^\\circ$，结果 $-\\frac12$，错误。C：平方得 $3+2\\times\\frac32=6$。D：$\\overrightarrow{AE}=\\frac12(\\overrightarrow{AC}+\\overrightarrow{AD})$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AE}=\\frac12\\left(\\frac12+\\frac12\\right)=\\frac12$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $|\\vec a|=2$，$|\\vec b|=4$，$\\vec a$ 与 $\\vec b$ 的夹角为 $60^\\circ$，则 $\\vec a$ 在 $\\vec b$ 上的投影向量为",
+     "choices": [
+      "$\\frac14\\vec b$",
+      "$\\frac12\\vec b$",
+      "$\\vec b$",
+      "$2\\vec b$"
+     ],
+     "answer": 0,
+     "explain": "投影向量 $=|\\vec a|\\cos\\theta\\cdot\\frac{\\vec b}{|\\vec b|}=2\\times\\frac12\\times\\frac{\\vec b}{4}=\\frac14\\vec b$。也可以用 $\\frac{\\vec a\\cdot\\vec b}{|\\vec b|^2}\\vec b=\\frac{4}{16}\\vec b$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在三棱锥 $P\\text{-}ABC$ 中，$PA,PB,PC$ 两两垂直，$PA=1$，$PB=2$，$PC=3$，$G$ 为 $\\triangle ABC$ 的重心，则 $|\\overrightarrow{PG}|=$ ____",
+     "answer": "sqrt(14)/3",
+     "answerKind": "number",
+     "verify": "sqrt(Rational(1+4+9,9))",
+     "explain": "$\\overrightarrow{PG}=\\frac13(\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC})$，三条棱两两垂直，交叉项都是 $0$，$|\\overrightarrow{PG}|^2=\\frac19(1+4+9)=\\frac{14}{9}$，所以 $|\\overrightarrow{PG}|=\\frac{\\sqrt{14}}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "在平行六面体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，以 $A$ 为端点的三条棱长都是 $1$，且两两夹角都是 $60^\\circ$。设 $\\overrightarrow{AB}=\\vec a$，$\\overrightarrow{AD}=\\vec b$，$\\overrightarrow{AA_1}=\\vec c$。",
+     "parts": [
+      {
+       "stem": "(1) 用 $\\vec a,\\vec b,\\vec c$ 表示 $\\overrightarrow{BD_1}$",
+       "type": "choice",
+       "choices": [
+        "$-\\vec a+\\vec b+\\vec c$",
+        "$\\vec a+\\vec b+\\vec c$",
+        "$\\vec a-\\vec b+\\vec c$",
+        "$-\\vec a-\\vec b+\\vec c$"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) $|\\overrightarrow{AC_1}|=$ ____",
+       "type": "fill",
+       "answer": "sqrt(6)",
+       "answerKind": "number",
+       "verify": "sqrt(3+2*3*Rational(1,2))"
+      },
+      {
+       "stem": "(3) $|\\overrightarrow{BD_1}|=$ ____",
+       "type": "fill",
+       "answer": "sqrt(2)",
+       "answerKind": "number",
+       "verify": "sqrt(3+2*(-Rational(1,2)-Rational(1,2)+Rational(1,2)))"
+      },
+      {
+       "stem": "(4) 向量 $\\overrightarrow{AC_1}$ 与 $\\overrightarrow{BD_1}$ 夹角的余弦值为 ____",
+       "type": "fill",
+       "answer": "sqrt(3)/3",
+       "answerKind": "number",
+       "verify": "2/(sqrt(6)*sqrt(2))"
+      }
+     ],
+     "answer": [
+      0,
+      "sqrt(6)",
+      "sqrt(2)",
+      "sqrt(3)/3"
+     ],
+     "explain": "(1) $\\overrightarrow{BD_1}=\\overrightarrow{AD_1}-\\overrightarrow{AB}=\\vec b+\\vec c-\\vec a$。(2) 两两数量积都是 $\\frac12$，$|\\vec a+\\vec b+\\vec c|^2=3+2\\times\\frac32=6$。(3) $|-\\vec a+\\vec b+\\vec c|^2=3+2\\left(-\\frac12-\\frac12+\\frac12\\right)=2$。(4) $(\\vec a+\\vec b+\\vec c)\\cdot(-\\vec a+\\vec b+\\vec c)=(\\vec b+\\vec c)^2-\\vec a^2=3-1=2$，余弦值 $=\\frac{2}{\\sqrt6\\cdot\\sqrt2}=\\frac{\\sqrt3}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "棱长为 $2$ 的正方体的内切球球心为 $O$，$MN$ 是该球的一条直径，点 $P$ 在正方体表面上运动，则 $\\overrightarrow{PM}\\cdot\\overrightarrow{PN}$ 的取值范围是 ____",
+     "answer": "[0,2]",
+     "answerKind": "interval",
+     "explain": "$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}=(\\overrightarrow{PO}+\\overrightarrow{OM})\\cdot(\\overrightarrow{PO}-\\overrightarrow{OM})=|\\overrightarrow{PO}|^2-1$。$P$ 在表面上，$|PO|$ 最小是 $1$（面中心），最大是 $\\sqrt3$（顶点），所以取值范围是 $[0,2]$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "已知 $|\\vec a|={p}$，$|\\vec b|={q}$，$\\vec a$ 与 $\\vec b$ 的夹角为 ${g}^\\circ$，则 $(\\vec a+\\vec b)\\cdot\\vec b=$ ____",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "q": [
+       1,
+       6
+      ],
+      "g": {
+       "choose": [
+        60,
+        120
+       ]
+      }
+     },
+     "let": {
+      "cs": "g==60 ? 1/2 : -1/2"
+     },
+     "answer": "p*q*cs+q^2",
+     "answerKind": "number",
+     "explain": "展开：$(\\vec a+\\vec b)\\cdot\\vec b=\\vec a\\cdot\\vec b+|\\vec b|^2$，再用 $\\vec a\\cdot\\vec b=|\\vec a||\\vec b|\\cos\\theta$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "已知 $|\\vec a|={p}$，$|\\vec b|={q}$，$|\\vec a-\\vec b|=\\sqrt{{s}}$，则 $\\vec a\\cdot\\vec b=$ ____",
+     "vars": {
+      "p": [
+       1,
+       5
+      ],
+      "q": [
+       1,
+       5
+      ],
+      "m": [
+       -6,
+       6
+      ]
+     },
+     "where": "abs(m) < p*q and m != 0",
+     "let": {
+      "s": "p^2+q^2-2*m"
+     },
+     "answer": "m",
+     "answerKind": "number",
+     "explain": "倒着用：$|\\vec a-\\vec b|^2=|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2$，即 ${s}={p}^2+{q}^2-2\\vec a\\cdot\\vec b$，解出 $\\vec a\\cdot\\vec b$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "正四面体 $ABCD$ 的棱长为 ${s}$，点 $E$ 在棱 $CD$ 上，且 $CE:ED=1:{m}$，则 $\\overrightarrow{AE}\\cdot\\overrightarrow{BC}=$ ____",
+     "vars": {
+      "s": [
+       1,
+       4
+      ],
+      "m": [
+       1,
+       4
+      ]
+     },
+     "answer": "m/(m+1)*s^2/2",
+     "answerKind": "number",
+     "explain": "以 $\\overrightarrow{AB},\\overrightarrow{AC},\\overrightarrow{AD}$ 为基底：$\\overrightarrow{AE}=\\frac{ {m}}{ {m}+1}\\overrightarrow{AC}+\\frac{1}{ {m}+1}\\overrightarrow{AD}$，$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$，两两数量积都是 $\\frac{ {s}^2}{2}$，展开即可。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "在平行六面体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB={p}$，$AD={q}$，$AA_1={r}$，$\\angle BAD=90^\\circ$，$\\angle BAA_1=\\angle DAA_1=60^\\circ$，则 $|\\overrightarrow{AC_1}|^2=$ ____",
+     "vars": {
+      "p": [
+       1,
+       4
+      ],
+      "q": [
+       1,
+       4
+      ],
+      "r": [
+       1,
+       4
+      ]
+     },
+     "answer": "p^2+q^2+r^2+p*r+q*r",
+     "answerKind": "number",
+     "explain": "$|\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA_1}|^2$ 展开：三个平方加上 $2(\\overrightarrow{AB}\\cdot\\overrightarrow{AD}+\\overrightarrow{AB}\\cdot\\overrightarrow{AA_1}+\\overrightarrow{AD}\\cdot\\overrightarrow{AA_1})$，其中第一个数量积为 $0$。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g11au01p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：长方体的对角顶点就是坐标",
+     "body": "把长方体的一个顶点放在原点 $O$，三条棱分别沿 $x,y,z$ 轴，长、宽、高为 $l,w,h$。拖动长、宽、高，盯住和 $O$ 相对的那个顶点 $P$。\n\n从 $O$ 出发，沿 $x$ 轴走 $l$，沿 $y$ 轴走 $w$，再往上走 $h$，就到了 $P$：$\\overrightarrow{OP}=l\\vec i+w\\vec j+h\\vec k$，所以 $P$ 的坐标就是 $(l,w,h)$。\n\n再看体对角线 $OP$：底面对角线长 $\\sqrt{l^2+w^2}$，它和高 $h$ 组成直角三角形，于是 $|OP|=\\sqrt{l^2+w^2+h^2}$。**模的坐标公式就是勾股定理用了两次。**\n\n把长拖得越来越短直到 $0$，长方体压成一个面，$P$ 落在 $yOz$ 平面上，坐标变成 $(0,w,h)$：哪个坐标为 $0$，点就落在缺这个字母的坐标平面里。",
+     "explore": {
+      "kind": "box",
+      "l": 4,
+      "w": 3,
+      "h": 2,
+      "mode": "volume"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "点 $P(2,-3,6)$ 到原点的距离为 ____",
+      "answer": "7",
+      "answerKind": "number",
+      "verify": "sqrt(4+9+36)",
+      "explain": "$\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{49}=7$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "基底为什么要“不共面”，表示为什么唯一",
+     "body": "**为什么要不共面？** 如果 $\\vec a,\\vec b,\\vec c$ 共面，那么 $x\\vec a+y\\vec b+z\\vec c$ 无论系数怎么取，都还在那个平面里，平面外的向量根本表示不出来。\n\n**为什么表示唯一？** 假设 $\\vec p=x\\vec a+y\\vec b+z\\vec c=x'\\vec a+y'\\vec b+z'\\vec c$，相减得 $(x-x')\\vec a+(y-y')\\vec b+(z-z')\\vec c=\\vec 0$。若 $x\\ne x'$，就能把 $\\vec a$ 写成 $\\vec b,\\vec c$ 的组合，$\\vec a,\\vec b,\\vec c$ 共面，矛盾。所以 $x=x'$，同理 $y=y'$，$z=z'$。坐标能“比较系数”，靠的就是这个唯一性。\n\n**一个常用推论**：$O$ 是空间任一点，若 $\\overrightarrow{OP}=x\\overrightarrow{OA}+y\\overrightarrow{OB}+z\\overrightarrow{OC}$，则 $P,A,B,C$ 四点共面 $\\Leftrightarrow x+y+z=1$。因为 $\\overrightarrow{AP}=y\\overrightarrow{AB}+z\\overrightarrow{AC}$ 恰好要求 $x=1-y-z$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "“夹角为钝角”只看数量积小于 0？",
+     "body": "题：$\\vec a=(1,2,-2)$，$\\vec b=(-2,\\lambda,4)$，若 $\\vec a$ 与 $\\vec b$ 的夹角为钝角，求 $\\lambda$ 的范围。\n\n小周：$\\vec a\\cdot\\vec b=-2+2\\lambda-8<0$，所以 $\\lambda<5$。\n\n**错在哪？** $\\vec a\\cdot\\vec b<0$ 只说明夹角在 $(90^\\circ,180^\\circ]$ 内，还包括 $180^\\circ$——两个向量**反向**时数量积也是负的，可 $180^\\circ$ 不是钝角。\n\n反向时 $\\vec b=k\\vec a$（$k<0$）：由第一个坐标 $k=-2$，得 $\\vec b=(-2,-4,4)$，即 $\\lambda=-4$。要把它去掉：$\\lambda<5$ 且 $\\lambda\\ne-4$。\n\n同理，“锐角”要排除**同向**（$0^\\circ$）。口诀：**钝角看负再去反向，锐角看正再去同向。**",
+     "check": {
+      "type": "fill",
+      "stem": "已知 $\\vec a=(1,1,1)$，$\\vec b=(t,t,1)$，若 $\\vec a$ 与 $\\vec b$ 的夹角为锐角，则 $t$ 的取值范围是 ____",
+      "answer": "(-1/2,1)∪(1,+∞)",
+      "answerKind": "interval",
+      "explain": "$\\vec a\\cdot\\vec b=2t+1>0$ 得 $t>-\\frac12$；同向时 $\\vec b=\\vec a$，即 $t=1$，要去掉。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "点 $P(3,-2,1)$ 关于平面 $xOy$ 的对称点的坐标是",
+     "choices": [
+      "$(3,-2,-1)$",
+      "$(-3,2,1)$",
+      "$(-3,2,-1)$",
+      "$(3,2,1)$"
+     ],
+     "answer": 0,
+     "explain": "关于 $xOy$ 平面对称，$x,y$ 不变，$z$ 变成相反数。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "空间任意三个向量都可以作为空间的一个基底。",
+      "若 $\\{\\vec a,\\vec b,\\vec c\\}$ 是空间的一个基底，则 $\\vec a,\\vec b,\\vec c$ 都不是零向量。",
+      "$\\vec a=(1,2,3)$ 与 $\\vec b=(2,4,6)$ 共线。",
+      "点 $(0,2,-1)$ 在平面 $yOz$ 内。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      true
+     ],
+     "explain": "只有不共面的三个向量才能作基底；零向量与任何向量共面，所以基底里不能有零向量；$\\vec b=2\\vec a$；$x$ 坐标为 $0$ 的点都在 $yOz$ 平面内。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A(2,-1,3)$，$B(0,3,-1)$，则线段 $AB$ 中点 $M$ 的坐标为 ____（逗号隔开）",
+     "answer": "1,1,1",
+     "answerKind": "tuple",
+     "verify": "[(2+0)/2, (-1+3)/2, (3-1)/2]",
+     "explain": "中点坐标是两端点对应坐标的平均数。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $\\vec a=(1,0,1)$，$\\vec b=(-2,2,1)$，则 $\\cos\\langle\\vec a,\\vec b\\rangle=$ ____",
+     "answer": "-sqrt(2)/6",
+     "answerKind": "number",
+     "verify": "(-2+0+1)/(sqrt(2)*3)",
+     "explain": "$\\vec a\\cdot\\vec b=-2+0+1=-1$，$|\\vec a|=\\sqrt2$，$|\\vec b|=3$，$\\cos\\langle\\vec a,\\vec b\\rangle=\\frac{-1}{3\\sqrt2}=-\\frac{\\sqrt2}{6}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）若 $\\{\\vec a,\\vec b,\\vec c\\}$ 是空间的一个基底，则下列各组向量中，能构成空间一个基底的是",
+     "choices": [
+      "$\\vec a+\\vec b,\\ \\vec b+\\vec c,\\ \\vec c+\\vec a$",
+      "$\\vec a+\\vec b,\\ \\vec a-\\vec b,\\ \\vec c$",
+      "$\\vec a,\\ \\vec a+\\vec b,\\ \\vec a-\\vec b$",
+      "$\\vec a+\\vec b,\\ \\vec b+\\vec c,\\ \\vec a-\\vec c$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "C：三个向量都能由 $\\vec a,\\vec b$ 表示，共面。D：$\\vec a-\\vec c=(\\vec a+\\vec b)-(\\vec b+\\vec c)$，共面。A、B 中的三个向量都不能互相表示，不共面。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在四面体 $OABC$ 中，点 $M$ 在 $OA$ 上且 $OM=2MA$，$N$ 为 $BC$ 的中点。若 $\\overrightarrow{MN}=x\\overrightarrow{OA}+y\\overrightarrow{OB}+z\\overrightarrow{OC}$，则 $x,y,z$ 依次为 ____（逗号隔开）",
+     "answer": "-2/3,1/2,1/2",
+     "answerKind": "tuple",
+     "verify": "[Rational(-2,3), Rational(1,2), Rational(1,2)]",
+     "explain": "$\\overrightarrow{MN}=\\overrightarrow{ON}-\\overrightarrow{OM}=\\frac12(\\overrightarrow{OB}+\\overrightarrow{OC})-\\frac23\\overrightarrow{OA}$，由基本定理系数唯一。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $A(1,2,3)$，$B(3,0,-1)$，$C(5,y,z)$ 三点共线，则 $y+z=$",
+     "choices": [
+      "$-7$",
+      "$-3$",
+      "$1$",
+      "$-5$"
+     ],
+     "answer": 0,
+     "verify": "-2+(-5)",
+     "choiceValues": [
+      "-7",
+      "-3",
+      "1",
+      "-5"
+     ],
+     "explain": "$\\overrightarrow{AB}=(2,-2,-4)$，$\\overrightarrow{AC}=(4,y-2,z-3)$。共线时 $\\overrightarrow{AC}=2\\overrightarrow{AB}$，得 $y=-2$，$z=-5$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A(1,0,0)$，$B(0,2,0)$，$C(0,0,3)$，$P(0,1,m)$，若 $P,A,B,C$ 四点共面，则 $m=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "3*Rational(1,2)",
+     "explain": "共面就是 $\\overrightarrow{AP}$ 能用 $\\overrightarrow{AB},\\overrightarrow{AC}$ 表示：$(-1,1,m)=x(-1,2,0)+y(-1,0,3)$。第二个坐标得 $x=\\frac12$，第一个坐标 $-x-y=-1$ 得 $y=\\frac12$，所以 $m=3y=\\frac32$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知 $A(0,2,3)$，$B(-2,1,6)$，$C(1,-1,5)$。",
+     "parts": [
+      {
+       "stem": "(1) $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=$ ____",
+       "type": "fill",
+       "answer": "7",
+       "answerKind": "number",
+       "verify": "(-2)*1+(-1)*(-3)+3*2"
+      },
+      {
+       "stem": "(2) $\\angle BAC=$ ____$^\\circ$",
+       "type": "fill",
+       "answer": "60",
+       "answerKind": "number",
+       "verify": "acos(Rational(7,14))*180/pi"
+      },
+      {
+       "stem": "(3) $\\triangle ABC$ 的面积为 ____",
+       "type": "fill",
+       "answer": "7*sqrt(3)/2",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*14*sin(pi/3)"
+      },
+      {
+       "stem": "(4) 下列向量中，与 $\\overrightarrow{AB}$、$\\overrightarrow{AC}$ 都垂直，且模为 $\\sqrt3$ 的是",
+       "type": "choice",
+       "choices": [
+        "$(1,1,1)$",
+        "$(1,-1,1)$",
+        "$(-1,1,1)$",
+        "$(1,1,-1)$"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "7",
+      "60",
+      "7*sqrt(3)/2",
+      0
+     ],
+     "explain": "$\\overrightarrow{AB}=(-2,-1,3)$，$\\overrightarrow{AC}=(1,-3,2)$，模都是 $\\sqrt{14}$。(1) $-2+3+6=7$。(2) $\\cos\\angle BAC=\\frac{7}{14}=\\frac12$。(3) $S=\\frac12\\times\\sqrt{14}\\times\\sqrt{14}\\times\\sin60^\\circ=\\frac{7\\sqrt3}{2}$。(4) 设 $(x,y,z)$，由 $-2x-y+3z=0$，$x-3y+2z=0$ 得 $x=y=z$，模为 $\\sqrt3$ 时为 $\\pm(1,1,1)$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A(1,2,0)$，点 $P(t,t,1)$，则 $|AP|$ 的最小值为 ____",
+     "answer": "sqrt(6)/2",
+     "answerKind": "number",
+     "verify": "sqrt(2*Rational(9,4)-6*Rational(3,2)+6)",
+     "explain": "$|AP|^2=(t-1)^2+(t-2)^2+1=2t^2-6t+6=2\\left(t-\\frac32\\right)^2+\\frac32$，$t=\\frac32$ 时最小，$|AP|_{\\min}=\\sqrt{\\frac32}=\\frac{\\sqrt6}{2}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "已知 $A({x1},{y1},{z1})$，$B({x2},{y2},{z2})$，则 $\\overrightarrow{AB}$ 的坐标为 ____（逗号隔开）",
+     "vars": {
+      "x1": [
+       -5,
+       5
+      ],
+      "y1": [
+       -5,
+       5
+      ],
+      "z1": [
+       -5,
+       5
+      ],
+      "x2": [
+       -5,
+       5
+      ],
+      "y2": [
+       -5,
+       5
+      ],
+      "z2": [
+       -5,
+       5
+      ]
+     },
+     "answer": [
+      "x2-x1",
+      "y2-y1",
+      "z2-z1"
+     ],
+     "answerKind": "tuple",
+     "explain": "终点坐标减去起点坐标，顺序不能反。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "已知 $\\vec a=({p},{q},{r})$，$\\vec b=({s},m,n)$，且 $\\vec a\\parallel\\vec b$，则 $m,n$ 依次为 ____（逗号隔开）",
+     "vars": {
+      "p": {
+       "choose": [
+        1,
+        2,
+        -1,
+        -2,
+        3
+       ]
+      },
+      "q": [
+       -4,
+       4
+      ],
+      "r": [
+       -4,
+       4
+      ],
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3
+       ]
+      }
+     },
+     "let": {
+      "s": "k*p"
+     },
+     "where": "q != 0 and r != 0",
+     "answer": [
+      "k*q",
+      "k*r"
+     ],
+     "answerKind": "tuple",
+     "explain": "由第一个坐标得 $\\vec b={k}\\vec a$，其余坐标也都乘 ${k}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "向量 $\\vec a=({p1},{p2},{p3})$ 与 $\\vec b=({q1},{q2},{q3})$ 的夹角是钝角。",
+     "vars": {
+      "p1": [
+       -3,
+       3
+      ],
+      "p2": [
+       -3,
+       3
+      ],
+      "p3": [
+       -3,
+       3
+      ],
+      "q1": [
+       -3,
+       3
+      ],
+      "q2": [
+       -3,
+       3
+      ],
+      "q3": [
+       -3,
+       3
+      ]
+     },
+     "where": "(p2*q3-p3*q2)^2+(p3*q1-p1*q3)^2+(p1*q2-p2*q1)^2 > 0",
+     "truth": "p1*q1+p2*q2+p3*q3 < 0",
+     "explain": "算数量积 ${p1}\\times({q1})+{p2}\\times({q2})+{p3}\\times({q3})$：两向量不共线时，小于 $0$ 才是钝角。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "已知 $\\vec a=({p1},{p2},{p3})$，$\\vec b=({q1},{q2},{q3})$，若 $k\\vec a+\\vec b$ 与 $\\vec a-\\vec b$ 互相垂直，则 $k=$ ____",
+     "vars": {
+      "p1": [
+       -3,
+       3
+      ],
+      "p2": [
+       -3,
+       3
+      ],
+      "p3": [
+       -3,
+       3
+      ],
+      "q1": [
+       -3,
+       3
+      ],
+      "q2": [
+       -3,
+       3
+      ],
+      "q3": [
+       -3,
+       3
+      ]
+     },
+     "let": {
+      "aa": "p1^2+p2^2+p3^2",
+      "bb": "q1^2+q2^2+q3^2",
+      "ab": "p1*q1+p2*q2+p3*q3"
+     },
+     "where": "aa != ab and bb > 0",
+     "answer": "(bb-ab)/(aa-ab)",
+     "answerKind": "number",
+     "explain": "$(k\\vec a+\\vec b)\\cdot(\\vec a-\\vec b)=k|\\vec a|^2-k\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec b-|\\vec b|^2=0$，其中 $|\\vec a|^2={aa}$，$|\\vec b|^2={bb}$，$\\vec a\\cdot\\vec b={ab}$。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g11au01p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "侧面看：方向向量和法向量怎么摆",
+     "body": "这是一张“侧视图”：把 $\\vec a$ 看作平面 $\\alpha$ 的法向量 $\\vec n$，从侧面看，平面 $\\alpha$ 就是一条与 $\\vec a$ 垂直的线；把 $\\vec b$ 看作直线 $l$ 的方向向量 $\\vec u$。\n\n拖动 $\\vec b$ 的终点，盯住数量积：\n- 转到 $\\vec a\\cdot\\vec b=0$：$\\vec b$ 顺着平面那条线，$l$ 与 $\\alpha$ **平行或在 $\\alpha$ 内**；\n- 转到 $\\vec b$ 与 $\\vec a$ 同向或反向：$l$ 顺着法向量穿过平面，$l\\perp\\alpha$；\n- 其余位置：$l$ 斜着穿过 $\\alpha$。\n\n结论：**线面平行看“垂直”**（$\\vec u\\cdot\\vec n=0$），**线面垂直看“平行”**（$\\vec u\\parallel\\vec n$）。几何关系和向量关系恰好“反过来”，这是最容易记混的地方。",
+     "explore": {
+      "kind": "vectors",
+      "a": [
+       3,
+       1
+      ],
+      "b": [
+       1,
+       2
+      ],
+      "show": [
+       "dot"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "直线 $l$ 的方向向量为 $(2,-1,3)$，平面 $\\alpha$ 的法向量为 $(1,5,1)$，则",
+      "choices": [
+       "$l\\parallel\\alpha$ 或 $l\\subset\\alpha$",
+       "$l\\perp\\alpha$",
+       "$l$ 与 $\\alpha$ 斜交",
+       "无法判断"
+      ],
+      "answer": 0,
+      "explain": "$2-5+3=0$，方向向量与法向量垂直，所以 $l\\parallel\\alpha$ 或 $l\\subset\\alpha$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "为什么法向量垂直于两个向量就够了",
+     "body": "**只要垂直于两个不共线向量，就垂直于整个平面。** 设 $\\vec a,\\vec b$ 是平面 $\\alpha$ 内两个不共线向量。由平面向量基本定理，$\\alpha$ 内任意向量都能写成 $\\vec m=x\\vec a+y\\vec b$。若 $\\vec n\\cdot\\vec a=0$，$\\vec n\\cdot\\vec b=0$，则 $\\vec n\\cdot\\vec m=x\\,\\vec n\\cdot\\vec a+y\\,\\vec n\\cdot\\vec b=0$。这就是线面垂直判定定理“垂直于平面内两条相交直线”的向量版。\n\n只垂直于一个向量不行：和 $\\vec a$ 垂直的向量可以绕着 $\\vec a$ 转一整圈，方向定不下来。\n\n**为什么解方程组总要“自己赋值”？** 若 $\\vec n$ 是法向量，$k\\vec n$（$k\\ne0$）也是，所以两个方程定不出三个未知数，只能定出比例。赋值时挑能让结果是整数的数，并且结果不能全为 $0$。\n\n**面面关系为什么只看法向量？** 法向量代表平面的“朝向”：两平面平行就是朝向相同，即法向量共线；两平面垂直就是法向量互相垂直。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "两处常见错：零向量和“在平面内”",
+     "body": "题：平面 $\\alpha$ 内有 $\\overrightarrow{AB}=(2,-1,0)$，$\\overrightarrow{AC}=(0,1,-1)$，求 $\\alpha$ 的法向量，并判断方向向量为 $\\vec u=(2,1,-2)$ 的直线 $l$ 与 $\\alpha$ 的关系。\n\n小刚：设 $\\vec n=(x,y,z)$，由 $2x-y=0$，$y-z=0$，令 $x=0$，得 $\\vec n=(0,0,0)$……\n\n**错一**：法向量必须是**非零**向量。由方程得 $y=2x$，$z=2x$，所以 $x$ 不能取 $0$。取 $x=1$，$\\vec n=(1,2,2)$。\n\n小刚改正后：$\\vec u\\cdot\\vec n=2+2-4=0$，所以 $l\\parallel\\alpha$。\n\n**错二**：$\\vec u\\perp\\vec n$ 只能说明 $l\\parallel\\alpha$ **或** $l\\subset\\alpha$。比如 $l$ 若经过点 $A$，它就躺在平面里。证明题里必须补一句“$l\\not\\subset\\alpha$”（说明直线上有一点不在平面内），结论才完整。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法对不对。",
+      "statements": [
+       "直线的方向向量与平面的法向量垂直，则直线与平面平行。",
+       "求法向量时，可以令其中一个坐标为任意非零数。"
+      ],
+      "answer": [
+       false,
+       true
+      ],
+      "explain": "第一句漏了“直线在平面内”的情况；法向量有无数个，彼此共线，所以只要保证结果非零，赋值可以随便取。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "若平面 $\\alpha,\\beta$ 的法向量分别为 $\\vec n_1=(1,-1,2)$，$\\vec n_2=(-2,2,-4)$，则",
+     "choices": [
+      "$\\alpha\\parallel\\beta$ 或 $\\alpha$ 与 $\\beta$ 重合",
+      "$\\alpha\\perp\\beta$",
+      "$\\alpha$ 与 $\\beta$ 相交但不垂直",
+      "无法判断"
+     ],
+     "answer": 0,
+     "explain": "$\\vec n_2=-2\\vec n_1$，两法向量共线，两平面平行或重合。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "一个平面的法向量有无数个，它们都共线。",
+      "若直线的方向向量与平面的法向量垂直，则直线与平面平行。",
+      "$(0,0,1)$ 是平面 $xOy$ 的一个法向量。",
+      "若 $\\vec n$ 是平面 $\\alpha$ 的法向量，则 $\\vec n$ 与 $\\alpha$ 内任意向量都垂直。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "第二句还可能是直线在平面内；其余都对。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "两条直线 $l_1,l_2$ 的方向向量分别为 $(1,2,-2)$ 和 $(-2,3,m)$，若 $l_1\\perp l_2$，则 $m=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve(-2+6-2*x,x)[0]",
+     "explain": "两直线垂直 $\\Leftrightarrow$ 方向向量数量积为 $0$：$-2+6-2m=0$，$m=2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A(1,0,1)$，$B(0,1,1)$，$C(1,1,0)$，则平面 $ABC$ 的一个单位法向量（$x$ 坐标为正）为 ____（逗号隔开）",
+     "answer": "sqrt(3)/3,sqrt(3)/3,sqrt(3)/3",
+     "answerKind": "tuple",
+     "verify": "[sqrt(3)/3, sqrt(3)/3, sqrt(3)/3]",
+     "explain": "$\\overrightarrow{AB}=(-1,1,0)$，$\\overrightarrow{AC}=(0,1,-1)$，由 $-x+y=0$，$y-z=0$ 得一个法向量 $(1,1,1)$，再除以它的模 $\\sqrt3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，下列结论正确的是",
+     "choices": [
+      "$AC_1\\perp$ 平面 $A_1BD$",
+      "$BD\\parallel$ 平面 $CB_1D_1$",
+      "平面 $A_1BD\\parallel$ 平面 $CB_1D_1$",
+      "$A_1C_1\\perp$ 平面 $AB_1D_1$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "以 $A$ 为原点，棱长为 $1$ 建系。$\\overrightarrow{AC_1}=(1,1,1)$ 与 $\\overrightarrow{A_1B}=(1,0,-1)$、$\\overrightarrow{A_1D}=(0,1,-1)$ 都垂直，A 对；平面 $CB_1D_1$ 的法向量也是 $(1,1,1)$，且 $B$ 不在该平面内，B、C 对；$\\overrightarrow{A_1C_1}\\cdot\\overrightarrow{AB_1}=(1,1,0)\\cdot(1,0,1)=1\\ne0$，D 错。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "平面 $\\alpha$ 经过点 $A(1,2,3)$，法向量为 $\\vec n=(1,1,1)$。若点 $P(2,m,1)$ 在 $\\alpha$ 内，则 $m=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(1+(x-2)-2,x)[0]",
+     "explain": "$P$ 在平面内 $\\Leftrightarrow\\overrightarrow{AP}\\perp\\vec n$：$\\overrightarrow{AP}=(1,m-2,-2)$，$1+(m-2)-2=0$，$m=3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "平面 $\\alpha$ 经过点 $A(1,0,0)$，法向量为 $(1,-1,1)$；直线 $l$ 经过点 $P(1,1,1)$，方向向量为 $(2,1,-1)$。则",
+     "choices": [
+      "$l\\subset\\alpha$",
+      "$l\\parallel\\alpha$",
+      "$l\\perp\\alpha$",
+      "$l$ 与 $\\alpha$ 相交但不垂直"
+     ],
+     "answer": 0,
+     "explain": "$(2,1,-1)\\cdot(1,-1,1)=0$，所以 $l\\parallel\\alpha$ 或 $l\\subset\\alpha$；再看点 $P$：$\\overrightarrow{AP}=(0,1,1)$，$\\overrightarrow{AP}\\cdot\\vec n=0-1+1=0$，$P$ 在 $\\alpha$ 内，所以 $l\\subset\\alpha$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "在四棱锥 $P\\text{-}ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，$PA\\perp$ 底面 $ABCD$，$PA=2$，$E$ 为 $PD$ 的中点。以 $A$ 为原点，$AB,AD,AP$ 所在直线分别为 $x,y,z$ 轴建立空间直角坐标系。",
+     "parts": [
+      {
+       "stem": "(1) 点 $E$ 的坐标为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "0,1,1",
+       "answerKind": "tuple",
+       "verify": "[0,1,1]"
+      },
+      {
+       "stem": "(2) 设平面 $AEC$ 的法向量为 $\\vec n=(1,y,z)$，则 $y,z$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "-1,1",
+       "answerKind": "tuple",
+       "verify": "[-1,1]"
+      },
+      {
+       "stem": "(3) $\\overrightarrow{PB}\\cdot\\vec n=$ ____",
+       "type": "fill",
+       "answer": "0",
+       "answerKind": "number",
+       "verify": "2*1+0*(-1)+(-2)*1"
+      },
+      {
+       "stem": "(4) 证明：$PB\\parallel$ 平面 $AEC$。按顺序点出证明步骤，并选出理由。",
+       "type": "order",
+       "steps": [
+        "$\\overrightarrow{PB}\\cdot\\vec n=0$，所以 $\\overrightarrow{PB}\\perp\\vec n$",
+        "$\\overrightarrow{AP}\\cdot\\vec n=2\\ne0$，所以 $P\\notin$ 平面 $AEC$，即 $PB\\not\\subset$ 平面 $AEC$",
+        "所以 $PB\\parallel$ 平面 $AEC$",
+        "$\\overrightarrow{PB}\\parallel\\vec n$"
+       ],
+       "answer": [
+        0,
+        1,
+        2
+       ],
+       "alternatives": [
+        [
+         1,
+         0,
+         2
+        ]
+       ],
+       "reasons": {
+        "options": [
+         "数量积为 0 的两个非零向量垂直",
+         "点不在平面内",
+         "方向向量与法向量垂直且直线不在平面内，则线面平行",
+         "线面垂直的判定定理"
+        ],
+        "answer": [
+         0,
+         1,
+         2,
+         null
+        ]
+       }
+      }
+     ],
+     "answer": [
+      "0,1,1",
+      "-1,1",
+      "0",
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "explain": "$A(0,0,0)$，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,2)$，$E(0,1,1)$。$\\overrightarrow{AE}=(0,1,1)$，$\\overrightarrow{AC}=(2,2,0)$，由 $y+z=0$，$2+2y=0$ 得 $\\vec n=(1,-1,1)$。$\\overrightarrow{PB}=(2,0,-2)$，$\\overrightarrow{PB}\\cdot\\vec n=0$。还要说明 $P$ 不在平面 $AEC$ 内，才能得到线面平行。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$E$ 为 $B_1C_1$ 的中点，点 $F$ 在棱 $CC_1$ 上。若 $CE\\perp$ 平面 $ABF$，则 $CF=$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "solve(-2+2*t, t)[0]",
+     "explain": "以 $A$ 为原点建系，$C(2,2,0)$，$E(2,1,2)$，设 $F(2,2,t)$。$\\overrightarrow{CE}=(0,-1,2)$，$\\overrightarrow{AB}=(2,0,0)$，$\\overrightarrow{AF}=(2,2,t)$。$\\overrightarrow{CE}\\cdot\\overrightarrow{AB}=0$ 自动成立；$\\overrightarrow{CE}\\cdot\\overrightarrow{AF}=-2+2t=0$ 得 $t=1$，即 $CF=1$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）平面 $\\alpha$ 经过 $A(1,0,0)$，$B(0,1,0)$，$C(0,0,1)$ 三点，$O$ 为原点，则",
+     "choices": [
+      "若 $D(1,1,1)$，则 $OD\\perp\\alpha$",
+      "若平面 $\\beta$ 的法向量为 $(1,-1,0)$，则 $\\alpha\\perp\\beta$",
+      "若直线 $l$ 经过点 $A$，方向向量为 $(1,-1,0)$，则 $l\\parallel\\alpha$",
+      "$(2,-1,-1)$ 是 $\\alpha$ 的一个法向量"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$\\alpha$ 的法向量为 $(1,1,1)$。A：$\\overrightarrow{OD}=(1,1,1)$ 与法向量共线，对。B：$(1,1,1)\\cdot(1,-1,0)=0$，对。C：方向向量与法向量垂直，但 $l$ 过 $\\alpha$ 内的点 $A$，$l\\subset\\alpha$，错。D：$(2,-1,-1)\\cdot\\overrightarrow{AB}=-2-1=-3\\ne0$，错。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "直线 $l$ 的方向向量为 $({u1},{u2},{u3})$，平面 $\\alpha$ 的法向量为 $({p},{q},{r})$，则 $l$ 与 $\\alpha$ 的位置关系是",
+     "vars": {
+      "p": {
+       "choose": [
+        1,
+        2,
+        -1,
+        -2,
+        3
+       ]
+      },
+      "q": {
+       "choose": [
+        1,
+        2,
+        3,
+        -1,
+        -2
+       ]
+      },
+      "r": [
+       -3,
+       3
+      ],
+      "c": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        -2,
+        3,
+        -1
+       ]
+      },
+      "s": {
+       "choose": [
+        1,
+        -1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "u1": "c==1 ? k*p : (c==2 ? s*q : p+q)",
+      "u2": "c==1 ? k*q : (c==2 ? -s*p : q-p)",
+      "u3": "c==1 ? k*r : (c==2 ? 0 : r)",
+      "w1": "c==1 ? \"l⊥α\" : (c==2 ? \"l∥α 或 l⊂α\" : \"l 与 α 斜交\")",
+      "w2": "c==1 ? \"l∥α 或 l⊂α\" : \"l⊥α\"",
+      "w3": "c==3 ? \"l∥α 或 l⊂α\" : \"l 与 α 斜交\""
+     },
+     "choices": [
+      "{w1}",
+      "{w2}",
+      "{w3}"
+     ],
+     "mathChoices": false,
+     "explain": "先看方向向量与法向量是否共线（共线则垂直），再看数量积是否为 $0$（为 $0$ 则平行或在平面内），都不是就是斜交。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "平面 $\\alpha$ 内有两个不共线向量 $\\vec a=(1,{p},{q})$，$\\vec b=(0,1,{r})$。若 $\\vec n=(x,y,1)$ 是 $\\alpha$ 的法向量，则 $x,y$ 依次为 ____（逗号隔开）",
+     "vars": {
+      "p": [
+       -3,
+       3
+      ],
+      "q": [
+       -3,
+       3
+      ],
+      "r": [
+       -3,
+       3
+      ]
+     },
+     "answer": [
+      "p*r-q",
+      "-r"
+     ],
+     "answerKind": "tuple",
+     "explain": "由 $\\vec n\\cdot\\vec b=0$ 得 $y+{r}=0$；再由 $\\vec n\\cdot\\vec a=0$ 得 $x+{p}y+{q}=0$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "平面 $\\alpha,\\beta$ 的法向量分别为 $({p},{q},{r})$ 和 $({s},m,{u})$，若 $\\alpha\\perp\\beta$，则 $m=$ ____",
+     "vars": {
+      "p": [
+       -4,
+       4
+      ],
+      "q": {
+       "choose": [
+        1,
+        2,
+        3,
+        -1,
+        -2,
+        -3
+       ]
+      },
+      "r": [
+       -4,
+       4
+      ],
+      "s": [
+       -4,
+       4
+      ],
+      "u": [
+       -4,
+       4
+      ]
+     },
+     "answer": "-(p*s+r*u)/q",
+     "answerKind": "number",
+     "explain": "两平面垂直 $\\Leftrightarrow$ 法向量垂直：${p}\\times({s})+{q}m+{r}\\times({u})=0$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "已知 $A({a},0,0)$，$B(0,{b},0)$，$C(0,0,{c})$，若点 $P({x0},{y0},m)$ 在平面 $ABC$ 内，则 $m=$ ____",
+     "vars": {
+      "a": {
+       "choose": [
+        1,
+        2,
+        3,
+        -2
+       ]
+      },
+      "b": {
+       "choose": [
+        1,
+        2,
+        3,
+        -1
+       ]
+      },
+      "c": {
+       "choose": [
+        2,
+        3,
+        4,
+        6
+       ]
+      },
+      "x0": [
+       -2,
+       2
+      ],
+      "y0": [
+       -2,
+       2
+      ]
+     },
+     "answer": "c*(1-x0/a-y0/b)",
+     "answerKind": "number",
+     "explain": "设法向量 $\\vec n=(x,y,z)$，由 $\\vec n\\perp\\overrightarrow{AB}$，$\\vec n\\perp\\overrightarrow{AC}$ 可取 $\\vec n=\\left(\\frac1a,\\frac1b,\\frac1c\\right)$（$a,b,c$ 是三个截距），再由 $\\overrightarrow{AP}\\cdot\\vec n=0$ 解出 $m$。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g11au01p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：向量夹角和“线的角”差在哪",
+     "body": "把 $\\vec a$、$\\vec b$ 看作两条异面直线的方向向量（平移到了同一起点）。拖动 $\\vec b$，让它和 $\\vec a$ 的夹角 $\\varphi$ 超过 $90^\\circ$：数量积变成负数。可两条**直线**交成的角里，较小的那个是 $180^\\circ-\\varphi$。所以异面直线所成角 $\\theta$ 满足 $\\cos\\theta=|\\cos\\varphi|$，**绝对值不能丢**。\n\n换个看法：把 $\\vec a$ 当作平面的法向量（侧面看，平面就是垂直于 $\\vec a$ 的那条线），$\\vec b$ 当作直线的方向向量。$\\vec b$ 贴着那条线时数量积为 $0$，线面角是 $0^\\circ$；$\\vec b$ 与 $\\vec a$ 同向时，线面角是 $90^\\circ$。\n\n线面角 $\\theta$ 与 $\\varphi$ 互余（钝角时是 $\\varphi-90^\\circ$），所以 $\\sin\\theta=|\\cos\\varphi|$——线面角用的是**正弦**。",
+     "explore": {
+      "kind": "vectors",
+      "a": [
+       4,
+       0
+      ],
+      "b": [
+       2,
+       3
+      ],
+      "show": [
+       "dot"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "直线的方向向量与平面的法向量的夹角为 $120^\\circ$，则直线与平面所成的角为",
+      "choices": [
+       "$30^\\circ$",
+       "$60^\\circ$",
+       "$120^\\circ$",
+       "$150^\\circ$"
+      ],
+      "answer": 0,
+      "explain": "$\\sin\\theta=|\\cos120^\\circ|=\\frac12$，线面角在 $[0^\\circ,90^\\circ]$ 内，所以 $\\theta=30^\\circ$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "法向量夹角与二面角：相等还是互补",
+     "body": "在二面角 $\\alpha\\text{-}l\\text{-}\\beta$ 的棱上取一点，作垂直于棱的截面，截出的角 $\\theta$ 就是二面角的平面角。两个法向量 $\\vec n_1,\\vec n_2$ 都垂直于棱，所以也可以平移到这个截面里，分别垂直于角的两条边。\n\n在截面里看：一个法向量指向二面角**内部**、另一个指向**外部**时，它们的夹角等于 $\\theta$；两个都指向内部（或都指向外部）时，夹角等于 $\\pi-\\theta$。\n\n所以 $|\\cos\\theta|=|\\cos\\langle\\vec n_1,\\vec n_2\\rangle|$ 永远成立，符号要另外判断。**最稳的办法是看图**：二面角明显是锐角就取正，明显是钝角就取负。\n\n两种情形不用判断：题目问“两个平面的夹角”（范围 $\\left[0,\\frac{\\pi}{2}\\right]$），直接取绝对值；问“二面角的正弦值”，用 $\\sin\\theta=\\sqrt{1-\\cos^2\\langle\\vec n_1,\\vec n_2\\rangle}$，正负都一样。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "线面角写成了余弦",
+     "body": "题：直线 $l$ 的方向向量 $\\vec u=(0,1,\\sqrt3)$，平面 $\\alpha$ 的法向量 $\\vec n=(0,0,2)$，求 $l$ 与 $\\alpha$ 所成的角。\n\n小吴：$\\cos\\langle\\vec u,\\vec n\\rangle=\\frac{2\\sqrt3}{2\\times2}=\\frac{\\sqrt3}{2}$，所以所成角为 $30^\\circ$。\n\n**错在哪？** $30^\\circ$ 是方向向量和**法向量**的夹角，而法向量本身和平面垂直。线面角是直线与它在平面内的射影所成的角，和 $30^\\circ$ 互余：$\\sin\\theta=|\\cos\\langle\\vec u,\\vec n\\rangle|=\\frac{\\sqrt3}{2}$，$\\theta=60^\\circ$。\n\n三种角并排记：\n\n| 角 | 公式 | 范围 |\n|---|---|---|\n| 异面直线所成角 | $\\cos\\theta=\\lvert\\cos\\langle\\vec u,\\vec v\\rangle\\rvert$ | $(0^\\circ,90^\\circ]$ |\n| 线面角 | $\\sin\\theta=\\lvert\\cos\\langle\\vec u,\\vec n\\rangle\\rvert$ | $[0^\\circ,90^\\circ]$ |\n| 二面角 | $\\cos\\theta=\\pm\\lvert\\cos\\langle\\vec n_1,\\vec n_2\\rangle\\rvert$ | $[0^\\circ,180^\\circ]$ |",
+     "check": {
+      "type": "fill",
+      "stem": "直线 $l$ 的方向向量为 $(1,0,\\sqrt3)$，平面 $\\alpha$ 的法向量为 $(1,0,0)$，则 $l$ 与 $\\alpha$ 所成的角为 ____$^\\circ$",
+      "answer": "30",
+      "answerKind": "number",
+      "verify": "asin(Rational(1,2))*180/pi",
+      "explain": "$|\\cos\\langle\\vec u,\\vec n\\rangle|=\\frac{1}{2\\times1}=\\frac12$，这是线面角的正弦，所以 $\\theta=30^\\circ$，不是 $60^\\circ$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "二面角的平面角的取值范围是",
+     "choices": [
+      "$[0,\\pi]$",
+      "$\\left(0,\\frac{\\pi}{2}\\right]$",
+      "$\\left[0,\\frac{\\pi}{2}\\right]$",
+      "$(0,\\pi)$"
+     ],
+     "answer": 0,
+     "explain": "二面角可以是锐角、直角、钝角，两个半平面重合或展开成一个平面时分别为 $0$ 和 $\\pi$，范围是 $[0,\\pi]$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "两条异面直线的方向向量分别为 $(1,2,-2)$ 和 $(-2,1,2)$，则这两条直线所成角的余弦值为 ____",
+     "answer": "4/9",
+     "answerKind": "number",
+     "verify": "Abs(-2+2-4)/(3*3)",
+     "explain": "数量积为 $-2+2-4=-4$，两个模都是 $3$。直线所成角的余弦取绝对值：$\\frac{4}{9}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "两条异面直线所成角的余弦值等于它们方向向量夹角的余弦值。",
+      "直线与平面所成角 $\\theta$ 满足 $\\sin\\theta=|\\cos\\langle\\vec u,\\vec n\\rangle|$。",
+      "两个平面的法向量的夹角就是这两个平面所成的二面角。",
+      "若直线的方向向量与平面的法向量共线，则线面角为 $90^\\circ$。"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "第一句要加绝对值；第三句中法向量夹角与二面角相等或互补。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，直线 $A_1B$ 与平面 $BB_1D_1D$ 所成的角为 ____$^\\circ$",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "asin(Rational(1,2))*180/pi",
+     "explain": "以 $A$ 为原点，棱长为 $1$ 建系。$AC\\perp BD$，$AC\\perp BB_1$，所以平面 $BB_1D_1D$ 的法向量为 $\\overrightarrow{AC}=(1,1,0)$。$\\overrightarrow{A_1B}=(1,0,-1)$，$\\sin\\theta=\\frac{1}{\\sqrt2\\times\\sqrt2}=\\frac12$，$\\theta=30^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "在直三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$\\angle ACB=90^\\circ$，$CA=CB=CC_1$，则异面直线 $BC_1$ 与 $A_1C$ 所成的角为",
+     "choices": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 0,
+     "verify": "acos(Rational(1,2))*180/pi",
+     "choiceValues": [
+      "60",
+      "30",
+      "45",
+      "90"
+     ],
+     "explain": "以 $C$ 为原点，$CA,CB,CC_1$ 为坐标轴，设棱长为 $1$：$\\overrightarrow{BC_1}=(0,-1,1)$，$\\overrightarrow{A_1C}=(-1,0,-1)$，$\\cos\\theta=\\frac{|-1|}{\\sqrt2\\times\\sqrt2}=\\frac12$，所成角为 $60^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）在棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，下列结论正确的是",
+     "choices": [
+      "直线 $BC_1$ 与 $A_1D$ 所成的角为 $90^\\circ$",
+      "直线 $AC_1$ 与平面 $ABCD$ 所成角的正弦值为 $\\frac{\\sqrt3}{3}$",
+      "二面角 $A_1\\text{-}BD\\text{-}A$ 的正切值为 $\\frac{\\sqrt2}{2}$",
+      "二面角 $A_1\\text{-}BD\\text{-}C_1$ 的余弦值为 $\\frac13$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "以 $A$ 为原点建系。A：$(0,2,2)\\cdot(0,2,-2)=0$。B：$\\frac{2}{2\\sqrt3}=\\frac{\\sqrt3}{3}$。C：设 $O$ 为 $BD$ 中点，正切值为 $\\frac{AA_1}{AO}=\\frac{2}{\\sqrt2}=\\sqrt2$，错。D：两平面法向量为 $(1,1,1)$、$(1,1,-1)$，夹角余弦 $\\frac13$，由图知该二面角为锐角。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在直三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$AB\\perp AC$，$AB=AC=AA_1=2$，则直线 $AB_1$ 与平面 $A_1BC$ 所成角的正弦值为 ____",
+     "answer": "sqrt(6)/3",
+     "answerKind": "number",
+     "verify": "4/(2*sqrt(2)*sqrt(3))",
+     "explain": "以 $A$ 为原点建系：$\\overrightarrow{A_1B}=(2,0,-2)$，$\\overrightarrow{BC}=(-2,2,0)$，平面 $A_1BC$ 的法向量 $\\vec n=(1,1,1)$。$\\overrightarrow{AB_1}=(2,0,2)$，$\\sin\\theta=\\frac{4}{2\\sqrt2\\times\\sqrt3}=\\frac{\\sqrt6}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "在四棱锥 $P\\text{-}ABCD$ 中，底面 $ABCD$ 是边长为 $2$ 的正方形，$PD\\perp$ 底面 $ABCD$，$PD=2$，$E$ 为 $PB$ 的中点。以 $D$ 为原点，$DA,DC,DP$ 所在直线分别为 $x,y,z$ 轴建立空间直角坐标系。",
+     "parts": [
+      {
+       "stem": "(1) 点 $E$ 的坐标为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "1,1,1",
+       "answerKind": "tuple",
+       "verify": "[1,1,1]"
+      },
+      {
+       "stem": "(2) 设平面 $PAB$ 的法向量为 $\\vec n=(1,y,z)$，则 $y,z$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "0,1",
+       "answerKind": "tuple",
+       "verify": "[0,1]"
+      },
+      {
+       "stem": "(3) 直线 $DE$ 与平面 $PAB$ 所成角的正弦值为 ____",
+       "type": "fill",
+       "answer": "sqrt(6)/3",
+       "answerKind": "number",
+       "verify": "2/(sqrt(3)*sqrt(2))"
+      },
+      {
+       "stem": "(4) 二面角 $A\\text{-}PB\\text{-}C$ 的余弦值为",
+       "type": "choice",
+       "choices": [
+        "$-\\frac12$",
+        "$\\frac12$",
+        "$-\\frac{\\sqrt3}{2}$",
+        "$\\frac{\\sqrt3}{2}$"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "1,1,1",
+      "0,1",
+      "sqrt(6)/3",
+      0
+     ],
+     "explain": "$A(2,0,0)$，$B(2,2,0)$，$C(0,2,0)$，$P(0,0,2)$，$E(1,1,1)$。(2) $\\overrightarrow{PA}=(2,0,-2)$，$\\overrightarrow{AB}=(0,2,0)$，得 $\\vec n=(1,0,1)$。(3) $\\overrightarrow{DE}=(1,1,1)$，$\\sin\\theta=\\frac{2}{\\sqrt3\\times\\sqrt2}=\\frac{\\sqrt6}{3}$。(4) 平面 $PBC$ 的法向量 $(0,1,1)$，两法向量夹角余弦为 $\\frac12$；由图，二面角 $A\\text{-}PB\\text{-}C$ 是钝角，所以余弦值为 $-\\frac12$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $1$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，点 $E$ 在棱 $CC_1$ 上，若二面角 $E\\text{-}BD\\text{-}C$ 的余弦值为 $\\frac{\\sqrt6}{3}$，则 $CE=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "[v for v in solve(Eq(1/(2*t**2+1), Rational(6,9)), t) if v>0][0]",
+     "explain": "以 $A$ 为原点建系，设 $E(1,1,t)$。$\\overrightarrow{BD}=(-1,1,0)$，$\\overrightarrow{BE}=(0,1,t)$，平面 $EBD$ 的法向量 $\\vec n=(t,t,-1)$，底面法向量 $(0,0,1)$。$\\cos\\theta=\\frac{1}{\\sqrt{2t^2+1}}=\\frac{\\sqrt6}{3}$，得 $2t^2+1=\\frac32$，$t=\\frac12$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在三棱锥 $O\\text{-}ABC$ 中，$OA,OB,OC$ 两两垂直，$OA=1$，$OB=2$，$OC=3$，则直线 $OA$ 与平面 $ABC$ 所成角的正弦值为 ____",
+     "answer": "6/7",
+     "answerKind": "number",
+     "verify": "Rational(6,7)",
+     "explain": "以 $O$ 为原点建系：$\\overrightarrow{AB}=(-1,2,0)$，$\\overrightarrow{AC}=(-1,0,3)$，法向量 $\\vec n=(6,3,2)$，$|\\vec n|=7$。$\\overrightarrow{OA}=(1,0,0)$，$\\sin\\theta=\\frac{6}{1\\times7}=\\frac67$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "两条异面直线的方向向量分别为 $({u1},{u2},{u3})$ 和 $({v1},{v2},{v3})$，则这两条直线所成角的余弦值为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "j": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "s1": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s2": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s3": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t1": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t2": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t3": {
+       "choose": [
+        1,
+        -1
+       ]
+      }
+     },
+     "let": {
+      "u1": "s1*(i==1 ? 1 : 2)",
+      "u2": "s2*(i==2 ? 1 : 2)",
+      "u3": "s3*(i==3 ? 1 : 2)",
+      "v1": "t1*(j==1 ? 1 : 2)",
+      "v2": "t2*(j==2 ? 1 : 2)",
+      "v3": "t3*(j==3 ? 1 : 2)",
+      "dot": "u1*v1+u2*v2+u3*v3"
+     },
+     "where": "abs(dot) != 9",
+     "answer": "abs(dot)/9",
+     "answerKind": "number",
+     "explain": "两个向量的模都是 $3$，数量积是 ${dot}$；直线所成角的余弦要取绝对值。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "直线 $l$ 的方向向量与平面 $\\alpha$ 的法向量的夹角为 ${phi}^\\circ$，则 $l$ 与 $\\alpha$ 所成的角为",
+     "vars": {
+      "phi": {
+       "choose": [
+        30,
+        60,
+        120,
+        150
+       ]
+      }
+     },
+     "let": {
+      "th": "phi < 90 ? 90-phi : phi-90",
+      "w": "180-phi"
+     },
+     "choices": [
+      "${th}^\\circ$",
+      "${phi}^\\circ$",
+      "${w}^\\circ$",
+      "$90^\\circ$"
+     ],
+     "mathChoices": false,
+     "explain": "$\\sin\\theta=|\\cos{phi}^\\circ|$，线面角在 $[0^\\circ,90^\\circ]$ 内。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知二面角 $\\alpha\\text{-}l\\text{-}\\beta$ 是{w}二面角，平面 $\\alpha$、$\\beta$ 的法向量分别为 $({u1},{u2},{u3})$ 和 $({v1},{v2},{v3})$，则该二面角的余弦值为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "j": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "s1": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s2": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s3": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t1": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t2": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "t3": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "g": {
+       "choose": [
+        1,
+        -1
+       ]
+      }
+     },
+     "let": {
+      "u1": "s1*(i==1 ? 1 : 2)",
+      "u2": "s2*(i==2 ? 1 : 2)",
+      "u3": "s3*(i==3 ? 1 : 2)",
+      "v1": "t1*(j==1 ? 1 : 2)",
+      "v2": "t2*(j==2 ? 1 : 2)",
+      "v3": "t3*(j==3 ? 1 : 2)",
+      "dot": "u1*v1+u2*v2+u3*v3",
+      "w": "g==1 ? \"锐\" : \"钝\""
+     },
+     "where": "dot != 0 and abs(dot) != 9",
+     "answer": "g*abs(dot)/9",
+     "answerKind": "number",
+     "explain": "法向量夹角余弦的绝对值是 $\\frac{|{dot}|}{9}$；题目说是{w}二面角，据此定正负。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "在长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB={a}$，$AD={b}$，$AA_1={c}$，则二面角 $C_1\\text{-}BD\\text{-}C$ 的正切值为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "c": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "a": "i==1 ? 3 : (i==2 ? 4 : (i==3 ? 6 : 8))",
+      "b": "i==1 ? 4 : (i==2 ? 3 : (i==3 ? 8 : 6))",
+      "hh": "i <= 2 ? 5 : 10"
+     },
+     "answer": "c*hh/(a*b)",
+     "answerKind": "number",
+     "explain": "过 $C$ 作 $CH\\perp BD$ 于 $H$，则 $\\angle C_1HC$ 就是二面角的平面角。$BD={hh}$，$CH=\\frac{ {a}\\times{b}}{ {hh}}$，正切值 $=\\frac{CC_1}{CH}$。用向量法求两个法向量也能得到同样结果。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g11au01p05": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：距离就是投影的长度",
+     "body": "把 $\\vec a$ 看作平面 $\\alpha$ 的法向量 $\\vec n$，侧面看，平面是一条垂直于 $\\vec a$ 的线，$A$ 是线上的点；$\\vec b$ 看作 $\\overrightarrow{AP}$，$P$ 是平面外一点。\n\n看 $\\vec b$ 在 $\\vec a$ 方向上的投影：它的长度正好是 $P$ 到平面的距离。\n\n现在拖动 $\\vec b$ 的终点，**沿着垂直于 $\\vec a$ 的方向**滑（相当于换平面上另一个点当 $A$）：$\\vec b$ 变长变短，可投影的长度一点不变。所以平面内的点 $A$ 随便取哪个都行，挑坐标最简单的那个。\n\n投影长度 $=|\\vec b|\\,|\\cos\\theta|=\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a|}$，于是 $d=\\frac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}$——分母的 $|\\vec n|$ 是把法向量“变成单位长”。",
+     "explore": {
+      "kind": "vectors",
+      "a": [
+       1,
+       3
+      ],
+      "b": [
+       4,
+       2
+      ],
+      "show": [
+       "proj"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "平面 $\\alpha$ 经过原点，法向量为 $(2,1,-2)$，则点 $P(1,3,-1)$ 到 $\\alpha$ 的距离为 ____",
+      "answer": "7/3",
+      "answerKind": "number",
+      "verify": "Abs(2+3+2)/3",
+      "explain": "$\\overrightarrow{OP}\\cdot\\vec n=2+3+2=7$，$|\\vec n|=3$，距离为 $\\frac73$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "三种距离其实是同一个公式",
+     "body": "**点到平面**：设 $A\\in\\alpha$，$PH\\perp\\alpha$ 于 $H$。$\\overrightarrow{AP}=\\overrightarrow{AH}+\\overrightarrow{HP}$，其中 $\\overrightarrow{AH}$ 在平面内，与 $\\vec n$ 垂直。两边与 $\\vec n$ 作数量积：$\\overrightarrow{AP}\\cdot\\vec n=\\overrightarrow{HP}\\cdot\\vec n$，而 $\\overrightarrow{HP}\\parallel\\vec n$，所以 $|\\overrightarrow{AP}\\cdot\\vec n|=|HP|\\,|\\vec n|$，即 $d=\\frac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}$。\n\n**点到直线**：把 $\\overrightarrow{AP}$ 分成沿直线的部分（长度 $|\\overrightarrow{AP}\\cdot\\vec u|$，$\\vec u$ 是单位方向向量）和垂直于直线的部分 $d$，勾股定理给出 $d^2=|\\overrightarrow{AP}|^2-(\\overrightarrow{AP}\\cdot\\vec u)^2$。\n\n**异面直线间的距离**：取同时垂直于两条直线的向量 $\\vec n$，两直线上各取一点 $A,B$，$d=\\frac{|\\overrightarrow{AB}\\cdot\\vec n|}{|\\vec n|}$。过一条直线作与另一条平行的平面，$\\vec n$ 就是它的法向量，所以还是“点到平面”。\n\n**与等体积法的关系**：$d$ 也是三棱锥的高，$V=\\frac13Sd$。向量法省去找垂足，等体积法省去建系，两者可以互相验算。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "忘了除以法向量的模",
+     "body": "题：平面 $\\alpha$ 过点 $A(1,0,0)$，法向量 $\\vec n=(1,2,2)$，求点 $P(2,2,1)$ 到 $\\alpha$ 的距离。\n\n小郑：$\\overrightarrow{AP}=(1,2,1)$，$d=|\\overrightarrow{AP}\\cdot\\vec n|=|1+4+2|=7$。\n\n**错在哪？** $|\\overrightarrow{AP}\\cdot\\vec n|=|\\overrightarrow{AP}|\\,|\\vec n|\\,|\\cos\\theta|$，多乘了一个 $|\\vec n|=3$。只有 $\\vec n$ 是单位向量时才可以不除。正确结果：$d=\\frac73$。\n\n**自查**：距离不会超过 $|\\overrightarrow{AP}|=\\sqrt6\\approx2.45$，算出 $7$ 一眼就知道错了。\n\n点到直线的公式也有同样的坑：$d^2=|\\overrightarrow{AP}|^2-(\\overrightarrow{AP}\\cdot\\vec u)^2$ 中的 $\\vec u$ 必须是**单位**方向向量。方向向量是 $(1,1,0)$ 时，要先除以 $\\sqrt2$。",
+     "check": {
+      "type": "fill",
+      "stem": "直线 $l$ 经过原点，方向向量为 $(1,1,0)$，则点 $P(1,2,2)$ 到 $l$ 的距离为 ____",
+      "answer": "3*sqrt(2)/2",
+      "answerKind": "number",
+      "verify": "sqrt(9-Rational(9,2))",
+      "explain": "单位方向向量 $\\vec u=\\left(\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2},0\\right)$，$\\overrightarrow{OP}\\cdot\\vec u=\\frac{3\\sqrt2}{2}$，$d^2=9-\\frac92=\\frac92$，$d=\\frac{3\\sqrt2}{2}$。不化成单位向量会算出 $9-9=0$，显然不对。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "点 $P(2,-3,4)$ 到 $y$ 轴的距离为 ____",
+     "answer": "2*sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(2**2+4**2)",
+     "explain": "到 $y$ 轴的距离只与 $x,z$ 坐标有关：$\\sqrt{2^2+4^2}=2\\sqrt5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "平面 $\\alpha\\parallel\\beta$，它们的一个法向量为 $(1,-2,2)$，$A(1,0,0)\\in\\alpha$，$B(0,1,3)\\in\\beta$，则 $\\alpha$ 与 $\\beta$ 之间的距离为",
+     "choices": [
+      "$1$",
+      "$3$",
+      "$\\frac13$",
+      "$\\sqrt{11}$"
+     ],
+     "answer": 0,
+     "verify": "Abs(-1-2+6)/3",
+     "choiceValues": [
+      "1",
+      "3",
+      "1/3",
+      "sqrt(11)"
+     ],
+     "explain": "$\\overrightarrow{AB}=(-1,1,3)$，$\\overrightarrow{AB}\\cdot\\vec n=-1-2+6=3$，$|\\vec n|=3$，距离为 $1$。$\\sqrt{11}$ 是 $|AB|$，不是平面间的距离。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "点到平面的距离，等于该点与平面内任意一点连成的向量在法向量方向上投影的长度。",
+      "用公式 $d=\\frac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}$ 时，$\\vec n$ 必须是单位向量。",
+      "直线与平面平行时，直线上各点到平面的距离都相等。",
+      "两条平行平面间的距离可以转化为一个平面内任一点到另一个平面的距离。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "公式里已经除以了 $|\\vec n|$，所以 $\\vec n$ 不必是单位向量。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，点 $D_1$ 到平面 $AB_1C$ 的距离为 ____",
+     "answer": "4*sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "4/sqrt(3)",
+     "explain": "以 $A$ 为原点建系：$\\overrightarrow{AB_1}=(2,0,2)$，$\\overrightarrow{AC}=(2,2,0)$，法向量 $\\vec n=(1,-1,-1)$。$\\overrightarrow{AD_1}=(0,2,2)$，$d=\\frac{|0-2-2|}{\\sqrt3}=\\frac{4\\sqrt3}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $1$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，点 $B$ 到直线 $AC_1$ 的距离为 ____",
+     "answer": "sqrt(6)/3",
+     "answerKind": "number",
+     "verify": "sqrt(1-Rational(1,3))",
+     "explain": "$\\overrightarrow{AB}=(1,0,0)$，直线 $AC_1$ 的单位方向向量 $\\vec u=\\frac{1}{\\sqrt3}(1,1,1)$，$\\overrightarrow{AB}\\cdot\\vec u=\\frac{1}{\\sqrt3}$，$d^2=1-\\frac13=\\frac23$，$d=\\frac{\\sqrt6}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "在棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，直线 $BC_1$ 到平面 $AB_1D_1$ 的距离为",
+     "choices": [
+      "$\\frac{2\\sqrt3}{3}$",
+      "$\\frac{\\sqrt3}{3}$",
+      "$\\frac{4\\sqrt3}{3}$",
+      "$\\sqrt2$"
+     ],
+     "answer": 0,
+     "verify": "2/sqrt(3)",
+     "choiceValues": [
+      "2*sqrt(3)/3",
+      "sqrt(3)/3",
+      "4*sqrt(3)/3",
+      "sqrt(2)"
+     ],
+     "explain": "$BC_1\\parallel AD_1$，所以 $BC_1\\parallel$ 平面 $AB_1D_1$，距离等于点 $B$ 到该平面的距离。法向量 $\\vec n=(1,1,-1)$，$\\overrightarrow{AB}=(2,0,0)$，$d=\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）在长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB=AD=2$，$AA_1=1$，则",
+     "choices": [
+      "点 $A_1$ 到平面 $ABCD$ 的距离为 $1$",
+      "点 $C$ 到直线 $BD_1$ 的距离为 $\\frac{2\\sqrt5}{3}$",
+      "点 $A$ 到平面 $A_1BD$ 的距离为 $\\frac23$",
+      "直线 $B_1D_1$ 到平面 $A_1BD$ 的距离为 $\\frac{\\sqrt6}{3}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "以 $A$ 为原点建系。B：$\\overrightarrow{BD_1}=(-2,2,1)$，模为 $3$，$\\overrightarrow{BC}=(0,2,0)$，$d^2=4-\\left(\\frac43\\right)^2=\\frac{20}{9}$。C：平面 $A_1BD$ 的法向量 $(1,1,2)$，$d=\\frac{2}{\\sqrt6}=\\frac{\\sqrt6}{3}$，不是 $\\frac23$。D：$B_1D_1\\parallel BD$，距离等于 $B_1$ 到平面的距离，也是 $\\frac{\\sqrt6}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $1$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，异面直线 $A_1B$ 与 $B_1C$ 之间的距离为 ____",
+     "answer": "sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "1/sqrt(3)",
+     "explain": "$\\overrightarrow{A_1B}=(1,0,-1)$，$\\overrightarrow{B_1C}=(0,1,-1)$，公垂向量 $\\vec n=(1,1,1)$。取 $\\overrightarrow{BB_1}=(0,0,1)$，$d=\\frac{|\\overrightarrow{BB_1}\\cdot\\vec n|}{|\\vec n|}=\\frac{1}{\\sqrt3}=\\frac{\\sqrt3}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "在直三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$\\angle ACB=90^\\circ$，$AC=BC=2$，$AA_1=4$，$M$ 为 $AA_1$ 的中点。以 $C$ 为原点，$CA,CB,CC_1$ 所在直线分别为 $x,y,z$ 轴建立空间直角坐标系。",
+     "parts": [
+      {
+       "stem": "(1) 设平面 $MBC_1$ 的法向量为 $\\vec n=(1,y,z)$，则 $y,z$ 依次为 ____（逗号隔开）",
+       "type": "fill",
+       "answer": "2,1",
+       "answerKind": "tuple",
+       "verify": "[2,1]"
+      },
+      {
+       "stem": "(2) 点 $C$ 到平面 $MBC_1$ 的距离为 ____",
+       "type": "fill",
+       "answer": "2*sqrt(6)/3",
+       "answerKind": "number",
+       "verify": "4/sqrt(6)"
+      },
+      {
+       "stem": "(3) 三棱锥 $C\\text{-}MBC_1$ 的体积为 ____",
+       "type": "fill",
+       "answer": "8/3",
+       "answerKind": "number",
+       "verify": "Rational(1,3)*Rational(1,2)*2*4*2"
+      }
+     ],
+     "answer": [
+      "2,1",
+      "2*sqrt(6)/3",
+      "8/3"
+     ],
+     "explain": "$M(2,0,2)$，$B(0,2,0)$，$C_1(0,0,4)$。(1) $\\overrightarrow{MB}=(-2,2,-2)$，$\\overrightarrow{MC_1}=(-2,0,2)$，得 $\\vec n=(1,2,1)$。(2) $\\overrightarrow{CM}=(2,0,2)$，$d=\\frac{4}{\\sqrt6}=\\frac{2\\sqrt6}{3}$。(3) 换个底面算更快：以 $\\triangle BCC_1$ 为底（面积 $4$），$M$ 到平面 $BCC_1$ 的距离为 $2$，$V=\\frac13\\times4\\times2=\\frac83$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在棱长为 $1$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，点 $M$ 在棱 $CC_1$ 上运动，则 $M$ 到直线 $BD_1$ 的距离的最小值为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "1/sqrt(2)",
+     "explain": "最小值就是异面直线 $CC_1$ 与 $BD_1$ 的距离。方向向量 $(0,0,1)$ 与 $(-1,1,1)$，公垂向量 $\\vec n=(1,1,0)$；$\\overrightarrow{CB}=(0,-1,0)$，$d=\\frac{1}{\\sqrt2}=\\frac{\\sqrt2}{2}$（公垂线段的端点是 $CC_1$ 的中点，在棱上）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "平面 $\\alpha$ 经过点 $A({a1},{a2},{a3})$，法向量为 $\\vec n=({u1},{u2},{u3})$，则点 $P({p1},{p2},{p3})$ 到 $\\alpha$ 的距离为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "s1": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s2": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "s3": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "a1": [
+       -2,
+       2
+      ],
+      "a2": [
+       -2,
+       2
+      ],
+      "a3": [
+       -2,
+       2
+      ],
+      "p1": [
+       -3,
+       3
+      ],
+      "p2": [
+       -3,
+       3
+      ],
+      "p3": [
+       -3,
+       3
+      ]
+     },
+     "let": {
+      "u1": "s1*(i==1 ? 1 : 2)",
+      "u2": "s2*(i==2 ? 1 : 2)",
+      "u3": "s3*(i==3 ? 1 : 2)",
+      "dd": "u1*(p1-a1)+u2*(p2-a2)+u3*(p3-a3)"
+     },
+     "where": "dd != 0",
+     "answer": "abs(dd)/3",
+     "answerKind": "number",
+     "explain": "$\\overrightarrow{AP}\\cdot\\vec n={dd}$，$|\\vec n|=3$，$d=\\frac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "直线 $l$ 经过点 $A({a1},{a2},{a3})$，方向向量为 $(0,0,{m})$，则点 $P({p1},{p2},{p3})$ 到 $l$ 的距离为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "sa": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "sb": {
+       "choose": [
+        1,
+        -1
+       ]
+      },
+      "m": {
+       "choose": [
+        1,
+        2,
+        -1,
+        3
+       ]
+      },
+      "a1": [
+       -3,
+       3
+      ],
+      "a2": [
+       -3,
+       3
+      ],
+      "a3": [
+       -3,
+       3
+      ],
+      "c": [
+       -4,
+       4
+      ]
+     },
+     "let": {
+      "X": "i==1 ? 3 : (i==2 ? 4 : (i==3 ? 6 : 5))",
+      "Y": "i==1 ? 4 : (i==2 ? 3 : (i==3 ? 8 : 12))",
+      "hh": "i<=2 ? 5 : (i==3 ? 10 : 13)",
+      "p1": "a1+sa*X",
+      "p2": "a2+sb*Y",
+      "p3": "a3+c"
+     },
+     "answer": "hh",
+     "answerKind": "number",
+     "explain": "直线平行于 $z$ 轴，$\\overrightarrow{AP}$ 的 $z$ 分量沿着直线方向，不影响距离；距离为 $\\sqrt{ {X}^2+{Y}^2}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "在棱长为 ${a}$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，点 ${w}$ 到平面 $A_1BD$ 的距离为",
+     "vars": {
+      "a": {
+       "choose": [
+        1,
+        2,
+        4,
+        5
+       ]
+      },
+      "c": {
+       "choose": [
+        1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "k": "c*a",
+      "k2": "(3-c)*a",
+      "w": "c==1 ? \"A\" : \"C_1\""
+     },
+     "choices": [
+      "$\\frac{ {k:c}\\sqrt3}{3}$",
+      "$\\frac{ {k2:c}\\sqrt3}{3}$",
+      "${a:c}\\sqrt3$",
+      "${a:c}\\sqrt2$"
+     ],
+     "mathChoices": false,
+     "explain": "平面 $A_1BD$ 的法向量与体对角线 $AC_1$ 平行。体对角线长 ${a:c}\\sqrt3$，被平面 $A_1BD$ 和平面 $CB_1D_1$ 三等分，$A$ 离得近（$\\frac13$），$C_1$ 离得远（$\\frac23$）。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "已知 $A({a2},0,0)$，$B(0,{q},0)$，$C(0,0,{q})$，则点 $P({u},{v},{w})$ 到平面 $ABC$ 的距离为 ____",
+     "vars": {
+      "q": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "u": [
+       -3,
+       3
+      ],
+      "v": [
+       -3,
+       3
+      ],
+      "w": [
+       -3,
+       3
+      ]
+     },
+     "let": {
+      "a2": "2*q",
+      "dd": "u+2*v+2*w-2*q"
+     },
+     "where": "dd != 0",
+     "answer": "abs(dd)/3",
+     "answerKind": "number",
+     "explain": "$\\overrightarrow{AB}=(-{a2},{q},0)$，$\\overrightarrow{AC}=(-{a2},0,{q})$，法向量可取 $\\vec n=(1,2,2)$，$|\\vec n|=3$。$\\overrightarrow{AP}\\cdot\\vec n={dd}$。",
+     "difficulty": 3
+    }
+   ]
+  }
+ }
+}

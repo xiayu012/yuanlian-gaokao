@@ -1,0 +1,278 @@
+{
+ "unit": "g9au04",
+ "points": {
+  "g9au04p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "六年级2班有25%的同学参加英语拓展学习，用一个圆表示全班同学，表示参加英语拓展学习的同学的扇形圆心角为多少度？____度",
+    "answer": "90",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：360×25%=90",
+    "ref": "ape:243461"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "爸爸把全年各项支出统计是：旅游20%，衣服10%，饮食30%，医疗5%。其它35%，表示其它支出的扇形圆心角是多少°？____°",
+    "answer": "126",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：360×35%=126",
+    "ref": "ape:226113"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "一个半径是10厘米，圆心角是270°的扇形，围成一个高是8厘米的圆锥，求圆锥的体积是多少立方厘米？____立方厘米",
+    "answer": "471",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3\\times 3.14\\times (2\\times 3.14\\times 10\\times 270\\div 360\\div 3.14\\div 2)^{2}\\times 8=471$",
+    "ref": "ape:598771"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "把一个半径为12厘米，圆心角为240度的扇形按1：4的比例尺画在图纸上，图纸上扇形的面积是多少平方厘米？____平方厘米",
+    "answer": "18.84",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$240\\div 360\\times 3.14\\times (12\\div 4)^{2}=18.84$",
+    "ref": "ape:210406"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "半径是10，圆心角216°的扇形围成一个圆锥体，圆锥体的体积是多少？____",
+    "answer": "301.44",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3\\times 3.14\\times (216\\times 3.14\\times 10\\times 2\\div 360\\div 3.14\\div 2)^{2}\\times 8=301.44$",
+    "ref": "ape:50146"
+   }
+  ],
+  "g9au04p05": [
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "一个圆锥的侧面展开图形是半径为8cm，圆心角为120°的扇形，则此圆锥的底面半径为多少cm？____",
+    "answer": "8/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$8\\div 3=\\frac{8}{3}$",
+    "ref": "ape:150114"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "一弧长是所在圆周长的$\\frac{3}{5}$，那么该弧所对圆心角为多少°？____°",
+    "answer": "216",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$360\\times \\frac{3}{5}=216$",
+    "ref": "ape:39984"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "针端到轴心长度为1厘米的时钟分针经过30分钟，针端转过的弧长是多少厘米？____厘米",
+    "answer": "3.14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×3.14×1÷2=3.14",
+    "ref": "ape:76972"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "用直径20厘米的半圆形纸片，做一个圆锥的侧面，这个圆锥的底面积是多少平方厘米？____平方厘米",
+    "answer": "78.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times 5^{2}=78.5$",
+    "ref": "ape:574917"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "若一弧长为圆周长的$\\frac{5}{8}$，半径为4厘米，则弧长为多少？____",
+    "answer": "15.7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$2\\times 3.14\\times 4\\times \\frac{5}{8}=15.7$",
+    "ref": "ape:1168513"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "把一张半径4厘米的圆纸片剪开围成4个相等的圆锥的侧面，每个圆锥的底面周长是多少厘米？____厘米",
+    "answer": "6.28",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×3.14×4÷4=6.28",
+    "ref": "ape:186834"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "一个半圆形，已知弧长3.14分米，那么直径长多少分米？____分米",
+    "answer": "2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3.14×2÷3.14=2",
+    "ref": "ape:1009919"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "一段圆弧的弧长是28.26分米，半径是15分米，圆心角为多少度。(π取3.14)。____度",
+    "answer": "108",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：180×28.26÷(3.14×15)=108",
+    "ref": "ape:506189"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "圆锥的侧面展开是一个半径是12厘米，圆心角是90度的扇形，它的底面积是多少平方厘米？____平方厘米",
+    "answer": "28.26",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times 3^{2}=28.26$",
+    "ref": "ape:538213"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "用直径16厘米的半圆形纸片，做一个圆锥的侧面，这个圆锥的底面积是多少平方厘米？____平方厘米",
+    "answer": "50.24",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times 4^{2}=50.24$",
+    "ref": "ape:54406"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "从纸上剪下一个半径是10厘米的扇形做一个圆锥的侧面，圆锥的底面直径是5厘米，求圆锥体的表面积。____",
+    "answer": "98.125",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times 10^{2}\\times 5\\times 3.14\\div (2\\times 10\\times 3.14)\\times 360\\div 360+3.14\\times (5\\div 2)^{2}=98.125$",
+    "ref": "ape:800573"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "小明用一个半径6分米的半圆形纸围成一个圆锥的侧面，此时要配上一个面积是多少平方分米的圆形纸才能做成一个完整的圆锥。____平方分米",
+    "answer": "7.065",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$(6\\times 3.14\\div 2\\div 3.14\\div 2)^{2}\\times 3.14=7.065$",
+    "ref": "ape:985701"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "已知汽车的雨刮器的长度为40cm，雨刮器摆动的圆心角为135°，则雨刮器尖端所经过的弧长为多少cm？____",
+    "answer": "94.2",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3.14×2×40÷360×135=94.2",
+    "ref": "ape:109266"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "在仓库一角有一堆谷子，呈$\\frac{1}{4}$圆锥形，量得底面弧长为1.57米，圆锥的高为1米，如果每立方米的谷子重720千克，这堆谷子重多少千克？____千克",
+    "answer": "188.4",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times (1.57\\times 4\\div (3.14\\times 2))^{2}\\times 1.57\\times 4\\div (3.14\\times 2)\\times 1.57\\times 4\\div (3.14\\times 2)\\div 3\\times 1.57\\times 4\\div (3.14\\times 2)\\div 4\\times 720=188.4$",
+    "ref": "ape:550223"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "用弧长62.8厘米的扇形铁皮焊成一个圆锥形容器，它的容积是942立方厘米，求这个圆锥形容器的高是多少厘米？____厘米",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$942\\times 3\\div (3.14\\times (62.8\\div 3.14\\div 2)^{2})=9$",
+    "ref": "ape:623034"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "用一张圆心角是72度，面积是62.8平方厘米的扇形纸片卷成一个大的圆锥，这个圆锥底面面积是多少平方厘米？____平方厘米",
+    "answer": "12.56",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$3.14\\times (2\\times 3.14\\times 10\\times 72\\div 360\\div 3.14\\div 2)^{(2\\times 3.14\\times 10\\times 72\\div 360\\div 3.14\\div 2)}=12.56$",
+    "ref": "ape:602300"
+   }
+  ]
+ },
+ "challenge": {
+  "g9au04p03": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "如果一个三角形的面积和周长都被一直线平分，那么该直线必通过这个三角形的（　　）．",
+    "choices": [
+     "内心",
+     "外心",
+     "重心",
+     "垂心"
+    ],
+    "answer": 0,
+    "explain": "设直线$DE$平分${\\triangle }ABC$的周长和面积，$D$，$E$分别在边$AB$和$AC$上，作$\\angle A$的平分线交$DE$于$P$，记$P$到$AB$，$AC$的距离为$r$，$P$到$BC$的距离为${{r}_{1}}$。……",
+    "difficulty": 3,
+    "src": "1996年第13届全国初中数学联赛竞赛第5题",
+    "challenge": 1
+   }
+  ],
+  "g9au04p04": [
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "如果$20$个点将某圆周$20$等分，那么顶点只能在这$20$个点中选取的正多边形的个数有（　　）．",
+    "choices": [
+     "$4$个",
+     "$8$个",
+     "$12$个",
+     "$24$个"
+    ],
+    "answer": 2,
+    "explain": "$\\text{C}$：$12$个；$\\frac{20}{4}+\\frac{20}{5}+\\frac{20}{10}+\\frac{20}{20}=12$． 设正$k$边形满足条件，则除去$k$个顶点外的$20-k$个点均匀的分布在正$k$边形各边所对的劣弧上，则有： 于是$\\frac{20-k}{k}=\\frac{20}{k}-1$ 是整数，故$k$能整除$20$，同时$k\\geqslant 3$3．……",
+    "difficulty": 3,
+    "src": "1996年第13届全国初中数学联赛竞赛第6题",
+    "challenge": 1
+   }
+  ]
+ }
+}

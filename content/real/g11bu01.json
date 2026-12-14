@@ -1,0 +1,24 @@
+{
+ "unit": "g11bu01",
+ "points": {},
+ "challenge": {
+  "g11bu01p04": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知函数$f(x)={{\\text{e}}^{x}}(x-a{{\\text{e}}^{x}})$恰有两个极值点${{x}_{1}}$， ${{x}_{2}}({{x}_{1}}<{{x}_{2}})$，则$a$的取值范围是 （　　） ．",
+    "choices": [
+     "$\\left( 0,\\frac{1}{2} \\right)\\cup\\left( \\frac{1}{2},1 \\right)$",
+     "$\\left( 0,1\\right)$",
+     "$\\left( \\frac{1}{2},1 \\right)$",
+     "$\\left( 0,\\frac{1}{2} \\right)$"
+    ],
+    "answer": 3,
+    "explain": "${{f}^{\\prime }}(x)={{\\text{e}}^{x}}(x-a{{\\text{e}}^{x}})+{{\\text{e}}^{x}}(1-a{{\\text{e}}^{x}})={{\\text{e}}^{x}}[-2a{{\\text{e}}^{x}}+x+1]=0$有两个相异的实根， 即$2a=\\frac{x+1}{{{\\text{e}}^{x}}}=g(x)$有两个解， ${{g}^{\\prime }}(x)=\\frac{-x}{{{\\text{e}}^{x}}}$， $g(x)$在$(-\\infty ,0)$单调递增；……",
+    "difficulty": 3,
+    "src": "2015年福建全国高中数学联赛竞赛初赛第8题6分",
+    "challenge": 1
+   }
+  ]
+ }
+}

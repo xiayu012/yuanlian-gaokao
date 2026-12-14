@@ -1,0 +1,604 @@
+{
+ "unit": "g8au05",
+ "points": {},
+ "challenge": {
+  "g8au05p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "设${{a}_{i}}=1989+i$，当$i$取$1$，$2$，$3$，$\\cdots $，$100$时，得到$100$个分式$\\frac{i}{{{a}_{i}}}$（如$i=5$，则$\\frac{i}{{{a}_{i}}}=\\frac{5}{1989+5}=\\frac{5}{1994}$），在这$100$个分式中，最简分式的个数是（　　）．",
+    "choices": [
+     "$50$",
+     "$58$",
+     "$63$",
+     "$65$"
+    ],
+    "answer": 1,
+    "explain": "当$\\frac{i}{{{a}_{i}}}$为可约分式时，$i$与${{a}_{i}}$的最大公约数$(i,{{a}_{i}})=d>1$)， 而$({{a}_{i}}-i,i)=({{a}_{i}},i)=d>1$． 所以，当$\\frac{i}{{{a}_{i}}}$为可约分式时，$(1989,i)=d>1$．……",
+    "difficulty": 3,
+    "src": "2002年第13届希望杯初二竞赛第2试第9题",
+    "challenge": 1
+   }
+  ],
+  "g8au05p02": [
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "设$a<b<0$，${{a}^{2}}+{{b}^{2}}=4ab$，则$\\frac{a+b}{a-b}$的值为 （　　）．",
+    "choices": [
+     "$\\sqrt{3}$",
+     "$\\sqrt{6}$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "$a+b=-\\sqrt{6ab}$，$a-b=-\\sqrt{2ab}$．……",
+    "difficulty": 3,
+    "src": "初二上学期其它",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "设实数$a$，$b$，$c$满足：$a+b+c=6$，${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$，则$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}=$（　　）．",
+    "choices": [
+     "$12$",
+     "$9$",
+     "$6$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "∵$a+b+c=6$，${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$， ∴$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}$ $=\\frac{4-{{c}^{2}}}{2-c}+\\frac{4-{{a}^{2}}}{2-a}+\\frac{4-{{b}^{2}}}{2-b}$ $=2+c+2+a+2+b$ $=a+b+c+6$ $=6+6$ $=12$．……",
+    "difficulty": 3,
+    "src": "2015年第32届全国全国初中数学联赛竞赛B卷第1题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "化简分式$\\left( x-y+\\frac{4xy}{x-y} \\right)\\left( x+y-\\frac{4xy}{x+y} \\right)$的结果是（　　）．",
+    "choices": [
+     "${{y}^{2}}-{{x}^{2}}$",
+     "${{x}^{2}}-{{y}^{2}}$",
+     "${{x}^{2}}-4{{y}^{2}}$",
+     "$4{{x}^{2}}-{{y}^{2}}$"
+    ],
+    "answer": 1,
+    "explain": "答案：${{x}^{2}}-{{y}^{2}}$",
+    "difficulty": 3,
+    "src": "1996年第7届希望杯初二竞赛第1题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "实数$a$，$b$满足$ab=1$，记$M=\\frac{1}{1+a}+\\frac{1}{1+b}$，$N=\\frac{a}{1+a}+\\frac{b}{1+b}$，则$M$与$N$的关系是（　　）．",
+    "choices": [
+     "$M> N$",
+     "$M=N$",
+     "$M<N$",
+     "不确定"
+    ],
+    "answer": 1,
+    "explain": "将$a=\\frac{1}{b}$分别代入$M$和$N$， 则$M=\\frac{1}{1+\\frac{1}{b}}+\\frac{1}{1+b}=\\frac{b}{1+b}+\\frac{1}{1+b}=1$， $N=\\frac{\\frac{1}{b}}{1+\\frac{1}{b}}+\\frac{b}{1+b}=\\frac{1}{1+b}+\\frac{b}{1+b}=1$， 所以$M=N$．……",
+    "difficulty": 3,
+    "src": "1996年第13届全国初中数学联赛竞赛第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "已知$abc\\ne 0$，且$a+b+c=0$，则代数式$\\frac{{{a}^{2}}}{bc}+\\frac{{{b}^{2}}}{ca}+\\frac{{{c}^{2}}}{ab}$的值是（　　）．",
+    "choices": [
+     "$3$",
+     "$2$",
+     "$1$",
+     "$0$"
+    ],
+    "answer": 0,
+    "explain": "答案：$3$",
+    "difficulty": 3,
+    "src": "2017年湖南长沙天心区初二竞赛长郡教育集团抵达杯第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "化简$\\frac{b-c}{\\left( a-b \\right)\\left( a-c \\right)}+\\frac{c-a}{\\left( b-c \\right)\\left( b-a \\right)}+\\frac{a-b}{\\left( c-a \\right)\\left( c-b \\right)}+\\frac{2}{b-a}-\\frac{2}{c-a}=$（　　）．",
+    "choices": [
+     "$\\frac{2}{a-c}$",
+     "$\\frac{2}{b-c}$",
+     "$\\frac{3}{b-c}$",
+     "$\\frac{1}{b-c}$"
+    ],
+    "answer": 1,
+    "explain": "原式$=\\frac{1}{a-b}-\\frac{1}{a-c}+\\frac{1}{b-c}-\\frac{1}{b-a}+\\frac{1}{c-a}-\\frac{1}{c-b}+\\frac{2}{b-a}-\\frac{2}{c-a}$ $=\\frac{2}{b-c}$",
+    "difficulty": 3,
+    "src": "2017年第1届重庆全国初中数学联赛竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "代数式$\\frac{1}{x-1}+\\frac{1}{x+1}+\\frac{2x}{{{x}^{2}}+1}+\\frac{4{{x}^{3}}}{{{x}^{4}}+1}$的化简结果是（　　）．",
+    "choices": [
+     "$\\frac{8{{x}^{5}}}{{{x}^{8}}-1}$",
+     "$\\frac{8{{x}^{4}}}{{{x}^{8}}-1}$",
+     "$\\frac{4{{x}^{7}}}{{{x}^{8}}-1}$",
+     "$\\frac{8{{x}^{7}}}{{{x}^{8}}-1}$"
+    ],
+    "answer": 3,
+    "explain": "答案：$\\frac{8{{x}^{7}}}{{{x}^{8}}-1}$",
+    "difficulty": 3,
+    "src": "2004年第15届希望杯初二竞赛第1试第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "某工厂到车站的路程为$m$公里，现有一辆汽车从工厂到车站拉货，去时的速度为$3a$公里$/$小时，返回时的速度为$2a$公里$/$小时，那么这辆车往返一次的平均速度为（　　）．",
+    "choices": [
+     "$\\frac{5}{2}a$公里$/$小时",
+     "$\\frac{2}{5}ma$公里$/$小时",
+     "$\\frac{7}{3}a$公里$/$小时",
+     "$\\frac{12}{5}a$公里$/$小时"
+    ],
+    "answer": 3,
+    "explain": "该车从工厂到车站所用时间${{t}_{1}}=\\frac{m}{3a}$（小时）， 从车站返回工厂所用时间为${{t}_{2}}=\\frac{m}{2a}$（小时）． 所以往返一次的平均速度为$v=\\frac{2m}{{{t}_{1}}+{{t}_{2}}}=\\frac{2m}{\\dfrac{m}{3a}+\\dfrac{m}{2a}}=\\frac{12}{5}a$（公里$/$小时）",
+    "difficulty": 3,
+    "src": "1999年第10届希望杯初二竞赛第1试第4题",
+    "challenge": 1
+   },
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "设$a$，$b$是不相等的任意正数，又$x=\\frac{{{b}^{2}}+1}{a}$，$y=\\frac{{{a}^{2}}+1}{b}$，则$x$，$y$这两个数一定（　　）．",
+    "choices": [
+     "都不大于$2$",
+     "都不小于$2$",
+     "至少有一个大于$2$",
+     "至少有一个小于$2$"
+    ],
+    "answer": 2,
+    "explain": "令$a=4$，$b=5$，得到$x=\\frac{13}{2}$，$y=\\frac{17}{5}$，可排除$\\text{A}$，$\\text{D}$； 令$a=1$，$b=2$，得到$x=5$，$y=1$，可排除$\\text{B}$． 故只能",
+    "difficulty": 3,
+    "src": "2000年第17届全国初中数学联赛竞赛第3题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "如果$a$，$b$是质数，且${{a}^{2}}-13a+m=0$，${{b}^{2}}-13b+m=0$那么$\\frac{b}{a}+\\frac{a}{b}$的值为（　　）",
+    "choices": [
+     "$\\frac{123}{22}$",
+     "$\\frac{125}{22}$或$2$",
+     "$\\frac{125}{22}$",
+     "$\\frac{123}{22}$或$2$"
+    ],
+    "answer": 1,
+    "explain": "有两种情况： ①若$a=b$，则$\\frac{b}{a}+\\frac{a}{b}=2$； ②若$a\\ne b$，根据题意，$a$、$b$是方程${{x}^{2}}-13x+m=0$的根， 则$a+b=13$，因为$a$，$b$是质数且和为奇数，所以两数分别为$2$和$11$．此时$\\frac{b}{a}+\\frac{a}{b}=\\frac{2}{11}+\\frac{11}{2}=\\frac{125}{22}$．……",
+    "difficulty": 3,
+    "src": "2001年竞赛（全国初中数学竞赛）第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "设$b<a<0$，${{a}^{2}}+{{b}^{2}}=\\frac{5}{2}ab$，则$\\frac{a+b}{a-b}$等于（　　）．",
+    "choices": [
+     "$\\frac{1}{3}$",
+     "$-\\frac{1}{3}$",
+     "$-3$",
+     "$3$"
+    ],
+    "answer": 2,
+    "explain": "由${{a}^{2}}+{{b}^{2}}=\\frac{5}{2}ab$，得 ${{(a+b)}^{2}}=\\frac{9}{2}ab$，${{(a-b)}^{2}}=\\frac{1}{2}ab$， 即${{\\left( \\frac{a+b}{a-b} \\right)}^{2}}=9$． 又$b<a<0$， 所以$a+b<0$，$a-b>0$， 所以$\\frac{a+b}{a-b}=-3$． 故选($\\text{C}$）．",
+    "difficulty": 3,
+    "src": "2005年第16届希望杯初二竞赛复赛第2题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "已知${{x}^{2}}-x-1=0$，则$\\frac{{{x}^{3}}+x+1}{{{x}^{4}}}$的值为 （　　）．",
+    "choices": [
+     "$-2$",
+     "$-1$",
+     "$1$",
+     "$2$"
+    ],
+    "answer": 2,
+    "explain": "由条件得${{x}^{2}}=x+1$，原式$=\\frac{{{x}^{3}}+{{x}^{2}}}{{{x}^{4}}}=\\frac{{{x}^{2}}\\left( x+1 \\right)}{{{x}^{4}}}=\\frac{x+1}{{{x}^{2}}}=1$．",
+    "difficulty": 3,
+    "src": "初一单元测试《分式的概念、性质及运算》第18题",
+    "challenge": 1
+   },
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "有理数$a$，$b$，$c$满足下列条件：$a+b+c=0$且$abc ~< ~0$，那么$\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}$的值（　　）．",
+    "choices": [
+     "是正数",
+     "是零",
+     "是负数",
+     "不能确定是正数、负数或$0$．"
+    ],
+    "answer": 0,
+    "explain": "由$abc ~< ~0$知$a$、$b$、$c$均不为$0$．……",
+    "difficulty": 3,
+    "src": "2002年第13届希望杯初二竞赛第2试第4题",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "已知$\\frac{1}{x}+\\frac{1}{y+z}=\\frac{1}{2}$，$\\frac{1}{y}+\\frac{1}{z+x}=\\frac{1}{3}$，$\\frac{1}{z}+\\frac{1}{x+y}=\\frac{1}{4}$，则$\\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}$的值为（　　）．",
+    "choices": [
+     "$1$",
+     "$\\frac{3}{2}$",
+     "$2$",
+     "$\\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explain": "由已知等式得$\\frac{xy+zx}{x+y+z}=2$，$\\frac{yz+xy}{x+y+z}=3$，$\\frac{zx+yz}{x+y+z}=4$， 所以$\\frac{xy+yz+zx}{x+y+z}=\\frac{9}{2}$． 于是，$\\frac{yz}{x+y+z}=\\frac{5}{2}$，$\\frac{zx}{x+y+z}=\\frac{3}{2}$，$\\frac{xy}{x+y+z}=\\frac{1}{2}$．……",
+    "difficulty": 3,
+    "src": "2011年第28届全国全国初中数学联赛竞赛第6题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "若分式$\\frac{| x|-2}{3x-2}$的值是负数，则$x$的取值范围是（　　）．",
+    "choices": [
+     "$\\frac{2}{3}<x<2$",
+     "$x>\\frac{2}{3}$或$x<-2$",
+     "$-2<x<2$且$x\\ne \\frac{2}{3}$",
+     "$\\frac{2}{3}<x<2$或$x<-2$"
+    ],
+    "answer": 3,
+    "explain": "因为分式$\\frac{| x|-2}{3x-2}$的值为负，所以$| x|-2$和$3x-2$异号． 当$3x-2>0$，即$x>\\frac{2}{3}$时，应当有 $\\left| x \\right|-2<0$，$\\left| x \\right|<2$，解得$-2<x< 2$， 所以$\\frac{2}{3}<x<2$ ．……",
+    "difficulty": 3,
+    "src": "2009年第20届希望杯初二竞赛第1试第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "设$a$，$b$是实数，且$\\frac{1}{1+a}-\\frac{1}{1+b}=\\frac{1}{b-a}$，则$\\frac{1+b}{1+a}+\\frac{1+a}{1+b}$的值是（　　）．",
+    "choices": [
+     "$3$",
+     "$-3$",
+     "$3(b-a)$",
+     "无法确定的"
+    ],
+    "answer": 0,
+    "explain": "因为$\\frac{1}{1+a}-\\frac{1}{1+b}=\\frac{1}{b-a}$， 所以$\\frac{1}{1+a}=\\frac{1}{b-a}+\\frac{1}{1+b}$， 即$\\frac{1+b}{1+a}=\\frac{1+b}{b-a}+1$． 同理$\\frac{1}{1+b}=\\frac{1}{1+a}-\\frac{1}{b-a}$， 即$\\frac{1+a}{1+b}=1-\\frac{1+a}{b-a}$．……",
+    "difficulty": 3,
+    "src": "2012年第23届全国希望杯初二竞赛复赛第9题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "设$a$、$b$、$c$均为正数，若$\\frac{c}{a+b}<\\frac{a}{b+c}<\\frac{b}{c+a}$，则$a$、$b$、$c$三个数的大小关系是（　　）．",
+    "choices": [
+     "$c<a<b$",
+     "$b<c<a$",
+     "$a<b<c$",
+     "$c<b<a$"
+    ],
+    "answer": 0,
+    "explain": "因为$\\frac{c}{a+b}<\\frac{a}{b+c}<\\frac{b}{c+a}$， 所以$\\frac{a+b}{c}>\\frac{b+c}{a}>\\frac{c+a}{b}$， 所以$\\frac{a+b}{c}+1>\\frac{b+c}{a}+1>\\frac{c+a}{b}+1$， 所以$\\frac{a+b+c}{c}>\\frac{a+b+c}{a}>\\frac{a+b+c}{b}$， 所以$c< a< b$．……",
+    "difficulty": 3,
+    "src": "2016~2017学年广东广州天河区华南师范大学附属中学初二上学期期中第7题2分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "已知${{a}^{2}}-a=7$，则代数式$\\frac{a-1}{a+2}\\cdot \\frac{{{a}^{2}}-4}{{{a}^{2}}-2a+1}\\div \\frac{1}{{{a}^{2}}-1}$的值是（　　）．",
+    "choices": [
+     "$3$",
+     "$\\frac{7}{2}$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 3,
+    "explain": "$\\frac{a-1}{a+2}\\cdot \\frac{{{a}^{2}}-4}{{{a}^{2}}-2a+1}\\div \\frac{1}{{{a}^{2}}-1}$ $=\\frac{a-1}{a+2}\\cdot \\frac{(a+2)(a-2)}{{{(a-1)}^{2}}}\\cdot (a+1)(a-1)$ $=(a+1)(a-2)$ $={{a}^{2}}-a-2$ $=7-2$ $=5$．",
+    "difficulty": 3,
+    "src": "2011年第22届全国希望杯初二竞赛复赛第2题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "设$S=\\frac{1}{{{1}^{3}}}+\\frac{1}{{{2}^{3}}}+\\frac{1}{{{3}^{3}}}+\\cdots +\\frac{1}{{{2011}^{3}}} $，则$4S$的整数部分等于（　　）．",
+    "choices": [
+     "$4$",
+     "$5$",
+     "$6$",
+     "$7$"
+    ],
+    "answer": 0,
+    "explain": "当$k=2$，$3$，$\\cdots $，$2011$时，因为 $\\frac{1}{{{k}^{3}}} ~< ~\\frac{1}{k({{k}^{2}}-1)}=\\frac{1}{2}\\left[ \\frac{1}{\\left( k-1 \\right)k}-\\frac{1}{k\\left( k+1 \\right)} \\right]$。……",
+    "difficulty": 3,
+    "src": "2011年竞赛第5题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t21",
+    "type": "choice",
+    "stem": "设$a<b<0$，${{a}^{2}}+{{b}^{2}}=4ab$，则$\\frac{a+b}{a-b}$的值为 （　　）．",
+    "choices": [
+     "$\\sqrt{3}$",
+     "$\\sqrt{6}$",
+     "$2$",
+     "$3$"
+    ],
+    "answer": 0,
+    "explain": "$a+b=-\\sqrt{6ab}$，$a-b=-\\sqrt{2ab}$．……",
+    "difficulty": 3,
+    "src": "2002年竞赛第1题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t22",
+    "type": "choice",
+    "stem": "轮船往返于一条河的两码头之间，如果船本身在静水中的速度是固定的，那么，当这条河的水流速度增大时，船往返一次所用的时间将（　　）．",
+    "choices": [
+     "增多",
+     "减少",
+     "不变",
+     "增多、减少都有可能"
+    ],
+    "answer": 0,
+    "explain": "设两码头之间距离为$s$，船在静水中速度为$a$，水速为${{v}_{0}}$，则往返一次所用时间为${{t}_{0}}=\\frac{s}{a+{{v}_{0}}}+\\frac{s}{a-{{v}_{0}}}$， 设河水速度增大后为$v(v>{{v}_{0}})$，则往返一次所用时间为$t=\\frac{s}{a+v}+\\frac{s}{a-v}$．……",
+    "difficulty": 3,
+    "src": "1990年第1届全国希望杯初一竞赛初赛第10题",
+    "challenge": 1
+   },
+   {
+    "id": "t23",
+    "type": "choice",
+    "stem": "若$\\frac{a}{b}=20$，$\\frac{b}{c}=10$，则$\\frac{a+b}{b+c}$的值为（　　）．",
+    "choices": [
+     "$\\frac{11}{21}$",
+     "$\\frac{21}{11}$",
+     "$\\frac{110}{21}$",
+     "$\\frac{210}{11}$"
+    ],
+    "answer": 3,
+    "explain": "由$\\begin{cases}\\dfrac{a}{b}=20 \\dfrac{b}{c}=10 \\end{cases}$，得$\\begin{cases}a=20b b=10c \\end{cases}$， 则$\\frac{a+b}{b+c}=\\frac{20b+b}{10c+c}=\\frac{21b}{11c}=\\frac{21\\cdot 10c}{11c}=\\frac{210}{11}$．……",
+    "difficulty": 3,
+    "src": "2017~2018学年4月广东深圳福田区深圳实验学校中学部初三下学期月考第3题3分",
+    "challenge": 1
+   },
+   {
+    "id": "t24",
+    "type": "choice",
+    "stem": "化简分式$\\left( x-y+\\frac{4xy}{x-y} \\right)\\left( x+y-\\frac{4xy}{x-y} \\right)$的结果是（　　）．",
+    "choices": [
+     "${{y}^{2}}-{{x}^{2}}$",
+     "${{x}^{2}}-{{y}^{2}}$",
+     "${{x}^{2}}-4{{y}^{2}}$",
+     "$4{{x}^{2}}-{{y}^{2}}$"
+    ],
+    "answer": 1,
+    "explain": "答案：${{x}^{2}}-{{y}^{2}}$",
+    "difficulty": 3,
+    "src": "1996年第7届希望杯初二竞赛第1题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t25",
+    "type": "choice",
+    "stem": "已知$abc\\ne 0$，且$a+b+c=0$，则代数式$\\frac{{{a}^{2}}}{bc}+\\frac{{{b}^{2}}}{ca}+\\frac{{{c}^{2}}}{ab}$的值是（　　）．",
+    "choices": [
+     "$3$",
+     "$2$",
+     "$1$",
+     "$0$"
+    ],
+    "answer": 0,
+    "explain": "答案：$3$",
+    "difficulty": 3,
+    "src": "2017年湖南长沙天心区初二竞赛长郡教育集团抵达杯第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t26",
+    "type": "choice",
+    "stem": "分式$\\frac{6{{x}^{2}}+12x+10}{{{x}^{2}}+2x+2}$可取得的最小值为 （　　） .",
+    "choices": [
+     "$2$",
+     "$3$",
+     "$4$",
+     "$5$"
+    ],
+    "answer": 2,
+    "explain": "$\\frac{6{{x}^{2}}+12x+10}{{{x}^{2}}+2x+2}=\\frac{6{{x}^{2}}+12x+12-2}{{{x}^{2}}+2x+2}=6-\\frac{2}{{{x}^{2}}+2x+2}=6-\\frac{2}{{{\\left( x+1 \\right)}^{2}}+1}\\geqslant 6-\\frac{2}{1}=4$",
+    "difficulty": 3,
+    "src": "2017年第1届重庆全国初中数学联赛竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t27",
+    "type": "choice",
+    "stem": "若$\\frac{x}{2}-\\frac{y}{3}=1$，则代数式$\\frac{9x+y-18}{9x-y-18}$的值（　　）．",
+    "choices": [
+     "等于$\\frac{7}{5}$",
+     "等于$\\frac{5}{7}$",
+     "等于$\\frac{5}{7}$或不存在",
+     "等于$\\frac{7}{5}$或不存在"
+    ],
+    "answer": 3,
+    "explain": "∵$\\frac{x}{2}-\\frac{y}{3}=1$，∴$y=\\frac{3}{2}x-3$， 将其代入代数式，得$\\frac{9x+y-18}{9x-y-18}=\\frac{9x+\\frac{3}{2}x-3-18}{9x-\\frac{3}{2}x+3-18}=\\frac{21x-42}{15x-30}=\\frac{7\\left( x-2 \\right)}{5\\left( x-2 \\right)}$， 当$x\\ne 2$时，原式$=\\frac{7}{5}$；……",
+    "difficulty": 3,
+    "src": "2016年初二上学期其它",
+    "challenge": 1
+   },
+   {
+    "id": "t28",
+    "type": "choice",
+    "stem": "设实数$a$，$b$，$c$满足：$a+b+c=3$，${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$，则$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}=$（　　）．",
+    "choices": [
+     "$12$",
+     "$9$",
+     "$6$",
+     "$3$"
+    ],
+    "answer": 1,
+    "explain": "∵$a+b+c=3$，${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$， ∴$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}$ $=\\frac{4-{{c}^{2}}}{2-c}+\\frac{4-{{a}^{2}}}{2-a}+\\frac{4-{{b}^{2}}}{2-b}$ $=2+c+2+a+2+b$ $=a+b+c+6$ $=3+6$ $=9$．……",
+    "difficulty": 3,
+    "src": "2015年第32届全国全国初中数学联赛竞赛B卷第1题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t29",
+    "type": "choice",
+    "stem": "实数$a$，$b$满足$ab=1$，记$M=\\frac{1}{1+a}+\\frac{1}{1+b}$，$N=\\frac{a}{1+a}+\\frac{b}{1+b}$，则$M$与$N$的关系是（　　）．",
+    "choices": [
+     "$M> N$",
+     "$M=N$",
+     "$M<N$",
+     "不确定"
+    ],
+    "answer": 1,
+    "explain": "方法一：将$a=\\frac{1}{b}$分别代入$M$和$N$， 则$M=\\frac{1}{1+\\frac{1}{b}}+\\frac{1}{1+b}=\\frac{b}{1+b}+\\frac{1}{1+b}=1$， $N=\\frac{\\frac{1}{b}}{1+\\frac{1}{b}}+\\frac{b}{1+b}=\\frac{1}{1+b}+\\frac{b}{1+b}=1$， 所以$M=N$．……",
+    "difficulty": 3,
+    "src": "1996年第13届全国初中数学联赛竞赛第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t30",
+    "type": "choice",
+    "stem": "已知$\\frac{1}{x}+\\frac{1}{y+z}=\\frac{1}{2}$，$\\frac{1}{y}+\\frac{1}{z+x}=\\frac{1}{3}$，$\\frac{1}{z}+\\frac{1}{x+y}=\\frac{1}{4}$，则$\\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}$的值为（　　）．",
+    "choices": [
+     "$1$",
+     "$\\frac{3}{2}$",
+     "$2$",
+     "$\\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explain": "法1：由通分然后取倒数得， $\\frac{xy+xz}{x+y+z}=2$，$\\frac{xy+yz}{x+y+z}=3$，$\\frac{zx+yz}{x+y+z}=4$， $\\therefore \\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}=\\frac{xy+zx}{x+y+z}\\cdot \\frac{1}{x}+\\frac{xy+yz}{x+y+z}\\cdot \\frac{1}{y}+\\frac{zx+zy}{x+y+z}\\cdot \\frac{1}{z}$ $=\\frac{x+y+x+z+y+z}{x+y+z}=2$．……",
+    "difficulty": 3,
+    "src": "2011年第28届全国全国初中数学联赛竞赛第6题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t31",
+    "type": "choice",
+    "stem": "已知$a$，$b$，$c$为正数，且$a\\ne b$，若$x=\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}$，$y=\\frac{1}{\\sqrt{ab}}+\\frac{1}{\\sqrt{bc}}+\\frac{1}{\\sqrt{ca}}$，则$x$与$y$的大小关系是（　　）．",
+    "choices": [
+     "$x> y$",
+     "$x < y$",
+     "$x-y$",
+     "随$a$，$b$，$c$的取值而变化"
+    ],
+    "answer": 0,
+    "explain": "答案：$x> y$",
+    "difficulty": 3,
+    "src": "1999年第10届希望杯初二竞赛第2试第4题",
+    "challenge": 1
+   }
+  ],
+  "g8au05p04": [
+   {
+    "id": "t32",
+    "type": "choice",
+    "stem": "解方程：$\\frac{x+6}{x+1}-\\frac{3{{x}^{2}}+10x+4}{{{x}^{2}}+3x+2}+\\frac{2x+1}{x+2}=0$的解为（　　）．",
+    "choices": [
+     "$x=9$",
+     "$x=-9$",
+     "无解",
+     "$x=-\\frac{1}{9}$"
+    ],
+    "answer": 1,
+    "explain": "原方程可变为$1+\\frac{5}{x+1}-\\left( 3+\\frac{x-2}{{{x}^{2}}+3x+2} \\right)+2-\\frac{3}{x+2}=0$， 整理得$\\frac{5}{x+1}-\\frac{3}{x+2}-\\frac{x-2}{{{x}^{2}}+3x+2}=0$， 去分母、整理得$x+9=0$， 计算得出$x=-9$． 经检验知，$x=-9$是原方程的根．",
+    "difficulty": 3,
+    "src": "2018年全国竞赛",
+    "challenge": 1
+   },
+   {
+    "id": "t33",
+    "type": "choice",
+    "stem": "如果关于$x$的不等式组$\\begin{cases}m-5x\\geqslant 2 x-\\dfrac{11}{2} ~< ~3\\left( x+\\dfrac{1}{2} \\right) \\end{cases}$有且仅有四个整数解，且关于$y$的分式方程$\\frac{2-my}{2-y}-\\frac{8}{y-2}=1$有非负数解，则符合条件的所有整数$m$的和是（　　）．",
+    "choices": [
+     "$13$",
+     "$15$",
+     "$20$",
+     "$22$"
+    ],
+    "answer": 1,
+    "explain": "解不等式组$\\begin{cases}m-5x\\geqslant 2① x-\\dfrac{11}{2} ~< ~3\\left( x+\\dfrac{1}{2} \\right)② \\end{cases}$， 解不等式①得：$-5x\\geqslant 2-m$ $ x\\leqslant \\frac{m-2}{5}$。……",
+    "difficulty": 3,
+    "src": "2019~2020学年重庆九龙坡区重庆市育才中学初三上学期期中第11题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t34",
+    "type": "choice",
+    "stem": "已知$x$，$y$为整数，且满足$\\left( \\frac{1}{x}+\\frac{1}{y} \\right)\\left( \\frac{1}{{{x}^{2}}}+\\frac{1}{{{y}^{2}}} \\right)=-\\frac{2}{3}\\left( \\frac{1}{{{x}^{4}}}-\\frac{1}{{{y}^{4}}} \\right)$，则$x+y$的可能的值有（　　）．",
+    "choices": [
+     "$1$个",
+     "$2$个",
+     "$3$个",
+     "$4$个"
+    ],
+    "answer": 2,
+    "explain": "由已知等式得$\\frac{x+y}{xy}\\cdot \\frac{{{x}^{2}}+{{y}^{2}}}{{{x}^{2}}{{y}^{2}}}=\\frac{2}{3}\\cdot \\frac{{{x}^{4}}-{{y}^{4}}}{{{x}^{4}}{{y}^{4}}}$， 显然$x$，$y$均不为$0$， 所以$x+y=0$或$3xy=2(x-y)$． 若$3xy=2(x-y)$，则$(3x+2)(3y-2)=-4$．……",
+    "difficulty": 3,
+    "src": "2014年第31届全国全国初中数学联赛竞赛第1题7分",
+    "challenge": 1
+   },
+   {
+    "id": "t35",
+    "type": "choice",
+    "stem": "若关于$x$的方程$\\frac{2}{x-2}+\\frac{mx}{{{x}^{2}}-4}=\\frac{3}{x+2}$有增根，则$m$的值为 （　　）．",
+    "choices": [
+     "$-4$",
+     "$6$",
+     "$-4$或$6$",
+     "不确定"
+    ],
+    "answer": 2,
+    "explain": "当$x\\ne \\pm 2$时，可在方程两边同乘${{x}^{2}}-4$， 得$2(x+2)+mx=3(x-2)$， 当${{x}^{2}}-4=0$，即$x=\\pm 2$时，方程有增根． 将$x=\\pm 2$分别代入上式，得$m=-4$或$6$． 综上，当$m=-4$或$6$时，方程有增根．",
+    "difficulty": 3,
+    "src": "2013年第24届全国希望杯初二竞赛初赛第23题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t36",
+    "type": "choice",
+    "stem": "若数$a$使关于$x$的不等式组$\\begin{cases}\\dfrac{x-1}{2}<\\dfrac{1+x}{3} 5x-2\\geqslant x+a \\end{cases}$有且只有四个整数解，且使关于$y$的方程$\\frac{y+a}{y-1}+\\frac{2a}{1-y}=2$的解为非负数，则符合条件的所有整数$a$的和为（　　）．",
+    "choices": [
+     "$-3$",
+     "$-2$",
+     "$1$",
+     "$2$"
+    ],
+    "answer": 2,
+    "explain": "$\\begin{cases}\\dfrac{x-1}{2}<\\dfrac{1+x}{3} 5x-2\\geqslant x+a \\end{cases}$， 不等式组整理得：$\\begin{cases}x<5 x\\geqslant \\dfrac{a+2}{4} \\end{cases}$， 由不等式组有且只有四个整数解，得到$0<\\frac{a+2}{4}\\leqslant 1$， 解得：$-2<a\\leqslant 2$，即整数$a=-1$。……",
+    "difficulty": 3,
+    "src": "2018年重庆中考真题A卷第12题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t37",
+    "type": "choice",
+    "stem": "若数$a$使关于$x$的不等式组$\\begin{cases}\\dfrac{x-1}{2}<\\dfrac{1+x}{3} 5x-2\\geqslant x+a \\end{cases}$有且只有四个整数解，且使关于$y$的方程$\\frac{y+a}{4}+\\frac{2a}{3}=2$的解为非负数，则符合条件的所有整数$a$的和为（　　）．",
+    "choices": [
+     "$-3$",
+     "$-2$",
+     "$1$",
+     "$2$"
+    ],
+    "answer": 2,
+    "explain": "$\\begin{cases}\\dfrac{x-1}{2}<\\dfrac{1+x}{3} 5x-2\\geqslant x+a \\end{cases}$， 不等式组整理得：$\\begin{cases}x<5 x\\geqslant \\dfrac{a+2}{4} \\end{cases}$， 由不等式组有且只有四个整数解，得到$0<\\frac{a+2}{4}\\leqslant 1$， 解得：$-2<a\\leqslant 2$，即整数$a=-1$。……",
+    "difficulty": 3,
+    "src": "2019~2020学年重庆合川区西南大学银翔实验中学初一下学期期末模拟（一）第12题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

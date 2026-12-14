@@ -1,0 +1,352 @@
+{
+ "unit": "g2au01",
+ "points": {
+  "g2au01p02": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "如果图上1厘米代表200米，小华家到学校图上距离是6厘米，小华家到学校实际路程是多少米？____米",
+    "answer": "1200",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：200×6=1200",
+    "ref": "ape:1096443"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "倩倩身高84厘米，再长多少厘米就是1米？____厘米",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1×100−84=16",
+    "ref": "ape:476406"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "王华身高135厘米，教室的门高2米，王华比门矮多少厘米？____厘米",
+    "answer": "65",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−135=65",
+    "ref": "ape:335697"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "25米60厘米=多少厘米？____厘米",
+    "answer": "2560",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25×100+60=2560",
+    "ref": "ape:327886"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "张力身高152厘米，教室的门高2米，张力比门矮多少厘米？____厘米",
+    "answer": "48",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−152=48",
+    "ref": "ape:1134519"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "王明身高150厘米，教室的门高2米，王明比门矮多少厘米？____厘米",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−150=50",
+    "ref": "ape:473824"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "一根铁丝长1米，爸爸用掉72厘米，还剩多少厘米？____厘米",
+    "answer": "28",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1×100−72=28",
+    "ref": "ape:855211"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "17米5厘米=多少厘米？____厘米",
+    "answer": "1705",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：17×100+5=1705",
+    "ref": "ape:616178"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "王华身高140厘米，教室的门高2米，王华比门矮多少厘米？____厘米",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−140=60",
+    "ref": "ape:1209973"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "小马虎身高143厘米，教室的门高2米，小马虎比教室的门矮多少？____",
+    "answer": "57",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−143=57",
+    "ref": "ape:334830"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "一根1米长的包装丝带，包装礼盒用去85厘米，这根丝带现在还剩多长？____",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1×100−85=15",
+    "ref": "ape:841861"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "江赛热身高130厘米，教室的门高3米，江赛热比门矮多少厘米？____厘米",
+    "answer": "170",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3×100−130=170",
+    "ref": "ape:395438"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "小东身高86厘米，他再长多少厘米。正好是1米。____厘米",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1×100−86=14",
+    "ref": "ape:396266"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "王明身高145厘米，教室的门高2米，王明比门矮多少厘米？____厘米",
+    "answer": "55",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−145=55",
+    "ref": "ape:585247"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "2米比120厘米长多少厘米？____厘米",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×100−120=80",
+    "ref": "ape:583981"
+   }
+  ],
+  "g2au01p03": [
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "在一条线段中间另有6个点，则这8个点可以构成多少条线段？____条",
+    "answer": "28",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8×(8−1)÷2=28",
+    "ref": "ape:155204"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "6个点可以连成多少条线段？____条",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6×5÷2=15",
+    "ref": "ape:643323"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "两个圆，最多可以生成4条弧线段；三个圆最多生成12条弧线段；则10个圆，最多生成的弧线段是多少条？____条",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×(10−1)×10=180",
+    "ref": "ape:31863"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "7个点可以连成多少条线段？____条",
+    "answer": "21",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：7×(7−1)÷2=21",
+    "ref": "ape:865157"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "13个点连成线段的条数是多少条？____条",
+    "answer": "78",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：13×12÷2=78",
+    "ref": "ape:410404"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "在一条线段的中间，另有5个点，则这7个点可以组成多少条线段？____条",
+    "answer": "21",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：7×(7−1)÷2=21",
+    "ref": "ape:462264"
+   }
+  ],
+  "g2au01p04": [
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "两个完全相同的梯形拼成一个平行四边形，这个平行四边形的底是16厘米，梯形的下底是10厘米，梯形的上底是多少厘米？____厘米",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：16−10=6",
+    "ref": "ape:506198"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "一块木板长40厘米，另一块木板长50厘米，把他们的中间钉在一起成一块大木板，中间钉在一起的部分长是10厘米，钉成的大木板长是多少厘米？____厘米",
+    "answer": "80",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：40+50−10=80",
+    "ref": "ape:267334"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "有两条各长30厘米的纸条，粘贴在一起长56厘米，粘贴在一起的部分长多少厘米？____厘米",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：30+30−56=4",
+    "ref": "ape:258975"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "把两根木棍叠放在一起，从头到尾共长66厘米，其中一根木棍长48厘米，中间重叠部分长12厘米，另一根木棍长多少厘米？____厘米",
+    "answer": "30",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12+66−48=30",
+    "ref": "ape:266285"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "有两根铁丝每根铁丝30厘米，把两根铁丝接在一起，接头有2厘米，请问两根铁丝接在一起总共长多少厘米？____厘米",
+    "answer": "58",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：30+30−2=58",
+    "ref": "ape:816459"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "边长为整数，且最长边为6厘米的三角形共有多少个？____个",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6+4+2=12",
+    "ref": "ape:255043"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "已知三角形的两条边长是5厘米和8厘米，第三条边最长为多少厘米。(取整厘米数)。____厘米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8+5−1=12",
+    "ref": "ape:412331"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "小红用3根长度都是整厘米数的小棒围三角形，她选了10厘米和6厘米的两根小棒，那么她选的第三根小棒最长是多少厘米？____厘米",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：10+6−1=15",
+    "ref": "ape:131000"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "一只蜗牛向前爬25厘米，又朝后退15厘米，在朝前爬10厘米，结果前进了多少厘米？____厘米",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25−15+10=20",
+    "ref": "ape:563446"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "有两根棒。一根长25厘米，另一根长93厘米，用绳子将这两根棒接起来，接头处长5厘米，接成后的棒子长多少厘米？____厘米",
+    "answer": "113",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25+93−5=113",
+    "ref": "ape:365569"
+   }
+  ]
+ }
+}

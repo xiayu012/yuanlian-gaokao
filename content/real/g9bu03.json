@@ -1,0 +1,40 @@
+{
+ "unit": "g9bu03",
+ "points": {},
+ "challenge": {
+  "g9bu03p01": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知$\\alpha $为锐角，且$\\cos \\alpha +2\\sin \\alpha =2$，则$\\tan \\alpha $的值是（　　）．",
+    "choices": [
+     "$\\frac{3}{4}$",
+     "$\\frac{4}{3}$",
+     "$\\frac{1}{2}$",
+     "$2$"
+    ],
+    "answer": 0,
+    "explain": "∵$\\cos \\alpha +2\\sin \\alpha =2$， ∴$\\cos \\alpha =2-2\\sin \\alpha $．……",
+    "difficulty": 3,
+    "src": "2015年第26届全国希望杯初三竞赛初赛（特）第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "已知$A$，$B$是两个锐角，且满足${{\\sin }^{2}}A+{{\\cos }^{2}}B=\\frac{5}{4}t$，${{\\cos }^{2}}A+{{\\sin }^{2}}B=\\frac{3}{4}{{t}^{2}}$，则实数$t$所有可能值的和为（　　）．",
+    "choices": [
+     "$-\\frac{8}{3}$",
+     "$-\\frac{5}{3}$",
+     "$1$",
+     "$\\frac{11}{3}$"
+    ],
+    "answer": 2,
+    "explain": "根据已知得：${{\\sin }^{2}}A+{{\\cos }^{2}}B+{{\\cos }^{2}}A+{{\\sin }^{2}}B=\\frac{3}{4}{{t}^{2}}+\\frac{5}{4}t$，即$2=\\frac{3}{4}{{t}^{2}}+\\frac{5}{4}t$， ∴$3{{t}^{2}}+5t-8=0$，解得${{t}_{1}}=1$，${{t}_{2}}=-\\frac{8}{3}$，又∵${{\\sin }^{2}}A+{{\\cos }^{2}}B=\\frac{5}{4}t>0$，即$t>0$， ∴$t=1$，故$t$所有可能值的和为$1$．……",
+    "difficulty": 3,
+    "src": "2011年竞赛第3题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

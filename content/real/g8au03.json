@@ -1,0 +1,959 @@
+{
+ "unit": "g8au03",
+ "points": {
+  "g8au03p03": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "有9个点把圆周分成九等分，以这些点为顶点的等腰三角形有多少个？____个",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4×9=36",
+    "ref": "ape:629870"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "用一个边长是6厘米的正方形围成一个等腰三角形，底长7厘米，一条腰长多少厘米？____厘米",
+    "answer": "8.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(6×4−7)÷2=8.5",
+    "ref": "ape:412971"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是$\\frac{4}{5}$厘米，每条腰长$\\frac{1}{3}$厘米，求底是多少厘米？____厘米",
+    "answer": "2/15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{5}-\\frac{1}{3}\\times 2=\\frac{2}{15}$",
+    "ref": "ape:630235"
+   },
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "甲木条长9厘米，乙木条长是甲木条的$\\frac{7}{15}$，用这两种木条三根围成一个等腰三解形，等腰三角形的周长是多少厘米？____厘米",
+    "answer": "22.2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$9+9+9\\times \\frac{7}{15}=22.2$",
+    "ref": "ape:191113"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "一个等腰三角形周长1米，腰长是0.4米，这个三角形底边长多少米？____米",
+    "answer": "0.2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1−0.4×2=0.2",
+    "ref": "ape:234629"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "等腰三角形的一条腰长是$\\frac{2}{5}$分米，它的底边比这条腰还长$\\frac{3}{10}$分米。这个三角形的周长是多少分米？____分米",
+    "answer": "3/2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{5}+\\frac{3}{10}+\\frac{2}{5}+\\frac{2}{5}=\\frac{3}{2}$",
+    "ref": "ape:35981"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "已知等高一等腰三角形与一平行四边形的面积比是3：8，求该三角形底边与该平行四边形底边的比值。____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$2\\times 3\\div 8=\\frac{3}{4}$",
+    "ref": "ape:609740"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "用一根长1.5米的铁丝围成一个腰长为55厘米的等腰三角形，这个等腰三角形的底边长多少厘米？____厘米",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1.5×100−55−55=40",
+    "ref": "ape:69612"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是39厘米。它的底边长10厘米，一条腰长多少厘米？____厘米",
+    "answer": "14.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(39−10)÷2=14.5",
+    "ref": "ape:352096"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是39厘米。它的底边长12厘米，一条腰长多少厘米？____厘米",
+    "answer": "13.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(39−12)÷2=13.5",
+    "ref": "ape:849803"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "一个等腰三角形的腰长是$\\frac{5}{8}$cm，底边长$\\frac{5}{6}$cm，这个三角形的周长是多少厘米？____厘米",
+    "answer": "25/12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{8}\\times 2+\\frac{5}{6}=\\frac{25}{12}$",
+    "ref": "ape:124756"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "有一个内角是45度的等腰三角形，最长边为8厘米，这个三角形的面积是多少平方厘米？____平方厘米",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：8×8÷2÷2=16",
+    "ref": "ape:263870"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "等腰三角形的顶角是$80\\frac{1}{3}$，其中一个底角是多少？____",
+    "answer": "299/6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$(180-80\\frac{1}{3})\\div 2=\\frac{299}{6}$",
+    "ref": "ape:229537"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "在一个腰长为4厘米的等腰三角形中，三个内角之比是1：1：2，这个三角形的面积是多少平方厘米？____平方厘米",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：4×4÷2=8",
+    "ref": "ape:84059"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "一个等腰三角形的两条边长是$\\frac{1}{4}$分米和$\\frac{3}{5}$分米，这个等腰三角形的周长是多少分米？____分米",
+    "answer": "29/20",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{4}+\\frac{3}{5}\\times 2=\\frac{29}{20}$",
+    "ref": "ape:581307"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "一个等腰三角形底边长26.8厘米，一条腰长43.6厘米，这个三角形的周长是多少厘米？____厘米",
+    "answer": "114",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：26.8+43.6+43.6=114",
+    "ref": "ape:656637"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "一个等腰三角形周长是60厘米，相邻两条边的比是2：1，这个等腰三角形的底边是多少厘米？____厘米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60÷(2+2+1)=12",
+    "ref": "ape:69578"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "有一个等腰三角形，顶角和一个底角的度数比是2：1，这个三角形最长的边长是25厘米。这个三角形的面积是多少平方厘米？____平方厘米",
+    "answer": "156.25",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：25×25÷2÷2=156.25",
+    "ref": "ape:550978"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "一个等腰三角形，两条边的比是2：5，如果这个等腰三角形的一条腰是10厘米，那么它的底是多少厘米？____厘米",
+    "answer": "4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：10×2÷5=4",
+    "ref": "ape:383699"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "一个等腰三角形，底边长4.6厘米，腰长5.2厘米，它的周长是多少厘米？____厘米",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：5.2×2+4.6=15",
+    "ref": "ape:1151651"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "小明卧室地面的形状是正方形，边长是3m。用底是40cm，高是25cm的等腰三角形瓷砖铺地面，每块瓷砖的价格是7.2元，买瓷砖至少需要多少元？____元",
+    "answer": "1296",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3×3÷(40÷100×25÷100÷2)×7.2=1296",
+    "ref": "ape:1043527"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "一个等腰三角形周长是70厘米，周长不变把它变成腰和底是2：3的三角形，再变成腰和底是3：2的三角形，这时的腰比原来的腰长多少厘米？____厘米",
+    "answer": "6.25",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：70×(3÷(2+3+3)−2÷(2+2+3))=6.25",
+    "ref": "ape:82574"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "用24厘米长的细竹条围成一个等腰三角形，一条腰与底边之比是3：2，则此三角形的底边长多少厘米？____厘米",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：24×2÷(3+3+2)=6",
+    "ref": "ape:357848"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "一个等腰三角形周长是60厘米，两条邻边之比为1：2，这个等腰三角形的底是多少厘米？____厘米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：60×2÷1÷2÷(2÷1÷2+2+2)=12",
+    "ref": "ape:52407"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "一等腰直角三角形的周长为21厘米，斜边长9厘米，这个等腰三角形的面积是多少？____",
+    "answer": "18",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：(21−9)÷2×(21−9)÷2÷2=18",
+    "ref": "ape:492301"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是40厘米，腰与底边长比是3：2。这个三角形的底边长是多少厘米？____厘米",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：40×2÷(3+3+2)=10",
+    "ref": "ape:1131899"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是40cm，一组邻边的比是2：1，它的腰长多少厘米？____厘米",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：40÷(2+2+1)×2=16",
+    "ref": "ape:230153"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "一个等腰三角形的高与底的比为4：3，如果沿高剪开拼成一个长方形周长为9厘米，原来这个三角形的面积为多少平方厘米？____平方厘米",
+    "answer": "486/121",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$9\\div 2\\times 8\\div (8+3)\\times (9\\div 2-9\\div 2\\times 8\\div (8+3))=\\frac{486}{121}$",
+    "ref": "ape:353070"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "一个等腰三角形，绕它的底边旋转一周，得到一个旋转体，求这个旋转体的体积？(厘米)(腰长5，高3，底边8)。____",
+    "answer": "75.36",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3\\times 3.14\\times 3^{2}\\times 8=75.36$",
+    "ref": "ape:535126"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "小明的卧室的地面是边长为3m的正方形，用底是4dm，高是2.5dm的等腰三角形瓷砖铺地，需要多少块瓷砖？____块",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3×3÷(4÷10×2.5÷10÷2)=180",
+    "ref": "ape:778725"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "把一个圆锥沿底面直径切开，纵切面是底和高都是10厘米的等腰三角形。这个圆锥的体积是多少？____",
+    "answer": "785/3",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3\\times 3.14\\times (10\\div 2)^{2}\\times 10=\\frac{785}{3}$",
+    "ref": "ape:453084"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "一个等腰三角形的周长是60厘米，一组邻边的比是2：1，它的腰长多少厘米？____厘米",
+    "answer": "24",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：60÷(2+2+1)×2=24",
+    "ref": "ape:285592"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "一个等腰三角形有两条边的长是$\\frac{1}{3}$m和$\\frac{5}{6}$m，这个等腰三角形的周长是多少m？____",
+    "answer": "2",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$5\\div (\\frac{3}{1}+\\frac{3}{1})+5\\div (\\frac{3}{1}+\\frac{3}{1})+\\frac{1}{3}=2$",
+    "ref": "ape:608106"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "一块等腰三角形土地，周长是192m，腰与底的比是5：6，高是底的$\\frac{2}{3}$，这块土地的面积是多少平方米？____平方米",
+    "answer": "3456",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$192\\times 6\\div (5+5+6)\\times 192\\times 6\\div (5+5+6)\\times \\frac{2}{3}=3456$",
+    "ref": "ape:543368"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "一块菜地的形状是等腰三角形，周长是21m，一条腰长是底长的$\\frac{2}{3}$，底长为多少米？____米",
+    "answer": "9",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：21÷(1+2÷3+2÷3)=9",
+    "ref": "ape:886007"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "一个等腰三角形的两条直角边的和是8.4分米，它的面积是多少平方分米？____平方分米",
+    "answer": "8.82",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：8.4÷2×8.4÷2÷2=8.82",
+    "ref": "ape:544668"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "一块平行四边形铁皮与一块等腰三角形铁皮的面积相等。等腰三角形铁皮的底边长是12厘米，与这条底相对应的高是5厘米；平行四边形铁皮的底是0.3分米，与这条底相对应的高是多少分米？____分米",
+    "answer": "1",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：12×5÷2÷100÷(12×5÷2÷100)=1",
+    "ref": "ape:1122307"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "甲木条长9厘米，乙木条长是甲木条的$\\frac{1}{2}$，用这两种木条共三根围成一个等腰三角形，等腰三角形的周长是多少厘米？____厘米",
+    "answer": "22.5",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$9\\times \\frac{1}{2}+9\\times \\frac{1}{2}+9\\times \\frac{1}{2}+9\\times \\frac{1}{2}+9\\times \\frac{1}{2}=22.5$",
+    "ref": "ape:75450"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "一条红领巾是等腰三角形，底边长1米，腰长60厘米。这条红领巾的周长是多少米？____米",
+    "answer": "2.2",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：1+60÷100+60÷100=2.2",
+    "ref": "ape:551689"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "一个等腰三角形底和高的比是4：3，把它沿底边上对应的高剪开，拼成一个长方形，这个长方形周长是60厘米，长方形的面积是多少平方厘米？____平方厘米",
+    "answer": "216",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：60÷2×3÷(2+3)×30×2÷(2+3)=216",
+    "ref": "ape:254768"
+   }
+  ],
+  "g8au03p04": [
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "一个等边三角形的边长是5.2厘米，它的周长是多少厘米？____厘米",
+    "answer": "15.6",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5.2×3=15.6",
+    "ref": "ape:1082745"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是$2\\frac{2}{5}$米，则它的边长是多少米？____米",
+    "answer": "4/5",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$2\\frac{2}{5}\\div 3=\\frac{4}{5}$",
+    "ref": "ape:120686"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "一个等边三角形的边长是15厘米，这个三角形的周长是多少厘米？____厘米",
+    "answer": "45",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：15×3=45",
+    "ref": "ape:167686"
+   },
+   {
+    "id": "a44",
+    "type": "fill",
+    "stem": "一个等边三角形的边长是5厘米，它的周长是多少厘米？____厘米",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：5×3=15",
+    "ref": "ape:934553"
+   },
+   {
+    "id": "a45",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是$\\frac{4}{25}$米，它边长是多少米？____米",
+    "answer": "4/75",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{4}{25}\\div 3=\\frac{4}{75}$",
+    "ref": "ape:54549"
+   },
+   {
+    "id": "a46",
+    "type": "fill",
+    "stem": "用一根长36米的铁丝做一个等边三角形，每条边的长应该是多少米？____米",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：36÷3=12",
+    "ref": "ape:1199945"
+   },
+   {
+    "id": "a47",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是120厘米，它的边长是多少厘米？____厘米",
+    "answer": "40",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：120÷3=40",
+    "ref": "ape:2626"
+   },
+   {
+    "id": "a48",
+    "type": "fill",
+    "stem": "一个等边三角形，周长是12.6厘米，它的边长是多少厘米？____厘米",
+    "answer": "4.2",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：12.6÷3=4.2",
+    "ref": "ape:232718"
+   },
+   {
+    "id": "a49",
+    "type": "fill",
+    "stem": "一个等边三角形的边长是$\\frac{7}{9}$米。这个三角形的周长是多少米？____米",
+    "answer": "7/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{7}{9}\\times 3=\\frac{7}{3}$",
+    "ref": "ape:702245"
+   },
+   {
+    "id": "a50",
+    "type": "fill",
+    "stem": "一个等边三角形的一条边长$\\frac{2}{9}$米，它的周长是多少米？____米",
+    "answer": "2/3",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{2}{9}\\times 3=\\frac{2}{3}$",
+    "ref": "ape:89946"
+   },
+   {
+    "id": "a51",
+    "type": "fill",
+    "stem": "一个等边三角形周长是$\\frac{3}{7}$分米，它的每条边长是多少分米？____分米",
+    "answer": "1/7",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{3}{7}\\div 3=\\frac{1}{7}$",
+    "ref": "ape:376447"
+   },
+   {
+    "id": "a52",
+    "type": "fill",
+    "stem": "做一个边长为$\\frac{1}{3}$米的等边三角形框架，需要铁丝多少米。(接头处忽略不计)。____米",
+    "answer": "1",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{3}\\times 3=1$",
+    "ref": "ape:806063"
+   },
+   {
+    "id": "a53",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是18厘米，高是5.2厘米，它的面积是多少平方厘米？____平方厘米",
+    "answer": "15.6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：18÷3×5.2÷2=15.6",
+    "ref": "ape:321840"
+   },
+   {
+    "id": "a54",
+    "type": "fill",
+    "stem": "一根铁丝可以折成一个长4.5米，宽3米的长方形，如果用它折成一个等边三角形，那么这个等边三角形的边长是多少米？____米",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(4.5+3)×2÷3=5",
+    "ref": "ape:33398"
+   },
+   {
+    "id": "a55",
+    "type": "fill",
+    "stem": "用一根252m长的铁丝，围边长为6m的等边三角形铁框，可以围几个这样的三角形框架？____个",
+    "answer": "14",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：252÷(6×3)=14",
+    "ref": "ape:632793"
+   },
+   {
+    "id": "a56",
+    "type": "fill",
+    "stem": "一等边三角形周长是12厘米，高是3.5厘米，这个等边三角形的面积是多少平方厘米？____平方厘米",
+    "answer": "7",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12÷3×3.5÷2=7",
+    "ref": "ape:267158"
+   },
+   {
+    "id": "a57",
+    "type": "fill",
+    "stem": "用一根铁丝可以折成一个长13.2cm、宽9.6cm的长方形，如果把这根铁丝拉直，再折成一个等边三角形，这个三角形的边长是多少厘米？____厘米",
+    "answer": "15.2",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(13.2+9.6)×2÷3=15.2",
+    "ref": "ape:428494"
+   },
+   {
+    "id": "a58",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是54分米，高是15.6分米，它的面积是多少平方分米？____平方分米",
+    "answer": "140.4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：54÷3×15.6÷2=140.4",
+    "ref": "ape:869385"
+   },
+   {
+    "id": "a59",
+    "type": "fill",
+    "stem": "用一根铁丝围成一个边长为3.14厘米的等边三角形，如果把这根铁丝围成一个圆，这个圆的半径是多少厘米？____厘米",
+    "answer": "1.5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3.14×3÷3.14÷2=1.5",
+    "ref": "ape:1130311"
+   },
+   {
+    "id": "a60",
+    "type": "fill",
+    "stem": "一个等边三角形与一个正六边形的周长相等，如果三角形的面积是36平方厘米，那么六边形的面积是多少平方厘米？____平方厘米",
+    "answer": "54",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：36÷4×6=54",
+    "ref": "ape:263368"
+   },
+   {
+    "id": "a61",
+    "type": "fill",
+    "stem": "一个等边三角形的周长与一个边长是6厘米的正方形周长相等。这个等边三角形的边长是多少厘米？____厘米",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6×4÷3=8",
+    "ref": "ape:670603"
+   },
+   {
+    "id": "a62",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是12厘米，高是3.46厘米，它的面积是多少平方厘米？____平方厘米",
+    "answer": "6.92",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12÷3×3.46÷2=6.92",
+    "ref": "ape:120875"
+   },
+   {
+    "id": "a63",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是28.5厘米，高是6.4厘米，面积是多少平方厘米？____平方厘米",
+    "answer": "30.4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：28.5÷3×6.4÷2=30.4",
+    "ref": "ape:264701"
+   },
+   {
+    "id": "a64",
+    "type": "fill",
+    "stem": "一个等边三角形的边长是9厘米，求他的周长。____",
+    "answer": "27",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：9+9+9=27",
+    "ref": "ape:584407"
+   },
+   {
+    "id": "a65",
+    "type": "fill",
+    "stem": "一个长方形与一个等边三角形的周长相等，长方形的长是12厘米，宽是6厘米，求等边三角形的边长。____",
+    "answer": "12",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(12+6)×2÷3=12",
+    "ref": "ape:45369"
+   },
+   {
+    "id": "a66",
+    "type": "fill",
+    "stem": "一个等边三角形和一个正方形的边长都是5cm，这个三角形的周长是正方形周长的多少？____",
+    "answer": "3/4",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$5\\times 3\\div (5\\times 4)=\\frac{3}{4}$",
+    "ref": "ape:552987"
+   },
+   {
+    "id": "a67",
+    "type": "fill",
+    "stem": "一个等边三角形，它的周长是15厘米，高是4.4厘米。这个三角形的面积是多少平方厘米？____平方厘米",
+    "answer": "11",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：15÷3×4.4÷2=11",
+    "ref": "ape:43031"
+   },
+   {
+    "id": "a68",
+    "type": "fill",
+    "stem": "一个等边三角形的周长与一个长7厘米，宽5厘米的长方形周长相等，这个等边三角形的边长是多少厘米？____厘米",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(7+5)×2÷3=8",
+    "ref": "ape:417569"
+   },
+   {
+    "id": "a69",
+    "type": "fill",
+    "stem": "一个等边三角形和一个正方形的周长相等，正方形的边长是12厘米，等边三角形的一条边长是多少厘米？____厘米",
+    "answer": "16",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12×4÷3=16",
+    "ref": "ape:956035"
+   },
+   {
+    "id": "a70",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是15cm，它的每条边是多少米？____米",
+    "answer": "0.05",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：15÷3÷100=0.05",
+    "ref": "ape:71134"
+   },
+   {
+    "id": "a71",
+    "type": "fill",
+    "stem": "小强沿着一个等边三角形花坛走了20圈，这个花坛的一条边长3米，小强一共走了多少米？____米",
+    "answer": "180",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3×3×20=180",
+    "ref": "ape:1094311"
+   },
+   {
+    "id": "a72",
+    "type": "fill",
+    "stem": "用一根长126cm的铁丝，可以做多少个边长为7cm的等边三角形。____个",
+    "answer": "6",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：126÷(7×3)=6",
+    "ref": "ape:90551"
+   },
+   {
+    "id": "a73",
+    "type": "fill",
+    "stem": "一根铁丝围成一个等腰三角形，腰长为4.5厘米，底边长为6厘米。如果把这根铁丝围成一个等边三角形，等边三角形的边长是多少厘米？____厘米",
+    "answer": "5",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：(4.5×2+6)÷3=5",
+    "ref": "ape:75483"
+   },
+   {
+    "id": "a74",
+    "type": "fill",
+    "stem": "一个等边三角形的周长是1.5分米，高是6厘米，它的面积是多少？____",
+    "answer": "15",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：1.5×10÷3×6÷2=15",
+    "ref": "ape:425546"
+   },
+   {
+    "id": "a75",
+    "type": "fill",
+    "stem": "王老师用一根60厘米长的铁丝做一个正方形和一个等边三角形教具，正方形边长与三角形一条边长度的比是3：1，这个正方形的面积是多少平方厘米？____平方厘米",
+    "answer": "144",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3×60÷(3+4×3)×3×60÷(3+4×3)=144",
+    "ref": "ape:75076"
+   },
+   {
+    "id": "a76",
+    "type": "fill",
+    "stem": "有一根铁丝，折成一个等边三角形，这个三角形每条边长8分米。如把这根铁丝折成一个正方形，正方形面积是多少平方分米？____平方分米",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：8×3÷4×8×3÷4=36",
+    "ref": "ape:583397"
+   },
+   {
+    "id": "a77",
+    "type": "fill",
+    "stem": "一个直角不等边三角形，周长24厘米，三条边的长度比是2：3：4，这个三角形的面积是多少？____",
+    "answer": "64/3",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$24\\times 2\\div (2+3+4)\\times 24\\times 3\\div (2+3+4)\\div 2=\\frac{64}{3}$",
+    "ref": "ape:6850"
+   },
+   {
+    "id": "a78",
+    "type": "fill",
+    "stem": "一个圆锥从顶点沿高切开，其表面积比原来增加了60平方厘米，截面是一个高是6厘米的等边三角形，这个圆锥的体积是多少？____",
+    "answer": "157",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：$1\\div 3\\times 3.14\\times (60\\div 2\\times 2\\div 6\\div 2)^{2}\\times 6=157$",
+    "ref": "ape:957005"
+   },
+   {
+    "id": "a79",
+    "type": "fill",
+    "stem": "一根铁丝，可以折成一个边长是8厘米的等边三角形，若用这根铁丝折成一个正方形，这个正方形的面积最大是多少？____",
+    "answer": "36",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3×8÷4×3×8÷4=36",
+    "ref": "ape:433060"
+   },
+   {
+    "id": "a80",
+    "type": "fill",
+    "stem": "一条长12厘米的绳子，一头系着一只蚂蚁，另一头拴在一个边长是6厘米的等边三角形的一个顶点上。小蚂蚁拉着绳子与三角形一边在同一水平线上，这时他开始拉着绳子逆时针跑，他能跑的最大距离是多少？____",
+    "answer": "87.92",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：3.14×12×2×(360−60)÷360+3.14×(12−6)×2×(180−60)÷360×2=87.92",
+    "ref": "ape:816549"
+   }
+  ]
+ },
+ "challenge": {
+  "g8au03p03": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "等腰三角形的周长为$a\\text{cm}$．一腰的中线将周长分成$5:3$，则三角形的底边长为（　　）．",
+    "choices": [
+     "$\\frac{a}{6}$",
+     "$\\frac{3}{5}a$",
+     "$\\frac{a}{6}$或$\\frac{3}{5}a$",
+     "$\\frac{4}{5}a$"
+    ],
+    "answer": 0,
+    "explain": "设等腰三角形的腰长为$b\\text{cm}$，底边长为$c\\text{cm}$，$c=a-2b$，分两种情形讨论： （$1$）若$\\dfrac{b+\\dfrac{b}{2}}{c+\\dfrac{b}{2}}=\\frac{5}{3}$，即$\\frac{\\dfrac{3}{2}b}{a-\\dfrac{3}{2}b}=\\frac{5}{3}$， 解得$b=\\frac{5}{12}a$，所以$c=a-2\\times \\frac{5}{12}a=\\frac{a}{6}$．……",
+    "difficulty": 3,
+    "src": "1992年第3届希望杯初二竞赛第4题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "$D$是等腰锐角三角形$ABC$的底边$BC$上的一点，则$AD$，$BD$，$CD$ 满足关系式（　　）．",
+    "choices": [
+     "$A{{D}^{2}}=B{{D}^{2}}+C{{D}^{2}}$",
+     "$A{{D}^{2}}> B{{D}^{2}}+C{{D}^{2}}$",
+     "$2A{{D}^{2}}=B{{D}^{2}}+C{{D}^{2}}$",
+     "$2A{{D}^{2}}> B{{D}^{2}}+C{{D}^{2}}$"
+    ],
+    "answer": 3,
+    "explain": "以等边三角形为例，当$D$为$BC$边上的中点时，有$A{{D}^{2}}> B{{D}^{2}}+C{{D}^{2}}$，当$D$为$BC$边的端点时，有$A{{D}^{2}}=B{{D}^{2}}+C{{D}^{2}}$，故有$2A{{D}^{2}}> B{{D}^{2}}+C{{D}^{2}}$",
+    "difficulty": 3,
+    "src": "1991年第2届希望杯初二竞赛第6题",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "若一个等腰三角形的三条边长均为整数，且周长为$10$，则底边的长为（　　）．",
+    "choices": [
+     "一切偶数",
+     "$2$或$4$或$6$或$8$",
+     "$2$或$4$或$6$",
+     "$2$或$4$"
+    ],
+    "answer": 3,
+    "explain": "设等腰三角形的腰长为$a$，底边为$b$， 所以$2a+b=10$，$b=10-2a$． 所以$b$是偶数． 又$b ~< ~2a$， 所以$2b ~< ~10$， 解得$b ~< ~5$， 所以$b$为小于$5$的偶数． 所以$b=2$或$b=4$",
+    "difficulty": 3,
+    "src": "2000年第11届希望杯初二竞赛第2试第6题",
+    "challenge": 1
+   }
+  ],
+  "g8au03p04": [
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "三条边长都是质数的三角形可能是（　　）． ①锐角三角形；②直角三角形；③钝角三角形；④等腰三角形；⑤等边三角形．",
+    "choices": [
+     "①②③④",
+     "②③④⑤",
+     "①③④⑤",
+     "①②③④⑤"
+    ],
+    "answer": 2,
+    "explain": "例如边长为$2$，$2$，$2$的三角形，满足题意， 该三角形为锐角三角形，等腰三角形，等边三角形． 例如边长为$3$，$3$，$5$的三角形，满足题意， 该三角形为钝角三角形． 若该三角形为直角三角形，设三边长为$a$，$b$，$c$，$a> b\\geqslant c$且均为质数． ∴${{a}^{2}}={{b}^{2}}+{{c}^{2}}$．……",
+    "difficulty": 3,
+    "src": "2016年第27届全国希望杯初二竞赛复赛第8题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

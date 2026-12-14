@@ -1,0 +1,24 @@
+{
+ "unit": "g8au02",
+ "points": {},
+ "challenge": {
+  "g8au02p02": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知$\\triangle ABC$和$\\triangle {{A}_{1}}{{B}_{1}}{{C}_{1}}$，$D$和${{D}_{1}}$分别是$BC$和${{B}_{1}}{{C}_{1}}$的中点，下列条件中能判定$\\triangle ABC$≌$\\triangle {{A}_{1}}{{B}_{1}}{{C}_{1}}$的是（　　）．",
+    "choices": [
+     "$\\angle C=\\angle {{C}_{1}}$，$AC={{A}_{1}}{{C}_{1}}$，$AD={{A}_{1}}{{D}_{1}}$",
+     "$\\angle B=\\angle {{B}_{1}}$，$AB={{A}_{1}}{{B}_{1}}$，$AC={{A}_{1}}{{C}_{1}}$",
+     "$AD={{A}_{1}}{{D}_{1}}$，$BD={{B}_{1}}{{D}_{1}}$，$CD={{C}_{1}}{{D}_{1}}$",
+     "$\\angle BAD=\\angle {{B}_{1}}{{A}_{1}}{{D}_{1}}$，$AB={{A}_{1}}{{B}_{1}}$，$AD={{A}_{1}}{{D}_{1}}$"
+    ],
+    "answer": 3,
+    "explain": "$\\text{A}$中，$\\text{SSA}$不能证明$\\triangle ACD$≌$\\triangle {{A}_{1}}{{C}_{1}}{{D}_{1}}$，进而也不能证明$\\triangle ABC$≌$\\triangle {{A}_{1}}{{B}_{1}}{{C}_{1}}$；……",
+    "difficulty": 3,
+    "src": "2016年第27届全国希望杯初二竞赛初赛第1题4分",
+    "challenge": 1
+   }
+  ]
+ }
+}

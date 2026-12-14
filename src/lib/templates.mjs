@@ -58,7 +58,7 @@ export function genFromTemplate(t, rnd = Math.random, tries = 400) {
       // {名字} 原样；{名字:tex} 写成分数线；{名字:abs} 绝对值（自己写正负号时用）
       // {名字:c} 当系数写（1 不写、-1 只写负号）；{名字:+} 当加上的一项写（+3、-3，0 整项不写）；{名字:cn} 写成汉字（1~10）
       const fill = str0 => str0.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)(?::(tex|abs|c|\+|cn))?\}/g, (m, nm, f, off, str) => {
-        if (!(nm in scope)) throw new Error('unknown placeholder ' + nm);
+        if (!(nm in scope)) { if (f) throw new Error('unknown placeholder ' + nm); return m; } // LaTeX 里的 {x}、{2} 不是占位符
         let v = scope[nm];
         if (f === 'abs') v = math.abs(v);
         if (f === 'c') { const t0 = texOf(v); return t0 === '1' ? '' : t0 === '-1' ? '-' : t0; }

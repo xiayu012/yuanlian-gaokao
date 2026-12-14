@@ -1,0 +1,332 @@
+{
+ "unit": "g10au05",
+ "points": {},
+ "challenge": {
+  "g10au05p02": [
+   {
+    "id": "t1",
+    "type": "choice",
+    "stem": "已知点$P(\\sin \\alpha ,\\tan \\alpha )$在第二象限，则角$\\alpha $的终边在（　　）",
+    "choices": [
+     "第一象限",
+     "第二象限",
+     "第三象限",
+     "第四象限"
+    ],
+    "answer": 2,
+    "explain": "∵点P（sinα，tanα）在第二象限， ∴sinα＜0，tanα＞0， 若角α顶点为坐标原点，始边为x轴的非负半轴，则α的终边落在第三象限",
+    "difficulty": 3,
+    "src": "2021~2022学年福建莆田城厢区莆田第一中学高一下学期开学考试（学科素养能力竞赛）第2~2题",
+    "challenge": 1
+   },
+   {
+    "id": "t2",
+    "type": "choice",
+    "stem": "设$x\\in \\left( -\\frac{3}{4} \\pi ，\\frac{ \\pi }{4} \\right)$，且$\\cos \\left( \\frac{ \\pi }{4}-x \\right)=-\\frac{3}{5}$，则$\\cos 2x$的值是（　　）",
+    "choices": [
+     "$-\\frac{7}{25}$",
+     "$-\\frac{24}{25}$",
+     "$\\frac{24}{25}$",
+     "$\\frac{7}{25}$"
+    ],
+    "answer": 1,
+    "explain": "答案：$-\\frac{24}{25}$",
+    "difficulty": 3,
+    "src": "2016年吉林全国高中数学联赛竞赛初赛第3题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t3",
+    "type": "choice",
+    "stem": "已知$0<x<\\frac{ \\pi }{2}$，$\\sin x-\\cos x=\\frac{ \\pi }{4}$，若$\\tan x+\\frac{1}{\\tan x}$可以表示成$\\frac{a}{b-{{ \\pi }^{c}}}$的形式，其中$a$、$b$、$c$是正整数，则$a+b+c$= （　　）．",
+    "choices": [
+     "$8$",
+     "$32$",
+     "$48$",
+     "$50$"
+    ],
+    "answer": 3,
+    "explain": "由条件知，${{(\\sin x-\\cos x)}^{2}}={{\\left( \\frac{ \\pi }{4} \\right)}^{2}}$，因此$\\sin x\\cos x=\\frac{16-{{ \\pi }^{2}}}{32}$。……",
+    "difficulty": 3,
+    "src": "2008年福建全国高中数学联赛竞赛初赛第1题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t4",
+    "type": "choice",
+    "stem": "为了得到函数$y=\\sin \\left( 2x-\\frac{\\pi }{6} \\right)$的图象，可以将函数$y=\\cos 2x$的图象（　　）",
+    "choices": [
+     "向右平移$\\frac{\\pi }{6}$个单位",
+     "向右平移$\\frac{\\pi }{3}$个单位",
+     "向左平移$\\frac{\\pi }{6}$个单位",
+     "向左平移$\\frac{\\pi }{3}$个单位"
+    ],
+    "answer": 1,
+    "explain": "$y=\\sin \\left( 2x-\\frac{\\pi }{6} \\right)=\\cos \\left( \\frac{2\\pi }{3}-2x \\right)=\\cos \\left( 2x-\\frac{2\\pi }{3} \\right)=\\cos \\left( 2\\left( x-\\frac{\\pi }{3} \\right) \\right)$． 故选择",
+    "difficulty": 3,
+    "src": "2017~2018学年山东青岛崂山区青岛第二中学高一上学期期末第7题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t5",
+    "type": "choice",
+    "stem": "已知$-\\frac{ \\pi }{2} ~< ~\\alpha ~~< ~\\frac{ \\pi }{2}$，$2\\tan \\beta =\\tan 2\\alpha $．$\\tan \\left( \\beta -\\alpha \\right)=-2\\sqrt{2}$，则$\\cos \\alpha =$（　　）．",
+    "choices": [
+     "$\\frac{\\sqrt{3}}{2}$",
+     "$\\frac{\\sqrt{2}}{2}$",
+     "$\\frac{\\sqrt{3}}{3}$",
+     "$\\frac{\\sqrt{2}}{3}$"
+    ],
+    "answer": 2,
+    "explain": "令$\\tan \\alpha =u$．……",
+    "difficulty": 3,
+    "src": "2010年山东全国高中数学联赛竞赛初赛第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t6",
+    "type": "choice",
+    "stem": "已知角α终边上一点M的坐标为$(1,\\sqrt{3})$，则$\\sin 2\\alpha =$（　　）",
+    "choices": [
+     "$-\\frac{1}{2}$",
+     "$\\frac{1}{2}$",
+     "$-\\frac{\\sqrt{3}}{2}$",
+     "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 3,
+    "explain": "由角$\\alpha $终边上一点M的坐标为$\\left( 1,\\sqrt{3} \\right)$， 得$\\sin \\alpha =\\frac{\\sqrt{3}}{2}$，$\\cos \\alpha =\\frac{1}{2}$， 故$\\sin 2\\alpha =2\\sin \\alpha \\cos \\alpha =\\frac{\\sqrt{3}}{2}$",
+    "difficulty": 3,
+    "src": "2022~2023学年3月江苏常州武进区江苏省前黄高级中学高一下学期月考第2题",
+    "challenge": 1
+   },
+   {
+    "id": "t7",
+    "type": "choice",
+    "stem": "设$\\text{sin }\\alpha >0$，$\\cos \\alpha <0$，且$\\sin \\frac{\\alpha }{3}>\\cos \\frac{\\alpha }{3}$，则$\\frac{\\alpha }{3}$的取值范围是（　　）．",
+    "choices": [
+     "$\\left( 2k \\pi +\\frac{ \\pi }{6},2k \\pi +\\frac{ \\pi }{3} \\right)$，$k\\in \\mathbf{Z}$",
+     "$\\left( \\frac{2k \\pi }{3}+\\frac{ \\pi }{6},\\frac{2k \\pi }{3}+\\frac{ \\pi }{3} \\right)$，$k\\in \\mathbf{Z}$",
+     "$\\left( 2k \\pi +\\frac{5 \\pi }{6},2k \\pi + \\pi ~\\right)$，$k\\in \\mathbf{Z}$",
+     "$\\left( 2k \\pi +\\frac{ \\pi }{4},2k \\pi +\\frac{ \\pi }{3} \\right)\\cup \\left( 2k \\pi +\\frac{5 \\pi }{6},2k \\pi + \\pi ~\\right)$，$k\\in \\mathbf{Z}$"
+    ],
+    "answer": 3,
+    "explain": "答案：$\\left( 2k \\pi +\\frac{ \\pi }{4},2k \\pi +\\frac{ \\pi }{3} \\right)\\cup \\left( 2k \\pi +\\frac{5 \\pi }{6},2k \\pi + \\pi ~\\right)$，$k\\in \\mathbf{Z}$",
+    "difficulty": 3,
+    "src": "2000年全国高中数学联赛竞赛一试第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t8",
+    "type": "choice",
+    "stem": "已知$\\frac{\\sin \\left( \\alpha +2\\beta \\right)}{\\sin \\alpha }=3$，且$\\beta \\ne \\frac{1}{2}k \\pi, \\alpha +\\beta \\ne n \\pi +\\frac{ \\pi }{2}\\left( n,k\\in Z \\right)$，则$\\frac{\\tan \\left( \\alpha +\\beta \\right)}{\\tan \\beta }$的值为（　　）．",
+    "choices": [
+     "$2$",
+     "$1$",
+     "$\\frac{1}{2}$",
+     "$-2$"
+    ],
+    "answer": 0,
+    "explain": "$3=\\frac{\\sin (\\alpha +\\beta +\\beta )}{\\sin (\\alpha +\\beta -\\beta )}=\\frac{\\sin (\\alpha +\\beta )\\cos \\beta +\\cos (\\alpha +\\beta )\\sin \\beta }{\\sin (\\alpha +\\beta )\\cos \\beta -\\cos (\\alpha +\\beta )\\sin \\beta }$。……",
+    "difficulty": 3,
+    "src": "2009年高二竞赛广州市第2题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t9",
+    "type": "choice",
+    "stem": "若$\\sin \\left( \\frac{ \\pi }{4}-x \\right)=\\frac{3}{5}$，则$\\sin 2x$的值为（　　）．",
+    "choices": [
+     "$\\frac{19}{25}$",
+     "$\\frac{16}{25}$",
+     "$\\frac{14}{25}$",
+     "$\\frac{7}{25}$"
+    ],
+    "answer": 3,
+    "explain": "$\\sin \\left( \\frac{ \\pi }{4}-x \\right)=\\frac{\\sqrt{2}}{2}(\\cos x-\\sin x)=\\frac{3}{5}$，所以$\\cos x-\\sin x=\\frac{3\\sqrt{2}}{5}$， 所以${{(\\text{cos }x-\\text{sin }x)}^{2}}=1-\\sin 2x=\\frac{18}{25}$，所以$\\sin 2x=\\frac{7}{25}$",
+    "difficulty": 3,
+    "src": "2017~2018学年江西南昌西湖区南昌市第八中学高一上学期期末第10题5分",
+    "challenge": 1
+   }
+  ],
+  "g10au05p04": [
+   {
+    "id": "t10",
+    "type": "choice",
+    "stem": "设$f(x)=\\cos \\omega x$的最小正周期为$6$．则$\\sum_{i=1}^{2018} f(i)$的值为（　　）．",
+    "choices": [
+     "$0$",
+     "$1$",
+     "$\\frac{1}{2}$",
+     "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 0,
+    "explain": "由最小正周期为$6\\Rightarrow 6 \\omega=2 \\pi \\Rightarrow \\omega=\\frac{\\pi}{3}$， 于是，当$k$为整数时， $\\sum_{i=1}^{6} f(6 k+i)=0$， 即每个完整周期内的六个函数值之和为零， 注意到，$2018=6 \\times 336+2$， 故原式$=f(1)+f(2)=\\cos \\frac{\\pi}{3}+\\cos \\frac{2 \\pi}{3}=0$．",
+    "difficulty": 3,
+    "src": "2018年天津全国高中数学联赛竞赛初赛第3题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t11",
+    "type": "choice",
+    "stem": "已知$a={{\\text{e}}^{0.2}}-1,b=\\ln 1.2,c=\\tan 0.2$，其中$\\text{e}=2.71828\\cdots $为自然对数的底数，则（　　）",
+    "choices": [
+     "$c> a> b$",
+     "$a> c> b$",
+     "$b> a> c$",
+     "$a> b> c$"
+    ],
+    "answer": 1,
+    "explain": "令$f(x)={{\\text{e}}^{x}}-1-\\tan x=\\frac{\\cos x{{\\text{e}}^{x}}-\\cos x-\\sin x}{\\cos x}$，$0< x< \\frac{\\pi }{4}$， 令$g(x)=\\cos x{{\\text{e}}^{x}}-\\cos x-\\sin x$。……",
+    "difficulty": 3,
+    "src": "2023年陕西榆林绥德县实验中学高三上学期高考模拟（第四次模拟）第12题",
+    "challenge": 1
+   },
+   {
+    "id": "t12",
+    "type": "choice",
+    "stem": "已知 $f(x)=\\frac{sinx}{2+cosx}$ ，则对任意 $x\\in R$ ，下列说法错误的是（　　）．",
+    "choices": [
+     "$f(x)\\geqslant\\frac13sinx$",
+     "$| f(x)|\\leqslant| x|$",
+     "$| f(x)|\\leqslant \\frac{\\sqrt3}3$",
+     "$f(\\pi+x)+f(\\pi-x)=0$"
+    ],
+    "answer": 0,
+    "explain": "答案：$f(x)\\geqslant\\frac13sinx$",
+    "difficulty": 3,
+    "src": "2018年吉林全国高中数学联赛竞赛初赛",
+    "challenge": 1
+   },
+   {
+    "id": "t13",
+    "type": "choice",
+    "stem": "函数$f\\left( x \\right)=4{{\\sin }^{3}}x-\\sin x+2{{\\left( \\sin \\frac{x}{2}-\\cos \\frac{x}{2} \\right)}^{2}}$的最小正周期为（　　）．",
+    "choices": [
+     "$2\\mathrm{ }\\pi $",
+     "$\\frac{\\mathrm{ }\\pi }{2}$",
+     "$\\frac{2}{3}\\mathrm{ }\\pi $",
+     "$\\mathrm{ }\\pi $"
+    ],
+    "answer": 2,
+    "explain": "$f\\left( x \\right)=4{{\\sin }^{3}}x-\\sin x+2\\left( 1-\\sin x \\right)=-\\sin 3x+2$.",
+    "difficulty": 3,
+    "src": "2016年浙江全国高中数学联赛竞赛初赛第2题6分",
+    "challenge": 1
+   }
+  ],
+  "g10au05p05": [
+   {
+    "id": "t14",
+    "type": "choice",
+    "stem": "已知$\\text{sin}\\left( \\frac{\\pi }{6}-\\theta \\right)=\\text{cos}\\left( \\frac{\\pi }{6}+\\theta \\right)$，则$\\cos 2\\theta =$（　　）",
+    "choices": [
+     "1",
+     "$-1$",
+     "$\\frac{1}{2}$",
+     "0"
+    ],
+    "answer": 3,
+    "explain": "因为$\\text{sin}\\left( \\frac{\\pi }{6}-\\theta \\right)=\\text{cos}\\left( \\frac{\\pi }{6}+\\theta \\right)$。……",
+    "difficulty": 3,
+    "src": "2022年江苏徐州贾汪区江苏省贾汪中学高一竞赛（下学期春季）第1题",
+    "challenge": 1
+   },
+   {
+    "id": "t15",
+    "type": "choice",
+    "stem": "函数$y={{\\cos }^{2}}x+\\sqrt{3}\\sin x\\cos x$在区间$\\left[ -\\frac{\\pi }{6},\\frac{\\pi }{4} \\right]$上的值域是（　　）．",
+    "choices": [
+     "$\\left[ -\\frac{1}{2},1 \\right]$",
+     "$\\left[ -\\frac{1}{2},\\frac{\\sqrt{3}}{2} \\right]$",
+     "$\\left[ 0,\\frac{3}{2} \\right]$",
+     "$\\left[ 0,\\frac{\\sqrt{3}+1}{2} \\right]$"
+    ],
+    "answer": 2,
+    "explain": "由题意得：$y={{\\cos }^{2}}x+\\sqrt{3}\\sin x\\cdot \\cos x$ $=\\frac{1}{2}\\cos 2x+\\frac{1}{2}+\\frac{\\sqrt{3}}{2}\\sin 2x$ $=\\sin \\left( 2x+\\frac{ \\pi }{6} \\right)+\\frac{1}{2}$。……",
+    "difficulty": 3,
+    "src": "2017~2018学年广东湛江高三上学期期中文科第9题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t16",
+    "type": "choice",
+    "stem": "设函数$f(x)=3\\sin x+2\\cos x+1$．若实数$a$、$b$、$c$使得$af(x)+bf(x-c)=1$对任意实数$x$恒成立，则$\\frac{b\\cos c}{a}$的值等于（　　）．",
+    "choices": [
+     "$-\\frac{1}{2}$",
+     "$\\frac{1}{2}$",
+     "−1",
+     "1"
+    ],
+    "answer": 2,
+    "explain": "令$c= \\pi $，则对任意的$x\\in \\mathbf{R}$，都有$f(x)+f(x-c)=2$，于是取$a=b=\\frac{1}{2}$，$c= \\pi $，则对任意的$x\\in \\mathbf{R}$，$af(x)+bf(x-c)=1$，由此得$\\frac{b\\cos c}{a}=-1$．……",
+    "difficulty": 3,
+    "src": "2007年全国全国高中数学联赛竞赛一试第4题6分",
+    "challenge": 1
+   },
+   {
+    "id": "t17",
+    "type": "choice",
+    "stem": "$x$表示三角形一个内角的大小，并且$\\sin x+\\cos x={{\\sin }^{3}}x+{{\\cos }^{3}}x$，则该三角形是（　　）",
+    "choices": [
+     "直角三角形或钝角三角形",
+     "直角三角形或锐角三角形",
+     "钝角三角形",
+     "直角三角形"
+    ],
+    "answer": 0,
+    "explain": "$\\sin x+\\cos x={{\\sin }^{3}}x+{{\\cos }^{3}}x\\Leftrightarrow \\sin x(1-{{\\sin }^{2}}x)=\\cos x({{\\cos }^{2}}x-1)$$\\Leftrightarrow \\sin x{{\\cos }^{2}}x=-\\cos x{{\\sin }^{2}}x\\Leftrightarrow \\sin x\\cos x(\\cos x+\\sin x)=0$．……",
+    "difficulty": 3,
+    "src": "第二十届全国希望杯高二竞赛初赛邀请赛第2题4分",
+    "challenge": 1
+   },
+   {
+    "id": "t18",
+    "type": "choice",
+    "stem": "计算$\\cos \\frac{2\\pi }{7}\\cos \\frac{4\\pi }{7}\\cos \\frac{6\\pi }{7}$的值为 （　　） ．",
+    "choices": [
+     "$\\frac{1}{8}$",
+     "$\\frac{1}{4}$",
+     "$\\frac{1}{2}$",
+     "$1$"
+    ],
+    "answer": 0,
+    "explain": "记$S=\\cos \\frac{2\\pi }{7}\\cos \\frac{4\\pi }{7}\\cos \\frac{6\\pi }{7}$，则$S=-\\cos \\frac{\\pi }{7}\\cos \\frac{2\\pi }{7}\\cos \\frac{4\\pi }{7}$。……",
+    "difficulty": 3,
+    "src": "2018年山西全国高中数学联赛竞赛初赛第6题8分",
+    "challenge": 1
+   },
+   {
+    "id": "t19",
+    "type": "choice",
+    "stem": "若$\\sin \\left( \\frac{ \\pi }{4}-x \\right)=\\frac{3}{5}$，则$\\sin 2x$的值为（　　）．",
+    "choices": [
+     "$\\frac{19}{25}$",
+     "$\\frac{16}{25}$",
+     "$\\frac{14}{25}$",
+     "$\\frac{7}{25}$"
+    ],
+    "answer": 3,
+    "explain": "$\\sin \\left( \\frac{ \\pi }{4}-x \\right)=\\frac{\\sqrt{2}}{2}(\\cos x-\\sin x)=\\frac{3}{5}$，所以$\\cos x-\\sin x=\\frac{3\\sqrt{2}}{5}$， 所以${{(\\cos x-\\sin x)}^{2}}=1-\\sin 2x=\\frac{18}{25}$，所以$\\sin 2x=\\frac{7}{25}$",
+    "difficulty": 3,
+    "src": "2017~2018学年江西南昌西湖区南昌市第八中学高一上学期期末第10题5分",
+    "challenge": 1
+   },
+   {
+    "id": "t20",
+    "type": "choice",
+    "stem": "若$\\sin \\left( \\frac{ \\pi }{4}-x \\right)=\\frac{3}{5}$，则$\\sin 2x$的值为（　　）．",
+    "choices": [
+     "$\\frac{19}{25}$",
+     "$\\frac{16}{25}$",
+     "$\\frac{14}{25}$",
+     "$\\frac{7}{25}$"
+    ],
+    "answer": 3,
+    "explain": "答案：$\\frac{7}{25}$",
+    "difficulty": 3,
+    "src": "2017~2018学年江西南昌西湖区南昌市第八中学高一上学期期末第10题5分",
+    "challenge": 1
+   }
+  ]
+ }
+}

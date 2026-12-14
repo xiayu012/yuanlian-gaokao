@@ -1,0 +1,482 @@
+{
+ "unit": "g2bu07",
+ "points": {
+  "g2bu07p01": [
+   {
+    "id": "a1",
+    "type": "fill",
+    "stem": "在笔算321×4的过程中，2×4=8，这里的8表示多少个十？____个",
+    "answer": "8",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2×4=8",
+    "ref": "ape:450683"
+   },
+   {
+    "id": "a2",
+    "type": "fill",
+    "stem": "有一个百人以内的合唱队，按12人一组或按20人一组都正好分完，这个合唱队有多少人？____人",
+    "answer": "60",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2×2×3×5=60",
+    "ref": "ape:319264"
+   },
+   {
+    "id": "a3",
+    "type": "fill",
+    "stem": "一个数由7个万、3个千和1个百组成。____",
+    "answer": "73100",
+    "answerKind": "number",
+    "difficulty": 3,
+    "src": "练习题库",
+    "explain": "列式：7×10000+3×1000+100=73100",
+    "ref": "ape:613582"
+   }
+  ],
+  "g2bu07p05": [
+   {
+    "id": "a4",
+    "type": "fill",
+    "stem": "2008年是闰年，它后面的第一个闰年是多少年？____年",
+    "answer": "2012",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2008+4=2012",
+    "ref": "ape:162582"
+   },
+   {
+    "id": "a5",
+    "type": "fill",
+    "stem": "王明生于2005年，到2015年她有多少岁岁？____岁",
+    "answer": "10",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2015−2005=10",
+    "ref": "ape:101919"
+   },
+   {
+    "id": "a6",
+    "type": "fill",
+    "stem": "在支援玉树地震捐款活动中，六年级捐了600元，比五年级多捐25元，五年级捐多少元？____元",
+    "answer": "575",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：600−25=575",
+    "ref": "ape:1015775"
+   },
+   {
+    "id": "a7",
+    "type": "fill",
+    "stem": "小明打一篇2400字的文章，已经打了一些，还剩280字没打。小明打了多少字？____字",
+    "answer": "2120",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：2400−280=2120",
+    "ref": "ape:1043835"
+   },
+   {
+    "id": "a8",
+    "type": "fill",
+    "stem": "一件上衣200元，一条裤子比上衣便宜27元，一条裤子多少钱？____元",
+    "answer": "173",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：200−27=173",
+    "ref": "ape:350718"
+   },
+   {
+    "id": "a9",
+    "type": "fill",
+    "stem": "一件羽绒服优惠100元后卖285元，这件羽绒服原价多少元？____元",
+    "answer": "385",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：100+285=385",
+    "ref": "ape:872547"
+   },
+   {
+    "id": "a10",
+    "type": "fill",
+    "stem": "图书馆有4900本文艺书，故事书比文艺书多800本，故事书有多少本？____本",
+    "answer": "5700",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：4900+800=5700",
+    "ref": "ape:1083379"
+   },
+   {
+    "id": "a11",
+    "type": "fill",
+    "stem": "果园里有苹果树300棵，比桃树少24棵，果园里有桃树多少棵？____棵",
+    "answer": "324",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：300+24=324",
+    "ref": "ape:982615"
+   },
+   {
+    "id": "a12",
+    "type": "fill",
+    "stem": "书店运进1200本科技书，第一天卖了394本，第二天卖了206本，还剩多少本科技书？____本",
+    "answer": "600",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1200−394−206=600",
+    "ref": "ape:993601"
+   },
+   {
+    "id": "a13",
+    "type": "fill",
+    "stem": "王叔叔计划用6500元买家用电器，实际买冰箱用了2680元，买电视机用了3320元。王叔叔还剩下多少钱？____元",
+    "answer": "500",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6500−(2680+3320)=500",
+    "ref": "ape:966549"
+   },
+   {
+    "id": "a14",
+    "type": "fill",
+    "stem": "小军的爸爸每月收入1800元，妈妈每月收入1600元。小军一家的生活费需要2500元，每月能结余多少元？____元",
+    "answer": "900",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1800+1600−2500=900",
+    "ref": "ape:871857"
+   },
+   {
+    "id": "a15",
+    "type": "fill",
+    "stem": "新华书店新运进故事书3800本，文艺书比故事书少运进800本。两种书一共运进多少本？____本",
+    "answer": "6800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3800−800+3800=6800",
+    "ref": "ape:165434"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "王老师带了900元钱，买一台洗衣机用去698元，买一台电风扇用去185元，还剩多少元？____元",
+    "answer": "17",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：900−(698+185)=17",
+    "ref": "ape:330962"
+   },
+   {
+    "id": "a17",
+    "type": "fill",
+    "stem": "王强昨天去图书城买了一套124元的故事书和一套98元的科幻书，他付给营业员300元，营业员应该找回多少元？____元",
+    "answer": "78",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：300−(124+98)=78",
+    "ref": "ape:437627"
+   },
+   {
+    "id": "a18",
+    "type": "fill",
+    "stem": "杭州宋城周日上午接待游客500人，中午走了119人，下午来的人数比中午走的人多138人，请你算一算杭州宋城周日一天共接待游客多少人？____人",
+    "answer": "757",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：500+119+138=757",
+    "ref": "ape:1188443"
+   },
+   {
+    "id": "a19",
+    "type": "fill",
+    "stem": "学校图书馆有2400本故事书，上午借出529本，下午借出240本，图书馆还剩多少本故事书？____本",
+    "answer": "1631",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2400−529−240=1631",
+    "ref": "ape:1098337"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "晨光小学一年级有男生378人，女生346人。已经检查身体的有300人，没检查身体的有多少人？____人",
+    "answer": "424",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：378+346−300=424",
+    "ref": "ape:1053883"
+   },
+   {
+    "id": "a21",
+    "type": "fill",
+    "stem": "学校有男生367人，女生343人，已经体检的有200人，还剩多少人没有体检？____人",
+    "answer": "510",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：367+343−200=510",
+    "ref": "ape:951143"
+   },
+   {
+    "id": "a22",
+    "type": "fill",
+    "stem": "妈妈带800元钱去商场，买了一件羊毛衫用去248元，又买了一个皮包用去252元，应找回多少元？____元",
+    "answer": "300",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：800−(248+252)=300",
+    "ref": "ape:504020"
+   },
+   {
+    "id": "a23",
+    "type": "fill",
+    "stem": "家具厂上个月生产单人木床1500张，双人木床1850张，铁床2500张，铁床比木床少生产多少张？____张",
+    "answer": "850",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1500+1850−2500=850",
+    "ref": "ape:337418"
+   },
+   {
+    "id": "a24",
+    "type": "fill",
+    "stem": "果园里有苹果树310棵，桃树比苹果树多120棵，梨树比桃树少200棵，果园里有梨树多少棵？____棵",
+    "answer": "230",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：310+120−200=230",
+    "ref": "ape:1041329"
+   },
+   {
+    "id": "a25",
+    "type": "fill",
+    "stem": "2005年是中国伟大航海家郑和首次下西洋600周年，西班牙伟大航海家歌伦布首次远洋航行是在1492年。问这两次远洋航行相差多少年？____年",
+    "answer": "87",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1492−(2005−600)=87",
+    "ref": "ape:331682"
+   },
+   {
+    "id": "a26",
+    "type": "fill",
+    "stem": "一把椅子60元，一张桌子比一把椅子贵90元，一组沙发又比一张桌子贵300元，一组沙发是多少元？____元",
+    "answer": "450",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：60+90+300=450",
+    "ref": "ape:215093"
+   },
+   {
+    "id": "a27",
+    "type": "fill",
+    "stem": "张兰的银行存折上有1400元存款，交电费88元，交管理费712元，存折上还有多少元？____元",
+    "answer": "600",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：1400−88−712=600",
+    "ref": "ape:451913"
+   },
+   {
+    "id": "a28",
+    "type": "fill",
+    "stem": "通城电器商店\"五一\"节进行家电促销活动。有一种电视机的原价是6400元，第一次降价212元，第二次再降价288元。这种电视机现在的售价是多少元？____元",
+    "answer": "5900",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：6400−212−288=5900",
+    "ref": "ape:909643"
+   },
+   {
+    "id": "a29",
+    "type": "fill",
+    "stem": "新华书店新进故事书3800本，比科技书多进800本，两种书共进多少本？____本",
+    "answer": "6800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3800−800+3800=6800",
+    "ref": "ape:307354"
+   },
+   {
+    "id": "a30",
+    "type": "fill",
+    "stem": "农场今年养鸭5000只，比去年多养1000只。这两年共养鸭多少只？____只",
+    "answer": "9000",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：5000−1000+5000=9000",
+    "ref": "ape:61887"
+   },
+   {
+    "id": "a31",
+    "type": "fill",
+    "stem": "爸爸买一张桌子用了400元，比买一把椅子贵80元，买一套这样的桌椅一共用了多少元？____元",
+    "answer": "720",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：400−80+400=720",
+    "ref": "ape:13092"
+   },
+   {
+    "id": "a32",
+    "type": "fill",
+    "stem": "红旗连锁店原有饼干632袋，卖出385袋，又运来200袋，这时店里有多少袋瓶干？____袋",
+    "answer": "447",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：632−385+200=447",
+    "ref": "ape:49416"
+   },
+   {
+    "id": "a33",
+    "type": "fill",
+    "stem": "李皓在计算一个数减去75时，不小心把减号看成了加号，结果得200。正确结果应该是多少？____",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：200−75−75=50",
+    "ref": "ape:683509"
+   },
+   {
+    "id": "a34",
+    "type": "fill",
+    "stem": "玩具厂去年计划生产玩具熊猫6700只。实际上半年生产3976只，下半年生产4054只。超过计划多少只？____只",
+    "answer": "1330",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3976+4054−6700=1330",
+    "ref": "ape:348615"
+   },
+   {
+    "id": "a35",
+    "type": "fill",
+    "stem": "一个养鸡场养鹅800只，养鸭970只，养鸡的只数比鹅、鸭的总数少150只，养鸡多少只？____只",
+    "answer": "1620",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：800+970−150=1620",
+    "ref": "ape:1079659"
+   },
+   {
+    "id": "a36",
+    "type": "fill",
+    "stem": "自行车原价435元，优惠了85元，妈妈带500元，买下这辆车后还剩多少钱？____元",
+    "answer": "150",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：500−(435−85)=150",
+    "ref": "ape:459038"
+   },
+   {
+    "id": "a37",
+    "type": "fill",
+    "stem": "玩具厂上半年生产3600辆玩具汽车，比下半年少生产1400辆，玩具厂全年共生产多少辆玩具汽车？____辆",
+    "answer": "8600",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：3600+1400+3600=8600",
+    "ref": "ape:122147"
+   },
+   {
+    "id": "a38",
+    "type": "fill",
+    "stem": "明明家种苹果树800课，种的梨树比苹果树少280棵，明明家一共种了多少棵果树？____棵",
+    "answer": "1320",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：800+800−280=1320",
+    "ref": "ape:459894"
+   },
+   {
+    "id": "a39",
+    "type": "fill",
+    "stem": "某校有学生800人，其中男生480人，男生比女生多几人？____人",
+    "answer": "160",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：480−(800−480)=160",
+    "ref": "ape:123877"
+   },
+   {
+    "id": "a40",
+    "type": "fill",
+    "stem": "2009年10月1日，中华人民共和国成立60周年，当中华人民共和国成立80周年时是多少年？____年",
+    "answer": "2029",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：2009+80−60=2029",
+    "ref": "ape:482757"
+   },
+   {
+    "id": "a41",
+    "type": "fill",
+    "stem": "一本书有200页，已经读了40页，已读的比没读的少多少页？____页",
+    "answer": "120",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：200−40−40=120",
+    "ref": "ape:243081"
+   },
+   {
+    "id": "a42",
+    "type": "fill",
+    "stem": "小红看一本100页的书，第一天看了12页，第二天看了15页，第三天她应该从第多少页开始看？____",
+    "answer": "28",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：12+15+1=28",
+    "ref": "ape:23998"
+   },
+   {
+    "id": "a43",
+    "type": "fill",
+    "stem": "760加上800与680的差，和是多少？____",
+    "answer": "880",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：760+800−680=880",
+    "ref": "ape:392711"
+   }
+  ]
+ }
+}
