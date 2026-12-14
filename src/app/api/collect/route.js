@@ -2,12 +2,14 @@ import { NextResponse } from 'next/server';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { waitUntil } from '@vercel/functions';
+import { q, hasDB } from '@/lib/db.server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
 
 // 资源收集（维护用，需密钥）：在 B 站搜每个知识点的讲解视频，按口碑信号过滤、给默认排序；
-// 再找百度百科词条作为图文资源。只存链接，不存内容。结果由维护脚本写回仓库 content/resources/。
+// 再找百度百科词条作为图文资源。只存链接，不存内容。结果存进独立库的 resources 表。
 const GRADE_Q = ['', '一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级', '高一', '高二', '高三'];
 const MIX = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5, 49, 33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13, 37, 48, 7, 16, 24, 55, 40, 61, 26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36, 20, 34, 44, 52];
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
@@ -66,14 +68,7 @@ async function baike(term) {
   } catch { return null; }
 }
 
-export async function GET(req) {
-  const auth = req.headers.get('authorization');
-  if (!process.env.CRON_SECRET || auth !== `Bearer ${process.env.CRON_SECRET}`) return new NextResponse('forbidden', { status: 403 });
-  const url = new URL(req.url);
-  const unitId = url.searchParams.get('unit');
-  const graph = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/graph.json'), 'utf8'));
-  const unit = graph.units.find(u => u.id === unitId);
-  if (!unit) return NextResponse.json({ error: 'no unit' }, { status: 404 });
+async function collectUnit(unit) {
   const g = GRADE_Q[unit.grade];
   const items = []; const errors = [];
   const seen = new Set();
@@ -95,12 +90,60 @@ export async function GET(req) {
       if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
     }
   }
-  // 单元总览视频
   try { (await biliSearch(`人教版 ${g} 数学 ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')])).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
   catch (e) { errors.push(String(e.message || e)); }
-  // 默认排序：每个知识点内按分数
+  // 默认排序：每个知识点内按口碑分数
   const by = {};
   for (const it of items) (by[it.pid || '_'] = by[it.pid || '_'] || []).push(it);
   for (const arr of Object.values(by)) arr.sort((a, b) => b.score - a.score).forEach((it, i) => { it.rank = i + 1; delete it.score; });
-  return NextResponse.json({ unit: unitId, collectedAt: new Date().toISOString(), items, errors: errors.slice(0, 5) });
+  return { items, errors: errors.slice(0, 5) };
+}
+
+async function authorized(req, url) {
+  const auth = req.headers.get('authorization');
+  if (process.env.CRON_SECRET && auth === `Bearer ${process.env.CRON_SECRET}`) return true;
+  // 一次性启动口令（维护时手动写进库里，用一次就删）
+  const kick = url.searchParams.get('kick');
+  if (kick && kick.length >= 24) {
+    const r = await q("DELETE FROM kv WHERE k = 'collect:kick' AND data->>'t' = $1 AND at > now() - interval '2 hours' RETURNING k", [kick]);
+    return r.length > 0;
+  }
+  return false;
+}
+
+// 资源收集：每次跑一批没收集过（或超过 30 天）的单元，跑完自己接着叫下一批，直到全部收完。
+// 每天的 cron 只是兜底启动；同一时间只有一批在跑（库里一把锁）。
+export async function GET(req) {
+  const url = new URL(req.url);
+  if (!hasDB()) return NextResponse.json({ db: false });
+  if (!(await authorized(req, url))) return new NextResponse('forbidden', { status: 403 });
+  const lock = await q("INSERT INTO kv (k, data, at) VALUES ('collect:lock', '{}'::jsonb, now()) ON CONFLICT (k) DO UPDATE SET at = now() WHERE kv.at < now() - interval '290 seconds' RETURNING k");
+  if (!lock.length) return NextResponse.json({ busy: true });
+  const t0 = Date.now();
+  const graph = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/graph.json'), 'utf8'));
+  const only = url.searchParams.get('unit');
+  const done = new Map((await q('SELECT unit, at FROM resources')).map(r => [r.unit, new Date(r.at).getTime()]));
+  const stale = Date.now() - 30 * 864e5;
+  const pending = graph.units.filter(u => (only ? u.id === only : !done.has(u.id) || done.get(u.id) < stale));
+  const out = [];
+  for (const unit of pending) {
+    if (Date.now() - t0 > 180e3) break;
+    const { items, errors } = await collectUnit(unit);
+    const videos = items.filter(i => i.type === 'video').length;
+    // 视频全军覆没（多半是被限流）：记一笔，但把时间往前拨，让它明天重试
+    const at = !videos && errors.length ? new Date(Date.now() - 29 * 864e5) : new Date();
+    await q('INSERT INTO resources (unit, data, n, errors, at) VALUES ($1, $2::jsonb, $3, $4::jsonb, $5) ON CONFLICT (unit) DO UPDATE SET data = EXCLUDED.data, n = EXCLUDED.n, errors = EXCLUDED.errors, at = EXCLUDED.at',
+      [unit.id, JSON.stringify({ unit: unit.id, collectedAt: new Date().toISOString(), items }), items.length, JSON.stringify(errors), at.toISOString()]);
+    out.push({ unit: unit.id, items: items.length, videos, errors: errors.length });
+    if (errors.length >= 4 && !videos) break; // 被拦了就先停，别硬撞
+  }
+  await q("UPDATE kv SET at = to_timestamp(0) WHERE k = 'collect:lock'");
+  const left = pending.length - out.length;
+  const blocked = out.length && out.every(o => !o.videos && o.errors);
+  const chain = (+url.searchParams.get('chain') || 0) + 1;
+  if (!only && left > 0 && !blocked && chain <= 300 && process.env.VERCEL_PROJECT_PRODUCTION_URL && process.env.CRON_SECRET) {
+    // 只负责把下一批叫起来，不等它跑完（等的话会被本函数的时限一起掐掉）
+    waitUntil(fetch(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}/gaokao/api/collect?chain=${chain}`, { headers: { authorization: `Bearer ${process.env.CRON_SECRET}` }, signal: AbortSignal.timeout(8000) }).catch(() => {}));
+  }
+  return NextResponse.json({ ran: out, left, chain });
 }

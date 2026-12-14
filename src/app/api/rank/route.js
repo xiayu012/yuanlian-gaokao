@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { features, exampleText, getModel } from '@/lib/vw.server';
-import { getBytes } from '@/lib/blob.server';
+import { getModelBytes } from '@/lib/db.server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
@@ -11,7 +11,7 @@ export async function POST(req) {
     if (!Array.isArray(items) || !items.length) return NextResponse.json({ order: [] });
     const list = items.slice(0, 40);
     const { shared, acts } = features(ctx, list);
-    const { model } = await getModel(() => getBytes('models/cb.vw'));
+    const { model } = await getModel(() => getModelBytes());
     const ex = { text_context: exampleText(shared, acts) };
     const pmf = model.predict(ex); // [{action, score}] 按概率从高到低
     const chosen = model.samplePmf(pmf);

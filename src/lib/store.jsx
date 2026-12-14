@@ -13,7 +13,7 @@ export async function loadUnit(id) {
 }
 const resCache = {};
 export async function loadResources(id) {
-  if (!resCache[id]) resCache[id] = fetch(asset(`/content/r/${id}.json`)).then(r => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] }));
+  if (!resCache[id]) resCache[id] = fetch(asset(`/api/res/${id}`)).then(r => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] }));
   return resCache[id];
 }
 export function uid() {

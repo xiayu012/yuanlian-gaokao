@@ -1,1 +1,4 @@
-{ "crons": [{ "path": "/gaokao/api/train", "schedule": "0 19 * * *" }] }
+{ "crons": [
+  { "path": "/gaokao/api/train", "schedule": "0 19 * * *" },
+  { "path": "/gaokao/api/collect", "schedule": "0 18 * * *" }
+] }
