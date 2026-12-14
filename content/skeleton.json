@@ -1,0 +1,1741 @@
+[
+ {
+  "id": "g1au01",
+  "grade": 1,
+  "term": "上",
+  "title": "准备课：数一数、比多少",
+  "hours": 4,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 0
+ },
+ {
+  "id": "g1au02",
+  "grade": 1,
+  "term": "上",
+  "title": "位置",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 1
+ },
+ {
+  "id": "g1au03",
+  "grade": 1,
+  "term": "上",
+  "title": "1~5的认识和加减法",
+  "hours": 12,
+  "prereq": [
+   "g1au01"
+  ],
+  "gaokao": 0,
+  "seq": 2
+ },
+ {
+  "id": "g1au04",
+  "grade": 1,
+  "term": "上",
+  "title": "认识图形（一）",
+  "hours": 3,
+  "prereq": [
+   "g1au02"
+  ],
+  "gaokao": 0,
+  "seq": 3
+ },
+ {
+  "id": "g1au05",
+  "grade": 1,
+  "term": "上",
+  "title": "6~10的认识和加减法",
+  "hours": 17,
+  "prereq": [
+   "g1au03"
+  ],
+  "gaokao": 0,
+  "seq": 4
+ },
+ {
+  "id": "g1au06",
+  "grade": 1,
+  "term": "上",
+  "title": "11~20各数的认识",
+  "hours": 6,
+  "prereq": [
+   "g1au05"
+  ],
+  "gaokao": 0,
+  "seq": 5
+ },
+ {
+  "id": "g1au07",
+  "grade": 1,
+  "term": "上",
+  "title": "认识钟表",
+  "hours": 2,
+  "prereq": [
+   "g1au06"
+  ],
+  "gaokao": 0,
+  "seq": 6
+ },
+ {
+  "id": "g1au08",
+  "grade": 1,
+  "term": "上",
+  "title": "20以内的进位加法",
+  "hours": 11,
+  "prereq": [
+   "g1au06"
+  ],
+  "gaokao": 0,
+  "seq": 7
+ },
+ {
+  "id": "g1bu01",
+  "grade": 1,
+  "term": "下",
+  "title": "认识图形（二）",
+  "hours": 4,
+  "prereq": [
+   "g1au04"
+  ],
+  "gaokao": 0,
+  "seq": 8
+ },
+ {
+  "id": "g1bu02",
+  "grade": 1,
+  "term": "下",
+  "title": "20以内的退位减法",
+  "hours": 13,
+  "prereq": [
+   "g1au08"
+  ],
+  "gaokao": 0,
+  "seq": 9
+ },
+ {
+  "id": "g1bu03",
+  "grade": 1,
+  "term": "下",
+  "title": "分类与整理",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 10
+ },
+ {
+  "id": "g1bu04",
+  "grade": 1,
+  "term": "下",
+  "title": "100以内数的认识",
+  "hours": 10,
+  "prereq": [
+   "g1au06"
+  ],
+  "gaokao": 0,
+  "seq": 11
+ },
+ {
+  "id": "g1bu05",
+  "grade": 1,
+  "term": "下",
+  "title": "认识人民币",
+  "hours": 6,
+  "prereq": [
+   "g1bu04"
+  ],
+  "gaokao": 0,
+  "seq": 12
+ },
+ {
+  "id": "g1bu06",
+  "grade": 1,
+  "term": "下",
+  "title": "100以内的加法和减法（一）",
+  "hours": 13,
+  "prereq": [
+   "g1bu04",
+   "g1bu02"
+  ],
+  "gaokao": 0,
+  "seq": 13
+ },
+ {
+  "id": "g1bu07",
+  "grade": 1,
+  "term": "下",
+  "title": "找规律",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 14
+ },
+ {
+  "id": "g2au01",
+  "grade": 2,
+  "term": "上",
+  "title": "长度单位",
+  "hours": 5,
+  "prereq": [
+   "g1bu04"
+  ],
+  "gaokao": 0,
+  "seq": 15
+ },
+ {
+  "id": "g2au02",
+  "grade": 2,
+  "term": "上",
+  "title": "100以内的加法和减法（二）",
+  "hours": 15,
+  "prereq": [
+   "g1bu06"
+  ],
+  "gaokao": 0,
+  "seq": 16
+ },
+ {
+  "id": "g2au03",
+  "grade": 2,
+  "term": "上",
+  "title": "角的初步认识",
+  "hours": 3,
+  "prereq": [
+   "g1bu01"
+  ],
+  "gaokao": 0,
+  "seq": 17
+ },
+ {
+  "id": "g2au04",
+  "grade": 2,
+  "term": "上",
+  "title": "表内乘法（一）",
+  "hours": 14,
+  "prereq": [
+   "g2au02"
+  ],
+  "gaokao": 0,
+  "seq": 18
+ },
+ {
+  "id": "g2au05",
+  "grade": 2,
+  "term": "上",
+  "title": "观察物体（一）",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 19
+ },
+ {
+  "id": "g2au06",
+  "grade": 2,
+  "term": "上",
+  "title": "表内乘法（二）",
+  "hours": 12,
+  "prereq": [
+   "g2au04"
+  ],
+  "gaokao": 0,
+  "seq": 20
+ },
+ {
+  "id": "g2au07",
+  "grade": 2,
+  "term": "上",
+  "title": "认识时间",
+  "hours": 3,
+  "prereq": [
+   "g1au07"
+  ],
+  "gaokao": 0,
+  "seq": 21
+ },
+ {
+  "id": "g2au08",
+  "grade": 2,
+  "term": "上",
+  "title": "数学广角——搭配（一）",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 22
+ },
+ {
+  "id": "g2bu01",
+  "grade": 2,
+  "term": "下",
+  "title": "数据收集整理",
+  "hours": 3,
+  "prereq": [
+   "g1bu03"
+  ],
+  "gaokao": 0,
+  "seq": 23
+ },
+ {
+  "id": "g2bu02",
+  "grade": 2,
+  "term": "下",
+  "title": "表内除法（一）",
+  "hours": 11,
+  "prereq": [
+   "g2au04"
+  ],
+  "gaokao": 0,
+  "seq": 24
+ },
+ {
+  "id": "g2bu03",
+  "grade": 2,
+  "term": "下",
+  "title": "图形的运动（一）",
+  "hours": 4,
+  "prereq": [
+   "g1bu01"
+  ],
+  "gaokao": 0,
+  "seq": 25
+ },
+ {
+  "id": "g2bu04",
+  "grade": 2,
+  "term": "下",
+  "title": "表内除法（二）",
+  "hours": 7,
+  "prereq": [
+   "g2bu02",
+   "g2au06"
+  ],
+  "gaokao": 0,
+  "seq": 26
+ },
+ {
+  "id": "g2bu05",
+  "grade": 2,
+  "term": "下",
+  "title": "混合运算",
+  "hours": 6,
+  "prereq": [
+   "g2bu04",
+   "g2au02"
+  ],
+  "gaokao": 0,
+  "seq": 27
+ },
+ {
+  "id": "g2bu06",
+  "grade": 2,
+  "term": "下",
+  "title": "有余数的除法",
+  "hours": 7,
+  "prereq": [
+   "g2bu04"
+  ],
+  "gaokao": 0,
+  "seq": 28
+ },
+ {
+  "id": "g2bu07",
+  "grade": 2,
+  "term": "下",
+  "title": "万以内数的认识",
+  "hours": 11,
+  "prereq": [
+   "g1bu04"
+  ],
+  "gaokao": 0,
+  "seq": 29
+ },
+ {
+  "id": "g2bu08",
+  "grade": 2,
+  "term": "下",
+  "title": "克和千克",
+  "hours": 2,
+  "prereq": [
+   "g2bu07"
+  ],
+  "gaokao": 0,
+  "seq": 30
+ },
+ {
+  "id": "g2bu09",
+  "grade": 2,
+  "term": "下",
+  "title": "数学广角——推理",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 31
+ },
+ {
+  "id": "g3au01",
+  "grade": 3,
+  "term": "上",
+  "title": "时、分、秒",
+  "hours": 3,
+  "prereq": [
+   "g2au07"
+  ],
+  "gaokao": 0,
+  "seq": 32
+ },
+ {
+  "id": "g3au02",
+  "grade": 3,
+  "term": "上",
+  "title": "万以内的加法和减法（一）",
+  "hours": 5,
+  "prereq": [
+   "g2bu07",
+   "g2au02"
+  ],
+  "gaokao": 0,
+  "seq": 33
+ },
+ {
+  "id": "g3au03",
+  "grade": 3,
+  "term": "上",
+  "title": "测量",
+  "hours": 7,
+  "prereq": [
+   "g2au01"
+  ],
+  "gaokao": 0,
+  "seq": 34
+ },
+ {
+  "id": "g3au04",
+  "grade": 3,
+  "term": "上",
+  "title": "万以内的加法和减法（二）",
+  "hours": 10,
+  "prereq": [
+   "g3au02"
+  ],
+  "gaokao": 0,
+  "seq": 35
+ },
+ {
+  "id": "g3au05",
+  "grade": 3,
+  "term": "上",
+  "title": "倍的认识",
+  "hours": 3,
+  "prereq": [
+   "g2bu04"
+  ],
+  "gaokao": 0,
+  "seq": 36
+ },
+ {
+  "id": "g3au06",
+  "grade": 3,
+  "term": "上",
+  "title": "多位数乘一位数",
+  "hours": 12,
+  "prereq": [
+   "g2au06",
+   "g2bu07"
+  ],
+  "gaokao": 0,
+  "seq": 37
+ },
+ {
+  "id": "g3au07",
+  "grade": 3,
+  "term": "上",
+  "title": "长方形和正方形",
+  "hours": 8,
+  "prereq": [
+   "g1bu01"
+  ],
+  "gaokao": 0,
+  "seq": 38
+ },
+ {
+  "id": "g3au08",
+  "grade": 3,
+  "term": "上",
+  "title": "分数的初步认识",
+  "hours": 7,
+  "prereq": [
+   "g2bu02"
+  ],
+  "gaokao": 0,
+  "seq": 39
+ },
+ {
+  "id": "g3au09",
+  "grade": 3,
+  "term": "上",
+  "title": "数学广角——集合",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 40
+ },
+ {
+  "id": "g3bu01",
+  "grade": 3,
+  "term": "下",
+  "title": "位置与方向（一）",
+  "hours": 5,
+  "prereq": [
+   "g1au02"
+  ],
+  "gaokao": 0,
+  "seq": 41
+ },
+ {
+  "id": "g3bu02",
+  "grade": 3,
+  "term": "下",
+  "title": "除数是一位数的除法",
+  "hours": 14,
+  "prereq": [
+   "g2bu06",
+   "g3au06"
+  ],
+  "gaokao": 0,
+  "seq": 42
+ },
+ {
+  "id": "g3bu03",
+  "grade": 3,
+  "term": "下",
+  "title": "复式统计表",
+  "hours": 2,
+  "prereq": [
+   "g2bu01"
+  ],
+  "gaokao": 0,
+  "seq": 43
+ },
+ {
+  "id": "g3bu04",
+  "grade": 3,
+  "term": "下",
+  "title": "两位数乘两位数",
+  "hours": 9,
+  "prereq": [
+   "g3au06"
+  ],
+  "gaokao": 0,
+  "seq": 44
+ },
+ {
+  "id": "g3bu05",
+  "grade": 3,
+  "term": "下",
+  "title": "面积",
+  "hours": 9,
+  "prereq": [
+   "g3au07",
+   "g3bu04"
+  ],
+  "gaokao": 0,
+  "seq": 45
+ },
+ {
+  "id": "g3bu06",
+  "grade": 3,
+  "term": "下",
+  "title": "年、月、日",
+  "hours": 6,
+  "prereq": [
+   "g3au01"
+  ],
+  "gaokao": 0,
+  "seq": 46
+ },
+ {
+  "id": "g3bu07",
+  "grade": 3,
+  "term": "下",
+  "title": "小数的初步认识",
+  "hours": 5,
+  "prereq": [
+   "g3au08",
+   "g1bu05"
+  ],
+  "gaokao": 0,
+  "seq": 47
+ },
+ {
+  "id": "g3bu08",
+  "grade": 3,
+  "term": "下",
+  "title": "数学广角——搭配（二）",
+  "hours": 2,
+  "prereq": [
+   "g2au08"
+  ],
+  "gaokao": 0,
+  "seq": 48
+ },
+ {
+  "id": "g4au01",
+  "grade": 4,
+  "term": "上",
+  "title": "大数的认识",
+  "hours": 12,
+  "prereq": [
+   "g2bu07"
+  ],
+  "gaokao": 0,
+  "seq": 49
+ },
+ {
+  "id": "g4au02",
+  "grade": 4,
+  "term": "上",
+  "title": "公顷和平方千米",
+  "hours": 2,
+  "prereq": [
+   "g3bu05"
+  ],
+  "gaokao": 0,
+  "seq": 50
+ },
+ {
+  "id": "g4au03",
+  "grade": 4,
+  "term": "上",
+  "title": "角的度量",
+  "hours": 5,
+  "prereq": [
+   "g2au03"
+  ],
+  "gaokao": 0,
+  "seq": 51
+ },
+ {
+  "id": "g4au04",
+  "grade": 4,
+  "term": "上",
+  "title": "三位数乘两位数",
+  "hours": 6,
+  "prereq": [
+   "g3bu04"
+  ],
+  "gaokao": 0,
+  "seq": 52
+ },
+ {
+  "id": "g4au05",
+  "grade": 4,
+  "term": "上",
+  "title": "平行四边形和梯形",
+  "hours": 6,
+  "prereq": [
+   "g4au03"
+  ],
+  "gaokao": 0,
+  "seq": 53
+ },
+ {
+  "id": "g4au06",
+  "grade": 4,
+  "term": "上",
+  "title": "除数是两位数的除法",
+  "hours": 15,
+  "prereq": [
+   "g3bu02"
+  ],
+  "gaokao": 0,
+  "seq": 54
+ },
+ {
+  "id": "g4au07",
+  "grade": 4,
+  "term": "上",
+  "title": "条形统计图",
+  "hours": 3,
+  "prereq": [
+   "g3bu03"
+  ],
+  "gaokao": 0,
+  "seq": 55
+ },
+ {
+  "id": "g4au08",
+  "grade": 4,
+  "term": "上",
+  "title": "数学广角——优化",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 56
+ },
+ {
+  "id": "g4bu01",
+  "grade": 4,
+  "term": "下",
+  "title": "四则运算",
+  "hours": 6,
+  "prereq": [
+   "g2bu05",
+   "g4au06"
+  ],
+  "gaokao": 0,
+  "seq": 57
+ },
+ {
+  "id": "g4bu02",
+  "grade": 4,
+  "term": "下",
+  "title": "观察物体（二）",
+  "hours": 2,
+  "prereq": [
+   "g2au05"
+  ],
+  "gaokao": 0,
+  "seq": 58
+ },
+ {
+  "id": "g4bu03",
+  "grade": 4,
+  "term": "下",
+  "title": "运算定律",
+  "hours": 12,
+  "prereq": [
+   "g4bu01"
+  ],
+  "gaokao": 0,
+  "seq": 59
+ },
+ {
+  "id": "g4bu04",
+  "grade": 4,
+  "term": "下",
+  "title": "小数的意义和性质",
+  "hours": 14,
+  "prereq": [
+   "g3bu07"
+  ],
+  "gaokao": 0,
+  "seq": 60
+ },
+ {
+  "id": "g4bu05",
+  "grade": 4,
+  "term": "下",
+  "title": "三角形",
+  "hours": 8,
+  "prereq": [
+   "g4au03"
+  ],
+  "gaokao": 0,
+  "seq": 61
+ },
+ {
+  "id": "g4bu06",
+  "grade": 4,
+  "term": "下",
+  "title": "小数的加法和减法",
+  "hours": 6,
+  "prereq": [
+   "g4bu04"
+  ],
+  "gaokao": 0,
+  "seq": 62
+ },
+ {
+  "id": "g4bu07",
+  "grade": 4,
+  "term": "下",
+  "title": "图形的运动（二）",
+  "hours": 5,
+  "prereq": [
+   "g2bu03"
+  ],
+  "gaokao": 0,
+  "seq": 63
+ },
+ {
+  "id": "g4bu08",
+  "grade": 4,
+  "term": "下",
+  "title": "平均数与条形统计图",
+  "hours": 6,
+  "prereq": [
+   "g4au07",
+   "g4au06"
+  ],
+  "gaokao": 0,
+  "seq": 64
+ },
+ {
+  "id": "g4bu09",
+  "grade": 4,
+  "term": "下",
+  "title": "数学广角——鸡兔同笼",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 65
+ },
+ {
+  "id": "g5au01",
+  "grade": 5,
+  "term": "上",
+  "title": "小数乘法",
+  "hours": 13,
+  "prereq": [
+   "g4bu06",
+   "g4au04"
+  ],
+  "gaokao": 0,
+  "seq": 66
+ },
+ {
+  "id": "g5au02",
+  "grade": 5,
+  "term": "上",
+  "title": "位置（数对）",
+  "hours": 3,
+  "prereq": [
+   "g3bu01"
+  ],
+  "gaokao": 0,
+  "seq": 67
+ },
+ {
+  "id": "g5au03",
+  "grade": 5,
+  "term": "上",
+  "title": "小数除法",
+  "hours": 16,
+  "prereq": [
+   "g5au01",
+   "g4au06"
+  ],
+  "gaokao": 0,
+  "seq": 68
+ },
+ {
+  "id": "g5au04",
+  "grade": 5,
+  "term": "上",
+  "title": "可能性",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 69
+ },
+ {
+  "id": "g5au05",
+  "grade": 5,
+  "term": "上",
+  "title": "简易方程",
+  "hours": 21,
+  "prereq": [
+   "g4bu03"
+  ],
+  "gaokao": 0,
+  "seq": 70
+ },
+ {
+  "id": "g5au06",
+  "grade": 5,
+  "term": "上",
+  "title": "多边形的面积",
+  "hours": 10,
+  "prereq": [
+   "g4au05",
+   "g4bu05",
+   "g3bu05"
+  ],
+  "gaokao": 0,
+  "seq": 71
+ },
+ {
+  "id": "g5au07",
+  "grade": 5,
+  "term": "上",
+  "title": "数学广角——植树问题",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 72
+ },
+ {
+  "id": "g5bu01",
+  "grade": 5,
+  "term": "下",
+  "title": "观察物体（三）",
+  "hours": 2,
+  "prereq": [
+   "g4bu02"
+  ],
+  "gaokao": 0,
+  "seq": 73
+ },
+ {
+  "id": "g5bu02",
+  "grade": 5,
+  "term": "下",
+  "title": "因数与倍数",
+  "hours": 9,
+  "prereq": [
+   "g4au06"
+  ],
+  "gaokao": 0,
+  "seq": 74
+ },
+ {
+  "id": "g5bu03",
+  "grade": 5,
+  "term": "下",
+  "title": "长方体和正方体",
+  "hours": 17,
+  "prereq": [
+   "g3au07",
+   "g3bu05"
+  ],
+  "gaokao": 0,
+  "seq": 75
+ },
+ {
+  "id": "g5bu04",
+  "grade": 5,
+  "term": "下",
+  "title": "分数的意义和性质",
+  "hours": 20,
+  "prereq": [
+   "g3au08",
+   "g5bu02"
+  ],
+  "gaokao": 0,
+  "seq": 76
+ },
+ {
+  "id": "g5bu05",
+  "grade": 5,
+  "term": "下",
+  "title": "图形的运动（三）",
+  "hours": 3,
+  "prereq": [
+   "g4bu07"
+  ],
+  "gaokao": 0,
+  "seq": 77
+ },
+ {
+  "id": "g5bu06",
+  "grade": 5,
+  "term": "下",
+  "title": "分数的加法和减法",
+  "hours": 9,
+  "prereq": [
+   "g5bu04"
+  ],
+  "gaokao": 0,
+  "seq": 78
+ },
+ {
+  "id": "g5bu07",
+  "grade": 5,
+  "term": "下",
+  "title": "折线统计图",
+  "hours": 3,
+  "prereq": [
+   "g4bu08"
+  ],
+  "gaokao": 0,
+  "seq": 79
+ },
+ {
+  "id": "g5bu08",
+  "grade": 5,
+  "term": "下",
+  "title": "数学广角——找次品",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 80
+ },
+ {
+  "id": "g6au01",
+  "grade": 6,
+  "term": "上",
+  "title": "分数乘法",
+  "hours": 12,
+  "prereq": [
+   "g5bu06"
+  ],
+  "gaokao": 0,
+  "seq": 81
+ },
+ {
+  "id": "g6au02",
+  "grade": 6,
+  "term": "上",
+  "title": "位置与方向（二）",
+  "hours": 4,
+  "prereq": [
+   "g5au02"
+  ],
+  "gaokao": 0,
+  "seq": 82
+ },
+ {
+  "id": "g6au03",
+  "grade": 6,
+  "term": "上",
+  "title": "分数除法",
+  "hours": 12,
+  "prereq": [
+   "g6au01"
+  ],
+  "gaokao": 0,
+  "seq": 83
+ },
+ {
+  "id": "g6au04",
+  "grade": 6,
+  "term": "上",
+  "title": "比",
+  "hours": 5,
+  "prereq": [
+   "g6au03"
+  ],
+  "gaokao": 0,
+  "seq": 84
+ },
+ {
+  "id": "g6au05",
+  "grade": 6,
+  "term": "上",
+  "title": "圆",
+  "hours": 14,
+  "prereq": [
+   "g5au06"
+  ],
+  "gaokao": 0,
+  "seq": 85
+ },
+ {
+  "id": "g6au06",
+  "grade": 6,
+  "term": "上",
+  "title": "百分数（一）",
+  "hours": 10,
+  "prereq": [
+   "g6au03",
+   "g5au01"
+  ],
+  "gaokao": 0,
+  "seq": 86
+ },
+ {
+  "id": "g6au07",
+  "grade": 6,
+  "term": "上",
+  "title": "扇形统计图",
+  "hours": 3,
+  "prereq": [
+   "g6au06",
+   "g5bu07"
+  ],
+  "gaokao": 0,
+  "seq": 87
+ },
+ {
+  "id": "g6au08",
+  "grade": 6,
+  "term": "上",
+  "title": "数学广角——数与形",
+  "hours": 2,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 88
+ },
+ {
+  "id": "g6bu01",
+  "grade": 6,
+  "term": "下",
+  "title": "负数",
+  "hours": 4,
+  "prereq": [
+   "g4bu04"
+  ],
+  "gaokao": 0,
+  "seq": 89
+ },
+ {
+  "id": "g6bu02",
+  "grade": 6,
+  "term": "下",
+  "title": "百分数（二）",
+  "hours": 6,
+  "prereq": [
+   "g6au06"
+  ],
+  "gaokao": 0,
+  "seq": 90
+ },
+ {
+  "id": "g6bu03",
+  "grade": 6,
+  "term": "下",
+  "title": "圆柱与圆锥",
+  "hours": 14,
+  "prereq": [
+   "g6au05",
+   "g5bu03"
+  ],
+  "gaokao": 0,
+  "seq": 91
+ },
+ {
+  "id": "g6bu04",
+  "grade": 6,
+  "term": "下",
+  "title": "比例",
+  "hours": 17,
+  "prereq": [
+   "g6au04"
+  ],
+  "gaokao": 0,
+  "seq": 92
+ },
+ {
+  "id": "g6bu05",
+  "grade": 6,
+  "term": "下",
+  "title": "数学广角——鸽巢问题",
+  "hours": 3,
+  "prereq": [],
+  "gaokao": 0,
+  "seq": 93
+ },
+ {
+  "id": "g7au01",
+  "grade": 7,
+  "term": "上",
+  "title": "有理数",
+  "hours": 10,
+  "prereq": [
+   "g6bu01"
+  ],
+  "gaokao": 0,
+  "seq": 94
+ },
+ {
+  "id": "g7au02",
+  "grade": 7,
+  "term": "上",
+  "title": "有理数的运算",
+  "hours": 20,
+  "prereq": [
+   "g7au01",
+   "g6au03",
+   "g5au03"
+  ],
+  "gaokao": 0,
+  "seq": 95
+ },
+ {
+  "id": "g7au03",
+  "grade": 7,
+  "term": "上",
+  "title": "代数式",
+  "hours": 8,
+  "prereq": [
+   "g5au05"
+  ],
+  "gaokao": 0,
+  "seq": 96
+ },
+ {
+  "id": "g7au04",
+  "grade": 7,
+  "term": "上",
+  "title": "整式的加减",
+  "hours": 9,
+  "prereq": [
+   "g7au03",
+   "g7au02"
+  ],
+  "gaokao": 0,
+  "seq": 97
+ },
+ {
+  "id": "g7au05",
+  "grade": 7,
+  "term": "上",
+  "title": "一元一次方程",
+  "hours": 20,
+  "prereq": [
+   "g7au04"
+  ],
+  "gaokao": 0,
+  "seq": 98
+ },
+ {
+  "id": "g7au06",
+  "grade": 7,
+  "term": "上",
+  "title": "几何图形初步",
+  "hours": 16,
+  "prereq": [
+   "g4au03",
+   "g5bu01"
+  ],
+  "gaokao": 0,
+  "seq": 99
+ },
+ {
+  "id": "g7bu01",
+  "grade": 7,
+  "term": "下",
+  "title": "相交线与平行线",
+  "hours": 18,
+  "prereq": [
+   "g7au06"
+  ],
+  "gaokao": 0,
+  "seq": 100
+ },
+ {
+  "id": "g7bu02",
+  "grade": 7,
+  "term": "下",
+  "title": "实数",
+  "hours": 8,
+  "prereq": [
+   "g7au02"
+  ],
+  "gaokao": 0,
+  "seq": 101
+ },
+ {
+  "id": "g7bu03",
+  "grade": 7,
+  "term": "下",
+  "title": "平面直角坐标系",
+  "hours": 8,
+  "prereq": [
+   "g7bu02",
+   "g5au02"
+  ],
+  "gaokao": 0,
+  "seq": 102
+ },
+ {
+  "id": "g7bu04",
+  "grade": 7,
+  "term": "下",
+  "title": "二元一次方程组",
+  "hours": 14,
+  "prereq": [
+   "g7au05"
+  ],
+  "gaokao": 0,
+  "seq": 103
+ },
+ {
+  "id": "g7bu05",
+  "grade": 7,
+  "term": "下",
+  "title": "不等式与不等式组",
+  "hours": 12,
+  "prereq": [
+   "g7au05"
+  ],
+  "gaokao": 0,
+  "seq": 104
+ },
+ {
+  "id": "g7bu06",
+  "grade": 7,
+  "term": "下",
+  "title": "数据的收集、整理与描述",
+  "hours": 10,
+  "prereq": [
+   "g6au07"
+  ],
+  "gaokao": 0,
+  "seq": 105
+ },
+ {
+  "id": "g8au01",
+  "grade": 8,
+  "term": "上",
+  "title": "三角形（初中）",
+  "hours": 8,
+  "prereq": [
+   "g4bu05",
+   "g7bu01"
+  ],
+  "gaokao": 0,
+  "seq": 106
+ },
+ {
+  "id": "g8au02",
+  "grade": 8,
+  "term": "上",
+  "title": "全等三角形",
+  "hours": 11,
+  "prereq": [
+   "g8au01"
+  ],
+  "gaokao": 0,
+  "seq": 107
+ },
+ {
+  "id": "g8au03",
+  "grade": 8,
+  "term": "上",
+  "title": "轴对称",
+  "hours": 17,
+  "prereq": [
+   "g8au02",
+   "g5bu05"
+  ],
+  "gaokao": 0,
+  "seq": 108
+ },
+ {
+  "id": "g8au04",
+  "grade": 8,
+  "term": "上",
+  "title": "整式的乘法与因式分解",
+  "hours": 17,
+  "prereq": [
+   "g7au04"
+  ],
+  "gaokao": 0,
+  "seq": 109
+ },
+ {
+  "id": "g8au05",
+  "grade": 8,
+  "term": "上",
+  "title": "分式",
+  "hours": 15,
+  "prereq": [
+   "g8au04",
+   "g5bu06"
+  ],
+  "gaokao": 0,
+  "seq": 110
+ },
+ {
+  "id": "g8bu01",
+  "grade": 8,
+  "term": "下",
+  "title": "二次根式",
+  "hours": 9,
+  "prereq": [
+   "g7bu02",
+   "g8au04"
+  ],
+  "gaokao": 0,
+  "seq": 111
+ },
+ {
+  "id": "g8bu02",
+  "grade": 8,
+  "term": "下",
+  "title": "勾股定理",
+  "hours": 8,
+  "prereq": [
+   "g8bu01",
+   "g8au01"
+  ],
+  "gaokao": 0,
+  "seq": 112
+ },
+ {
+  "id": "g8bu03",
+  "grade": 8,
+  "term": "下",
+  "title": "平行四边形",
+  "hours": 17,
+  "prereq": [
+   "g8au02"
+  ],
+  "gaokao": 0,
+  "seq": 113
+ },
+ {
+  "id": "g8bu04",
+  "grade": 8,
+  "term": "下",
+  "title": "一次函数",
+  "hours": 22,
+  "prereq": [
+   "g7bu03",
+   "g7bu04"
+  ],
+  "gaokao": 0,
+  "seq": 114
+ },
+ {
+  "id": "g8bu05",
+  "grade": 8,
+  "term": "下",
+  "title": "数据的分析",
+  "hours": 10,
+  "prereq": [
+   "g7bu06"
+  ],
+  "gaokao": 0,
+  "seq": 115
+ },
+ {
+  "id": "g9au01",
+  "grade": 9,
+  "term": "上",
+  "title": "一元二次方程",
+  "hours": 13,
+  "prereq": [
+   "g8au04",
+   "g8bu01"
+  ],
+  "gaokao": 0,
+  "seq": 116
+ },
+ {
+  "id": "g9au02",
+  "grade": 9,
+  "term": "上",
+  "title": "二次函数",
+  "hours": 12,
+  "prereq": [
+   "g9au01",
+   "g8bu04"
+  ],
+  "gaokao": 0,
+  "seq": 117
+ },
+ {
+  "id": "g9au03",
+  "grade": 9,
+  "term": "上",
+  "title": "旋转",
+  "hours": 8,
+  "prereq": [
+   "g8au03"
+  ],
+  "gaokao": 0,
+  "seq": 118
+ },
+ {
+  "id": "g9au04",
+  "grade": 9,
+  "term": "上",
+  "title": "圆（初中）",
+  "hours": 18,
+  "prereq": [
+   "g6au05",
+   "g8au02",
+   "g8bu02"
+  ],
+  "gaokao": 0,
+  "seq": 119
+ },
+ {
+  "id": "g9au05",
+  "grade": 9,
+  "term": "上",
+  "title": "概率初步",
+  "hours": 9,
+  "prereq": [
+   "g5au04",
+   "g5bu04"
+  ],
+  "gaokao": 0,
+  "seq": 120
+ },
+ {
+  "id": "g9bu01",
+  "grade": 9,
+  "term": "下",
+  "title": "反比例函数",
+  "hours": 7,
+  "prereq": [
+   "g8bu04",
+   "g8au05"
+  ],
+  "gaokao": 0,
+  "seq": 121
+ },
+ {
+  "id": "g9bu02",
+  "grade": 9,
+  "term": "下",
+  "title": "相似",
+  "hours": 14,
+  "prereq": [
+   "g6bu04",
+   "g8bu03"
+  ],
+  "gaokao": 0,
+  "seq": 122
+ },
+ {
+  "id": "g9bu03",
+  "grade": 9,
+  "term": "下",
+  "title": "锐角三角函数",
+  "hours": 10,
+  "prereq": [
+   "g9bu02",
+   "g8bu02"
+  ],
+  "gaokao": 0,
+  "seq": 123
+ },
+ {
+  "id": "g9bu04",
+  "grade": 9,
+  "term": "下",
+  "title": "投影与视图",
+  "hours": 7,
+  "prereq": [
+   "g5bu01"
+  ],
+  "gaokao": 0,
+  "seq": 124
+ },
+ {
+  "id": "g10au01",
+  "grade": 10,
+  "term": "上",
+  "title": "集合与常用逻辑用语",
+  "hours": 10,
+  "prereq": [
+   "g7bu05"
+  ],
+  "gaokao": 5,
+  "seq": 125
+ },
+ {
+  "id": "g10au02",
+  "grade": 10,
+  "term": "上",
+  "title": "一元二次函数、方程和不等式",
+  "hours": 9,
+  "prereq": [
+   "g9au02",
+   "g7bu05"
+  ],
+  "gaokao": 5,
+  "seq": 126
+ },
+ {
+  "id": "g10au03",
+  "grade": 10,
+  "term": "上",
+  "title": "函数的概念与性质",
+  "hours": 15,
+  "prereq": [
+   "g8bu04",
+   "g9au02",
+   "g9bu01"
+  ],
+  "gaokao": 8,
+  "seq": 127
+ },
+ {
+  "id": "g10au04",
+  "grade": 10,
+  "term": "上",
+  "title": "指数函数与对数函数",
+  "hours": 20,
+  "prereq": [
+   "g10au03",
+   "g8bu01"
+  ],
+  "gaokao": 5,
+  "seq": 128
+ },
+ {
+  "id": "g10au05",
+  "grade": 10,
+  "term": "上",
+  "title": "三角函数",
+  "hours": 26,
+  "prereq": [
+   "g10au03",
+   "g9bu03"
+  ],
+  "gaokao": 10,
+  "seq": 129
+ },
+ {
+  "id": "g10bu01",
+  "grade": 10,
+  "term": "下",
+  "title": "平面向量及其应用",
+  "hours": 18,
+  "prereq": [
+   "g9bu03",
+   "g7bu03"
+  ],
+  "gaokao": 12,
+  "seq": 130
+ },
+ {
+  "id": "g10bu02",
+  "grade": 10,
+  "term": "下",
+  "title": "复数",
+  "hours": 8,
+  "prereq": [
+   "g9au01",
+   "g10bu01"
+  ],
+  "gaokao": 5,
+  "seq": 131
+ },
+ {
+  "id": "g10bu03",
+  "grade": 10,
+  "term": "下",
+  "title": "立体几何初步",
+  "hours": 19,
+  "prereq": [
+   "g6bu03",
+   "g9bu04",
+   "g7bu01"
+  ],
+  "gaokao": 5,
+  "seq": 132
+ },
+ {
+  "id": "g10bu04",
+  "grade": 10,
+  "term": "下",
+  "title": "统计",
+  "hours": 9,
+  "prereq": [
+   "g8bu05"
+  ],
+  "gaokao": 5,
+  "seq": 133
+ },
+ {
+  "id": "g10bu05",
+  "grade": 10,
+  "term": "下",
+  "title": "概率",
+  "hours": 10,
+  "prereq": [
+   "g9au05"
+  ],
+  "gaokao": 5,
+  "seq": 134
+ },
+ {
+  "id": "g11au01",
+  "grade": 11,
+  "term": "上",
+  "title": "空间向量与立体几何",
+  "hours": 13,
+  "prereq": [
+   "g10bu03",
+   "g10bu01"
+  ],
+  "gaokao": 12,
+  "seq": 135
+ },
+ {
+  "id": "g11au02",
+  "grade": 11,
+  "term": "上",
+  "title": "直线和圆的方程",
+  "hours": 16,
+  "prereq": [
+   "g8bu04",
+   "g10bu01",
+   "g9au04"
+  ],
+  "gaokao": 5,
+  "seq": 136
+ },
+ {
+  "id": "g11au03",
+  "grade": 11,
+  "term": "上",
+  "title": "圆锥曲线的方程",
+  "hours": 16,
+  "prereq": [
+   "g11au02"
+  ],
+  "gaokao": 20,
+  "seq": 137
+ },
+ {
+  "id": "g11au04",
+  "grade": 11,
+  "term": "上",
+  "title": "数列",
+  "hours": 14,
+  "prereq": [
+   "g10au03"
+  ],
+  "gaokao": 15,
+  "seq": 138
+ },
+ {
+  "id": "g11bu01",
+  "grade": 11,
+  "term": "下",
+  "title": "一元函数的导数及其应用",
+  "hours": 20,
+  "prereq": [
+   "g10au03",
+   "g10au04",
+   "g10au05"
+  ],
+  "gaokao": 20,
+  "seq": 139
+ },
+ {
+  "id": "g11bu02",
+  "grade": 11,
+  "term": "下",
+  "title": "计数原理",
+  "hours": 12,
+  "prereq": [
+   "g10bu05"
+  ],
+  "gaokao": 5,
+  "seq": 140
+ },
+ {
+  "id": "g11bu03",
+  "grade": 11,
+  "term": "下",
+  "title": "随机变量及其分布",
+  "hours": 13,
+  "prereq": [
+   "g11bu02",
+   "g10bu05"
+  ],
+  "gaokao": 8,
+  "seq": 141
+ },
+ {
+  "id": "g11bu04",
+  "grade": 11,
+  "term": "下",
+  "title": "成对数据的统计分析",
+  "hours": 9,
+  "prereq": [
+   "g10bu04"
+  ],
+  "gaokao": 0,
+  "seq": 142
+ }
+]
