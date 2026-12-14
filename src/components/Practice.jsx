@@ -210,6 +210,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const longExp = plain(item.explain).length > 70;
   const filled = isFill && slots.every(s => s.trim());
 
+  // 多选部分选对、大题部分小问对：不是全错，单独标出来
+  const part = res === 'no' && info && info.max && info.score > 0;
   const score = info && info.max ? `${item.type === 'steps' ? '这题得' : '得'} ${info.score}/${info.max} 分` : null;
   const slowLine = info?.slow ? `对了，用时 ${fmtTime(info.ms / 1000)}，目标 ${fmtTime(targetSec(item))}，还不够熟` : null;
   return (
@@ -253,8 +255,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       {W && <div className="widget"><W q={item} disabled={!!res || disabled} onSubmit={v => submit(v)} /></div>}
 
       {res && !exam && (
-        <div className={`fb ${res}`}>
-          <div className="fb-mark">{res === 'ok' ? '✓' : '✗'}</div>
+        <div className={`fb ${res}${part ? ' part' : ''}`}>
+          <div className="fb-mark">{res === 'ok' ? '✓' : part ? '部分对' : '✗'}</div>
           {score && <div className="fb-score">{score}</div>}
           {slowLine && <div className="fb-slow">{slowLine}</div>}
           {info?.skipped && <div className="fb-slow">先跳过，过几天再做一遍</div>}

@@ -135,6 +135,7 @@ body.kp-open .wrap { padding-bottom: 380px; }
 .fb { margin-top: 26px; text-align: center; }
 .fb-mark { font-size: 76px; line-height: 1; font-weight: 700; }
 .fb.ok .fb-mark { color: var(--ok); } .fb.no .fb-mark { color: var(--bad); }
+.fb.part .fb-mark { color: #b7791f; font-size: 30px; padding: 18px 0 8px; } body.hs .fb.part .fb-mark { font-size: 22px; padding: 8px 0 4px; }
 .fb-ans { margin-top: 12px; font-size: 22px; font-weight: 600; }
 .fb-exp { margin-top: 14px; font-size: 17px; text-align: left; color: #3c4541; line-height: 1.8; }
 .fb .link { margin-top: 8px; color: var(--g); }
