@@ -216,15 +216,23 @@ export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn' 
   const p = unitData.points.find(x => x.id === pid);
   const r = st.pts[pid];
   const target = mode === 'challenge' ? 3 : !r || r.pL < 0.4 ? 1 : r.pL < 0.8 ? 2 : 3;
-  const seen = st.seen[pid] || [];
+  const seen = st.seen?.[pid] || [];
   const pool = p.questions.map(q => ({ kind: 'q', id: q.id, d: q.difficulty || 2 }))
     .concat((p.templates || []).map(t => ({ kind: 't', id: t.id, d: t.difficulty || 1 })));
-  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' && seen.includes(it.id) ? 3 : 0) + (it.kind === 't' ? 0.5 + countRecent(seen, it.id) : 0) + rnd();
+  // 没做过的题永远优先；做过的按“多久之前做的”排，刚做过的几道尽量不再出
+  const seenPen = id => {
+    const at = seen.lastIndexOf(id);
+    if (at < 0) return 0;
+    const age = seen.length - 1 - at;
+    return age < 3 ? 50 - age : 5 + Math.max(0, 8 - age);
+  };
+  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) : 0.5 + countRecent(seen, it.id) * 2) + rnd();
   pool.sort((a, b) => score(a) - score(b));
   return pool[0];
 }
 function countRecent(seen, id) { return seen.slice(-6).filter(x => x === id).length; }
 export function markSeen(st, pid, itemId) {
-  const s = st.seen[pid] || (st.seen[pid] = []);
+  const all = st.seen || (st.seen = {});
+  const s = all[pid] || (all[pid] = []);
   s.push(itemId); if (s.length > 40) s.shift();
 }

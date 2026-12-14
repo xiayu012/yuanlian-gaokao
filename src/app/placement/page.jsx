@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useApp, logEvent } from '@/lib/store';
-import { createPlacement, placementNext, placementRecord, applyPlacement } from '@/lib/engine.mjs';
+import { createPlacement, placementNext, placementRecord, applyPlacement, markSeen } from '@/lib/engine.mjs';
 import { makeItem, Question } from '@/components/Practice';
 import { gradeTerm } from '@/lib/labels';
 import { Progress, BottomBar, Loading } from '@/components/ui';
@@ -61,6 +61,7 @@ export default function Placement() {
         setN(x => x + 1);
         placementRecord(pl.current, ok);
         logEvent({ k: 'place', pid: item.pid, ok: ok ? 1 : 0 });
+        if (!item.gen) update(s => markSeen(s, item.pid, item.id)); // 定级做过的题，之后练习先不再出
       }} /> : <Loading />}
     </>
   );
