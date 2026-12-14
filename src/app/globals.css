@@ -230,6 +230,7 @@ body.hs .btn { border-radius: 12px; }
 body.hs .fb-mark { font-size: 40px; }
 
 .rich .nw{white-space:nowrap}
+.rich .nwl .katex-html{white-space:normal}
 .pslot:has(.mfrac) { padding-top: 10px; padding-bottom: 10px; vertical-align: baseline; }
 .pslot:focus-visible { outline: none; }
 

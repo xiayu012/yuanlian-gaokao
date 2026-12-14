@@ -4,7 +4,8 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Question } from '@/components/Practice';
 import { Loading } from '@/components/ui';
-import { useApp, loadUnit } from '@/lib/store';
+import { useApp, loadUnit, loadReal, loadRealPaper } from '@/lib/store';
+import { realKeys, realId } from '@/components/Drill';
 import { unitOf, indexGraph } from '@/lib/engine.mjs';
 import { pointKeys } from '@/lib/mathinput';
 
@@ -15,7 +16,16 @@ export default function DevQuestion() {
   const [miss, setMiss] = useState(false);
   useEffect(() => {
     const q = new URLSearchParams(location.search);
-    const pid = q.get('pid'), qid = q.get('qid');
+    const pid = q.get('pid'), qid = q.get('qid'), slug = q.get('real');
+    // 真高考题：/dev/q?real=<试卷>&q=<题号>
+    if (slug) {
+      Promise.all([loadRealPaper(slug), loadReal()]).then(([P, R]) => {
+        const it = P.qs.find(x => String(x.q) === q.get('q')) || P.qs[0];
+        const names = Object.fromEntries((R?.methods || []).map(m => [m.id, m.name]));
+        setItem({ ...it, id: realId(slug, it.q), real: 1, src: `${P.title} 第 ${it.q} 题`, mnames: (it.m || []).slice(0, 2).map(m => names[m]).filter(Boolean), keys: realKeys(it) });
+      }).catch(() => setMiss(true));
+      return;
+    }
     if (!pid) { setMiss(true); return; }
     loadUnit(unitOf(pid)).then(ud => {
       const p = ud.points.find(x => x.id === pid);
@@ -27,9 +37,9 @@ export default function DevQuestion() {
   if (miss) return <div className="center"><div className="ask">没有这道题</div></div>;
   if (!item || !graph) return <Loading />;
   const m = indexGraph(graph).byPoint[item.pid];
-  const hs = !!m && m.unit.grade >= 10;
+  const hs = item.real ? true : !!m && m.unit.grade >= 10;
   return (
-    <Question item={item} onAnswer={() => {}} meta={{ hs, label: item.src || m?.title || '' }}
+    <Question item={item} onAnswer={() => {}} meta={{ hs, label: item.src || m?.title || '', pts: item.pts }}
       onContinue={() => router.push('/dev/features')} continueLabel="回到功能列表" />
   );
 }

@@ -12,7 +12,8 @@ export function renderRich(src, inline = false) {
   s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
   // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首
-  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => (short[+i] ? `<span class="nw">${math[+i]}${p}</span>` : `${math[+i]}\u2060${p}`));
+  // 长公式（nwl）内部仍可在运算符处换行：换行与否看两侧的最近公共祖先，公式内部是 katex-html（可换），公式和标点之间是 nw（不换）
+  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => `<span class="${short[+i] ? 'nw' : 'nw nwl'}">${math[+i]}${p}</span>`);
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
 }
