@@ -23,7 +23,7 @@ export default function DevPanel() {
   const [on, setOn] = useState(false);
   const [open, setOpen] = useState(false);
   const [task, setTask] = useState(null);
-  const [grade, setGrade] = useState(12);
+  const [grade, setGrade] = useState(11);
   const [unit, setUnit] = useState('');
   const path = usePathname();
   const router = useRouter();
@@ -100,7 +100,7 @@ export default function DevPanel() {
             <div className="devt">跳到任意一课</div>
             <div className="devrow">
               <select value={grade} onChange={e => { setGrade(+e.target.value); setUnit(''); }}>
-                {GRADE_NAMES.slice(1).map((g, i) => <option key={g} value={i + 1}>{g}</option>)}
+                {GRADE_NAMES.map((g, i) => (i && graph.units.some(u => u.grade === i) ? <option key={g} value={i}>{g}</option> : null))}
               </select>
               <select value={cur?.id || ''} onChange={e => setUnit(e.target.value)}>
                 {units.map(u => <option key={u.id} value={u.id}>{u.title}</option>)}

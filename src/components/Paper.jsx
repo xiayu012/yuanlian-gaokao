@@ -30,15 +30,15 @@ async function buildPaper(st, graph) {
     const t = q.type === 'choice' || q.type === 'multi' || q.type === 'steps' ? q.type : isFillQ(q) ? 'fill' : null;
     if (!t) return;
     // 真题优先，其次没做过的，再按难度
-    const w = (q.src ? 0 : 10) + (used.has(q.id) ? 20 : 0) + Math.random() * 3;
+    const w = (q.src ? 0 : 10) + (used.has(`${p.id}:${q.id}`) ? 20 : 0) + Math.random() * 3;
     pool[t].push({ pid: p.id, qid: q.id, d: q.difficulty || 2, w });
   })));
   for (const k in pool) pool[k].sort((a, b) => a.w - b.w);
   const taken = new Set(), out = [];
   for (const [t, pts] of SLOTS) {
-    const c = pool[t].find(x => !taken.has(x.qid));
+    const c = pool[t].find(x => !taken.has(`${x.pid}:${x.qid}`));
     if (!c) continue;
-    taken.add(c.qid); out.push({ pid: c.pid, qid: c.qid, t, pts, d: c.d });
+    taken.add(`${c.pid}:${c.qid}`); out.push({ pid: c.pid, qid: c.qid, t, pts, d: c.d });
   }
   // 同一类题从易到难（和真卷一样，压轴在后）
   const order = Object.keys(KIND);
@@ -95,7 +95,7 @@ export default function Paper({ onDone }) {
   if (finished) return <PaperResult run={run} st={st} graph={graph} update={update} onDone={onDone} />;
   if (!item) return <Loading />;
   const q = run.qs[i];
-  const left = Math.max(0, LIMIT - (now - run.t0));
+  const left = Math.min(LIMIT, Math.max(0, LIMIT - (now - run.t0)));
   const onAnswer = (ok, _input, info = {}) => {
     let pts = 0;
     if (q.t === 'multi') pts = info.score != null ? info.score : ok ? 6 : 0;
@@ -128,7 +128,7 @@ function PaperResult({ run, st, graph, update, onDone }) {
   const finish = () => {
     update(s => {
       (s.papers = s.papers || []).push({ at: nowMs(), got, total, ms: used, smallMs });
-      s.paperSeen = [...(s.paperSeen || []), ...run.qs.map(q => q.qid)].slice(-400);
+      s.paperSeen = [...(s.paperSeen || []), ...run.qs.map(q => `${q.pid}:${q.qid}`)].slice(-400);
       delete s.paperRun;
     });
     onDone?.();
