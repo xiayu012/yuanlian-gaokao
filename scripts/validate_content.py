@@ -27,6 +27,8 @@ def as_list(v):
     if isinstance(v, dict): return list(v.values())
     return [v]
 
+WIDGET_TYPES = ('grid', 'numberline', 'vertical', 'bars', 'judge', 'match', 'order', 'steps')
+
 def check_q(q, where):
     errs = []
     for k in ('id', 'type', 'stem', 'answer'):
@@ -44,9 +46,17 @@ def check_q(q, where):
                 ok = [i for i, c in enumerate(vals) if eqv(c, v)]
                 if ok != [q['answer']]: errs.append(f'{where}: verify matches choices {ok}, answer {q["answer"]}')
             except Exception as e: errs.append(f'{where}: verify error {e}')
+    elif q['type'] == 'multi':
+        ch = q.get('choices')
+        a = q['answer']
+        if not isinstance(ch, list) or len(ch) < 3: errs.append(f'{where}: choices')
+        elif not isinstance(a, list) or not a or len(set(a)) != len(a) or not all(isinstance(i, int) and 0 <= i < len(ch) for i in a): errs.append(f'{where}: multi answer')
+    elif q['type'] in WIDGET_TYPES:
+        pass  # 交互题型由 scripts/validate_interactive.mjs 用 JS 判题代码核对
     elif q['type'] == 'fill':
         kind = q.get('answerKind', 'number')
-        if kind not in ('number', 'set', 'tuple', 'expr'): errs.append(f'{where}: answerKind {kind}'); return errs
+        if kind not in ('number', 'set', 'tuple', 'expr', 'interval'): errs.append(f'{where}: answerKind {kind}'); return errs
+        if kind == 'interval' or q.get('accept'): return errs  # 由 validate_interactive.mjs 核对
         try:
             ans = [P(s) for s in norm(q['answer']).split(',')] if kind in ('set', 'tuple') else [P(q['answer'])]
         except Exception as e:

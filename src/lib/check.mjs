@@ -1,6 +1,7 @@
 // 判题：学生输入和标准答案按数值/代数等价比对（3/6 = 1/2 = 0.5，2√2 = √8，x+1 = 1+x）。
 import { create, all } from 'mathjs';
 const math = create(all, {});
+import { parseSet, setsEqual } from './widgets.mjs';
 
 export function normalize(s) {
   let t = String(s ?? '').trim()
@@ -26,7 +27,20 @@ function parts(s) { return normalize(s).split(',').filter(x => x !== ''); }
 export function checkAnswer(item, input) {
   try {
     if (item.type === 'choice') return Number(input) === item.answer;
+    if (item.type === 'multi') {
+      const a = [...(input || [])].map(Number).sort((x, y) => x - y), b = [...(item.answer || [])].map(Number).sort((x, y) => x - y);
+      return a.length === b.length && a.every((v, i) => v === b[i]);
+    }
     const kind = item.answerKind || 'number';
+    // 答案不唯一：用条件代入检验（accept 是 mathjs 布尔式，变量 v；多空时 v1、v2…）
+    if (item.accept) {
+      const vals = kind === 'number' ? [num(input)] : parts(input).map(num);
+      const scope = { v: vals[0] }; vals.forEach((x, i) => (scope['v' + (i + 1)] = x));
+      if (item.acceptCount && vals.length !== item.acceptCount) return false;
+      return !!math.evaluate(item.accept, scope);
+    }
+    // 区间 / 解集：[1,3)、(-∞,2]∪(3,+∞)、{1,2}
+    if (kind === 'interval') return setsEqual(parseSet(String(input).replace(/\s+/g, '')), parseSet(String(item.answer)));
     if (kind === 'number') return close(num(input), num(item.answer));
     if (kind === 'tuple' || kind === 'set') {
       const a = parts(input).map(num), b = parts(item.answer).map(num);
@@ -52,6 +66,9 @@ export function checkAnswer(item, input) {
 // 显示标准答案：题干带小数时，把 123/10 这类显示成 12.3
 export function displayAnswer(item) {
   if (item.type === 'choice') return String.fromCharCode(65 + item.answer);
+  if (item.type === 'multi') return [...(item.answer || [])].sort((x, y) => x - y).map(i => String.fromCharCode(65 + i)).join('');
+  if (item.accept && item.answerExample) return String(item.answerExample);
+  if (item.answerKind === 'interval') return String(item.answer).replace(/inf/g, '∞');
   const s = String(item.answer);
   if (/\d\.\d/.test(item.stem || '')) {
     return s.split(',').map(x => {

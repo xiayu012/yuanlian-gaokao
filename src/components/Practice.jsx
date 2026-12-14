@@ -1,10 +1,14 @@
 'use client';
-import { useEffect, useRef, useState } from 'react';
-import Rich from './Rich';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import Rich, { renderRich } from './Rich';
+import Keypad from './Keypad';
+import { BottomBar, Loading } from './ui';
+import { WIDGETS, checkWidget } from '@/components/widgets';
 import { useApp, loadUnit, logEvent } from '@/lib/store';
-import { pickItem, markSeen, recordAnswer, MASTERED_AT } from '@/lib/engine.mjs';
+import { pickItem, markSeen, recordAnswer } from '@/lib/engine.mjs';
 import { genFromTemplate } from '@/lib/templates.mjs';
 import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
+import { pointKeys, slotCount, valueHtml, answerTex } from '@/lib/mathinput';
 
 // 出一道题（题库题或模板现生成的新题）
 export async function makeItem(st, pid, mode) {
@@ -12,78 +16,211 @@ export async function makeItem(st, pid, mode) {
   const ud = await loadUnit(unitId);
   const it = pickItem(st, ud, pid, { mode });
   const p = ud.points.find(x => x.id === pid);
+  const keys = pointKeys(p);
   if (it.kind === 't') {
     const t = p.templates.find(x => x.id === it.id);
     const g = genFromTemplate(t);
-    return { ...g, type: 'fill', id: it.id, pid, gen: true };
+    return { ...g, type: 'fill', id: it.id, pid, gen: true, keys };
   }
-  return { ...p.questions.find(q => q.id === it.id), pid };
+  return { ...p.questions.find(q => q.id === it.id), pid, keys };
 }
-const guessOf = item => (item.type === 'choice' ? 1 / item.choices.length : 0.05);
+const guessOf = item => {
+  if (item.type === 'choice') return 1 / item.choices.length;
+  if (item.type === 'multi') return Math.max(0.02, 1 / (2 ** (item.choices?.length || 4) - 1));
+  return 0.05; // 填空、互动题
+};
 
-export function Question({ item, onAnswer, disabled }) {
-  const [val, setVal] = useState('');
+const L = i => String.fromCharCode(65 + i);
+const plain = s => String(s || '').replace(/\$[^$]*\$/g, 'xx').replace(/[*#>\s]/g, '');
+const HINT = /[（(][^（）()]*(逗号|隔开)[^（）()]*[）)]/g;
+const MATH_SPLIT = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/;
+
+// 题干里的 ____ 换成可点的空格：空格数 = 要填的值数时一一对应；只有一处 ____ 但要填几个值时，在那里放一组空格
+function buildStem(stem, n) {
+  const segs = String(stem || '').replace(HINT, '').split(MATH_SPLIT);
+  let blanks = 0;
+  segs.forEach((s, i) => { if (i % 2 === 0) blanks += (s.match(/_{2,}/g) || []).length; });
+  let mode = 'below';
+  if (blanks === n && n > 0) mode = 'each';
+  else if (blanks === 1 && n > 1) mode = 'group';
+  let k = 0;
+  const src = mode === 'below' ? segs.join('') : segs.map((s, i) => (i % 2 ? s : s.replace(/_{2,}/g, () => (mode === 'each' ? `@@S${k++}@@` : '@@G@@')))).join('');
+  return { html: renderRich(src), mode };
+}
+
+// 每道新题重新挂载，状态不会串到下一题
+const ids = new WeakMap(); let nid = 0;
+export function Question(props) {
+  let k = ids.get(props.item);
+  if (!k) { k = ++nid; ids.set(props.item, k); }
+  return <QuestionInner key={k} {...props} />;
+}
+
+function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', extra, disabled }) {
+  const W = WIDGETS?.[item.type];
+  const isChoice = item.type === 'choice', isMulti = item.type === 'multi';
+  const isFill = !W && !isChoice && !isMulti;
+  const n = isFill ? slotCount(item) : 0;
+  const [slots, setSlots] = useState(() => Array(n).fill(''));
+  const [active, setActive] = useState(0);
+  const [kp, setKp] = useState(false);
   const [sel, setSel] = useState(null);
+  const [multi, setMulti] = useState([]);
   const [res, setRes] = useState(null);
-  const inp = useRef(null);
-  useEffect(() => { setVal(''); setSel(null); setRes(null); setTimeout(() => inp.current?.focus(), 50); }, [item]);
-  const submit = (v) => {
+  const [showExp, setShowExp] = useState(false);
+  const box = useRef(null);
+
+  useEffect(() => { window.scrollTo(0, 0); }, []);
+
+  // 答完整屏淡淡变色；键盘打开时给页面底部留位置
+  useEffect(() => {
+    document.body.dataset.fb = res || '';
+    return () => { delete document.body.dataset.fb; };
+  }, [res]);
+  useEffect(() => {
+    document.body.classList.toggle('kp-open', kp);
+    return () => document.body.classList.remove('kp-open');
+  }, [kp]);
+
+  const stem = useMemo(() => (isFill ? buildStem(item.stem, n) : { html: renderRich(item.stem), mode: 'none' }), [item, isFill, n]);
+
+  const submit = useCallback((v) => {
     if (res || disabled) return;
-    const input = item.type === 'choice' ? v : val;
-    if (item.type !== 'choice' && !String(input).trim()) return;
-    const ok = checkAnswer(item, input);
-    setRes(ok ? 'ok' : 'no');
-    onAnswer(ok, input);
+    let input = v, ok;
+    if (W) ok = !!checkWidget(item, v);
+    else if (isChoice) ok = checkAnswer(item, v);
+    else if (isMulti) { input = [...multi].sort((a, b) => a - b); if (!input.length) return; ok = checkAnswer(item, input); }
+    else {
+      const empty = slots.findIndex(s => !s.trim());
+      if (empty >= 0) { setActive(empty); setKp(true); return; }
+      input = slots.join(',');
+      ok = checkAnswer(item, input);
+    }
+    setRes(ok ? 'ok' : 'no'); setKp(false);
+    onAnswer?.(ok, input);
+  }, [res, disabled, W, isChoice, isMulti, item, multi, slots, onAnswer]);
+
+  const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!(slots[i] || '').trim() && i !== active) return i; } return -1; };
+  const okLabel = n > 1 && nextEmpty() >= 0 ? '下一个' : '确定';
+  const ok = () => { const e = nextEmpty(); if (n > 1 && e >= 0) setActive(e); else submit(); };
+  const type = s => setSlots(a => a.map((x, i) => (i === active ? (x + s).slice(0, 40) : x)));
+  const back = () => setSlots(a => a.map((x, i) => (i === active ? x.slice(0, -1) : x)));
+
+  // 电脑上可以直接用键盘输入，回车提交；答完后回车继续
+  useEffect(() => {
+    const h = e => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (res) { if (e.key === 'Enter' && onContinue) { e.preventDefault(); onContinue(); } return; }
+      if ((isChoice || isMulti) && !disabled) {
+        const i = /^[1-9]$/.test(e.key) ? +e.key - 1 : /^[a-iA-I]$/.test(e.key) ? e.key.toUpperCase().charCodeAt(0) - 65 : -1;
+        if (i >= 0 && i < item.choices.length) {
+          if (isChoice) { setSel(i); submit(i); } else setMulti(m => (m.includes(i) ? m.filter(x => x !== i) : [...m, i]));
+        } else if (isMulti && e.key === 'Enter') { e.preventDefault(); submit(); }
+        return;
+      }
+      if (!isFill || disabled) return;
+      if (e.key === 'Enter') { e.preventDefault(); ok(); }
+      else if (e.key === 'Backspace') { e.preventDefault(); back(); }
+      else if (e.key === 'Escape') setKp(false);
+      else if (e.key === 'Tab' || e.key === ',' || e.key === '，') { if (n > 1) { e.preventDefault(); setActive(a => (a + (e.shiftKey ? n - 1 : 1)) % n); } }
+      else if (/^[0-9a-zA-Z.\-+/^()*√π]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+    };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  });
+
+  useEffect(() => {
+    if (!kp) return;
+    const el = box.current?.querySelector(`[data-slot="${active}"]`);
+    el?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+  }, [kp, active]);
+
+  const slotHtml = i => {
+    const v = slots[i] || '';
+    const cls = ['slot', v ? '' : 'empty', !res && i === active ? 'on' : '', res ? `done ${res}` : ''].filter(Boolean).join(' ');
+    return `<span class="${cls}" data-slot="${i}" role="button" tabindex="0">${v ? valueHtml(v) : ''}${!res && i === active ? '<i class="caret"></i>' : ''}</span>`;
   };
-  const ins = s => { setVal(v => v + s); inp.current?.focus(); };
-  const hint = { set: '几个答案用逗号隔开，顺序随意', tuple: '几个空按顺序填，用逗号隔开', expr: '含字母的式子，如 2x+1、x^2-1' }[item.answerKind];
+  const group = () => Array.from({ length: n }, (_, i) => slotHtml(i)).join('<span class="sep">,</span>');
+  let html = stem.html;
+  if (stem.mode === 'each') html = html.replace(/@@S(\d+)@@/g, (_, i) => slotHtml(+i));
+  else if (stem.mode === 'group') html = html.replace('@@G@@', group());
+  const tap = e => {
+    if (res || !isFill) return;
+    const s = e.target.closest?.('[data-slot]');
+    if (s) { setActive(+s.dataset.slot); setKp(true); }
+  };
+
+  const answerText = res === 'no' ? (
+    isChoice ? `${L(item.answer)}. ${item.choices[item.answer]}`
+      : isMulti ? displayAnswer(item)
+        : W ? (item.answerText || null)
+          : `$${answerTex(item)}$`
+  ) : null;
+  const longExp = plain(item.explain).length > 70;
+  const filled = isFill && slots.every(s => s.trim());
+
   return (
-    <div>
-      <div className="q-stem"><Rich text={item.stem} /></div>
+    <div className="q" ref={box}>
+      <div className="stem" onClick={tap} dangerouslySetInnerHTML={{ __html: html }} />
       {item.svg && <div className="diagram" dangerouslySetInnerHTML={{ __html: item.svg }} />}
-      {item.type === 'choice' ? (
-        <div className="choices">
+      {isFill && stem.mode === 'below' && (
+        <div className="slots-row" onClick={tap} dangerouslySetInnerHTML={{ __html: group() }} />
+      )}
+      {(isChoice || isMulti) && (
+        <div className="opts">
           {item.choices.map((c, i) => {
-            const cls = res ? (i === item.answer ? 'right' : i === sel ? 'wrong' : '') : sel === i ? 'sel' : '';
-            return <button key={i} className={`choice ${cls}`} disabled={!!res} onClick={() => { setSel(i); submit(i); }}>
-              <b>{String.fromCharCode(65 + i)}.</b> <Rich inline text={c} />
-            </button>;
+            const on = isChoice ? sel === i : multi.includes(i);
+            const right = isChoice ? i === item.answer : (item.answer || []).includes(i);
+            const cls = res ? (right ? 'right' : on ? 'wrong' : 'dim') : on ? 'sel' : '';
+            return (
+              <button key={i} type="button" className={`opt ${cls}`} disabled={!!res || disabled}
+                onClick={() => { if (isChoice) { setSel(i); submit(i); } else setMulti(m => (m.includes(i) ? m.filter(x => x !== i) : [...m, i])); }}>
+                <span className="opt-l">{L(i)}</span><Rich inline text={c} />
+              </button>
+            );
           })}
         </div>
-      ) : (
-        <>
-          <div className="ans">
-            <input ref={inp} value={val} onChange={e => setVal(e.target.value)} disabled={!!res} placeholder="填答案" inputMode="text"
-              onKeyDown={e => { if (e.key === 'Enter') submit(); }} />
-            <button className="btn" onClick={() => submit()} disabled={!!res}>交</button>
-          </div>
-          {!res && <div className="keys">{['√', 'π', '/', '^', '-', ','].map(k => <button key={k} onClick={() => ins(k === '√' ? '√(' : k)}>{k}</button>)}</div>}
-          {hint && !res && <div className="small mute" style={{ marginTop: 6 }}>{hint}</div>}
-        </>
       )}
+      {W && <div className="widget"><W q={item} disabled={!!res || disabled} onSubmit={v => submit(v)} /></div>}
+
       {res && (
         <div className={`fb ${res}`}>
-          {res === 'ok' ? <b>对了！</b> : <b>不对。正确答案：<Rich inline text={item.type === 'choice' ? `${displayAnswer(item)}. ${item.choices[item.answer]}` : '$' + displayAnswer(item) + '$'} /></b>}
-          {item.explain && <div style={{ marginTop: 6 }}><Rich text={item.explain} /></div>}
+          <div className="fb-mark">{res === 'ok' ? '✓' : '✗'}</div>
+          {answerText && <div className="fb-ans"><Rich inline text={answerText} /></div>}
+          {item.explain && (longExp && !showExp
+            ? <button type="button" className="link" onClick={() => setShowExp(true)}>看解析</button>
+            : <div className="fb-exp"><Rich text={item.explain} /></div>)}
         </div>
+      )}
+
+      {res && onContinue && (
+        <BottomBar>
+          <button type="button" className="btn" onClick={onContinue}>{continueLabel}</button>
+          {extra}
+        </BottomBar>
+      )}
+      {!res && !kp && ((isMulti && multi.length > 0) || filled) && (
+        <BottomBar><button type="button" className="btn" onClick={() => (isFill ? ok() : submit())}>确定</button></BottomBar>
+      )}
+      {isFill && !res && (
+        <Keypad open={kp} keys={item.keys || []} onKey={type} onBack={back} onOk={ok} okLabel={okLabel} onClose={() => setKp(false)} />
       )}
     </div>
   );
 }
 
 // 一个知识点的连续练习：直到掌握（或复习/挑战模式答一题）
-export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown }) {
+export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStruggle }) {
   const { st, update } = useApp();
   const [item, setItem] = useState(null);
-  const [answered, setAnswered] = useState(false);
   const [count, setCount] = useState(0);
   const [done, setDone] = useState(false);
   const stRef = useRef(st); stRef.current = st;
   useEffect(() => { let on = true; setDone(false); setCount(0); makeItem(stRef.current, pid, mode).then(i => on && setItem(i)); return () => { on = false; }; }, [pid, mode]);
-  if (!item) return <div className="mute">出题中…</div>;
+  if (!item) return <Loading />;
   const r = st.pts[pid];
   const onAnswer = (ok) => {
-    setAnswered(true); setCount(c => c + 1);
+    setCount(c => c + 1);
     let after;
     update(s => {
       markSeen(s, pid, item.id);
@@ -95,24 +232,15 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
     if (mode === 'learn' && after?.s === 'mastered' && r?.s !== 'mastered') setDone(true);
     if (mode !== 'learn') setDone(true);
   };
-  const next = async () => { setAnswered(false); setItem(await makeItem(stRef.current, pid, mode)); };
+  const next = async () => { setItem(await makeItem(stRef.current, pid, mode)); };
   const pL = r?.pL ?? 0;
+  const extras = [];
+  if (mode === 'learn' && !done && r?.s === 'mastered') extras.push(<button key="n" type="button" className="link" onClick={() => onDone?.()}>下一课</button>);
+  if (mode === 'learn' && !done && count >= 8 && pL < 0.5 && onStruggle) extras.push(<button key="s" type="button" className="link" onClick={onStruggle}>回看讲解</button>);
   return (
-    <div>
-      <Question item={item} onAnswer={onAnswer} />
-      {mode === 'learn' && (
-        <div className="meter"><span>掌握度</span><div className="bar"><i style={{ width: `${Math.round(Math.min(1, pL / MASTERED_AT) * 100)}%` }} /></div><span>{r?.s === 'mastered' ? '已掌握' : `${Math.round(Math.min(1, pL / MASTERED_AT) * 100)}%`}</span></div>
-      )}
-      {answered && (
-        <div style={{ marginTop: 12 }}>
-          {done ? <button className="btn" onClick={() => onDone?.()}>{mode === 'learn' ? '学会了，下一课 →' : '下一题 →'}</button>
-            : <button className="btn" onClick={next}>下一题 →</button>}
-          {mode === 'learn' && !done && r?.s === 'mastered' && <button className="btn ghost" style={{ marginLeft: 8 }} onClick={() => onDone?.()}>去下一课</button>}
-        </div>
-      )}
-      {mode === 'learn' && count >= 8 && !done && pL < 0.5 && (
-        <div className="small mute" style={{ marginTop: 10 }}>这一课有点难。可以回到上面再看看讲解和视频，或者换一个视频看看。</div>
-      )}
-    </div>
+    <Question item={item} onAnswer={onAnswer}
+      onContinue={done ? () => onDone?.() : next}
+      continueLabel={done && mode === 'learn' ? '学会了 · 下一课' : '继续'}
+      extra={extras.length ? <div className="links">{extras}</div> : null} />
   );
 }

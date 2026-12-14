@@ -1,56 +1,45 @@
 'use client';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
+import { useMemo, useState } from 'react';
 import { useApp } from '@/lib/store';
-import { predictScore, dueReviews, buildTimetable, nextLesson } from '@/lib/engine.mjs';
-import { useMemo } from 'react';
+import { predictScore, dueReviews } from '@/lib/engine.mjs';
 
+// 顶部只有一行：左边是菜单（首页）或 ×（其他页），右边是预测分
 export default function Header() {
-  const { graph, st } = useApp() || {};
+  const { graph, st, update, reset } = useApp() || {};
   const path = usePathname();
+  const router = useRouter();
+  const [menu, setMenu] = useState(false);
   const score = useMemo(() => (graph && st?.placedAt ? predictScore(st, graph) : null), [graph, st]);
-  const nav = [['/', '今天'], ['/schedule', '课表'], ['/map', '知识地图'], ['/score', '预测分']];
+  const due = useMemo(() => (st?.placedAt ? dueReviews(st, Date.now(), 99).length : 0), [st]);
+  const home = path === '/';
+  if (home && !st?.placedAt) return null;
+  const go = h => { setMenu(false); router.push(h); };
   return (
     <>
       <header className="top">
         <div className="top-in">
-          <Link href="/" className="logo">愿联<b>高考</b></Link>
-          <nav>{nav.map(([h, t]) => <Link key={h} href={h} className={path === h ? 'on' : ''}>{t}</Link>)}</nav>
-          {score && (
-            <Link href="/score" className="score" title="按你已经掌握的高考考点估算">
-              <span>高考数学预测</span>
-              <strong>{score.low === score.high ? score.mid : `${score.low}–${score.high}`}</strong>
-              <em>/150</em>
-            </Link>
-          )}
+          {home
+            ? <button type="button" className="icon" aria-label="菜单" onClick={() => setMenu(true)}><span className="burger" />{due > 0 && <i className="dot" />}</button>
+            : <button type="button" className="icon" aria-label="关闭" onClick={() => router.push('/')}>×</button>}
+          {score && <Link href="/score" className="pred">预测 <b>{score.mid}</b></Link>}
         </div>
       </header>
-      <Reminders />
+      {menu && (
+        <>
+          <div className="sheet-bg" onClick={() => setMenu(false)} />
+          <div className="sheet" role="dialog" aria-label="菜单">
+            <div className="sheet-in">
+              <button type="button" onClick={() => go('/schedule')}>课表</button>
+              <button type="button" onClick={() => go('/map')}>知识地图</button>
+              <button type="button" onClick={() => go('/score')}>预测分</button>
+              <button type="button" onClick={() => { setMenu(false); update(s => { s.placedAt = null; }); router.push('/'); }}>重新定级</button>
+              <button type="button" className="quiet" onClick={() => { if (confirm('清空这台设备上的全部学习记录？')) { setMenu(false); reset(); router.push('/'); } }}>清空记录</button>
+            </div>
+          </div>
+        </>
+      )}
     </>
-  );
-}
-
-// 页面内提醒（不发推送）：今天的课、到期复习、和学校进度比快还是慢
-function Reminders() {
-  const { graph, st } = useApp() || {};
-  const path = usePathname();
-  const msg = useMemo(() => {
-    if (!graph || !st?.placedAt) return null;
-    const out = [];
-    const due = dueReviews(st, Date.now(), 99).length;
-    const next = nextLesson(st, graph);
-    const tt = buildTimetable(st, graph, 1);
-    const today = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
-    const learnedToday = (st.history || []).some(h => h[3] === 'l' && new Date(h[0] + 8 * 3600000).toISOString().slice(0, 10) === today);
-    if (next && !learnedToday) out.push({ href: `/learn/${next.id}`, text: `今天的数学课还没上：${next.title}` });
-    if (due) out.push({ href: '/review', text: `有 ${due} 个知识点到了复习时间` });
-    if (tt.lead < -3) out.push({ href: '/schedule', text: `比学校进度慢了 ${-tt.lead} 节课，今天可以多上一节` });
-    return out;
-  }, [graph, st]);
-  if (!msg?.length || path.startsWith('/placement')) return null;
-  return (
-    <div className="remind"><div className="remind-in">
-      {msg.map(m => <Link key={m.href + m.text} href={m.href}>🔔 {m.text}</Link>)}
-    </div></div>
   );
 }
