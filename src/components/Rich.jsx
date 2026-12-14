@@ -9,6 +9,7 @@ export function renderRich(src, inline = false) {
   let s = String(src ?? '');
   s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { math.push(k(m, true)); return `@@M${math.length - 1}@@`; });
   s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); return `@@M${math.length - 1}@@`; });
+  s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
