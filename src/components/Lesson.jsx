@@ -8,6 +8,7 @@ import Rich from '@/components/Rich';
 import Practice from '@/components/Practice';
 import { Progress, BottomBar, Loading } from '@/components/ui';
 import { isDev } from '@/lib/clock.mjs';
+import { setChatCtx } from '@/lib/chatctx';
 
 // 一节课（讲解 → 视频 → 练习到掌握）。onNext：学会后去哪
 export function LessonLoader({ pid, onNext }) {
@@ -172,6 +173,11 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
     if (cur.embed && inline) setPlaying(true); else window.open(cur.embed ? appUrl(cur) : cur.url, '_blank', 'noopener');
   };
 
+  // 告诉“问老师”现在在上哪一课
+  useEffect(() => {
+    setChatCtx('lesson', { pid, title: p.title, hs, lesson: p.lesson });
+    return () => setChatCtx('lesson', null);
+  }, [pid]); // eslint-disable-line
   const chunks = useMemo(() => splitLesson(p.lesson), [p.lesson]);
   const steps = useMemo(() => {
     const s = chunks.map((_, i) => `c${i}`);

@@ -11,6 +11,7 @@ import { genFromTemplate } from '@/lib/templates.mjs';
 import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
 import { pointKeys, slotCount, valueHtml, answerTex } from '@/lib/mathinput';
 import { nowMs, isDev } from '@/lib/clock.mjs';
+import { setChatCtx } from '@/lib/chatctx';
 
 // 出一道题（题库题或模板现生成的新题）
 export async function makeItem(st, pid, mode, opts = {}) {
@@ -107,6 +108,13 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
     document.body.classList.toggle('kp-open', kp);
     return () => document.body.classList.remove('kp-open');
   }, [kp]);
+
+  // 告诉“问老师”现在是哪道题、学生答了没有（只在本页内存里）
+  useEffect(() => {
+    const input = !res ? '' : isChoice ? (sel != null ? L(sel) : '') : isMulti ? multi.map(L).join('') : isFill ? slots.join(',') : '';
+    setChatCtx('q', { item, pid: item.pid, title: meta?.title, hs, exam, answered: !!res, ok: res === 'ok', skipped: !!info?.skipped, input });
+    return () => setChatCtx('q', null);
+  }, [item, res, exam]); // eslint-disable-line
 
   const stem = useMemo(() => (isFill ? buildStem(item.stem, n) : { html: renderRich(item.stem), mode: 'none' }), [item, isFill, n]);
 

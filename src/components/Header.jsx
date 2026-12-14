@@ -4,6 +4,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useMemo, useState } from 'react';
 import { useApp } from '@/lib/store';
 import { predictScore } from '@/lib/engine.mjs';
+import Chat from '@/components/Chat';
 
 // 顶部只有一行：左边是菜单（首页）或 ×（其他页），右边是预测分
 export default function Header() {
@@ -24,7 +25,10 @@ export default function Header() {
           {home
             ? <button type="button" className="icon" aria-label="菜单" onClick={() => setMenu(true)}><span className="burger" /></button>
             : <button type="button" className="icon" aria-label="关闭" onClick={() => router.push('/')}>×</button>}
-          {score && <Link href="/score" className="pred">预测 <b>{score.mid}</b></Link>}
+          <div className="top-r">
+            <Chat />
+            {score && <Link href="/score" className="pred">预测 <b>{score.mid}</b></Link>}
+          </div>
         </div>
       </header>
       {menu && (

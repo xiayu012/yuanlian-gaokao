@@ -1,0 +1,33 @@
+/* 问老师：顶部入口 + 整屏对话 */
+.top-r { display: flex; align-items: center; gap: 2px; }
+.ask-btn { width: 36px; height: 36px; margin: 6px 4px; border-radius: 50%; border: 1.5px solid var(--g2); background: none; color: var(--g); font-size: 15px; font-weight: 600; cursor: pointer; display: grid; place-items: center; padding: 0; }
+.ask-btn:active { background: var(--g3); }
+.chat { position: fixed; top: 0; left: 0; right: 0; z-index: 70; background: #fff; display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+.chat-top { flex: none; max-width: var(--col); width: 100%; margin: 0 auto; height: 56px; padding: 0 8px 0 4px; display: flex; align-items: center; justify-content: space-between; padding-top: env(safe-area-inset-top); box-sizing: content-box; }
+.chat-h { font-size: 17px; font-weight: 600; display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.chat-about { font-size: 13px; font-weight: 400; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 46vw; }
+.chat-sp { width: 48px; }
+.chat-list { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.chat-list > * { max-width: calc(var(--col) - 40px); margin-left: auto; margin-right: auto; }
+.chat-list { padding: 8px 20px 16px; }
+.chat-empty { padding-top: 18vh; text-align: center; }
+.chat-hi { font-size: 20px; margin-bottom: 22px; }
+.chat-starts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.chat-starts button { border: 0; background: var(--soft); color: var(--g); border-radius: 999px; padding: 10px 16px; font-size: 16px; cursor: pointer; }
+.cm { margin-top: 14px; font-size: 16px; line-height: 1.7; word-break: break-word; }
+.cm.u { width: fit-content; max-width: 82%; margin-right: 0; background: var(--g3); border-radius: 16px 16px 4px 16px; padding: 8px 14px; white-space: pre-wrap; }
+.cm.a { padding: 0 2px; }
+.cm.a p { margin: 0 0 8px; }
+.cm.a p:last-child { margin-bottom: 0; }
+.cm.a ol, .cm.a ul { margin: 4px 0 8px; padding-left: 22px; }
+.cm.a .katex-display { margin: 8px 0; overflow-x: auto; overflow-y: hidden; }
+.cm.wait { display: flex; gap: 6px; padding: 10px 2px; }
+.cm.wait i { width: 7px; height: 7px; border-radius: 50%; background: var(--mute); opacity: .4; animation: cw 1s infinite; }
+.cm.wait i:nth-child(2) { animation-delay: .15s; } .cm.wait i:nth-child(3) { animation-delay: .3s; }
+@keyframes cw { 50% { opacity: 1; } }
+.chat-in { flex: none; display: flex; gap: 8px; align-items: flex-end; max-width: calc(var(--col) - 24px); width: 100%; margin: 0 auto; padding: 8px 12px calc(10px + env(safe-area-inset-bottom)); box-sizing: border-box; border-top: 1px solid var(--line); background: #fff; }
+.chat-in textarea { flex: 1; resize: none; border: 1px solid var(--line); border-radius: 18px; padding: 9px 14px; font: inherit; font-size: 16px; line-height: 1.4; max-height: 120px; background: var(--soft); outline: none; color: var(--ink); }
+.chat-in textarea:focus { border-color: var(--g2); background: #fff; }
+.chat-send { flex: none; height: 40px; padding: 0 16px; border: 0; border-radius: 20px; background: var(--g); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; }
+.chat-send:disabled { background: #a9c2b9; }
+body.chat-open { overflow: hidden; }
