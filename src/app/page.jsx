@@ -39,8 +39,8 @@ function Today({ graph, st }) {
   const { next, due, ch, lead, learnedToday } = v;
 
   let main = null, second = null;
+  const started = !!next && (st.pts[next.id]?.n || 0) > 0;
   if (next) {
-    const started = (st.pts[next.id]?.n || 0) > 0;
     main = { label: started ? `继续：${next.title}` : learnedToday ? '再学一节' : '开始今天的课', href: `/learn/${next.id}` };
     if (due) second = { label: `复习 ${due} 题`, href: '/review' };
     else if (ch && learnedToday) second = { label: '挑战一题', href: `/challenge?p=${ch}` };
@@ -50,7 +50,7 @@ function Today({ graph, st }) {
   } else if (ch) main = { label: '挑战一题', href: `/challenge?p=${ch}` };
 
   const line = [];
-  if (next) line.push(learnedToday ? '今天的课上完了' : '今天 1 节课');
+  if (next) line.push(started ? '这节还没学完' : learnedToday ? '今天的课上完了' : '今天 1 节课');
   if (due) line.push(`复习 ${due} 题`);
   if (lead < -3) line.push(`落后 ${-lead} 节`);
   if ((st.streak?.days || 0) >= 2) line.push(`连续 ${st.streak.days} 天`);
