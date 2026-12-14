@@ -113,10 +113,27 @@ function touchStreak(st, now) {
 
 // ---------- 主线 ----------
 // band：只学到自己分数段需要的题型（压轴技巧等目标分上来了再学）
-export function nextLesson(st, graph, band = bandOf(st, graph)) {
+export function nextLesson(st, graph, band = bandOf(st, graph), now = nowMs()) {
   const { order } = indexGraph(graph);
-  for (const p of order) if (!known(st, p.id) && !(p.kind === 'type' && p.band > band)) return p;
-  return null;
+  let parked = null;
+  for (const p of order) {
+    if (known(st, p.id) || (p.kind === 'type' && p.band > band)) continue;
+    // 卡住先放一放的课：到期前先学后面不依赖它的课，回头再来
+    const pk = st.park?.[p.id];
+    if (pk && pk > now) { parked = parked || p; continue; }
+    if (st.park && prereqsOf(graph, p.id).some(q => st.park[q] > now || (st.park[q] && !known(st, q)))) continue;
+    return p;
+  }
+  return parked;
+}
+// 课前两道难题都对：这一课算已会（和定级一样，几天后抽查确认）
+export function testOut(st, pid, now = nowMs()) {
+  const r = rec(st, pid);
+  Object.assign(r, { s: 'placed', pL: Math.max(r.pL, PLACED_PL), rv: { k: 0, due: now + 3 * DAY }, out: now });
+}
+// 卡住了：这一课先放一放（默认两天），先去学后面不依赖它的课
+export function parkPoint(st, pid, now = nowMs(), days = 2) {
+  (st.park = st.park || {})[pid] = now + days * DAY;
 }
 // 分数段（不用学生自己选）：按预测分自动定，目标 ≈ 预测分 + 20
 export function bandOf(st, graph) {
@@ -253,12 +270,16 @@ export function predictScore(st, graph) {
 
 // ---------- 出题 ----------
 // 根据掌握度选难度；优先没做过的题；计算类知识点混入模板生成的新题（无限练习）
-export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn', avoid = null, srcFirst = false } = {}) {
+export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn', avoid = null, srcFirst = false, easy = false, hard = false } = {}) {
   const p = unitData.points.find(x => x.id === pid);
   const r = st.pts[pid];
-  const target = mode === 'challenge' ? 3 : !r || r.pL < 0.4 ? 1 : r.pL < 0.8 ? 2 : 3;
+  // easy：刚卡住、换了讲法之后，先从最容易的一步重新站稳
+  const target = mode === 'challenge' || hard ? 3 : easy || !r || r.pL < 0.4 ? 1 : r.pL < 0.8 ? 2 : 3;
   const seen = st.seen?.[pid] || [];
-  const pool = p.questions.map(q => ({ kind: 'q', id: q.id, d: q.difficulty || 2 }))
+  // 竞赛挑战题只在“挑战”时出，并且优先出
+  const chQ = new Set(p.questions.filter(q => q.challenge).map(q => q.id));
+  const qs = mode === 'challenge' ? p.questions : p.questions.filter(q => !q.challenge);
+  const pool = qs.map(q => ({ kind: 'q', id: q.id, d: q.difficulty || 2 }))
     .concat((p.templates || []).map(t => ({ kind: 't', id: t.id, d: t.difficulty || 1 })));
   // 没做过的题永远优先；做过的按“多久之前做的”排，刚做过的几道尽量不再出
   const seenPen = id => {
@@ -274,7 +295,7 @@ export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn',
   const leadQ = new Set(p.questions.filter(q => q.lead).map(q => q.id));
   const leadBonus = id => (mode === 'learn' && leadQ.has(id) && !seen.includes(id) ? -100 : 0);
   const srcQ = new Set(p.questions.filter(q => q.src).map(q => q.id));
-  const extra = id => leadBonus(id) + (avoid && id === avoid ? 80 : 0) + (srcFirst && !srcQ.has(id) ? 40 : 0) + (mode !== 'learn' && leadQ.has(id) ? 20 : 0);
+  const extra = id => (mode === 'challenge' && chQ.has(id) && !seen.includes(id) ? -6 : 0) + leadBonus(id) + (avoid && id === avoid ? 80 : 0) + (srcFirst && !srcQ.has(id) ? 40 : 0) + (mode !== 'learn' && leadQ.has(id) ? 20 : 0);
   const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) + exPen(it.id) + extra(it.id) : 0.5 + countRecent(seen, it.id) * 2 + (srcFirst ? 40 : 0)) + rnd();
   pool.sort((a, b) => score(a) - score(b));
   return pool[0];

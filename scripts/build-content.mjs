@@ -10,6 +10,11 @@ fs.mkdirSync(path.join(out, 'r'), { recursive: true });
 const skeleton = JSON.parse(fs.readFileSync(path.join(root, 'content/skeleton.json'), 'utf8'));
 const resDir = path.join(root, 'content/resources');
 const typesDir = path.join(root, 'content/types');
+const richDir = path.join(root, 'content/rich');
+const realDir = path.join(root, 'content/real');
+// 学生看不到年级：出处里的“四年级”“初二”“小学生”之类去掉
+const noGrade = s => String(s || '').replace(/[一二三四五六七八九]年级|初[一二三](?![次步])|高[一二三](?![次步分倍])|小学生?|初中生?|高中生?/g, '').replace(/\s{2,}/g, ' ').trim();
+const texQuotes = s => String(s || '').replace(/``/g, '“').replace(/''/g, '”');
 import { typeToPoint } from '../src/lib/types.mjs';
 const normTex = s => s.replace(/\\dfrac|\\tfrac/g, '\\frac').replace(/\\left|\\right|\\limits|\s/g, '');
 function exampleDup(lesson, q) {
@@ -32,6 +37,25 @@ for (const u of skeleton) {
       for (const t of td.types || []) d.points.push(typeToPoint(t));
     } catch (e) { console.warn(`skip ${tf}: ${e.message}`); }
   }
+  // 丰富内容：多种讲法（含互动图）、新题、变式模板；真题库练习题和竞赛挑战题
+  const rf0 = path.join(richDir, u.id + '.json');
+  const rich = fs.existsSync(rf0) ? JSON.parse(fs.readFileSync(rf0, 'utf8')).points || {} : {};
+  const qf0 = path.join(realDir, u.id + '.json');
+  const real = fs.existsSync(qf0) ? JSON.parse(fs.readFileSync(qf0, 'utf8')) : {};
+  for (const p of d.points) {
+    const r = rich[p.id];
+    if (r) {
+      if (r.ways?.length) p.ways = r.ways;
+      const have = new Set(p.questions.map(q => q.id));
+      for (const q of r.questions || []) if (!have.has(q.id)) { const { verify, ...rest } = q; p.questions.push(rest); }
+      const th = new Set((p.templates || []).map(t => t.id));
+      for (const t of r.templates || []) if (!th.has(t.id)) (p.templates = p.templates || []).push(t);
+    }
+    for (const q of real.points?.[p.id] || []) { const { ref, ...rest } = q; p.questions.push({ ...rest, id: 'a' + rest.id.replace(/^a/, ''), bank: 1 }); }
+    for (const q of real.challenge?.[p.id] || []) {
+      p.questions.push({ ...q, id: 'c' + q.id.replace(/^\D+/, ''), stem: texQuotes(q.stem), explain: texQuotes(q.explain), choices: (q.choices || []).map(texQuotes), src: noGrade(q.src) || '竞赛题', challenge: 1, difficulty: 3 });
+    }
+  }
   // 初中课本不用区间记号，解集写成 x≥-2、-1<x<2：给这些题标上变量，答题和显示都用不等式
   if (+u.id.match(/^g(\d+)/)[1] <= 9) {
     const mark = (q, stem) => {
@@ -51,8 +75,9 @@ for (const u of skeleton) {
   }
   const points = d.points.map(p => {
     const g = { id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords };
+    if (p.ways?.length) g.nw = p.ways.length;
     if (p.kind === 'type') Object.assign(g, { kind: 'type', band: p.band, method: p.method });
-    const nsrc = p.questions.filter(q => q.src).length; if (nsrc) g.nsrc = nsrc;
+    const nsrc = p.questions.filter(q => q.src && !q.bank && !q.challenge).length; if (nsrc) g.nsrc = nsrc;
     return g;
   });
   np += points.length; nq += points.reduce((s, p) => s + p.nq, 0);

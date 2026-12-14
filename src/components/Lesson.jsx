@@ -2,7 +2,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useApp, loadUnit, loadResources, logEvent } from '@/lib/store';
-import { indexGraph, prereqsOf, known, unitOf, MASTERED_AT } from '@/lib/engine.mjs';
+import { indexGraph, prereqsOf, known, unitOf, MASTERED_AT, parkPoint, testOut, recordAnswer, markSeen } from '@/lib/engine.mjs';
+import Explore from '@/components/explore';
+import { WAY_NAMES } from '@/lib/explore.mjs';
+import { Question, makeItem } from '@/components/Practice';
+import { pointKeys } from '@/lib/mathinput';
 import { asset } from '@/lib/base';
 import Rich from '@/components/Rich';
 import Practice from '@/components/Practice';
@@ -21,9 +25,12 @@ export function LessonLoader({ pid, onNext }) {
   const meta = byPoint[pid];
   const p = ud.points.find(x => x.id === pid);
   if (!meta || !p) return <div className="center"><div className="ask">没有这一课</div><Link className="btn quiet" href="/">回到今天</Link></div>;
-  const missing = prereqsOf(graph, pid).filter(q => !known(st, q));
+  const pres = prereqsOf(graph, pid).filter(q => byPoint[q]);
+  const missing = pres.filter(q => !known(st, q));
+  // 卡住时回头补的前置：最没把握的那个
+  const weak = pres.map(q => ({ id: q, title: byPoint[q].title, pL: st.pts[q]?.pL ?? 0 })).sort((a, b) => a.pL - b.pL)[0] || null;
   return <Lesson key={pid} pid={pid} p={p} hs={meta.unit.grade >= 10} unitId={meta.unit.id} st={st} update={update} onNext={onNext}
-    need={missing[0] ? { id: missing[0], title: byPoint[missing[0]]?.title } : null} />;
+    need={missing[0] ? { id: missing[0], title: byPoint[missing[0]]?.title } : null} weak={weak} />;
 }
 
 // 讲解切成小段：按段落合并到适中长度，例题、易错单独一屏
@@ -97,7 +104,7 @@ function VideoOverlay({ it, canSwap, onClose, onSwap, onBroken }) {
   );
 }
 
-function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
+function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
   const [res, setRes] = useState(null);     // 已排序的资源
   const [cur, setCur] = useState(null);     // 当前推荐的资源
   const [hidden, setHidden] = useState([]);
@@ -182,13 +189,50 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
     return () => setChatCtx('lesson', null);
   }, [pid]); // eslint-disable-line
   const chunks = useMemo(() => splitLesson(p.lesson), [p.lesson]);
+  // 多种讲法：先用学生最吃得进去的那一种（默认“动手看”的互动图），其余留着卡住时换
+  const ways = p.ways || [];
+  const lead = useMemo(() => pickWay(ways, st.prefs?.wk, []), [p]); // eslint-disable-line
+  const [used, setUsed] = useState(() => (lead ? [lead.id] : []));
+  const [alt, setAlt] = useState(null);       // 换讲法 / 补前置 / 先放一放 / 课前测：{ kind, ... }
+  const [pk, setPk] = useState(0);            // 练习重新开始（换完讲法回来，前两题从容易的出）
+  const [easy, setEasy] = useState(false);
+  const probe = useRef(null);                 // 换了讲法之后接下来 3 题的对错，用来学“哪种讲法对这个学生有用”
   const steps = useMemo(() => {
-    const s = chunks.map((_, i) => `c${i}`);
+    const s = [];
+    if (lead) { s.push('w'); if (lead.check) s.push('k'); }
+    chunks.forEach((_, i) => s.push(`c${i}`));
     if (p.diagram) s.push('dg');
     if (res === null || shown.length) s.push('vid');
     s.push('prac');
     return s;
-  }, [chunks, p.diagram, res, shown.length]);
+  }, [chunks, p.diagram, res, shown.length, lead]);
+  const others = ways.filter(w => !used.includes(w.id));
+  const nextWay = () => pickWay(others, st.prefs?.wk, used);
+  const showWay = (w, back) => {
+    setUsed(u => [...u, w.id]);
+    setAlt({ kind: 'way', w, phase: 'way', back });
+    logEvent({ k: 'way', pid, w: w.id, wk: w.kind, back });
+    window.scrollTo(0, 0);
+  };
+  const endAlt = () => {
+    const a = alt; setAlt(null); window.scrollTo(0, 0);
+    if (a?.back === 'prac') { if (a.kind === 'way') probe.current = { wk: a.w.kind, r: [] }; setEasy(true); setPk(k => k + 1); setKey('prac'); }
+  };
+  // 做题卡住（连错两题，或自己点“没懂”）：先换一种讲法；讲法都试过了，回头补最弱的前置；还不行，先放一放
+  const onStuck = () => {
+    const w = nextWay();
+    if (w) return showWay(w, 'prac');
+    if (weak && !alt?.repaired && !used.includes('repair')) { setUsed(u => [...u, 'repair']); setAlt({ kind: 'repair', back: 'prac' }); logEvent({ k: 'repair', pid, q: weak.id }); return; }
+    setAlt({ kind: 'park', back: 'prac' });
+  };
+  const learnWay = ok => {
+    const pr = probe.current; if (!pr) return;
+    pr.r.push(ok);
+    if (pr.r.length < 3) return;
+    probe.current = null;
+    const good = pr.r.filter(Boolean).length >= 2;
+    update(s => { s.prefs = s.prefs || {}; const wk = (s.prefs.wk = s.prefs.wk || {}); wk[pr.wk] = Math.max(-3, Math.min(6, (wk[pr.wk] || 0) + (good ? 1 : -0.5))); });
+  };
   let idx = key ? steps.indexOf(key) : 0;
   if (idx < 0) idx = steps.length - 1;
   const step = steps[idx];
@@ -196,7 +240,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
 
   // 电脑上：回车 / → 下一屏，← 上一屏（练习时由题目自己处理键盘）
   useEffect(() => {
-    if (step === 'prac' || playing) return;
+    if (step === 'prac' || step === 'k' || alt || playing) return;
     const h = e => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); go(1); }
@@ -216,9 +260,35 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
   const mastery = r?.s === 'mastered' ? 1 : Math.min(1, (r?.pL ?? 0) / MASTERED_AT);
   const prog = step === 'prac' ? (steps.length - 1 + mastery) / steps.length : idx / steps.length;
 
+  if (alt) return (
+    <>
+      <Progress value={prog} />
+      {alt.kind === 'way' && alt.phase === 'way' && <WayView w={alt.w} title={p.title} kicker={`换个讲法 · ${WAY_NAMES[alt.w.kind] || '讲解'}`} />}
+      {alt.kind === 'way' && alt.phase === 'way' && (
+        <BottomBar><button type="button" className="btn" onClick={() => (alt.w.check ? setAlt({ ...alt, phase: 'k' }) : endAlt())}>{alt.w.check ? '试一试' : '接着做题'}</button></BottomBar>
+      )}
+      {alt.kind === 'way' && alt.phase === 'k' && <Check w={alt.w} p={p} pid={pid} onDone={endAlt} label="接着做题" />}
+      {alt.kind === 'repair' && <Repair q={weak} update={update} onPass={endAlt} onFail={() => { update(s => { const r = s.pts[weak.id]; if (r && (r.s === 'mastered' || r.s === 'placed')) { r.s = 'learning'; r.pL = Math.min(r.pL, 0.5); r.rv = null; } }); onNext(); }} />}
+      {alt.kind === 'park' && (
+        <div className="center">
+          <div className="ask">这一课先放一放？</div>
+          <div className="sub">先学后面不靠它的内容，过两天再回来，常常一下就通了。</div>
+          <BottomBar>
+            <button type="button" className="btn" onClick={() => { update(s => parkPoint(s, pid)); logEvent({ k: 'park', pid }); onNext(); }}>先学别的</button>
+            <div className="links"><button type="button" className="link" onClick={endAlt}>接着练</button></div>
+          </BottomBar>
+        </div>
+      )}
+      {alt.kind === 'test' && <TestOut pid={pid} update={update} onPass={() => { logEvent({ k: 'testout', pid, ok: 1 }); onNext(); }} onFail={() => { logEvent({ k: 'testout', pid, ok: 0 }); setAlt(null); setKey(steps[0]); }} />}
+    </>
+  );
+
+  const canTest = idx === 0 && !hs && (p.questions || []).filter(q => (q.difficulty || 2) >= 3 && !q.challenge).length >= 2 && !st.pts[pid]?.n;
   return (
     <>
       <Progress value={prog} />
+      {step === 'w' && <WayView w={lead} title={p.title} first need={need} kicker={p.kind === 'type' ? '题型' : null} />}
+      {step === 'k' && <Check w={lead} p={p} pid={pid} onDone={() => go(1)} label="继续" />}
       {step.startsWith('c') && (
         <div className="read">
           {idx === 0 && p.kind === 'type' && <div className="kicker">题型</div>}
@@ -249,15 +319,19 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
         </div>
       )}
       {step === 'prac' && (
-        <Practice pid={pid} mode="learn" resourceShown={cur?.id}
-          onStruggle={() => { setKey(steps[0]); window.scrollTo(0, 0); }}
-          onResult={ok => { answers.current.push(ok); if (answers.current.length === 4) sendReward(); }}
+        <Practice key={pk} pid={pid} mode="learn" resourceShown={cur?.id} easy={easy}
+          onStuck={onStuck}
+          onResult={ok => { answers.current.push(ok); learnWay(ok); if (answers.current.length === 4) sendReward(); }}
           onDone={() => { sendReward(); onNext(); }} />
       )}
-      {step !== 'prac' && (
+      {step !== 'prac' && step !== 'k' && (
         <BottomBar>
           <button type="button" className="btn" onClick={() => go(1)}>{steps[idx + 1] === 'prac' ? '做题' : '继续'}</button>
-          {idx > 0 && <div className="links"><button type="button" className="link" onClick={() => go(-1)}>上一页</button></div>}
+          <div className="links">
+            {idx > 0 && <button type="button" className="link" onClick={() => go(-1)}>上一页</button>}
+            {others.length > 0 && <button type="button" className="link" onClick={() => showWay(nextWay(), steps[idx])}>没懂，换个讲法</button>}
+            {canTest && <button type="button" className="link" onClick={() => setAlt({ kind: 'test' })}>我已经会了</button>}
+          </div>
         </BottomBar>
       )}
       {playing && cur?.embed && (
@@ -265,4 +339,79 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
       )}
     </>
   );
+}
+
+// 选讲法：学生以前从哪种讲法里学得最好就先用哪种；没有记录时按 动手看 → 例题 → 拆小步 → 易错 → 生活 → 讲道理
+const WAY_ORDER = ['see', 'example', 'steps', 'mistake', 'story', 'formal'];
+function pickWay(ways, wk = {}, used = []) {
+  const left = ways.filter(w => !used.includes(w.id));
+  if (!left.length) return null;
+  const score = w => (wk?.[w.kind] || 0) - WAY_ORDER.indexOf(w.kind) * 0.3 + (w.kind === 'see' ? 0.5 : 0);
+  return [...left].sort((a, b) => score(b) - score(a))[0];
+}
+
+// 一种讲法：一段话 + 互动图（图放在第一段后面，边读边拖）
+function WayView({ w, title, first, need, kicker }) {
+  const parts = String(w.body || '').split(/\n\s*\n/);
+  const head = parts[0] || '', rest = parts.slice(1).join('\n\n');
+  return (
+    <div className="read">
+      <div className="kicker">{kicker || WAY_NAMES[w.kind] || '讲解'}</div>
+      <h1 className="pt">{w.title || title}</h1>
+      {first && need && <div className="need">先学 <Link href={`/learn/${need.id}`}>{need.title}</Link></div>}
+      <Rich className="lesson-text" text={head} />
+      {w.explore && <Explore e={w.explore} />}
+      {rest && <Rich className="lesson-text" text={rest} />}
+    </div>
+  );
+}
+
+// 讲法后面的小检查：不计入掌握度，只看懂没懂
+function Check({ w, p, pid, onDone, label }) {
+  const item = useMemo(() => ({ type: 'fill', ...w.check, id: `chk-${w.id}`, pid, keys: pointKeys(p) }), [w, p, pid]);
+  return <Question item={item} onAnswer={ok => logEvent({ k: 'chk', pid, w: w.id, ok: ok ? 1 : 0 })} onContinue={onDone} continueLabel={label} />;
+}
+
+// 回头补前置：看一眼前面那一课的讲法，做几道（连对两道就回来；错了就先回去把它学好）
+function Repair({ q, update, onPass, onFail }) {
+  const [ud, setUd] = useState(null);
+  const [phase, setPhase] = useState('look');
+  const bad = useRef(false);
+  useEffect(() => { loadUnit(unitOf(q.id)).then(setUd).catch(() => setUd({ points: [] })); }, [q.id]);
+  const qp = ud?.points.find(x => x.id === q.id);
+  useEffect(() => { if (ud && !qp) onPass(); }, [ud, qp]); // eslint-disable-line
+  if (!ud || !qp) return <Loading />;
+  const w = pickWay(qp.ways || [], {}, []);
+  if (phase === 'look') return (
+    <>
+      {w ? <WayView w={w} title={qp.title} kicker={`先回头看一下 · ${qp.title}`} />
+        : <div className="read"><div className="kicker">先回头看一下</div><h1 className="pt">{qp.title}</h1><Rich className="lesson-text" text={splitLesson(qp.lesson)[0] || ''} /></div>}
+      <BottomBar><button type="button" className="btn" onClick={() => setPhase('prac')}>做两道</button></BottomBar>
+    </>
+  );
+  return <><div className="tag">先补一下：{qp.title}</div>
+    <Practice pid={q.id} mode="redo" onResult={ok => { if (!ok) bad.current = true; }} onDone={() => (bad.current ? onFail() : onPass())} /></>;
+}
+
+// 课前测：两道难题都对，这一课就不用上了（几天后抽查）
+function TestOut({ pid, update, onPass, onFail }) {
+  const { st } = useApp();
+  const [item, setItem] = useState(null);
+  const [n, setN] = useState(0);
+  const [ok, setOk] = useState(true);
+  const stRef = useRef(st); stRef.current = st;
+  useEffect(() => { makeItem(stRef.current, pid, 'learn', { hard: true }).then(setItem); }, [pid]);
+  if (!item) return <Loading />;
+  const answer = good => {
+    update(s => { markSeen(s, pid, item.id); recordAnswer(s, pid, good, { mode: 'placement' }); if (good && ok && n === 1) testOut(s, pid); });
+    if (!good) setOk(false);
+    setN(x => x + 1);
+  };
+  const cont = async () => {
+    if (!ok) return onFail();
+    if (n >= 2) return onPass();
+    setItem(await makeItem(stRef.current, pid, 'learn', { hard: true }));
+  };
+  return <><div className="tag">两道难题，都对就跳过这一课</div>
+    <Question item={item} onAnswer={answer} onContinue={cont} continueLabel={!ok ? '还是学一下' : n >= 2 ? '跳过这一课' : '下一题'} /></>;
 }

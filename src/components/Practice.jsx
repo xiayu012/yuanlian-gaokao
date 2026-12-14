@@ -301,7 +301,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
 
 // 一个知识点的连续练习：直到掌握（或复习/挑战/阶段模式答一题；错题重做连对两题或错一题）
 // mode: learn | review | challenge | redo | phase
-export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStruggle, avoid = null, srcFirst = false }) {
+// onStuck：上课时连错两题（或学生点“换个讲法”）——由上一层决定换讲法、补前置还是先放一放。easy：换完讲法回来，前两题从最容易的出
+export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStuck, easy = false, avoid = null, srcFirst = false }) {
   const { st, update, graph } = useApp();
   const [item, setItem] = useState(null);
   const [count, setCount] = useState(0);
@@ -309,9 +310,11 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
   const runOk = useRef(0);
   const stRef = useRef(st); stRef.current = st;
   const pickMode = mode === 'redo' || mode === 'phase' ? 'review' : mode;
-  const opts = { avoid, srcFirst };
+  const opts = { avoid, srcFirst, easy };
+  const wrongRun = useRef(0);
+  const [stuck, setStuck] = useState(false);
   useEffect(() => {
-    let on = true; setDone(false); setCount(0); runOk.current = 0;
+    let on = true; setDone(false); setCount(0); runOk.current = 0; wrongRun.current = 0; setStuck(false);
     makeItem(stRef.current, pid, pickMode, opts).then(i => on && setItem(i));
     return () => { on = false; };
   }, [pid, mode]); // eslint-disable-line
@@ -338,20 +341,24 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
     });
     onResult?.(okM);
     logEvent({ k: 'ans', pid, q: item.id, ok: okM ? 1 : 0, m: mode, gen: item.gen ? 1 : 0, res: resourceShown || null, d: item.difficulty || 0, ms: info.ms || 0, slow: info.slow ? 1 : 0, sc: info.score ?? null });
-    if (mode === 'learn') { if (after?.s === 'mastered' && r?.s !== 'mastered') setDone(true); }
+    if (mode === 'learn') {
+      if (after?.s === 'mastered' && r?.s !== 'mastered') setDone(true);
+      wrongRun.current = okM ? 0 : wrongRun.current + 1;
+      if (wrongRun.current >= 2 && onStuck) { wrongRun.current = 0; setStuck(true); }
+    }
     else if (mode === 'redo') { if (!okM) setDone(true); else if (++runOk.current >= 2) setDone(true); }
     else setDone(true);
   };
-  const next = async () => { setItem(await makeItem(stRef.current, pid, pickMode, opts)); };
-  const pL = r?.pL ?? 0;
+  const next = async () => { setItem(await makeItem(stRef.current, pid, pickMode, { ...opts, easy: easy && count < 2 })); };
   // 学会了就由系统直接往下走，不让学生自己选“继续练还是下一课”
   const finished = done || (mode === 'learn' && r?.s === 'mastered');
   const extras = [];
-  if (mode === 'learn' && !done && count >= 8 && pL < 0.5 && onStruggle) extras.push(<button key="s" type="button" className="link" onClick={onStruggle}>回看讲解</button>);
+  // 答错了随时可以换个讲法；连错两题时“继续”直接换
+  if (mode === 'learn' && !finished && !stuck && onStuck && count > 0 && wrongRun.current > 0) extras.push(<button key="s" type="button" className="link" onClick={() => onStuck()}>没懂，换个讲法</button>);
   return (
     <Question item={item} onAnswer={onAnswer} meta={meta ? { ...meta, label } : null}
-      onContinue={finished ? () => onDone?.() : next}
-      continueLabel={finished && mode === 'learn' ? '学会了 · 下一课' : '继续'}
+      onContinue={finished ? () => onDone?.() : stuck ? () => { setStuck(false); onStuck(); } : next}
+      continueLabel={finished && mode === 'learn' ? '学会了 · 下一课' : stuck ? '换个讲法' : '继续'}
       extra={extras.length ? <div className="links">{extras}</div> : null} />
   );
 }
