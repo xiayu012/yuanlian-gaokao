@@ -1,5 +1,5 @@
 'use client';
-import { Suspense, useState } from 'react';
+import { Suspense, useRef, useState } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { useApp } from '@/lib/store';
 import { challengePoint, indexGraph } from '@/lib/engine.mjs';
@@ -12,9 +12,14 @@ function Challenge() {
   const sp = useSearchParams();
   const router = useRouter();
   const [pid] = useState(() => sp.get('p'));
+  // 题只挑一次：做题时记录会变，不能每次重画都换一个知识点（否则题目刚出来就被换掉）
+  const chosen = useRef(undefined);
   if (!graph || !st) return <Loading />;
-  const { byPoint } = indexGraph(graph);
-  const p = pid && byPoint[pid] ? pid : challengePoint(st, graph);
+  if (chosen.current === undefined) {
+    const { byPoint } = indexGraph(graph);
+    chosen.current = pid && byPoint[pid] ? pid : challengePoint(st, graph);
+  }
+  const p = chosen.current;
   if (!p) return (
     <div className="center">
       <div className="ask">先学会几课</div>
