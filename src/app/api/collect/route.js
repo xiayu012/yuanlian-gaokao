@@ -29,10 +29,16 @@ async function biliSearch(keyword) {
 function goodVideo(v, kws, pid) {
   if (pid && !videoFits(v.title, pid)) return false;
   if (v.duration < 120 || v.duration > 3 * 3600 || lessonLike(v.title, v.duration)) return false;
-  const rel = kws.some(k => k && v.title.includes(k));
-  if (!rel) return false;
+  if (!relevant(v.title, kws)) return false;
   const favRate = v.plays ? v.favs / v.plays : 0;
   return v.plays >= 20000 || (v.plays >= 5000 && favRate >= 0.02);
+}
+// 相关：标题里出现知识点名，或某个搜索短语的头一个词（“鸡兔同笼 假设法”里的“鸡兔同笼”）
+const norm = s => String(s || '').replace(/[～~—–\-至到]/g, '~').replace(/\s+/g, '');
+const heads = kws => kws.map(k => String(k).split(/\s+/)[0]).filter(k => k.length >= 2 && !/^(一|二|三|四|五|六|七|八|九)年级$|^高[一二三]$|^人教/.test(k));
+function relevant(title, kws) {
+  const t = norm(title);
+  return kws.some(k => k && t.includes(norm(k))) || heads(kws).some(h => t.includes(norm(h)));
 }
 const vscore = (v, kws) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) + (v.title.includes('人教') ? 0.5 : 0) + kws.filter(k => v.title.includes(k)).length * 0.3;
 
@@ -61,12 +67,13 @@ async function collectUnit(unit, dead = {}) {
   };
   for (const p of unit.points) {
     const kws = [...new Set([p.title.replace(/[（(].*?[)）]/g, ''), ...(p.kw || [])])].filter(k => k.length >= 2).slice(0, 6);
-    for (const q of [`人教版 ${g} 数学 ${p.title}`, `${p.title} ${g}数学 讲解`]) {
+    const qs = [`人教版 ${g} 数学 ${p.title}`, `${p.title} ${g}数学 讲解`, ...(p.kw || []).slice(0, 2)];
+    for (const q of qs) {
       try { (await biliSearch(q)).filter(v => goodVideo(v, kws, p.id)).slice(0, 6).forEach(v => add(p.id, v, kws)); }
       catch (e) { errors.push(String(e.message || e)); }
       await new Promise(r => setTimeout(r, 700));
     }
-    for (const term of kws.slice(0, 3)) {
+    for (const term of [...new Set([...kws.filter(k => !/\s/.test(k)), ...heads(kws)])].slice(0, 3)) {
       const u = await baike(term);
       if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
     }
@@ -115,6 +122,8 @@ export async function GET(req) {
     if (Date.now() - t0 > 180e3) break;
     const { items, errors } = await collectUnit(unit, dead);
     const videos = items.filter(i => i.type === 'video').length;
+    // 什么都没收到就别把原来有的冲掉
+    if (!items.length && done.has(unit.id)) { out.push({ unit: unit.id, items: 0, videos: 0, errors: errors.length, kept: true }); continue; }
     // 视频全军覆没（多半是被限流）：记一笔，但把时间往前拨，让它明天重试
     const at = !videos && errors.length ? new Date(Date.now() - 29 * 864e5) : new Date();
     await q('INSERT INTO resources (unit, data, n, errors, at) VALUES ($1, $2::jsonb, $3, $4::jsonb, $5) ON CONFLICT (unit) DO UPDATE SET data = EXCLUDED.data, n = EXCLUDED.n, errors = EXCLUDED.errors, at = EXCLUDED.at',
