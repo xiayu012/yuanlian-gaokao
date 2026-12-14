@@ -306,13 +306,14 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
   };
   const next = async () => { setItem(await makeItem(stRef.current, pid, pickMode, opts)); };
   const pL = r?.pL ?? 0;
+  // 学会了就由系统直接往下走，不让学生自己选“继续练还是下一课”
+  const finished = done || (mode === 'learn' && r?.s === 'mastered');
   const extras = [];
-  if (mode === 'learn' && !done && r?.s === 'mastered') extras.push(<button key="n" type="button" className="link" onClick={() => onDone?.()}>下一课</button>);
   if (mode === 'learn' && !done && count >= 8 && pL < 0.5 && onStruggle) extras.push(<button key="s" type="button" className="link" onClick={onStruggle}>回看讲解</button>);
   return (
     <Question item={item} onAnswer={onAnswer} meta={meta ? { ...meta, label } : null}
-      onContinue={done ? () => onDone?.() : next}
-      continueLabel={done && mode === 'learn' ? '学会了 · 下一课' : '继续'}
+      onContinue={finished ? () => onDone?.() : next}
+      continueLabel={finished && mode === 'learn' ? '学会了 · 下一课' : '继续'}
       extra={extras.length ? <div className="links">{extras}</div> : null} />
   );
 }
