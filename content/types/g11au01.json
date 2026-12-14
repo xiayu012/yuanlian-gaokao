@@ -32,8 +32,8 @@
      "steps": [
       "因为 $AA_1\\perp$ 平面 $ABC$，$AB\\perp AC$，所以 $AB,AC,AA_1$ 两两垂直。以 $A$ 为原点，$AB,AC,AA_1$ 所在直线为 $x,y,z$ 轴建系。",
       "$A(0,0,0)$，$B_1(2,0,2)$，$C_1(0,2,2)$，$D(1,1,0)$。",
-      "$\\vec{AB_1}=(2,0,2)$，$\\vec{AD}=(1,1,0)$，$\\vec{AC_1}=(0,2,2)$。设平面 $ADC_1$ 的法向量 $\\vec n=(x,y,z)$，则 $x+y=0$，$2y+2z=0$，令 $x=1$ 得 $\\vec n=(1,-1,1)$。",
-      "$\\sin\\theta=\\dfrac{|\\vec{AB_1}\\cdot\\vec n|}{|\\vec{AB_1}||\\vec n|}=\\dfrac{4}{2\\sqrt2\\cdot\\sqrt3}=\\dfrac{\\sqrt6}{3}$。",
+      "$\\overrightarrow{AB_1}=(2,0,2)$，$\\overrightarrow{AD}=(1,1,0)$，$\\overrightarrow{AC_1}=(0,2,2)$。设平面 $ADC_1$ 的法向量 $\\vec n=(x,y,z)$，则 $x+y=0$，$2y+2z=0$，令 $x=1$ 得 $\\vec n=(1,-1,1)$。",
+      "$\\sin\\theta=\\dfrac{|\\overrightarrow{AB_1}\\cdot\\vec n|}{|\\overrightarrow{AB_1}||\\vec n|}=\\dfrac{4}{2\\sqrt2\\cdot\\sqrt3}=\\dfrac{\\sqrt6}{3}$。",
       "线面角不用判锐钝，所以直线 $AB_1$ 与平面 $ADC_1$ 所成角的正弦值为 $\\dfrac{\\sqrt6}{3}$。"
      ]
     },
@@ -83,12 +83,12 @@
     {
      "id": "q3",
      "tier": "基础",
-     "stem": "棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，以 $D$ 为原点，$DA,DC,DD_1$ 所在直线为 $x,y,z$ 轴建系。$E$ 为 $BB_1$ 的中点，$F$ 为 $C_1D_1$ 的中点，则 $\\vec{EF}$ 的坐标为 ____（按 $x,y,z$ 顺序，用逗号隔开）",
+     "stem": "棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，以 $D$ 为原点，$DA,DC,DD_1$ 所在直线为 $x,y,z$ 轴建系。$E$ 为 $BB_1$ 的中点，$F$ 为 $C_1D_1$ 的中点，则 $\\overrightarrow{EF}$ 的坐标为 ____（按 $x,y,z$ 顺序，用逗号隔开）",
      "type": "fill",
      "answer": "-2,-1,1",
      "answerKind": "tuple",
      "verify": "[0-2, 1-2, 2-1]",
-     "explain": "第2步写坐标：$B(2,2,0)$，$B_1(2,2,2)$，中点 $E(2,2,1)$；$C_1(0,2,2)$，$D_1(0,0,2)$，中点 $F(0,1,2)$。$\\vec{EF}=F-E=(-2,-1,1)$。用到通法第2步。"
+     "explain": "第2步写坐标：$B(2,2,0)$，$B_1(2,2,2)$，中点 $E(2,2,1)$；$C_1(0,2,2)$，$D_1(0,0,2)$，中点 $F(0,1,2)$。$\\overrightarrow{EF}=F-E=(-2,-1,1)$。用到通法第2步。"
     },
     {
      "id": "q4",
@@ -98,7 +98,7 @@
      "answer": "sqrt(3)/9",
      "answerKind": "number",
      "verify": "Abs(2*1+2*(-1)+(-1)*(-1))/(sqrt(4+4+1)*sqrt(3))",
-     "explain": "第1步：以 $D$ 为原点，$DA,DC,DD_1$ 为 $x,y,z$ 轴建系。第2步：$D_1(0,0,2)$，$E(2,2,1)$，$A_1(2,0,2)$，$B(2,2,0)$。第3步：$\\vec{D_1E}=(2,2,-1)$；平面 $A_1BD$：$\\vec{DA_1}=(2,0,2)$，$\\vec{DB}=(2,2,0)$，由 $2x+2z=0$，$2x+2y=0$，令 $x=1$ 得 $\\vec n=(1,-1,-1)$。第4步：$\\sin\\theta=\\dfrac{|2-2+1|}{3\\sqrt3}=\\dfrac{\\sqrt3}{9}$。用到通法第1~4步。"
+     "explain": "第1步：以 $D$ 为原点，$DA,DC,DD_1$ 为 $x,y,z$ 轴建系。第2步：$D_1(0,0,2)$，$E(2,2,1)$，$A_1(2,0,2)$，$B(2,2,0)$。第3步：$\\overrightarrow{D_1E}=(2,2,-1)$；平面 $A_1BD$：$\\overrightarrow{DA_1}=(2,0,2)$，$\\overrightarrow{DB}=(2,2,0)$，由 $2x+2z=0$，$2x+2y=0$，令 $x=1$ 得 $\\vec n=(1,-1,-1)$。第4步：$\\sin\\theta=\\dfrac{|2-2+1|}{3\\sqrt3}=\\dfrac{\\sqrt3}{9}$。用到通法第1~4步。"
     },
     {
      "id": "q5",
@@ -108,7 +108,7 @@
      "answer": "-1/2",
      "answerKind": "number",
      "verify": "-Rational(1,2)",
-     "explain": "第1~2步：以 $A$ 为原点，$AB,AD,AP$ 为 $x,y,z$ 轴，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,2)$。第3步：平面 $PBC$：$\\vec{BC}=(0,2,0)$，$\\vec{BP}=(-2,0,2)$，得 $\\vec n_1=(1,0,1)$；平面 $PCD$：$\\vec{DC}=(2,0,0)$，$\\vec{DP}=(0,-2,2)$，得 $\\vec n_2=(0,1,1)$。第4步：$|\\cos\\langle\\vec n_1,\\vec n_2\\rangle|=\\dfrac12$。第5步判锐钝：两个面 $PBC$、$PDC$ 把正方形底面“夹”在里面，从 $B$、$D$ 向 $PC$ 作垂线，垂足相同，$\\angle BHD$ 对着对角线 $BD=2\\sqrt2$，是钝角，所以余弦值为 $-\\dfrac12$。这一题专门练第5步。"
+     "explain": "第1~2步：以 $A$ 为原点，$AB,AD,AP$ 为 $x,y,z$ 轴，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,2)$。第3步：平面 $PBC$：$\\overrightarrow{BC}=(0,2,0)$，$\\overrightarrow{BP}=(-2,0,2)$，得 $\\vec n_1=(1,0,1)$；平面 $PCD$：$\\overrightarrow{DC}=(2,0,0)$，$\\overrightarrow{DP}=(0,-2,2)$，得 $\\vec n_2=(0,1,1)$。第4步：$|\\cos\\langle\\vec n_1,\\vec n_2\\rangle|=\\dfrac12$。第5步判锐钝：两个面 $PBC$、$PDC$ 把正方形底面“夹”在里面，从 $B$、$D$ 向 $PC$ 作垂线，垂足相同，$\\angle BHD$ 对着对角线 $BD=2\\sqrt2$，是钝角，所以余弦值为 $-\\dfrac12$。这一题专门练第5步。"
     },
     {
      "id": "q6",
@@ -126,7 +126,7 @@
       1,
       3
      ],
-     "explain": "以 $D$ 为原点建系（第1、2步）。A：$\\vec{A_1B}=(0,1,-1)$，$\\vec{B_1C}=(-1,0,-1)$，夹角余弦 $\\dfrac{1}{2}$，所成角 $60^\\circ$，对。B：$\\vec{BC_1}=(-1,0,1)$，底面法向量 $(0,0,1)$，$\\sin\\theta=\\dfrac{\\sqrt2}{2}$，$45^\\circ$，对。C：$\\vec{AC_1}=(-1,1,1)$，$\\sin\\theta=\\dfrac{1}{\\sqrt3}=\\dfrac{\\sqrt3}{3}$，$\\dfrac{\\sqrt6}{3}$ 是余弦，错。D：平面 $A_1BD$ 法向量 $(1,-1,-1)$，与 $(0,0,1)$ 的夹角余弦 $\\dfrac{\\sqrt3}{3}$，二面角为锐角，$\\sin=\\dfrac{\\sqrt6}{3}$，$\\tan=\\sqrt2$，对。用到通法第4、5步（C 选项是把正弦、余弦搞反的典型错误）。"
+     "explain": "以 $D$ 为原点建系（第1、2步）。A：$\\overrightarrow{A_1B}=(0,1,-1)$，$\\overrightarrow{B_1C}=(-1,0,-1)$，夹角余弦 $\\dfrac{1}{2}$，所成角 $60^\\circ$，对。B：$\\overrightarrow{BC_1}=(-1,0,1)$，底面法向量 $(0,0,1)$，$\\sin\\theta=\\dfrac{\\sqrt2}{2}$，$45^\\circ$，对。C：$\\overrightarrow{AC_1}=(-1,1,1)$，$\\sin\\theta=\\dfrac{1}{\\sqrt3}=\\dfrac{\\sqrt3}{3}$，$\\dfrac{\\sqrt6}{3}$ 是余弦，错。D：平面 $A_1BD$ 法向量 $(1,-1,-1)$，与 $(0,0,1)$ 的夹角余弦 $\\dfrac{\\sqrt3}{3}$，二面角为锐角，$\\sin=\\dfrac{\\sqrt6}{3}$，$\\tan=\\sqrt2$，对。用到通法第4、5步（C 选项是把正弦、余弦搞反的典型错误）。"
     },
     {
      "id": "q7",
@@ -216,7 +216,7 @@
        "score": 5
       }
      ],
-     "explain": "(1) 面面垂直要先证线面垂直：$AD$ 同时垂直 $PA$、$AB$，所以 $AD\\perp$ 平面 $PAB$，B 对；A 是错误的“判定”，C 与结论无关，D 缺条件。(2) 第1步：$AB,AD,AP$ 两两垂直，建系。第2步：$B(\\sqrt2,0,0)$，$C(\\sqrt2,2,0)$，$D(0,1+\\sqrt3,0)$，$P(0,0,\\sqrt2)$。(i) 设 $O(x,y,z)$，由 $|OB|=|OC|$ 得 $y=1$；由 $|OP|=|OB|$ 得 $z=x$；再由 $|OD|=|OB|$ 并代入 $y=1$ 得 $2\\sqrt2x=0$，$x=0$。所以 $O(0,1,0)$，竖坐标为 $0$，$O$ 在平面 $ABCD$ 上（此时 $R^2=3$）。(ii) 第3、4步：$\\vec{AC}=(\\sqrt2,2,0)$，$\\vec{PO}=(0,1,-\\sqrt2)$，$|\\cos|=\\dfrac{2}{\\sqrt6\\cdot\\sqrt3}=\\dfrac{\\sqrt2}{3}$。两条直线所成角取绝对值。用到通法第1~4步。",
+     "explain": "(1) 面面垂直要先证线面垂直：$AD$ 同时垂直 $PA$、$AB$，所以 $AD\\perp$ 平面 $PAB$，B 对；A 是错误的“判定”，C 与结论无关，D 缺条件。(2) 第1步：$AB,AD,AP$ 两两垂直，建系。第2步：$B(\\sqrt2,0,0)$，$C(\\sqrt2,2,0)$，$D(0,1+\\sqrt3,0)$，$P(0,0,\\sqrt2)$。(i) 设 $O(x,y,z)$，由 $|OB|=|OC|$ 得 $y=1$；由 $|OP|=|OB|$ 得 $z=x$；再由 $|OD|=|OB|$ 并代入 $y=1$ 得 $2\\sqrt2x=0$，$x=0$。所以 $O(0,1,0)$，竖坐标为 $0$，$O$ 在平面 $ABCD$ 上（此时 $R^2=3$）。(ii) 第3、4步：$\\overrightarrow{AC}=(\\sqrt2,2,0)$，$\\overrightarrow{PO}=(0,1,-\\sqrt2)$，$|\\cos|=\\dfrac{2}{\\sqrt6\\cdot\\sqrt3}=\\dfrac{\\sqrt2}{3}$。两条直线所成角取绝对值。用到通法第1~4步。",
      "answer": [
       1,
       "0,1,0",
@@ -266,7 +266,7 @@
        "score": 3
       }
      ],
-     "explain": "(1) $AE^2+BE^2=8+8=16=AB^2$，所以 $AE\\perp BE$，再用面面垂直的性质得 $BE\\perp$ 平面 $PAE$，于是 $BE\\perp PA$，选第一项。(2) 第2步写坐标：$D(0,2,0)$ 在 $AE$ 上的射影是 $AE$ 中点 $M(1,1,0)$，$DM=\\sqrt2$，折起后 $PM\\perp$ 平面 $ABCE$，所以 $P(1,1,\\sqrt2)$。(3) 第3步：$B(4,0,0)$，$C(4,2,0)$，$E(2,2,0)$，$\\vec{PB}=(3,-1,-\\sqrt2)$；平面 $PCE$：$\\vec{EC}=(2,0,0)$，$\\vec{EP}=(-1,-1,\\sqrt2)$，法向量 $\\vec n=(0,\\sqrt2,1)$。第4步：$\\sin\\theta=\\dfrac{|-\\sqrt2-\\sqrt2|}{\\sqrt{12}\\cdot\\sqrt3}=\\dfrac{\\sqrt2}{3}$。(4) 平面 $PAE$ 的法向量取 $\\vec{BE}$ 方向 $(1,-1,0)$，与 $\\vec n=(0,\\sqrt2,1)$ 的夹角余弦绝对值为 $\\dfrac{\\sqrt2}{\\sqrt2\\cdot\\sqrt3}=\\dfrac{\\sqrt3}{3}$。第5步判锐钝：$A$ 与 $C$ 分别在 $PE$ 两侧，$\\triangle PAE$ 竖直，平面 $PEC$ 向 $C$ 一侧斜下去，二面角 $A-PE-C$ 是钝角，余弦值 $-\\dfrac{\\sqrt3}{3}$。用到通法第1~5步。",
+     "explain": "(1) $AE^2+BE^2=8+8=16=AB^2$，所以 $AE\\perp BE$，再用面面垂直的性质得 $BE\\perp$ 平面 $PAE$，于是 $BE\\perp PA$，选第一项。(2) 第2步写坐标：$D(0,2,0)$ 在 $AE$ 上的射影是 $AE$ 中点 $M(1,1,0)$，$DM=\\sqrt2$，折起后 $PM\\perp$ 平面 $ABCE$，所以 $P(1,1,\\sqrt2)$。(3) 第3步：$B(4,0,0)$，$C(4,2,0)$，$E(2,2,0)$，$\\overrightarrow{PB}=(3,-1,-\\sqrt2)$；平面 $PCE$：$\\overrightarrow{EC}=(2,0,0)$，$\\overrightarrow{EP}=(-1,-1,\\sqrt2)$，法向量 $\\vec n=(0,\\sqrt2,1)$。第4步：$\\sin\\theta=\\dfrac{|-\\sqrt2-\\sqrt2|}{\\sqrt{12}\\cdot\\sqrt3}=\\dfrac{\\sqrt2}{3}$。(4) 平面 $PAE$ 的法向量取 $\\overrightarrow{BE}$ 方向 $(1,-1,0)$，与 $\\vec n=(0,\\sqrt2,1)$ 的夹角余弦绝对值为 $\\dfrac{\\sqrt2}{\\sqrt2\\cdot\\sqrt3}=\\dfrac{\\sqrt3}{3}$。第5步判锐钝：$A$ 与 $C$ 分别在 $PE$ 两侧，$\\triangle PAE$ 竖直，平面 $PEC$ 向 $C$ 一侧斜下去，二面角 $A-PE-C$ 是钝角，余弦值 $-\\dfrac{\\sqrt3}{3}$。用到通法第1~5步。",
      "answer": [
       0,
       "1,1,sqrt(2)",
@@ -293,20 +293,20 @@
     "name": "设 λ 表示动点—用 λ 表示角—列方程或求最值—检验 λ 范围",
     "steps": [
      "建系，写出所有定点的坐标",
-     "动点在线段上就设 $\\vec{AP}=\\lambda\\vec{AB}$（$0\\le\\lambda\\le1$），用 λ 写出 $P$ 的坐标，只设一个未知数",
+     "动点在线段上就设 $\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}$（$0\\le\\lambda\\le1$），用 λ 写出 $P$ 的坐标，只设一个未知数",
      "求出含 λ 的方向向量、法向量，把所求角的三角函数值写成 λ 的式子",
      "由已知角列方程解 λ；求最值时把式子化成二次函数或用换元求最值",
      "检验 λ 是否在 $[0,1]$ 内，写结论“存在，且 $\\dfrac{AP}{AB}=\\dots$”或“不存在”"
     ]
    },
-   "norm": "规范书写：设点时写出“设 $\\vec{AP}=\\lambda\\vec{AB}$，$\\lambda\\in[0,1]$”；解出 λ 后写“$\\lambda=\\dots\\in[0,1]$，符合题意”；探索性问题的结论要说明点的具体位置。",
+   "norm": "规范书写：设点时写出“设 $\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}$，$\\lambda\\in[0,1]$”；解出 λ 后写“$\\lambda=\\dots\\in[0,1]$，符合题意”；探索性问题的结论要说明点的具体位置。",
    "examples": [
     {
      "stem": "棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，棱 $CC_1$ 上是否存在点 $P$，使二面角 $P-BD-C$ 的大小为 $45^\\circ$？若存在，求 $\\dfrac{CP}{CC_1}$。",
      "steps": [
       "以 $D$ 为原点，$DA,DC,DD_1$ 为 $x,y,z$ 轴建系，$B(2,2,0)$，$C(0,2,0)$。",
-      "设 $\\vec{CP}=\\lambda\\vec{CC_1}$，$\\lambda\\in[0,1]$，则 $P(0,2,2\\lambda)$。",
-      "平面 $PBD$：$\\vec{DB}=(2,2,0)$，$\\vec{DP}=(0,2,2\\lambda)$，法向量 $\\vec n=(\\lambda,-\\lambda,1)$；平面 $BDC$ 法向量 $\\vec m=(0,0,1)$，$\\cos\\langle\\vec n,\\vec m\\rangle=\\dfrac{1}{\\sqrt{2\\lambda^2+1}}$。",
+      "设 $\\overrightarrow{CP}=\\lambda\\overrightarrow{CC_1}$，$\\lambda\\in[0,1]$，则 $P(0,2,2\\lambda)$。",
+      "平面 $PBD$：$\\overrightarrow{DB}=(2,2,0)$，$\\overrightarrow{DP}=(0,2,2\\lambda)$，法向量 $\\vec n=(\\lambda,-\\lambda,1)$；平面 $BDC$ 法向量 $\\vec m=(0,0,1)$，$\\cos\\langle\\vec n,\\vec m\\rangle=\\dfrac{1}{\\sqrt{2\\lambda^2+1}}$。",
       "二面角为锐角，令 $\\dfrac{1}{\\sqrt{2\\lambda^2+1}}=\\dfrac{\\sqrt2}{2}$，得 $\\lambda^2=\\dfrac12$，$\\lambda=\\dfrac{\\sqrt2}{2}$（负值舍去）。",
       "$\\dfrac{\\sqrt2}{2}\\in[0,1]$，所以存在，此时 $\\dfrac{CP}{CC_1}=\\dfrac{\\sqrt2}{2}$。"
      ]
@@ -315,8 +315,8 @@
      "stem": "四棱锥 $P-ABCD$ 的底面是正方形，$PA\\perp$ 底面，$PA=AB=2$。点 $E$ 在棱 $PC$ 上，且直线 $BE$ 与平面 $PCD$ 所成角的正弦值为 $\\dfrac{\\sqrt3}{2}$，求 $\\dfrac{PE}{PC}$。",
      "steps": [
       "以 $A$ 为原点，$AB,AD,AP$ 为 $x,y,z$ 轴建系，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,2)$。",
-      "设 $\\vec{PE}=\\lambda\\vec{PC}$，$\\lambda\\in[0,1]$，则 $E(2\\lambda,2\\lambda,2-2\\lambda)$，$\\vec{BE}=(2\\lambda-2,2\\lambda,2-2\\lambda)$。",
-      "平面 $PCD$ 法向量 $\\vec n=(0,1,1)$，$\\sin\\theta=\\dfrac{|\\vec{BE}\\cdot\\vec n|}{|\\vec{BE}||\\vec n|}=\\dfrac{2}{\\sqrt2\\sqrt{12\\lambda^2-16\\lambda+8}}$。",
+      "设 $\\overrightarrow{PE}=\\lambda\\overrightarrow{PC}$，$\\lambda\\in[0,1]$，则 $E(2\\lambda,2\\lambda,2-2\\lambda)$，$\\overrightarrow{BE}=(2\\lambda-2,2\\lambda,2-2\\lambda)$。",
+      "平面 $PCD$ 法向量 $\\vec n=(0,1,1)$，$\\sin\\theta=\\dfrac{|\\overrightarrow{BE}\\cdot\\vec n|}{|\\overrightarrow{BE}||\\vec n|}=\\dfrac{2}{\\sqrt2\\sqrt{12\\lambda^2-16\\lambda+8}}$。",
       "令它等于 $\\dfrac{\\sqrt3}{2}$，平方整理得 $9\\lambda^2-12\\lambda+4=0$。"
      ],
      "last": {
@@ -333,12 +333,12 @@
     {
      "id": "q1",
      "tier": "基础",
-     "stem": "已知 $A(1,0,2)$，$B(4,3,-1)$，点 $P$ 满足 $\\vec{AP}=\\dfrac13\\vec{AB}$，则 $P$ 的坐标为 ____（用逗号隔开）",
+     "stem": "已知 $A(1,0,2)$，$B(4,3,-1)$，点 $P$ 满足 $\\overrightarrow{AP}=\\dfrac13\\overrightarrow{AB}$，则 $P$ 的坐标为 ____（用逗号隔开）",
      "type": "fill",
      "answer": "2,1,1",
      "answerKind": "tuple",
      "verify": "[1+1, 0+1, 2-1]",
-     "explain": "第2步：$\\vec{AB}=(3,3,-3)$，$\\vec{AP}=(1,1,-1)$，$P=A+\\vec{AP}=(2,1,1)$。动点只设一个 λ，坐标由 $A+\\lambda\\vec{AB}$ 得到。用到通法第2步。"
+     "explain": "第2步：$\\overrightarrow{AB}=(3,3,-3)$，$\\overrightarrow{AP}=(1,1,-1)$，$P=A+\\overrightarrow{AP}=(2,1,1)$。动点只设一个 λ，坐标由 $A+\\lambda\\overrightarrow{AB}$ 得到。用到通法第2步。"
     },
     {
      "id": "q2",
@@ -348,7 +348,7 @@
      "answer": "1",
      "answerKind": "number",
      "verify": "solve(2*x+2*x-4,x)[0]",
-     "explain": "第1步：以 $D$ 为原点建系。第2步：设 $P(0,2,t)$，$t\\in[0,2]$。第3步：平面 $A_1BD$ 法向量 $\\vec m=(1,-1,-1)$；平面 $PBD$：$\\vec{DB}=(2,2,0)$，$\\vec{DP}=(0,2,t)$，法向量 $\\vec n=(t,-t,2)$。第4步：两平面垂直 $\\Leftrightarrow\\vec m\\cdot\\vec n=0$：$t+t-2=0$，$t=1$。第5步：$1\\in[0,2]$，$CP=1$，$P$ 是 $CC_1$ 的中点。"
+     "explain": "第1步：以 $D$ 为原点建系。第2步：设 $P(0,2,t)$，$t\\in[0,2]$。第3步：平面 $A_1BD$ 法向量 $\\vec m=(1,-1,-1)$；平面 $PBD$：$\\overrightarrow{DB}=(2,2,0)$，$\\overrightarrow{DP}=(0,2,t)$，法向量 $\\vec n=(t,-t,2)$。第4步：两平面垂直 $\\Leftrightarrow\\vec m\\cdot\\vec n=0$：$t+t-2=0$，$t=1$。第5步：$1\\in[0,2]$，$CP=1$，$P$ 是 $CC_1$ 的中点。"
     },
     {
      "id": "q3",
@@ -362,7 +362,7 @@
       "$\\dfrac{2\\sqrt2}{3}$"
      ],
      "answer": 1,
-     "explain": "第1、2步：以 $D$ 为原点建系，$B(1,1,0)$；设 $\\vec{A_1P}=\\lambda\\vec{A_1C_1}$，$P(1-\\lambda,\\lambda,1)$。第3步：$\\vec{BP}=(-\\lambda,\\lambda-1,1)$，底面法向量 $(0,0,1)$，$\\sin\\theta=\\dfrac{1}{\\sqrt{\\lambda^2+(1-\\lambda)^2+1}}$。第4步：$\\lambda^2+(1-\\lambda)^2$ 在 $\\lambda=\\dfrac12$ 时最小为 $\\dfrac12$，此时 $\\sin\\theta=\\dfrac{1}{\\sqrt{3/2}}=\\dfrac{\\sqrt6}{3}$。第5步：$\\dfrac12\\in[0,1]$，取得到。"
+     "explain": "第1、2步：以 $D$ 为原点建系，$B(1,1,0)$；设 $\\overrightarrow{A_1P}=\\lambda\\overrightarrow{A_1C_1}$，$P(1-\\lambda,\\lambda,1)$。第3步：$\\overrightarrow{BP}=(-\\lambda,\\lambda-1,1)$，底面法向量 $(0,0,1)$，$\\sin\\theta=\\dfrac{1}{\\sqrt{\\lambda^2+(1-\\lambda)^2+1}}$。第4步：$\\lambda^2+(1-\\lambda)^2$ 在 $\\lambda=\\dfrac12$ 时最小为 $\\dfrac12$，此时 $\\sin\\theta=\\dfrac{1}{\\sqrt{3/2}}=\\dfrac{\\sqrt6}{3}$。第5步：$\\dfrac12\\in[0,1]$，取得到。"
     },
     {
      "id": "q4",
@@ -372,7 +372,7 @@
      "answer": "2/3",
      "answerKind": "number",
      "verify": "[r for r in solve(3*x**2-8*x+4,x) if 0<=r<=1][0]",
-     "explain": "第1步：以 $A$ 为原点，$AB,AD,AP$ 为 $x,y,z$ 轴建系。第2步：设 $\\vec{PE}=\\lambda\\vec{PD}$，$E(0,2\\lambda,2-2\\lambda)$。第3步：平面 $PBC$ 法向量 $(1,0,1)$，$\\sin\\theta=\\dfrac{|2-2\\lambda|}{\\sqrt2\\sqrt{4\\lambda^2+(2-2\\lambda)^2}}$。第4步：令它等于 $\\dfrac{\\sqrt{10}}{10}$，平方整理得 $3\\lambda^2-8\\lambda+4=0$，$\\lambda=\\dfrac23$ 或 $\\lambda=2$。第5步：$\\lambda=2\\notin[0,1]$ 舍去，所以 $\\dfrac{PE}{PD}=\\dfrac23$。这题专门考第5步的检验。"
+     "explain": "第1步：以 $A$ 为原点，$AB,AD,AP$ 为 $x,y,z$ 轴建系。第2步：设 $\\overrightarrow{PE}=\\lambda\\overrightarrow{PD}$，$E(0,2\\lambda,2-2\\lambda)$。第3步：平面 $PBC$ 法向量 $(1,0,1)$，$\\sin\\theta=\\dfrac{|2-2\\lambda|}{\\sqrt2\\sqrt{4\\lambda^2+(2-2\\lambda)^2}}$。第4步：令它等于 $\\dfrac{\\sqrt{10}}{10}$，平方整理得 $3\\lambda^2-8\\lambda+4=0$，$\\lambda=\\dfrac23$ 或 $\\lambda=2$。第5步：$\\lambda=2\\notin[0,1]$ 舍去，所以 $\\dfrac{PE}{PD}=\\dfrac23$。这题专门考第5步的检验。"
     },
     {
      "id": "q5",
@@ -385,10 +385,10 @@
        "stem": "(1) 证明 $B_2C_2\\parallel A_2D_2$ 的关键一步是",
        "type": "choice",
        "choices": [
-        "$\\vec{B_2C_2}=(0,-2,1)$，$\\vec{A_2D_2}=(0,-2,1)$，两向量相等，且 $B_2$ 不在直线 $A_2D_2$ 上",
-        "$\\vec{B_2C_2}=(0,2,1)$，$\\vec{A_2D_2}=(0,-2,1)$，两向量共线",
-        "$\\vec{B_2C_2}\\cdot\\vec{A_2D_2}=0$",
-        "$|\\vec{B_2C_2}|=|\\vec{A_2D_2}|=\\sqrt5$"
+        "$\\overrightarrow{B_2C_2}=(0,-2,1)$，$\\overrightarrow{A_2D_2}=(0,-2,1)$，两向量相等，且 $B_2$ 不在直线 $A_2D_2$ 上",
+        "$\\overrightarrow{B_2C_2}=(0,2,1)$，$\\overrightarrow{A_2D_2}=(0,-2,1)$，两向量共线",
+        "$\\overrightarrow{B_2C_2}\\cdot\\overrightarrow{A_2D_2}=0$",
+        "$|\\overrightarrow{B_2C_2}|=|\\overrightarrow{A_2D_2}|=\\sqrt5$"
        ],
        "answer": 0,
        "score": 5
@@ -410,7 +410,7 @@
        "score": 2
       }
      ],
-     "explain": "第1步：$A_2(2,2,1)$，$B_2(0,2,2)$，$C_2(0,0,3)$，$D_2(2,0,2)$。(1) $\\vec{B_2C_2}=(0,-2,1)=\\vec{A_2D_2}$，向量相等且不共线（$B_2$ 不在 $A_2D_2$ 上），所以 $B_2C_2\\parallel A_2D_2$。(2) 第2步：$P(0,2,\\lambda)$。第3步：平面 $PA_2C_2$：$\\vec{C_2A_2}=(2,2,-2)$，$\\vec{C_2P}=(0,2,\\lambda-3)$，法向量 $\\vec n=(\\lambda-1,3-\\lambda,2)$；平面 $A_2C_2D_2$ 法向量 $\\vec m=(1,1,2)$。第4步：$|\\cos\\langle\\vec n,\\vec m\\rangle|=\\dfrac{6}{\\sqrt6\\sqrt{(\\lambda-1)^2+(3-\\lambda)^2+4}}=\\dfrac{\\sqrt3}{2}$，整理得 $\\lambda^2-4\\lambda+3=0$，$\\lambda=1$ 或 $3$。第5步：都在 $[0,4]$ 内。(3) $B_2(0,2,2)$，$B_2P=|\\lambda-2|=1$。",
+     "explain": "第1步：$A_2(2,2,1)$，$B_2(0,2,2)$，$C_2(0,0,3)$，$D_2(2,0,2)$。(1) $\\overrightarrow{B_2C_2}=(0,-2,1)=\\overrightarrow{A_2D_2}$，向量相等且不共线（$B_2$ 不在 $A_2D_2$ 上），所以 $B_2C_2\\parallel A_2D_2$。(2) 第2步：$P(0,2,\\lambda)$。第3步：平面 $PA_2C_2$：$\\overrightarrow{C_2A_2}=(2,2,-2)$，$\\overrightarrow{C_2P}=(0,2,\\lambda-3)$，法向量 $\\vec n=(\\lambda-1,3-\\lambda,2)$；平面 $A_2C_2D_2$ 法向量 $\\vec m=(1,1,2)$。第4步：$|\\cos\\langle\\vec n,\\vec m\\rangle|=\\dfrac{6}{\\sqrt6\\sqrt{(\\lambda-1)^2+(3-\\lambda)^2+4}}=\\dfrac{\\sqrt3}{2}$，整理得 $\\lambda^2-4\\lambda+3=0$，$\\lambda=1$ 或 $3$。第5步：都在 $[0,4]$ 内。(3) $B_2(0,2,2)$，$B_2P=|\\lambda-2|=1$。",
      "answer": [
       0,
       "1,3",
@@ -453,7 +453,7 @@
        "score": 3
       }
      ],
-     "explain": "(1) 线面平行的性质得 $l\\parallel AD$，再由 $AD\\perp DC$、$AD\\perp PD$ 得 $AD\\perp$ 平面 $PDC$，所以 $l\\perp$ 平面 $PDC$，选第一项。(2) 第1步：$D(0,0,0)$，$C(0,1,0)$，$B(1,1,0)$，$P(0,0,1)$。第2步：$l\\parallel AD$ 且过 $P$，所以 $Q(t,0,1)$。第3步：平面 $QCD$：$\\vec{DC}=(0,1,0)$，$\\vec{DQ}=(t,0,1)$，法向量 $\\vec n=(1,0,-t)$；$\\vec{PB}=(1,1,-1)$，$\\sin\\theta=\\dfrac{|1+t|}{\\sqrt3\\sqrt{1+t^2}}$。第4步：$\\sin^2\\theta=\\dfrac13\\cdot\\dfrac{(1+t)^2}{1+t^2}=\\dfrac13\\left(1+\\dfrac{2t}{1+t^2}\\right)$，$t>0$ 时 $\\dfrac{2t}{1+t^2}\\le1$，$t=1$ 取等，所以最大值 $\\sqrt{\\dfrac23}=\\dfrac{\\sqrt6}{3}$。（$l$ 是直线，$t$ 可取任意实数，不用限制在 $[0,1]$。）",
+     "explain": "(1) 线面平行的性质得 $l\\parallel AD$，再由 $AD\\perp DC$、$AD\\perp PD$ 得 $AD\\perp$ 平面 $PDC$，所以 $l\\perp$ 平面 $PDC$，选第一项。(2) 第1步：$D(0,0,0)$，$C(0,1,0)$，$B(1,1,0)$，$P(0,0,1)$。第2步：$l\\parallel AD$ 且过 $P$，所以 $Q(t,0,1)$。第3步：平面 $QCD$：$\\overrightarrow{DC}=(0,1,0)$，$\\overrightarrow{DQ}=(t,0,1)$，法向量 $\\vec n=(1,0,-t)$；$\\overrightarrow{PB}=(1,1,-1)$，$\\sin\\theta=\\dfrac{|1+t|}{\\sqrt3\\sqrt{1+t^2}}$。第4步：$\\sin^2\\theta=\\dfrac13\\cdot\\dfrac{(1+t)^2}{1+t^2}=\\dfrac13\\left(1+\\dfrac{2t}{1+t^2}\\right)$，$t>0$ 时 $\\dfrac{2t}{1+t^2}\\le1$，$t=1$ 取等，所以最大值 $\\sqrt{\\dfrac23}=\\dfrac{\\sqrt6}{3}$。（$l$ 是直线，$t$ 可取任意实数，不用限制在 $[0,1]$。）",
      "answer": [
       0,
       "1",
@@ -539,7 +539,7 @@
        "score": 2
       }
      ],
-     "explain": "(1) 等腰三角形三线合一得 $OA\\perp BD$，再用面面垂直的性质得 $OA\\perp$ 平面 $BCD$，所以 $OA\\perp CD$，选第一项。(2) 第1步：$OB=OD=OC=1$，所以 $\\angle BCD=90^\\circ$。以 $O$ 为原点，$OD$ 为 $x$ 轴，$OA$ 为 $z$ 轴建系：$B(-1,0,0)$，$D(1,0,0)$，$C(\\tfrac12,\\tfrac{\\sqrt3}{2},0)$，$A(0,0,h)$。第2步：$E=D+\\dfrac23\\vec{DA}=(\\tfrac13,0,\\tfrac{2h}{3})$。第3步：平面 $EBC$ 法向量 $\\vec n=(h,-\\sqrt3h,-2)$，平面 $BCD$ 法向量 $(0,0,1)$，$\\cos=\\dfrac{2}{\\sqrt{4h^2+4}}$。第4步：令其等于 $\\dfrac{\\sqrt2}{2}$，得 $h^2=1$，$h=1$。第5步：$h>0$ 符合。(3) $S_{\\triangle BCD}=\\dfrac12\\cdot\\sqrt3\\cdot1=\\dfrac{\\sqrt3}{2}$，$V=\\dfrac13\\cdot\\dfrac{\\sqrt3}{2}\\cdot1=\\dfrac{\\sqrt3}{6}$。",
+     "explain": "(1) 等腰三角形三线合一得 $OA\\perp BD$，再用面面垂直的性质得 $OA\\perp$ 平面 $BCD$，所以 $OA\\perp CD$，选第一项。(2) 第1步：$OB=OD=OC=1$，所以 $\\angle BCD=90^\\circ$。以 $O$ 为原点，$OD$ 为 $x$ 轴，$OA$ 为 $z$ 轴建系：$B(-1,0,0)$，$D(1,0,0)$，$C(\\tfrac12,\\tfrac{\\sqrt3}{2},0)$，$A(0,0,h)$。第2步：$E=D+\\dfrac23\\overrightarrow{DA}=(\\tfrac13,0,\\tfrac{2h}{3})$。第3步：平面 $EBC$ 法向量 $\\vec n=(h,-\\sqrt3h,-2)$，平面 $BCD$ 法向量 $(0,0,1)$，$\\cos=\\dfrac{2}{\\sqrt{4h^2+4}}$。第4步：令其等于 $\\dfrac{\\sqrt2}{2}$，得 $h^2=1$，$h=1$。第5步：$h>0$ 符合。(3) $S_{\\triangle BCD}=\\dfrac12\\cdot\\sqrt3\\cdot1=\\dfrac{\\sqrt3}{2}$，$V=\\dfrac13\\cdot\\dfrac{\\sqrt3}{2}\\cdot1=\\dfrac{\\sqrt3}{6}$。",
      "answer": [
       0,
       "1",

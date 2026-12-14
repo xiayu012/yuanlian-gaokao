@@ -283,7 +283,7 @@
        "score": 4
       }
      ],
-     "explain": "(1) 中线问题：$\\vec{AD}=\\dfrac12(\\vec{AB}+\\vec{AC})$，平方得 $4AD^2=c^2+b^2+2bc\\cos A$，即 $28=4+b^2-2b$，$b^2-2b-24=0$，$b=6$（负根舍去）。也可在 $\\triangle ABD$、$\\triangle ACD$ 中用 $\\cos\\angle ADB=-\\cos\\angle ADC$。(2) 第4步余弦定理：$BC^2=36+4+12=52$，$BC=2\\sqrt{13}$。(3) 正弦定理：$\\sin B=\\dfrac{b\\sin A}{a}=\\dfrac{6\\cdot\\frac{\\sqrt3}{2}}{2\\sqrt{13}}=\\dfrac{3\\sqrt{39}}{26}$。",
+     "explain": "(1) 中线问题：$\\overrightarrow{AD}=\\dfrac12(\\overrightarrow{AB}+\\overrightarrow{AC})$，平方得 $4AD^2=c^2+b^2+2bc\\cos A$，即 $28=4+b^2-2b$，$b^2-2b-24=0$，$b=6$（负根舍去）。也可在 $\\triangle ABD$、$\\triangle ACD$ 中用 $\\cos\\angle ADB=-\\cos\\angle ADC$。(2) 第4步余弦定理：$BC^2=36+4+12=52$，$BC=2\\sqrt{13}$。(3) 正弦定理：$\\sin B=\\dfrac{b\\sin A}{a}=\\dfrac{6\\cdot\\frac{\\sqrt3}{2}}{2\\sqrt{13}}=\\dfrac{3\\sqrt{39}}{26}$。",
      "answer": [
       "6",
       "2*sqrt(13)",
