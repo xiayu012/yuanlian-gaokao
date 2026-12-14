@@ -69,5 +69,12 @@ export function makePreset(id, graph, mod = null) {
   // 功能演示用的小改动：noWrong 去掉错题（直接看复习）；paperNow 今天其他事都做完了（直接到整卷）
   if (mod === 'noWrong' || mod === 'paperNow') st.wrong = {};
   if (mod === 'paperNow') st.day = { k: dayKey(at), rv: REVIEWS_PER_DAY, calc: 1, les: 0, ch: 0, done: 0, ph: 0, paper: 0 };
+  // drillNow：今天别的都做完，下一件是按方法练高考真题；drillRedo：再加一个 3 天前做错的方法，到期重做
+  if (mod === 'drillNow' || mod === 'drillRedo') {
+    st.wrong = {};
+    for (const r of Object.values(st.pts)) if (r.rv && r.rv.due <= at) r.rv.due = at + 2 * DAY;
+    st.day = { k: dayKey(at), rv: REVIEWS_PER_DAY, calc: 1, les: 0, ch: 0, done: 0, ph: 1, paper: 1 };
+  }
+  if (mod === 'drillRedo') st.meth = { 'trig.identity': { n: 1, ok: 0, run: 0, fast: 0, lv: 0, w: 1, due: at - 3600e3, last: at - 3 * DAY } };
   return { state: st, at };
 }

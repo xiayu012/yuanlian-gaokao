@@ -95,7 +95,7 @@ export default function DevPanel() {
 
           <div className="devsec">
             <div className="devt">看功能</div>
-            <button type="button" className="devitem" onClick={() => go('/dev/features')}><b>12 项提分功能演示</b><span>每项一个按钮，直接看效果</span></button>
+            <button type="button" className="devitem" onClick={() => go('/dev/features')}><b>14 项提分功能演示</b><span>每项一个按钮，直接看效果</span></button>
           </div>
 
           <div className="devsec">

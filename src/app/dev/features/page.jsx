@@ -1,5 +1,5 @@
 'use client';
-// 开发者模式：12 项提分功能（来自调研“重点高中数学靠什么提分”），每项一个按钮直接看效果
+// 开发者模式：14 项提分功能（来自调研“重点高中数学靠什么提分”），每项一个按钮直接看效果
 import { useRouter } from 'next/navigation';
 import { useApp } from '@/lib/store';
 import { makePreset } from '@/lib/devpresets.mjs';
@@ -18,7 +18,9 @@ const FEATURES = [
   { n: 9, name: '多选题按真实规则计分', what: '每题 6 分，选错 0 分，部分选对按个数给分', href: '/dev/q?pid=g11bu01t04&qid=q2' },
   { n: 10, name: '课表按重点高中节奏', what: '高三按一轮（9~2 月）、二轮（3~4 月）、三轮（5~6 月）排', preset: 's2', href: '/schedule' },
   { n: 11, name: '计算专项', what: '高中每天一组限时短计算（求导、韦达、三角化简）', preset: 'g10', href: '/go' },
-  { n: 12, name: '整卷实战', what: '二轮每两周、三轮每周一套：19 题 120 分钟，做完看分和时间分配', preset: 's3', mod: 'paperNow', href: '/go' },
+  { n: 12, name: '整卷实战', what: '二轮每两周、三轮每周一套：用还没做过的新高考真卷，120 分钟，做完看分和时间分配', preset: 's3', mod: 'paperNow', href: '/go' },
+  { n: 13, name: '按方法刷高考真题', what: '13187 道往年真题按 181 个方法归类，挑还没练熟的方法出一道；做完看老师式拆解（套路、思路、易错、快法）', preset: 's2', mod: 'drillNow', href: '/go' },
+  { n: 14, name: '错型重做', what: '某个方法做错，3 天后换一道同方法的别的真题；连对且够快才算熟，之后间隔复习', preset: 's2', mod: 'drillRedo', href: '/go' },
 ];
 
 export default function Features() {
@@ -36,7 +38,7 @@ export default function Features() {
   };
   return (
     <div className="feats">
-      <div className="ask">12 项提分功能</div>
+      <div className="ask">14 项提分功能</div>
       <div className="line">点“看效果”会把你变成合适的学生，直接到那一屏。只改开发者模式那份进度。</div>
       {FEATURES.map(f => (
         <div key={f.n} className="feat">

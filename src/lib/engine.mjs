@@ -390,7 +390,8 @@ export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = nu
   const ku = unitsKnown(st, graph);
   const gradeOf = Object.fromEntries(graph.units.map(u => [u.id, u.grade]));
   if (![...ku].some(u => gradeOf[u] >= 10)) return null; // 还没学到高中，不出高考题
-  const ok = m => m.n >= 1 && m.b <= band && (unit ? m.u === unit : (m.u === '*' || ku.has(m.u)));
+  // old.*：旧课标才考的（线性规划、程序框图等），现在不练
+  const ok = m => m.n >= 1 && !m.id.startsWith('old.') && m.b <= band && (unit ? m.u === unit : (m.u === '*' || ku.has(m.u)));
   const pool = real.methods.filter(ok);
   if (!pool.length) return null;
   const M = st.meth || {};
