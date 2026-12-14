@@ -8,6 +8,8 @@ fs.mkdirSync(path.join(out, 'u'), { recursive: true });
 fs.mkdirSync(path.join(out, 'r'), { recursive: true });
 const skeleton = JSON.parse(fs.readFileSync(path.join(root, 'content/skeleton.json'), 'utf8'));
 const resDir = path.join(root, 'content/resources');
+const typesDir = path.join(root, 'content/types');
+import { typeToPoint } from '../src/lib/types.mjs';
 const normTex = s => s.replace(/\\dfrac|\\tfrac/g, '\\frac').replace(/\\left|\\right|\\limits|\s/g, '');
 function exampleDup(lesson, q) {
   const i = lesson.search(/\*\*例/); if (i < 0) return false;
@@ -21,6 +23,14 @@ let np = 0, nq = 0;
 for (const u of skeleton) {
   const f = path.join(root, 'content/units', u.id + '.json');
   const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+  // 题型层：高中单元在知识点之后接上题型课（通法 + 例题 + 变式 + 真题）
+  const tf = path.join(typesDir, u.id + '.json');
+  if (fs.existsSync(tf)) {
+    try {
+      const td = JSON.parse(fs.readFileSync(tf, 'utf8'));
+      for (const t of td.types || []) d.points.push(typeToPoint(t));
+    } catch (e) { console.warn(`skip ${tf}: ${e.message}`); }
+  }
   // 初中课本不用区间记号，解集写成 x≥-2、-1<x<2：给这些题标上变量，答题和显示都用不等式
   if (+u.id.match(/^g(\d+)/)[1] <= 9) {
     const mark = (q, stem) => {
@@ -38,12 +48,20 @@ for (const u of skeleton) {
     if (typeof p.lesson !== 'string') continue;
     for (const q of p.questions) if (exampleDup(p.lesson, q)) q.ex = 1;
   }
-  const points = d.points.map(p => ({ id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords }));
+  const points = d.points.map(p => {
+    const g = { id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords };
+    if (p.kind === 'type') Object.assign(g, { kind: 'type', band: p.band, method: p.method });
+    const nsrc = p.questions.filter(q => q.src).length; if (nsrc) g.nsrc = nsrc;
+    return g;
+  });
   np += points.length; nq += points.reduce((s, p) => s + p.nq, 0);
   graph.units.push({ ...u, points });
   fs.writeFileSync(path.join(out, 'u', u.id + '.json'), JSON.stringify(d));
   const rf = path.join(resDir, u.id + '.json');
   if (fs.existsSync(rf)) fs.copyFileSync(rf, path.join(out, 'r', u.id + '.json'));
 }
+// 计算专项（每天一组短计算）：单独一个文件，不进主线
+const calcF = path.join(root, 'content/calc.json');
+if (fs.existsSync(calcF)) { try { JSON.parse(fs.readFileSync(calcF, 'utf8')); fs.copyFileSync(calcF, path.join(out, 'u', 'calc.json')); graph.calc = 1; } catch (e) { console.warn(`skip calc.json: ${e.message}`); } }
 fs.writeFileSync(path.join(out, 'graph.json'), JSON.stringify(graph));
 console.log(`content: ${graph.units.length} units, ${np} points, ${nq} questions`);

@@ -1,0 +1,22 @@
+// 题型层：把 content/types/<单元>.json 里的"题型课"转成和知识点一样的学习单元（构建时和校验时共用）。
+export const TIER_D = { 基础: 1, 中档: 2, 压轴: 3 };
+
+function stepsMd(steps) { return steps.map((s, i) => `${i + 1}. ${s}`).join('\n'); }
+
+// 一个题型 → 一个"知识点"：讲解 = 通法 + 完整例题 + 留最后一步的例题；第一道练习就是那最后一步
+export function typeToPoint(t) {
+  const [e1, e2] = t.examples || [];
+  const parts = [`**通法：${t.method.name}**`, stepsMd(t.method.steps)];
+  if (t.norm) parts.push(t.norm);
+  if (e1) parts.push(`**例1** ${e1.stem}`, `解：\n\n${stepsMd(e1.steps)}`);
+  if (e2) parts.push(`**例2** ${e2.stem}`, `解：\n\n${stepsMd(e2.steps)}\n\n最后一步你来写。`);
+  const qs = [];
+  if (e2?.last) {
+    qs.push({ ...e2.last, id: 'fade', lead: 1, difficulty: 1, stem: `${e2.stem}\n\n${e2.last.stem}`, explain: e2.last.explain || '' });
+  }
+  for (const q of t.questions || []) qs.push({ ...q, difficulty: TIER_D[q.tier] || q.difficulty || 2 });
+  return {
+    id: t.id, title: t.title, kind: 'type', band: t.band || 1, prereq: t.prereq || [], keywords: t.keywords || [],
+    method: t.method.name, lesson: parts.join('\n\n'), questions: qs,
+  };
+}

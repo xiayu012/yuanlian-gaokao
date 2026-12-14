@@ -5,16 +5,17 @@ import Keypad from './Keypad';
 import { BottomBar, Loading } from './ui';
 import { WIDGETS, checkWidget } from '@/components/widgets';
 import { useApp, loadUnit, logEvent } from '@/lib/store';
-import { pickItem, markSeen, recordAnswer } from '@/lib/engine.mjs';
+import { pickItem, markSeen, recordAnswer, unitOf, indexGraph, bandOf, known } from '@/lib/engine.mjs';
+import { pointsOf, multiScore, stepsScore, targetSec, fmtTime } from '@/lib/scoring.mjs';
 import { genFromTemplate } from '@/lib/templates.mjs';
 import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
 import { pointKeys, slotCount, valueHtml, answerTex } from '@/lib/mathinput';
 
 // 出一道题（题库题或模板现生成的新题）
-export async function makeItem(st, pid, mode) {
-  const unitId = pid.replace(/p\d+$/, '');
+export async function makeItem(st, pid, mode, opts = {}) {
+  const unitId = unitOf(pid);
   const ud = await loadUnit(unitId);
-  const it = pickItem(st, ud, pid, { mode });
+  const it = pickItem(st, ud, pid, { mode, ...opts });
   const p = ud.points.find(x => x.id === pid);
   const keys = pointKeys(p);
   if (it.kind === 't') {
@@ -56,7 +57,26 @@ export function Question(props) {
   return <QuestionInner key={k} {...props} />;
 }
 
-function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', extra, disabled }) {
+// 计时：高中题显示已用时间；超过 3 分钟提醒可以先跳过
+function Timer({ t0, stop, onLong }) {
+  const [now, setNow] = useState(() => Date.now());
+  const fired = useRef(false);
+  useEffect(() => {
+    if (stop) return;
+    const h = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(h);
+  }, [stop]);
+  const sec = Math.floor(((stop || now) - t0) / 1000);
+  useEffect(() => { if (!stop && sec >= 180 && !fired.current) { fired.current = true; onLong?.(); } }, [sec, stop, onLong]);
+  return <span className="tm">{fmtTime(Math.max(0, sec))}</span>;
+}
+
+function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', extra, disabled, meta }) {
+  const hs = !!meta?.hs;
+  const [t0] = useState(() => Date.now());
+  const [tEnd, setTEnd] = useState(null);
+  const [long, setLong] = useState(false);
+  const [info, setInfo] = useState(null);
   const W = WIDGETS?.[item.type];
   const isChoice = item.type === 'choice', isMulti = item.type === 'multi';
   const isFill = !W && !isChoice && !isMulti;
@@ -71,6 +91,11 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const box = useRef(null);
 
   useEffect(() => { window.scrollTo(0, 0); }, []);
+  // 高中题：试卷样式（更安静的反馈、出处/分值/计时一行）
+  useEffect(() => {
+    document.body.classList.toggle('hs', hs);
+    return () => document.body.classList.remove('hs');
+  }, [hs]);
 
   // 答完整屏淡淡变色；键盘打开时给页面底部留位置
   useEffect(() => {
@@ -87,18 +112,31 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const submit = useCallback((v) => {
     if (res || disabled) return;
     let input = v, ok;
-    if (W) ok = !!checkWidget(item, v);
+    const inf = {};
+    if (item.type === 'steps') { const r = stepsScore(item, v); ok = r.ok.length > 0 && r.ok.every(Boolean); Object.assign(inf, { score: r.score, max: r.max, part1: !!r.ok[0] }); }
+    else if (W) ok = !!checkWidget(item, v);
     else if (isChoice) ok = checkAnswer(item, v);
-    else if (isMulti) { input = [...multi].sort((a, b) => a - b); if (!input.length) return; ok = checkAnswer(item, input); }
+    else if (isMulti) { input = [...multi].sort((a, b) => a - b); if (!input.length) return; ok = checkAnswer(item, input); Object.assign(inf, { score: multiScore(item, input), max: 6 }); }
     else {
       const empty = slots.findIndex(s => !s.trim());
       if (empty >= 0) { setActive(empty); setKp(true); return; }
       input = slots.join(',');
       ok = checkAnswer(item, input);
     }
+    const end = Date.now();
+    inf.ms = end - t0;
+    if (hs && ok && inf.ms / 1000 > 1.5 * targetSec(item)) inf.slow = true;
+    setTEnd(end); setInfo(inf);
     setRes(ok ? 'ok' : 'no'); setKp(false);
-    onAnswer?.(ok, input);
-  }, [res, disabled, W, isChoice, isMulti, item, multi, slots, onAnswer]);
+    onAnswer?.(ok, input, inf);
+  }, [res, disabled, W, isChoice, isMulti, item, multi, slots, onAnswer, hs, t0]);
+  // 卡住了：先跳过（算错，给出答案，之后错题重做）
+  const skip = () => {
+    if (res) return;
+    const end = Date.now(), inf = { ms: end - t0, skipped: true };
+    setTEnd(end); setInfo(inf); setRes('no'); setKp(false);
+    onAnswer?.(false, null, inf);
+  };
 
   const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!(slots[i] || '').trim() && i !== active) return i; } return -1; };
   const okLabel = n > 1 && nextEmpty() >= 0 ? '下一个' : '确定';
@@ -159,8 +197,18 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const longExp = plain(item.explain).length > 70;
   const filled = isFill && slots.every(s => s.trim());
 
+  const score = info && info.max ? `${item.type === 'steps' ? '这题得' : '得'} ${info.score}/${info.max} 分` : null;
+  const slowLine = info?.slow ? `对了，用时 ${fmtTime(info.ms / 1000)}，目标 ${fmtTime(targetSec(item))}，还不够熟` : null;
   return (
     <div className="q" ref={box}>
+      {hs && (
+        <div className="qmeta">
+          <span className="ql">{meta.label || ''}</span>
+          {!meta.noPts && <span className="qv">{pointsOf(item)} 分</span>}
+          {long && !res && <button type="button" className="qskip" onClick={skip}>先跳过</button>}
+          <Timer t0={t0} stop={tEnd} onLong={() => setLong(true)} />
+        </div>
+      )}
       <div className="stem" onClick={tap} dangerouslySetInnerHTML={{ __html: html }} />
       {item.svg && <div className="diagram" dangerouslySetInnerHTML={{ __html: item.svg }} />}
       {isFill && stem.mode === 'below' && (
@@ -186,6 +234,9 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       {res && (
         <div className={`fb ${res}`}>
           <div className="fb-mark">{res === 'ok' ? '✓' : '✗'}</div>
+          {score && <div className="fb-score">{score}</div>}
+          {slowLine && <div className="fb-slow">{slowLine}</div>}
+          {info?.skipped && <div className="fb-slow">先跳过，过几天再做一遍</div>}
           {answerText && <div className="fb-ans"><Rich inline text={answerText} /></div>}
           {item.explain && (longExp && !showExp
             ? <button type="button" className="link" onClick={() => setShowExp(true)}>看解析</button>
@@ -209,36 +260,56 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   );
 }
 
-// 一个知识点的连续练习：直到掌握（或复习/挑战模式答一题）
-export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStruggle }) {
-  const { st, update } = useApp();
+// 一个知识点的连续练习：直到掌握（或复习/挑战/阶段模式答一题；错题重做连对两题或错一题）
+// mode: learn | review | challenge | redo | phase
+export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStruggle, avoid = null, srcFirst = false }) {
+  const { st, update, graph } = useApp();
   const [item, setItem] = useState(null);
   const [count, setCount] = useState(0);
   const [done, setDone] = useState(false);
+  const runOk = useRef(0);
   const stRef = useRef(st); stRef.current = st;
-  useEffect(() => { let on = true; setDone(false); setCount(0); makeItem(stRef.current, pid, mode).then(i => on && setItem(i)); return () => { on = false; }; }, [pid, mode]);
+  const pickMode = mode === 'redo' || mode === 'phase' ? 'review' : mode;
+  const opts = { avoid, srcFirst };
+  useEffect(() => {
+    let on = true; setDone(false); setCount(0); runOk.current = 0;
+    makeItem(stRef.current, pid, pickMode, opts).then(i => on && setItem(i));
+    return () => { on = false; };
+  }, [pid, mode]); // eslint-disable-line
+  const meta = useMemo(() => {
+    if (!graph) return null;
+    const m = indexGraph(graph).byPoint[pid];
+    const hs = !!m && m.unit.grade >= 10;
+    return { hs, title: m?.title || '', band: bandOf(st, graph) };
+  }, [graph, pid]); // eslint-disable-line
   if (!item) return <Loading />;
   const r = st.pts[pid];
-  const onAnswer = (ok) => {
+  // 卷面上方一行：上课/重做显示出处或题型名；复习、阶段复习只显示出处（交错练习不提示题型）
+  const label = item.src || (mode === 'review' || mode === 'phase' ? '' : meta?.title || '');
+  const onAnswer = (ok, _input, info = {}) => {
     setCount(c => c + 1);
+    // 压轴解答题：目标分还没到压轴档时，第一问做对就算这题达标
+    const okM = ok || (item.type === 'steps' && (item.difficulty || 2) >= 3 && (meta?.band || 1) < 3 && !!info.part1);
+    const recMode = mode === 'challenge' ? 'learn' : mode === 'phase' ? (known(stRef.current, pid) ? 'review' : 'learn') : mode;
     let after;
     update(s => {
       markSeen(s, pid, item.id);
-      after = recordAnswer(s, pid, ok, { mode: mode === 'challenge' ? 'learn' : mode, guess: guessOf(item) });
+      after = recordAnswer(s, pid, okM, { mode: recMode, guess: guessOf(item), slow: !!info.slow, qid: item.gen ? null : item.id, src: !!item.src });
       if (mode === 'challenge') { s.pts[pid].ch = Date.now(); }
     });
-    onResult?.(ok);
-    logEvent({ k: 'ans', pid, q: item.id, ok: ok ? 1 : 0, m: mode, gen: item.gen ? 1 : 0, res: resourceShown || null, d: item.difficulty || 0 });
-    if (mode === 'learn' && after?.s === 'mastered' && r?.s !== 'mastered') setDone(true);
-    if (mode !== 'learn') setDone(true);
+    onResult?.(okM);
+    logEvent({ k: 'ans', pid, q: item.id, ok: okM ? 1 : 0, m: mode, gen: item.gen ? 1 : 0, res: resourceShown || null, d: item.difficulty || 0, ms: info.ms || 0, slow: info.slow ? 1 : 0, sc: info.score ?? null });
+    if (mode === 'learn') { if (after?.s === 'mastered' && r?.s !== 'mastered') setDone(true); }
+    else if (mode === 'redo') { if (!okM) setDone(true); else if (++runOk.current >= 2) setDone(true); }
+    else setDone(true);
   };
-  const next = async () => { setItem(await makeItem(stRef.current, pid, mode)); };
+  const next = async () => { setItem(await makeItem(stRef.current, pid, pickMode, opts)); };
   const pL = r?.pL ?? 0;
   const extras = [];
   if (mode === 'learn' && !done && r?.s === 'mastered') extras.push(<button key="n" type="button" className="link" onClick={() => onDone?.()}>下一课</button>);
   if (mode === 'learn' && !done && count >= 8 && pL < 0.5 && onStruggle) extras.push(<button key="s" type="button" className="link" onClick={onStruggle}>回看讲解</button>);
   return (
-    <Question item={item} onAnswer={onAnswer}
+    <Question item={item} onAnswer={onAnswer} meta={meta ? { ...meta, label } : null}
       onContinue={done ? () => onDone?.() : next}
       continueLabel={done && mode === 'learn' ? '学会了 · 下一课' : '继续'}
       extra={extras.length ? <div className="links">{extras}</div> : null} />

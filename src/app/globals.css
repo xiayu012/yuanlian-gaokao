@@ -204,3 +204,22 @@ body.kp-open .wrap { padding-bottom: 380px; }
 .pslot .ph { color: #9aa5a0; font-weight: 400; font-size: 15px; }
 /* 行内竖排分数比一行高：给它上下留白，免得和上一行、下一行的字叠在一起 */
 .rich .katex .base:has(.mfrac), .stem .katex .base:has(.mfrac), .fb-exp .katex .base:has(.mfrac) { margin: .32em 0; }
+
+/* 卷面一行：出处或题型 · 分值 · 用时（高中） */
+.qmeta { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--mute); margin-bottom: 8px; min-height: 22px; }
+.qmeta .ql { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qmeta .qv { flex: none; }
+.qmeta .tm { flex: none; font-variant-numeric: tabular-nums; min-width: 3.2em; text-align: right; }
+.qskip { flex: none; border: 0; background: none; padding: 4px 2px; color: var(--g); font-size: 13px; text-decoration: underline; cursor: pointer; }
+.fb-score { font-size: 18px; font-weight: 600; margin-top: 6px; }
+.fb-slow { font-size: 15px; color: var(--mute); margin-top: 4px; }
+.kicker { font-size: 13px; color: var(--mute); margin-bottom: 2px; }
+.focus { text-align: center; color: var(--mute); font-size: 15px; margin: -2vh 0 3vh; }
+.h .sub + .sub { margin-left: 8px; }
+
+/* 高中：更像一张试卷，反馈更平静 */
+body.hs[data-fb="ok"], body.hs[data-fb="no"] { --page: #fff; }
+body.hs .stem { font-size: 20px; line-height: 1.7; }
+body.hs .opt { border-radius: 10px; font-size: 18px; min-height: 52px; }
+body.hs .btn { border-radius: 12px; }
+body.hs .fb-mark { font-size: 40px; }

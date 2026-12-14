@@ -1,0 +1,941 @@
+{
+ "unit": "calc",
+ "points": [
+  {
+   "id": "calcp01",
+   "title": "求导计算",
+   "prereq": [],
+   "keywords": [
+    "导数运算法则 求导公式",
+    "复合函数求导 e^kx",
+    "乘法法则 商的求导法则 ln x"
+   ],
+   "lesson": "求导要又快又准：先认清是“和差、乘积、商、复合”哪一种，再套公式。常用的几个：$(x^a)'=ax^{a-1}$，$(e^{kx})'=ke^{kx}$，$(\\ln x)'=\\dfrac1x$，$(uv)'=u'v+uv'$，$\\left(\\dfrac uv\\right)'=\\dfrac{u'v-uv'}{v^2}$。输入时乘号要写出来，如 `x*e^x`，对数写成 `ln(x)`。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$f(x)=x^3-3x^2+2$，则 $f'(x)=$ ____",
+     "answer": "3*x^2-6*x",
+     "answerKind": "expr",
+     "verify": "diff(x**3-3*x**2+2,x)",
+     "explain": "逐项求导：$3x^2-6x$，常数的导数是 $0$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$f(x)=\\dfrac1x$，则 $f'(x)=$ ____",
+     "answer": "-1/x^2",
+     "answerKind": "expr",
+     "verify": "diff(1/x,x)",
+     "explain": "$\\dfrac1x=x^{-1}$，$(x^{-1})'=-x^{-2}=-\\dfrac1{x^2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "$f(x)=\\sqrt x$，则 $f'(x)=$ ____",
+     "answer": "1/(2*sqrt(x))",
+     "answerKind": "expr",
+     "verify": "diff(sqrt(x),x)",
+     "explain": "$\\sqrt x=x^{\\frac12}$，导数为 $\\dfrac12x^{-\\frac12}=\\dfrac1{2\\sqrt x}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "$f(x)=xe^{2x}$，则 $f'(x)=$",
+     "choices": [
+      "$(1+2x)e^{2x}$",
+      "$2xe^{2x}$",
+      "$(1+x)e^{2x}$",
+      "$2e^{2x}$"
+     ],
+     "answer": 0,
+     "explain": "乘法法则：$f'(x)=1\\cdot e^{2x}+x\\cdot2e^{2x}=(1+2x)e^{2x}$。注意 $(e^{2x})'=2e^{2x}$，系数 $2$ 不能丢。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "$f(x)=\\dfrac{\\ln x}{x}$，则 $f'(x)=$",
+     "choices": [
+      "$\\dfrac{\\ln x-1}{x^2}$",
+      "$\\dfrac{1-\\ln x}{x^2}$",
+      "$\\dfrac1{x^2}$",
+      "$\\dfrac{1+\\ln x}{x^2}$"
+     ],
+     "answer": 1,
+     "explain": "商的法则：$f'(x)=\\dfrac{\\frac1x\\cdot x-\\ln x\\cdot1}{x^2}=\\dfrac{1-\\ln x}{x^2}$。分子是“上导下不导减去上不导下导”。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "$f(x)=e^{2x}+x^2$，则 $f'(0)=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "diff(exp(2*x)+x**2,x).subs(x,0)",
+     "explain": "$f'(x)=2e^{2x}+2x$，$f'(0)=2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "$f(x)=x\\ln x$，则 $f'(e)=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "diff(x*log(x),x).subs(x,E)",
+     "explain": "$f'(x)=\\ln x+1$，$f'(e)=1+1=2$。",
+     "difficulty": 2
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$f(x)={a}x^3{bs}x^2{cs}x$，则 $f'(x)=$ ____",
+     "vars": {
+      "a": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3,
+        4
+       ]
+      },
+      "b": {
+       "choose": [
+        -5,
+        -4,
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "c": {
+       "choose": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     },
+     "let": {
+      "bs": "concat(b > 0 ? \"+\" : \"\", string(b))",
+      "cs": "concat(c > 0 ? \"+\" : \"\", string(c))",
+      "A": "3*a",
+      "B": "2*b"
+     },
+     "answer": "concat(string(A), \"*x^2\", B > 0 ? \"+\" : \"\", string(B), \"*x\", c > 0 ? \"+\" : \"\", string(c))",
+     "answerKind": "expr",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "$f(x)={c}\\sqrt x$，则 $f'({m})=$ ____",
+     "vars": {
+      "c": [
+       2,
+       9
+      ],
+      "k": [
+       1,
+       5
+      ]
+     },
+     "let": {
+      "m": "k^2"
+     },
+     "answer": "c/(2*k)",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "$f(x)=(x+{a})e^{{k}x}$，则 $f'(0)=$ ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3
+       ]
+      }
+     },
+     "answer": "1 + k*a",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t4",
+     "stem": "$f(x)={a}\\ln x+\\dfrac{{b}}{ x}$，则 $f'({m})=$ ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "m": [
+       2,
+       5
+      ]
+     },
+     "answer": "a/m - b/m^2",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "calcp02",
+   "title": "韦达定理联立计算",
+   "prereq": [],
+   "keywords": [
+    "直线与椭圆联立 韦达定理",
+    "x1+x2 x1x2 判别式 计算",
+    "直线与抛物线联立 消元"
+   ],
+   "lesson": "圆锥曲线大题的第一步几乎都是“联立—消元—韦达”。把 $y=kx+m$ 代入曲线方程，先去分母整理成 $Ax^2+Bx+C=0$，再写 $\\Delta=B^2-4AC>0$，$x_1+x_2=-\\dfrac BA$，$x_1x_2=\\dfrac CA$。例：$y=x+1$ 代入 $\\dfrac{x^2}4+\\dfrac{y^2}3=1$，两边乘 $12$ 得 $7x^2+8x-8=0$，所以 $x_1+x_2=-\\dfrac87$，$x_1x_2=-\\dfrac87$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "直线 $y=x+1$ 与椭圆 $\\dfrac{x^2}4+\\dfrac{y^2}3=1$ 交于两点，横坐标为 $x_1,x_2$，则 $x_1+x_2$、$x_1x_2$ 依次为 ____",
+     "answer": "-8/7,-8/7",
+     "answerKind": "tuple",
+     "verify": "[Rational(-8,7), Rational(-8,7)]",
+     "explain": "两边乘 $12$：$3x^2+4(x+1)^2=12$，即 $7x^2+8x-8=0$，所以 $x_1+x_2=-\\dfrac87$，$x_1x_2=-\\dfrac87$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "直线 $y=x-1$ 与抛物线 $y^2=4x$ 交于 $A(x_1,y_1),B(x_2,y_2)$，则 $x_1+x_2=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6",
+     "explain": "代入得 $(x-1)^2=4x$，即 $x^2-6x+1=0$，$x_1+x_2=6$。（直线过焦点 $(1,0)$，弦长 $x_1+x_2+2=8$。）",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "直线 $y=x-2$ 与抛物线 $y^2=4x$ 交于 $A(x_1,y_1),B(x_2,y_2)$，则 $y_1y_2=$ ____",
+     "answer": "-8",
+     "answerKind": "number",
+     "verify": "-8",
+     "explain": "消去 $x$：$x=y+2$，代入得 $y^2-4y-8=0$，所以 $y_1y_2=-8$。也可以先求 $x_1x_2=4$，$x_1+x_2=8$，$y_1y_2=(x_1-2)(x_2-2)=4-16+4=-8$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "直线 $y=x+m$ 与椭圆 $\\dfrac{x^2}3+y^2=1$ 有两个不同的交点，则 $m$ 的取值范围是 ____",
+     "answer": "(-2,2)",
+     "answerKind": "interval",
+     "explain": "两边乘 $3$：$x^2+3(x+m)^2=3$，即 $4x^2+6mx+3m^2-3=0$。$\\Delta=36m^2-16(3m^2-3)=48-12m^2>0$，所以 $-2<m<2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "直线 $y=kx+2$ 与椭圆 $\\dfrac{x^2}4+\\dfrac{y^2}3=1$ 有两个不同的交点，则 $k$ 的取值范围是 ____",
+     "answer": "(-∞,-1/2)∪(1/2,+∞)",
+     "answerKind": "interval",
+     "explain": "两边乘 $12$：$(3+4k^2)x^2+16kx+4=0$，$\\Delta=256k^2-16(3+4k^2)=192k^2-48>0$，$k^2>\\dfrac14$，所以 $k<-\\dfrac12$ 或 $k>\\dfrac12$。",
+     "difficulty": 2
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "直线 $y={k}x+{m}$ 与椭圆 $\\dfrac{x^2}{{A}}+\\dfrac{y^2}{{B}}=1$ 交于两点，横坐标为 $x_1,x_2$，则 $x_1+x_2$、$x_1x_2$ 依次为 ____（两个答案用逗号隔开）",
+     "vars": {
+      "A": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+       ]
+      },
+      "B": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "k": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3
+       ]
+      },
+      "m": [
+       1,
+       4
+      ]
+     },
+     "where": "A != B and m^2 < A*k^2 + B",
+     "let": {
+      "D": "B + A*k^2"
+     },
+     "answer": [
+      "-2*A*k*m/D",
+      "A*(m^2 - B)/D"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2
+    },
+    {
+     "id": "t2",
+     "stem": "直线 $y={kd}x{ms}$ 与抛物线 $y^2={P}x$ 交于两点，横坐标为 $x_1,x_2$，则 $x_1+x_2$、$x_1x_2$ 依次为 ____（两个答案用逗号隔开）",
+     "vars": {
+      "k": [
+       1,
+       3
+      ],
+      "m": [
+       -4,
+       4
+      ],
+      "P": {
+       "choose": [
+        2,
+        4,
+        6,
+        8
+       ]
+      }
+     },
+     "where": "m != 0 and P > 4*k*m",
+     "let": {
+      "kd": "k == 1 ? \"\" : string(k)",
+      "ms": "concat(m > 0 ? \"+\" : \"\", string(m))"
+     },
+     "answer": [
+      "(P - 2*k*m)/k^2",
+      "m^2/k^2"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "把直线 $y={k}x+{m}$ 代入椭圆 $\\dfrac{x^2}{{A}}+\\dfrac{y^2}{{B}}=1$，两边同乘 ${AB}$ 去分母，整理成关于 $x$ 的一元二次方程，它的判别式 $\\Delta=$ ____",
+     "vars": {
+      "A": {
+       "choose": [
+        2,
+        3,
+        4,
+        6
+       ]
+      },
+      "B": {
+       "choose": [
+        2,
+        3,
+        5
+       ]
+      },
+      "k": {
+       "choose": [
+        -2,
+        2,
+        3
+       ]
+      },
+      "m": [
+       1,
+       3
+      ]
+     },
+     "where": "A != B",
+     "let": {
+      "AB": "A*B"
+     },
+     "answer": "4*A*B*(A*k^2 + B - m^2)",
+     "answerKind": "number",
+     "difficulty": 3
+    }
+   ]
+  },
+  {
+   "id": "calcp03",
+   "title": "三角化简与求值",
+   "prereq": [],
+   "keywords": [
+    "特殊角三角函数值",
+    "二倍角公式 求值",
+    "辅助角公式 最值"
+   ],
+   "lesson": "三角计算靠三组公式：特殊角的值；二倍角 $\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$，$\\cos2\\alpha=1-2\\sin^2\\alpha=2\\cos^2\\alpha-1$；辅助角 $a\\sin x+b\\cos x=\\sqrt{a^2+b^2}\\sin(x+\\varphi)$。已知 $\\tan\\alpha$ 求 $\\sin2\\alpha$ 时用“除以 $1$”：$\\sin2\\alpha=\\dfrac{2\\tan\\alpha}{1+\\tan^2\\alpha}$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$\\sin15^\\circ\\cos15^\\circ=$ ____",
+     "answer": "1/4",
+     "answerKind": "number",
+     "verify": "sin(pi/12)*cos(pi/12)",
+     "explain": "$\\sin15^\\circ\\cos15^\\circ=\\dfrac12\\sin30^\\circ=\\dfrac14$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$\\cos^2\\dfrac{\\pi}8-\\sin^2\\dfrac{\\pi}8=$ ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "cos(pi/4)",
+     "explain": "二倍角：$\\cos^2\\alpha-\\sin^2\\alpha=\\cos2\\alpha=\\cos\\dfrac\\pi4=\\dfrac{\\sqrt2}2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "已知 $\\tan\\alpha=2$，则 $\\sin2\\alpha=$ ____",
+     "answer": "4/5",
+     "answerKind": "number",
+     "verify": "Rational(4,5)",
+     "explain": "$\\sin2\\alpha=\\dfrac{2\\sin\\alpha\\cos\\alpha}{\\sin^2\\alpha+\\cos^2\\alpha}=\\dfrac{2\\tan\\alpha}{1+\\tan^2\\alpha}=\\dfrac45$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "已知 $\\sin\\alpha=\\dfrac13$，则 $\\cos2\\alpha=$ ____",
+     "answer": "7/9",
+     "answerKind": "number",
+     "verify": "1-2*Rational(1,9)",
+     "explain": "$\\cos2\\alpha=1-2\\sin^2\\alpha=1-\\dfrac29=\\dfrac79$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "$\\sqrt3\\sin x+\\cos x$ 可以化为",
+     "choices": [
+      "$2\\sin\\left(x+\\dfrac\\pi6\\right)$",
+      "$2\\sin\\left(x+\\dfrac\\pi3\\right)$",
+      "$2\\cos\\left(x+\\dfrac\\pi6\\right)$",
+      "$\\sqrt3\\sin\\left(x+\\dfrac\\pi6\\right)$"
+     ],
+     "answer": 0,
+     "explain": "提出 $\\sqrt{3+1}=2$：$2\\left(\\dfrac{\\sqrt3}2\\sin x+\\dfrac12\\cos x\\right)=2\\sin\\left(x+\\dfrac\\pi6\\right)$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "函数 $f(x)=3\\sin x+4\\cos x$ 的最大值为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "sqrt(3**2+4**2)",
+     "explain": "辅助角公式：$f(x)=5\\sin(x+\\varphi)$，最大值 $\\sqrt{3^2+4^2}=5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "$\\cos\\dfrac{2\\pi}3+\\tan\\dfrac{\\pi}4=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "cos(2*pi/3)+tan(pi/4)",
+     "explain": "$\\cos\\dfrac{2\\pi}3=-\\dfrac12$，$\\tan\\dfrac\\pi4=1$，和为 $\\dfrac12$。",
+     "difficulty": 1
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "已知 $\\tan\\alpha=\\dfrac{{p}}{{q}}$，则 $\\sin2\\alpha=$ ____",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "q": [
+       2,
+       7
+      ]
+     },
+     "where": "gcd(p, q) == 1",
+     "answer": "2*p*q/(p^2 + q^2)",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t2",
+     "stem": "已知 $\\sin\\alpha=\\dfrac{{p}}{{q}}$，则 $\\cos2\\alpha=$ ____",
+     "vars": {
+      "p": [
+       1,
+       4
+      ],
+      "q": [
+       2,
+       7
+      ]
+     },
+     "where": "p < q and gcd(p, q) == 1",
+     "answer": "1 - 2*p^2/q^2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "函数 $f(x)={a}\\sin x+{b}\\cos x$ 的最大值为 ____",
+     "vars": {
+      "u": [
+       2,
+       4
+      ],
+      "v": [
+       1,
+       3
+      ]
+     },
+     "where": "u > v",
+     "let": {
+      "a": "u^2 - v^2",
+      "b": "2*u*v"
+     },
+     "answer": "u^2 + v^2",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t4",
+     "stem": "已知 $\\tan\\alpha=\\dfrac{{p}}{{q}}$，则 $\\tan\\left(\\alpha+\\dfrac\\pi4\\right)=$ ____",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "q": [
+       2,
+       7
+      ]
+     },
+     "where": "p != q and gcd(p, q) == 1",
+     "answer": "(q + p)/(q - p)",
+     "answerKind": "number",
+     "difficulty": 2
+    }
+   ]
+  },
+  {
+   "id": "calcp04",
+   "title": "指数与对数运算",
+   "prereq": [],
+   "keywords": [
+    "指数幂运算 分数指数幂",
+    "对数运算法则 换底公式",
+    "对数恒等式 lg2+lg5"
+   ],
+   "lesson": "指数：$a^{\\frac mn}=\\sqrt[n]{a^m}$，$a^{-r}=\\dfrac1{a^r}$，先把底数写成幂再算。对数：$\\log_aM+\\log_aN=\\log_a(MN)$，$a^{\\log_aN}=N$，换底 $\\log_ab\\cdot\\log_bc=\\log_ac$，常用 $\\lg2+\\lg5=1$。例：$8^{\\frac23}=(2^3)^{\\frac23}=4$；$\\log_23\\cdot\\log_34=\\log_24=2$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$\\log_28+\\lg100=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "log(8,2)+log(100,10)",
+     "explain": "$\\log_28=3$，$\\lg100=2$，和为 $5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$2^{\\log_23}+\\log_39=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "3+log(9,3)",
+     "explain": "对数恒等式 $2^{\\log_23}=3$，$\\log_39=2$，和为 $5$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "$8^{\\frac23}+\\left(\\dfrac14\\right)^{-\\frac12}=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "8**Rational(2,3)+Rational(1,4)**Rational(-1,2)",
+     "explain": "$8^{\\frac23}=(2^3)^{\\frac23}=4$，$\\left(\\dfrac14\\right)^{-\\frac12}=4^{\\frac12}=2$，和为 $6$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "$\\log_23\\cdot\\log_34=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "log(3,2)*log(4,3)",
+     "explain": "换底：$\\dfrac{\\lg3}{\\lg2}\\cdot\\dfrac{\\lg4}{\\lg3}=\\dfrac{\\lg4}{\\lg2}=2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "$\\lg25+2\\lg2=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "log(25,10)+2*log(2,10)",
+     "explain": "$2\\lg2=\\lg4$，$\\lg25+\\lg4=\\lg100=2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "方程 $2^{x+1}=16$ 的解为 $x=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(Eq(2**(x+1),16),x)[0]",
+     "explain": "$16=2^4$，所以 $x+1=4$，$x=3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "$\\log_2x=-1$，则 $x=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Rational(1,2)",
+     "explain": "$x=2^{-1}=\\dfrac12$。",
+     "difficulty": 1
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$\\log_{{b}}{N}+{b}^{\\log_{{b}}{c}}=$ ____",
+     "vars": {
+      "b": {
+       "choose": [
+        2,
+        3,
+        5
+       ]
+      },
+      "k": [
+       2,
+       4
+      ],
+      "c": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "N": "b^k"
+     },
+     "answer": "k + c",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "${N}^{\\frac{{p}}{{q}}}=$ ____",
+     "vars": {
+      "r": [
+       2,
+       4
+      ],
+      "q": {
+       "choose": [
+        2,
+        3
+       ]
+      },
+      "p": [
+       1,
+       3
+      ]
+     },
+     "where": "gcd(p, q) == 1",
+     "let": {
+      "N": "r^q"
+     },
+     "answer": "r^p",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t3",
+     "stem": "$\\log_{{a}}{b}\\cdot\\log_{{b}}{c}=$ ____",
+     "vars": {
+      "a": {
+       "choose": [
+        2,
+        3
+       ]
+      },
+      "b": {
+       "choose": [
+        5,
+        6,
+        7
+       ]
+      },
+      "k": [
+       2,
+       5
+      ]
+     },
+     "let": {
+      "c": "a^k"
+     },
+     "answer": "k",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t4",
+     "stem": "$\\lg{u}+\\lg{v}=$ ____",
+     "vars": {
+      "i": [
+       1,
+       3
+      ],
+      "j": [
+       0,
+       2
+      ]
+     },
+     "let": {
+      "u": "2^i",
+      "v": "5^i * 10^j"
+     },
+     "answer": "i + j",
+     "answerKind": "number",
+     "difficulty": 1
+    }
+   ]
+  },
+  {
+   "id": "calcp05",
+   "title": "分式根式运算与一元二次不等式",
+   "prereq": [],
+   "keywords": [
+    "分母有理化 根式化简",
+    "一元二次不等式 解集",
+    "分式不等式 解法"
+   ],
+   "lesson": "根式：分母有理化乘“共轭式”，如 $\\dfrac1{\\sqrt2-1}=\\sqrt2+1$；化简 $\\sqrt{12}=2\\sqrt3$。一元二次不等式：先把二次项系数化正，求出两根，“大于取两边、小于取中间”。分式不等式 $\\dfrac{x-1}{x+2}\\le0$ 化成 $(x-1)(x+2)\\le0$ 且 $x\\ne-2$。",
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$\\dfrac1{\\sqrt2-1}-\\sqrt2=$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1/(sqrt(2)-1)-sqrt(2)",
+     "explain": "有理化：$\\dfrac1{\\sqrt2-1}=\\sqrt2+1$，减去 $\\sqrt2$ 得 $1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "$(\\sqrt3+1)^2-2\\sqrt3=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "(sqrt(3)+1)**2-2*sqrt(3)",
+     "explain": "$(\\sqrt3+1)^2=4+2\\sqrt3$，减去 $2\\sqrt3$ 得 $4$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "不等式 $x^2-3x-4<0$ 的解集是 ____",
+     "answer": "(-1,4)",
+     "answerKind": "interval",
+     "explain": "$(x+1)(x-4)<0$，小于取中间：$-1<x<4$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "不等式 $x^2+x-6\\geqslant0$ 的解集是 ____",
+     "answer": "(-∞,-3]∪[2,+∞)",
+     "answerKind": "interval",
+     "explain": "$(x+3)(x-2)\\ge0$，大于取两边：$x\\le-3$ 或 $x\\ge2$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "不等式 $\\dfrac{x-1}{x+2}\\leqslant0$ 的解集是 ____",
+     "answer": "(-2,1]",
+     "answerKind": "interval",
+     "explain": "等价于 $(x-1)(x+2)\\le0$ 且 $x\\ne-2$，所以 $-2<x\\le1$。分母不能为 $0$，$-2$ 取不到。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "不等式 $2x^2-5x+2>0$ 的解集是 ____",
+     "answer": "(-∞,1/2)∪(2,+∞)",
+     "answerKind": "interval",
+     "explain": "$(2x-1)(x-2)>0$，两根 $\\dfrac12,2$，大于取两边。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "化简：$\\dfrac1{x-1}-\\dfrac2{x^2-1}=$ ____",
+     "answer": "1/(x+1)",
+     "answerKind": "expr",
+     "verify": "simplify(1/(x-1)-2/(x**2-1))",
+     "explain": "通分：$\\dfrac{x+1-2}{(x-1)(x+1)}=\\dfrac{x-1}{(x-1)(x+1)}=\\dfrac1{x+1}$。",
+     "difficulty": 2
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$\\dfrac{{a}}{{b}}+\\dfrac{{c}}{{d}}=$ ____",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       2,
+       12
+      ],
+      "c": [
+       1,
+       9
+      ],
+      "d": [
+       2,
+       12
+      ]
+     },
+     "where": "b != d and gcd(a, b) == 1 and gcd(c, d) == 1",
+     "answer": "a/b + c/d",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t2",
+     "stem": "$\\dfrac{{k}}{\\sqrt{{n}}+\\sqrt{{m}}}=$ ____",
+     "vars": {
+      "n": {
+       "choose": [
+        3,
+        5,
+        6,
+        7,
+        10,
+        11,
+        13
+       ]
+      },
+      "m": {
+       "choose": [
+        2,
+        3,
+        5,
+        6,
+        7
+       ]
+      }
+     },
+     "where": "n > m",
+     "let": {
+      "k": "n - m"
+     },
+     "answer": "concat(\"sqrt(\", string(n), \")-sqrt(\", string(m), \")\")",
+     "answerKind": "number",
+     "difficulty": 2
+    },
+    {
+     "id": "t3",
+     "stem": "$\\sqrt{{N}}+\\sqrt{{M}}=$ ____（化成最简根式）",
+     "vars": {
+      "p": [
+       1,
+       4
+      ],
+      "q": [
+       2,
+       5
+      ],
+      "s": {
+       "choose": [
+        2,
+        3,
+        5,
+        6,
+        7
+       ]
+      }
+     },
+     "where": "p != q",
+     "let": {
+      "N": "p^2*s",
+      "M": "q^2*s"
+     },
+     "answer": "concat(string(p + q), \"*sqrt(\", string(s), \")\")",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "t4",
+     "stem": "不等式 $x^2-{s}x+{p}<0$ 的解集为 $(\\alpha,\\beta)$，则 $\\alpha,\\beta$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "r1": [
+       1,
+       6
+      ],
+      "r2": [
+       2,
+       9
+      ]
+     },
+     "where": "r1 < r2",
+     "let": {
+      "s": "r1 + r2",
+      "p": "r1*r2"
+     },
+     "answer": [
+      "r1",
+      "r2"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 1
+    }
+   ]
+  }
+ ]
+}

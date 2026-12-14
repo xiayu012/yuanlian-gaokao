@@ -11,9 +11,13 @@ export function normalize(s) {
     .replace(/[×·]/g, '*').replace(/÷/g, '/').replace(/[−–—]/g, '-').replace(/＋/g, '+').replace(/／/g, '/')
     .replace(/π/g, 'pi').replace(/²/g, '^2').replace(/³/g, '^3').replace(/\s+/g, '')
     .replace(/^[a-zA-Z]\s*=/, '') // "x=5" → "5"
+    .replace(/ln(\d+(?:\.\d+)?|[a-z])(?![a-z(])/g, 'ln($1)') // ln2、lnx → ln(2)、ln(x)
     .replace(/ln\(/g, 'log('); // ln 就是 mathjs 的 log
   t = t.replace(/√\(/g, 'sqrt(').replace(/√([0-9.]+|[a-z])/g, 'sqrt($1)');
   t = t.replace(/(\d)(pi|sqrt|[a-z(])/g, '$1*$2').replace(/\)(\d|[a-z(])/g, ')*$1');
+  // 单个字母后面跟括号或 e^ 是乘法：n(n-1)、x(x+1)、xe^x（sin(、log( 这类函数名是多个字母，不受影响）
+  t = t.replace(/(^|[^a-z])([a-z])(?=\()/g, '$1$2*').replace(/(^|[^a-z])([a-df-z])e(?=\^)/g, '$1$2*e')
+    .replace(/(^|[^a-z])([a-z])(?=(log|sin|cos|tan|sqrt|pi)\b|(log|sin|cos|tan|sqrt)\()/g, '$1$2*');
   return t;
 }
 function num(s) {
@@ -58,8 +62,17 @@ export function checkAnswer(item, input) {
     if (kind === 'expr') {
       const ea = math.compile(normalize(input)), eb = math.compile(normalize(item.answer));
       const vars = ['x', 'y', 'z', 'a', 'b', 'n', 't', 'm', 'k'];
+      let bad = false;
       for (let i = 0; i < 6; i++) {
         const scope = {}; vars.forEach((v, j) => scope[v] = 0.37 + i * 0.71 + j * 0.13);
+        const va = ea.evaluate(scope), vb = eb.evaluate(scope);
+        if (typeof vb !== 'number' || !isFinite(vb)) { bad = true; break; } // 如 (-1/2)^(n-1) 在非整数处不是实数
+        if (!close(Number(va), Number(vb))) return false;
+      }
+      if (!bad) return true;
+      // 改用正整数代入（数列通项）
+      for (let i = 1; i <= 6; i++) {
+        const scope = {}; vars.forEach((v, j) => scope[v] = i + (v === 'n' ? 0 : j + 1));
         const va = ea.evaluate(scope), vb = eb.evaluate(scope);
         if (!close(Number(va), Number(vb))) return false;
       }

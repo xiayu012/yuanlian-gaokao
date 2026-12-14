@@ -20,13 +20,15 @@ export function indexGraph(graph) {
   for (const u of graph.units) {
     byUnit[u.id] = u;
     u.points.forEach((p, i) => {
-      const rec = { id: p.id, title: p.title, unit: u, i, seq: order.length };
+      const rec = { id: p.id, title: p.title, unit: u, i, seq: order.length, kind: p.kind || 'point', band: p.band || 1, nsrc: p.nsrc || 0 };
       order.push(rec); byPoint[p.id] = { ...rec, prereq: p.prereq || [], nq: p.nq, nt: p.nt };
     });
   }
   graph._idx = { order, byPoint, byUnit };
   return graph._idx;
 }
+export const unitOf = pid => String(pid).replace(/[pt]\d+$/, '');
+export const isType = pid => /t\d+$/.test(pid);
 export function prereqsOf(graph, pid) {
   const { byPoint, byUnit } = indexGraph(graph);
   const p = byPoint[pid];
@@ -48,13 +50,34 @@ function bkt(pL, correct, guess) {
 }
 
 // 记录一次作答。mode: learn | review | challenge | placement
-export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = Date.now() } = {}) {
+// slow：答对了但明显超时（还不够熟）——算对，但证据弱、不延长间隔。qid：题目 id（错题重做用）。unit+src：真题作答（校准预测分）
+export const REDO_DAYS = [3, 21, 90];
+export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = Date.now(), slow = false, qid = null, src = false } = {}) {
   const r = rec(st, pid);
-  r.n++; if (correct) { r.ok++; r.run++; } else r.run = 0;
+  if (slow && correct) guess = Math.max(guess, 0.5);
+  r.n++; if (correct) { r.ok++; if (!slow) r.run++; } else r.run = 0;
   r.last = now;
-  if (mode === 'review') {
+  if (src) { const re = (st.real = st.real || {}); const u = unitOf(pid); const x = re[u] || (re[u] = { n: 0, ok: 0 }); x.n++; if (correct) x.ok++; }
+  if (mode !== 'placement' && mode !== 'redo' && !correct) {
+    const w = (st.wrong = st.wrong || {});
+    w[pid] = { due: now + REDO_DAYS[0] * DAY, k: 0, run: 0, q: qid };
+  }
+  if (mode === 'redo') {
+    // 错题闭卷重做：连对两次才过关，间隔 3 天 → 3 周 → 3 个月，三关都过就移出错题本
+    r.pL = bkt(r.pL, correct, guess);
+    const w = st.wrong?.[pid];
+    if (w) {
+      if (correct) {
+        w.run++;
+        if (w.run >= 2) { w.k++; w.run = 0; if (w.k >= REDO_DAYS.length) delete st.wrong[pid]; else w.due = now + REDO_DAYS[w.k] * DAY; }
+      } else { w.k = 0; w.run = 0; w.due = now + REDO_DAYS[0] * DAY; if (qid) w.q = qid; }
+    }
+  } else if (mode === 'review') {
     const k = r.rv?.k ?? 0;
-    if (correct) {
+    if (correct && slow) {
+      r.pL = Math.min(0.995, bkt(r.pL, true, guess));
+      r.rv = { k, due: now + INTERVALS[k] * DAY };
+    } else if (correct) {
       const nk = Math.min(k + 1, INTERVALS.length - 1);
       r.rv = { k: nk, due: now + INTERVALS[nk] * DAY };
       r.pL = Math.min(0.995, bkt(r.pL, true, guess));
@@ -79,7 +102,7 @@ export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', n
   return r;
 }
 
-function dayKey(t) { const d = new Date(t + 8 * 3600000); return d.toISOString().slice(0, 10); } // 北京时间
+export function dayKey(t) { const d = new Date(t + 8 * 3600000); return d.toISOString().slice(0, 10); } // 北京时间
 function touchStreak(st, now) {
   const k = dayKey(now), s = st.streak;
   if (s.last === k) return;
@@ -88,11 +111,19 @@ function touchStreak(st, now) {
 }
 
 // ---------- 主线 ----------
-export function nextLesson(st, graph) {
+// band：只学到自己分数段需要的题型（压轴技巧等目标分上来了再学）
+export function nextLesson(st, graph, band = bandOf(st, graph)) {
   const { order } = indexGraph(graph);
-  for (const p of order) if (!known(st, p.id)) return p;
+  for (const p of order) if (!known(st, p.id) && !(p.kind === 'type' && p.band > band)) return p;
   return null;
 }
+// 分数段（不用学生自己选）：按预测分自动定，目标 ≈ 预测分 + 20
+export function bandOf(st, graph) {
+  if (!st?.placedAt) return 1;
+  const m = predictScore(st, graph).mid;
+  return m < 80 ? 1 : m < 100 ? 2 : 3;
+}
+export const BAND_FOCUS = ['', '先拿稳选择、填空和大题第一问', '把解三角形、立体几何、概率统计大题拿满', '攻导数和圆锥曲线压轴题'];
 export function dueReviews(st, now = Date.now(), limit = 50) {
   return Object.entries(st.pts)
     .filter(([, r]) => r.rv && r.rv.due <= now && (r.s === 'mastered' || r.s === 'placed'))
@@ -170,8 +201,10 @@ export function buildTimetable(st, graph, days = 14, now = Date.now()) {
   let d = startOfDay(from);
   const adv = () => { do { d += DAY; } while (isWeekend(d)); };
   if (isWeekend(d)) adv();
+  const band = bandOf(st, graph);
   for (const p of order) {
     if (p.unit.seq < (st.startSeq || 0)) continue;
+    if (p.kind === 'type' && p.band > band) continue;
     const periods = Math.max(1, Math.round(p.unit.hours / p.unit.points.length));
     for (let k = 0; k < periods; k++) { slots.push({ date: d, pid: p.id, part: k + 1, of: periods }); adv(); }
     if (slots.length > 900) break;
@@ -180,7 +213,7 @@ export function buildTimetable(st, graph, days = 14, now = Date.now()) {
   const todaySlot = slots.find(s => s.date >= today) || null;
   const upcoming = slots.filter(s => s.date >= today && s.date < today + days * DAY);
   // 落后/超前多少节：按学校进度今天该到的位置 vs 实际主线位置
-  const next = nextLesson(st, graph);
+  const next = nextLesson(st, graph, band);
   const expectedIdx = slots.findIndex(s => s.date >= today);
   const actualIdx = next ? slots.findIndex(s => s.pid === next.id) : slots.length;
   const lead = expectedIdx < 0 || actualIdx < 0 ? 0 : actualIdx - expectedIdx;
@@ -198,8 +231,13 @@ export function predictScore(st, graph) {
     if (!u.gaokao) continue;
     let m = 0, ev = 0;
     // 定级时推断"会"的点（placed）不算分，复习中亲手做对确认后才算——分数只能靠真实作答涨
-    for (const p of u.points) { const r = st.pts[p.id]; m += r && r.s !== 'new' && r.s !== 'placed' ? r.pL : 0; ev += r ? r.n : 0; }
-    m /= u.points.length;
+    // 题型课按 2 倍权重算（高考提分主要靠题型）
+    let wsum = 0;
+    for (const p of u.points) { const w = p.kind === 'type' ? 2 : 1; const r = st.pts[p.id]; m += w * (r && r.s !== 'new' && r.s !== 'placed' ? r.pL : 0); wsum += w; ev += r ? r.n : 0; }
+    m /= wsum || 1;
+    // 用真题作答校准：做过 3 道以上真题后，掌握度掺进真题正确率
+    const re = st.real?.[u.id];
+    if (re && re.n >= 3) m = 0.6 * m + 0.4 * (re.ok + 1) / (re.n + 2);
     const s = u.gaokao * m;
     const unc = u.gaokao * Math.min(m, 1 - m + 0.1) * (0.6 / Math.sqrt(1 + ev / 4));
     mid += s; spread += unc * unc;
@@ -212,7 +250,7 @@ export function predictScore(st, graph) {
 
 // ---------- 出题 ----------
 // 根据掌握度选难度；优先没做过的题；计算类知识点混入模板生成的新题（无限练习）
-export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn' } = {}) {
+export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn', avoid = null, srcFirst = false } = {}) {
   const p = unitData.points.find(x => x.id === pid);
   const r = st.pts[pid];
   const target = mode === 'challenge' ? 3 : !r || r.pL < 0.4 ? 1 : r.pL < 0.8 ? 2 : 3;
@@ -229,7 +267,12 @@ export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn' 
   const exQ = new Set(p.questions.filter(q => q.ex).map(q => q.id));
   // 和课上例题一模一样的题，上课练习时排在没做过的题后面（复习时照常出）
   const exPen = id => (mode === 'learn' && exQ.has(id) ? 30 : 0);
-  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) + exPen(it.id) : 0.5 + countRecent(seen, it.id) * 2) + rnd();
+  // 题型课：留最后一步的例题，上课时第一个出
+  const leadQ = new Set(p.questions.filter(q => q.lead).map(q => q.id));
+  const leadBonus = id => (mode === 'learn' && leadQ.has(id) && !seen.includes(id) ? -100 : 0);
+  const srcQ = new Set(p.questions.filter(q => q.src).map(q => q.id));
+  const extra = id => leadBonus(id) + (avoid && id === avoid ? 80 : 0) + (srcFirst && !srcQ.has(id) ? 40 : 0) + (mode !== 'learn' && leadQ.has(id) ? 20 : 0);
+  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) + exPen(it.id) + extra(it.id) : 0.5 + countRecent(seen, it.id) * 2 + (srcFirst ? 40 : 0)) + rnd();
   pool.sort((a, b) => score(a) - score(b));
   return pool[0];
 }
@@ -238,4 +281,112 @@ export function markSeen(st, pid, itemId) {
   const all = st.seen || (st.seen = {});
   const s = all[pid] || (all[pid] = []);
   s.push(itemId); if (s.length > 40) s.shift();
+}
+
+// ---------- 一条流水线：系统决定下一步 ----------
+// 学生只点"继续"。今天的计划：错题重做 → 到期复习（交错、每天最多 10 题）→ 计算（高中每天一组）→ 一节新课 → 一道难题 →
+// "今天的任务完成了"（只出现一次）→ 之后继续上新课。新课学完了（或高三）进入一轮/二轮/三轮。
+export const REVIEWS_PER_DAY = 10;
+export function dayState(st, now = Date.now()) {
+  const k = dayKey(now);
+  if (!st.day || st.day.k !== k) st.day = { k, rv: 0, calc: 0, les: 0, ch: 0, done: 0, ph: 0 };
+  return st.day;
+}
+export function dueRedos(st, now = Date.now(), graph = null) {
+  const idx = graph ? indexGraph(graph).byPoint : null;
+  return Object.entries(st.wrong || {}).filter(([id, w]) => w.due <= now && (!idx || idx[id])).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
+}
+// 交错复习：按单元轮流取，不连着出同一章
+export function interleave(pids, graph) {
+  const { byPoint } = indexGraph(graph);
+  const groups = new Map();
+  for (const id of pids) { const u = byPoint[id]?.unit.id || unitOf(id); if (!groups.has(u)) groups.set(u, []); groups.get(u).push(id); }
+  const lists = [...groups.values()], out = [];
+  for (let i = 0; lists.some(l => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
+  return out;
+}
+export function bjMonth(now) { return new Date(now + 8 * 3600000).getUTCMonth() + 1; }
+// 高三阶段：9~2 月一轮（按章复习），3~4 月二轮（专题：题型交错），5~6 月三轮（真题限时）；7~8 月按一轮
+export function seniorPhase(now = Date.now()) {
+  const m = bjMonth(now);
+  return m >= 3 && m <= 4 ? 2 : m >= 5 && m <= 6 ? 3 : 1;
+}
+export const PHASE_NAMES = ['', '一轮复习', '二轮专题', '三轮真题'];
+const hsGaokao = u => u.grade >= 10 && (u.gaokao || 0) > 0;
+function phasePick(st, graph, phase, now, band = 3) {
+  const { order } = indexGraph(graph);
+  const ph = (st.phase = st.phase || {});
+  if (ph.p !== phase) { ph.p = phase; ph.seen = {}; }
+  let pool = order.filter(p => hsGaokao(p.unit) && !(p.kind === 'type' && p.band > band));
+  if (phase === 2) { const t = pool.filter(p => p.kind === 'type'); if (t.length) pool = t; }
+  if (phase === 3) { const t = pool.filter(p => p.nsrc > 0); if (t.length) pool = t; else { const ty = pool.filter(p => p.kind === 'type'); if (ty.length) pool = ty; } }
+  if (!pool.length) return null;
+  let left = pool.filter(p => !ph.seen[p.id]);
+  if (!left.length) { ph.seen = {}; left = pool; }
+  if (phase === 1) return left[0].id; // 一轮：按章节顺序
+  // 二轮、三轮：交错，挑和上一题不同单元的
+  const lastU = ph.last ? unitOf(ph.last) : null;
+  const cands = interleave(left.map(p => p.id), graph);
+  return cands.find(id => unitOf(id) !== lastU) || cands[0];
+}
+export function markPhaseSeen(st, pid) { const ph = (st.phase = st.phase || {}); ph.seen = ph.seen || {}; ph.seen[pid] = 1; ph.last = pid; }
+
+// 返回下一件事：{ kind: redo|review|calc|lesson|challenge|phase|daydone, pid?, phase?, avoid? }
+// hasCalc：计算专项题库是否存在（没有就跳过）
+export function nextTask(st, graph, now = Date.now(), { hasCalc = false } = {}) {
+  const day = dayState(st, now);
+  const { byPoint } = indexGraph(graph);
+  const redo = dueRedos(st, now, graph);
+  if (redo.length) return { kind: 'redo', pid: redo[0], avoid: st.wrong[redo[0]].q };
+  if (day.rv < REVIEWS_PER_DAY) {
+    const due = dueReviews(st, now, 60).filter(id => byPoint[id]);
+    if (due.length) {
+      const lastU = day.lastRv ? unitOf(day.lastRv) : null;
+      const seq = interleave(due, graph);
+      return { kind: 'review', pid: seq.find(id => unitOf(id) !== lastU) || seq[0] };
+    }
+  }
+  const band = bandOf(st, graph);
+  const next = nextLesson(st, graph, band);
+  const hsNow = (st.grade || 0) >= 10 || (next ? next.unit.grade >= 10 : Object.keys(st.pts).some(id => byPoint[id]?.unit.grade >= 10));
+  if (hasCalc && hsNow && !day.calc) return { kind: 'calc' };
+  // 高三：主线已到高中内容时，按一轮/二轮/三轮走；一轮里没学会的知识点直接上课
+  const senior = (st.grade || 0) >= 12 && (!next || next.unit.grade >= 10);
+  if (next && !senior) {
+    if (!day.les) return { kind: 'lesson', pid: next.id };
+    if (!day.ch) { const ch = challengePoint(st, graph, now); if (ch) return { kind: 'challenge', pid: ch }; }
+    if (!day.done) return { kind: 'daydone' };
+    return { kind: 'lesson', pid: next.id };
+  }
+  // 新课全部学完（或高三）：复习三轮
+  const phase = seniorPhase(now);
+  if (day.ph >= 8 && !day.done) return { kind: 'daydone', phase };
+  const pid = phasePick(st, graph, phase, now, band);
+  if (pid) return known(st, pid) || phase !== 1 ? { kind: 'phase', phase, pid } : { kind: 'lesson', pid, phase };
+  if (next) return { kind: 'lesson', pid: next.id };
+  if (!day.done) return { kind: 'daydone' };
+  return { kind: 'done' };
+}
+// 做完一件事后记账
+export function finishTask(st, task, now = Date.now()) {
+  const day = dayState(st, now);
+  if (task.kind === 'review') { day.rv++; day.lastRv = task.pid; }
+  else if (task.kind === 'calc') day.calc = 1;
+  else if (task.kind === 'lesson') { day.les++; if (task.phase) { day.ph += 3; markPhaseSeen(st, task.pid); } }
+  else if (task.kind === 'challenge') day.ch = 1;
+  else if (task.kind === 'daydone') day.done = 1;
+  else if (task.kind === 'phase') { day.ph++; markPhaseSeen(st, task.pid); }
+}
+export function taskLabel(task, graph) {
+  const t = graph ? indexGraph(graph).byPoint[task.pid]?.title : '';
+  switch (task.kind) {
+    case 'redo': return '错题重做';
+    case 'review': return '复习';
+    case 'calc': return '计算练习';
+    case 'lesson': return task.phase ? `${PHASE_NAMES[task.phase]}：${t}` : t ? `新课：${t}` : '新课';
+    case 'challenge': return '一道难题';
+    case 'phase': return PHASE_NAMES[task.phase];
+    case 'daydone': return '今天的任务完成了';
+    default: return '';
+  }
 }

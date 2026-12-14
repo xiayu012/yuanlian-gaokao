@@ -1,0 +1,1295 @@
+{
+ "unit": "g11au03",
+ "types": [
+  {
+   "id": "g11au03t01",
+   "title": "离心率问题（求值与范围）",
+   "band": 1,
+   "prereq": [
+    "g11au03p02",
+    "g11au03p03"
+   ],
+   "keywords": [
+    "圆锥曲线 离心率 求值 齐次式",
+    "离心率 取值范围 椭圆 双曲线"
+   ],
+   "method": {
+    "name": "找 a、b、c 的齐次关系，化成关于 e 的方程或不等式",
+    "steps": [
+     "把题目条件（长度、角度、斜率、垂直、点在曲线上）翻译成含 $a,b,c$ 的等式或不等式",
+     "用 $b^2=a^2-c^2$（椭圆）或 $b^2=c^2-a^2$（双曲线）消去 $b$",
+     "两边同除以 $a$ 的最高次，得到关于 $e=\\dfrac{c}{a}$ 的方程或不等式",
+     "解出 $e$，再和天然范围取交集：椭圆 $0<e<1$，双曲线 $e>1$"
+    ]
+   },
+   "norm": "规范书写：用到焦半径、通径、三角形边长时先写出依据（如“由椭圆定义得”）再列式；求范围时最后一行写出与 $0<e<1$ 或 $e>1$ 取交集。",
+   "examples": [
+    {
+     "stem": "椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点为 $F_1,F_2$，过 $F_1$ 作 $x$ 轴的垂线交椭圆于 $A,B$。若 $\\triangle ABF_2$ 是正三角形，求椭圆的离心率。",
+     "steps": [
+      "翻译条件：令 $x=-c$ 得 $|AF_1|=\\dfrac{b^2}{a}$；$F_2F_1$ 是正三角形 $ABF_2$ 的高，$\\angle AF_2F_1=30^\\circ$，所以 $|AF_1|=|F_1F_2|\\tan30^\\circ$，即 $\\dfrac{b^2}{a}=\\dfrac{2c}{\\sqrt3}$。",
+      "消 $b$：$a^2-c^2=\\dfrac{2}{\\sqrt3}ac$。",
+      "同除以 $a^2$：$1-e^2=\\dfrac{2}{\\sqrt3}e$，即 $\\sqrt3e^2+2e-\\sqrt3=0$。",
+      "解得 $e=\\dfrac{\\sqrt3}{3}$（负根舍去），在 $(0,1)$ 内，所以 $e=\\dfrac{\\sqrt3}{3}$。"
+     ]
+    },
+    {
+     "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点为 $F_1,F_2$，若右支上存在点 $P$ 使 $|PF_1|=3|PF_2|$，求离心率的取值范围。",
+     "steps": [
+      "翻译条件：由双曲线定义 $|PF_1|-|PF_2|=2a$，结合 $|PF_1|=3|PF_2|$ 得 $|PF_2|=a$。右支上的点到右焦点的距离最小是 $c-a$（在右顶点取到），所以 $a\\ge c-a$。",
+      "这里不含 $b$，不用消元：$c\\le 2a$。",
+      "同除以 $a$：$e\\le 2$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：与双曲线的天然范围 $e>1$ 取交集，离心率的取值范围是 ____",
+      "answer": "(1,2]",
+      "answerKind": "interval",
+      "explain": "$e\\le2$ 且 $e>1$，所以 $e\\in(1,2]$。$e=2$ 时 $P$ 恰为右顶点，可以取到。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "设双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$，过 $F_2$ 作平行于 $y$ 轴的直线交 $C$ 于 $A,B$ 两点，若 $|F_1A|=13$，$|AB|=10$，则 $C$ 的离心率为 ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "sqrt(4**2+5*4)/Rational(4)",
+     "tier": "基础",
+     "explain": "第 1 步翻译条件：$AB$ 是过焦点垂直于 $x$ 轴的弦，$|AF_2|=\\dfrac{|AB|}{2}=5$；由定义 $|F_1A|-|F_2A|=2a$，得 $2a=13-5=8$，$a=4$。又 $|AF_2|=\\dfrac{b^2}{a}=5$，$b^2=20$。第 2 步：$c^2=a^2+b^2=36$，$c=6$。第 4 步：$e=\\dfrac{6}{4}=\\dfrac32$。关键在第 1 步把两个长度翻译成 $a,b$。",
+     "src": "2024 新课标I卷 第12题"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "若椭圆的两个焦点与短轴的两个端点恰好是一个正方形的四个顶点，则椭圆的离心率为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "max(solve(Eq(1-x**2, x**2), x))",
+     "tier": "基础",
+     "explain": "第 1 步：正方形的对角线相等，焦点在长轴上、端点在短轴上，所以 $c=b$。第 2 步消 $b$：$c^2=a^2-c^2$。第 3 步：$e^2=1-e^2$，$e^2=\\dfrac12$。第 4 步：$e=\\dfrac{\\sqrt2}{2}$。用的是第 1~3 步：先翻译成 $b=c$，再化成 $e$ 的方程。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的一条渐近线与直线 $x+2y+1=0$ 垂直，则它的离心率为 ____",
+     "answer": "sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(1+2**2)",
+     "tier": "基础",
+     "explain": "第 1 步：已知直线斜率为 $-\\dfrac12$，与它垂直的渐近线斜率为 $2$，所以 $\\dfrac ba=2$。第 2、3 步：$e^2=\\dfrac{c^2}{a^2}=1+\\dfrac{b^2}{a^2}=5$。第 4 步：$e=\\sqrt5$。用的是第 2~3 步：$e^2=1+\\left(\\dfrac ba\\right)^2$。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "已知双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$。点 $A$ 在 $C$ 上，点 $B$ 在 $y$ 轴上，$\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$，$\\overrightarrow{F_2A}=-\\dfrac23\\overrightarrow{F_2B}$，则 $C$ 的离心率为 ____",
+     "answer": "3*sqrt(5)/5",
+     "answerKind": "number",
+     "verify": "[s for s in solve(Eq(25*x**2/9-16*x**2/(9*(x**2-1)), 1), x) if s > 1][0]",
+     "tier": "中档",
+     "explain": "第 1 步翻译条件：设 $B(0,t)$，$F_1(-c,0)$，$F_2(c,0)$。由 $\\overrightarrow{F_2A}=-\\dfrac23\\overrightarrow{F_2B}$ 得 $A\\left(\\dfrac{5c}{3},-\\dfrac{2t}{3}\\right)$。由垂直：$\\overrightarrow{F_1A}\\cdot\\overrightarrow{F_1B}=\\dfrac{8c}{3}\\cdot c-\\dfrac{2t}{3}\\cdot t=0$，所以 $t^2=4c^2$。$A$ 在 $C$ 上：$\\dfrac{25c^2}{9a^2}-\\dfrac{16c^2}{9b^2}=1$。第 2、3 步：令 $a=1$，$c=e$，$b^2=e^2-1$，得 $\\dfrac{25e^2}{9}-\\dfrac{16e^2}{9(e^2-1)}=1$，整理为 $5e^4-14e^2+9=0$，$e^2=\\dfrac95$ 或 $e^2=1$。第 4 步：$e>1$，所以 $e=\\dfrac{3\\sqrt5}{5}$。关键是第 1 步把向量条件翻译成坐标。",
+     "src": "2023 新课标I卷 第16题"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "设 $B$ 是椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的上顶点，若 $C$ 上的任意一点 $P$ 都满足 $|PB|\\le 2b$，则 $C$ 的离心率的取值范围是",
+     "choices": [
+      "$\\left[\\dfrac{\\sqrt2}{2},1\\right)$",
+      "$\\left[\\dfrac12,1\\right)$",
+      "$\\left(0,\\dfrac{\\sqrt2}{2}\\right]$",
+      "$\\left(0,\\dfrac12\\right]$"
+     ],
+     "answer": 2,
+     "tier": "中档",
+     "explain": "第 1 步翻译条件：设 $P(x,y)$，$x^2=a^2\\left(1-\\dfrac{y^2}{b^2}\\right)$，$|PB|^2=x^2+(y-b)^2=-\\dfrac{c^2}{b^2}y^2-2by+a^2+b^2$，$y\\in[-b,b]$。在 $y=-b$（下顶点）时 $|PB|^2=4b^2$，所以要求这个开口向下的二次函数在 $[-b,b]$ 上的最大值就在 $y=-b$ 处取到，即对称轴 $y=-\\dfrac{b^3}{c^2}\\le -b$，得 $b^2\\ge c^2$。第 2 步：$a^2-c^2\\ge c^2$。第 3 步：$e^2\\le\\dfrac12$。第 4 步与 $0<e<1$ 取交集：$e\\in\\left(0,\\dfrac{\\sqrt2}{2}\\right]$，选 C。关键是第 1 步把“任意点都满足”翻译成二次函数的最大值。",
+     "src": "2021 全国乙卷 理科第11题"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）设 $F_1,F_2$ 是椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的两个焦点，下列条件中能推出离心率 $e=\\dfrac12$ 的是",
+     "choices": [
+      "长轴长是焦距的 $2$ 倍",
+      "过焦点且垂直于长轴的弦长等于长轴长的一半",
+      "短轴的一个端点与 $F_1,F_2$ 构成正三角形",
+      "椭圆上的点到 $F_1$ 距离的最大值是最小值的 $3$ 倍"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "tier": "中档",
+     "explain": "逐项做第 1 步翻译：A：$2a=2\\cdot2c$，$e=\\dfrac12$，对。B：$\\dfrac{2b^2}{a}=a$，$a^2=2b^2=2a^2-2c^2$，$e=\\dfrac{\\sqrt2}{2}$，错。C：短轴端点到焦点的距离是 $a$，正三角形边长相等，$a=2c$，$e=\\dfrac12$，对。D：最大值 $a+c$、最小值 $a-c$，$a+c=3(a-c)$，$a=2c$，$e=\\dfrac12$，对。选 ACD。每一项都是第 1 步“翻译成 $a,b,c$ 的关系”。"
+    },
+    {
+     "id": "q7",
+     "type": "steps",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点为 $F_1,F_2$，$P$ 是 $C$ 上一点，且 $\\angle F_1PF_2=90^\\circ$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若 $|PF_1|=2|PF_2|$，求 $C$ 的离心率。$e=$ ____",
+       "answer": "sqrt(5)/3",
+       "answerKind": "number",
+       "verify": "max(solve(Eq(Rational(16,9)+Rational(4,9), 4*x**2), x))"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 若椭圆上存在这样的点 $P$（使 $\\angle F_1PF_2=90^\\circ$），离心率的取值范围是",
+       "choices": [
+        "$\\left(0,\\dfrac{\\sqrt2}{2}\\right]$",
+        "$\\left[\\dfrac{\\sqrt2}{2},1\\right)$",
+        "$\\left(0,\\dfrac12\\right]$",
+        "$\\left[\\dfrac12,1\\right)$"
+       ],
+       "answer": 1
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若 $\\triangle F_1PF_2$ 的面积为 $9$，且 $C$ 的长轴长为 $10$，求离心率。$e=$ ____",
+       "answer": "4/5",
+       "answerKind": "number",
+       "verify": "sqrt(25-9)/Rational(5)"
+      }
+     ],
+     "answer": [
+      "sqrt(5)/3",
+      1,
+      "4/5"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 第 1 步：$|PF_1|+|PF_2|=2a$，得 $|PF_1|=\\dfrac{4a}{3}$，$|PF_2|=\\dfrac{2a}{3}$；直角三角形中 $\\dfrac{16a^2}{9}+\\dfrac{4a^2}{9}=4c^2$。第 3 步：$e^2=\\dfrac59$，$e=\\dfrac{\\sqrt5}{3}$。(2) 第 1 步：$\\angle F_1PF_2=90^\\circ$ 说明 $P$ 在以 $F_1F_2$ 为直径的圆 $x^2+y^2=c^2$ 上，这个圆与椭圆有公共点，要 $c\\ge b$。第 2、3 步：$c^2\\ge a^2-c^2$，$e^2\\ge\\dfrac12$。第 4 步与 $(0,1)$ 取交集得 $\\left[\\dfrac{\\sqrt2}{2},1\\right)$。(3) 设 $|PF_1|=m,|PF_2|=n$，$m+n=2a$，$m^2+n^2=4c^2$，相减得 $mn=2(a^2-c^2)=2b^2$，面积 $\\dfrac12mn=b^2=9$；$a=5$，$c=4$，$e=\\dfrac45$。三问都靠第 1 步把几何条件翻译成 $a,b,c$。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "已知双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点为 $F_1,F_2$，过 $F_2$ 且垂直于 $x$ 轴的直线交 $C$ 于 $A,B$ 两点。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若 $\\angle AF_1B=90^\\circ$，求 $C$ 的离心率。$e=$ ____",
+       "answer": "1+sqrt(2)",
+       "answerKind": "number",
+       "verify": "max(solve(x**2-2*x-1, x))"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 若 $\\triangle ABF_1$ 是锐角三角形，离心率的取值范围是",
+       "choices": [
+        "$(1,\\sqrt2)$",
+        "$(1,1+\\sqrt2)$",
+        "$(\\sqrt2,1+\\sqrt2)$",
+        "$(1+\\sqrt2,+\\infty)$"
+       ],
+       "answer": 1
+      }
+     ],
+     "answer": [
+      "1+sqrt(2)",
+      1
+     ],
+     "tier": "中档",
+     "explain": "(1) 第 1 步：$|AF_2|=\\dfrac{b^2}{a}$，$\\triangle ABF_1$ 是等腰三角形，$\\angle AF_1B=90^\\circ$ 时 $\\angle AF_1F_2=45^\\circ$，所以 $\\dfrac{b^2}{a}=2c$。第 2 步：$c^2-a^2=2ac$。第 3 步：$e^2-2e-1=0$。第 4 步：$e=1+\\sqrt2$（另一根小于 1 舍去）。(2) 顶角 $\\angle AF_1B$ 锐角即 $\\angle AF_1F_2<45^\\circ$，$\\dfrac{b^2}{a}<2c$，得 $e^2-2e-1<0$，结合 $e>1$ 得 $1<e<1+\\sqrt2$；两个底角本来就是锐角。两问都是第 1 步把“角”翻译成长度关系。"
+    }
+   ]
+  },
+  {
+   "id": "g11au03t02",
+   "title": "中点弦：点差法",
+   "band": 1,
+   "prereq": [
+    "g11au03p05"
+   ],
+   "keywords": [
+    "点差法 中点弦 斜率",
+    "圆锥曲线 中点弦问题 点差法"
+   ],
+   "method": {
+    "name": "设点作差：两式相减，用中点表示弦的斜率",
+    "steps": [
+     "设弦的端点 $A(x_1,y_1)$、$B(x_2,y_2)$，中点 $M(x_0,y_0)$",
+     "把两点代入曲线方程，两式相减",
+     "因式分解，用 $x_1+x_2=2x_0$、$y_1+y_2=2y_0$、$k=\\dfrac{y_1-y_2}{x_1-x_2}$ 代换，得到 $k$ 与中点的关系",
+     "写出直线方程，并检验：联立后 $\\Delta>0$（椭圆、抛物线也可检验中点在曲线内部）"
+    ]
+   },
+   "norm": "规范书写：点差法得到的只是必要条件，双曲线必须联立检验 $\\Delta>0$，并在答卷上写出这一步。",
+   "examples": [
+    {
+     "stem": "椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$ 的弦 $AB$ 的中点为 $M(2,1)$，求直线 $AB$ 的方程。",
+     "steps": [
+      "设 $A(x_1,y_1),B(x_2,y_2)$，则 $x_1+x_2=4$，$y_1+y_2=2$。",
+      "$\\dfrac{x_1^2}{16}+\\dfrac{y_1^2}{4}=1$，$\\dfrac{x_2^2}{16}+\\dfrac{y_2^2}{4}=1$，相减得 $\\dfrac{(x_1+x_2)(x_1-x_2)}{16}+\\dfrac{(y_1+y_2)(y_1-y_2)}{4}=0$。",
+      "代入得 $\\dfrac{4}{16}+\\dfrac{2k}{4}=0$，$k=-\\dfrac12$。",
+      "直线 $y-1=-\\dfrac12(x-2)$，即 $x+2y-4=0$。检验：$\\dfrac{4}{16}+\\dfrac14=\\dfrac12<1$，$M$ 在椭圆内，弦存在。"
+     ]
+    },
+    {
+     "stem": "抛物线 $y^2=4x$ 的弦 $AB$ 的中点为 $M(2,1)$，求直线 $AB$ 的方程。",
+     "steps": [
+      "设 $A(x_1,y_1),B(x_2,y_2)$，$y_1+y_2=2$。",
+      "$y_1^2=4x_1$，$y_2^2=4x_2$，相减得 $(y_1+y_2)(y_1-y_2)=4(x_1-x_2)$。",
+      "所以 $k=\\dfrac{4}{y_1+y_2}=2$。检验：$1^2<4\\times2$，$M$ 在抛物线内部（开口一侧），弦存在。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：直线 $AB$ 的方程为 $y=$ ____",
+      "answer": "2*x-3",
+      "answerKind": "expr",
+      "verify": "2*(x-2)+1",
+      "explain": "点斜式 $y-1=2(x-2)$，即 $y=2x-3$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "已知椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{2}=1$ 的弦 $AB$ 的中点为 $(1,1)$，则直线 $AB$ 的方程为 $y=$ ____",
+     "answer": "-x/2+3/2",
+     "answerKind": "expr",
+     "verify": "-Rational(2*1, 4*1)*(x-1)+1",
+     "tier": "基础",
+     "explain": "第 1、2 步：设两端点代入后相减，$\\dfrac{(x_1+x_2)(x_1-x_2)}{4}+\\dfrac{(y_1+y_2)(y_1-y_2)}{2}=0$。第 3 步：$x_1+x_2=2$，$y_1+y_2=2$，得 $\\dfrac24+\\dfrac{2k}{2}=0$，$k=-\\dfrac12$。第 4 步：$y=-\\dfrac12(x-1)+1=-\\dfrac12x+\\dfrac32$；$\\dfrac14+\\dfrac12<1$，中点在椭圆内。核心是第 3 步。"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "设 $A,B$ 为双曲线 $x^2-\\dfrac{y^2}{9}=1$ 上两点，下列四个点中，可为线段 $AB$ 中点的是",
+     "choices": [
+      "$(1,1)$",
+      "$(-1,2)$",
+      "$(1,3)$",
+      "$(-1,-4)$"
+     ],
+     "answer": 3,
+     "tier": "基础",
+     "explain": "第 1~3 步：中点 $(x_0,y_0)$，两式相减得 $k=\\dfrac{9x_0}{y_0}$。第 4 步逐个检验：A 中 $k=9$，直线 $y=9x-8$ 代入得 $72x^2-144x+73=0$，$\\Delta<0$，不行；B 中 $k=-\\dfrac92$，代入后 $\\Delta<0$，不行；C 中 $k=3$ 与渐近线平行，直线与双曲线只有一个交点，不行；D 中 $k=\\dfrac94$，直线 $y=\\dfrac94x-\\dfrac74$ 代入得 $63x^2+126x-193=0$，$\\Delta>0$，可以。选 D。这题专考第 4 步的检验。",
+     "src": "2023 全国乙卷 理科第11题"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "抛物线 $y^2=8x$ 的弦 $AB$ 的中点为 $(3,-2)$，则直线 $AB$ 的斜率为 ____",
+     "answer": "-2",
+     "answerKind": "number",
+     "verify": "8/Rational(2*(-2))",
+     "tier": "基础",
+     "explain": "第 2 步：$y_1^2=8x_1$，$y_2^2=8x_2$ 相减得 $(y_1+y_2)(y_1-y_2)=8(x_1-x_2)$。第 3 步：$k=\\dfrac{8}{y_1+y_2}=\\dfrac{8}{-4}=-2$。第 4 步：$(-2)^2<8\\times3$，中点在抛物线内部。用的是第 3 步。"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "已知直线 $l$ 与椭圆 $\\dfrac{x^2}{6}+\\dfrac{y^2}{3}=1$ 在第一象限交于 $A,B$ 两点，$l$ 与 $x$ 轴，$y$ 轴分别交于 $M,N$ 两点，且 $|MA|=|NB|$，$|MN|=2\\sqrt3$，则 $l$ 的方程为",
+     "choices": [
+      "$x+\\sqrt2y-2\\sqrt2=0$",
+      "$x-\\sqrt2y-2\\sqrt2=0$",
+      "$\\sqrt2x+y-2\\sqrt2=0$",
+      "$x+\\sqrt2y-2=0$"
+     ],
+     "answer": 0,
+     "tier": "中档",
+     "explain": "由 $|MA|=|NB|$，$AB$ 的中点 $P$ 也是 $MN$ 的中点。设 $M(m,0),N(0,n)$（$m,n>0$），则 $P\\left(\\dfrac m2,\\dfrac n2\\right)$，$k_{AB}=-\\dfrac nm$。第 2、3 步：两点代入相减得 $k_{AB}\\cdot\\dfrac{y_0}{x_0}=-\\dfrac36=-\\dfrac12$，即 $-\\dfrac nm\\cdot\\dfrac nm=-\\dfrac12$。又 $m^2+n^2=12$，得 $m^2=8$，$n^2=4$，$m=2\\sqrt2,n=2$。第 4 步：$l:\\dfrac{x}{2\\sqrt2}+\\dfrac y2=1$，即 $x+\\sqrt2y-2\\sqrt2=0$。关键是看出中点重合后用第 3 步。",
+     "src": "2022 新高考II卷 第16题"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的一条弦所在直线的斜率为 $1$，弦的中点为 $(-2,1)$，则椭圆的离心率为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "sqrt(1-Rational(1,2))",
+     "tier": "中档",
+     "explain": "第 2、3 步：两式相减得 $\\dfrac{(x_1+x_2)(x_1-x_2)}{a^2}+\\dfrac{(y_1+y_2)(y_1-y_2)}{b^2}=0$，即 $k\\cdot\\dfrac{y_0}{x_0}=-\\dfrac{b^2}{a^2}$。代入 $k=1$、$\\dfrac{y_0}{x_0}=-\\dfrac12$，得 $\\dfrac{b^2}{a^2}=\\dfrac12$，$e^2=1-\\dfrac{b^2}{a^2}=\\dfrac12$，$e=\\dfrac{\\sqrt2}{2}$。用的是第 3 步得到的关系。"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "已知双曲线 $x^2-\\dfrac{y^2}{2}=1$，过点 $P(1,1)$ 能否作直线 $l$，使 $l$ 与双曲线交于 $A,B$ 两点，且 $P$ 是线段 $AB$ 的中点？",
+     "choices": [
+      "能，$l:y=2x-1$",
+      "能，$l:y=\\dfrac12x+\\dfrac12$",
+      "不能",
+      "能，且这样的直线有两条"
+     ],
+     "answer": 2,
+     "tier": "中档",
+     "explain": "第 1~3 步：两式相减得 $k=\\dfrac{2x_0}{y_0}=2$，候选直线 $y=2x-1$。第 4 步检验：代入 $x^2-\\dfrac{(2x-1)^2}{2}=1$，整理得 $2x^2-4x+3=0$，$\\Delta=16-24<0$，直线与双曲线没有交点。所以这样的直线不存在。不做第 4 步就会误选 A。"
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）直线 $l$ 与椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 交于 $A,B$ 两点，弦 $AB$ 的中点为 $M(x_0,y_0)$，则",
+     "choices": [
+      "若 $M(1,1)$，则 $l$ 的斜率为 $-\\dfrac34$",
+      "若 $l$ 的斜率为 $1$，则 $M$ 在直线 $3x+4y=0$ 上",
+      "若 $M(2,1)$，则 $l$ 的斜率为 $-\\dfrac32$",
+      "若 $l$ 过原点，则 $M$ 为原点"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "tier": "中档",
+     "explain": "第 2、3 步：两式相减得 $k=-\\dfrac{3x_0}{4y_0}$。A：$k=-\\dfrac34$，且 $\\dfrac14+\\dfrac13<1$，中点在椭圆内，对。B：$1=-\\dfrac{3x_0}{4y_0}$，即 $3x_0+4y_0=0$，对。C：$\\dfrac44+\\dfrac13>1$，$M$ 在椭圆外，不可能是弦的中点，错（第 4 步检验）。D：椭圆关于原点对称，过原点的弦两端点关于原点对称，中点为原点，对。选 ABD。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的右焦点为 $F(3,0)$，过 $F$ 的直线交 $E$ 于 $A,B$ 两点，$AB$ 的中点为 $(2,-1)$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 直线 $AB$ 的斜率 $k=$ ____",
+       "answer": "1",
+       "answerKind": "number",
+       "verify": "(0-(-1))/Rational(3-2)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 求 $E$ 的方程，填 $a^2,b^2$：____",
+       "answer": "18,9",
+       "answerKind": "tuple",
+       "verify": "list(list(linsolve([x-y-9, x-2*y], [x, y]))[0])"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 求弦长 $|AB|=$ ____",
+       "answer": "4*sqrt(2)",
+       "answerKind": "number",
+       "verify": "sqrt(2)*(max(solve(3*x**2-12*x, x))-min(solve(3*x**2-12*x, x)))"
+      }
+     ],
+     "answer": [
+      "1",
+      "18,9",
+      "4*sqrt(2)"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 直线过 $F(3,0)$ 和中点 $(2,-1)$，$k=\\dfrac{0-(-1)}{3-2}=1$。(2) 第 2、3 步：点差得 $k\\cdot\\dfrac{y_0}{x_0}=-\\dfrac{b^2}{a^2}$，即 $1\\cdot\\left(-\\dfrac12\\right)=-\\dfrac{b^2}{a^2}$，$a^2=2b^2$；又 $a^2-b^2=9$，得 $a^2=18,b^2=9$。(3) 第 4 步联立：$y=x-3$ 代入 $x^2+2y^2=18$ 得 $3x^2-12x=0$，$x=0$ 或 $4$，$|AB|=\\sqrt{1+1^2}\\cdot|4-0|=4\\sqrt2$。核心是第 3 步的斜率—中点关系。"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "已知抛物线 $y^2=4x$ 上存在不同的两点 $A,B$ 关于直线 $l:x+y-m=0$ 对称，设 $AB$ 的中点为 $M(x_0,y_0)$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $y_0=$ ____",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "4/Rational(2*1)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 用 $m$ 表示 $x_0=$ ____",
+       "answer": "m-2",
+       "answerKind": "expr"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $m$ 的取值范围是 ____",
+       "answer": "(3,+∞)",
+       "answerKind": "interval"
+      }
+     ],
+     "answer": [
+      "2",
+      "m-2",
+      "(3,+∞)"
+     ],
+     "tier": "压轴",
+     "explain": "(1) $A,B$ 关于 $l$ 对称，所以 $AB\\perp l$，$k_{AB}=1$。第 2、3 步：$y_1^2=4x_1$，$y_2^2=4x_2$ 相减得 $k_{AB}\\cdot 2y_0=4$，$y_0=2$。(2) 中点 $M$ 在 $l$ 上：$x_0+2-m=0$，$x_0=m-2$。(3) 第 4 步检验：弦存在要求中点在抛物线内部，$y_0^2<4x_0$，即 $4<4(m-2)$，$m>3$。也可以联立 $y=x+b$ 写 $\\Delta>0$，结果相同。范围来自第 4 步的检验。"
+    }
+   ]
+  },
+  {
+   "id": "g11au03t03",
+   "title": "设而不求：联立、韦达定理、弦长与面积",
+   "band": 2,
+   "prereq": [
+    "g11au03p05"
+   ],
+   "keywords": [
+    "设而不求 韦达定理 弦长公式",
+    "直线与椭圆 联立 三角形面积"
+   ],
+   "method": {
+    "name": "设线—联立—判别式—韦达—代入目标",
+    "steps": [
+     "设直线方程（斜率不确定时设 $x=my+t$，或单独讨论斜率不存在）和交点 $A(x_1,y_1),B(x_2,y_2)$",
+     "联立直线与曲线，消元得一元二次方程，写出 $\\Delta>0$",
+     "写出韦达定理：$x_1+x_2$、$x_1x_2$（或 $y_1+y_2$、$y_1y_2$）",
+     "用弦长公式 $|AB|=\\sqrt{1+k^2}\\sqrt{(x_1+x_2)^2-4x_1x_2}$ 或面积公式（如 $S=\\dfrac12|OM|\\cdot|y_1-y_2|$）写出目标",
+     "代入韦达化简，求值或列方程求参数"
+    ]
+   },
+   "norm": "规范书写：联立后先写“$\\Delta>0$”再写韦达定理；设 $y=kx+m$ 时要补上斜率不存在的情形。",
+   "examples": [
+    {
+     "stem": "直线 $y=x+1$ 与椭圆 $\\dfrac{x^2}{4}+y^2=1$ 交于 $A,B$ 两点，求 $|AB|$。",
+     "steps": [
+      "设 $A(x_1,y_1),B(x_2,y_2)$。",
+      "联立得 $x^2+4(x+1)^2=4$，即 $5x^2+8x=0$，$\\Delta=64>0$。",
+      "$x_1+x_2=-\\dfrac85$，$x_1x_2=0$。",
+      "$|AB|=\\sqrt{1+1^2}\\sqrt{(x_1+x_2)^2-4x_1x_2}$。",
+      "$=\\sqrt2\\cdot\\dfrac85=\\dfrac{8\\sqrt2}{5}$。"
+     ]
+    },
+    {
+     "stem": "过抛物线 $y^2=4x$ 的焦点 $F$ 作斜率为 $1$ 的直线交抛物线于 $A,B$，$O$ 为原点，求 $\\triangle OAB$ 的面积。",
+     "steps": [
+      "$F(1,0)$，设直线 $x=y+1$，$A(x_1,y_1),B(x_2,y_2)$。",
+      "联立得 $y^2-4y-4=0$，$\\Delta=32>0$。",
+      "$y_1+y_2=4$，$y_1y_2=-4$。",
+      "以 $OF$ 为底，$S=\\dfrac12|OF|\\cdot|y_1-y_2|=\\dfrac12\\cdot1\\cdot\\sqrt{(y_1+y_2)^2-4y_1y_2}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：代入韦达，$S=$ ____",
+      "answer": "2*sqrt(2)",
+      "answerKind": "number",
+      "verify": "Rational(1,2)*1*sqrt(4**2+4*4)",
+      "explain": "$S=\\dfrac12\\sqrt{16+16}=\\dfrac12\\cdot4\\sqrt2=2\\sqrt2$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$，$C$ 的上顶点为 $A$，两个焦点为 $F_1,F_2$，离心率为 $\\dfrac12$。过 $F_1$ 且垂直于 $AF_2$ 的直线与 $C$ 交于 $D,E$ 两点，$|DE|=6$，则 $\\triangle ADE$ 的周长是 ____",
+     "answer": "13",
+     "answerKind": "number",
+     "verify": "8*solve(Eq(48*x/13, 6), x)[0]",
+     "tier": "基础",
+     "explain": "先看图形：$e=\\dfrac12$ 时 $a=2c$，$\\triangle AF_1F_2$ 是正三角形，过 $F_1$ 垂直于 $AF_2$ 的直线是 $AF_2$ 的垂直平分线，所以 $|DA|=|DF_2|$，$|EA|=|EF_2|$，周长等于 $\\triangle DEF_2$ 的周长 $4a=8c$。第 1 步：直线 $x=\\sqrt3y-c$。第 2 步：代入 $3x^2+4y^2=12c^2$ 得 $13y^2-6\\sqrt3cy-9c^2=0$。第 3 步：$y_1+y_2=\\dfrac{6\\sqrt3c}{13}$，$y_1y_2=-\\dfrac{9c^2}{13}$。第 4、5 步：$|DE|=\\sqrt{1+3}\\,|y_1-y_2|=2\\cdot\\dfrac{24c}{13}=\\dfrac{48c}{13}=6$，$c=\\dfrac{13}{8}$，周长 $8c=13$。",
+     "src": "2022 新高考I卷 第16题"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{3}+y^2=1$ 的左、右焦点分别为 $F_1,F_2$，直线 $y=x+m$ 与 $C$ 交于 $A,B$ 两点，若 $\\triangle F_1AB$ 面积是 $\\triangle F_2AB$ 面积的 $2$ 倍，则 $m=$",
+     "choices": [
+      "$\\dfrac23$",
+      "$\\dfrac{\\sqrt2}{3}$",
+      "$-\\dfrac{\\sqrt2}{3}$",
+      "$-\\dfrac23$"
+     ],
+     "answer": 2,
+     "verify": "[s for s in solve(Eq((x-sqrt(2))**2, 4*(x+sqrt(2))**2), x) if s**2 < 4][0]",
+     "choiceValues": [
+      "2/3",
+      "sqrt(2)/3",
+      "-sqrt(2)/3",
+      "-2/3"
+     ],
+     "tier": "基础",
+     "explain": "两个三角形同底 $AB$，面积比等于 $F_1,F_2$ 到直线的距离比：$|-\\sqrt2+m|=2|\\sqrt2+m|$，得 $m=-\\dfrac{\\sqrt2}{3}$ 或 $m=-3\\sqrt2$。第 2 步定范围：联立得 $4x^2+6mx+3m^2-3=0$，$\\Delta>0$ 即 $m^2<4$，舍去 $-3\\sqrt2$。选 C。别漏了第 2 步的 $\\Delta>0$。",
+     "src": "2023 新课标II卷 第5题"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A(x_1,y_1),B(x_2,y_2)$ 两点，则",
+     "choices": [
+      "$y_1y_2=-4$",
+      "$x_1x_2=1$",
+      "$|AB|=x_1+x_2+2$",
+      "以 $AB$ 为直径的圆与 $y$ 轴相切"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "tier": "中档",
+     "explain": "第 1 步：设 $x=my+1$（过焦点的直线不会平行于 $x$ 轴）。第 2、3 步：联立得 $y^2-4my-4=0$，$y_1y_2=-4$，A 对；$x_1x_2=\\dfrac{y_1^2y_2^2}{16}=1$，B 对。C：由抛物线定义 $|AF|=x_1+1$，$|BF|=x_2+1$，相加得 $|AB|=x_1+x_2+2$，对。D：圆心到准线 $x=-1$ 的距离 $\\dfrac{x_1+x_2}{2}+1=\\dfrac{|AB|}{2}$，所以圆与准线相切，与 $y$ 轴不相切，错。选 ABC。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "直线 $y=x+1$ 与双曲线 $x^2-\\dfrac{y^2}{3}=1$ 交于 $A,B$ 两点，则 $|AB|=$ ____",
+     "answer": "3*sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(2)*(max(solve(x**2-x-2, x))-min(solve(x**2-x-2, x)))",
+     "tier": "基础",
+     "explain": "第 2 步：联立得 $3x^2-(x+1)^2=3$，即 $x^2-x-2=0$，$\\Delta=9>0$。第 3 步：$x_1+x_2=1$，$x_1x_2=-2$。第 4、5 步：$|AB|=\\sqrt{1+1}\\sqrt{1+8}=3\\sqrt2$。用的是第 4 步弦长公式。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "过椭圆 $\\dfrac{x^2}{2}+y^2=1$ 的右焦点 $F$ 作斜率为 $1$ 的直线交椭圆于 $A,B$，$O$ 为原点，则 $\\triangle OAB$ 的面积为 ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*1*(max(solve(3*y**2+2*y-1, y))-min(solve(3*y**2+2*y-1, y)))",
+     "tier": "中档",
+     "explain": "第 1 步：$F(1,0)$，设 $x=y+1$。第 2 步：代入得 $3y^2+2y-1=0$，$\\Delta=16>0$。第 3 步：$y_1+y_2=-\\dfrac23$，$y_1y_2=-\\dfrac13$。第 4、5 步：以 $OF$ 为底，$S=\\dfrac12\\cdot1\\cdot\\sqrt{\\dfrac49+\\dfrac43}=\\dfrac12\\cdot\\dfrac43=\\dfrac23$。用的是第 4 步的“横底竖高”面积写法。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "直线 $y=2x+m$ 与抛物线 $y^2=4x$ 交于 $A,B$ 两点，且 $|AB|=3\\sqrt5$，则 $m=$ ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "solve(Eq(5*(1-2*x), 45), x)[0]",
+     "tier": "中档",
+     "explain": "第 2 步：联立得 $4x^2+(4m-4)x+m^2=0$，$\\Delta>0$ 即 $1-2m>0$。第 3 步：$x_1+x_2=1-m$，$x_1x_2=\\dfrac{m^2}{4}$。第 4 步：$|AB|=\\sqrt5\\sqrt{(1-m)^2-m^2}=\\sqrt5\\sqrt{1-2m}$。第 5 步：$\\sqrt5\\sqrt{1-2m}=3\\sqrt5$，$m=-4$，满足 $\\Delta>0$。"
+    },
+    {
+     "id": "q7",
+     "type": "steps",
+     "stem": "已知 $A(0,3)$ 和 $P\\left(3,\\dfrac32\\right)$ 为椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 上两点。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $C$ 的离心率。$e=$ ____",
+       "answer": "1/2",
+       "answerKind": "number",
+       "verify": "sqrt(1-Rational(9,12))"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若过 $P$ 的直线 $l$ 交 $C$ 于另一点 $B$，且 $\\triangle ABP$ 的面积为 $9$，求 $l$ 的方程。答：$l$ 的斜率为 ____（有几个写几个，用逗号隔开）",
+       "answer": "3/2,1/2",
+       "answerKind": "set",
+       "verify": "[(Rational(3,2)-p[1])/(3-p[0]) for p in solve([x**2/12+y**2/9-1, x+2*y+6], [x, y])]"
+      }
+     ],
+     "answer": [
+      "1/2",
+      "3/2,1/2"
+     ],
+     "tier": "中档",
+     "explain": "(1) $b=3$，把 $P$ 代入得 $\\dfrac9{a^2}+\\dfrac14=1$，$a^2=12$，$c^2=3$，$e=\\dfrac12$。(2) 用“底×高”：$|AP|=\\dfrac{3\\sqrt5}{2}$，直线 $AP:x+2y-6=0$，面积为 $9$ 说明 $B$ 到 $AP$ 的距离 $d=\\dfrac{12}{\\sqrt5}$，$B$ 在平行线 $x+2y-6=\\pm12$ 上。联立 $x+2y=18$ 与椭圆无解；联立 $x+2y=-6$ 与椭圆得 $B(0,-3)$ 或 $B\\left(-3,-\\dfrac32\\right)$。所以 $l:y=\\dfrac32x-3$ 或 $y=\\dfrac12x$（$l$ 为 $x=3$ 时面积为 $\\dfrac92$，不合）。也可以按第 1~5 步设 $l$ 联立、用弦长和点到直线距离求，结果相同。",
+     "src": "2024 新课标I卷 第16题"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的左、右焦点为 $F_1,F_2$，过 $F_1$ 的直线 $l$ 交 $C$ 于 $A,B$ 两点。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若 $l$ 垂直于 $x$ 轴，$|AB|=$ ____",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "2*3/Rational(2)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若 $\\triangle ABF_2$ 的面积为 $\\dfrac{12\\sqrt2}{7}$，求 $l$ 的斜率：____（有几个写几个，用逗号隔开）",
+       "answer": "1,-1",
+       "answerKind": "set",
+       "verify": "[1/s for s in solve(Eq(49*(x**2+1), 2*(3*x**2+4)**2), x) if s.is_real]"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 在 (2) 的条件下，$|AB|=$ ____",
+       "answer": "24/7",
+       "answerKind": "number",
+       "verify": "sqrt(2)*12*sqrt(2)/7"
+      }
+     ],
+     "answer": [
+      "3",
+      "1,-1",
+      "24/7"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 令 $x=-1$ 得 $y=\\pm\\dfrac32$，$|AB|=3$。(2) 第 1 步：设 $l:x=my-1$。第 2 步：代入得 $(3m^2+4)y^2-6my-9=0$，$\\Delta>0$ 恒成立。第 3 步：$y_1+y_2=\\dfrac{6m}{3m^2+4}$，$y_1y_2=\\dfrac{-9}{3m^2+4}$。第 4 步：$S=\\dfrac12|F_1F_2|\\cdot|y_1-y_2|=\\dfrac{12\\sqrt{m^2+1}}{3m^2+4}$。第 5 步：令它等于 $\\dfrac{12\\sqrt2}{7}$，记 $u=m^2+1$，得 $18u^2-37u+2=0$，$u=2$（$u=\\dfrac1{18}<1$ 舍去），$m=\\pm1$，斜率 $k=\\dfrac1m=\\pm1$。(3) $|AB|=\\sqrt{1+m^2}\\,|y_1-y_2|=\\sqrt2\\cdot\\dfrac{12\\sqrt2}{7}=\\dfrac{24}{7}$。"
+    }
+   ]
+  },
+  {
+   "id": "g11au03t04",
+   "title": "定点、定值问题",
+   "band": 2,
+   "prereq": [
+    "g11au03p05",
+    "g11au03t03"
+   ],
+   "keywords": [
+    "圆锥曲线 定点问题 直线过定点",
+    "圆锥曲线 定值问题 韦达定理"
+   ],
+   "method": {
+    "name": "引参—用参数表示条件—消参见定",
+    "steps": [
+     "用特殊位置（斜率不存在、斜率为 0、对称位置）先猜出定点或定值",
+     "设直线 $y=kx+m$（或 $x=my+t$）和交点，联立写 $\\Delta>0$ 与韦达定理",
+     "把题设条件（垂直、斜率之和、向量关系等）用韦达化成参数之间的关系，如 $m$ 与 $k$ 的关系",
+     "定点：代回直线方程，整理成 $k(\\ldots)+(\\ldots)=0$ 的形式，令两个括号都为 0 求出点；定值：把目标量用参数表示，化简后参数消掉",
+     "补上第 2 步没有覆盖的情形（如斜率不存在），写“综上”"
+    ]
+   },
+   "norm": "规范书写：草稿上先用特殊位置猜答案；卷面上写一般情况的推导，最后补一句“当直线斜率不存在时也满足”，再写“综上”。",
+   "examples": [
+    {
+     "stem": "$A,B$ 是抛物线 $y^2=4x$ 上异于原点 $O$ 的两点，且 $OA\\perp OB$。证明直线 $AB$ 过定点，并求出该点。",
+     "steps": [
+      "猜：取 $A(4,4),B(4,-4)$，$OA\\perp OB$，直线 $AB$ 为 $x=4$，猜定点 $(4,0)$。",
+      "$AB$ 不会平行于 $x$ 轴，设 $AB:x=my+t$，代入得 $y^2-4my-4t=0$，$y_1y_2=-4t$，$y_1+y_2=4m$。",
+      "$x_1x_2=\\dfrac{y_1^2y_2^2}{16}=t^2$，由 $OA\\perp OB$：$x_1x_2+y_1y_2=t^2-4t=0$，$t\\ne0$，所以 $t=4$。",
+      "直线 $x=my+4$ 恒过 $(4,0)$。",
+      "这里设的 $x=my+t$ 已包含竖直直线，综上，直线 $AB$ 过定点 $(4,0)$。"
+     ]
+    },
+    {
+     "stem": "直线 $l:y=kx+m$ 与椭圆 $\\dfrac{x^2}{4}+y^2=1$ 交于 $A,B$ 两点，$O$ 为原点，且 $k_{OA}\\cdot k_{OB}=-\\dfrac14$。证明 $\\triangle OAB$ 的面积为定值。",
+     "steps": [
+      "猜：取 $A,B$ 关于 $x$ 轴对称，$A(\\sqrt2,\\tfrac{\\sqrt2}{2})$、$B(\\sqrt2,-\\tfrac{\\sqrt2}{2})$ 满足条件，面积 $\\dfrac12\\cdot\\sqrt2\\cdot\\sqrt2=1$。",
+      "联立得 $(1+4k^2)x^2+8kmx+4m^2-4=0$，$\\Delta>0$ 即 $m^2<4k^2+1$；$x_1+x_2=\\dfrac{-8km}{1+4k^2}$，$x_1x_2=\\dfrac{4m^2-4}{1+4k^2}$。",
+      "$y_1y_2=k^2x_1x_2+km(x_1+x_2)+m^2=\\dfrac{m^2-4k^2}{1+4k^2}$，由 $\\dfrac{y_1y_2}{x_1x_2}=-\\dfrac14$ 得 $2m^2=4k^2+1$。",
+      "$S=\\dfrac12|m|\\cdot|x_1-x_2|=\\dfrac12|m|\\cdot\\dfrac{4\\sqrt{4k^2+1-m^2}}{1+4k^2}$，把 $4k^2+1=2m^2$ 代入：$S=\\dfrac12|m|\\cdot\\dfrac{4|m|}{2m^2}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：化简得 $S=$ ____（定值）",
+      "answer": "1",
+      "answerKind": "number",
+      "verify": "Rational(1,2)*2*4*2/(2*2**2)",
+      "explain": "$S=\\dfrac{4m^2}{4m^2}=1$，与 $k,m$ 无关，是定值。斜率不存在时就是第 1 步的情形，面积也是 $1$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "$A,B$ 是抛物线 $y^2=2x$ 上异于原点 $O$ 的两点，且 $OA\\perp OB$，则直线 $AB$ 恒过定点 ____（写坐标）",
+     "answer": "2,0",
+     "answerKind": "tuple",
+     "verify": "[max(solve(x**2-2*x, x)), 0]",
+     "tier": "基础",
+     "explain": "第 2 步：设 $AB:x=my+t$，代入得 $y^2-2my-2t=0$，$y_1y_2=-2t$。第 3 步：$x_1x_2=\\dfrac{(y_1y_2)^2}{4}=t^2$，由 $x_1x_2+y_1y_2=0$ 得 $t^2-2t=0$，$t=2$。第 4 步：$x=my+2$ 恒过 $(2,0)$。验算：一般地 $y^2=2px$ 时定点是 $(2p,0)$。"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的左、右顶点为 $A_1,A_2$，$P$ 是椭圆上异于 $A_1,A_2$ 的任意一点，则 $k_{PA_1}\\cdot k_{PA_2}$ 为定值",
+     "choices": [
+      "$-\\dfrac34$",
+      "$\\dfrac34$",
+      "$-\\dfrac43$",
+      "$-\\dfrac12$"
+     ],
+     "answer": 0,
+     "verify": "-Rational(3,4)",
+     "choiceValues": [
+      "-3/4",
+      "3/4",
+      "-4/3",
+      "-1/2"
+     ],
+     "tier": "基础",
+     "explain": "第 1 步先猜：取 $P(0,\\sqrt3)$，$k_{PA_1}k_{PA_2}=\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{\\sqrt3}{-2}=-\\dfrac34$。第 4 步一般验证：$P(x_0,y_0)$，$k_{PA_1}k_{PA_2}=\\dfrac{y_0^2}{x_0^2-4}$，而 $y_0^2=3\\left(1-\\dfrac{x_0^2}{4}\\right)=-\\dfrac34(x_0^2-4)$，所以乘积为 $-\\dfrac34$。用的是第 1 步猜 + 第 4 步消参。"
+    },
+    {
+     "id": "q3",
+     "type": "steps",
+     "stem": "已知 $A,B$ 分别为椭圆 $E:\\dfrac{x^2}{a^2}+y^2=1(a>1)$ 的左、右顶点，$G$ 为 $E$ 的上顶点，$\\overrightarrow{AG}\\cdot\\overrightarrow{GB}=8$，$P$ 为直线 $x=6$ 上的动点，$PA$ 与 $E$ 的另一交点为 $C$，$PB$ 与 $E$ 的另一交点为 $D$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $E$ 的方程。$a^2=$ ____",
+       "answer": "9",
+       "answerKind": "number",
+       "verify": "solve(Eq(x-1, 8), x)[0]"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 证明直线 $CD$ 过定点。设 $P(6,t)$，下面哪个关系是证明的关键？",
+       "choices": [
+        "$k_{AC}\\cdot k_{AD}=-\\dfrac{1}{27}$",
+        "$k_{AC}\\cdot k_{AD}=-\\dfrac19$",
+        "$k_{AC}=3k_{BD}$",
+        "$k_{AC}+k_{BD}=0$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 直线 $CD$ 所过定点的坐标为 ____",
+       "answer": "3/2,0",
+       "answerKind": "tuple",
+       "verify": "[Rational(3,2), 0]"
+      }
+     ],
+     "answer": [
+      "9",
+      0,
+      "3/2,0"
+     ],
+     "tier": "中档",
+     "explain": "(1) $\\overrightarrow{AG}=(a,1)$，$\\overrightarrow{GB}=(a,-1)$，$a^2-1=8$，$a^2=9$，$E:\\dfrac{x^2}{9}+y^2=1$。(2) 第 3 步找关系：$k_{AC}=k_{PA}=\\dfrac t9$，$k_{BD}=k_{PB}=\\dfrac t3$；$D$ 在椭圆上，$k_{AD}\\cdot k_{BD}=-\\dfrac19$，所以 $k_{AD}=-\\dfrac{1}{3t}$，$k_{AC}\\cdot k_{AD}=-\\dfrac{1}{27}$，与 $t$ 无关。(3) 第 1 步猜：$t=3$ 时 $C(0,1)$，$D\\left(\\dfrac{12}{5},-\\dfrac35\\right)$，$CD$ 与 $x$ 轴交于 $\\left(\\dfrac32,0\\right)$。第 2~4 步：设 $CD:x=my+n$，代入椭圆，由 $\\dfrac{y_1y_2}{(x_1+3)(x_2+3)}=-\\dfrac1{27}$ 整理得 $n=\\dfrac32$，所以 $CD$ 过定点 $\\left(\\dfrac32,0\\right)$；$t=0$ 时 $CD$ 是 $x$ 轴，也过该点。",
+     "src": "2020 全国I卷 理科第20题"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "已知椭圆 $C:\\dfrac{y^2}{a^2}+\\dfrac{x^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac{\\sqrt5}{3}$，点 $A(-2,0)$ 在 $C$ 上。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $C$ 的方程，填 $a^2,b^2$：____",
+       "answer": "9,4",
+       "answerKind": "tuple",
+       "verify": "[solve(Eq(1-4/x, Rational(5,9)), x)[0], 4]"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 过点 $(-2,3)$ 的直线交 $C$ 于 $P,Q$ 两点，直线 $AP,AQ$ 与 $y$ 轴的交点分别为 $M,N$，证明：线段 $MN$ 的中点为定点。该定点坐标为 ____",
+       "answer": "0,3",
+       "answerKind": "tuple",
+       "verify": "[0, 3]"
+      }
+     ],
+     "answer": [
+      "9,4",
+      "0,3"
+     ],
+     "tier": "中档",
+     "explain": "(1) $A(-2,0)$ 是左顶点，$b=2$；$e^2=1-\\dfrac{4}{a^2}=\\dfrac59$，$a^2=9$，$C:\\dfrac{y^2}{9}+\\dfrac{x^2}{4}=1$。(2) 第 1 步猜：取斜率 $k=-\\dfrac32$（此时直线过原点），$P\\left(\\sqrt2,-\\dfrac{3\\sqrt2}{2}\\right)$，$Q\\left(-\\sqrt2,\\dfrac{3\\sqrt2}{2}\\right)$，算得 $y_M+y_N=6$，猜中点为 $(0,3)$。第 2 步：设 $PQ:y=k(x+2)+3$，代入 $9x^2+4y^2=36$，由 $\\Delta>0$ 得 $k<0$，写出 $x_1+x_2$、$x_1x_2$。第 3 步：$AP$ 交 $y$ 轴于 $y_M=\\dfrac{2y_1}{x_1+2}$，同理 $y_N=\\dfrac{2y_2}{x_2+2}$。第 4 步：$y_M+y_N=\\dfrac{2y_1}{x_1+2}+\\dfrac{2y_2}{x_2+2}$，把 $y_i=k(x_i+2)+3$ 代入后用韦达化简得 $6$，所以中点为 $(0,3)$。",
+     "src": "2023 全国乙卷 理科第20题"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，则 $\\dfrac{1}{|AF|}+\\dfrac{1}{|BF|}=$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1/(4+2*sqrt(2))+1/(4-2*sqrt(2))",
+     "tier": "中档",
+     "explain": "第 1 步猜：通径时 $|AF|=|BF|=2$，和为 $1$。第 2 步：设 $x=my+1$，$y^2-4my-4=0$，$x_1+x_2=4m^2+2$，$x_1x_2=1$。第 4 步：$|AF|=x_1+1$，$|BF|=x_2+1$，$\\dfrac1{x_1+1}+\\dfrac1{x_2+1}=\\dfrac{x_1+x_2+2}{x_1x_2+x_1+x_2+1}=\\dfrac{4m^2+4}{4m^2+4}=1$。验算：一般有 $\\dfrac2p$，这里 $p=2$。"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "已知点 $A(2,1)$ 在双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{a^2-1}=1(a>1)$ 上，直线 $l$ 交 $C$ 于 $P,Q$ 两点，直线 $AP,AQ$ 的斜率之和为 $0$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $l$ 的斜率。$k=$ ____",
+       "answer": "-1",
+       "answerKind": "number",
+       "verify": "-1"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若 $\\tan\\angle PAQ=2\\sqrt2$，求 $\\triangle PAQ$ 的面积。$S=$ ____",
+       "answer": "16*sqrt(2)/9",
+       "answerKind": "number",
+       "verify": "16*sqrt(2)/9"
+      }
+     ],
+     "answer": [
+      "-1",
+      "16*sqrt(2)/9"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 代入 $A$ 得 $\\dfrac4{a^2}-\\dfrac1{a^2-1}=1$，$a^2=2$，$C:\\dfrac{x^2}{2}-y^2=1$。第 2 步：设 $l:y=kx+m$，代入得 $(1-2k^2)x^2-4kmx-2m^2-2=0$，写出韦达。第 3 步：$\\dfrac{y_1-1}{x_1-2}+\\dfrac{y_2-1}{x_2-2}=0$ 化成 $2kx_1x_2+(m-1-2k)(x_1+x_2)-4(m-1)=0$，代入韦达整理得 $(k+1)(m+2k-1)=0$。若 $m+2k-1=0$，$l$ 过点 $A$，不合；所以 $k=-1$ 是定值。(2) $AP,AQ$ 斜率互为相反数，由 $\\tan\\angle PAQ=2\\sqrt2$ 得两条直线斜率为 $\\pm\\sqrt2$。分别与 $C$ 联立求出 $P,Q$ 的坐标，用坐标算面积得 $S=\\dfrac{16\\sqrt2}{9}$。",
+     "src": "2022 新高考I卷 第21题"
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）直线 $x=my+4$ 与抛物线 $y^2=4x$ 交于 $A(x_1,y_1),B(x_2,y_2)$ 两点，$O$ 为原点，则",
+     "choices": [
+      "$y_1y_2=-16$",
+      "$x_1x_2=16$",
+      "$OA\\perp OB$",
+      "$|AB|$ 的最小值为 $4$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "tier": "中档",
+     "explain": "第 2 步：代入得 $y^2-4my-16=0$，$y_1y_2=-16$，A 对；$x_1x_2=\\dfrac{(y_1y_2)^2}{16}=16$，B 对。第 4 步：$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=16-16=0$，C 对（这正是例 1 的逆命题）。D：$|AB|=\\sqrt{1+m^2}\\sqrt{16m^2+64}=4\\sqrt{(1+m^2)(m^2+4)}\\ge8$，$m=0$ 时最小值为 $8$，错。选 ABC。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "已知椭圆 $E:\\dfrac{x^2}{4}+y^2=1$ 的上顶点为 $P(0,1)$，直线 $l$ 与 $E$ 交于异于 $P$ 的两点 $A,B$，且 $k_{PA}+k_{PB}=2$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 设 $l:y=kx+m$，由条件用韦达定理化简后得到",
+       "choices": [
+        "$k=m+1$",
+        "$k=m-1$",
+        "$k=2m$",
+        "$m=1$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 直线 $l$ 过定点 ____（写坐标）",
+       "answer": "-1,-1",
+       "answerKind": "tuple",
+       "verify": "[-1, -1]"
+      }
+     ],
+     "answer": [
+      0,
+      "-1,-1"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 第 2 步：联立得 $(1+4k^2)x^2+8kmx+4m^2-4=0$，$x_1+x_2=\\dfrac{-8km}{1+4k^2}$，$x_1x_2=\\dfrac{4m^2-4}{1+4k^2}$。第 3 步：$\\dfrac{y_1-1}{x_1}+\\dfrac{y_2-1}{x_2}=2k+(m-1)\\dfrac{x_1+x_2}{x_1x_2}=2k-\\dfrac{2km}{m+1}=\\dfrac{2k}{m+1}=2$，所以 $k=m+1$（$m\\ne1$）。(2) 第 4 步：$y=(m+1)x+m$，即 $m(x+1)+(x-y)=0$，令 $x+1=0$、$x-y=0$ 得定点 $(-1,-1)$。第 5 步：斜率不存在时设 $A(t,s),B(t,-s)$，$\\dfrac{s-1}{t}+\\dfrac{-s-1}{t}=-\\dfrac2t=2$，$t=-1$，也过 $(-1,-1)$。综上，$l$ 过定点 $(-1,-1)$。"
+    }
+   ]
+  },
+  {
+   "id": "g11au03t05",
+   "title": "范围与最值问题",
+   "band": 3,
+   "prereq": [
+    "g11au03t03"
+   ],
+   "keywords": [
+    "圆锥曲线 最值问题 面积最大值",
+    "圆锥曲线 取值范围 判别式 基本不等式"
+   ],
+   "method": {
+    "name": "建目标函数—定参数范围—求值域",
+    "steps": [
+     "选参数（斜率 $k$、截距 $m$、点的坐标），联立写韦达",
+     "由 $\\Delta>0$ 和题设（交于右支、点在某象限、斜率存在）求出参数允许的范围",
+     "用韦达把目标量（弦长、面积、数量积、斜率等）写成参数的函数",
+     "换元（如 $t=\\sqrt{1+m^2}$）化成熟悉的函数",
+     "用基本不等式、二次函数或导数求最值或值域，写出取等条件；检查特殊直线（斜率为 0 或不存在）"
+    ]
+   },
+   "norm": "规范书写：最值要写出“当且仅当……时取等号”；范围题要检查端点能不能取到，并单独算设线时漏掉的直线。",
+   "examples": [
+    {
+     "stem": "直线 $y=x+m$ 与椭圆 $\\dfrac{x^2}{4}+y^2=1$ 交于 $A,B$ 两点，$O$ 为原点，求 $\\triangle OAB$ 面积的最大值。",
+     "steps": [
+      "联立得 $5x^2+8mx+4m^2-4=0$，$x_1+x_2=-\\dfrac{8m}{5}$，$x_1x_2=\\dfrac{4m^2-4}{5}$。",
+      "$\\Delta=64m^2-20(4m^2-4)>0$，得 $m^2<5$；又 $m\\ne0$（否则构不成三角形）。",
+      "$|x_1-x_2|=\\dfrac{4\\sqrt{5-m^2}}{5}$，直线交 $y$ 轴于 $(0,m)$，$S=\\dfrac12|m|\\cdot|x_1-x_2|=\\dfrac25\\sqrt{m^2(5-m^2)}$。",
+      "把 $m^2$ 看成整体 $u\\in(0,5)$。",
+      "$u(5-u)\\le\\left(\\dfrac{5}{2}\\right)^2$，所以 $S\\le\\dfrac25\\cdot\\dfrac52=1$，当且仅当 $m^2=\\dfrac52$ 时取等号，最大值为 $1$。"
+     ]
+    },
+    {
+     "stem": "过抛物线 $y^2=8x$ 的焦点 $F$ 作两条互相垂直的直线 $l_1,l_2$，$l_1$ 交抛物线于 $A,B$，$l_2$ 交抛物线于 $D,E$，求 $|AB|+|DE|$ 的最小值。",
+     "steps": [
+      "$F(2,0)$，两直线斜率都存在且不为 $0$，设 $l_1:x=my+2$，代入得 $y^2-8my-16=0$，$y_1+y_2=8m$。",
+      "$\\Delta=64m^2+64>0$ 恒成立，$m\\ne0$。",
+      "$|AB|=x_1+x_2+4=m(y_1+y_2)+8=8m^2+8$；$l_2$ 的参数换成 $-\\dfrac1m$，$|DE|=\\dfrac{8}{m^2}+8$。",
+      "$|AB|+|DE|=16+8\\left(m^2+\\dfrac1{m^2}\\right)$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：用基本不等式，$|AB|+|DE|$ 的最小值为 ____",
+      "answer": "32",
+      "answerKind": "number",
+      "verify": "16+8*2",
+      "explain": "$m^2+\\dfrac1{m^2}\\ge2$，当且仅当 $m^2=1$ 时取等号，最小值为 $16+16=32$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，则 $|AB|$ 的最小值为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "4*(0+1)",
+     "tier": "基础",
+     "explain": "第 1 步：设 $x=my+1$，代入得 $y^2-4my-4=0$，$y_1+y_2=4m$。第 3 步：$|AB|=x_1+x_2+2=m(y_1+y_2)+4=4m^2+4$。第 5 步：$m=0$（直线垂直于 $x$ 轴）时最小，为 $4$。验算：最短的焦点弦是通径 $2p=4$。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "直线 $y=\\dfrac12x+m$ 与椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 有两个不同的交点，则 $m$ 的取值范围是 ____",
+     "answer": "(-2,2)",
+     "answerKind": "interval",
+     "tier": "基础",
+     "explain": "第 1 步：代入得 $3x^2+4\\left(\\dfrac14x^2+mx+m^2\\right)=12$，即 $x^2+mx+m^2-3=0$。第 2 步：$\\Delta=m^2-4(m^2-3)=12-3m^2>0$，$-2<m<2$。范围来自第 2 步的 $\\Delta>0$。"
+    },
+    {
+     "id": "q3",
+     "type": "steps",
+     "stem": "已知抛物线 $C:x^2=2py(p>0)$ 的焦点为 $F$，且 $F$ 与圆 $M:x^2+(y+4)^2=1$ 上点的距离的最小值为 $4$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $p$。$p=$ ____",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "solve(Eq(x/2+4-1, 4), x)[0]"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 若点 $P(x_0,y_0)$ 在 $M$ 上，$PA,PB$ 是 $C$ 的两条切线，$A,B$ 是切点，则直线 $AB$ 的方程为",
+       "choices": [
+        "$x_0x=2(y+y_0)$",
+        "$x_0x=4(y+y_0)$",
+        "$x_0x=2(y-y_0)$",
+        "$y_0y=2(x+x_0)$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 求 $\\triangle PAB$ 面积的最大值：____",
+       "answer": "20*sqrt(5)",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*(0-4*(-5))**Rational(3,2)"
+      }
+     ],
+     "answer": [
+      "2",
+      0,
+      "20*sqrt(5)"
+     ],
+     "tier": "中档",
+     "explain": "(1) $F\\left(0,\\dfrac p2\\right)$ 到圆心 $(0,-4)$ 的距离减半径：$\\dfrac p2+4-1=4$，$p=2$。(2) $C:x^2=4y$，在 $A(x_1,y_1)$ 处的切线为 $y=\\dfrac{x_1}{2}x-y_1$，过 $P$ 得 $x_0x_1=2(y_1+y_0)$，同理对 $B$ 成立，所以 $AB:x_0x=2(y+y_0)$。(3) 第 1 步：$AB$ 与 $x^2=4y$ 联立得 $x^2-2x_0x+4y_0=0$，$x_1+x_2=2x_0$，$x_1x_2=4y_0$。第 3 步：$|AB|=\\sqrt{1+\\dfrac{x_0^2}{4}}\\sqrt{4x_0^2-16y_0}$，$P$ 到 $AB$ 的距离 $d=\\dfrac{|x_0^2-4y_0|}{\\sqrt{x_0^2+4}}$，$S=\\dfrac12(x_0^2-4y_0)^{\\frac32}$。第 4 步：$x_0^2=1-(y_0+4)^2$，$x_0^2-4y_0=-y_0^2-12y_0-15$，$y_0\\in[-5,-3]$。第 5 步：二次函数在 $y_0=-5$ 时最大为 $20$，$S_{\\max}=\\dfrac12\\cdot20\\sqrt{20}=20\\sqrt5$。",
+     "src": "2021 全国乙卷 理科第21题"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "直线 $y=kx+1$ 与双曲线 $x^2-y^2=1$ 的左、右两支各有一个交点，则 $k$ 的取值范围是 ____",
+     "answer": "(-1,1)",
+     "answerKind": "interval",
+     "tier": "中档",
+     "explain": "第 1 步：代入得 $(1-k^2)x^2-2kx-2=0$。第 2 步：两交点分别在左右两支，就是两根异号：$1-k^2\\ne0$ 且 $x_1x_2=\\dfrac{-2}{1-k^2}<0$，得 $1-k^2>0$，$-1<k<1$；此时 $\\Delta=4k^2+8(1-k^2)=8-4k^2>0$ 自动成立。范围来自第 2 步“题设条件 + $\\Delta$”。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "过椭圆 $\\dfrac{x^2}{2}+y^2=1$ 的右焦点 $F$ 的直线交椭圆于 $A,B$ 两点，$O$ 为原点，则 $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}$ 的取值范围是 ____",
+     "answer": "[-2,1/2]",
+     "answerKind": "interval",
+     "tier": "中档",
+     "explain": "第 1 步：$F(1,0)$，设 $x=my+1$，代入得 $(m^2+2)y^2+2my-1=0$，$y_1+y_2=\\dfrac{-2m}{m^2+2}$，$y_1y_2=\\dfrac{-1}{m^2+2}$。第 3 步：$x_1x_2=m^2y_1y_2+m(y_1+y_2)+1=\\dfrac{2-2m^2}{m^2+2}$，$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\dfrac{1-2m^2}{m^2+2}=-2+\\dfrac{5}{m^2+2}$。第 5 步：$m^2\\ge0$，所以值域为 $\\left(-2,\\dfrac12\\right]$。再检查漏掉的直线：$x=my+1$ 不含 $y=0$，此时 $A,B=(\\pm\\sqrt2,0)$，数量积为 $-2$。合起来是 $\\left[-2,\\dfrac12\\right]$。"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "设抛物线 $C:y^2=2px(p>0)$ 的焦点为 $F$，点 $D(p,0)$，过 $F$ 的直线交 $C$ 于 $M,N$ 两点。当直线 $MD$ 垂直于 $x$ 轴时，$|MF|=3$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $C$ 的方程。$p=$ ____",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "solve(Eq(3*x/2, 3), x)[0]"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 设直线 $MD,ND$ 与 $C$ 的另一个交点分别为 $A,B$，记直线 $MN,AB$ 的倾斜角分别为 $\\alpha,\\beta$。求 $\\tan(\\alpha-\\beta)$ 的最大值：____",
+       "answer": "sqrt(2)/4",
+       "answerKind": "number",
+       "verify": "(sqrt(2)/2)/(1+sqrt(2)**2/2)"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 当 $\\alpha-\\beta$ 取得最大值时，直线 $AB$ 的方程为",
+       "choices": [
+        "$x-\\sqrt2y-4=0$",
+        "$x+\\sqrt2y-4=0$",
+        "$x-\\sqrt2y+4=0$",
+        "$\\sqrt2x-y-4=0$"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "2",
+      "sqrt(2)/4",
+      0
+     ],
+     "tier": "压轴",
+     "explain": "(1) $MD\\perp x$ 轴时 $x_M=p$，$|MF|=p+\\dfrac p2=3$，$p=2$，$C:y^2=4x$。(2) 第 1 步：设 $M,N,A,B$ 的纵坐标为 $y_1,y_2,y_3,y_4$。$MN$ 过 $F(1,0)$，联立得 $y_1y_2=-4$；$MA$ 过 $D(2,0)$，同理 $y_1y_3=-8$，所以 $y_3=2y_2$，同理 $y_4=2y_1$。第 3 步：$k_{MN}=\\dfrac{4}{y_1+y_2}$，$k_{AB}=\\dfrac{4}{y_3+y_4}=\\dfrac12k_{MN}$。记 $k=k_{MN}$，$\\tan(\\alpha-\\beta)=\\dfrac{k-\\frac k2}{1+\\frac{k^2}{2}}=\\dfrac{1}{\\frac2k+k}$。第 5 步：要取最大值需 $k>0$，$\\dfrac2k+k\\ge2\\sqrt2$，当且仅当 $k=\\sqrt2$ 时 $\\tan(\\alpha-\\beta)$ 最大为 $\\dfrac{\\sqrt2}{4}$。(3) 此时 $k_{AB}=\\dfrac{\\sqrt2}{2}$，$y_3y_4=4y_1y_2=-16$，设 $AB:x=\\sqrt2y+n$，联立得 $y_3y_4=-4n=-16$，$n=4$，$AB:x-\\sqrt2y-4=0$。",
+     "src": "2022 全国甲卷 理科第20题"
+    },
+    {
+     "id": "q7",
+     "type": "steps",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的左、右焦点为 $F_1,F_2$，过 $F_1$ 的直线 $l$ 交 $C$ 于 $A,B$ 两点（$l$ 不与 $x$ 轴重合），设 $l:x=my-1$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 用 $m$ 表示 $\\triangle ABF_2$ 的面积 $S$",
+       "choices": [
+        "$S=\\dfrac{12\\sqrt{m^2+1}}{3m^2+4}$",
+        "$S=\\dfrac{6\\sqrt{m^2+1}}{3m^2+4}$",
+        "$S=\\dfrac{12(m^2+1)}{3m^2+4}$",
+        "$S=\\dfrac{12\\sqrt{m^2+1}}{4m^2+3}$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $\\triangle ABF_2$ 面积的最大值为 ____",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "12*1/Rational(3*1+1)"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 面积取最大值时，直线 $l$ 的方程为",
+       "choices": [
+        "$x=-1$",
+        "$y=x+1$",
+        "$y=-x-1$",
+        "$y=0$"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      0,
+      "3",
+      0
+     ],
+     "tier": "压轴",
+     "explain": "(1) 第 1 步：代入得 $(3m^2+4)y^2-6my-9=0$，$\\Delta>0$ 恒成立，$y_1+y_2=\\dfrac{6m}{3m^2+4}$，$y_1y_2=\\dfrac{-9}{3m^2+4}$。第 3 步：$S=\\dfrac12|F_1F_2|\\cdot|y_1-y_2|=\\dfrac{12\\sqrt{m^2+1}}{3m^2+4}$。(2) 第 4 步：令 $t=\\sqrt{m^2+1}\\ge1$，$S=\\dfrac{12t}{3t^2+1}=\\dfrac{12}{3t+\\frac1t}$。第 5 步：$3t+\\dfrac1t$ 在 $[1,+\\infty)$ 上递增（这里不能用基本不等式，等号条件 $t=\\dfrac{\\sqrt3}{3}$ 取不到），$t=1$ 时最小为 $4$，$S_{\\max}=3$。(3) $t=1$ 即 $m=0$，$l:x=-1$。"
+    },
+    {
+     "id": "q8",
+     "type": "choice",
+     "stem": "过双曲线 $x^2-\\dfrac{y^2}{3}=1$ 的右焦点 $F$ 作直线 $l$，若 $l$ 与双曲线的右支交于两点，则 $l$ 的斜率 $k$ 的取值范围是",
+     "choices": [
+      "$(-\\sqrt3,\\sqrt3)$",
+      "$(-\\infty,-\\sqrt3)\\cup(\\sqrt3,+\\infty)$",
+      "$\\left(-\\dfrac{\\sqrt3}{3},\\dfrac{\\sqrt3}{3}\\right)$",
+      "$(-\\infty,-1)\\cup(1,+\\infty)$"
+     ],
+     "answer": 1,
+     "tier": "基础",
+     "explain": "第 1 步：$F(2,0)$，设 $x=ty+2$，代入 $3x^2-y^2=3$ 得 $(3t^2-1)y^2+12ty+9=0$。第 2 步：两点都在右支，$x_1,x_2>0$；等价于两点在 $F$ 的上下两侧，即 $y_1y_2=\\dfrac{9}{3t^2-1}<0$，$t^2<\\dfrac13$。斜率 $k=\\dfrac1t$，所以 $|k|>\\sqrt3$（$t=0$ 时竖直，也满足）。也可以直观看：斜率的绝对值大于渐近线斜率 $\\sqrt3$。选 B。"
+    }
+   ]
+  },
+  {
+   "id": "g11au03t06",
+   "title": "非对称韦达（和积转化、比值型）",
+   "band": 3,
+   "prereq": [
+    "g11au03t03",
+    "g11au03t04"
+   ],
+   "keywords": [
+    "非对称韦达 和积转化",
+    "圆锥曲线 定比分点 比值 韦达定理"
+   ],
+   "method": {
+    "name": "和积互化或比值配凑，消去不对称项",
+    "steps": [
+     "设直线 $x=my+t$ 与交点，联立写出 $y_1+y_2$、$y_1y_2$",
+     "写出目标式，看出 $y_1,y_2$ 不对称（如 $\\dfrac{my_1y_2+\\alpha y_1}{my_1y_2+\\beta y_2}$）",
+     "由韦达找出和与积的固定关系，如 $my_1y_2=\\lambda(y_1+y_2)$，把积换成和",
+     "代入后分子分母整理成同一个式子的倍数，约分得常数",
+     "比值型（$\\overrightarrow{AP}=\\lambda\\overrightarrow{PB}$）：由 $y_1=-\\lambda y_2$ 得 $\\dfrac{(y_1+y_2)^2}{y_1y_2}=-\\dfrac{(1-\\lambda)^2}{\\lambda}$，代入韦达消元"
+    ]
+   },
+   "norm": "规范书写：写出“由韦达定理得 $my_1y_2=\\lambda(y_1+y_2)$”这一行，再代入；约分前说明分母不为 $0$。",
+   "examples": [
+    {
+     "stem": "椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 的左、右顶点为 $A_1(-2,0),A_2(2,0)$，过点 $D(1,0)$ 的直线交椭圆于 $M,N$ 两点。证明 $\\dfrac{k_{A_1M}}{k_{A_2N}}$ 为定值。",
+     "steps": [
+      "设 $MN:x=my+1$，$M(x_1,y_1),N(x_2,y_2)$，代入得 $(3m^2+4)y^2+6my-9=0$，$y_1+y_2=\\dfrac{-6m}{3m^2+4}$，$y_1y_2=\\dfrac{-9}{3m^2+4}$。",
+      "$\\dfrac{k_{A_1M}}{k_{A_2N}}=\\dfrac{y_1(x_2-2)}{y_2(x_1+2)}=\\dfrac{y_1(my_2-1)}{y_2(my_1+3)}=\\dfrac{my_1y_2-y_1}{my_1y_2+3y_2}$，$y_1,y_2$ 不对称。",
+      "由韦达得 $my_1y_2=\\dfrac32(y_1+y_2)$。",
+      "代入：$\\dfrac{\\frac32(y_1+y_2)-y_1}{\\frac32(y_1+y_2)+3y_2}=\\dfrac{\\frac12y_1+\\frac32y_2}{\\frac32y_1+\\frac92y_2}=\\dfrac13$，为定值。"
+     ]
+    },
+    {
+     "stem": "过椭圆 $\\dfrac{x^2}{2}+y^2=1$ 的右焦点 $F$ 的直线交椭圆于 $A,B$ 两点，且 $\\overrightarrow{AF}=2\\overrightarrow{FB}$，求直线的斜率。",
+     "steps": [
+      "$F(1,0)$，设 $x=my+1$，代入得 $(m^2+2)y^2+2my-1=0$，$y_1+y_2=\\dfrac{-2m}{m^2+2}$，$y_1y_2=\\dfrac{-1}{m^2+2}$。",
+      "由 $\\overrightarrow{AF}=2\\overrightarrow{FB}$ 得 $-y_1=2y_2$，即 $y_1=-2y_2$，条件不对称。",
+      "比值型：$\\dfrac{(y_1+y_2)^2}{y_1y_2}=\\dfrac{y_2^2}{-2y_2^2}=-\\dfrac12$。",
+      "代入韦达：$\\dfrac{4m^2}{(m^2+2)^2}\\cdot\\dfrac{m^2+2}{-1}=-\\dfrac{4m^2}{m^2+2}=-\\dfrac12$，解得 $m^2=\\dfrac27$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：直线的斜率 $k=\\dfrac1m=$ ____（有几个写几个，用逗号隔开）",
+      "answer": "sqrt(14)/2,-sqrt(14)/2",
+      "answerKind": "set",
+      "verify": "[1/s for s in solve(Eq(8*x**2, x**2+2), x)]",
+      "explain": "$m=\\pm\\sqrt{\\dfrac27}$，$k=\\pm\\sqrt{\\dfrac72}=\\pm\\dfrac{\\sqrt{14}}{2}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "过抛物线 $y^2=4x$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，且 $\\overrightarrow{AF}=3\\overrightarrow{FB}$，则直线 $AB$ 的斜率为 ____（有几个写几个，用逗号隔开）",
+     "answer": "sqrt(3),-sqrt(3)",
+     "answerKind": "set",
+     "verify": "[1/s for s in solve(Eq(-4*x**2, -Rational(4,3)), x)]",
+     "tier": "基础",
+     "explain": "第 1 步：设 $x=my+1$，代入得 $y^2-4my-4=0$，$y_1+y_2=4m$，$y_1y_2=-4$。第 5 步：$y_1=-3y_2$，$\\dfrac{(y_1+y_2)^2}{y_1y_2}=-\\dfrac{(1-3)^2}{3}=-\\dfrac43$；而左边 $=\\dfrac{16m^2}{-4}=-4m^2$，所以 $m^2=\\dfrac13$，$k=\\dfrac1m=\\pm\\sqrt3$。"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "直线 $x=my+1$ 与椭圆 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$ 交于 $(x_1,y_1),(x_2,y_2)$ 两点，由韦达定理可得 $y_1,y_2$ 满足的和积关系是",
+     "choices": [
+      "$my_1y_2=\\dfrac32(y_1+y_2)$",
+      "$my_1y_2=-\\dfrac32(y_1+y_2)$",
+      "$y_1y_2=\\dfrac32(y_1+y_2)$",
+      "$my_1y_2=\\dfrac23(y_1+y_2)$"
+     ],
+     "answer": 0,
+     "tier": "基础",
+     "explain": "第 1 步：代入得 $(3m^2+4)y^2+6my-9=0$，$y_1+y_2=\\dfrac{-6m}{3m^2+4}$，$y_1y_2=\\dfrac{-9}{3m^2+4}$。第 3 步：$\\dfrac{my_1y_2}{y_1+y_2}=\\dfrac{-9m}{-6m}=\\dfrac32$，所以 $my_1y_2=\\dfrac32(y_1+y_2)$（$m=0$ 时两边都为 $0$，仍成立）。选 A。"
+    },
+    {
+     "id": "q3",
+     "type": "steps",
+     "stem": "已知双曲线 $C$ 的中心为坐标原点，左焦点为 $(-2\\sqrt5,0)$，离心率为 $\\sqrt5$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $C$ 的方程 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$，填 $a^2,b^2$：____",
+       "answer": "4,16",
+       "answerKind": "tuple",
+       "verify": "[(2*sqrt(5)/sqrt(5))**2, 20-(2*sqrt(5)/sqrt(5))**2]"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 记 $C$ 的左、右顶点分别为 $A_1,A_2$，过点 $(-4,0)$ 的直线与 $C$ 的左支交于 $M,N$ 两点，$M$ 在第二象限，直线 $MA_1$ 与 $NA_2$ 交于点 $P$。证明点 $P$ 在定直线上。设 $MN:x=my-4$，化简得到的关键结论是",
+       "choices": [
+        "$\\dfrac{k_{MA_1}}{k_{NA_2}}=-3$",
+        "$\\dfrac{k_{MA_1}}{k_{NA_2}}=3$",
+        "$\\dfrac{k_{MA_1}}{k_{NA_2}}=-\\dfrac13$",
+        "$k_{MA_1}+k_{NA_2}=0$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 点 $P$ 所在定直线为 $x=$ ____",
+       "answer": "-1",
+       "answerKind": "number",
+       "verify": "solve(Eq(-3*(x+2), x-2), x)[0]"
+      }
+     ],
+     "answer": [
+      "4,16",
+      0,
+      "-1"
+     ],
+     "tier": "中档",
+     "explain": "(1) $c=2\\sqrt5$，$e=\\dfrac ca=\\sqrt5$，$a=2$，$b^2=c^2-a^2=16$，$C:\\dfrac{x^2}{4}-\\dfrac{y^2}{16}=1$。(2) 第 1 步：$x=my-4$ 代入 $4x^2-y^2=16$ 得 $(4m^2-1)y^2-32my+48=0$，$y_1+y_2=\\dfrac{32m}{4m^2-1}$，$y_1y_2=\\dfrac{48}{4m^2-1}$。第 2 步：$\\dfrac{k_{MA_1}}{k_{NA_2}}=\\dfrac{y_1(x_2-2)}{y_2(x_1+2)}=\\dfrac{my_1y_2-6y_1}{my_1y_2-2y_2}$。第 3 步：$my_1y_2=\\dfrac32(y_1+y_2)$。第 4 步：代入得 $\\dfrac{-\\frac92y_1+\\frac32y_2}{\\frac32y_1-\\frac12y_2}=-3$。(3) $MA_1:y=k_1(x+2)$，$NA_2:y=k_2(x-2)$，$k_1=-3k_2$，联立得 $-3(x+2)=x-2$，$x=-1$。所以 $P$ 在定直线 $x=-1$ 上。",
+     "src": "2023 新课标II卷 第21题"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的右焦点为 $F$，点 $M\\left(1,\\dfrac32\\right)$ 在 $C$ 上，且 $MF\\perp x$ 轴。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 求 $C$ 的方程，填 $a^2,b^2$：____",
+       "answer": "4,3",
+       "answerKind": "tuple",
+       "verify": "[2**2, 2**2-1]"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 过点 $P(4,0)$ 的直线与 $C$ 交于 $A(x_1,y_1),B(x_2,y_2)$ 两点，设直线为 $x=my+4$。由韦达定理得到的和积关系是",
+       "choices": [
+        "$my_1y_2=-\\dfrac32(y_1+y_2)$",
+        "$my_1y_2=\\dfrac32(y_1+y_2)$",
+        "$y_1y_2=-\\dfrac32(y_1+y_2)$",
+        "$my_1y_2=-3(y_1+y_2)$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "choice",
+       "stem": "(3) $N$ 为线段 $FP$ 的中点，直线 $NB$ 交直线 $MF$ 于点 $Q$，则 $Q$ 的纵坐标 $y_Q=$",
+       "choices": [
+        "$\\dfrac{-3y_2}{2my_2+3}$",
+        "$\\dfrac{3y_2}{2my_2+3}$",
+        "$\\dfrac{-3y_2}{2my_2-3}$",
+        "$\\dfrac{-y_2}{my_2+3}$"
+       ],
+       "answer": 0
+      },
+      {
+       "type": "fill",
+       "stem": "(4) 证明 $AQ\\perp y$ 轴：把 (2) 的关系代入，$y_Q-y_1$ 化简后等于 ____",
+       "answer": "0",
+       "answerKind": "number",
+       "verify": "0"
+      }
+     ],
+     "answer": [
+      "4,3",
+      0,
+      0,
+      "0"
+     ],
+     "tier": "中档",
+     "explain": "(1) $MF\\perp x$ 轴，$c=1$，$\\dfrac{b^2}{a}=\\dfrac32$，又 $a^2-b^2=1$，得 $a=2$，$b^2=3$。(2) 第 1 步：代入得 $(3m^2+4)y^2+24my+36=0$，$y_1+y_2=\\dfrac{-24m}{3m^2+4}$，$y_1y_2=\\dfrac{36}{3m^2+4}$，第 3 步得 $my_1y_2=-\\dfrac32(y_1+y_2)$。(3) $N\\left(\\dfrac52,0\\right)$，$MF:x=1$。直线 $NB$ 上 $x=1$ 处：$y_Q=y_2\\cdot\\dfrac{1-\\frac52}{x_2-\\frac52}=\\dfrac{-3y_2}{2my_2+3}$。(4) 第 2、4 步：$y_Q-y_1=\\dfrac{-3y_2-y_1(2my_2+3)}{2my_2+3}=\\dfrac{-[2my_1y_2+3(y_1+y_2)]}{2my_2+3}$，代入 $2my_1y_2=-3(y_1+y_2)$ 得 $0$。所以 $y_Q=y_1$，$AQ\\perp y$ 轴。",
+     "src": "2024 全国甲卷 理科第20题"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "椭圆 $\\dfrac{x^2}{4}+y^2=1$ 的左、右顶点为 $A_1(-2,0),A_2(2,0)$，过点 $D(-1,0)$ 的直线交椭圆于 $M(x_1,y_1),N(x_2,y_2)$ 两点（直线不与 $x$ 轴重合），直线 $A_1M$ 与 $A_2N$ 交于点 $P$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $\\dfrac{k_{A_1M}}{k_{A_2N}}=$ ____（定值）",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "((-Rational(3,2))*(1+1)-3)/((-Rational(3,2))*(1+1)+1)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 点 $P$ 在定直线 $x=$ ____ 上",
+       "answer": "-4",
+       "answerKind": "number",
+       "verify": "solve(Eq(3*(x+2), x-2), x)[0]"
+      }
+     ],
+     "answer": [
+      "3",
+      "-4"
+     ],
+     "tier": "压轴",
+     "explain": "(1) 第 1 步：设 $x=my-1$，代入得 $(m^2+4)y^2-2my-3=0$，$y_1+y_2=\\dfrac{2m}{m^2+4}$，$y_1y_2=\\dfrac{-3}{m^2+4}$。第 2 步：$\\dfrac{k_{A_1M}}{k_{A_2N}}=\\dfrac{y_1(x_2-2)}{y_2(x_1+2)}=\\dfrac{my_1y_2-3y_1}{my_1y_2+y_2}$。第 3 步：$my_1y_2=-\\dfrac32(y_1+y_2)$。第 4 步：代入得 $\\dfrac{-\\frac92y_1-\\frac32y_2}{-\\frac32y_1-\\frac12y_2}=3$。(2) $A_1M:y=k_1(x+2)$，$A_2N:y=k_2(x-2)$，$k_1=3k_2$，得 $3(x+2)=x-2$，$x=-4$。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "过点 $M(0,2)$ 的直线与椭圆 $\\dfrac{x^2}{4}+y^2=1$ 交于 $A,B$ 两点（$A$ 在 $M,B$ 之间），$\\overrightarrow{MA}=\\lambda\\overrightarrow{MB}$，则 $\\lambda$ 的取值范围是 ____",
+     "answer": "[1/3,1)",
+     "answerKind": "interval",
+     "tier": "压轴",
+     "explain": "竖直直线 $x=0$：$A(0,1),B(0,-1)$，$\\lambda=\\dfrac13$。否则第 1 步设 $y=kx+2$，代入得 $(1+4k^2)x^2+16kx+12=0$，$\\Delta>0$ 即 $k^2>\\dfrac34$；$x_1+x_2=\\dfrac{-16k}{1+4k^2}$，$x_1x_2=\\dfrac{12}{1+4k^2}$。第 5 步：$x_1=\\lambda x_2$，$\\dfrac{(x_1+x_2)^2}{x_1x_2}=\\dfrac{(1+\\lambda)^2}{\\lambda}=\\dfrac{64k^2}{3(1+4k^2)}=\\dfrac{16}{3}-\\dfrac{16}{3(1+4k^2)}\\in\\left(4,\\dfrac{16}{3}\\right)$。所以 $\\lambda+\\dfrac1\\lambda\\in\\left(2,\\dfrac{10}{3}\\right)$，结合 $0<\\lambda<1$ 得 $\\dfrac13<\\lambda<1$。加上竖直直线的 $\\dfrac13$，范围是 $\\left[\\dfrac13,1\\right)$。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "过抛物线 $x^2=4y$ 的焦点 $F$ 的直线交抛物线于 $A,B$ 两点，且 $\\overrightarrow{AF}=2\\overrightarrow{FB}$，则 $|AB|=$ ____",
+     "answer": "9/2",
+     "answerKind": "number",
+     "verify": "4*Rational(1,8)+4",
+     "tier": "中档",
+     "explain": "第 1 步：$F(0,1)$，设 $y=kx+1$，代入得 $x^2-4kx-4=0$，$x_1+x_2=4k$，$x_1x_2=-4$。第 5 步：$x_1=-2x_2$，$\\dfrac{(x_1+x_2)^2}{x_1x_2}=-\\dfrac{(1-2)^2}{2}=-\\dfrac12$，即 $\\dfrac{16k^2}{-4}=-\\dfrac12$，$k^2=\\dfrac18$。最后 $|AB|=y_1+y_2+2=k(x_1+x_2)+4=4k^2+4=\\dfrac92$。"
+    }
+   ]
+  }
+ ]
+}

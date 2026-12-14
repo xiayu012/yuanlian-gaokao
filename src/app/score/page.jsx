@@ -2,7 +2,7 @@
 import { useMemo } from 'react';
 import Link from 'next/link';
 import { useApp } from '@/lib/store';
-import { predictScore } from '@/lib/engine.mjs';
+import { predictScore, bandOf, BAND_FOCUS, nextLesson } from '@/lib/engine.mjs';
 import { Loading } from '@/components/ui';
 
 export default function Score() {
@@ -16,6 +16,7 @@ export default function Score() {
         <b>{sc.mid}</b><span>/150</span>
         {sc.low !== sc.high && <div className="range">{sc.low}–{sc.high}</div>}
       </div>
+      {((st.grade || 0) >= 10 || (nextLesson(st, graph)?.unit.grade || 12) >= 10) && <div className="focus">现在重点：{BAND_FOCUS[bandOf(st, graph)]}</div>}
       <div className="rows">
         {sc.byUnit.map(u => (
           <div key={u.id} className="row sc">

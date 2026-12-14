@@ -47,7 +47,7 @@ export default function Placement() {
       <div className="center">
         <div className="line">起点</div>
         <div className="ask">{u ? `${gradeTerm(u)} · ${u.title}` : '全部学完了'}</div>
-        <BottomBar><button type="button" className="btn" onClick={() => router.push('/')}>开始</button></BottomBar>
+        <BottomBar><button type="button" className="btn" onClick={() => router.push('/go')}>开始</button></BottomBar>
       </div>
     );
   }

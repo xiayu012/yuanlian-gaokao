@@ -1,0 +1,561 @@
+{
+ "unit": "g10bu01",
+ "types": [
+  {
+   "id": "g10bu01t01",
+   "title": "解三角形：边角互化",
+   "band": 1,
+   "prereq": [
+    "g10bu01p04",
+    "g10bu01p05"
+   ],
+   "keywords": [
+    "解三角形 边角互化 正弦定理 余弦定理",
+    "边化角 角化边 求角 高考大题",
+    "解三角形 sin(A+B)=sinC 化简"
+   ],
+   "method": {
+    "name": "看式子选定理—统一成角（或边）—化简求角—再用余弦定理和面积公式求边",
+    "steps": [
+     "看等式：每一项都是边的一次齐次式（如 $a\\cos B$、$b\\sin A$）就用正弦定理“边化角”；出现 $a^2+b^2-c^2$ 这类二次式就用余弦定理“角化边”",
+     "边化角：把 $a,b,c$ 换成 $\\sin A,\\sin B,\\sin C$；遇到 $\\sin A$ 用 $\\sin A=\\sin(B+C)$ 展开消项",
+     "化简得到某个角的三角函数值，约分前说明它不为 $0$，再结合角的范围写出角",
+     "已知一个角后，用余弦定理列方程，配合面积 $S=\\dfrac12ab\\sin C$ 或正弦定理求边、周长、面积"
+    ]
+   },
+   "norm": "规范书写：约去 $\\sin A$ 前写“因为 $0<A<\\pi$，所以 $\\sin A\\neq0$”；由三角函数值求角时写出角的范围（如“$B\\in(0,\\pi)$，所以 $B=\\dfrac{\\pi}{3}$”）；用了哪个定理要写出来。",
+   "examples": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$b\\cos C+c\\cos B=2a\\cos A$。(1) 求 $A$；(2) 若 $a=\\sqrt7$，$b=2$，求 $\\triangle ABC$ 的面积。",
+     "steps": [
+      "等式每一项都是边的一次式，用正弦定理边化角。",
+      "$\\sin B\\cos C+\\sin C\\cos B=2\\sin A\\cos A$，左边 $=\\sin(B+C)=\\sin A$。",
+      "因为 $0<A<\\pi$，$\\sin A\\neq0$，所以 $\\cos A=\\dfrac12$，$A=\\dfrac{\\pi}{3}$。",
+      "由余弦定理 $7=4+c^2-2c$，即 $c^2-2c-3=0$，$c=3$（负根舍去），$S=\\dfrac12\\cdot2\\cdot3\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{3\\sqrt3}{2}$。"
+     ]
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$(2a-c)\\cos B=b\\cos C$。(1) 求 $B$；(2) 若 $b=2\\sqrt3$，$a+c=6$，求 $\\triangle ABC$ 的面积。",
+     "steps": [
+      "每一项都是边的一次式，用正弦定理边化角：$(2\\sin A-\\sin C)\\cos B=\\sin B\\cos C$。",
+      "移项：$2\\sin A\\cos B=\\sin B\\cos C+\\sin C\\cos B=\\sin(B+C)=\\sin A$。",
+      "$\\sin A\\neq0$，所以 $\\cos B=\\dfrac12$，$B=\\dfrac{\\pi}{3}$。",
+      "由余弦定理 $12=a^2+c^2-ac=(a+c)^2-3ac=36-3ac$，得 $ac=8$。"
+     ],
+     "last": {
+      "stem": "最后一步：$\\triangle ABC$ 的面积为 ____",
+      "type": "fill",
+      "answer": "2*sqrt(3)",
+      "answerKind": "number",
+      "verify": "Rational(1,2)*8*sin(pi/3)",
+      "explain": "第4步：$S=\\dfrac12ac\\sin B=\\dfrac12\\cdot8\\cdot\\dfrac{\\sqrt3}{2}=2\\sqrt3$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "stem": "在 $\\triangle ABC$ 中，$a\\sin B=\\sqrt3\\,b\\cos A$，则 $A=$ ____（用弧度表示）",
+     "type": "fill",
+     "answer": "pi/3",
+     "answerKind": "number",
+     "verify": "atan(sqrt(3))",
+     "explain": "第1、2步：两边都是边的一次式，边化角：$\\sin A\\sin B=\\sqrt3\\sin B\\cos A$。第3步：$\\sin B\\neq0$，约去得 $\\tan A=\\sqrt3$，$A\\in(0,\\pi)$，所以 $A=\\dfrac{\\pi}{3}$。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "在 $\\triangle ABC$ 中，$b^2=a^2+c^2-\\sqrt3ac$，则 $B=$",
+     "choices": [
+      "$\\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\pi}{3}$",
+      "$\\dfrac{2\\pi}{3}$",
+      "$\\dfrac{5\\pi}{6}$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "pi/6",
+      "pi/3",
+      "2*pi/3",
+      "5*pi/6"
+     ],
+     "verify": "acos(sqrt(3)/2)",
+     "explain": "第1步：出现二次式 $a^2+c^2-b^2$，用余弦定理：$\\cos B=\\dfrac{a^2+c^2-b^2}{2ac}=\\dfrac{\\sqrt3ac}{2ac}=\\dfrac{\\sqrt3}{2}$。第3步：$B\\in(0,\\pi)$，$B=\\dfrac{\\pi}{6}$。"
+    },
+    {
+     "id": "q3",
+     "tier": "基础",
+     "stem": "在 $\\triangle ABC$ 中，$\\sin A:\\sin B:\\sin C=3:5:7$，则最大角为 ____（用弧度表示）",
+     "type": "fill",
+     "answer": "2*pi/3",
+     "answerKind": "number",
+     "verify": "acos(Rational(9+25-49,30))",
+     "explain": "第1、2步反过来用：由正弦定理 $a:b:c=3:5:7$，设 $a=3k$，$b=5k$，$c=7k$，最大角是 $C$。第3步：$\\cos C=\\dfrac{9+25-49}{2\\cdot3\\cdot5}=-\\dfrac12$，$C=\\dfrac{2\\pi}{3}$。"
+    },
+    {
+     "id": "q4",
+     "tier": "基础",
+     "stem": "在 $\\triangle ABC$ 中，$a=2$，$A=\\dfrac{\\pi}{4}$，$B=\\dfrac{\\pi}{3}$，则 $b=$ ____",
+     "type": "fill",
+     "answer": "sqrt(6)",
+     "answerKind": "number",
+     "verify": "2*sin(pi/3)/sin(pi/4)",
+     "explain": "第4步（正弦定理求边）：$\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}$，$b=\\dfrac{2\\cdot\\frac{\\sqrt3}{2}}{\\frac{\\sqrt2}{2}}=\\sqrt6$。"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）在 $\\triangle ABC$ 中，下列结论正确的是",
+     "choices": [
+      "若 $\\sin A>\\sin B$，则 $A>B$",
+      "若 $\\sin2A=\\sin2B$，则 $\\triangle ABC$ 是等腰三角形",
+      "若 $a\\cos B=b\\cos A$，则 $\\triangle ABC$ 是等腰三角形",
+      "若 $\\sin^2A+\\sin^2B<\\sin^2C$，则 $\\triangle ABC$ 是钝角三角形"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "A：边化角的反向，$\\sin A>\\sin B\\Leftrightarrow a>b\\Leftrightarrow A>B$，对。B：$2A=2B$ 或 $2A+2B=\\pi$，也可能是直角三角形，错。C：边化角得 $\\sin A\\cos B-\\cos A\\sin B=0$，$\\sin(A-B)=0$，$A=B$，对。D：角化边得 $a^2+b^2<c^2$，$\\cos C<0$，$C$ 为钝角，对。用到通法第1~3步。"
+    },
+    {
+     "id": "q6",
+     "tier": "中档",
+     "type": "steps",
+     "src": "2023 新课标I卷 第17题",
+     "stem": "已知在 $\\triangle ABC$ 中，$A+B=3C$，$2\\sin(A-C)=\\sin B$。",
+     "parts": [
+      {
+       "stem": "(1) 先求 $C=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/4",
+       "answerKind": "number",
+       "verify": "pi/4",
+       "score": 2
+      },
+      {
+       "stem": "(2) 化简 $2\\sin(A-C)=\\sin B$ 后得 $\\tan A=$ ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "3*tan(pi/4)",
+       "score": 2
+      },
+      {
+       "stem": "(3) 所以 $\\sin A=$ ____",
+       "type": "fill",
+       "answer": "3*sqrt(10)/10",
+       "answerKind": "number",
+       "verify": "sin(atan(3))",
+       "score": 2
+      },
+      {
+       "stem": "(4) 设 $AB=5$，求 $AB$ 边上的高。高 $=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "5/sin(pi/4)*sin(atan(3)+pi/4)*sin(atan(3))",
+       "score": 4
+      }
+     ],
+     "explain": "(1) $A+B+C=4C=\\pi$，$C=\\dfrac{\\pi}{4}$。(2) 第2步：$\\sin B=\\sin(A+C)$，所以 $2\\sin A\\cos C-2\\cos A\\sin C=\\sin A\\cos C+\\cos A\\sin C$，即 $\\sin A\\cos C=3\\cos A\\sin C$，$\\tan A=3\\tan C=3$。(3) 第3步：$A$ 为锐角，$\\sin A=\\dfrac{3}{\\sqrt{10}}=\\dfrac{3\\sqrt{10}}{10}$，$\\cos A=\\dfrac{\\sqrt{10}}{10}$。(4) 第4步：$\\sin B=\\sin(A+C)=\\dfrac{\\sqrt2}{2}\\left(\\dfrac{3}{\\sqrt{10}}+\\dfrac{1}{\\sqrt{10}}\\right)=\\dfrac{2\\sqrt5}{5}$，由正弦定理 $b=AC=\\dfrac{5\\sin B}{\\sin C}=2\\sqrt{10}$，高 $h=AC\\sin A=2\\sqrt{10}\\cdot\\dfrac{3}{\\sqrt{10}}=6$。",
+     "answer": [
+      "pi/4",
+      "3",
+      "3*sqrt(10)/10",
+      "6"
+     ]
+    },
+    {
+     "id": "q7",
+     "tier": "中档",
+     "type": "steps",
+     "src": "2024 新课标I卷 第15题",
+     "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\sin C=\\sqrt2\\cos B$，$a^2+b^2-c^2=\\sqrt2ab$。",
+     "parts": [
+      {
+       "stem": "(1) 由第二个条件得 $C=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/4",
+       "answerKind": "number",
+       "verify": "acos(sqrt(2)/2)",
+       "score": 3
+      },
+      {
+       "stem": "(2) 求 $B$。$B=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/3",
+       "answerKind": "number",
+       "verify": "acos(sin(pi/4)/sqrt(2))",
+       "score": 3
+      },
+      {
+       "stem": "(3) 若 $\\triangle ABC$ 的面积为 $3+\\sqrt3$，求 $c$。$c=$ ____",
+       "type": "fill",
+       "answer": "2*sqrt(2)",
+       "answerKind": "number",
+       "verify": "sqrt((3+sqrt(3))*2*sin(pi/4)**2/(sin(5*pi/12)*sin(pi/3)*sin(pi/4)))",
+       "score": 7
+      }
+     ],
+     "explain": "(1) 第1步：二次式用余弦定理，$\\cos C=\\dfrac{\\sqrt2ab}{2ab}=\\dfrac{\\sqrt2}{2}$，$C=\\dfrac{\\pi}{4}$。(2) 第3步：$\\sin C=\\dfrac{\\sqrt2}{2}=\\sqrt2\\cos B$，$\\cos B=\\dfrac12$，$B=\\dfrac{\\pi}{3}$。(3) 第4步：$A=\\pi-\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{12}$，$\\sin A=\\dfrac{\\sqrt6+\\sqrt2}{4}$。由正弦定理 $a=\\dfrac{\\sin A}{\\sin C}c=\\dfrac{\\sqrt3+1}{2}c$，$b=\\dfrac{\\sin B}{\\sin C}c=\\dfrac{\\sqrt6}{2}c$。$S=\\dfrac12ab\\sin C=\\dfrac{3+\\sqrt3}{8}c^2=3+\\sqrt3$，$c^2=8$，$c=2\\sqrt2$。",
+     "answer": [
+      "pi/4",
+      "pi/3",
+      "2*sqrt(2)"
+     ]
+    },
+    {
+     "id": "q8",
+     "tier": "中档",
+     "type": "steps",
+     "src": "2021 新高考I卷 第19题",
+     "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $b^2=ac$，点 $D$ 在边 $AC$ 上，$BD\\sin\\angle ABC=a\\sin C$。",
+     "parts": [
+      {
+       "stem": "(1) 证明 $BD=b$ 的关键一步是",
+       "type": "choice",
+       "choices": [
+        "由正弦定理 $\\dfrac{\\sin C}{\\sin\\angle ABC}=\\dfrac cb$，所以 $BD=\\dfrac{a\\sin C}{\\sin\\angle ABC}=\\dfrac{ac}{b}=\\dfrac{b^2}{b}=b$",
+        "由 $b^2=ac$ 得 $a=b=c$，所以 $BD=b$",
+        "$BD\\sin\\angle ABC=a\\sin C$ 说明 $BD$ 是 $AC$ 边上的高，所以 $BD=b$",
+        "由余弦定理 $BD^2=a^2+c^2-2ac\\cos\\angle ABC=b^2$"
+       ],
+       "answer": 0,
+       "score": 4
+      },
+      {
+       "stem": "(2) 若 $AD=2DC$，在 $\\triangle ABD$、$\\triangle CBD$ 中分别用余弦定理（$\\cos\\angle ADB=-\\cos\\angle CDB$）并结合 $b^2=ac$，得到 $3c^2-11ac+6a^2=0$。检验后 $\\dfrac ca=$ ____",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "[r for r in solve(3*x**2-11*x+6,x) if (1+r**2-r)/(2*r)<1][0]",
+       "score": 4
+      },
+      {
+       "stem": "(3) $\\cos\\angle ABC=$ ____",
+       "type": "fill",
+       "answer": "7/12",
+       "answerKind": "number",
+       "verify": "(1+Rational(4,9)-Rational(2,3))/(2*Rational(2,3))",
+       "score": 2
+      }
+     ],
+     "explain": "(1) 第2步反用正弦定理把 $\\sin C$、$\\sin\\angle ABC$ 换成边，选第一项。(2) $AD=\\dfrac{2b}{3}$，$DC=\\dfrac b3$，$BD=b$。$\\triangle ABD$：$c^2=b^2+\\dfrac{4b^2}{9}-\\dfrac{4b^2}{3}\\cos\\angle ADB$；$\\triangle CBD$：$a^2=b^2+\\dfrac{b^2}{9}+\\dfrac{2b^2}{3}\\cos\\angle ADB$。第二式乘 $2$ 加第一式：$c^2+2a^2=\\dfrac{11}{3}b^2=\\dfrac{11}{3}ac$，即 $3c^2-11ac+6a^2=0$，$c=3a$ 或 $c=\\dfrac23a$。若 $c=3a$，$\\cos\\angle ABC=\\dfrac{a^2+c^2-ac}{2ac}=\\dfrac76>1$，舍去。(3) 第4步：$c=\\dfrac23a$，$\\cos\\angle ABC=\\dfrac{a^2+\\frac49a^2-\\frac23a^2}{\\frac43a^2}=\\dfrac{7}{12}$。",
+     "answer": [
+      0,
+      "2/3",
+      "7/12"
+     ]
+    },
+    {
+     "id": "q9",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle BAC=\\dfrac{2\\pi}{3}$，$AB=2$，$D$ 为 $BC$ 的中点，$AD=\\sqrt7$。",
+     "parts": [
+      {
+       "stem": "(1) $AC=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "[r for r in solve(x**2-2*x+4-28,x) if r>0][0]",
+       "score": 5
+      },
+      {
+       "stem": "(2) $BC=$ ____",
+       "type": "fill",
+       "answer": "2*sqrt(13)",
+       "answerKind": "number",
+       "verify": "sqrt(36+4-2*6*2*cos(2*pi/3))",
+       "score": 4
+      },
+      {
+       "stem": "(3) $\\sin B=$ ____",
+       "type": "fill",
+       "answer": "3*sqrt(39)/26",
+       "answerKind": "number",
+       "verify": "6*sin(2*pi/3)/(2*sqrt(13))",
+       "score": 4
+      }
+     ],
+     "explain": "(1) 中线问题：$\\vec{AD}=\\dfrac12(\\vec{AB}+\\vec{AC})$，平方得 $4AD^2=c^2+b^2+2bc\\cos A$，即 $28=4+b^2-2b$，$b^2-2b-24=0$，$b=6$（负根舍去）。也可在 $\\triangle ABD$、$\\triangle ACD$ 中用 $\\cos\\angle ADB=-\\cos\\angle ADC$。(2) 第4步余弦定理：$BC^2=36+4+12=52$，$BC=2\\sqrt{13}$。(3) 正弦定理：$\\sin B=\\dfrac{b\\sin A}{a}=\\dfrac{6\\cdot\\frac{\\sqrt3}{2}}{2\\sqrt{13}}=\\dfrac{3\\sqrt{39}}{26}$。",
+     "answer": [
+      "6",
+      "2*sqrt(13)",
+      "3*sqrt(39)/26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g10bu01t02",
+   "title": "解三角形中的范围与最值（化为三角函数或基本不等式）",
+   "band": 2,
+   "prereq": [
+    "g10bu01p04",
+    "g10bu01p05",
+    "g10bu01t01"
+   ],
+   "keywords": [
+    "解三角形 最值 基本不等式 周长 面积",
+    "锐角三角形 取值范围 化为三角函数",
+    "解三角形 范围问题 正弦定理 化角"
+   ],
+   "method": {
+    "name": "定角定边后二选一：无限制用基本不等式，有限制化成一个角的三角函数",
+    "steps": [
+     "先由已知条件求出一个确定的角（常为 $A$）及其对边 $a$",
+     "只求周长或面积的最大值、没有锐角等限制时：用余弦定理 $a^2=b^2+c^2-2bc\\cos A$ 配合 $bc\\le\\left(\\dfrac{b+c}{2}\\right)^2$，并写出取等条件",
+     "有“锐角三角形”等限制时：用正弦定理 $b=2R\\sin B$，$c=2R\\sin C$，把 $C$ 换成 $\\pi-A-B$，化成 $k\\sin(\\omega B+\\varphi)+m$ 的形式",
+     "由限制条件求出 $B$ 的范围：锐角三角形要求三个角都在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 内",
+     "由角的范围求三角函数的范围，写出答案，注意端点是开还是闭"
+    ]
+   },
+   "norm": "规范书写：用基本不等式要写“当且仅当 $b=c$ 时取等号”；锐角三角形必须同时写出 $0<B<\\dfrac{\\pi}{2}$ 与 $0<C<\\dfrac{\\pi}{2}$ 两个条件，再取交集。",
+   "examples": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$A=\\dfrac{\\pi}{3}$，$a=2$，求 $\\triangle ABC$ 周长的最大值。",
+     "steps": [
+      "已知 $A=\\dfrac{\\pi}{3}$，$a=2$。",
+      "余弦定理：$4=b^2+c^2-bc=(b+c)^2-3bc\\ge(b+c)^2-\\dfrac34(b+c)^2=\\dfrac14(b+c)^2$，所以 $b+c\\le4$，当且仅当 $b=c=2$ 时取等号。",
+      "（无锐角限制，不用化角。）",
+      "（无需求角的范围。）",
+      "周长 $a+b+c\\le6$，最大值为 $6$。"
+     ]
+    },
+    {
+     "stem": "在锐角 $\\triangle ABC$ 中，$A=\\dfrac{\\pi}{3}$，$a=\\sqrt3$，求 $bc$ 的取值范围。",
+     "steps": [
+      "$2R=\\dfrac{a}{\\sin A}=2$，$b=2\\sin B$，$c=2\\sin C$。",
+      "有锐角限制，基本不等式只能给出上界，要化角。",
+      "$bc=4\\sin B\\sin\\left(\\dfrac{2\\pi}{3}-B\\right)=2\\sqrt3\\sin B\\cos B+2\\sin^2B=2\\sin\\left(2B-\\dfrac{\\pi}{6}\\right)+1$。",
+      "$0<B<\\dfrac{\\pi}{2}$ 且 $0<C=\\dfrac{2\\pi}{3}-B<\\dfrac{\\pi}{2}$，得 $\\dfrac{\\pi}{6}<B<\\dfrac{\\pi}{2}$，所以 $2B-\\dfrac{\\pi}{6}\\in\\left(\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\right)$。"
+     ],
+     "last": {
+      "stem": "最后一步：$bc$ 的取值范围是 ____",
+      "type": "fill",
+      "answer": "(2,3]",
+      "answerKind": "interval",
+      "explain": "第5步：$\\sin\\left(2B-\\dfrac{\\pi}{6}\\right)\\in\\left(\\dfrac12,1\\right]$，所以 $bc\\in(2,3]$。$B=\\dfrac{\\pi}{3}$ 时取到 $3$，左端点取不到。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "stem": "在 $\\triangle ABC$ 中，$B=\\dfrac{\\pi}{3}$，$b=2$，则 $\\triangle ABC$ 面积的最大值为 ____",
+     "type": "fill",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*4*sin(pi/3)",
+     "explain": "第1步：$B=\\dfrac{\\pi}{3}$，$b=2$。第2步：$4=a^2+c^2-ac\\ge2ac-ac=ac$，$ac\\le4$，当且仅当 $a=c=2$ 时取等。第5步：$S=\\dfrac12ac\\sin B\\le\\dfrac12\\cdot4\\cdot\\dfrac{\\sqrt3}{2}=\\sqrt3$。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "在 $\\triangle ABC$ 中，$C=\\dfrac{\\pi}{3}$，$c=2$，则 $a+b$ 的最大值为",
+     "choices": [
+      "$2$",
+      "$2\\sqrt3$",
+      "$4$",
+      "$4\\sqrt3$"
+     ],
+     "answer": 2,
+     "choiceValues": [
+      "2",
+      "2*sqrt(3)",
+      "4",
+      "4*sqrt(3)"
+     ],
+     "verify": "sqrt(4*4)",
+     "explain": "第2步：$4=a^2+b^2-ab=(a+b)^2-3ab\\ge\\dfrac14(a+b)^2$，所以 $a+b\\le4$，当且仅当 $a=b=2$ 时取等。"
+    },
+    {
+     "id": "q3",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "在 $\\triangle ABC$ 中，$a=1$，$b=2$，则角 $A$ 的取值范围是",
+     "choices": [
+      "$\\left(0,\\dfrac{\\pi}{6}\\right]$",
+      "$\\left(0,\\dfrac{\\pi}{6}\\right)$",
+      "$\\left(0,\\dfrac{\\pi}{3}\\right]$",
+      "$\\left[\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right)$"
+     ],
+     "answer": 0,
+     "explain": "正弦定理化角：$\\sin A=\\dfrac{a\\sin B}{b}=\\dfrac{\\sin B}{2}\\le\\dfrac12$。第4步：$a<b$，所以 $A<B$，$A$ 是锐角。第5步：$A\\in\\left(0,\\dfrac{\\pi}{6}\\right]$，$B=\\dfrac{\\pi}{2}$ 时取到 $\\dfrac{\\pi}{6}$。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "stem": "在 $\\triangle ABC$ 中，$\\sin^2A-\\sin^2B-\\sin^2C=\\sin B\\sin C$，$BC=2\\sqrt3$，则 $\\triangle ABC$ 周长的最大值为 ____",
+     "type": "fill",
+     "answer": "4+2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(Rational(4,3)*12)+2*sqrt(3)",
+     "explain": "第1步：角化边得 $a^2-b^2-c^2=bc$，$\\cos A=-\\dfrac12$，$A=\\dfrac{2\\pi}{3}$，$a=2\\sqrt3$。第2步：$12=b^2+c^2+bc=(b+c)^2-bc\\ge\\dfrac34(b+c)^2$，所以 $b+c\\le4$，当且仅当 $b=c=2$ 时取等。第5步：周长最大值 $4+2\\sqrt3$。"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "stem": "在 $\\triangle ABC$ 中，$A=\\dfrac{\\pi}{3}$，$a=2$，则 $BC$ 边上的中线 $AD$ 长度的最大值为 ____",
+     "type": "fill",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt((4+2*4)/4)",
+     "explain": "第1步：$A=\\dfrac{\\pi}{3}$，$a=2$。中线：$4AD^2=b^2+c^2+2bc\\cos A=b^2+c^2+bc$，而 $b^2+c^2-bc=4$，所以 $4AD^2=4+2bc$。第2步：$4=b^2+c^2-bc\\ge bc$，$bc\\le4$，当且仅当 $b=c=2$ 时取等。第5步：$AD^2\\le3$，$AD$ 最大值为 $\\sqrt3$。"
+    },
+    {
+     "id": "q6",
+     "tier": "中档",
+     "type": "steps",
+     "src": "2022 新高考I卷 第18题",
+     "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\dfrac{\\cos A}{1+\\sin A}=\\dfrac{\\sin2B}{1+\\cos2B}$。",
+     "parts": [
+      {
+       "stem": "(1) 若 $C=\\dfrac{2\\pi}{3}$，求 $B$。$B=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/6",
+       "answerKind": "number",
+       "verify": "asin(-cos(2*pi/3))",
+       "score": 5
+      },
+      {
+       "stem": "(2) 一般情况下，由已知条件得到的 $B$ 与 $C$ 的关系是",
+       "type": "choice",
+       "choices": [
+        "$B=C-\\dfrac{\\pi}{2}$",
+        "$B=\\dfrac{\\pi}{2}-C$",
+        "$B=C$",
+        "$B+C=\\dfrac{\\pi}{2}$"
+       ],
+       "answer": 0,
+       "score": 3
+      },
+      {
+       "stem": "(3) 求 $\\dfrac{a^2+b^2}{c^2}$ 的最小值。最小值 $=$ ____",
+       "type": "fill",
+       "answer": "4*sqrt(2)-5",
+       "answerKind": "number",
+       "verify": "4*(1/sqrt(2))+2/(1/sqrt(2))-5",
+       "score": 4
+      }
+     ],
+     "explain": "(1) 化简右边：$\\dfrac{2\\sin B\\cos B}{2\\cos^2B}=\\dfrac{\\sin B}{\\cos B}$，交叉相乘 $\\cos A\\cos B-\\sin A\\sin B=\\sin B$，即 $\\cos(A+B)=\\sin B$，$\\sin B=-\\cos C$。$C=\\dfrac{2\\pi}{3}$ 时 $\\sin B=\\dfrac12$，$B=\\dfrac{\\pi}{6}$。(2) 第1步：$\\sin B=-\\cos C=\\sin\\left(C-\\dfrac{\\pi}{2}\\right)$，$C$ 为钝角，$B=C-\\dfrac{\\pi}{2}$，从而 $A=\\dfrac{3\\pi}{2}-2C$。(3) 第3步化角：$\\dfrac{a^2+b^2}{c^2}=\\dfrac{\\sin^2A+\\sin^2B}{\\sin^2C}=\\dfrac{\\cos^22C+\\cos^2C}{\\sin^2C}$。令 $s=\\sin^2C$，得 $\\dfrac{(1-2s)^2+(1-s)}{s}=4s+\\dfrac2s-5$。第4步：$C\\in\\left(\\dfrac{\\pi}{2},\\dfrac{3\\pi}{4}\\right)$，$s\\in\\left(\\dfrac12,1\\right)$。第5步：$4s+\\dfrac2s\\ge4\\sqrt2$，$s=\\dfrac{\\sqrt2}{2}$ 时取等（在范围内），最小值 $4\\sqrt2-5$。",
+     "answer": [
+      "pi/6",
+      0,
+      "4*sqrt(2)-5"
+     ]
+    },
+    {
+     "id": "q7",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "在锐角 $\\triangle ABC$ 中，$(2a-c)\\cos B=b\\cos C$。",
+     "parts": [
+      {
+       "stem": "(1) $B=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/3",
+       "answerKind": "number",
+       "verify": "acos(Rational(1,2))",
+       "score": 5
+      },
+      {
+       "stem": "(2) 角 $C$ 的取值范围是",
+       "type": "choice",
+       "choices": [
+        "$\\left(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right)$",
+        "$\\left(0,\\dfrac{\\pi}{2}\\right)$",
+        "$\\left(0,\\dfrac{2\\pi}{3}\\right)$",
+        "$\\left(\\dfrac{\\pi}{3},\\dfrac{\\pi}{2}\\right)$"
+       ],
+       "answer": 0,
+       "score": 4
+      },
+      {
+       "stem": "(3) $\\dfrac ac$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(1/2,2)",
+       "answerKind": "interval",
+       "score": 6
+      }
+     ],
+     "explain": "(1) 第1步（用边角互化）：$(2\\sin A-\\sin C)\\cos B=\\sin B\\cos C$，$2\\sin A\\cos B=\\sin(B+C)=\\sin A$，$\\cos B=\\dfrac12$，$B=\\dfrac{\\pi}{3}$。(2) 第4步：$0<C<\\dfrac{\\pi}{2}$ 且 $0<A=\\dfrac{2\\pi}{3}-C<\\dfrac{\\pi}{2}$，得 $\\dfrac{\\pi}{6}<C<\\dfrac{\\pi}{2}$。(3) 第3步：$\\dfrac ac=\\dfrac{\\sin A}{\\sin C}=\\dfrac{\\frac{\\sqrt3}{2}\\cos C+\\frac12\\sin C}{\\sin C}=\\dfrac{\\sqrt3}{2}\\cdot\\dfrac{1}{\\tan C}+\\dfrac12$。第5步：$\\tan C>\\dfrac{\\sqrt3}{3}$，$\\dfrac{1}{\\tan C}\\in(0,\\sqrt3)$，所以 $\\dfrac ac\\in\\left(\\dfrac12,2\\right)$，两端都取不到。",
+     "answer": [
+      "pi/3",
+      0,
+      "(1/2,2)"
+     ]
+    },
+    {
+     "id": "q8",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "在锐角 $\\triangle ABC$ 中，$2b\\cos A=a\\cos C+c\\cos A$，$a=2\\sqrt3$。",
+     "parts": [
+      {
+       "stem": "(1) $A=$ ____（用弧度表示）",
+       "type": "fill",
+       "answer": "pi/3",
+       "answerKind": "number",
+       "verify": "acos(Rational(1,2))",
+       "score": 4
+      },
+      {
+       "stem": "(2) 角 $B$ 的取值范围是",
+       "type": "choice",
+       "choices": [
+        "$\\left(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right)$",
+        "$\\left(0,\\dfrac{\\pi}{2}\\right)$",
+        "$\\left(\\dfrac{\\pi}{3},\\dfrac{\\pi}{2}\\right)$",
+        "$\\left(0,\\dfrac{2\\pi}{3}\\right)$"
+       ],
+       "answer": 0,
+       "score": 3
+      },
+      {
+       "stem": "(3) $bc$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(8,12]",
+       "answerKind": "interval",
+       "score": 6
+      },
+      {
+       "stem": "(4) $\\triangle ABC$ 面积的最大值为 ____",
+       "type": "fill",
+       "answer": "3*sqrt(3)",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*12*sin(pi/3)",
+       "score": 2
+      }
+     ],
+     "explain": "(1) 第1步：边化角 $2\\sin B\\cos A=\\sin A\\cos C+\\sin C\\cos A=\\sin(A+C)=\\sin B$，$\\sin B\\neq0$，$\\cos A=\\dfrac12$，$A=\\dfrac{\\pi}{3}$。(2) 第4步：$0<B<\\dfrac{\\pi}{2}$，$0<C=\\dfrac{2\\pi}{3}-B<\\dfrac{\\pi}{2}$，得 $\\dfrac{\\pi}{6}<B<\\dfrac{\\pi}{2}$。(3) 第3步：$2R=\\dfrac{2\\sqrt3}{\\sin\\frac{\\pi}{3}}=4$，$bc=16\\sin B\\sin\\left(\\dfrac{2\\pi}{3}-B\\right)=8\\sin\\left(2B-\\dfrac{\\pi}{6}\\right)+4$。第5步：$2B-\\dfrac{\\pi}{6}\\in\\left(\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\right)$，$\\sin\\in\\left(\\dfrac12,1\\right]$，$bc\\in(8,12]$。(4) $S=\\dfrac{\\sqrt3}{4}bc\\le3\\sqrt3$，$B=\\dfrac{\\pi}{3}$（等边）时取到。",
+     "answer": [
+      "pi/3",
+      0,
+      "(8,12]",
+      "3*sqrt(3)"
+     ]
+    },
+    {
+     "id": "q9",
+     "tier": "压轴",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle BAC=\\dfrac{2\\pi}{3}$，$\\angle BAC$ 的平分线交 $BC$ 于 $D$，$AD=1$，则 $b+4c$ 的最小值为 ____",
+     "type": "fill",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "5+2*sqrt(4)",
+     "explain": "第1步：面积分割 $S_{\\triangle ABC}=S_{\\triangle ABD}+S_{\\triangle ACD}$：$\\dfrac12bc\\sin\\dfrac{2\\pi}{3}=\\dfrac12c\\cdot1\\cdot\\sin\\dfrac{\\pi}{3}+\\dfrac12b\\cdot1\\cdot\\sin\\dfrac{\\pi}{3}$，得 $bc=b+c$，即 $\\dfrac1b+\\dfrac1c=1$。第2步（基本不等式，“1”的代换）：$b+4c=(b+4c)\\left(\\dfrac1b+\\dfrac1c\\right)=5+\\dfrac bc+\\dfrac{4c}{b}\\ge5+2\\sqrt4=9$，当且仅当 $b=2c$，即 $c=\\dfrac32$，$b=3$ 时取等。第5步：最小值为 $9$。"
+    }
+   ]
+  }
+ ]
+}

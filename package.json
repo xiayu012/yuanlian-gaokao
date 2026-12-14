@@ -5,7 +5,7 @@
     "dev": "next dev",
     "build": "node scripts/build-content.mjs && next build",
     "start": "next start",
-    "validate": "python3 scripts/validate_content.py content/units/*.json && node scripts/validate_templates.mjs content/units/*.json && node scripts/validate_interactive.mjs content/units/*.json",
+    "validate": "python3 scripts/validate_content.py content/units/*.json && node scripts/validate_templates.mjs content/units/*.json && node scripts/validate_interactive.mjs content/units/*.json && node scripts/validate_types.mjs content/types/*.json",
     "simulate": "node scripts/simulate.mjs"
   },
   "dependencies": {

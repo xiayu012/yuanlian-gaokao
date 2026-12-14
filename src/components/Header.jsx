@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useMemo, useState } from 'react';
 import { useApp } from '@/lib/store';
-import { predictScore, dueReviews } from '@/lib/engine.mjs';
+import { predictScore } from '@/lib/engine.mjs';
 
 // 顶部只有一行：左边是菜单（首页）或 ×（其他页），右边是预测分
 export default function Header() {
@@ -13,7 +13,6 @@ export default function Header() {
   const [menu, setMenu] = useState(false);
   const [sure, setSure] = useState(false);
   const score = useMemo(() => (graph && st?.placedAt ? predictScore(st, graph) : null), [graph, st]);
-  const due = useMemo(() => (st?.placedAt ? dueReviews(st, Date.now(), 99).length : 0), [st]);
   const home = path === '/';
   if (home && !st?.placedAt) return null;
   const close = () => { setMenu(false); setSure(false); };
@@ -23,7 +22,7 @@ export default function Header() {
       <header className="top">
         <div className="top-in">
           {home
-            ? <button type="button" className="icon" aria-label="菜单" onClick={() => setMenu(true)}><span className="burger" />{due > 0 && <i className="dot" />}</button>
+            ? <button type="button" className="icon" aria-label="菜单" onClick={() => setMenu(true)}><span className="burger" /></button>
             : <button type="button" className="icon" aria-label="关闭" onClick={() => router.push('/')}>×</button>}
           {score && <Link href="/score" className="pred">预测 <b>{score.mid}</b></Link>}
         </div>

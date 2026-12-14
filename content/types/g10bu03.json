@@ -1,0 +1,245 @@
+{
+ "unit": "g10bu03",
+ "types": [
+  {
+   "id": "g10bu03t01",
+   "title": "外接球与内切球",
+   "band": 2,
+   "prereq": [
+    "g10bu03p02",
+    "g10bu03p05"
+   ],
+   "keywords": [
+    "外接球 内切球 球心 勾股定理",
+    "三棱锥外接球 补成长方体",
+    "正四棱锥 外接球半径 等体积法 内切球"
+   ],
+   "method": {
+    "name": "找底面外心—定球心所在直线—勾股列方程（内切球用等体积）",
+    "steps": [
+     "认模型：从一点出发的三条棱两两垂直（或可补成长方体）时，用 $2R=\\sqrt{a^2+b^2+c^2}$ 直接求",
+     "求底面多边形的外接圆半径 $r$：直角三角形取斜边一半，一般三角形用正弦定理 $2r=\\dfrac{a}{\\sin A}$",
+     "球心在过底面外心且垂直于底面的直线上，设球心到底面的距离为 $d$，列 $R^2=r^2+d^2$（锥体常写成 $R^2=r^2+(h-R)^2$）",
+     "内切球用等体积法：$V=\\dfrac13S_{表}\\,r$，得 $r=\\dfrac{3V}{S_{表}}$",
+     "代入 $S_{球}=4\\pi R^2$ 或 $V_{球}=\\dfrac43\\pi R^3$ 作答"
+    ]
+   },
+   "norm": "规范书写：写出“球心 $O$ 在过 $\\triangle ABC$ 外心 $O_1$ 且垂直于平面 $ABC$ 的直线上”；不确定球心在锥内还是锥外时，设距离并分情况讨论；最后注明求的是表面积还是体积。",
+   "examples": [
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$AB\\perp BC$，$PA=AB=BC=2$，求该三棱锥外接球的表面积。",
+     "steps": [
+      "$PA\\perp$ 平面 $ABC$，$AB\\perp BC$，可把三棱锥补成以 $PA,AB,BC$ 为棱的长方体（$P,A,B,C$ 都是长方体的顶点），$PC$ 是长方体的体对角线。",
+      "（直角模型不必单独求 $r$）$PC=\\sqrt{2^2+2^2+2^2}=2\\sqrt3$。",
+      "外接球直径就是 $PC$，$R=\\sqrt3$。",
+      "本题不涉及内切球，跳过等体积。",
+      "$S=4\\pi R^2=12\\pi$。"
+     ]
+    },
+    {
+     "stem": "正四棱锥 $P-ABCD$ 的底面边长为 $2$，高为 $3$，所有顶点都在同一个球面上，求该球的表面积。",
+     "steps": [
+      "正四棱锥不是长方体模型，球心在高 $PO_1$ 上。",
+      "底面正方形外接圆半径 $r=\\sqrt2$。",
+      "设球半径为 $R$，球心到底面距离为 $3-R$，$R^2=2+(3-R)^2$，解得 $R=\\dfrac{11}{6}$。"
+     ],
+     "last": {
+      "stem": "最后一步：该球的表面积为 ____",
+      "type": "fill",
+      "answer": "121*pi/9",
+      "answerKind": "number",
+      "verify": "4*pi*Rational(11,6)**2",
+      "explain": "第5步：$S=4\\pi\\cdot\\dfrac{121}{36}=\\dfrac{121\\pi}{9}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "stem": "长方体的长、宽、高分别为 $1,2,3$，其顶点都在同一球面上，则该球的表面积为 ____",
+     "type": "fill",
+     "answer": "14*pi",
+     "answerKind": "number",
+     "verify": "4*pi*(sqrt(1+4+9)/2)**2",
+     "explain": "第1步：长方体的外接球直径是体对角线，$2R=\\sqrt{1+4+9}=\\sqrt{14}$。第5步：$S=4\\pi R^2=\\pi(2R)^2=14\\pi$。用到通法第1、5步。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "stem": "棱长为 $2\\sqrt6$ 的正四面体的内切球半径为 ____",
+     "type": "fill",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "3*(Rational(1,3)*(sqrt(3)/4*24)*4)/(4*sqrt(3)/4*24)",
+     "explain": "第2步：底面正三角形边长 $2\\sqrt6$，外接圆半径 $r=\\dfrac{2\\sqrt6}{\\sqrt3}=2\\sqrt2$，高 $h=\\sqrt{24-8}=4$。第4步等体积：每个面面积 $S_0=\\dfrac{\\sqrt3}{4}\\cdot24=6\\sqrt3$，$V=\\dfrac13\\cdot6\\sqrt3\\cdot4=8\\sqrt3$，$r=\\dfrac{3V}{4S_0}=\\dfrac{24\\sqrt3}{24\\sqrt3}=1$（正四面体内切球半径是高的 $\\dfrac14$，可用来验算）。"
+    },
+    {
+     "id": "q3",
+     "tier": "基础",
+     "type": "choice",
+     "src": "2022 新高考II卷 第7题",
+     "stem": "已知正三棱台的高为 $1$，上、下底面边长分别为 $3\\sqrt3$ 和 $4\\sqrt3$，其顶点都在同一球面上，则该球的表面积为",
+     "choices": [
+      "$100\\pi$",
+      "$128\\pi$",
+      "$144\\pi$",
+      "$192\\pi$"
+     ],
+     "answer": 0,
+     "choiceValues": [
+      "100*pi",
+      "128*pi",
+      "144*pi",
+      "192*pi"
+     ],
+     "verify": "4*pi*(9+4**2)",
+     "explain": "第2步：上底外接圆半径 $r_1=\\dfrac{3\\sqrt3}{\\sqrt3}=3$，下底 $r_2=4$。第3步：球心在两底中心的连线（所在直线）上，设球心到上、下底的距离为 $d_1,d_2$，$R^2=9+d_1^2=16+d_2^2$。若球心在两底之间，$d_1+d_2=1$，则 $d_1^2-d_2^2=7$ 得 $d_1-d_2=7$，不可能；所以球心在两底面的同侧（在下底面的下方），$d_1-d_2=1$，$d_1+d_2=7$，$d_1=4$，$R^2=25$。第5步：$S=100\\pi$。用到通法第2、3、5步（注意分情况）。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "choice",
+     "src": "2022 新高考I卷 第8题",
+     "stem": "已知正四棱锥的侧棱长为 $l$，其各顶点都在同一球面上。若该球的体积为 $36\\pi$，且 $3\\le l\\le3\\sqrt3$，则该正四棱锥体积的取值范围是",
+     "choices": [
+      "$\\left[18,\\dfrac{81}{4}\\right]$",
+      "$\\left[\\dfrac{27}{4},\\dfrac{81}{4}\\right]$",
+      "$\\left[\\dfrac{27}{4},\\dfrac{64}{3}\\right]$",
+      "$[18,27]$"
+     ],
+     "answer": 2,
+     "explain": "第5步反用：$\\dfrac43\\pi R^3=36\\pi$，$R=3$。第3步：设高为 $h$，底面外接圆半径为 $r$，则 $r^2+(h-3)^2=9$，即 $r^2=6h-h^2$；侧棱 $l^2=r^2+h^2=6h$，由 $9\\le l^2\\le27$ 得 $\\dfrac32\\le h\\le\\dfrac92$。体积 $V=\\dfrac13\\cdot2r^2\\cdot h=\\dfrac23(6h^2-h^3)$，$V'=\\dfrac23(12h-3h^2)$，在 $h=4$ 处取最大值 $\\dfrac{64}{3}$；$V(\\tfrac32)=\\dfrac{27}{4}$，$V(\\tfrac92)=\\dfrac{81}{4}$，最小为 $\\dfrac{27}{4}$。选 C。"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "multi",
+     "src": "2023 新课标I卷 第12题",
+     "stem": "（多选）下列物体中，能够被整体放入棱长为 $1$（单位：m）的正方体容器（容器壁厚度忽略不计）内的有",
+     "choices": [
+      "直径为 $0.99\\,\\text{m}$ 的球体",
+      "所有棱长均为 $1.4\\,\\text{m}$ 的四面体",
+      "底面直径为 $0.01\\,\\text{m}$，高为 $1.8\\,\\text{m}$ 的圆柱体",
+      "底面直径为 $1.2\\,\\text{m}$，高为 $0.01\\,\\text{m}$ 的圆柱体"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "A：正方体的内切球直径为 $1$，$0.99<1$，能放入。B：正方体的六条面对角线围成一个棱长 $\\sqrt2\\approx1.414$ 的正四面体（第1步的“正四面体补成正方体”模型），$1.4<\\sqrt2$，能放入。C：正方体内最长的线段是体对角线 $\\sqrt3\\approx1.73<1.8$，放不下。D：过正方体中心、垂直于体对角线的截面是边长 $\\dfrac{\\sqrt2}{2}$ 的正六边形，其内切圆直径 $\\sqrt2\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{\\sqrt6}{2}\\approx1.22>1.2$，又圆柱很薄，能放入。选 ABD。"
+    },
+    {
+     "id": "q6",
+     "tier": "中档",
+     "stem": "三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$PA=2$，$AB=AC=2$，$\\angle BAC=120^\\circ$，则该三棱锥外接球的表面积为 ____",
+     "type": "fill",
+     "answer": "20*pi",
+     "answerKind": "number",
+     "verify": "4*pi*((2*sqrt(3)/sin(2*pi/3)/2)**2+1)",
+     "explain": "第2步：$BC^2=4+4-2\\cdot2\\cdot2\\cos120^\\circ=12$，$BC=2\\sqrt3$，$2r=\\dfrac{2\\sqrt3}{\\sin120^\\circ}=4$，$r=2$。第3步：$PA\\perp$ 底面，球心到底面距离 $d=\\dfrac{PA}{2}=1$，$R^2=r^2+d^2=5$。第5步：$S=4\\pi R^2=20\\pi$。"
+    },
+    {
+     "id": "q7",
+     "tier": "中档",
+     "stem": "圆锥的底面半径为 $3$，高为 $4$，则它的内切球的半径为 ____",
+     "type": "fill",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "2*(Rational(1,2)*6*4)/(5+5+6)",
+     "explain": "第4步（平面化）：作轴截面，是腰长 $5$、底边 $6$ 的等腰三角形，内切球的大圆就是这个三角形的内切圆。用等面积：$S=\\dfrac12\\cdot6\\cdot4=12$，$r=\\dfrac{2S}{5+5+6}=\\dfrac32$。这是等体积思想在平面里的版本。"
+    },
+    {
+     "id": "q8",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "正三棱锥 $P-ABC$ 的底面边长为 $3$，侧棱长为 $2\\sqrt3$。",
+     "parts": [
+      {
+       "stem": "(1) 底面 $\\triangle ABC$ 的外接圆半径 $r=$ ____",
+       "type": "fill",
+       "answer": "sqrt(3)",
+       "answerKind": "number",
+       "verify": "3/sin(pi/3)/2",
+       "score": 3
+      },
+      {
+       "stem": "(2) 三棱锥的高 $h=$ ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "sqrt(12-3)",
+       "score": 3
+      },
+      {
+       "stem": "(3) 外接球半径 $R=$ ____",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "solve(Eq(x**2,3+(3-x)**2),x)[0]",
+       "score": 4
+      },
+      {
+       "stem": "(4) 内切球半径为 ____",
+       "type": "fill",
+       "answer": "(sqrt(13)-1)/4",
+       "answerKind": "number",
+       "verify": "3*(Rational(1,3)*9*sqrt(3)/4*3)/(9*sqrt(3)/4+3*Rational(1,2)*3*sqrt(12-Rational(9,4)))",
+       "score": 5
+      }
+     ],
+     "explain": "(1) 第2步：$2r=\\dfrac{3}{\\sin60^\\circ}=2\\sqrt3$，$r=\\sqrt3$。(2) 顶点在底面的射影是外心，$h=\\sqrt{12-3}=3$。(3) 第3步：球心在高上，$R^2=3+(3-R)^2$，$6R=12$，$R=2$。(4) 第4步：$V=\\dfrac13\\cdot\\dfrac{9\\sqrt3}{4}\\cdot3=\\dfrac{9\\sqrt3}{4}$；侧面斜高 $\\sqrt{12-\\frac94}=\\dfrac{\\sqrt{39}}{2}$，三个侧面共 $3\\cdot\\dfrac12\\cdot3\\cdot\\dfrac{\\sqrt{39}}{2}=\\dfrac{9\\sqrt{39}}{4}$，$S_{表}=\\dfrac{9\\sqrt3+9\\sqrt{39}}{4}$。$r=\\dfrac{3V}{S_{表}}=\\dfrac{3\\sqrt3}{\\sqrt3+\\sqrt{39}}=\\dfrac{3}{1+\\sqrt{13}}=\\dfrac{\\sqrt{13}-1}{4}$。",
+     "answer": [
+      "sqrt(3)",
+      "3",
+      "2",
+      "(sqrt(13)-1)/4"
+     ]
+    },
+    {
+     "id": "q9",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "三棱锥 $P-ABC$ 中，平面 $PAB\\perp$ 平面 $ABC$，$\\triangle PAB$ 和 $\\triangle ABC$ 都是边长为 $2$ 的正三角形。",
+     "parts": [
+      {
+       "stem": "(1) $\\triangle ABC$ 的外心 $O_2$ 到 $AB$ 的距离为 ____",
+       "type": "fill",
+       "answer": "sqrt(3)/3",
+       "answerKind": "number",
+       "verify": "sqrt(3)/3",
+       "score": 3
+      },
+      {
+       "stem": "(2) 设外接球球心为 $O$，下列说法正确的是",
+       "type": "choice",
+       "choices": [
+        "$O$ 在过 $\\triangle ABC$ 外心且垂直于平面 $ABC$ 的直线上，也在过 $\\triangle PAB$ 外心且垂直于平面 $PAB$ 的直线上",
+        "$O$ 就是 $AB$ 的中点",
+        "$O$ 是 $\\triangle ABC$ 的外心",
+        "$O$ 在棱 $PC$ 的中点处"
+       ],
+       "answer": 0,
+       "score": 4
+      },
+      {
+       "stem": "(3) 外接球的表面积为 ____",
+       "type": "fill",
+       "answer": "20*pi/3",
+       "answerKind": "number",
+       "verify": "4*pi*((2/sqrt(3))**2+(sqrt(3)/3)**2)",
+       "score": 6
+      }
+     ],
+     "explain": "(1) 第2步：正三角形外心是中心，到边 $AB$ 的距离是高 $\\sqrt3$ 的 $\\dfrac13$，即 $\\dfrac{\\sqrt3}{3}$；外接圆半径 $r=\\dfrac{2\\sqrt3}{3}$。(2) 第3步：球心到 $A,B,C$ 等距，所以在过 $\\triangle ABC$ 外心的垂线上；同理也在过 $\\triangle PAB$ 外心的垂线上，两条垂线的交点就是 $O$。(3) 两平面互相垂直，所以 $O$ 到平面 $ABC$ 的距离 $d$ 等于 $\\triangle PAB$ 的外心到 $AB$ 的距离 $\\dfrac{\\sqrt3}{3}$。$R^2=r^2+d^2=\\dfrac43+\\dfrac13=\\dfrac53$。第5步：$S=4\\pi\\cdot\\dfrac53=\\dfrac{20\\pi}{3}$。",
+     "answer": [
+      "sqrt(3)/3",
+      0,
+      "20*pi/3"
+     ]
+    }
+   ]
+  }
+ ]
+}
