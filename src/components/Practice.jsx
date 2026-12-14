@@ -63,7 +63,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const n = isFill ? slotCount(item) : 0;
   const [slots, setSlots] = useState(() => Array(n).fill(''));
   const [active, setActive] = useState(0);
-  const [kp, setKp] = useState(false);
+  const [kp, setKp] = useState(() => isFill && !disabled); // 填空题直接弹出键盘，省一次点击
   const [sel, setSel] = useState(null);
   const [multi, setMulti] = useState([]);
   const [res, setRes] = useState(null);

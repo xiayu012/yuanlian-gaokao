@@ -1,7 +1,7 @@
 // 每种交互题型一道样题（开发演示页 /dev/widgets 和 scripts/test_widgets.mjs 共用）
 const proofSvg = `<svg viewBox="0 0 320 150" xmlns="http://www.w3.org/2000/svg" font-size="14" fill="none" stroke="#1d2320" stroke-width="1.6">
-<path d="M20 120 L300 120"/><path d="M20 120 L70 30 L150 120"/><path d="M170 120 L220 30 L300 120"/>
-<g fill="#1d2320" stroke="none"><text x="8" y="138">B</text><text x="64" y="22">A</text><text x="140" y="138">E</text><text x="164" y="138">C</text><text x="214" y="22">D</text><text x="298" y="138">F</text></g></svg>`;
+<path d="M20 120 L300 120"/><path d="M20 120 L60 30 L210 120"/><path d="M110 120 L150 30 L300 120"/>
+<g fill="#1d2320" stroke="none"><text x="8" y="138">B</text><text x="54" y="22">A</text><text x="104" y="138">E</text><text x="204" y="138">C</text><text x="144" y="22">D</text><text x="298" y="138">F</text></g></svg>`;
 
 export const SAMPLES = [
   {
