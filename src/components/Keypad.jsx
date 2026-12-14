@@ -6,6 +6,9 @@ const INSERT = { '×': '*', ln: 'ln(', sin: 'sin(', cos: 'cos(', tan: 'tan(' };
 export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel = '确定', onClose }) {
   const hasMinus = keys.includes('-'), hasDot = keys.includes('.');
   const extra = keys.filter(k => k !== '-' && k !== '.');
+  // 额外键分几行排，每行一样多（最多 6 个一行），不会剩一个键独占一行
+  const rows = Math.ceil(extra.length / 6) || 1;
+  const cols = Math.ceil(extra.length / rows);
   const press = k => onKey(INSERT[k] ?? k);
   // 普通函数（不是组件），按键不会每次重新挂载，连点不会丢
   const K = (k, cls = '') => (
@@ -15,7 +18,7 @@ export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel =
     <div className={`kp ${open ? 'open' : ''}`} aria-hidden={!open}>
       <div className="kp-in">
         <button type="button" className="kp-close" aria-label="收起键盘" onClick={onClose}><span /></button>
-        {extra.length > 0 && <div className="kp-extra">{extra.map(k => K(k, 'ex'))}</div>}
+        {extra.length > 0 && <div className="kp-extra" style={{ '--cols': cols }}>{extra.map(k => K(k, 'ex'))}</div>}
         <div className="kp-grid">
           {K('1')}{K('2')}{K('3')}
           <button type="button" className="key fn" aria-label="删除" onPointerDown={e => e.preventDefault()} onClick={onBack}>⌫</button>

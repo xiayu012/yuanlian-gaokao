@@ -140,8 +140,8 @@ body.kp-open .wrap { padding-bottom: 380px; }
 .kp-in { max-width: var(--col); margin: 0 auto; }
 .kp-close { display: block; width: 100%; height: 22px; border: 0; background: none; cursor: pointer; }
 .kp-close span { display: block; width: 36px; height: 4px; border-radius: 2px; background: #c9d0cc; margin: 0 auto; }
-.kp-extra { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
-.kp-extra .key { flex: 1 1 0; min-width: 52px; }
+.kp-extra { display: grid; grid-template-columns: repeat(var(--cols, 5), 1fr); gap: 6px; margin-bottom: 6px; }
+.kp-extra .key { min-width: 0; padding: 0; }
 .kp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .key { height: 54px; border: 0; border-radius: 10px; background: #fff; font-size: 23px; cursor: pointer; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
 .key:active { background: #dfe6e2; }

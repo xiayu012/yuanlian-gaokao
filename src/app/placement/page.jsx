@@ -16,6 +16,7 @@ export default function Placement() {
   const [result, setResult] = useState(null);
   const [n, setN] = useState(0);
   const pending = useRef(false);
+  const maxProg = useRef(0);
 
   const ask = async () => {
     pending.current = false;
@@ -53,9 +54,12 @@ export default function Placement() {
   // 进度：已答题数 / (已答 + 估计还要的题数)
   const c = pl.current;
   const left = c ? Math.ceil(Math.log2(Math.max(1, c.hi - c.lo) + 1)) * 2 : 10;
+  // 进度条只往前走，不倒退
+  const shown = Math.max(maxProg.current, n / (n + left));
+  maxProg.current = shown;
   return (
     <>
-      <Progress value={n / (n + left)} />
+      <Progress value={shown} />
       {item ? <Question item={item} onContinue={ask} onAnswer={ok => {
         if (pending.current) return; pending.current = true;
         setN(x => x + 1);
