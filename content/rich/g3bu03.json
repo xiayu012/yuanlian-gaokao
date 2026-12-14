@@ -1,0 +1,747 @@
+{
+ "unit": "g3bu03",
+ "points": {
+  "g3bu03p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：两组数据放在一起",
+     "body": "这张条形图把男生、女生参加课外活动的人数放在了一起：每两根柱子是一组，左边是男生，右边是女生。\n\n先找“下棋”那一组：男生的柱子比女生**高**，喜欢下棋的男生多。再找“画画”：这回女生的柱子高。\n\n试试切换成折线图、扇形图，再切回条形图，看哪种最容易比较男生和女生。\n\n把这些数写成表，就是一行一个活动、一列男生、一列女生——这就是**复式统计表**。图和表说的是同一件事：横着看一行比男女，竖着看一列比项目。",
+     "explore": {
+      "kind": "bars",
+      "categories": [
+       "画画·男",
+       "画画·女",
+       "下棋·男",
+       "下棋·女",
+       "足球·男",
+       "足球·女"
+      ],
+      "values": [
+       6,
+       11,
+       10,
+       5,
+       14,
+       3
+      ],
+      "chart": "bar"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "从图上看，喜欢足球的男生比女生多____人。",
+      "answer": "11",
+      "answerKind": "number",
+      "verify": "14-3",
+      "explain": "足球那一组：男生 14 人，女生 3 人，14−3=11（人）。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "两张表变一张",
+     "body": "王老师调查了全班最喜欢的水果，男生、女生各做了一张表。校长问：“哪种水果最受欢迎？”王老师只好翻来翻去地看两张表，再一个一个地加。\n\n于是她把两张表**合成一张**：\n\n| 水果 | 男生/人 | 女生/人 | 合计/人 |\n|---|---|---|---|\n| 苹果 | 9 | 7 | 16 |\n| 香蕉 | 4 | 10 | 14 |\n| 葡萄 | 6 | 5 | 11 |\n\n这样一眼就能看到：苹果一共 16 人，最受欢迎；男生最爱苹果，女生最爱香蕉。\n\n这种把两组数据放在一张表里的表，叫**复式统计表**。左上角的格子常画一条**斜线**，分别写上“水果”和“性别”，说明横着是什么、竖着是什么。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "只读了一半的数",
+     "body": "看上面这样的表，问：喜欢香蕉的有多少人？\n\n小东答：“**4 人**。”\n\n**错在哪？** 4 只是“香蕉”那一行、“男生”那一列的数，只算了男生。问“喜欢香蕉的有多少人”，男生、女生都要算：$4+10=14$（人），也可以直接看**合计**那一列。\n\n读复式统计表前，先问自己两件事：\n\n1. 问的是**哪一行**（哪种水果）？\n2. 问的是**哪一列**（男生、女生，还是合计）？\n\n行和列都找对了，交叉的那一格才是答案。",
+     "check": {
+      "type": "fill",
+      "stem": "在上面的表里，喜欢葡萄的女生有____人。",
+      "answer": "5",
+      "answerKind": "number",
+      "verify": "5",
+      "explain": "“葡萄”那一行和“女生”那一列交叉的格子是 5。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）某班同学参加兴趣小组的情况：参加合唱组的女生有____人。",
+     "answer": "14",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "找“合唱”那一行和“女生”那一列交叉的格子：14。",
+     "difficulty": 1,
+     "verify": "14"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "（看表）某班同学参加兴趣小组的情况：女生参加人数最多的是哪个小组？",
+     "choices": [
+      "合唱",
+      "美术",
+      "科技",
+      "足球"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "看女生那一列：12、14、8、2，最大的是 14，是合唱组。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "（看表）某班同学参加兴趣小组的情况：判断下面的说法对不对。",
+     "statements": [
+      "参加科技组的男生有 $13$ 人。",
+      "参加美术组的男生比女生多。",
+      "表中一共有 $4$ 个小组。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "美术组男生 8 人、女生 12 人，女生多，所以第二句不对。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）某班同学参加兴趣小组的情况：参加足球组的一共有____人。",
+     "answer": "17",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "足球组男生 15 人、女生 2 人，合起来 15+2=17（人）。",
+     "difficulty": 2,
+     "verify": "15+2"
+    },
+    {
+     "id": "r5",
+     "type": "steps",
+     "style": "填空",
+     "stem": "两个班植树情况如下表，有几格没有填。",
+     "parts": [
+      {
+       "stem": "(1) 一班一共植树____棵。",
+       "type": "fill",
+       "answer": "42",
+       "answerKind": "number",
+       "verify": "24+18"
+      },
+      {
+       "stem": "(2) 二班植杨树____棵。",
+       "type": "fill",
+       "answer": "30",
+       "answerKind": "number",
+       "verify": "55-25"
+      },
+      {
+       "stem": "(3) 两个班一共植树____棵。",
+       "type": "fill",
+       "answer": "97",
+       "answerKind": "number",
+       "verify": "42+55"
+      }
+     ],
+     "answer": [
+      "42",
+      "30",
+      "97"
+     ],
+     "svg": "<svg viewBox=\"0 0 306 122\" width=\"306\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"304\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"305\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"305\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"305\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"305\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"305\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"77\" y1=\"1\" x2=\"77\" y2=\"121\" stroke=\"#333\"/><line x1=\"153\" y1=\"1\" x2=\"153\" y2=\"121\" stroke=\"#333\"/><line x1=\"229\" y1=\"1\" x2=\"229\" y2=\"121\" stroke=\"#333\"/><line x1=\"305\" y1=\"1\" x2=\"305\" y2=\"121\" stroke=\"#333\"/><text x=\"39.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">班级</text><text x=\"115.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">杨树/棵</text><text x=\"191.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">柳树/棵</text><text x=\"267.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">合计/棵</text><text x=\"39.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">一班</text><text x=\"115.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">24</text><text x=\"191.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">18</text><text x=\"267.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"39.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">二班</text><text x=\"115.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"191.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">25</text><text x=\"267.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">55</text><text x=\"39.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">合计</text><text x=\"115.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"191.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">43</text><text x=\"267.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">（ ）</text></svg>",
+     "explain": "一班合计：24+18=42（棵）；二班杨树：55−25=30（棵）；两个班一共：42+55=97（棵），也可以用 54+43 来检查。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "bars",
+     "style": "操作",
+     "stem": "（看表）某班同学参加兴趣小组的情况：根据表里的数据，把男生人数的条形统计图补完整。",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "categories": [
+      "美术",
+      "合唱",
+      "科技",
+      "足球"
+     ],
+     "values": [
+      8,
+      null,
+      13,
+      null
+     ],
+     "answer": [
+      8,
+      5,
+      13,
+      15
+     ],
+     "max": 16,
+     "step": 2,
+     "snap": 1,
+     "unit": "人",
+     "explain": "男生那一列：美术 8 人、合唱 5 人、科技 13 人、足球 15 人。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "操作",
+     "stem": "（看表）某班同学参加兴趣小组的情况：把问题和答案连起来。",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "left": [
+      "参加科技组的女生",
+      "美术组男、女生一共",
+      "合唱组女生比男生多",
+      "足球组男生比女生多"
+     ],
+     "right": [
+      "$8$ 人",
+      "$20$ 人",
+      "$9$ 人",
+      "$13$ 人"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "科技组女生 8 人；美术组 8+12=20（人）；合唱组女生比男生多 14−5=9（人）；足球组男生比女生多 15−2=13（人）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）某班同学参加兴趣小组的情况：参加兴趣小组的男生比女生多____人。",
+     "answer": "5",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "男生：8+5+13+15=41（人）；女生：12+14+8+2=36（人）；41−36=5（人）。",
+     "difficulty": 3,
+     "verify": "(8+5+13+15)-(12+14+8+2)"
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "（看表）某班同学参加兴趣小组的情况：学校要给参加人数最多的小组（男、女生合起来算）添置器材，应该给哪个小组？",
+     "choices": [
+      "科技",
+      "足球",
+      "合唱",
+      "美术"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "explain": "男生最多的是足球，女生最多的是合唱，但要看合起来：美术 20、合唱 19、科技 21、足球 17，科技组最多。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "multi",
+     "style": "选择",
+     "stem": "（看表）某班同学参加兴趣小组的情况：下面说法正确的是哪些？（多选）",
+     "svg": "<svg viewBox=\"0 0 272 152\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"151\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"151\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"151\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"151\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"151\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">小组</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">男生/人</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">女生/人</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">美术</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">合唱</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">14</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">科技</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">8</text><text x=\"46.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">足球</text><text x=\"136.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"141\" font-size=\"14\" text-anchor=\"middle\">2</text></svg>",
+     "choices": [
+      "男生参加最多的是足球组，女生参加最多的是合唱组",
+      "参加美术组的比参加合唱组的多 $1$ 人",
+      "参加兴趣小组的一共有 $77$ 人",
+      "参加科技组的人数最少"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "男生最多的是足球组（15），女生最多的是合唱组（14）；美术 20 人、合唱 19 人，多 1 人；一共 41+36=77（人）；科技组有 21 人，是最多的，不是最少。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "复式统计表中，喜欢跳绳的男生有 {a} 人，女生有 {b} 人。“合计”栏里应该填____",
+     "vars": {
+      "a": [
+       5,
+       30
+      ],
+      "b": [
+       5,
+       30
+      ]
+     },
+     "answer": "a+b",
+     "answerKind": "number",
+     "explain": "合计就是把这一行的男生、女生人数加起来。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "复式统计表中，喜欢踢毽的一共有 {t} 人，其中男生 {a} 人，女生有____人。",
+     "vars": {
+      "a": [
+       3,
+       25
+      ],
+      "b": [
+       3,
+       25
+      ]
+     },
+     "let": {
+      "t": "a+b"
+     },
+     "answer": "t-a",
+     "answerKind": "number",
+     "explain": "合计减去男生人数，就是女生人数。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "复式统计表中，第一小组男生 {a1} 人、女生 {b1} 人；第二小组男生 {a2} 人、女生 {b2} 人。两个小组的总人数相差____人。",
+     "vars": {
+      "a1": [
+       5,
+       20
+      ],
+      "b1": [
+       5,
+       20
+      ],
+      "a2": [
+       5,
+       20
+      ],
+      "b2": [
+       5,
+       20
+      ]
+     },
+     "where": "a1+b1 != a2+b2",
+     "answer": "abs(a1+b1-a2-b2)",
+     "answerKind": "number",
+     "explain": "先分别算出两个小组的合计，再用多的减少的。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "judge",
+     "stem": "复式统计表中，某一行男生 {a} 人，女生 {b} 人，“合计”栏写的是 {t} 人。这个合计是对的。",
+     "vars": {
+      "a": [
+       12,
+       39
+      ],
+      "b": [
+       12,
+       39
+      ],
+      "e": {
+       "choose": [
+        0,
+        0,
+        10,
+        -10,
+        1,
+        -1
+       ]
+      }
+     },
+     "let": {
+      "t": "a+b+e"
+     },
+     "truth": "e == 0",
+     "explain": "用 {a}+{b} 算一算，看和合计栏是不是一样。",
+     "difficulty": 2
+    }
+   ],
+   "match": null
+  },
+  "g3bu03p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：从图里读出建议",
+     "body": "图里是两个班图书角的书：一班故事书 32 本、科技书 18 本；二班故事书 26 本、科技书 30 本。\n\n先比**同一类**：故事书一班的柱子高，科技书二班的柱子高得多。\n\n再比**总数**：一班 $32+18=50$（本），二班 $26+30=56$（本），二班多 6 本。\n\n最后想一想：一班的科技书只有 18 本，比故事书少很多。可以给一班什么**建议**？——多添一些科技书。\n\n用复式统计表解决问题，就是这三步：**同类比一比、合起来算一算、根据数据提建议**。",
+     "explore": {
+      "kind": "bars",
+      "categories": [
+       "一班故事书",
+       "二班故事书",
+       "一班科技书",
+       "二班科技书"
+      ],
+      "values": [
+       32,
+       26,
+       18,
+       30
+      ],
+      "chart": "bar"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "二班的科技书比一班多____本。",
+      "answer": "12",
+      "answerKind": "number",
+      "verify": "30-18",
+      "explain": "科技书：二班 30 本，一班 18 本，30−18=12（本）。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "steps",
+     "title": "拆成小步：四步读表答题",
+     "body": "两家水果店一周卖出的水果（千克）：\n\n| 水果 | 甲店 | 乙店 |\n|---|---|---|\n| 苹果 | 46 | 38 |\n| 香蕉 | 29 | 41 |\n| 橙子 | 35 | 33 |\n\n问：哪家店卖得多？多多少千克？\n\n1. **圈问题**：问的是“哪家店”，要比的是**两列**的总数。\n2. **找数据**：甲店一列 46、29、35；乙店一列 38、41、33。\n3. **列式算**：甲店 $46+29+35=110$，乙店 $38+41+33=112$。\n4. **答并检查**：乙店多，多 $112-110=2$（千克）。\n\n注意：甲店苹果卖得多，可不能只看第一行就说甲店多。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "合计被算了两次",
+     "body": "一张表最后有“合计”一列：\n\n| 种类 | 一班 | 二班 | 合计 |\n|---|---|---|---|\n| 故事书 | 45 | 38 | 83 |\n| 科技书 | 26 | 32 | 58 |\n\n问：两个班一共有多少本书？\n\n小林：$45+38+83+26+32+58=282$（本）。\n\n**错在哪？** “合计”已经是一班和二班加起来的数，他又把它加了一遍，每本书都算了**两次**。\n\n正确：只加合计那一列，$83+58=141$（本）；或者只加四个班级数，$45+38+26+32=141$（本）。两种算法得数一样，正好可以互相检查。",
+     "check": {
+      "type": "fill",
+      "stem": "在这张表里，两个班的科技书一共____本。",
+      "answer": "58",
+      "answerKind": "number",
+      "verify": "26+32",
+      "explain": "看科技书那一行的合计：58 本，也就是 26+32。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）两个班一学期读书的情况：二班读的科技书比一班多____本。",
+     "answer": "12",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "科技书那一行：二班 39 本，一班 27 本，39−27=12（本）。",
+     "difficulty": 1,
+     "verify": "39-27"
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）两个班一学期读书的情况：一班一共读了____本。",
+     "answer": "98",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "把一班那一列加起来：56+27+15=98（本）。",
+     "difficulty": 1,
+     "verify": "56+27+15"
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "（看表）两个班一学期读书的情况：两个班合起来，读得最少的是哪类书？",
+     "choices": [
+      "历史书",
+      "故事书",
+      "科技书"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "故事书 56+48=104，科技书 27+39=66，历史书 15+23=38，历史书最少。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "（看表）两个班一学期读书的情况：两个班一共读了____本。",
+     "answer": "208",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "一班 98 本，二班 48+39+23=110（本），98+110=208（本）。",
+     "difficulty": 2,
+     "verify": "56+27+15+48+39+23"
+    },
+    {
+     "id": "r5",
+     "type": "judge",
+     "style": "判断",
+     "stem": "（看表）两个班一学期读书的情况：判断下面的说法对不对。",
+     "statements": [
+      "一班读的书比二班多。",
+      "两个班读的故事书一共 $104$ 本。",
+      "二班读的历史书比科技书少 $16$ 本。"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "一班 98 本，二班 110 本，二班多；故事书 56+48=104；二班 39−23=16。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "超市两天卖出饮料的情况如下表。",
+     "parts": [
+      {
+       "stem": "(1) 星期日比星期六多卖了____瓶。",
+       "type": "fill",
+       "answer": "10",
+       "answerKind": "number",
+       "verify": "(97+58+49)-(85+46+63)"
+      },
+      {
+       "stem": "(2) 两天合起来，哪种饮料卖得最多？",
+       "type": "choice",
+       "choices": [
+        "矿泉水",
+        "果汁",
+        "牛奶"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(3) 哪种饮料星期日比星期六卖得少？",
+       "type": "choice",
+       "choices": [
+        "牛奶",
+        "矿泉水",
+        "果汁"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "10",
+      0,
+      0
+     ],
+     "svg": "<svg viewBox=\"0 0 292 122\" width=\"292\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"290\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"291\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"291\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"291\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"291\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"291\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"191\" y1=\"1\" x2=\"191\" y2=\"121\" stroke=\"#333\"/><line x1=\"291\" y1=\"1\" x2=\"291\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">饮料</text><text x=\"141.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">星期六/瓶</text><text x=\"241.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">星期日/瓶</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">矿泉水</text><text x=\"141.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">85</text><text x=\"241.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">97</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">果汁</text><text x=\"141.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">46</text><text x=\"241.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">58</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">牛奶</text><text x=\"141.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">63</text><text x=\"241.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">49</text></svg>",
+     "explain": "星期六 85+46+63=194（瓶），星期日 97+58+49=204（瓶），多 10 瓶；矿泉水两天 182 瓶最多；牛奶星期日 49 瓶比星期六 63 瓶少。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "bars",
+     "style": "操作",
+     "stem": "（看表）两个班一学期读书的情况：根据表里二班的数据，把二班的条形统计图补完整。",
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "categories": [
+      "故事书",
+      "科技书",
+      "历史书"
+     ],
+     "values": [
+      48,
+      null,
+      null
+     ],
+     "answer": [
+      48,
+      39,
+      23
+     ],
+     "max": 60,
+     "step": 10,
+     "snap": 1,
+     "unit": "本",
+     "explain": "二班那一列：故事书 48 本、科技书 39 本、历史书 23 本。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "（看表）两个班一学期读书的情况：一班还要再读____本，读的总本数才能和二班同样多。",
+     "answer": "12",
+     "answerKind": "number",
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "一班 56+27+15=98（本），二班 48+39+23=110（本），110−98=12（本）。",
+     "difficulty": 3,
+     "verify": "(48+39+23)-(56+27+15)"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "期末压轴",
+     "stem": "两个班参加社团的人数如下表，有几格没有填。",
+     "parts": [
+      {
+       "stem": "(1) 二班参加书法社团的有____人。",
+       "type": "fill",
+       "answer": "15",
+       "answerKind": "number",
+       "verify": "27-12"
+      },
+      {
+       "stem": "(2) 一班参加围棋社团的有____人。",
+       "type": "fill",
+       "answer": "11",
+       "answerKind": "number",
+       "verify": "20-9"
+      },
+      {
+       "stem": "(3) 哪个班参加社团的人多？",
+       "type": "choice",
+       "choices": [
+        "二班",
+        "一班",
+        "一样多"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "15",
+      "11",
+      0
+     ],
+     "svg": "<svg viewBox=\"0 0 306 122\" width=\"306\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"304\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"305\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"305\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"305\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"305\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"305\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"77\" y1=\"1\" x2=\"77\" y2=\"121\" stroke=\"#333\"/><line x1=\"153\" y1=\"1\" x2=\"153\" y2=\"121\" stroke=\"#333\"/><line x1=\"229\" y1=\"1\" x2=\"229\" y2=\"121\" stroke=\"#333\"/><line x1=\"305\" y1=\"1\" x2=\"305\" y2=\"121\" stroke=\"#333\"/><text x=\"39.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">社团</text><text x=\"115.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/人</text><text x=\"191.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/人</text><text x=\"267.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">合计/人</text><text x=\"39.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">书法</text><text x=\"115.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">12</text><text x=\"191.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"267.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"39.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">围棋</text><text x=\"115.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"191.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">9</text><text x=\"267.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">20</text><text x=\"39.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">合计</text><text x=\"115.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"191.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">（ ）</text><text x=\"267.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">（ ）</text></svg>",
+     "explain": "二班书法 27−12=15（人）；一班围棋 20−9=11（人）。一班 12+11=23（人），二班 15+9=24（人），二班多。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "选择",
+     "stem": "（看表）两个班一学期读书的情况：想让一班读书更全面，下面哪条建议最合理？",
+     "choices": [
+      "多读科技书和历史书，因为这两类一班读得比二班少",
+      "多读故事书，因为一班读故事书最多",
+      "不用建议，因为一班读得比二班多",
+      "多读故事书，因为二班读故事书比一班少"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 272 122\" width=\"272\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"1\" y=\"1\" width=\"270\" height=\"30\" fill=\"#e3f2fd\"/><line x1=\"1\" y1=\"1\" x2=\"271\" y2=\"1\" stroke=\"#333\"/><line x1=\"1\" y1=\"31\" x2=\"271\" y2=\"31\" stroke=\"#333\"/><line x1=\"1\" y1=\"61\" x2=\"271\" y2=\"61\" stroke=\"#333\"/><line x1=\"1\" y1=\"91\" x2=\"271\" y2=\"91\" stroke=\"#333\"/><line x1=\"1\" y1=\"121\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><line x1=\"1\" y1=\"1\" x2=\"1\" y2=\"121\" stroke=\"#333\"/><line x1=\"91\" y1=\"1\" x2=\"91\" y2=\"121\" stroke=\"#333\"/><line x1=\"181\" y1=\"1\" x2=\"181\" y2=\"121\" stroke=\"#333\"/><line x1=\"271\" y1=\"1\" x2=\"271\" y2=\"121\" stroke=\"#333\"/><text x=\"46.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">种类</text><text x=\"136.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">一班/本</text><text x=\"226.0\" y=\"21\" font-size=\"14\" text-anchor=\"middle\">二班/本</text><text x=\"46.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">故事书</text><text x=\"136.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">56</text><text x=\"226.0\" y=\"51\" font-size=\"14\" text-anchor=\"middle\">48</text><text x=\"46.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">科技书</text><text x=\"136.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">27</text><text x=\"226.0\" y=\"81\" font-size=\"14\" text-anchor=\"middle\">39</text><text x=\"46.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">历史书</text><text x=\"136.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">15</text><text x=\"226.0\" y=\"111\" font-size=\"14\" text-anchor=\"middle\">23</text></svg>",
+     "explain": "比较同一类：一班的故事书比二班多，科技书、历史书都比二班少，所以建议一班多读科技书和历史书。一班总数也比二班少。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "复式统计表中，一班有科技书 {a} 本，二班有科技书 {b} 本。二班比一班多____本。",
+     "vars": {
+      "a": [
+       10,
+       60
+      ],
+      "b": [
+       10,
+       80
+      ]
+     },
+     "where": "b > a",
+     "answer": "b-a",
+     "answerKind": "number",
+     "explain": "同一类书，用二班的减去一班的。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "复式统计表中，一班的三类书分别有 {a} 本、{b} 本、{c} 本，二班一共有 {t} 本。两个班的书相差____本。",
+     "vars": {
+      "a": [
+       20,
+       60
+      ],
+      "b": [
+       10,
+       40
+      ],
+      "c": [
+       10,
+       30
+      ],
+      "t": [
+       50,
+       140
+      ]
+     },
+     "where": "a+b+c != t",
+     "answer": "abs(a+b+c-t)",
+     "answerKind": "number",
+     "explain": "先把一班的三个数加起来，再和二班的总数比。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "复式统计表中：故事书一班 {a} 本、二班 {b} 本；科技书一班 {c} 本、二班 {d} 本。两个班合起来，哪类书多？",
+     "vars": {
+      "a": [
+       20,
+       60
+      ],
+      "b": [
+       20,
+       60
+      ],
+      "c": [
+       20,
+       60
+      ],
+      "d": [
+       20,
+       60
+      ]
+     },
+     "let": {
+      "X": "a+b > c+d ? \"故事书多\" : \"科技书多\"",
+      "Y": "a+b > c+d ? \"科技书多\" : \"故事书多\""
+     },
+     "where": "a+b != c+d",
+     "choices": [
+      "{X}",
+      "{Y}",
+      "一样多"
+     ],
+     "explain": "同一类书两个班合起来：故事书 {a}+{b}，科技书 {c}+{d}，再比较。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "judge",
+     "stem": "复式统计表中，一班有故事书 {a} 本，二班有故事书 {b} 本。一班再添 {c} 本，两个班的故事书就同样多。",
+     "vars": {
+      "a": [
+       15,
+       40
+      ],
+      "d": [
+       3,
+       25
+      ],
+      "e": {
+       "choose": [
+        0,
+        0,
+        2,
+        -2,
+        10
+       ]
+      }
+     },
+     "let": {
+      "b": "a+d",
+      "c": "d+e"
+     },
+     "truth": "e == 0",
+     "explain": "二班比一班多 {b}−{a} 本，一班要添的就是这个差。",
+     "difficulty": 2
+    }
+   ],
+   "match": null
+  }
+ }
+}

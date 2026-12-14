@@ -1,0 +1,1617 @@
+{
+ "unit": "g10bu03",
+ "points": {
+  "g10bu03p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转、展开：圆锥的侧面是扇形",
+     "body": "先转动圆锥，看清**母线**：从顶点到底面圆周上任一点的线段，它们一样长。这里底面半径 $r=3$，高 $h=4$，所以母线 $l=5$。\n\n再点“展开”：侧面沿一条母线剪开，摊平成一个**扇形**。盯住两件事：扇形的半径就是母线 $l=5$；扇形的弧原来绕着底面一圈，所以弧长等于底面周长 $2\\pi r=6\\pi$。\n\n于是圆心角 $=\\frac{\\text{弧长}}{\\text{半径}}=\\frac{6\\pi}{5}$，也就是 $216^\\circ$。一句话：**扇形半径看母线，扇形弧长看底面周长**。圆台展开是扇环，道理一样。",
+     "explore": {
+      "kind": "solid",
+      "shape": "cone",
+      "r": 3,
+      "h": 4,
+      "show": [
+       "unroll"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "底面半径为 $1$、母线长为 $3$ 的圆锥，侧面展开图扇形的圆心角为 ____（用弧度）",
+      "answer": "2*pi/3",
+      "answerKind": "number",
+      "verify": "2*pi*1/3",
+      "explain": "弧长 $2\\pi\\times1=2\\pi$，半径 $3$，圆心角 $\\frac{2\\pi}{3}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：由直观图还原原图",
+     "body": "**例** 一个水平放置的平面图形，用斜二测画法画出的直观图是边长为 $1$ 的正方形 $O'A'B'C'$（$O'A'$ 在 $x'$ 轴上，对角线 $O'B'$ 在 $y'$ 轴上）。求原图形的面积。\n\n第一步，找关键线段：直观图中 $O'B'$ 是正方形对角线，长 $\\sqrt2$，且在 $y'$ 轴上。\n\n第二步，按规则还原：平行于 $x$ 轴的长度不变，$OA=1$；平行于 $y$ 轴的长度在直观图中减半，还原时要**加倍**，$OB=2\\sqrt2$，并且 $OB\\perp OA$。\n\n第三步，原图是平行四边形 $OABC$，底 $OA=1$，高 $OB=2\\sqrt2$，面积 $2\\sqrt2$。验证：$1\\times2\\sqrt2=$ 直观图面积 $1$ 的 $2\\sqrt2$ 倍。\n\n**接着做**：原图的周长是多少？$AB=\\sqrt{1^2+(2\\sqrt2)^2}=3$，周长 $=2\\times(1+3)=8$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这三个“定义”，错在哪？",
+     "body": "小明总结了三句话：\n\n① 有一个面是多边形，其余各面都是三角形的几何体是棱锥。\n② 两个底面平行且相似、其余各面都是梯形的多面体是棱台。\n③ 直观图中平行于 $y$ 轴的线段减半，所以直观图面积是原图的一半。\n\n**错在哪？** ① 其余各面还必须**有一个公共顶点**，否则可能拼成两个棱锥的组合。② 棱台还要求**侧棱延长后交于一点**，即它必须是平行于底面截棱锥得到的。③ 高减半的同时又斜了 $45^\\circ$，高再乘 $\\sin45^\\circ$，面积是原图的 $\\frac12\\times\\frac{\\sqrt2}{2}=\\frac{\\sqrt2}{4}$，不是 $\\frac12$。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法对不对。",
+      "statements": [
+       "棱台的各条侧棱延长后一定交于一点。",
+       "斜二测直观图的面积是原图面积的 $\\frac12$。"
+      ],
+      "answer": [
+       true,
+       false
+      ],
+      "explain": "棱台由棱锥截得，侧棱延长交于原棱锥顶点；面积比是 $\\frac{\\sqrt2}{4}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "六棱锥共有 ____ 条棱",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "2*6",
+     "explain": "底面六边形有 6 条棱，6 条侧棱都汇到顶点，共 $12$ 条。一般地，$n$ 棱锥有 $2n$ 条棱。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "将一个直角三角形绕它的斜边所在直线旋转一周，得到的几何体是",
+     "choices": [
+      "一个圆锥",
+      "两个同底的圆锥组成的组合体",
+      "一个圆台",
+      "一个圆柱"
+     ],
+     "answer": 1,
+     "explain": "斜边上的高把三角形分成两个直角三角形，各自绕斜边旋转都得到圆锥，它们的底面重合。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "圆柱的任意两条母线平行且相等。",
+      "用一个平面去截圆锥，截面一定是圆。",
+      "用平行于棱锥底面的平面去截棱锥，底面与截面之间的部分是棱台。",
+      "以直角梯形的任意一腰所在直线为轴旋转一周，都得到圆台。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "截圆锥的平面过顶点时截面是三角形；直角梯形要绕垂直于底边的那条腰旋转才是圆台。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "一个圆锥的轴截面是边长为 $2$ 的正三角形，则它的侧面展开图扇形的圆心角为 ____ 度",
+     "answer": "180",
+     "answerKind": "number",
+     "verify": "360*1/2",
+     "explain": "母线 $l=2$，底面半径 $r=1$，弧长 $2\\pi$，圆心角 $\\frac{2\\pi}{2}=\\pi$，即 $180^\\circ$，展开图是半圆。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "一个水平放置的平面图形的斜二测直观图是底角为 $45^\\circ$、腰和上底都为 $1$ 的等腰梯形，则原平面图形的面积为 ____",
+     "answer": "2+sqrt(2)",
+     "answerKind": "number",
+     "verify": "(1+1+sqrt(2))/2*(sqrt(2)/2)*2*sqrt(2)",
+     "explain": "直观图下底 $=1+\\sqrt2$，高 $\\frac{\\sqrt2}{2}$，面积 $\\frac{(2+\\sqrt2)}{2}\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt2+1}{2}$。原图面积是它的 $2\\sqrt2$ 倍：$2+\\sqrt2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "用一个平面去截正方体，截面的形状**不可能**是",
+     "choices": [
+      "直角三角形",
+      "等边三角形",
+      "正方形",
+      "正六边形"
+     ],
+     "answer": 0,
+     "explain": "截面若是三角形，三个顶点分别在过同一顶点的三条棱上，设截得长度 $a,b,c$，三边平方为 $a^2+b^2$ 等，任两边平方和大于第三边平方，三角形一定是锐角三角形。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "填空",
+     "stem": "把几何体和它的特征连起来。",
+     "left": [
+      "圆柱",
+      "圆锥",
+      "圆台",
+      "球"
+     ],
+     "right": [
+      "侧面展开图是矩形",
+      "侧面展开图是扇形",
+      "侧面展开图是扇环",
+      "表面不能展开成平面图形"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "圆台是圆锥截去小圆锥，展开是大扇形去掉小扇形；球面无法摊平。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "圆锥的母线长为 $4$，底面半径为 $1$。一只蚂蚁从底面圆周上的点 $A$ 出发，绕侧面爬行一周回到 $A$，最短路程为 ____",
+     "answer": "4*sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(16+16)",
+     "explain": "沿过 $A$ 的母线展开，扇形圆心角 $\\frac{2\\pi\\times1}{4}=\\frac{\\pi}{2}$。最短路径是展开图中连接两个 $A$ 的弦：$\\sqrt{4^2+4^2}=4\\sqrt2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）下列说法正确的是",
+     "choices": [
+      "棱柱的侧面都是平行四边形",
+      "有两个面互相平行，其余各面都是梯形的多面体是棱台",
+      "正四棱锥的四个侧面是全等的等腰三角形",
+      "圆台的轴截面是等腰梯形"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "B 少了“侧棱延长交于一点”这个条件。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "圆台的上、下底面半径分别为 $1$ 和 $3$，母线长为 $4$。",
+     "parts": [
+      {
+       "stem": "(1) 圆台的高为 ____",
+       "type": "fill",
+       "answer": "2*sqrt(3)",
+       "answerKind": "number",
+       "verify": "sqrt(16-(3-1)**2)"
+      },
+      {
+       "stem": "(2) 把母线延长交于一点，还原成圆锥，这个圆锥的母线长为 ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "solve(Eq(x/(x+4),Rational(1,3)),x)[0]+4"
+      },
+      {
+       "stem": "(3) 圆台侧面展开图（扇环）的圆心角为 ____ 度",
+       "type": "fill",
+       "answer": "180",
+       "answerKind": "number",
+       "verify": "360*3/6"
+      }
+     ],
+     "answer": [
+      "2*sqrt(3)",
+      "6",
+      "180"
+     ],
+     "explain": "(1) 轴截面是等腰梯形，$h=\\sqrt{4^2-(3-1)^2}=2\\sqrt3$。(2) 设小圆锥母线 $x$，$\\frac{x}{x+4}=\\frac13$，$x=2$，大圆锥母线 $6$。(3) $\\frac{2\\pi\\times3}{6}=\\pi$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "{n:cn}{K}共有 ____ {Q}",
+     "vars": {
+      "n": [
+       3,
+       8
+      ],
+      "t": [
+       0,
+       2
+      ],
+      "s": [
+       0,
+       2
+      ]
+     },
+     "let": {
+      "K": "t==0 ? \"棱柱\" : (t==1 ? \"棱锥\" : \"棱台\")",
+      "Q": "s==0 ? \"个顶点\" : (s==1 ? \"条棱\" : \"个面\")"
+     },
+     "answer": "t==1 ? (s==0 ? n+1 : (s==1 ? 2*n : n+1)) : (s==0 ? 2*n : (s==1 ? 3*n : n+2))",
+     "answerKind": "number",
+     "explain": "$n$ 棱柱、$n$ 棱台：顶点 $2n$，棱 $3n$，面 $n+2$；$n$ 棱锥：顶点 $n+1$，棱 $2n$，面 $n+1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "一个水平放置的平面图形，用斜二测画法画出的直观图面积为 ${m}\\sqrt2$，则原图形的面积为 ____",
+     "vars": {
+      "m": [
+       1,
+       12
+      ]
+     },
+     "answer": "4*m",
+     "answerKind": "number",
+     "explain": "直观图面积 $=$ 原图面积 $\\times\\frac{\\sqrt2}{4}$，所以原图面积 $={m}\\sqrt2\\times\\frac{4}{\\sqrt2}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "一个圆锥的底面半径为 ${r}$，母线长为 ${l}$，则它的侧面展开图扇形的圆心角为 ____ 度",
+     "vars": {
+      "r": [
+       1,
+       9
+      ],
+      "l": [
+       2,
+       12
+      ]
+     },
+     "where": "r < l and mod(360*r, l) == 0",
+     "answer": "360*r/l",
+     "answerKind": "number",
+     "explain": "弧长等于底面周长 $2\\pi\\times{r}$，半径等于母线 ${l}$，圆心角 $=\\frac{2\\pi\\times{r}}{{l}}$，再换成度。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "圆台的上、下底面半径分别为 ${a}$ 和 ${b}$，母线长为 ${l}$。把母线延长交于一点，还原成的圆锥的母线长为 ____",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "d": [
+       1,
+       4
+      ],
+      "l": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "b": "a+d"
+     },
+     "where": "l > d",
+     "answer": "l*b/d",
+     "answerKind": "number",
+     "explain": "小圆锥与大圆锥相似，母线之比等于半径之比 ${a}:{b}$。设大圆锥母线为 $L$，则 $\\frac{L-{l}}{ L}=\\frac{{a}}{{b}}$。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g10bu03p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "倒一倒：圆锥为什么是三分之一",
+     "body": "打开“体积”演示：一个圆锥和一个圆柱**等底等高**。用圆锥装满水倒进圆柱，倒一次，水面只到三分之一；倒满三次，圆柱刚好满。\n\n所以 $V_\\text{锥}=\\frac13V_\\text{柱}=\\frac13Sh$。转动看看：棱锥和等底等高的棱柱也是三倍关系——体积只和**底面积、高**有关，和形状歪不歪无关（祖暅原理：每一层截面积都相等，体积就相等）。\n\n记住“等底等高”这个前提：如果只是等底，高不同，就不能直接说三分之一。",
+     "explore": {
+      "kind": "solid",
+      "shape": "cone",
+      "r": 2,
+      "h": 4,
+      "show": [
+       "volume"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "等底等高的圆柱和圆锥，体积相差 $24$，则圆锥的体积为 ____",
+      "answer": "12",
+      "answerKind": "number",
+      "verify": "24/2",
+      "explain": "圆柱是圆锥的 3 倍，差是圆锥的 2 倍，所以圆锥体积为 $12$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透：台体公式从哪来",
+     "body": "把棱台（圆台）补成一个大锥：大锥减去顶上的小锥。设小锥高 $x$，台高 $h$，上底面积 $S'$，下底面积 $S$。\n\n**相似**：两个锥相似，面积比是相似比的平方，所以 $\\frac{\\sqrt{S'}}{\\sqrt S}=\\frac{x}{x+h}$，解得 $x=\\frac{\\sqrt{S'}h}{\\sqrt S-\\sqrt{S'}}$。\n\n**相减**：$V=\\frac13S(x+h)-\\frac13S'x=\\frac13\\left[Sh+(S-S')x\\right]$，把 $x$ 代入，$(S-S')x=(\\sqrt S+\\sqrt{S'})\\sqrt{S'}h$，整理得 $V=\\frac13h\\left(S+\\sqrt{SS'}+S'\\right)$。\n\n**检验**：$S'=S$ 时得 $Sh$（柱体）；$S'=0$ 时得 $\\frac13Sh$（锥体）。三个公式其实是一家。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "侧面积用了高，表面积漏了底",
+     "body": "题目：圆锥底面半径 $3$，高 $4$，求侧面积。\n\n小明：$S=\\pi rh=\\pi\\times3\\times4=12\\pi$。\n\n**错在哪？** 侧面展开是扇形，扇形半径是**母线** $l$，不是高。$l=\\sqrt{3^2+4^2}=5$，侧面积 $\\pi rl=15\\pi$。\n\n另一个常见错：求圆柱**表面积**只算了侧面 $2\\pi rh$。表面积 = 侧面积 + 两个底面积 $2\\pi r^2$。做题时先圈出题目问的是“侧面积”还是“表面积”。\n\n对照记：侧面积用母线（$\\pi rl$、$2\\pi rh$ 里圆柱母线就是高）；体积用高（$\\frac13\\pi r^2h$）。",
+     "check": {
+      "type": "fill",
+      "stem": "底面半径为 $2$、高为 $3$ 的圆柱，表面积为 ____",
+      "answer": "20*pi",
+      "answerKind": "number",
+      "verify": "2*pi*2*3+2*pi*4",
+      "explain": "侧面 $2\\pi\\times2\\times3=12\\pi$，两底 $2\\times4\\pi=8\\pi$，共 $20\\pi$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "一个球的表面积为 $16\\pi$，则这个球的体积为 ____",
+     "answer": "32*pi/3",
+     "answerKind": "number",
+     "verify": "Rational(4,3)*pi*8",
+     "explain": "$4\\pi R^2=16\\pi$，$R=2$，$V=\\frac43\\pi\\times8=\\frac{32\\pi}{3}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "两个球的半径之比为 $1:2$，则它们的体积之比为",
+     "choices": [
+      "$1:8$",
+      "$1:2$",
+      "$1:4$",
+      "$1:\\sqrt2$"
+     ],
+     "answer": 0,
+     "explain": "体积与半径的立方成正比：$1^3:2^3=1:8$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "等底等高的棱锥的体积是棱柱体积的三分之一。",
+      "圆锥的侧面积是 $\\pi rh$（$h$ 为高）。",
+      "球的半径扩大为原来的 2 倍，表面积扩大为原来的 4 倍。",
+      "两个几何体的体积相等，表面积也一定相等。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "圆锥侧面积是 $\\pi rl$，$l$ 是母线；体积相等的几何体形状可以完全不同。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "正方体的内切球与外接球的表面积之比为 ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "Rational(1,4)/Rational(3,4)",
+     "explain": "棱长为 $a$：内切球半径 $\\frac a2$，外接球半径 $\\frac{\\sqrt3}{2}a$，表面积之比为半径平方之比 $\\frac14:\\frac34=1:3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "一个圆柱的轴截面是面积为 $4$ 的正方形，则这个圆柱的表面积为 ____",
+     "answer": "6*pi",
+     "answerKind": "number",
+     "verify": "2*pi*1*2+2*pi",
+     "explain": "轴截面边长为 $2$，所以 $r=1$，$h=2$。表面积 $2\\pi\\times1\\times2+2\\pi\\times1^2=6\\pi$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA,PB,PC$ 两两垂直，且 $PA=1$，$PB=PC=2$，则该三棱锥外接球的表面积为 ____",
+     "answer": "9*pi",
+     "answerKind": "number",
+     "verify": "pi*(1+4+4)",
+     "explain": "补成以 $PA,PB,PC$ 为棱的长方体，外接球相同：$(2R)^2=1+4+4=9$，$R=\\frac32$，表面积 $4\\pi R^2=9\\pi$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）一个圆锥的底面半径为 $3$，母线长为 $5$，则",
+     "choices": [
+      "圆锥的高为 $4$",
+      "侧面积为 $15\\pi$",
+      "体积为 $36\\pi$",
+      "侧面展开图扇形的圆心角为 $216^\\circ$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "体积 $\\frac13\\pi\\times9\\times4=12\\pi$；圆心角 $\\frac{3}{5}\\times360^\\circ=216^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "一个正四棱锥的所有棱长都为 $2$，则它的外接球的表面积为 ____",
+     "answer": "8*pi",
+     "answerKind": "number",
+     "verify": "4*pi*2",
+     "explain": "底面中心到顶点距离 $\\sqrt2$，高 $h=\\sqrt{4-2}=\\sqrt2$。球心在高上，$(\\sqrt2-R)^2+2=R^2$，得 $R=\\sqrt2$，表面积 $8\\pi$。（球心恰好是底面中心。）",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "在底面半径为 $3$ 的圆柱形容器中装有一些水，放入一个半径为 $3$ 的实心铁球后，水面恰好与球的顶端相平（铁球完全浸没），则容器中原来的水深为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "(pi*9*6-Rational(4,3)*pi*27)/(pi*9)",
+     "explain": "放球后水面高 $6$（球的直径）。水的体积 $=\\pi\\times9\\times6-\\frac43\\pi\\times27=18\\pi$，原来水深 $\\frac{18\\pi}{9\\pi}=2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "一个圆台的上、下底面半径分别为 $1$ 和 $2$，高为 $\\sqrt3$。",
+     "parts": [
+      {
+       "stem": "(1) 圆台的母线长为 ____",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "sqrt(3+1)"
+      },
+      {
+       "stem": "(2) 圆台的侧面积为 ____",
+       "type": "fill",
+       "answer": "6*pi",
+       "answerKind": "number",
+       "verify": "pi*(1+2)*2"
+      },
+      {
+       "stem": "(3) 圆台的体积为 ____",
+       "type": "fill",
+       "answer": "7*sqrt(3)*pi/3",
+       "answerKind": "number",
+       "verify": "Rational(1,3)*sqrt(3)*(pi+2*pi+4*pi)"
+      }
+     ],
+     "answer": [
+      "2",
+      "6*pi",
+      "7*sqrt(3)*pi/3"
+     ],
+     "explain": "(1) $l=\\sqrt{3+(2-1)^2}=2$。(2) $\\pi(r'+r)l=6\\pi$。(3) $\\frac13h(S'+\\sqrt{S'S}+S)=\\frac13\\sqrt3(\\pi+2\\pi+4\\pi)$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "底面半径为 ${r}$、高为 ${h}$ 的圆柱，侧面积为 $k\\pi$，则 $k=$ ____",
+     "vars": {
+      "r": [
+       1,
+       9
+      ],
+      "h": [
+       1,
+       12
+      ]
+     },
+     "answer": "2*r*h",
+     "answerKind": "number",
+     "explain": "侧面展开是矩形，长为底面周长 $2\\pi r$，宽为高 $h$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "一个球的表面积为 ${S}\\pi$，则它的体积为 $k\\pi$，$k=$ ____",
+     "vars": {
+      "R": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "S": "4*R^2"
+     },
+     "answer": "4*R^3/3",
+     "answerKind": "number",
+     "explain": "先由 $4\\pi R^2={S}\\pi$ 求出 $R$，再代入 $V=\\frac43\\pi R^3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA,PB,PC$ 两两垂直，$PA={p}$，$PB={q}$，$PC={s}$，则它的外接球表面积为 $k\\pi$，$k=$ ____",
+     "vars": {
+      "p": [
+       1,
+       6
+      ],
+      "q": [
+       1,
+       6
+      ],
+      "s": [
+       1,
+       6
+      ]
+     },
+     "answer": "p^2+q^2+s^2",
+     "answerKind": "number",
+     "explain": "补成长方体，外接球直径是体对角线：$(2R)^2={p}^2+{q}^2+{s}^2$，表面积 $4\\pi R^2=\\pi(2R)^2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一个圆锥的底面半径为 ${r}$，侧面积为 ${S}\\pi$，则它的体积为 $k\\pi$，$k=$ ____",
+     "vars": {
+      "t": [
+       0,
+       3
+      ],
+      "m": [
+       1,
+       2
+      ]
+     },
+     "let": {
+      "r": "m*(t==0 ? 3 : (t==1 ? 4 : (t==2 ? 5 : 8)))",
+      "h": "m*(t==0 ? 4 : (t==1 ? 3 : (t==2 ? 12 : 6)))",
+      "l": "m*(t==0 ? 5 : (t==1 ? 5 : (t==2 ? 13 : 10)))",
+      "S": "r*l"
+     },
+     "answer": "r^2*h/3",
+     "answerKind": "number",
+     "explain": "由 $\\pi rl={S}\\pi$ 求出母线 $l$，再用 $h=\\sqrt{l^2-r^2}$ 求高，最后 $V=\\frac13\\pi r^2h$。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g10bu03p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转：在正方体里找异面直线",
+     "body": "转动正方体，找三对棱：$AB$ 与 $DC$ ——转到哪个角度都不相交，但它们在同一个面里，是**平行**；$AB$ 与 $BC$ 有公共点 $B$，是**相交**；$AB$ 与 $CC_1$ ——既不平行也没有公共点，而且找不到一个平面同时装下它们，这就是**异面**。\n\n再看体对角线和面对角线：某个角度看它们好像交叉了，转一下就发现是错开的。**画在纸上看似相交，不一定真相交**。\n\n所以判断异面要用定义：不平行，也不相交（或不在任何一个平面内）。正方体是最好用的“反例库”。",
+     "explore": {
+      "kind": "solid",
+      "shape": "cube",
+      "r": 2,
+      "h": 2,
+      "show": [
+       "diagonal"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，与棱 $AB$ 平行的棱（不含 $AB$）有 ____ 条",
+      "answer": "3",
+      "answerKind": "number",
+      "verify": "3",
+      "explain": "$DC$、$A_1B_1$、$D_1C_1$，共 3 条。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透：为什么“三点”定一个平面",
+     "body": "**基本事实 1** 说：过**不在一条直线上**的三点，有且只有一个平面。三条腿的凳子永远放得稳，四条腿的桌子可能晃，就是这个道理：第四条腿不一定落在前三条腿确定的平面上。\n\n如果三点共线，过这条直线的平面像书页一样有无数个，所以“不共线”这个条件不能少。\n\n由它推出三个推论，本质都是“找出三个不共线的点”：① 一条直线和直线外一点；② 两条相交直线（交点再各取一点）；③ 两条平行直线（平行线的定义里已经要求共面）。\n\n注意：两条**异面**直线不能确定平面——这正是“异面”的定义。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "异面直线所成角，算出了钝角怎么办",
+     "body": "题目：空间四边形 $ABCD$ 中，$AB=CD=2$，$E,F$ 分别是 $BC,AD$ 的中点，$EF=\\sqrt3$，求 $AB$ 与 $CD$ 所成的角。\n\n小明：取 $AC$ 中点 $G$，$GE\\parallel AB$，$GF\\parallel CD$，$GE=GF=1$。在 $\\triangle EGF$ 中 $\\cos\\angle EGF=\\frac{1+1-3}{2}=-\\frac12$，所以所成角为 $120^\\circ$。\n\n**错在哪？** 异面直线所成角的范围是 $\\left(0^\\circ,90^\\circ\\right]$。平移后得到的三角形内角可能是钝角，这时所成角是它的**补角**：$180^\\circ-120^\\circ=60^\\circ$。\n\n记法：用余弦定理求出 $\\cos$ 后，**取绝对值**再定角。",
+     "check": {
+      "type": "fill",
+      "stem": "在上题中若把条件改为 $EF=\\sqrt2$，其他不变，则 $AB$ 与 $CD$ 所成的角为 ____ 度",
+      "answer": "90",
+      "answerKind": "number",
+      "verify": "acos(Rational(1+1-2,2))*180/pi",
+      "explain": "$\\cos\\angle EGF=\\frac{1+1-2}{2}=0$，所成角为 $90^\\circ$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "空间中，下列条件能确定一个平面的是",
+     "choices": [
+      "两条相交直线",
+      "三个点",
+      "一条直线和一个点",
+      "四个点"
+     ],
+     "answer": 0,
+     "explain": "三个点可能共线；点可能在直线上；四个点可能不共面。只有两条相交直线一定确定一个平面。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "空间中两条不相交的直线一定平行。",
+      "分别在两个平面内的两条直线一定是异面直线。",
+      "若直线 $a,b$ 异面，$b,c$ 异面，则 $a,c$ 异面。",
+      "平行于同一条直线的两条直线互相平行。"
+     ],
+     "answer": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "explain": "不相交还可能异面；分别在两个平面内的直线也可能平行或相交；“异面”没有传递性。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "三条直线两两相交，且不交于同一点，它们可以确定 ____ 个平面",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1",
+     "explain": "三个交点不共线，三条直线都在这三点确定的平面内，只确定 1 个平面。（若三线交于同一点，则可能确定 1 个或 3 个。）",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的 12 条棱中，与面对角线 $AC$ 异面的棱有 ____ 条",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "4+2",
+     "explain": "过 $A$ 或 $C$ 的 6 条棱与 $AC$ 相交；上底面 4 条棱及 $BB_1$、$DD_1$ 与 $AC$ 既不平行也不相交，共 $6$ 条。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB=BC=2$，$AA_1=1$，则异面直线 $AC$ 与 $BC_1$ 所成角的余弦值为 ____",
+     "answer": "sqrt(10)/5",
+     "answerKind": "number",
+     "verify": "(8+5-5)/(2*2*sqrt(2)*sqrt(5))",
+     "explain": "$BC_1\\parallel AD_1$，所求角即 $\\angle CAD_1$。$AC=2\\sqrt2$，$AD_1=CD_1=\\sqrt5$，$\\cos\\angle CAD_1=\\frac{8+5-5}{2\\times2\\sqrt2\\times\\sqrt5}=\\frac{\\sqrt{10}}{5}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "三个平面两两相交，交线的条数可能是",
+     "choices": [
+      "$1$ 或 $3$",
+      "$3$",
+      "$1$ 或 $2$",
+      "$2$ 或 $3$"
+     ],
+     "answer": 0,
+     "explain": "三个平面过同一条直线时只有 1 条交线（像翻开的书页）；否则有 3 条交线。不会是 2 条。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，下列结论正确的是",
+     "choices": [
+      "$A_1B\\parallel D_1C$",
+      "$A_1B$ 与 $B_1C$ 是异面直线",
+      "$AC_1$ 与 $BD$ 相交",
+      "$AD_1\\parallel BC_1$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$A_1BCD_1$ 和 $ABC_1D_1$ 都是平行四边形；$AC_1$ 与 $BD$ 是异面直线（它们互相垂直但不相交）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "正四面体 $ABCD$ 中，$E$ 是 $BC$ 的中点，则异面直线 $AE$ 与 $CD$ 所成角的余弦值为 ____",
+     "answer": "sqrt(3)/6",
+     "answerKind": "number",
+     "verify": "(3+1-3)/(2*sqrt(3)*1)",
+     "explain": "设棱长为 2，取 $BD$ 中点 $F$，$EF\\parallel CD$，$EF=1$。$AE=AF=\\sqrt3$，$\\cos\\angle AEF=\\frac{3+1-3}{2\\times\\sqrt3\\times1}=\\frac{\\sqrt3}{6}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "order",
+     "style": "高考解答",
+     "stem": "空间四边形 $ABCD$ 中，$E,F$ 分别是 $AB,AD$ 的中点，$G,H$ 分别在 $CB,CD$ 上，且 $\\frac{CG}{GB}=\\frac{CH}{HD}=\\frac12$。求证：直线 $EG$、$FH$、$AC$ 交于一点。按顺序点出证明步骤，并选出理由。",
+     "steps": [
+      "$\\because E,F$ 分别是 $AB,AD$ 的中点，$\\therefore EF\\parallel BD$ 且 $EF=\\frac12BD$",
+      "$\\because \\frac{CG}{GB}=\\frac{CH}{HD}=\\frac12$，$\\therefore GH\\parallel BD$ 且 $GH=\\frac13BD$",
+      "$\\therefore EF\\parallel GH$ 且 $EF\\ne GH$，$EFHG$ 是梯形，$EG$ 与 $FH$ 相交，设交点为 $P$",
+      "$\\because P\\in EG\\subset$ 平面 $ABC$，$P\\in FH\\subset$ 平面 $ACD$",
+      "又平面 $ABC\\cap$ 平面 $ACD=AC$，$\\therefore P\\in AC$",
+      "$\\therefore EG$、$FH$、$AC$ 交于一点 $P$",
+      "$\\therefore EG\\parallel FH$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "reasons": {
+      "options": [
+       "三角形中位线定理",
+       "平行线分线段成比例",
+       "基本事实4（平行于同一直线的两直线平行）",
+       "基本事实3（两平面的交点在交线上）",
+       "基本事实1"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       null,
+       3,
+       null,
+       null
+      ]
+     },
+     "explain": "先证四点共面且 $EG$、$FH$ 相交，再说明交点同时在两个平面内，于是落在两平面的交线 $AC$ 上。证“三线共点”就是证“交点在第三条线上”。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的棱长为 $2$，$E$ 是棱 $CC_1$ 的中点。",
+     "parts": [
+      {
+       "stem": "(1) 异面直线 $AE$ 与 $BC$ 所成角的余弦值为 ____",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "(9+4-5)/(2*3*2)"
+      },
+      {
+       "stem": "(2) 异面直线 $AE$ 与 $BB_1$ 所成角的余弦值为 ____",
+       "type": "fill",
+       "answer": "1/3",
+       "answerKind": "number",
+       "verify": "(9+1-8)/(2*3*1)"
+      },
+      {
+       "stem": "(3) 正方体的 12 条棱中，与直线 $AE$ 异面的棱有 ____ 条",
+       "type": "fill",
+       "answer": "8",
+       "answerKind": "number",
+       "verify": "12-4"
+      }
+     ],
+     "answer": [
+      "2/3",
+      "1/3",
+      "8"
+     ],
+     "explain": "$AE=\\sqrt{4+4+1}=3$。(1) $BC\\parallel AD$，在 $\\triangle ADE$ 中 $DE=\\sqrt5$，$\\cos\\angle DAE=\\frac{9+4-5}{12}=\\frac23$。(2) $BB_1\\parallel CC_1$，在 $\\triangle ACE$ 中 $\\cos\\angle AEC=\\frac{9+1-8}{6}=\\frac13$。(3) 与 $AE$ 相交的只有过 $A$ 的 3 条棱和 $CC_1$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "空间中有 ${n}$ 条直线，它们两两相交，且任意三条都不在同一个平面内，则这些直线可以确定 ____ 个平面",
+     "vars": {
+      "n": [
+       3,
+       7
+      ]
+     },
+     "answer": "n*(n-1)/2",
+     "answerKind": "number",
+     "explain": "两条相交直线确定一个平面，任意三条不共面，所以每两条确定的平面都不同，共 $\\frac{{n}({n}-1)}{2}$ 个。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的 12 条棱中，与{L}异面的棱有 ____ 条",
+     "vars": {
+      "t": [
+       0,
+       2
+      ]
+     },
+     "let": {
+      "L": "t==0 ? \"棱 $AA_1$\" : (t==1 ? \"面对角线 $BD$\" : \"体对角线 $BD_1$\")"
+     },
+     "answer": "t==0 ? 4 : 6",
+     "answerKind": "number",
+     "explain": "逐条排除：和它有公共点的、和它平行的都不算，剩下的就是异面的。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB={p}$，$BC={q}$，$AA_1={s}$，则体对角线 $AC_1$ 与棱 $BC$ 所成角的余弦值为 ____",
+     "vars": {
+      "k": [
+       0,
+       3
+      ],
+      "j": [
+       0,
+       2
+      ]
+     },
+     "let": {
+      "u": "k==0 ? 1 : (k==1 ? 2 : (k==2 ? 1 : 4))",
+      "v": "k==0 ? 2 : (k==1 ? 3 : (k==2 ? 4 : 4))",
+      "w": "k==0 ? 2 : (k==1 ? 6 : (k==2 ? 8 : 7))",
+      "d": "k==0 ? 3 : (k==1 ? 7 : 9)",
+      "p": "j==0 ? u : (j==1 ? v : w)",
+      "q": "j==0 ? v : (j==1 ? w : u)",
+      "s": "j==0 ? w : (j==1 ? u : v)"
+     },
+     "answer": "q/d",
+     "answerKind": "number",
+     "explain": "$BC\\parallel AD$，所求角就是 $\\angle C_1AD$。$AD\\perp$ 平面 $DCC_1D_1$，所以 $\\triangle ADC_1$ 是直角三角形，$\\cos=\\frac{ AD}{ AC_1}$，$AC_1=\\sqrt{{p}^2+{q}^2+{s}^2}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "空间四边形 $ABCD$ 中，$AB=CD={a2}$，$E,F$ 分别是 $BC,AD$ 的中点，$EF=\\sqrt{{E2}}$，则异面直线 $AB$ 与 $CD$ 所成的角为 ____ 度",
+     "vars": {
+      "m": [
+       1,
+       4
+      ],
+      "t": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "a2": "2*m",
+      "E2": "t==0 ? 2*m^2 : 3*m^2"
+     },
+     "answer": "t==0 ? 90 : 60",
+     "answerKind": "number",
+     "explain": "取 $AC$ 中点 $G$，$GE=GF={m}$。用余弦定理求 $\\cos\\angle EGF$；若它是钝角，所成角取它的补角。",
+     "difficulty": 3
+    }
+   ]
+  },
+  "g10bu03p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "切一切：平行平面被第三个平面截",
+     "body": "打开“截面”：用平行于底面的平面去截棱柱。转动看，截面和底面形状、大小完全一样，而且截面的每条边都和底面对应的边平行。\n\n为什么边会平行？看任意一个**侧面**：它同时和底面、截面相交，交出两条线。这两条线在同一个侧面里（共面），又分别在两个平行平面里（没有公共点），所以只能平行。\n\n这就是面面平行的性质：**两个平行平面被第三个平面所截，交线平行**。证明线线平行时，可以去找这样一个“第三个平面”。",
+     "explore": {
+      "kind": "solid",
+      "shape": "prism",
+      "r": 2,
+      "h": 4,
+      "show": [
+       "section"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "平面 $\\alpha\\parallel\\beta$，平面 $\\gamma$ 与 $\\alpha,\\beta$ 分别交于直线 $a,b$，则 $a$ 与 $b$",
+      "choices": [
+       "平行",
+       "相交",
+       "异面",
+       "可能相交也可能异面"
+      ],
+      "answer": 0,
+      "explain": "$a,b$ 都在 $\\gamma$ 内，又分别在没有公共点的 $\\alpha,\\beta$ 内，所以平行。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：证明面面平行，要两条相交线",
+     "body": "**例** 正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，求证：平面 $A_1BD\\parallel$ 平面 $CB_1D_1$。\n\n第一步，找第一条线：$BB_1\\parallel DD_1$ 且相等，$BB_1D_1D$ 是平行四边形，所以 $BD\\parallel B_1D_1$。$B_1D_1\\subset$ 平面 $CB_1D_1$，$BD$ 不在其内，故 $BD\\parallel$ 平面 $CB_1D_1$。\n\n第二步，找第二条线：$A_1B\\parallel D_1C$（$A_1BCD_1$ 是平行四边形），同理 $A_1B\\parallel$ 平面 $CB_1D_1$。\n\n**接着做**：第三步还差什么？想好再看：要说明 $BD$ 与 $A_1B$ **相交**（交于点 $B$），且都在平面 $A_1BD$ 内，才能用判定定理得出两平面平行。只有两条平行线是不够的。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "少写一个条件，结论就错",
+     "body": "小明写了两个“判定”：\n\n① 因为 $a\\parallel b$，$b\\subset\\alpha$，所以 $a\\parallel\\alpha$。\n② 平面 $\\alpha$ 内有两条直线都平行于平面 $\\beta$，所以 $\\alpha\\parallel\\beta$。\n\n**错在哪？** ① 漏了 $a\\not\\subset\\alpha$：如果 $a$ 本来就在 $\\alpha$ 内，就谈不上平行。\n\n② 两条直线必须**相交**。反例：正方体中，$E,F$ 是 $AA_1,DD_1$ 的中点，平面 $ADD_1A_1$ 内的 $A_1D_1$ 和 $EF$ 都平行于底面 $ABCD$，可这两个平面交于 $AD$，并不平行。\n\n写证明时，判定定理的每个条件都要单独写出来，一个都不能省。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法对不对。",
+      "statements": [
+       "若一个平面内有无数条直线平行于另一个平面，则这两个平面平行。",
+       "若一个平面内有两条相交直线都平行于另一个平面，则这两个平面平行。"
+      ],
+      "answer": [
+       false,
+       true
+      ],
+      "explain": "无数条可以全都互相平行，必须是两条相交直线。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的 12 条面对角线中，与平面 $ABB_1A_1$ 平行的有 ____ 条",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "平面 $DCC_1D_1$ 与 $ABB_1A_1$ 平行，它内的两条面对角线 $DC_1$、$D_1C$ 都与 $ABB_1A_1$ 平行；其余面对角线都经过平面 $ABB_1A_1$ 上的点。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "若直线 $a\\parallel$ 平面 $\\alpha$，则 $a$ 平行于 $\\alpha$ 内的所有直线。",
+      "若直线 $a\\parallel$ 平面 $\\alpha$，则 $a$ 与 $\\alpha$ 没有公共点。",
+      "平行于同一个平面的两个平面互相平行。",
+      "平行于同一个平面的两条直线互相平行。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "$a\\parallel\\alpha$ 时，$a$ 与 $\\alpha$ 内的直线平行或异面；平行于同一平面的两条直线可能相交、平行或异面。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "若平面 $\\alpha\\parallel\\beta$，直线 $a\\subset\\alpha$，直线 $b\\subset\\beta$，则 $a$ 与 $b$ 的位置关系是",
+     "choices": [
+      "平行或异面",
+      "平行",
+      "异面",
+      "相交"
+     ],
+     "answer": 0,
+     "explain": "$\\alpha,\\beta$ 没有公共点，所以 $a,b$ 不相交，可能平行，也可能异面。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "四棱锥 $P\\text{-}ABCD$ 的底面是梯形，$AB\\parallel CD$，$AB=2CD$。点 $M$ 在棱 $PC$ 上，且 $PA\\parallel$ 平面 $MBD$，则 $\\frac{PM}{MC}=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "连 $AC$ 交 $BD$ 于 $O$，由 $AB\\parallel CD$ 得 $\\frac{AO}{OC}=\\frac{AB}{CD}=2$。平面 $PAC\\cap$ 平面 $MBD=MO$，由线面平行的性质 $PA\\parallel MO$，所以 $\\frac{PM}{MC}=\\frac{AO}{OC}=2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA=4$，$BC=6$。一个平行于 $PA$ 和 $BC$ 的平面截三棱锥，与棱 $AB$ 交于其中点。则所得截面四边形的周长为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "2*(2+3)",
+     "explain": "截面与 $PA$、$BC$ 都平行，四边形各边分别是 $\\frac12PA$ 或 $\\frac12BC$（中位线），是平行四边形，周长 $2\\times(2+3)=10$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设 $m,n$ 是两条不同的直线，$\\alpha,\\beta$ 是两个不同的平面，下列条件中能推出 $\\alpha\\parallel\\beta$ 的是",
+     "choices": [
+      "$m,n$ 是异面直线，$m\\subset\\alpha$，$n\\subset\\beta$，$m\\parallel\\beta$，$n\\parallel\\alpha$",
+      "$m\\parallel\\alpha$，$m\\parallel\\beta$",
+      "$m\\subset\\alpha$，$n\\subset\\beta$，$m\\parallel n$",
+      "$\\alpha$ 内有无数条直线与 $\\beta$ 平行"
+     ],
+     "answer": 0,
+     "explain": "A：把 $n$ 平移到 $\\alpha$ 内得 $n'$，$n'$ 与 $m$ 相交且都平行于 $\\beta$，所以 $\\alpha\\parallel\\beta$。B、C、D 中两平面都可能相交。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，下列结论正确的是",
+     "choices": [
+      "$A_1C_1\\parallel$ 平面 $ABCD$",
+      "$BD\\parallel$ 平面 $CB_1D_1$",
+      "平面 $A_1BD\\parallel$ 平面 $CB_1D_1$",
+      "$AC_1\\parallel$ 平面 $A_1BD$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$AC_1$ 与平面 $A_1BD$ 相交（事实上垂直），不平行。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "order",
+     "style": "高考解答",
+     "stem": "正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$E$ 是 $DD_1$ 的中点。求证：$BD_1\\parallel$ 平面 $ACE$。按顺序点出证明步骤，并选出理由。",
+     "steps": [
+      "连接 $BD$ 交 $AC$ 于点 $O$，连接 $OE$",
+      "$\\because$ 四边形 $ABCD$ 是正方形，$\\therefore O$ 是 $BD$ 的中点",
+      "又 $E$ 是 $DD_1$ 的中点，$\\therefore OE\\parallel BD_1$",
+      "$\\because OE\\subset$ 平面 $ACE$，$BD_1\\not\\subset$ 平面 $ACE$",
+      "$\\therefore BD_1\\parallel$ 平面 $ACE$",
+      "$\\because BD_1\\parallel AC$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "正方形的对角线互相平分",
+       "三角形中位线定理",
+       "线面平行的判定定理",
+       "线面平行的性质定理"
+      ],
+      "answer": [
+       null,
+       1,
+       2,
+       null,
+       3,
+       null
+      ]
+     },
+     "explain": "证线面平行，就在平面内找一条与 $BD_1$ 平行的线。有中点就找中位线：$O,E$ 分别是 $BD,DD_1$ 的中点。$BD_1$ 与 $AC$ 是异面直线，最后一步是干扰项。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "棱长为 $2$ 的正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$E,F,G$ 分别是棱 $AB,BC,CC_1$ 的中点，过 $E,F,G$ 三点的平面截正方体所得截面的周长为 ____",
+     "answer": "6*sqrt(2)",
+     "answerKind": "number",
+     "verify": "6*sqrt(2)",
+     "explain": "截面与正方体六个面都相交，交线分别平行于相应的面对角线，并且都经过棱的中点，截面是正六边形，边长 $\\sqrt{1^2+1^2}=\\sqrt2$，周长 $6\\sqrt2$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$D$ 是 $AC$ 的中点，$AB_1=6$。",
+     "parts": [
+      {
+       "stem": "(1) 要证 $AB_1\\parallel$ 平面 $BC_1D$，应在平面 $BC_1D$ 内找一条与 $AB_1$ 平行的直线，这条直线是",
+       "type": "choice",
+       "choices": [
+        "连接 $B_1C$ 交 $BC_1$ 于 $O$，直线 $OD$",
+        "直线 $BD$",
+        "直线 $C_1D$",
+        "直线 $BC_1$"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) 在 (1) 中，$OD$ 的长为 ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "6/2"
+      },
+      {
+       "stem": "(3) 最后得出 $AB_1\\parallel$ 平面 $BC_1D$，依据是",
+       "type": "choice",
+       "choices": [
+        "线面平行的判定定理",
+        "线面平行的性质定理",
+        "面面平行的性质定理",
+        "基本事实1"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      0,
+      "3",
+      0
+     ],
+     "explain": "侧面 $BCC_1B_1$ 是平行四边形，$O$ 是 $B_1C$ 的中点，$D$ 是 $AC$ 的中点，$OD$ 是 $\\triangle AB_1C$ 的中位线，$OD\\parallel AB_1$，$OD=3$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$E$ 在棱 $PA$ 上，$PE:EA={m}:{n}$，过 $E$ 作平行于底面 $ABC$ 的平面交 $PB$ 于 $F$。若 $AB={L}$，则 $EF=$ ____",
+     "vars": {
+      "m": [
+       1,
+       4
+      ],
+      "n": [
+       1,
+       4
+      ],
+      "L": [
+       3,
+       15
+      ]
+     },
+     "where": "m != n and m*n != 8",
+     "answer": "L*m/(m+n)",
+     "answerKind": "number",
+     "explain": "平面 $PAB$ 与两个平行平面的交线 $EF\\parallel AB$，所以 $\\frac{ EF}{ AB}=\\frac{ PE}{ PA}=\\frac{{m}}{{m}+{n}}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "平面 $\\alpha\\parallel\\beta\\parallel\\gamma$，直线 $l$ 依次与它们交于 $A,B,C$，直线 $m$ 依次与它们交于 $D,E,F$。若 $AB={a}$，$BC={b}$，$DF={c}$，则 $DE=$ ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "c": [
+       2,
+       20
+      ]
+     },
+     "answer": "c*a/(a+b)",
+     "answerKind": "number",
+     "explain": "平行平面截两条直线，对应线段成比例：$\\frac{ DE}{ DF}=\\frac{ AB}{ AC}=\\frac{{a}}{{a}+{b}}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA={p}$，$BC={q}$。一个平行于 $PA$ 和 $BC$ 的平面与棱 $AB$ 交于点 $E$，且 $AE:EB={m}:{n}$，则截面四边形的周长为 ____",
+     "vars": {
+      "p": [
+       2,
+       12
+      ],
+      "q": [
+       2,
+       12
+      ],
+      "m": [
+       1,
+       3
+      ],
+      "n": [
+       1,
+       3
+      ]
+     },
+     "where": "m != n or m == 1",
+     "answer": "2*(p*n+q*m)/(m+n)",
+     "answerKind": "number",
+     "explain": "截面是平行四边形。平行于 $PA$ 的边与 $PA$ 之比为 $\\frac{ EB}{ AB}=\\frac{{n}}{{m}+{n}}$，平行于 $BC$ 的边与 $BC$ 之比为 $\\frac{ AE}{ AB}=\\frac{{m}}{{m}+{n}}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "四棱锥 $P\\text{-}ABCD$ 的底面是梯形，$AB\\parallel CD$，$AB={k}CD$。点 $M$ 在棱 $PC$ 上，且 $PA\\parallel$ 平面 $MBD$，则 $\\frac{ PM}{ MC}=$ ____",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "answer": "k",
+     "answerKind": "number",
+     "explain": "连 $AC$ 交 $BD$ 于 $O$，$\\frac{ AO}{ OC}=\\frac{ AB}{ CD}={k}$；由线面平行的性质 $PA\\parallel MO$，所以 $\\frac{ PM}{ MC}=\\frac{ AO}{ OC}$。",
+     "difficulty": 2
+    }
+   ]
+  },
+  "g10bu03p05": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转：圆锥的高和母线",
+     "body": "转动圆锥，看它的高 $PO$（顶点到底面圆心）。底面里过 $O$ 画任何一条直径，它都和 $PO$ 垂直——$PO$ 和底面内**每一条**直线都垂直，这就是“线面垂直”。\n\n再看母线 $PA$：它斜着插在底面上。$PA$ 在底面上的“影子”（射影）是半径 $OA$，$PA$ 与底面所成的角就是 $\\angle PAO$，$\\tan\\angle PAO=\\frac{h}{r}$。打开截面看这个直角三角形。\n\n所以求线面角的套路是：**找垂线 → 找射影 → 在直角三角形里算**。高越大，母线越陡，线面角越大。",
+     "explore": {
+      "kind": "solid",
+      "shape": "cone",
+      "r": 3,
+      "h": 4,
+      "show": [
+       "section"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "圆锥的底面半径为 $1$，高为 $\\sqrt3$，则母线与底面所成的角为 ____ 度",
+      "answer": "60",
+      "answerKind": "number",
+      "verify": "atan(sqrt(3))*180/pi",
+      "explain": "$\\tan\\angle PAO=\\frac{\\sqrt3}{1}=\\sqrt3$，所以角为 $60^\\circ$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透：判定定理为什么要“两条相交直线”",
+     "body": "定义要求直线 $l$ 和平面内**所有**直线垂直，没法一条条去验。判定定理说：只要垂直于两条相交直线就够了。为什么？\n\n用向量看：设平面内两条相交直线的方向向量为 $\\vec a,\\vec b$，它们不共线，构成平面的一组基底。平面内任一条直线的方向向量都能写成 $\\vec c=x\\vec a+y\\vec b$。\n\n若 $\\vec l\\cdot\\vec a=0$，$\\vec l\\cdot\\vec b=0$，则 $\\vec l\\cdot\\vec c=x\\,\\vec l\\cdot\\vec a+y\\,\\vec l\\cdot\\vec b=0$。于是 $l$ 垂直于平面内的所有直线。\n\n**为什么一条不够、两条平行的也不够**：它们只给出一个方向，构不成基底。就像只知道 $\\vec l\\perp\\vec a$，$\\vec l$ 还可以斜着转。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "二面角的平面角，两边都要垂直于棱",
+     "body": "题目：正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，求二面角 $C_1\\text{-}BD\\text{-}C$ 的正切值。\n\n小明：$CC_1\\perp$ 底面，取 $\\angle C_1BC$ 作平面角，$\\tan\\angle C_1BC=1$。\n\n**错在哪？** 平面角的两条边都必须**垂直于棱 $BD$**，而 $BC$ 与 $BD$ 成 $45^\\circ$，不垂直。\n\n正确：取 $BD$ 中点 $O$，$CO\\perp BD$（正方形对角线），$C_1O\\perp BD$（$C_1B=C_1D$）。平面角为 $\\angle C_1OC$，设棱长 1，$CO=\\frac{\\sqrt2}{2}$，$\\tan\\angle C_1OC=\\frac{1}{\\frac{\\sqrt2}{2}}=\\sqrt2$。\n\n同样，面面垂直的性质定理也要“垂直于**交线**”才行，不是平面内任意直线都垂直于另一平面。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法对不对。",
+      "statements": [
+       "若 $\\alpha\\perp\\beta$，则 $\\alpha$ 内的任意一条直线都垂直于 $\\beta$。",
+       "若 $\\alpha\\perp\\beta$，则 $\\alpha$ 内垂直于交线的直线垂直于 $\\beta$。"
+      ],
+      "answer": [
+       false,
+       true
+      ],
+      "explain": "只有垂直于交线的那些直线才垂直于另一个平面。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "若直线 $l\\perp$ 平面 $\\alpha$，直线 $m\\subset\\alpha$，则",
+     "choices": [
+      "$l\\perp m$",
+      "$l\\parallel m$",
+      "$l$ 与 $m$ 一定异面",
+      "$l$ 与 $m$ 一定相交"
+     ],
+     "answer": 0,
+     "explain": "线面垂直，则这条直线垂直于平面内的所有直线（可能相交垂直，也可能异面垂直）。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "空间中垂直于同一条直线的两条直线平行。",
+      "垂直于同一个平面的两条直线平行。",
+      "垂直于同一个平面的两个平面平行。",
+      "若一条直线垂直于平面内的无数条直线，则这条直线垂直于这个平面。"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "explain": "正方体中 $AB$、$AD$ 都垂直于 $AA_1$ 却相交；两侧面都垂直于底面却相交；无数条可能互相平行。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "在正方体 $ABCD\\text{-}A_1B_1C_1D_1$ 的 12 条棱中，与棱 $AA_1$ 垂直的棱（包括相交垂直和异面垂直）有 ____ 条",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "8",
+     "explain": "上、下底面的 8 条棱都垂直于 $AA_1$，其余 3 条侧棱与它平行。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB=2$，$AD=1$，$AA_1=2$，则直线 $BD_1$ 与平面 $ABCD$ 所成角的正弦值为 ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "Rational(2,3)",
+     "explain": "$DD_1\\perp$ 平面 $ABCD$，$BD$ 是射影，所成角为 $\\angle D_1BD$。$BD_1=\\sqrt{4+1+4}=3$，$\\sin=\\frac{DD_1}{BD_1}=\\frac23$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "正四棱锥 $P\\text{-}ABCD$ 的底面边长为 $2$，侧面与底面所成的二面角为 $60^\\circ$，则这个正四棱锥的高为 ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "tan(pi/3)",
+     "explain": "取 $BC$ 中点 $M$，底面中心 $O$，$OM\\perp BC$，$PM\\perp BC$，平面角为 $\\angle PMO=60^\\circ$。$OM=1$，高 $PO=OM\\tan60^\\circ=\\sqrt3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设 $\\alpha,\\beta$ 是两个不同的平面，$l$ 是一条直线，下列条件中能推出 $\\alpha\\perp\\beta$ 的是",
+     "choices": [
+      "$l\\perp\\alpha$，$l\\parallel\\beta$",
+      "$l\\parallel\\alpha$，$l\\parallel\\beta$",
+      "$l\\subset\\alpha$，$l\\parallel\\beta$",
+      "$l\\perp\\alpha$，$l\\perp\\beta$"
+     ],
+     "answer": 0,
+     "explain": "$l\\parallel\\beta$，则 $\\beta$ 内有直线 $l'\\parallel l$，$l'\\perp\\alpha$，由判定定理 $\\beta\\perp\\alpha$。D 推出的是 $\\alpha\\parallel\\beta$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "（多选）三棱锥 $P\\text{-}ABC$ 中，$PA\\perp$ 平面 $ABC$，$AB\\perp BC$，则",
+     "choices": [
+      "$BC\\perp$ 平面 $PAB$",
+      "平面 $PBC\\perp$ 平面 $PAB$",
+      "$PC\\perp AB$",
+      "平面 $PAC\\perp$ 平面 $ABC$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$BC\\perp AB$，$BC\\perp PA$，所以 $BC\\perp$ 平面 $PAB$，进而 B 成立；$PA\\subset$ 平面 $PAC$，所以 D 成立；$AB$ 与 $PC$ 一般不垂直。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "order",
+     "style": "高考解答",
+     "stem": "四棱锥 $P\\text{-}ABCD$ 的底面 $ABCD$ 是菱形，$PA\\perp$ 平面 $ABCD$。求证：$BD\\perp$ 平面 $PAC$。按顺序点出证明步骤，并选出理由。",
+     "steps": [
+      "$\\because PA\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$",
+      "$\\therefore PA\\perp BD$",
+      "$\\because$ 四边形 $ABCD$ 是菱形，$\\therefore AC\\perp BD$",
+      "又 $PA\\cap AC=A$，$PA,AC\\subset$ 平面 $PAC$",
+      "$\\therefore BD\\perp$ 平面 $PAC$",
+      "$\\therefore BD\\parallel$ 平面 $PAC$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "线面垂直的定义",
+       "菱形的对角线互相垂直",
+       "线面垂直的判定定理",
+       "面面垂直的性质定理"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       null,
+       3,
+       null
+      ]
+     },
+     "explain": "要证线面垂直，就证 $BD$ 垂直于平面 $PAC$ 内两条**相交**直线 $PA$ 和 $AC$，“相交”这一步必须写。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "正四面体的一个侧面与底面所成二面角的余弦值为 ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "(sqrt(3)/3)/sqrt(3)",
+     "explain": "设棱长 2，取底边中点 $M$，顶点在底面的射影是底面中心 $O$。$OM=\\frac13\\times\\sqrt3=\\frac{\\sqrt3}{3}$，斜高 $PM=\\sqrt3$，$\\cos\\angle PMO=\\frac{OM}{PM}=\\frac13$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA\\perp$ 平面 $ABC$，$\\angle ABC=90^\\circ$，$PA=AB=BC=2$。",
+     "parts": [
+      {
+       "stem": "(1) 直线 $PC$ 与平面 $ABC$ 所成角的正切值为 ____",
+       "type": "fill",
+       "answer": "sqrt(2)/2",
+       "answerKind": "number",
+       "verify": "2/(2*sqrt(2))"
+      },
+      {
+       "stem": "(2) 二面角 $P\\text{-}BC\\text{-}A$ 的大小为 ____ 度",
+       "type": "fill",
+       "answer": "45",
+       "answerKind": "number",
+       "verify": "atan(Rational(2,2))*180/pi"
+      },
+      {
+       "stem": "(3) 直线 $PC$ 与平面 $PAB$ 所成角的正弦值为 ____",
+       "type": "fill",
+       "answer": "sqrt(3)/3",
+       "answerKind": "number",
+       "verify": "2/sqrt(4+8)"
+      }
+     ],
+     "answer": [
+      "sqrt(2)/2",
+      "45",
+      "sqrt(3)/3"
+     ],
+     "explain": "(1) 射影是 $AC=2\\sqrt2$，$\\tan=\\frac{PA}{AC}$。(2) $BC\\perp$ 平面 $PAB$，所以 $BC\\perp PB$、$BC\\perp AB$，平面角 $\\angle PBA$，$\\tan=1$。(3) $BC\\perp$ 平面 $PAB$，$PB$ 是射影，角为 $\\angle CPB$，$\\sin=\\frac{BC}{PC}=\\frac{2}{2\\sqrt3}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "长方体 $ABCD\\text{-}A_1B_1C_1D_1$ 中，$AB={a}$，$AD={b}$，$AA_1={c}$，则体对角线 $A_1C$ 与底面 $ABCD$ 所成角的正切值为 ____",
+     "vars": {
+      "k": [
+       0,
+       2
+      ],
+      "s": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "c": [
+       1,
+       12
+      ]
+     },
+     "let": {
+      "a": "s*(k==0 ? 3 : (k==1 ? 4 : 5))",
+      "b": "s*(k==0 ? 4 : (k==1 ? 3 : 12))",
+      "dd": "s*(k==2 ? 13 : 5)"
+     },
+     "answer": "c/dd",
+     "answerKind": "number",
+     "explain": "$A_1A\\perp$ 底面，$AC$ 是射影，$\\tan\\angle A_1CA=\\frac{ A_1A}{ AC}$，$AC=\\sqrt{{a}^2+{b}^2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "正四棱锥 $P\\text{-}ABCD$ 的底面边长为 ${e}$，高为 ${h}$，则侧面与底面所成二面角的正切值为 ____",
+     "vars": {
+      "e": [
+       2,
+       12
+      ],
+      "h": [
+       1,
+       10
+      ]
+     },
+     "answer": "2*h/e",
+     "answerKind": "number",
+     "explain": "取底边中点 $M$，底面中心 $O$，平面角为 $\\angle PMO$，$OM=\\frac{{e}}{2}$，$\\tan=\\frac{ PO}{ OM}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA\\perp$ 平面 $ABC$，$\\angle ABC=90^\\circ$，$PA={p}$，$AB={q}$，则二面角 $P\\text{-}BC\\text{-}A$ 的正切值为 ____",
+     "vars": {
+      "p": [
+       1,
+       9
+      ],
+      "q": [
+       1,
+       9
+      ]
+     },
+     "where": "p != q",
+     "answer": "p/q",
+     "answerKind": "number",
+     "explain": "$BC\\perp AB$，$BC\\perp PA$，所以 $BC\\perp$ 平面 $PAB$，$BC\\perp PB$。平面角是 $\\angle PBA$，$\\tan=\\frac{ PA}{ AB}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "三棱锥 $P\\text{-}ABC$ 中，$PA\\perp$ 平面 $ABC$，$\\angle ABC=90^\\circ$，$PA={p}$，$AB={q}$，$BC={s}$，则直线 $PC$ 与平面 $PAB$ 所成角的正弦值为 ____",
+     "vars": {
+      "k": [
+       0,
+       3
+      ],
+      "j": [
+       0,
+       2
+      ]
+     },
+     "let": {
+      "u": "k==0 ? 1 : (k==1 ? 2 : (k==2 ? 1 : 4))",
+      "v": "k==0 ? 2 : (k==1 ? 3 : (k==2 ? 4 : 4))",
+      "w": "k==0 ? 2 : (k==1 ? 6 : (k==2 ? 8 : 7))",
+      "d": "k==0 ? 3 : (k==1 ? 7 : 9)",
+      "p": "j==0 ? u : (j==1 ? v : w)",
+      "q": "j==0 ? v : (j==1 ? w : u)",
+      "s": "j==0 ? w : (j==1 ? u : v)"
+     },
+     "answer": "s/d",
+     "answerKind": "number",
+     "explain": "$BC\\perp$ 平面 $PAB$，$PB$ 是 $PC$ 的射影，所成角为 $\\angle CPB$，$\\sin=\\frac{ BC}{ PC}$，$PC=\\sqrt{{p}^2+{q}^2+{s}^2}$。",
+     "difficulty": 3
+    }
+   ]
+  }
+ }
+}

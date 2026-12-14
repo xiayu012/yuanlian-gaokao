@@ -1,0 +1,1496 @@
+{
+ "unit": "g6au03",
+ "points": {
+  "g6au03p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：分子分母一对调，乘积就是 1",
+     "body": "左边的条涂了 $\\frac{3}{5}$；右边的是 $\\frac{5}{3}$，比一整条还多，相当于 5 个 $\\frac{1}{3}$。\n\n求 $\\frac{5}{3}$ 的 $\\frac{3}{5}$：把右边这 5 个 $\\frac{1}{3}$ 平均分成 5 份，每份就是一个 $\\frac{1}{3}$；取其中 3 份，是 3 个 $\\frac{1}{3}$，正好拼成 **1 整条**。所以 $\\frac{5}{3}\\times\\frac{3}{5}=1$。\n\n拖动分子分母，换成 $\\frac{2}{7}$ 和 $\\frac{7}{2}$ 试一试：$\\frac{7}{2}$ 是 7 个 $\\frac{1}{2}$，取 2 个，又是 1 整条。\n\n分子分母对调的两个数，乘起来总是 1，它们**互为倒数**。",
+     "explore": {
+      "kind": "fraction",
+      "n": 3,
+      "d": 5,
+      "n2": 5,
+      "d2": 3,
+      "shape": "bar",
+      "mode": "show"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac{4}{7}\\times$ ____ $=1$",
+      "answer": "7/4",
+      "answerKind": "number",
+      "verify": "Rational(7,4)",
+      "explain": "把 $\\frac{4}{7}$ 的分子分母对调，得到它的倒数 $\\frac{7}{4}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "走路和时间：倒数藏在“每”字里",
+     "body": "小明每分钟走 $\\frac{1}{12}$ 千米，走 1 千米要几分钟？1 千米里有 12 个 $\\frac{1}{12}$ 千米，所以要 **12 分钟**。\n\n打印机每分钟打 $\\frac{3}{2}$ 页（也就是 1 分钟半页多一页），打 1 页要几分钟？答案是 $\\frac{2}{3}$ 分钟。\n\n你看：“每分钟走多少千米”和“走 1 千米要多少分钟”，两个数正好**互为倒数**：$\\frac{1}{12}$ 和 12，$\\frac{3}{2}$ 和 $\\frac{2}{3}$。\n\n这也说明了 0 为什么没有倒数：如果每分钟走 0 千米，那永远也走不完 1 千米，找不到“要几分钟”。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "倒数写错的三种样子",
+     "body": "**错例 1**：$2\\frac{1}{3}$ 的倒数是 $2\\frac{3}{1}$。错在：带分数要先化成假分数 $\\frac{7}{3}$，倒数是 $\\frac{3}{7}$。\n\n**错例 2**：$0.4$ 的倒数是 $0.04$，或者是 $4$。错在：小数先化成分数，$0.4=\\frac{2}{5}$，倒数是 $\\frac{5}{2}=2.5$。检验：$0.4\\times2.5=1$ ✓。\n\n**错例 3**：“$a$ 的倒数是 $\\frac{1}{a}$。”当 $a=0$ 时不成立，因为 0 乘任何数都是 0，**0 没有倒数**。\n\n检验倒数最可靠的办法：**两个数相乘，看是不是 1。**",
+     "check": {
+      "type": "choice",
+      "stem": "$1\\frac{1}{2}$ 的倒数是",
+      "choices": [
+       "$\\frac{2}{3}$",
+       "$1\\frac{2}{1}$",
+       "$\\frac{1}{2}$",
+       "$\\frac{3}{2}$"
+      ],
+      "answer": 0,
+      "explain": "$1\\frac{1}{2}=\\frac{3}{2}$，倒数是 $\\frac{2}{3}$；检验 $\\frac{3}{2}\\times\\frac{2}{3}=1$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "分数单位 $\\frac{1}{9}$ 的倒数是 ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "9",
+     "explain": "$\\frac{1}{9}=\\frac{1}{9}$，分子分母对调得 $\\frac{9}{1}=9$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "因为 $\\frac{2}{5}\\times\\frac{5}{2}=1$，所以 $\\frac{2}{5}$ 是倒数。",
+      "任何数都有倒数。",
+      "大于 1 的自然数，它的倒数一定是分数单位。"
+     ],
+     "answer": [
+      false,
+      false,
+      true
+     ],
+     "explain": "倒数是相互的，要说“$\\frac{2}{5}$ 是 $\\frac{5}{2}$ 的倒数”；0 没有倒数；$n$ 的倒数是 $\\frac{1}{n}$，是分数单位。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面每组中的两个数，互为倒数的是",
+     "choices": [
+      "$0.25$ 和 $4$",
+      "$\\frac{1}{3}$ 和 $0.3$",
+      "$1\\frac{1}{2}$ 和 $\\frac{1}{2}$",
+      "$0.6$ 和 $\\frac{6}{10}$"
+     ],
+     "answer": 0,
+     "explain": "$0.25\\times4=1$。其他各组的积都不是 1。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "小数 $0.125$ 的倒数是 ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "8",
+     "explain": "$0.125=\\frac{1}{8}$，它的倒数是 8。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\frac{5}{8}$ 的倒数比 $\\frac{5}{8}$ 大 ____",
+     "answer": "39/40",
+     "answerKind": "number",
+     "verify": "Rational(8,5)-Rational(5,8)",
+     "explain": "倒数是 $\\frac{8}{5}$，$\\frac{8}{5}-\\frac{5}{8}=\\frac{64}{40}-\\frac{25}{40}=\\frac{39}{40}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "选择",
+     "stem": "下面说法正确的有（多选）。",
+     "choices": [
+      "真分数的倒数一定是假分数",
+      "假分数的倒数一定是真分数",
+      "两个数的积是 1，这两个数互为倒数",
+      "$0.1$ 的倒数是 10"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "假分数包括分子等于分母的，如 $\\frac{3}{3}$ 的倒数还是 $\\frac{3}{3}$，不是真分数。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$a\\times\\frac{7}{9}=1$，$b\\times3=1$，那么 $a\\times b=$ ____",
+     "answer": "3/7",
+     "answerKind": "number",
+     "verify": "Rational(9,7)*Rational(1,3)",
+     "explain": "$a=\\frac{9}{7}$，$b=\\frac{1}{3}$，$a\\times b=\\frac{9}{7}\\times\\frac{1}{3}=\\frac{3}{7}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "一个数（0 除外）和它的倒数比较，",
+     "choices": [
+      "一定是这个数大",
+      "一定是倒数大",
+      "可能相等",
+      "一定不相等"
+     ],
+     "answer": 2,
+     "explain": "真分数的倒数比它大，假分数（大于 1）的倒数比它小，1 的倒数就是 1，两者相等。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "一个真分数的倒数比它大 $\\frac{21}{10}$，这个真分数是 ____",
+     "answer": "2/5",
+     "answerKind": "number",
+     "verify": "Rational(2,5)",
+     "explain": "分母比分子大，试一试：$\\frac{2}{5}$ 的倒数是 $\\frac{5}{2}$，$\\frac{5}{2}-\\frac{2}{5}=\\frac{25}{10}-\\frac{4}{10}=\\frac{21}{10}$，正好。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "填空",
+     "stem": "已知 $a$ 和 $b$ 互为倒数。",
+     "parts": [
+      {
+       "stem": "(1) $a\\times b=$ ____",
+       "type": "fill",
+       "answer": "1",
+       "answerKind": "number",
+       "verify": "1"
+      },
+      {
+       "stem": "(2) $\\frac{2}{3}ab=$ ____",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "Rational(2,3)"
+      },
+      {
+       "stem": "(3) 如果 $a=1\\frac{1}{4}$，那么 $b=$ ____",
+       "type": "fill",
+       "answer": "4/5",
+       "answerKind": "number",
+       "verify": "1/Rational(5,4)"
+      }
+     ],
+     "answer": [
+      "1",
+      "2/3",
+      "4/5"
+     ],
+     "explain": "互为倒数的两个数乘积是 1，所以 $\\frac{2}{3}ab=\\frac{2}{3}\\times1$；$1\\frac{1}{4}=\\frac{5}{4}$，倒数是 $\\frac{4}{5}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$0.{d}$ 的倒数是 ____",
+     "vars": {
+      "d": {
+       "choose": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+       ]
+      }
+     },
+     "answer": "10/d",
+     "answerKind": "number",
+     "explain": "先把小数化成分数，再把分子分母对调。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "${w}\\frac{{a}}{{b}}$ 的倒数是 ____",
+     "vars": {
+      "w": [
+       1,
+       4
+      ],
+      "b": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ]
+      },
+      "r": [
+       0,
+       999
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1"
+     },
+     "where": "gcd(a,b) == 1",
+     "answer": "b/(w*b+a)",
+     "answerKind": "number",
+     "explain": "先把带分数化成假分数，再把分子分母对调。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "判断：$\\frac{{a}}{{b}}$ 和 $\\frac{{c}}{{e}}$ 互为倒数。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "w": {
+       "choose": [
+        0,
+        1
+       ]
+      }
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "c": "w == 1 ? b : b + 1",
+      "e": "a"
+     },
+     "where": "gcd(a,b) == 1",
+     "truth": "a*c == b*e",
+     "explain": "两个数相乘，积是 1 才互为倒数。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一个数的倒数是 $\\frac{{a}}{{b}}$ 的 {k} 倍，这个数是 ____",
+     "vars": {
+      "b": {
+       "choose": [
+        5,
+        7,
+        9,
+        11,
+        13
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "k": [
+       2,
+       4
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1"
+     },
+     "where": "gcd(a,b) == 1",
+     "answer": "b/(a*k)",
+     "answerKind": "number",
+     "explain": "先求出这个数的倒数：$\\frac{{a}}{{b}}\\times{k}$，再把它的分子分母对调。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "倒数"
+    ],
+    "nums": "any",
+    "ans": "any"
+   }
+  },
+  "g6au03p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "分一分：6 里面有几个 3/4",
+     "body": "$6\\div\\frac{3}{4}$ 问的是：**6 里面有几个 $\\frac{3}{4}$？**\n\n把 6 张饼每张切成 4 块，一共 $6\\times4=24$ 块。每 3 块正好是 $\\frac{3}{4}$ 张饼。看右边：24 块每 3 块分一份，能分成 8 份。\n\n所以 $6\\div\\frac{3}{4}=6\\times4\\div3=8$。“乘 4”是在切块，“除以 3”是每 3 块一组，合起来就是**乘 $\\frac{4}{3}$**——乘 $\\frac{3}{4}$ 的倒数。\n\n把每份的块数改成 2，就是 $6\\div\\frac{2}{4}$，份数变成 12；你会看到：除数越小，分出的份数越多，商越大。",
+     "explore": {
+      "kind": "share",
+      "n": 24,
+      "k": 3,
+      "mode": "each"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "算 $4\\div\\frac{2}{3}$：把 4 个圆每个平均分成 3 份，共 12 份，每 2 份一组，能分 ____ 组。",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "4/Rational(2,3)",
+      "explain": "$12\\div2=6$，所以 $4\\div\\frac{2}{3}=4\\times\\frac{3}{2}=6$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看一道例题：连除带乘",
+     "body": "**例** 计算 $\\frac{3}{5}\\div\\frac{9}{10}\\times\\frac{3}{4}$。\n\n第一步，只有乘除，从左往右算。先把**除号后面的那一个数**变成倒数，除号变乘号：$\\frac{3}{5}\\times\\frac{10}{9}\\times\\frac{3}{4}$。（$\\frac{3}{4}$ 前面是乘号，不变。）\n\n第二步，全变成乘法后，可以一起约分：3 和 9 约成 1 和 3，10 和 5 约成 2 和 1，3 和 4 不能约……再看 2 和 4 约成 1 和 2。\n\n第三步，相乘：$\\frac{1\\times1\\times3}{1\\times3\\times2}=\\frac{1}{2}$。\n\n**接着做**：$\\frac{5}{8}\\div\\frac{15}{16}\\div\\frac{2}{3}$。两个除数都要变倒数：$\\frac{5}{8}\\times\\frac{16}{15}\\times\\frac{3}{2}=$？（先想再看）约分后得 **1**。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "倒数变错了对象",
+     "body": "**错例 1**：$\\frac{2}{3}\\div\\frac{4}{5}=\\frac{3}{2}\\times\\frac{4}{5}=\\frac{6}{5}$。\n\n错在：把**被除数**变成了倒数。被除数不变，只有除数变倒数：$\\frac{2}{3}\\times\\frac{5}{4}=\\frac{5}{6}$。\n\n**错例 2**：$\\frac{5}{6}\\div\\frac{5}{6}\\times\\frac{3}{5}=\\frac{5}{6}\\div\\frac{1}{2}=\\frac{5}{3}$。\n\n错在：先算了后面的乘法。乘除是同一级，要**从左往右**：$\\frac{5}{6}\\div\\frac{5}{6}=1$，$1\\times\\frac{3}{5}=\\frac{3}{5}$。\n\n自查口诀：**被除数不变，除号变乘号，除数变倒数**；乘除同级，从左往右。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac{4}{9}\\div\\frac{2}{3}\\times\\frac{3}{2}=$ ____",
+      "answer": "1",
+      "answerKind": "number",
+      "verify": "Rational(4,9)/Rational(2,3)*Rational(3,2)",
+      "explain": "从左往右：$\\frac{4}{9}\\times\\frac{3}{2}=\\frac{2}{3}$，再乘 $\\frac{3}{2}$ 得 1。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "口算",
+     "stem": "口算：$\\frac{9}{10}\\div\\frac{3}{5}=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "Rational(9,10)/Rational(3,5)",
+     "explain": "$\\frac{9}{10}\\times\\frac{5}{3}=\\frac{3}{2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的计算或说法对不对。",
+     "statements": [
+      "$\\frac{3}{4}\\div3=\\frac{1}{4}$",
+      "$5\\div\\frac{1}{5}=1$",
+      "一个数除以 $\\frac{1}{2}$，就是求这个数的 2 倍。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "$5\\div\\frac{1}{5}=5\\times5=25$；除以 $\\frac{1}{2}$ 等于乘 2。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "$\\frac{2}{7}\\div\\frac{4}{5}$ 可以改写成",
+     "choices": [
+      "$\\frac{2}{7}\\times\\frac{5}{4}$",
+      "$\\frac{7}{2}\\times\\frac{4}{5}$",
+      "$\\frac{7}{2}\\times\\frac{5}{4}$",
+      "$\\frac{2}{7}\\times\\frac{4}{5}$"
+     ],
+     "answer": 0,
+     "explain": "被除数不变，除数变成它的倒数，除号变乘号。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "计算",
+     "stem": "脱式计算：$\\frac{4}{9}\\div\\left(\\frac{1}{3}+\\frac{1}{6}\\right)=$ ____",
+     "answer": "8/9",
+     "answerKind": "number",
+     "verify": "Rational(4,9)/(Rational(1,3)+Rational(1,6))",
+     "explain": "先算括号 $\\frac{1}{3}+\\frac{1}{6}=\\frac{1}{2}$，再算 $\\frac{4}{9}\\div\\frac{1}{2}=\\frac{8}{9}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "解方程：$x\\div\\frac{5}{6}=\\frac{3}{10}$，$x=$ ____",
+     "answer": "1/4",
+     "answerKind": "number",
+     "verify": "Rational(3,10)*Rational(5,6)",
+     "explain": "被除数 = 商 × 除数：$x=\\frac{3}{10}\\times\\frac{5}{6}=\\frac{1}{4}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "选择",
+     "stem": "不计算，下面算式中结果大于 $\\frac{5}{8}$ 的有（多选）。",
+     "choices": [
+      "$\\frac{5}{8}\\div\\frac{3}{4}$",
+      "$\\frac{5}{8}\\times\\frac{3}{4}$",
+      "$\\frac{5}{8}\\div\\frac{7}{6}$",
+      "$\\frac{5}{8}\\div0.9$"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "除以小于 1 的数，商比被除数大；除以大于 1 的数，商比被除数小；乘小于 1 的数，积变小。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "填空",
+     "stem": "计算 $\\frac{7}{8}\\div\\frac{7}{12}-\\frac{1}{2}\\times\\frac{3}{4}$。",
+     "parts": [
+      {
+       "stem": "(1) 先算 $\\frac{7}{8}\\div\\frac{7}{12}=$ ____",
+       "type": "fill",
+       "answer": "3/2",
+       "answerKind": "number",
+       "verify": "Rational(7,8)/Rational(7,12)"
+      },
+      {
+       "stem": "(2) 同时算 $\\frac{1}{2}\\times\\frac{3}{4}=$ ____",
+       "type": "fill",
+       "answer": "3/8",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*Rational(3,4)"
+      },
+      {
+       "stem": "(3) 结果是 ____",
+       "type": "fill",
+       "answer": "9/8",
+       "answerKind": "number",
+       "verify": "Rational(3,2)-Rational(3,8)"
+      }
+     ],
+     "answer": [
+      "3/2",
+      "3/8",
+      "9/8"
+     ],
+     "explain": "先算除法和乘法，最后算减法：$\\frac{3}{2}-\\frac{3}{8}=\\frac{9}{8}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "简便计算：$\\frac{5}{7}\\div\\frac{3}{4}+\\frac{2}{7}\\div\\frac{3}{4}=$ ____",
+     "answer": "4/3",
+     "answerKind": "number",
+     "verify": "(Rational(5,7)+Rational(2,7))*Rational(4,3)",
+     "explain": "把除法变成乘 $\\frac{4}{3}$，再用分配律：$\\left(\\frac{5}{7}+\\frac{2}{7}\\right)\\times\\frac{4}{3}=1\\times\\frac{4}{3}=\\frac{4}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "order",
+     "style": "计算",
+     "stem": "把计算 $\\frac{3}{5}\\div\\frac{9}{10}\\div\\frac{2}{3}$ 的正确过程按顺序排好（有一步是错的，不要选）。",
+     "steps": [
+      "$=\\frac{3}{5}\\times\\frac{10}{9}\\times\\frac{3}{2}$",
+      "$=\\frac{3\\times10\\times3}{5\\times9\\times2}$",
+      "$=1$",
+      "$=\\frac{3}{5}\\div\\left(\\frac{9}{10}\\div\\frac{2}{3}\\right)$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "连除时每个除数都变成倒数。不能先算后面的 $\\frac{9}{10}\\div\\frac{2}{3}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "$a\\div\\frac{3}{4}=b\\div\\frac{4}{5}$（$a$、$b$ 都大于 0），那么",
+     "choices": [
+      "$a<b$",
+      "$a>b$",
+      "$a=b$",
+      "无法确定"
+     ],
+     "answer": 0,
+     "explain": "改写成 $a\\times\\frac{4}{3}=b\\times\\frac{5}{4}$。$\\frac{4}{3}>\\frac{5}{4}$，积相等时，乘较大数的那个因数较小，所以 $a<b$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "$\\frac{{a}}{{b}}\\div\\frac{{c}}{{d}}$ 可以改写成",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ]
+      },
+      "d": {
+       "choose": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        11
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "s": [
+       0,
+       999
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "c": "mod(s, d-2) + 2"
+     },
+     "where": "gcd(a,b) == 1 and gcd(c,d) == 1",
+     "choices": [
+      "$\\frac{{a}}{{b}}\\times\\frac{{d}}{{c}}$",
+      "$\\frac{{b}}{{a}}\\times\\frac{{c}}{{d}}$",
+      "$\\frac{{b}}{{a}}\\times\\frac{{d}}{{c}}$",
+      "$\\frac{{a}}{{b}}\\times\\frac{{c}}{{d}}$"
+     ],
+     "explain": "被除数不变，除数变成倒数。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "解方程：$\\frac{{a}}{{b}}x=\\frac{{c}}{{d}}$，$x=$ ____",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ]
+      },
+      "d": {
+       "choose": [
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "s": [
+       0,
+       999
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "c": "mod(s, d-1) + 1"
+     },
+     "where": "gcd(a,b) == 1 and gcd(c,d) == 1",
+     "answer": "c*b/(d*a)",
+     "answerKind": "number",
+     "explain": "方程两边同时除以 $\\frac{{a}}{{b}}$，也就是乘 $\\frac{{b}}{{a}}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "判断：$\\frac{{a}}{{b}}\\div\\frac{{c}}{{d}}$ 的商比 $\\frac{{a}}{{b}}$ 大。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "c": {
+       "choose": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11
+       ]
+      },
+      "d": {
+       "choose": [
+        2,
+        3,
+        5,
+        6,
+        8
+       ]
+      }
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1"
+     },
+     "where": "gcd(a,b) == 1 and gcd(c,d) == 1 and c != d",
+     "truth": "c < d",
+     "explain": "除以小于 1 的数，商比被除数大；除以大于 1 的数，商比被除数小。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "$\\left(\\frac{1}{{p}}-\\frac{1}{{q}}\\right)\\div\\frac{1}{{r}}=$ ____",
+     "vars": {
+      "p": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "q": {
+       "choose": [
+        3,
+        4,
+        6,
+        8,
+        9,
+        10
+       ]
+      },
+      "m": {
+       "choose": [
+        1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "r": "lcm(p,q)*m"
+     },
+     "where": "p < q",
+     "answer": "(1/p - 1/q)*r",
+     "answerKind": "number",
+     "explain": "除以 $\\frac{1}{{r}}$ 就是乘 {r}，可以用分配律分别乘：{r} 的 $\\frac{1}{{p}}$ 减 {r} 的 $\\frac{1}{{q}}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "\\d+/\\d+"
+    ],
+    "any": [
+     "÷"
+    ],
+    "none": [
+     "%",
+     "倒数",
+     "比是|比为",
+     "工程|合作"
+    ],
+    "nums": "frac",
+    "ops": "+-*/",
+    "maxOps": 3,
+    "ans": "any"
+   }
+  },
+  "g6au03p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：从“几格”推出“一整条”",
+     "body": "这根纸条是单位“1”，但这次**不知道它有多长**。只知道涂色的 3 格（$\\frac{3}{4}$）是 24 千克。\n\n3 格是 24 千克，1 格就是 $24\\div3=8$ 千克，整条 4 格是 $8\\times4=32$ 千克。“先除以 3、再乘 4”，就是 $24\\div\\frac{3}{4}=32$。\n\n把分数拖成 $\\frac{2}{5}$，还是对应 24 千克：1 格 12 千克，整条 60 千克。\n\n你会发现：**对应量 ÷ 对应分率 = 单位“1”**。分率比 1 小，求出的单位“1”就比对应量大——整条当然比涂色部分长。",
+     "explore": {
+      "kind": "fraction",
+      "n": 3,
+      "d": 4,
+      "shape": "bar",
+      "mode": "show"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "涂色的 5 格占整条的 $\\frac{5}{6}$，表示 40 本书，整条表示 ____ 本书。",
+      "answer": "48",
+      "answerKind": "number",
+      "verify": "40/Rational(5,6)",
+      "explain": "1 格是 $40\\div5=8$ 本，6 格是 48 本，即 $40\\div\\frac{5}{6}=48$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看一道例题：比谁多几分之几",
+     "body": "**例** 小红有 36 张邮票，比小明多 $\\frac{1}{5}$。小明有多少张？\n\n第一步，找单位“1”：“比小明多”，小明是单位“1”，**不知道**，所以设小明有 $x$ 张。\n\n第二步，找小红对应的分率：比小明多 $\\frac{1}{5}$，小红是小明的 $1+\\frac{1}{5}=\\frac{6}{5}$。\n\n第三步，列方程：$\\frac{6}{5}x=36$，$x=36\\div\\frac{6}{5}=30$（张）。\n\n第四步，检验：$30\\times\\frac{6}{5}=36$ ✓，而且小红比小明多，合理。\n\n**接着做**：如果小红的 36 张比小明**少** $\\frac{1}{5}$，小明有几张？（先想）小红是小明的 $1-\\frac{1}{5}=\\frac{4}{5}$，$x=36\\div\\frac{4}{5}=45$（张）。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "该乘还是该除？",
+     "body": "题目：男生人数是女生的 $\\frac{4}{5}$，男生有 32 人，女生有多少人？\n\n**错解**：$32\\times\\frac{4}{5}=25.6$（人）。\n\n先别急着算，看看得数：人数出现了小数，一定有问题。**错在哪？** “是女生的 $\\frac{4}{5}$”，单位“1”是**女生**，女生不知道；32 人是男生，男生对应 $\\frac{4}{5}$。单位“1”未知，要用除法：$32\\div\\frac{4}{5}=40$（人）。\n\n另一种常见错：一本书看了 $\\frac{3}{8}$，还剩 50 页，有人列 $50\\div\\frac{3}{8}$。50 页对应的是“还剩”的 $1-\\frac{3}{8}=\\frac{5}{8}$，应列 $50\\div\\frac{5}{8}=80$（页）。\n\n**量和分率要对上号。**",
+     "check": {
+      "type": "choice",
+      "stem": "一桶水用去 $\\frac{2}{5}$ 后还剩 30 升，这桶水原来有多少升？正确算式是",
+      "choices": [
+       "$30\\div\\left(1-\\frac{2}{5}\\right)$",
+       "$30\\div\\frac{2}{5}$",
+       "$30\\times\\left(1-\\frac{2}{5}\\right)$",
+       "$30\\times\\frac{2}{5}$"
+      ],
+      "answer": 0,
+      "explain": "30 升是剩下的，对应 $1-\\frac{2}{5}=\\frac{3}{5}$；单位“1”未知，用除法，得 50 升。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "一个数的 $\\frac{2}{9}$ 是 $\\frac{4}{3}$，这个数是 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "Rational(4,3)/Rational(2,9)",
+     "explain": "$\\frac{4}{3}\\div\\frac{2}{9}=\\frac{4}{3}\\times\\frac{9}{2}=6$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面哪个问题要用除法计算？",
+     "choices": [
+      "足球比篮球多 $\\frac{1}{4}$，篮球 40 个，求足球",
+      "足球是篮球的 $\\frac{5}{4}$，足球 50 个，求篮球",
+      "足球 50 个，篮球是足球的 $\\frac{4}{5}$，求篮球",
+      "足球 50 个，篮球比足球少 $\\frac{1}{5}$，求篮球"
+     ],
+     "answer": 1,
+     "explain": "只有第二个问题的单位“1”（篮球）不知道，要用除法；其他三个单位“1”都已知，用乘法。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "“甲的 $\\frac{2}{3}$ 是 18”，求甲列式为 $18\\div\\frac{2}{3}$。",
+      "单位“1”不知道时，一定用乘法。",
+      "“还剩 $\\frac{3}{5}$，是 24 吨”，24 吨对应的分率是 $\\frac{3}{5}$。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "单位“1”未知，用除法或列方程。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "小明看一本书，已经看的页数是没看的 $\\frac{3}{5}$，已经看了 60 页，这本书一共 ____ 页。",
+     "answer": "160",
+     "answerKind": "number",
+     "verify": "60+60/Rational(3,5)",
+     "explain": "单位“1”是没看的页数：$60\\div\\frac{3}{5}=100$（页），全书 $60+100=160$（页）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "妈妈用 $\\frac{3}{4}$ 小时织了一条围巾的 $\\frac{3}{8}$。照这样的速度，织完整条围巾一共要 ____ 小时。",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Rational(3,4)/Rational(3,8)",
+     "explain": "$\\frac{3}{4}$ 小时对应围巾的 $\\frac{3}{8}$，整条围巾（单位“1”）要 $\\frac{3}{4}\\div\\frac{3}{8}=2$（小时）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一桶油，第一次用去 $\\frac{1}{3}$，第二次用去余下的 $\\frac{1}{2}$，还剩 10 千克。",
+     "parts": [
+      {
+       "stem": "(1) 最后剩下的油是整桶的 ____（填分数）。",
+       "type": "fill",
+       "answer": "1/3",
+       "answerKind": "number",
+       "verify": "(1-Rational(1,3))*(1-Rational(1,2))"
+      },
+      {
+       "stem": "(2) 这桶油原来有 ____ 千克。",
+       "type": "fill",
+       "answer": "30",
+       "answerKind": "number",
+       "verify": "10/Rational(1,3)"
+      }
+     ],
+     "answer": [
+      "1/3",
+      "30"
+     ],
+     "explain": "剩下的是整桶的 $\\frac{2}{3}\\times\\frac{1}{2}=\\frac{1}{3}$，原来 $10\\div\\frac{1}{3}=30$（千克）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "选择",
+     "stem": "图书室有故事书 240 本，比科技书多 $\\frac{1}{5}$。求科技书有多少本，正确的算式是",
+     "choices": [
+      "$240\\div\\left(1+\\frac{1}{5}\\right)$",
+      "$240\\times\\left(1+\\frac{1}{5}\\right)$",
+      "$240\\times\\left(1-\\frac{1}{5}\\right)$",
+      "$240\\div\\frac{1}{5}$"
+     ],
+     "answer": 0,
+     "explain": "单位“1”是科技书（未知），故事书对应 $1+\\frac{1}{5}$，用除法，科技书 200 本。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "甲数比乙数少 $\\frac{2}{7}$，两数相差 12，乙数是 ____",
+     "answer": "42",
+     "answerKind": "number",
+     "verify": "12/Rational(2,7)",
+     "explain": "单位“1”是乙数，相差的 12 正好对应乙数的 $\\frac{2}{7}$，乙数 $=12\\div\\frac{2}{7}=42$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "期末压轴",
+     "stem": "一辆汽车从甲地开往乙地，第一小时行了全程的 $\\frac{1}{4}$，第二小时行了 60 千米，这时还剩全程的 $\\frac{3}{8}$ 没有行。",
+     "parts": [
+      {
+       "stem": "(1) 第二小时行了全程的 ____（填分数）。",
+       "type": "fill",
+       "answer": "3/8",
+       "answerKind": "number",
+       "verify": "1-Rational(1,4)-Rational(3,8)"
+      },
+      {
+       "stem": "(2) 甲乙两地相距 ____ 千米。",
+       "type": "fill",
+       "answer": "160",
+       "answerKind": "number",
+       "verify": "60/Rational(3,8)"
+      }
+     ],
+     "answer": [
+      "3/8",
+      "160"
+     ],
+     "explain": "第二小时对应 $1-\\frac{1}{4}-\\frac{3}{8}=\\frac{3}{8}$，全程 $60\\div\\frac{3}{8}=160$（千米）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "match",
+     "style": "期末压轴",
+     "stem": "一根绳子用去了一部分。把条件和求全长的算式连起来。",
+     "left": [
+      "用去全长的 $\\frac{2}{5}$，正好是 12 米",
+      "用去全长的 $\\frac{2}{5}$，还剩 12 米",
+      "用去 $\\frac{2}{5}$ 米，还剩 12 米"
+     ],
+     "right": [
+      "$12\\div\\frac{2}{5}$",
+      "$12\\div\\left(1-\\frac{2}{5}\\right)$",
+      "$12+\\frac{2}{5}$",
+      "$12\\times\\frac{2}{5}$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "带单位的 $\\frac{2}{5}$ 米是具体长度，直接相加；不带单位的是分率，要找清 12 米对应的分率。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "女生人数是男生的 $\\frac{{a}}{{b}}$，女生有 {m} 人，男生有 ____ 人。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "k": [
+       3,
+       9
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "m": "a*k"
+     },
+     "where": "gcd(a,b) == 1",
+     "answer": "m*b/a",
+     "answerKind": "number",
+     "explain": "单位“1”是男生（未知），用 ${m}\\div\\frac{{a}}{{b}}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "今年产量比去年增加了 $\\frac{{a}}{{b}}$，今年产量是 {m} 吨，去年产量是 ____ 吨。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "k": [
+       5,
+       30
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "m": "(a+b)*k"
+     },
+     "where": "gcd(a,b) == 1",
+     "answer": "m*b/(a+b)",
+     "answerKind": "number",
+     "explain": "今年是去年的 $1+\\frac{{a}}{{b}}$，去年 $={m}\\div\\left(1+\\frac{{a}}{{b}}\\right)$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "苹果比梨少 $\\frac{{a}}{{b}}$，苹果有 {m} 千克。梨有多少千克？",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      "r": [
+       0,
+       999
+      ],
+      "k": [
+       3,
+       15
+      ]
+     },
+     "let": {
+      "a": "mod(r, b-1) + 1",
+      "m": "(b-a)*k"
+     },
+     "where": "gcd(a,b) == 1",
+     "choices": [
+      "=m*b/(b-a)",
+      "=m*(b-a)/b",
+      "=m*b/(a+b)",
+      "=m*b/a"
+     ],
+     "explain": "单位“1”是梨，苹果对应 $1-\\frac{{a}}{{b}}$，用除法。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一本书，第一天看了全书的 $\\frac{1}{{p}}$，第二天看了全书的 $\\frac{1}{{q}}$，还剩 {m} 页。这本书共 ____ 页。",
+     "vars": {
+      "p": {
+       "choose": [
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "q": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        8
+       ]
+      },
+      "k": [
+       2,
+       10
+      ]
+     },
+     "let": {
+      "t": "lcm(p,q)*k*2",
+      "m": "t - t/p - t/q"
+     },
+     "where": "p != q",
+     "answer": "t",
+     "answerKind": "number",
+     "explain": "还剩的对应 $1-\\frac{1}{{p}}-\\frac{1}{{q}}$，用 {m} 除以这个分率。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "\\d+/\\d+"
+    ],
+    "any": [
+     "是.*的\\(?\\d+/\\d+",
+     "多\\(?\\d+/\\d+",
+     "少\\(?\\d+/\\d+",
+     "还剩|剩下"
+    ],
+    "none": [
+     "%",
+     "倒数",
+     "比是|比为",
+     "\\d+:\\d+",
+     "工程|合作"
+    ],
+    "nums": "frac",
+    "ops": "+-*/",
+    "maxOps": 3,
+    "ans": "int"
+   }
+  },
+  "g6au03p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看图象：哪条线先到 1",
+     "body": "横轴是天数，纵轴是完成了全部工程的几分之几，**到达 1 就是做完了**。\n\n甲队单独做要 $a=10$ 天，它的线每天升高 $\\frac{1}{10}$，第 10 天到达 1；乙队要 $b=15$ 天，每天升高 $\\frac{1}{15}$，第 15 天到达 1。\n\n第三条线是两队合作：每天升高 $\\frac{1}{10}+\\frac{1}{15}=\\frac{1}{6}$，第 **6** 天就到达 1。\n\n拖动 $a$ 和 $b$：合作线总是最陡，到达 1 的时间总比快的那一队还早；把 $a$、$b$ 拖成一样（比如都是 8），合作正好用一半的时间（4 天）。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x/a",
+        "color": 0
+       },
+       {
+        "f": "x/b",
+        "color": 1
+       },
+       {
+        "f": "x/a+x/b",
+        "color": 2
+       }
+      ],
+      "params": {
+       "a": [
+        2,
+        20,
+        1,
+        10
+       ],
+       "b": [
+        2,
+        20,
+        1,
+        15
+       ]
+      },
+      "x": [
+       0,
+       16
+      ],
+      "y": [
+       0,
+       1.5
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "甲单独做 12 天完成，乙单独做 12 天完成，两人合作 ____ 天完成。",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "1/(Rational(1,12)+Rational(1,12))",
+      "explain": "每天合起来完成 $\\frac{1}{12}+\\frac{1}{12}=\\frac{1}{6}$，6 天完成。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "steps",
+     "title": "拆成四小步",
+     "body": "**第 1 步 把总量看作 1**。不管路有多长、零件有多少，都记作 1。\n\n**第 2 步 写出效率**：单独做 $n$ 天完成，每天做 $\\frac{1}{n}$。如甲 12 天，效率 $\\frac{1}{12}$；乙 4 天，效率 $\\frac{1}{4}$。\n\n**第 3 步 合起来的效率**：一起干就相加，$\\frac{1}{12}+\\frac{1}{4}=\\frac{1}{3}$；如果一个进水一个排水，就相减。\n\n**第 4 步 时间 = 工作量 ÷ 效率**。注意工作量不一定是 1：如果已经做了一部分，就用剩下的。全部做完：$1\\div\\frac{1}{3}=3$（天）；已经做了 $\\frac{1}{3}$，剩下 $\\frac{2}{3}\\div\\frac{1}{3}=2$（天）。\n\n**检查**：合作的时间一定比每人单独做的时间都短。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "两种错的合作时间",
+     "body": "题目：甲单独做 10 天完成，乙单独做 15 天完成，两人合作几天完成？\n\n**错解 1**：$10+15=25$（天）。两个人一起干，反而比一个人更慢？明显不合理。\n\n**错解 2**：合作效率 $\\frac{1}{10}+\\frac{1}{15}=\\frac{1}{25}$，所以 25 天。错在分数相加时把分母直接加了。正确通分：$\\frac{3}{30}+\\frac{2}{30}=\\frac{5}{30}=\\frac{1}{6}$。\n\n**正解**：$1\\div\\frac{1}{6}=6$（天）。\n\n也可以换个角度检查：设工程总量是 30 份（10 和 15 的公倍数），甲每天 3 份，乙每天 2 份，合起来每天 5 份，$30\\div5=6$ 天。",
+     "check": {
+      "type": "choice",
+      "stem": "甲单独做 4 小时完成，乙单独做 6 小时完成，两人合作需要",
+      "choices": [
+       "2.4 小时",
+       "5 小时",
+       "10 小时",
+       "2 小时"
+      ],
+      "answer": 0,
+      "explain": "$1\\div\\left(\\frac{1}{4}+\\frac{1}{6}\\right)=1\\div\\frac{5}{12}=2.4$（小时）。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "一项任务，甲单独做 5 天完成。甲做了 3 天，完成了这项任务的 ____（填分数）。",
+     "answer": "3/5",
+     "answerKind": "number",
+     "verify": "3*Rational(1,5)",
+     "explain": "每天完成 $\\frac{1}{5}$，3 天完成 $\\frac{3}{5}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "一项工作，甲单独做 6 天完成，乙单独做 9 天完成。下面说法正确的是",
+     "choices": [
+      "甲的工作效率比乙高",
+      "乙的工作效率比甲高",
+      "甲乙每天完成的一样多",
+      "两人合作要 15 天"
+     ],
+     "answer": 0,
+     "explain": "甲每天做 $\\frac{1}{6}$，乙每天做 $\\frac{1}{9}$，$\\frac{1}{6}>\\frac{1}{9}$，用的时间越少，效率越高。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "甲队 8 天完成，乙队 12 天完成，两队合作的时间一定少于 8 天。",
+      "合作的工作效率等于各人工作效率的和。",
+      "甲 4 小时完成，乙 6 小时完成，两人合作要 5 小时。"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "合作比快的人单独做还快；$1\\div\\left(\\frac{1}{4}+\\frac{1}{6}\\right)=2.4$ 小时，不是 5 小时。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "打一份稿件，小红单独打要 30 分钟，小丽单独打要 20 分钟。两人合打 8 分钟后，还剩这份稿件的 ____（填分数）。",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "1-8*(Rational(1,30)+Rational(1,20))",
+     "explain": "合打效率 $\\frac{1}{30}+\\frac{1}{20}=\\frac{1}{12}$，8 分钟打了 $\\frac{8}{12}=\\frac{2}{3}$，还剩 $\\frac{1}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一项工程，甲队单独做 12 天完成，乙队单独做 15 天完成，丙队单独做 20 天完成。三队合作 ____ 天完成。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "1/(Rational(1,12)+Rational(1,15)+Rational(1,20))",
+     "explain": "合作效率 $\\frac{1}{12}+\\frac{1}{15}+\\frac{1}{20}=\\frac{5+4+3}{60}=\\frac{1}{5}$，所以 5 天完成。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "选择",
+     "stem": "修一条路，甲队单独修 10 天完成，乙队每天修全长的 $\\frac{1}{15}$。两队合修 4 天，完成了全长的",
+     "choices": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{4}{25}$",
+      "$\\frac{1}{3}$"
+     ],
+     "answer": 0,
+     "verify": "4*(Rational(1,10)+Rational(1,15))",
+     "choiceValues": [
+      "2/3",
+      "1/6",
+      "4/25",
+      "1/3"
+     ],
+     "explain": "$4\\times\\left(\\frac{1}{10}+\\frac{1}{15}\\right)=4\\times\\frac{1}{6}=\\frac{2}{3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一批零件，师傅单独做 6 小时完成，徒弟单独做 9 小时完成。",
+     "parts": [
+      {
+       "stem": "(1) 师傅每小时比徒弟多做这批零件的 ____（填分数）。",
+       "type": "fill",
+       "answer": "1/18",
+       "answerKind": "number",
+       "verify": "Rational(1,6)-Rational(1,9)"
+      },
+      {
+       "stem": "(2) 两人合作 ____ 小时完成。",
+       "type": "fill",
+       "answer": "18/5",
+       "answerKind": "number",
+       "verify": "1/(Rational(1,6)+Rational(1,9))"
+      }
+     ],
+     "answer": [
+      "1/18",
+      "18/5"
+     ],
+     "explain": "$\\frac{1}{6}-\\frac{1}{9}=\\frac{1}{18}$；合作效率 $\\frac{5}{18}$，时间 $1\\div\\frac{5}{18}=3.6$（小时）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "一项工程，甲队先单独做 4 天，乙队接着单独做 6 天，正好完成。已知甲队单独做要 10 天完成，乙队单独做要 ____ 天完成。",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "1/((1-Rational(4,10))/6)",
+     "explain": "甲 4 天完成 $\\frac{4}{10}=\\frac{2}{5}$，乙 6 天完成剩下的 $\\frac{3}{5}$，乙每天 $\\frac{3}{5}\\div6=\\frac{1}{10}$，单独做要 10 天。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "甲乙合作 6 天可以完成一项工程，甲单独做要 10 天。现在两人合作 2 天后，剩下的由乙单独做，还要 ____ 天。",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "(1-2*Rational(1,6))/(Rational(1,6)-Rational(1,10))",
+     "explain": "乙的效率 $\\frac{1}{6}-\\frac{1}{10}=\\frac{1}{15}$；合作 2 天完成 $\\frac{1}{3}$，剩下 $\\frac{2}{3}$，$\\frac{2}{3}\\div\\frac{1}{15}=10$（天）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "multi",
+     "style": "期末压轴",
+     "stem": "一项工作，甲单独做 12 天完成，乙单独做 18 天完成。下面说法正确的有（多选）。",
+     "choices": [
+      "两人合作 7 天可以完成",
+      "两人合作 7.2 天完成",
+      "甲做 3 天、乙做 9 天，正好完成",
+      "甲做 6 天、乙做 9 天，正好完成"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "合作 $1\\div\\left(\\frac{1}{12}+\\frac{1}{18}\\right)=7.2$ 天，7 天还没做完；$\\frac{3}{12}+\\frac{9}{18}=\\frac{3}{4}$，没做完；$\\frac{6}{12}+\\frac{9}{18}=1$，正好完成。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "一项工作，甲单独做 {p} 天完成。甲做了 {k} 天，完成了这项工作的 ____（填分数）。",
+     "vars": {
+      "p": [
+       5,
+       20
+      ],
+      "k": [
+       2,
+       8
+      ]
+     },
+     "where": "k < p",
+     "answer": "k/p",
+     "answerKind": "number",
+     "explain": "甲每天完成 $\\frac{1}{{p}}$，{k} 天完成 {k} 个 $\\frac{1}{{p}}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "一项工程，甲队单独做 {p} 天完成，乙队单独做 {q} 天完成。两队合作 {k} 天后，还剩这项工程的 ____（填分数）。",
+     "vars": {
+      "p": {
+       "choose": [
+        6,
+        8,
+        9,
+        10,
+        12,
+        15,
+        18,
+        20
+       ]
+      },
+      "q": {
+       "choose": [
+        8,
+        10,
+        12,
+        15,
+        18,
+        20,
+        24,
+        30
+       ]
+      },
+      "k": [
+       1,
+       3
+      ]
+     },
+     "where": "p != q and k*(1/p + 1/q) < 1",
+     "answer": "1 - k*(1/p + 1/q)",
+     "answerKind": "number",
+     "explain": "合作效率是 $\\frac{1}{{p}}+\\frac{1}{{q}}$，乘 {k} 天得完成的部分，再用 1 减。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "一项工作，甲单独做 {p} 小时完成，乙单独做 {q} 小时完成。两人合作，需要多少小时完成？",
+     "vars": {
+      "p": [
+       3,
+       12
+      ],
+      "q": [
+       4,
+       15
+      ]
+     },
+     "where": "p != q",
+     "choices": [
+      "=p*q/(p+q)",
+      "=p+q",
+      "=(p+q)/2",
+      "=1/(p+q)"
+     ],
+     "explain": "$1\\div\\left(\\frac{1}{{p}}+\\frac{1}{{q}}\\right)$；合作时间一定比 {p} 和 {q} 都短。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一项工程，甲队单独做 {p} 天完成，甲乙两队合作 {t} 天完成。乙队单独做要 ____ 天完成。",
+     "vars": {
+      "k": [
+       0,
+       17
+      ]
+     },
+     "let": {
+      "p": "k == 0 ? 10 : (k == 1 ? 12 : (k == 2 ? 20 : (k == 3 ? 6 : (k == 4 ? 4 : (k == 5 ? 3 : (k == 6 ? 15 : (k == 7 ? 30 : (k == 8 ? 12 : (k == 9 ? 24 : (k == 10 ? 18 : (k == 11 ? 9 : (k == 12 ? 20 : (k == 13 ? 5 : (k == 14 ? 28 : (k == 15 ? 21 : (k == 16 ? 30 : (15)))))))))))))))))",
+      "q": "k == 0 ? 15 : (k == 1 ? 24 : (k == 2 ? 30 : (k == 3 ? 12 : (k == 4 ? 12 : (k == 5 ? 6 : (k == 6 ? 10 : (k == 7 ? 20 : (k == 8 ? 6 : (k == 9 ? 12 : (k == 10 ? 9 : (k == 11 ? 18 : (k == 12 ? 5 : (k == 13 ? 20 : (k == 14 ? 21 : (k == 15 ? 28 : (k == 16 ? 15 : (30)))))))))))))))))",
+      "t": "p*q/(p+q)"
+     },
+     "answer": "q",
+     "answerKind": "number",
+     "explain": "乙的效率 = 合作效率 − 甲的效率：$\\frac{1}{{t}}-\\frac{1}{{p}}$，再用 1 除以它。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "工程|合作|合修|合做|合干|单独|独做|独修"
+    ],
+    "none": [
+     "%"
+    ],
+    "nums": "any",
+    "ans": "any"
+   }
+  }
+ }
+}

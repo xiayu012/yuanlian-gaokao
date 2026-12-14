@@ -63,10 +63,11 @@ for (const f of files) {
     if (qs.length < 8) err(`${p.id}: questions ${qs.length} < 8`);
     const types = new Set(qs.map(q => q.type));
     if (qs.length && types.size < 3) err(`${p.id}: only ${types.size} question types`);
-    const stems = new Set((p.questions || []).map(q => plain(q.stem)));
+    const sig = q => String(q.stem || '').replace(/\s/g, '') + '|' + JSON.stringify(q.choices || '');
+    const stems = new Set((p.questions || []).map(sig));
     for (const q of qs) {
       if (!/^r\d+$/.test(q.id)) err(`${p.id}.${q.id}: id must be r1..`);
-      if (stems.has(plain(q.stem)) && !q.statements && !q.parts) err(`${p.id}.${q.id}: duplicate stem`);
+      if (stems.has(sig(q)) && !q.statements && !q.parts) err(`${p.id}.${q.id}: duplicate stem`);
       stems.add(plain(q.stem));
       if (!q.explain) err(`${p.id}.${q.id}: explain missing`);
     }

@@ -1,0 +1,1651 @@
+{
+ "unit": "g10au01",
+ "points": {
+  "g10au01p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：方程的解集里有几个元素",
+     "body": "图中画的是 $y=x^2-2x+c$。集合 $A=\\{x\\mid x^2-2x+c=0\\}$ 的元素，就是抛物线和 $x$ 轴交点的横坐标。\n\n先把 $c$ 拖到 $-3$：抛物线和 $x$ 轴交于 $x=-1$ 和 $x=3$，所以 $A=\\{-1,3\\}$，两个元素。\n\n再把 $c$ 慢慢拖到 $1$：两个交点越靠越近，最后合成一个点 $x=1$。方程有两个相等的根，但集合里**只写一次**：$A=\\{1\\}$——这就是**互异性**。\n\n继续把 $c$ 拖到 $2$：抛物线离开了 $x$ 轴，没有交点，$A=\\varnothing$。\n\n所以：描述法写的是“满足条件的 $x$ 的全体”，元素个数要看条件到底能被几个数满足，重复的只算一个。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2-2*x+c",
+        "color": 0
+       }
+      ],
+      "params": {
+       "c": [
+        -4,
+        3,
+        0.5,
+        -3
+       ]
+      },
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -5,
+       8
+      ],
+      "show": [
+       "roots"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "集合 $\\{x\\mid x^2-6x+9=0\\}$ 中元素的个数为 ____",
+      "answer": "1",
+      "answerKind": "number",
+      "verify": "len(set(solve(x**2-6*x+9,x)))",
+      "explain": "$x^2-6x+9=(x-3)^2=0$，两根都是 $3$，集合里只写一次，所以只有 $1$ 个元素。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透道理：竖线前面写的是什么",
+     "body": "描述法 $\\{\\ \\text{代表元素}\\mid\\text{条件}\\ \\}$ 里，**竖线前面的代表元素决定集合里装的是什么**，条件一样，代表元素不同，就是完全不同的集合。看同一个式子 $y=x^2+1$：\n\n① $\\{x\\mid y=x^2+1\\}$：装的是 $x$，问的是“$x$ 能取哪些值”，$x$ 取任何实数都行，所以它就是 $\\mathbb R$。\n\n② $\\{y\\mid y=x^2+1\\}$：装的是 $y$，问的是“$y$ 能取到哪些值”，因为 $x^2\\ge0$，$y\\ge1$，所以它是 $\\{y\\mid y\\ge1\\}$。\n\n③ $\\{(x,y)\\mid y=x^2+1\\}$：装的是**有序数对**，每个元素是抛物线上的一个点，它是点集，不是数集。\n\n为什么要强调这一点？因为集合由元素唯一决定（确定性）。拿到描述法表示的集合，第一步永远是先问：**它的元素长什么样？**再去算范围。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这样做错在哪？",
+     "body": "**题** 已知 $A=\\{a+2,\\ (a+1)^2,\\ a^2+3a+3\\}$，若 $1\\in A$，求 $a$。\n\n**小明的解**：$a+2=1$ 得 $a=-1$；$(a+1)^2=1$ 得 $a=0$ 或 $a=-2$；$a^2+3a+3=1$ 得 $a=-1$ 或 $a=-2$。所以 $a=-1,0,-2$。\n\n**错在哪？** 求出 $a$ 后没有回代检查集合。逐个代回去：\n- $a=-1$：$A=\\{1,0,1\\}$，出现两个 $1$，违反互异性，舍去；\n- $a=-2$：$A=\\{0,1,1\\}$，同样舍去；\n- $a=0$：$A=\\{2,1,3\\}$，符合。\n\n所以 $a=0$。**含参数的集合题，求出参数一定回代**，看三个元素是否互不相同。",
+     "check": {
+      "type": "fill",
+      "stem": "已知 $A=\\{a-2,\\ 2a^2+5a,\\ 12\\}$，且 $-3\\in A$，则 $a=$ ____",
+      "answer": "-3/2",
+      "answerKind": "number",
+      "verify": "Rational(-3,2)",
+      "explain": "$a-2=-3$ 得 $a=-1$，此时 $2a^2+5a=-3$，重复，舍去；$2a^2+5a=-3$ 得 $a=-1$（舍）或 $a=-\\frac32$，此时 $A=\\{-\\frac72,-3,12\\}$，符合。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "answer": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "explain": "$\\mathbb N^*$ 是正整数集，不含 $0$；$\\sqrt2$ 是无理数，不在 $\\mathbb Q$ 中；$-3$ 是整数；$\\pi$ 是实数。",
+     "difficulty": 1,
+     "statements": [
+      "$0\\in\\mathbb N^*$",
+      "$\\sqrt2\\in\\mathbb Q$",
+      "$-3\\in\\mathbb Z$",
+      "$\\pi\\in\\mathbb R$"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "集合 $\\{x\\in\\mathbb N\\mid -1<x\\le3\\}$ 用列举法表示为",
+     "answer": 0,
+     "explain": "$\\mathbb N$ 含 $0$，满足 $-1<x\\le3$ 的自然数是 $0,1,2,3$。注意 $-1$ 取不到，$3$ 取得到。",
+     "difficulty": 1,
+     "choices": [
+      "$\\{0,1,2,3\\}$",
+      "$\\{1,2,3\\}$",
+      "$\\{-1,0,1,2,3\\}$",
+      "$\\{0,1,2\\}$"
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "match",
+     "style": "填空",
+     "stem": "把相等的集合连起来。",
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "explain": "$|x|<2$ 的整数是 $-1,0,1$；$x^2=4$ 得 $x=\\pm2$；小于 $3$ 的正整数是 $1,2$；$(x-1)^2=0$ 只有一个根 $1$。",
+     "difficulty": 1,
+     "left": [
+      "$\\{x\\in\\mathbb Z\\mid |x|<2\\}$",
+      "$\\{x\\mid x^2=4\\}$",
+      "$\\{x\\in\\mathbb N^*\\mid x<3\\}$",
+      "$\\{x\\mid (x-1)^2=0\\}$"
+     ],
+     "right": [
+      "$\\{1,2\\}$",
+      "$\\{-1,0,1\\}$",
+      "$\\{1\\}$",
+      "$\\{-2,2\\}$"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A=\\left\\{x\\in\\mathbb Z\\,\\middle|\\,\\frac{6}{3-x}\\in\\mathbb Z\\right\\}$，则集合 $A$ 共有 ____ 个元素",
+     "answer": "8",
+     "explain": "$3-x$ 必须是 $6$ 的约数：$\\pm1,\\pm2,\\pm3,\\pm6$，共 $8$ 个，对应 $8$ 个不同的 $x$。别漏了负约数。",
+     "difficulty": 2,
+     "answerKind": "number",
+     "verify": "len([k for k in range(-20,21) if k!=3 and 6%(3-k)==0])"
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "集合 $M=\\{y\\mid y=x^2-2x+3\\}$，则 $M=$",
+     "answer": 0,
+     "explain": "竖线前是 $y$，求的是 $y$ 的取值范围。$y=(x-1)^2+2\\ge2$，所以 $M=\\{y\\mid y\\ge2\\}$。",
+     "difficulty": 2,
+     "choices": [
+      "$\\{y\\mid y\\ge2\\}$",
+      "$\\mathbb R$",
+      "$\\{(1,2)\\}$",
+      "$\\{y\\mid y\\ge3\\}$"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "关于集合，下列说法中正确的有",
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "集合无序，A 对；点 $(1,2)$ 与 $(2,1)$ 不同，B 错；C 左边是 $\\{x\\mid x\\ge1\\}$，右边是 $\\{y\\mid y\\ge0\\}$，不相等；D 解集是 $\\{1,-2\\}$，对。",
+     "difficulty": 2,
+     "choices": [
+      "$\\{1,2\\}$ 与 $\\{2,1\\}$ 是同一个集合",
+      "$\\{(1,2)\\}$ 与 $\\{(2,1)\\}$ 是同一个集合",
+      "$\\{x\\mid y=\\sqrt{x-1}\\}=\\{y\\mid y=\\sqrt{x-1}\\}$",
+      "方程 $(x-1)^2(x+2)=0$ 的解集中有 $2$ 个元素"
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A=\\{1,2,3,4\\}$，$B=\\{(x,y)\\mid x\\in A,\\ y\\in A,\\ x+y\\in A\\}$，则 $B$ 中元素的个数为 ____",
+     "answer": "6",
+     "explain": "$B$ 是点集。$x+y\\le4$ 且 $x,y\\ge1$：$(1,1),(1,2),(2,1),(1,3),(3,1),(2,2)$，共 $6$ 个。",
+     "difficulty": 2,
+     "answerKind": "number",
+     "verify": "len([(i,j) for i in range(1,5) for j in range(1,5) if i+j<=4])"
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "若 $a,b\\in\\mathbb R$，集合 $\\{1,\\ a+b,\\ a\\}=\\left\\{0,\\ \\frac ba,\\ b\\right\\}$，则 $b-a=$ ____",
+     "answer": "2",
+     "explain": "右边有 $\\frac ba$，所以 $a\\ne0$，左边的 $0$ 只能是 $a+b$，即 $b=-a$，$\\frac ba=-1$。于是左边 $\\{1,0,a\\}$，右边 $\\{0,-1,b\\}$，得 $a=-1$，$b=1$，$b-a=2$。",
+     "difficulty": 3,
+     "answerKind": "number",
+     "verify": "1-(-1)"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "定义集合运算 $A*B=\\{z\\mid z=xy,\\ x\\in A,\\ y\\in B\\}$。设 $A=\\{1,2\\}$，$B=\\{1,2,3\\}$。",
+     "answer": null,
+     "explain": "把 $x,y$ 所有搭配的积都写出来：$1,2,3,2,4,6$，去掉重复的 $2$，得 $A*B=\\{1,2,3,4,6\\}$。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "stem": "(1) $A*B$ 中元素的个数为 ____",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "len({i*j for i in [1,2] for j in [1,2,3]})"
+      },
+      {
+       "stem": "(2) $A*B$ 中所有元素之和为 ____",
+       "type": "fill",
+       "answer": "16",
+       "answerKind": "number",
+       "verify": "sum({i*j for i in [1,2] for j in [1,2,3]})"
+      }
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "设集合 $A=\\{2,\\ 3,\\ a^2+2a-3\\}$，$B=\\{|a+3|,\\ 2\\}$，若 $5\\in A$ 且 $5\\notin B$，则 $a=$ ____",
+     "answer": "-4",
+     "explain": "$a^2+2a-3=5$ 得 $a=2$ 或 $a=-4$。$a=2$ 时 $|a+3|=5\\in B$，不合题意；$a=-4$ 时 $|a+3|=1$，$B=\\{1,2\\}$，符合。",
+     "difficulty": 3,
+     "answerKind": "number",
+     "verify": "[s for s in solve(x**2+2*x-3-5,x) if Abs(s+3)!=5][0]"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "judge",
+     "stem": "${a}\\in\\{x\\mid x^2{s:+}x{c:+}=0\\}$",
+     "vars": {
+      "r1": [
+       -6,
+       6
+      ],
+      "r2": [
+       -6,
+       6
+      ],
+      "dd": {
+       "choose": [
+        0,
+        0,
+        1,
+        -1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "s": "-(r1+r2)",
+      "c": "r1*r2",
+      "a": "r1+dd"
+     },
+     "where": "abs(r1+r2)>1 and r1*r2!=0 and r1!=r2",
+     "truth": "a^2+s*a+c==0",
+     "explain": "把 $x={a}$ 代入方程左边，看是否等于 $0$。方程的两根是 ${r1}$ 和 ${r2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "用列举法表示集合 $\\{x\\mid x^2{s:+}x{c:+}=0\\}$，正确的是",
+     "vars": {
+      "r1": [
+       -6,
+       -1
+      ],
+      "r2": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "s": "-(r1+r2)",
+      "c": "r1*r2",
+      "n1": "-r1",
+      "n2": "-r2"
+     },
+     "where": "abs(r1+r2)>1",
+     "choices": [
+      "$\\{{r1},{r2}\\}$",
+      "$\\{{n1},{n2}\\}$",
+      "$\\{({r1},{r2})\\}$",
+      "$\\{{r1}\\}$"
+     ],
+     "explain": "因式分解得 $(x-({r1}))(x-({r2}))=0$，两根是 ${r1}$ 和 ${r2}$；集合里写的是数，不是有序数对。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $A=\\{1,2,\\cdots,{n}\\}$，$B=\\{(x,y)\\mid x\\in A,\\ y\\in A,\\ x-y\\in A\\}$，则 $B$ 中元素的个数为 ____",
+     "vars": {
+      "n": [
+       3,
+       9
+      ]
+     },
+     "answer": "n*(n-1)/2",
+     "answerKind": "number",
+     "explain": "$x-y$ 取 $1,2,\\cdots,{n}-1$ 时，分别有 ${n}-1,{n}-2,\\cdots,1$ 个点，共 $\\frac{{n}({n}-1)}{2}$ 个。",
+     "difficulty": 3
+    }
+   ],
+   "match": null
+  },
+  "g10au01p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：小区间什么时候装进大区间",
+     "body": "蓝色抛物线 $y=x^2-2x-3$ 在 $x$ 轴下方（含交点）的部分对应 $A=\\{x\\mid -1\\le x\\le3\\}$；橙色抛物线 $y=(x-m)(x-m-2)$ 在 $x$ 轴下方的部分对应 $B=\\{x\\mid m\\le x\\le m+2\\}$。\n\n把 $m$ 从 $-3$ 往右拖。开始 $B$ 在 $A$ 的左边，有一截露在外面，$B\\not\\subseteq A$。拖到 $m=-1$ 时，$B$ 的左端点刚好碰到 $-1$，$B$ 整个落进 $A$ 里了。继续拖到 $m=1$，$B=[1,3]$，右端点刚好碰到 $3$。再往右，又露出去了。\n\n所以 $B\\subseteq A$ 要**两头都管住**：左端点 $m\\ge-1$，右端点 $m+2\\le3$，得 $-1\\le m\\le1$。端点能不能取等号，就看拖到边界时 $B$ 是否还在 $A$ 里面。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2-2*x-3",
+        "color": 0
+       },
+       {
+        "f": "(x-m)*(x-m-2)",
+        "color": 1
+       }
+      ],
+      "params": {
+       "m": [
+        -4,
+        4,
+        0.5,
+        -3
+       ]
+      },
+      "x": [
+       -6,
+       7
+      ],
+      "y": [
+       -5,
+       6
+      ],
+      "show": [
+       "roots"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "$A=\\{x\\mid 0\\le x\\le5\\}$，$B=\\{x\\mid m\\le x\\le m+3\\}$，若 $B\\subseteq A$，则 $m$ 的取值范围是",
+      "choices": [
+       "$0\\le m\\le2$",
+       "$0<m<2$",
+       "$0\\le m\\le5$",
+       "$m\\le2$"
+      ],
+      "answer": 0,
+      "explain": "左端点 $m\\ge0$，右端点 $m+3\\le5$，得 $0\\le m\\le2$，端点时 $B$ 仍在 $A$ 内，可以取等号。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透道理：为什么是 2 的 n 次方",
+     "body": "**子集个数为什么是 $2^n$？** 构造 $\\{a,b,c\\}$ 的一个子集，就是对每个元素回答一个问题：“要不要它？”$a$ 有要、不要两种选择，$b$ 也是两种，$c$ 也是两种，互不影响，所以共有 $2\\times2\\times2=2^3=8$ 种。$n$ 个元素就有 $2^n$ 种。三个都不要，得到的就是 $\\varnothing$；三个都要，得到集合本身。去掉集合本身就是真子集 $2^n-1$ 个。\n\n**为什么 $\\varnothing$ 是任何集合的子集？** 按定义，$A\\subseteq B$ 的意思是“找不到一个属于 $A$ 但不属于 $B$ 的元素”。$\\varnothing$ 里一个元素都没有，当然找不到这样的元素，所以 $\\varnothing\\subseteq B$ 对任何 $B$ 都成立。\n\n这也解释了含参数问题里为什么总要**先想 $B=\\varnothing$ 的情况**：空集满足任何包含关系，它常常是一个容易被漏掉的解。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这样做错在哪？",
+     "body": "**题** $A=\\{x\\mid -1<x<4\\}$，$B=\\{x\\mid 2m<x<m+3\\}$，若 $B\\subseteq A$，求 $m$ 的范围。\n\n**小红的解**：$\\begin{cases}2m\\ge-1\\\\ m+3\\le4\\\\ 2m<m+3\\end{cases}$，得 $-\\frac12\\le m\\le1$。\n\n**错在哪？** 她默认 $B$ 里一定有元素，漏掉了 $B=\\varnothing$。当 $2m\\ge m+3$，即 $m\\ge3$ 时，$B$ 是空集，空集是任何集合的子集，也满足 $B\\subseteq A$。\n\n**正确答案**：$-\\frac12\\le m\\le1$ 或 $m\\ge3$。\n\n**怎么避免**：看到“$B\\subseteq A$”“$A\\cap B=B$”且 $B$ 含参数，第一句话先写“① 当 $B=\\varnothing$ 时……”，再写“② 当 $B\\ne\\varnothing$ 时……”，最后把两种情况**合并**。",
+     "check": {
+      "type": "choice",
+      "stem": "$A=\\{x\\mid 1\\le x\\le 6\\}$，$B=\\{x\\mid m+1\\le x\\le 2m-1\\}$，若 $B\\subseteq A$，则 $m$ 的取值范围是",
+      "choices": [
+       "$m\\le\\frac72$",
+       "$2\\le m\\le\\frac72$",
+       "$m<2$",
+       "$0\\le m\\le\\frac72$"
+      ],
+      "answer": 0,
+      "explain": "$B=\\varnothing$ 时 $m+1>2m-1$，即 $m<2$，满足；$B\\ne\\varnothing$ 时 $m\\ge2$，且 $m+1\\ge1$、$2m-1\\le6$，得 $2\\le m\\le\\frac72$。合起来 $m\\le\\frac72$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "$\\{0\\}$ 有一个元素 $0$，不是空集，空集是它的真子集；$a$ 是元素，元素与集合之间用 $\\in$，不能用 $\\subseteq$。",
+     "difficulty": 1,
+     "statements": [
+      "$\\varnothing\\subsetneqq\\{0\\}$",
+      "$\\{0\\}=\\varnothing$",
+      "$\\{a\\}\\subseteq\\{a,b\\}$",
+      "$a\\subseteq\\{a,b\\}$"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "集合 $A=\\{x\\in\\mathbb N\\mid 0<x<4\\}$ 的非空子集共有 ____ 个",
+     "answer": "7",
+     "explain": "$A=\\{1,2,3\\}$，有 $2^3=8$ 个子集，去掉空集得 $7$ 个。",
+     "difficulty": 1,
+     "answerKind": "number",
+     "verify": "2**3-1"
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "设集合 $M=\\{x\\mid x>1\\}$，$N=\\{x\\mid x>2\\}$，则",
+     "answer": 1,
+     "explain": "大于 $2$ 的数一定大于 $1$，所以 $N\\subseteq M$；而 $1.5\\in M$ 但 $1.5\\notin N$，所以 $N\\subsetneqq M$。集合与集合之间不用 $\\in$。",
+     "difficulty": 1,
+     "choices": [
+      "$M\\subsetneqq N$",
+      "$N\\subsetneqq M$",
+      "$M=N$",
+      "$N\\in M$"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "满足 $M\\subseteq\\{1,2,3,4,5\\}$，且 $M$ 中至少含有一个偶数的集合 $M$ 共有 ____ 个",
+     "answer": "24",
+     "explain": "正面数不好数，反过来数：$\\{1,2,3,4,5\\}$ 共 $2^5=32$ 个子集，其中不含偶数的就是 $\\{1,3,5\\}$ 的子集，有 $2^3=8$ 个，所以 $32-8=24$。",
+     "difficulty": 2,
+     "answerKind": "number",
+     "verify": "2**5-2**3"
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "集合 $A=\\left\\{x\\,\\middle|\\,x=\\frac k2+\\frac14,\\ k\\in\\mathbb Z\\right\\}$，$B=\\left\\{x\\,\\middle|\\,x=\\frac k4+\\frac12,\\ k\\in\\mathbb Z\\right\\}$，则 $A$ 与 $B$ 的关系是",
+     "answer": 1,
+     "explain": "通分：$A$ 中 $x=\\frac{2k+1}{4}$，分子是奇数；$B$ 中 $x=\\frac{k+2}{4}$，分子是任意整数。所以 $A\\subsetneqq B$。",
+     "difficulty": 2,
+     "choices": [
+      "$A=B$",
+      "$A\\subsetneqq B$",
+      "$B\\subsetneqq A$",
+      "$A$ 与 $B$ 没有公共元素"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "已知集合 $A=\\{1,2\\}$，$B=\\{X\\mid X\\subseteq A\\}$，则",
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$B$ 的元素是 $A$ 的子集：$\\varnothing,\\{1\\},\\{2\\},\\{1,2\\}$，共 $4$ 个，所以 A、B、D 对。C：$\\{1\\}\\subseteq B$ 要求 $1\\in B$，但 $B$ 的元素都是集合，$1\\notin B$，错（应写 $\\{1\\}\\in B$）。",
+     "difficulty": 2,
+     "choices": [
+      "$\\varnothing\\in B$",
+      "$A\\in B$",
+      "$\\{1\\}\\subseteq B$",
+      "$B$ 中共有 $4$ 个元素"
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $A=\\{x\\mid -2\\le x\\le5\\}$，$B=\\{x\\mid m-1\\le x\\le 2m+1\\}$，若 $A\\subseteq B$，则实数 $m$ 的取值范围是",
+     "answer": 3,
+     "explain": "$A\\subseteq B$ 要求 $m-1\\le-2$ 且 $2m+1\\ge5$，即 $m\\le-1$ 且 $m\\ge2$，矛盾，所以不存在。注意这里是 $A\\subseteq B$，$A$ 非空，$B$ 不可能是空集。",
+     "difficulty": 2,
+     "choices": [
+      "$m\\le-1$",
+      "$m\\ge2$",
+      "$-1\\le m\\le2$",
+      "不存在这样的 $m$"
+     ]
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "若非空集合 $A$ 满足：$A\\subseteq\\{1,2,3,4,5\\}$，且若 $a\\in A$，则 $6-a\\in A$。这样的集合 $A$ 共有 ____ 个",
+     "answer": "7",
+     "explain": "$1$ 和 $5$ 必须同进同出，$2$ 和 $4$ 也是，$3$ 自己配自己。相当于从 $\\{1,5\\},\\{2,4\\},\\{3\\}$ 三“组”里选，非空的选法有 $2^3-1=7$ 种。",
+     "difficulty": 3,
+     "answerKind": "number",
+     "verify": "2**3-1"
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A=\\{-1,1\\}$，$B=\\{x\\mid x^2-2ax+b=0\\}$，若 $B\\ne\\varnothing$ 且 $B\\subseteq A$，则 $a$ 的所有可能值为 ____（用逗号隔开）",
+     "answer": "-1,0,1",
+     "explain": "$B$ 可能是 $\\{-1\\}$、$\\{1\\}$、$\\{-1,1\\}$。$B=\\{-1\\}$：方程是 $(x+1)^2=0$，$a=-1$；$B=\\{1\\}$：$(x-1)^2=0$，$a=1$；$B=\\{-1,1\\}$：$x^2-1=0$，$a=0$。",
+     "difficulty": 3,
+     "answerKind": "set",
+     "verify": "[-1,0,1]"
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A=\\{x\\mid x<-1\\text{ 或 }x>5\\}$，$B=\\{x\\mid 2a\\le x\\le a+3\\}$，若 $B\\subseteq A$，则实数 $a$ 的取值范围是 ____",
+     "answer": "(-∞,-4)∪(5/2,+∞)",
+     "explain": "① $B=\\varnothing$：$2a>a+3$，$a>3$。② $B\\ne\\varnothing$：$a\\le3$，且 $B$ 整个在 $-1$ 左边（$a+3<-1$，$a<-4$）或整个在 $5$ 右边（$2a>5$，$a>\\frac52$），得 $a<-4$ 或 $\\frac52<a\\le3$。合并得 $a<-4$ 或 $a>\\frac52$。",
+     "difficulty": 3,
+     "answerKind": "interval"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "满足 $\\{1,2\\}\\subseteq M\\subseteq\\{1,2,\\cdots,{n}\\}$ 的集合 $M$ 共有 ____ 个",
+     "vars": {
+      "n": [
+       4,
+       8
+      ]
+     },
+     "answer": "2^(n-2)",
+     "answerKind": "number",
+     "explain": "$1,2$ 必须在 $M$ 里，剩下 ${n}-2$ 个元素每个都可要可不要，共 $2^{{n}-2}$ 个。",
+     "difficulty": 2
+    },
+    {
+     "id": "v2",
+     "type": "judge",
+     "stem": "$\\{x\\mid x>{a}\\}\\subseteq\\{x\\mid x>{b}\\}$",
+     "vars": {
+      "a": [
+       -5,
+       5
+      ],
+      "b": [
+       -5,
+       5
+      ]
+     },
+     "truth": "a>=b",
+     "explain": "左边集合的每个数都大于 ${a}$，它们都大于 ${b}$ 当且仅当 ${a}\\ge{b}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v3",
+     "stem": "$A=\\{x\\mid {p}<x<{q}\\}$，$B=\\{x\\mid m-{c}<x<m+{c}\\}$，若 $A\\subseteq B$，则 $m$ 的取值范围是 $[u,v]$，$u,v$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       -6,
+       3
+      ],
+      "w": [
+       1,
+       5
+      ],
+      "c": [
+       2,
+       6
+      ]
+     },
+     "let": {
+      "q": "p+w"
+     },
+     "where": "w<2*c",
+     "answer": [
+      "q-c",
+      "p+c"
+     ],
+     "answerKind": "tuple",
+     "explain": "要 $m-{c}\\le{p}$ 且 $m+{c}\\ge{q}$，即 ${q}-{c}\\le m\\le{p}+{c}$。端点处 $B$ 的端点与 $A$ 的端点重合，因为都是开区间，仍有 $A\\subseteq B$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "已知 $A=\\{x\\mid x^2{s:+}x{c:+}=0\\}$，$B=\\{x\\mid mx-1=0\\}$，若 $B\\subseteq A$，则实数 $m$ 所有可能取值的和为 ____",
+     "vars": {
+      "r1": [
+       -6,
+       6
+      ],
+      "r2": [
+       -6,
+       6
+      ]
+     },
+     "let": {
+      "s": "-(r1+r2)",
+      "c": "r1*r2"
+     },
+     "where": "r1<r2 and r1*r2!=0 and abs(r1+r2)>1",
+     "answer": "1/r1+1/r2",
+     "answerKind": "number",
+     "explain": "$A=\\{{r1},{r2}\\}$。$m=0$ 时 $B=\\varnothing$ 满足；$m\\ne0$ 时 $\\frac1m$ 等于 ${r1}$ 或 ${r2}$。所以 $m$ 可取 $0$、$\\frac1{{r1}}$、$\\frac1{{r2}}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": null
+  },
+  "g10au01p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：交集、并集随着 m 变",
+     "body": "蓝色抛物线 $y=x^2-2x-3$ 在 $x$ 轴下方（含交点）的部分是 $A=\\{x\\mid-1\\le x\\le3\\}$；橙色直线 $y=x-m$ 在 $x$ 轴上方的部分是 $B=\\{x\\mid x>m\\}$。\n\n把 $m$ 从 $-3$ 拖到 $5$，盯住“蓝色在下方”和“橙色在上方”**同时成立**的那一段，那就是 $A\\cap B$：\n- $m<-1$ 时，$A$ 整个在 $B$ 里，$A\\cap B=A$，$A\\cup B=B$；\n- $-1\\le m<3$ 时，$A\\cap B=\\{x\\mid m<x\\le3\\}$；\n- $m\\ge3$ 时，两段不重叠，$A\\cap B=\\varnothing$。\n\n并集则是“只要有一个成立”的部分。拖的时候特别留意 $m=3$：$B=\\{x\\mid x>3\\}$ 不含 $3$，所以交集是空集。**端点是虚是实，决定交集能不能取到**。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2-2*x-3",
+        "color": 0
+       },
+       {
+        "f": "x-m",
+        "color": 1
+       }
+      ],
+      "params": {
+       "m": [
+        -3,
+        5,
+        0.5,
+        0
+       ]
+      },
+      "x": [
+       -4,
+       6
+      ],
+      "y": [
+       -5,
+       6
+      ],
+      "show": [
+       "roots"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "$A=\\{x\\mid -1\\le x\\le 3\\}$，$B=\\{x\\mid x>m\\}$，若 $A\\cap B=\\varnothing$，则 $m$ 的取值范围是",
+      "choices": [
+       "$m\\ge3$",
+       "$m>3$",
+       "$m\\le-1$",
+       "$m<-1$"
+      ],
+      "answer": 0,
+      "explain": "$m=3$ 时 $B=\\{x\\mid x>3\\}$ 不含 $3$，与 $A$ 没有公共元素，所以 $m\\ge3$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透道理：两个常用结论从哪来",
+     "body": "**结论 1：$A\\cap B=A\\iff A\\subseteq B$。** 若 $A\\subseteq B$，$A$ 的每个元素都在 $B$ 里，公共部分就是 $A$ 本身；反过来，若 $A\\cap B=A$，$A$ 的每个元素都在交集里，当然在 $B$ 里。同理 $A\\cup B=B\\iff A\\subseteq B$。做题时看到“$A\\cap B=A$”，马上翻译成“$A\\subseteq B$”，再注意 $A$ 可能是空集。\n\n**结论 2：$\\mathrm{card}(A\\cup B)=\\mathrm{card}(A)+\\mathrm{card}(B)-\\mathrm{card}(A\\cap B)$。** 把 $A$、$B$ 的元素个数直接相加时，公共部分被数了两次，所以要减掉一次。三个集合时，两两公共部分被多减了，要把三个都有的部分加回来。\n\n**结论 3：$\\complement_U(A\\cup B)=(\\complement_UA)\\cap(\\complement_UB)$。** “不在 $A\\cup B$ 里”就是“既不在 $A$ 里，也不在 $B$ 里”。用 Venn 图涂一涂就能看出来，这在求“都没参加”的人数时很好用。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这样做错在哪？",
+     "body": "**题** 全集为 $\\mathbb R$，$A=\\{x\\mid -1<x\\le3\\}$，求 $\\complement_{\\mathbb R}A$。\n\n**小刚的解**：$\\complement_{\\mathbb R}A=\\{x\\mid x<-1\\text{ 或 }x>3\\}$。\n\n**错在哪？** 补集是 $A$ **以外**的全部。$-1$ 不属于 $A$（$A$ 中是 $-1<x$），所以 $-1$ 应该在补集里；$3$ 属于 $A$，所以不在补集里。\n\n**正确**：$\\complement_{\\mathbb R}A=\\{x\\mid x\\le-1\\text{ 或 }x>3\\}$。\n\n**对照着记**：$A$ 中的“$<$”在补集里变成“$\\ge$”，“$\\le$”变成“$>$”。在数轴上，$A$ 的空心端点到了补集里变实心，实心变空心。$A$ 的一段和补集的两段**拼起来正好是整条数轴，端点不重也不漏**。",
+     "check": {
+      "type": "choice",
+      "stem": "$A=\\{x\\mid x<2\\text{ 或 }x\\ge5\\}$，则 $\\complement_{\\mathbb R}A=$",
+      "choices": [
+       "$\\{x\\mid 2\\le x<5\\}$",
+       "$\\{x\\mid 2<x<5\\}$",
+       "$\\{x\\mid 2<x\\le5\\}$",
+       "$\\{x\\mid 2\\le x\\le5\\}$"
+      ],
+      "answer": 0,
+      "explain": "$2\\notin A$，所以 $2$ 在补集中；$5\\in A$，所以 $5$ 不在补集中。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设全集 $U=\\{1,2,3,4,5,6\\}$，$A=\\{1,3,5\\}$，$B=\\{2,3,4\\}$，则 $A\\cap(\\complement_UB)=$",
+     "answer": 0,
+     "explain": "$\\complement_UB=\\{1,5,6\\}$，与 $A$ 的公共元素是 $1,5$。",
+     "difficulty": 1,
+     "choices": [
+      "$\\{1,5\\}$",
+      "$\\{3\\}$",
+      "$\\{1,3,5,6\\}$",
+      "$\\{6\\}$"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "已知 $A=\\{x\\mid -2<x\\le1\\}$，$B=\\{x\\mid 0\\le x<3\\}$，则 $A\\cup B=$ ____",
+     "answer": "(-2,3)",
+     "explain": "在数轴上画出两段，合在一起从 $-2$（空心）到 $3$（空心），中间没有断开，$A\\cup B=(-2,3)$。",
+     "difficulty": 1,
+     "answerKind": "interval"
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "$A\\cup\\varnothing=A$；$A$ 与它的补集没有公共元素，$A\\cap(\\complement_UA)=\\varnothing$，并集才是 $U$。",
+     "difficulty": 1,
+     "statements": [
+      "若 $A\\cap B=A$，则 $A\\subseteq B$。",
+      "$A\\cup\\varnothing=\\varnothing$",
+      "$\\complement_U(\\complement_UA)=A$",
+      "$A\\cap(\\complement_UA)=U$"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "numberline",
+     "style": "操作",
+     "stem": "已知 $A=\\{x\\mid x+3\\le1\\text{ 或 }2x-1>5\\}$，在数轴上表示 $\\complement_{\\mathbb R}A$。",
+     "answer": "(-2,3]",
+     "explain": "$x+3\\le1$ 得 $x\\le-2$；$2x-1>5$ 得 $x>3$。$A=\\{x\\mid x\\le-2\\text{ 或 }x>3\\}$，补集是 $\\{x\\mid -2<x\\le3\\}$：$-2$ 空心，$3$ 实心。",
+     "difficulty": 2,
+     "range": [
+      -4,
+      6
+     ],
+     "step": 1
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "设全集 $U=\\{x\\in\\mathbb N^*\\mid x<10\\}$，$A\\cap B=\\{2\\}$，$(\\complement_UA)\\cap(\\complement_UB)=\\{1,9\\}$，$(\\complement_UA)\\cap B=\\{4,6,8\\}$，则 $A=$ ____（写出元素，用逗号隔开）",
+     "answer": "2,3,5,7",
+     "explain": "画 Venn 图：$B$ 由 $A\\cap B$ 和 $(\\complement_UA)\\cap B$ 组成，$B=\\{2,4,6,8\\}$。$U=\\{1,\\cdots,9\\}$ 去掉两圈外的 $1,9$ 和只属于 $B$ 的 $4,6,8$，剩下 $2,3,5,7$ 就是 $A$。",
+     "difficulty": 2,
+     "answerKind": "set",
+     "verify": "[2,3,5,7]"
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $A=\\{x\\mid -1<x<2\\}$，$B=\\{x\\mid x>a\\}$，若 $A\\cap B=A$，则实数 $a$ 的取值范围是",
+     "answer": 0,
+     "explain": "$A\\cap B=A$ 即 $A\\subseteq B$。$a=-1$ 时 $B=\\{x\\mid x>-1\\}$，$A$ 中的数都大于 $-1$，仍成立，所以 $a\\le-1$。",
+     "difficulty": 2,
+     "choices": [
+      "$a\\le-1$",
+      "$a<-1$",
+      "$a\\ge2$",
+      "$a>2$"
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $A=\\{-1,\\ a^2+1,\\ a^2-3\\}$，$B=\\{-4,\\ a-1,\\ a+1\\}$，且 $A\\cap B=\\{-2\\}$，则 $a=$ ____",
+     "answer": "-1",
+     "explain": "$-2\\in A$，只能 $a^2-3=-2$，$a=\\pm1$。$a=1$ 时 $B=\\{-4,0,2\\}$，不含 $-2$，舍去；$a=-1$ 时 $B=\\{-4,-2,0\\}$，$A=\\{-1,2,-2\\}$，$A\\cap B=\\{-2\\}$，符合。",
+     "difficulty": 2,
+     "answerKind": "number",
+     "verify": "-1"
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知 $A=\\{x\\mid -1\\le x\\le4\\}$，$B=\\{x\\mid 2a\\le x\\le a+2\\}$。",
+     "answer": null,
+     "explain": "(1) $a=1$ 时 $B=[2,3]\\subseteq A$，$A\\cup B=A$。(2) $B=\\varnothing$ 时 $2a>a+2$，$a>2$；$B\\ne\\varnothing$ 时 $a\\le2$，需 $a+2<-1$ 或 $2a>4$，得 $a<-3$。合并得 $a<-3$ 或 $a>2$。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "stem": "(1) 当 $a=1$ 时，$A\\cup B=$ ____",
+       "type": "fill",
+       "answer": "[-1,4]",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(2) 若 $A\\cap B=\\varnothing$，则实数 $a$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(-∞,-3)∪(2,+∞)",
+       "answerKind": "interval"
+      }
+     ]
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "某班 $40$ 名学生中，喜欢篮球的 $22$ 人，喜欢足球的 $18$ 人，喜欢排球的 $15$ 人；同时喜欢篮球和足球的 $8$ 人，同时喜欢篮球和排球的 $6$ 人，同时喜欢足球和排球的 $5$ 人，三种都喜欢的 $3$ 人。三种都不喜欢的有 ____ 人",
+     "answer": "1",
+     "explain": "至少喜欢一种的人数 $=22+18+15-8-6-5+3=39$（两两重叠的被多算，减掉；三种都喜欢的被减多了，加回来），都不喜欢的有 $40-39=1$ 人。",
+     "difficulty": 3,
+     "answerKind": "number",
+     "verify": "40-(22+18+15-8-6-5+3)"
+    },
+    {
+     "id": "r10",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "设 $U$ 为全集，$A,B$ 是 $U$ 的子集，且 $A\\cap(\\complement_UB)=\\varnothing$，则下列结论一定正确的是",
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$A$ 中没有元素在 $B$ 外，说明 $A\\subseteq B$，于是 $A\\cup B=B$，补集方向相反 $\\complement_UB\\subseteq\\complement_UA$。$A\\cap B=A$ 而不一定等于 $B$。",
+     "difficulty": 3,
+     "choices": [
+      "$A\\subseteq B$",
+      "$A\\cup B=B$",
+      "$\\complement_UB\\subseteq\\complement_UA$",
+      "$A\\cap B=B$"
+     ]
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "已知 $A=\\{x\\mid {a}<x\\le{b}\\}$，则 $\\complement_{\\mathbb R}A=$",
+     "vars": {
+      "a": [
+       -6,
+       2
+      ],
+      "w": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "b": "a+w"
+     },
+     "choices": [
+      "$\\{x\\mid x\\le{a}\\text{ 或 }x>{b}\\}$",
+      "$\\{x\\mid x<{a}\\text{ 或 }x>{b}\\}$",
+      "$\\{x\\mid x\\le{a}\\text{ 或 }x\\ge{b}\\}$",
+      "$\\{x\\mid x<{a}\\text{ 或 }x\\ge{b}\\}$"
+     ],
+     "explain": "${a}\\notin A$，所以在补集里；${b}\\in A$，所以不在补集里。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "已知 $A=\\{x\\mid {p}<x<{q}\\}$，$B=\\{x\\mid m-1<x<m+{c}\\}$，若 $A\\cap B\\ne\\varnothing$，则 $m$ 的取值范围是 $(u,v)$，$u,v$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       -6,
+       3
+      ],
+      "w": [
+       1,
+       5
+      ],
+      "c": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "q": "p+w"
+     },
+     "answer": [
+      "p-c",
+      "q+1"
+     ],
+     "answerKind": "tuple",
+     "explain": "两个开区间有公共部分，需 $B$ 的左端点在 $A$ 右端点左边、右端点在 $A$ 左端点右边：$m-1<{q}$ 且 $m+{c}>{p}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $A=\\{x\\mid {a}\\le x\\le{b}\\}$，$B=\\{x\\mid {c}<x<{d}\\}$，则 $A\\cap(\\complement_{\\mathbb R}B)$ 中整数的个数为 ____",
+     "vars": {
+      "a": [
+       -6,
+       0
+      ],
+      "w": [
+       3,
+       8
+      ],
+      "c": [
+       -5,
+       2
+      ],
+      "u": [
+       2,
+       6
+      ]
+     },
+     "let": {
+      "b": "a+w",
+      "d": "c+u",
+      "k": "max(0, min(b,d-1)-max(a,c+1)+1)"
+     },
+     "answer": "b-a+1-k",
+     "answerKind": "number",
+     "explain": "$\\complement_{\\mathbb R}B=\\{x\\mid x\\le{c}\\text{ 或 }x\\ge{d}\\}$。$A$ 中共 ${b}-({a})+1$ 个整数，去掉落在 $({c},{d})$ 内的那些。注意端点 ${c}$、${d}$ 属于补集。",
+     "difficulty": 3
+    }
+   ],
+   "match": null
+  },
+  "g10au01p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：小范围推出大范围",
+     "body": "蓝色抛物线 $y=x^2-1$ 在 $x$ 轴下方的部分是 $p:\\ -1<x<1$；橙色直线 $y=x-m$ 在 $x$ 轴下方的部分是 $q:\\ x<m$。\n\n先让 $m=-1$：$q$ 只管到 $-1$ 左边，$p$ 的区间整个露在外面，$p$ 推不出 $q$。慢慢把 $m$ 往右拖，直线和 $x$ 轴的交点右移。拖到 $m=1$ 的那一刻，$p$ 的区间 $(-1,1)$ 正好整个落进 $q$ 的范围 $(-\\infty,1)$ 里：只要 $x$ 满足 $p$，就一定满足 $q$。\n\n所以 $p\\Rightarrow q$ 就是**$p$ 的集合装在 $q$ 的集合里**，此时 $p$ 是 $q$ 的充分条件，$m\\ge1$。$q$ 的范围永远比 $p$ 大，反过来推不出，所以是充分不必要条件。记住：**小范围 $\\Rightarrow$ 大范围**。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2-1",
+        "color": 0
+       },
+       {
+        "f": "x-m",
+        "color": 1
+       }
+      ],
+      "params": {
+       "m": [
+        -3,
+        3,
+        0.5,
+        -1
+       ]
+      },
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "show": [
+       "roots"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "$p:\\ -1<x<1$，$q:\\ x<m$，若 $p$ 是 $q$ 的充分条件，则 $m$ 的取值范围是",
+      "choices": [
+       "$m\\ge1$",
+       "$m>1$",
+       "$m\\le-1$",
+       "$m\\ge-1$"
+      ],
+      "answer": 0,
+      "explain": "需要 $(-1,1)\\subseteq(-\\infty,m)$，$m=1$ 时也成立，所以 $m\\ge1$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题",
+     "body": "**例** “$m<1$”是“方程 $x^2+2x+m=0$ 有实数根”的什么条件？\n\n第一步，**把条件 $q$ 化简成范围**：方程有实根 $\\iff\\Delta=4-4m\\ge0\\iff m\\le1$。\n\n第二步，**写出两个集合**：$p$ 对应 $\\{m\\mid m<1\\}$，$q$ 对应 $\\{m\\mid m\\le1\\}$。\n\n第三步，**比大小**：$\\{m\\mid m<1\\}\\subsetneqq\\{m\\mid m\\le1\\}$，小范围推大范围，所以 $p\\Rightarrow q$，而 $m=1$ 时方程有实根但 $m<1$ 不成立，$q\\not\\Rightarrow p$。答：**充分不必要条件**。\n\n**接着做**：“$m<0$”是“方程 $x^2+2x+m=0$ 有一正一负两个根”的什么条件？（想好再看）有一正一负两根 $\\iff$ 两根之积 $m<0$（此时 $\\Delta>0$ 自动成立），两个集合相等，是**充要条件**。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这样做错在哪？",
+     "body": "**题** “$x>2$”的一个**必要不充分**条件是（　）A. $x>3$　B. $x>1$\n\n**小明选 A**，理由：“$x>3$ 能推出 $x>2$，所以有关系。”\n\n**错在哪？** 他把方向弄反了。“$q$ 是 $p$ 的必要条件”的意思是 $p\\Rightarrow q$，**$q$ 是被推出的那个**，所以 $q$ 的范围要比 $p$ **大**。$x>3$ 的范围比 $x>2$ 小，它是 $x>2$ 的**充分不必要**条件。\n\n$x>2\\Rightarrow x>1$，而 $x>1$ 推不出 $x>2$，所以 $x>1$ 才是必要不充分条件，选 **B**。\n\n**对照记**：“A 是 B 的充分条件”：A 小 B 大；“A 是 B 的必要条件”：A 大 B 小；“A 的必要条件是 B”：B 大 A 小。先找到“谁推出谁”，再比范围。",
+     "check": {
+      "type": "choice",
+      "stem": "“$-1<x<2$”的一个充分不必要条件是",
+      "choices": [
+       "$0<x<1$",
+       "$-2<x<3$",
+       "$-1<x<2$",
+       "$x<2$"
+      ],
+      "answer": 0,
+      "explain": "充分不必要条件的范围要比 $(-1,2)$ 小（真包含于它），只有 $(0,1)$ 满足。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设 $x\\in\\mathbb R$，则“$x>2$”是“$x^2>4$”的",
+     "answer": 0,
+     "explain": "$x>2\\Rightarrow x^2>4$；但 $x=-3$ 时 $x^2>4$，$x>2$ 不成立。所以是充分不必要条件。",
+     "difficulty": 1,
+     "choices": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "等边 $\\Rightarrow$ 等腰，所以等边是等腰的充分条件，不是必要条件；相等的角不一定是对顶角，所以不是充要条件。",
+     "difficulty": 1,
+     "statements": [
+      "“$x=2$”是“$x^2-4=0$”的充分条件。",
+      "“三角形是等边三角形”是“三角形是等腰三角形”的必要条件。",
+      "设 $a,b\\in\\mathbb R$，“$a=0$”是“$ab=0$”的充分不必要条件。",
+      "“两个角是对顶角”是“这两个角相等”的充要条件。"
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "match",
+     "style": "选择",
+     "stem": "每组中 $p$ 是 $q$ 的什么条件？把它们连起来。",
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "$x=1\\Rightarrow x^2=x$，反之 $x=0$ 也行；$x>3\\Rightarrow x>0$，所以 $x>0$ 是 $x>3$ 的必要条件；$|x|=1$ 与 $x^2=1$ 等价；$x>1$ 与 $x<2$ 互相推不出。",
+     "difficulty": 1,
+     "left": [
+      "$p:x=1$，$q:x^2=x$",
+      "$p:x>0$，$q:x>3$",
+      "$p:|x|=1$，$q:x^2=1$",
+      "$p:x>1$，$q:x<2$"
+     ],
+     "right": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ],
+     "multi": false
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "对于实数 $x$，“$\\frac1x<1$”是“$x>1$”成立的",
+     "answer": 1,
+     "explain": "$\\frac1x<1$ 的解是 $x<0$ 或 $x>1$，范围比 $x>1$ 大。$x>1\\Rightarrow\\frac1x<1$，反过来 $x=-1$ 不行。所以是必要不充分条件。",
+     "difficulty": 2,
+     "choices": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "下列选项中，是“$x^2<1$”的充分不必要条件的有",
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$x^2<1\\iff -1<x<1$。充分不必要条件的范围必须真包含于 $(-1,1)$：A、C 符合；B 是充要条件；D 范围更大，是必要不充分条件。",
+     "difficulty": 2,
+     "choices": [
+      "$0<x<1$",
+      "$-1<x<1$",
+      "$-\\frac12<x<\\frac12$",
+      "$x<1$"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $a,b$ 是非零实数，则“$a>b$”是“$\\frac1a<\\frac1b$”的",
+     "answer": 3,
+     "explain": "$a=1,b=-1$ 时 $a>b$，但 $\\frac1a=1>\\frac1b=-1$；$a=-1,b=1$ 时 $\\frac1a<\\frac1b$，但 $a<b$。互相推不出。",
+     "difficulty": 2,
+     "choices": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ]
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知 $p:x>a$，$q:2x-1>3$。若 $p$ 是 $q$ 的充分不必要条件，则实数 $a$ 的取值范围是 ____",
+     "answer": "(2,+∞)",
+     "explain": "$q:x>2$。$p$ 是 $q$ 的充分不必要条件 $\\iff\\{x\\mid x>a\\}\\subsetneqq\\{x\\mid x>2\\}$，需 $a>2$；$a=2$ 时两集合相等，是充要条件，要排除。",
+     "difficulty": 2,
+     "answerKind": "interval"
+    },
+    {
+     "id": "r8",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知 $a,b\\in\\mathbb R$，那么“$a>b$”是“$a|a|>b|b|$”的",
+     "answer": 2,
+     "explain": "考虑 $f(x)=x|x|$：$x\\ge0$ 时为 $x^2$，$x<0$ 时为 $-x^2$，在 $\\mathbb R$ 上单调递增。所以 $a>b\\iff f(a)>f(b)$，是充要条件。可以取几组数验证：$a=1,b=-2$ 时 $1>-4$。",
+     "difficulty": 3,
+     "choices": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ]
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知 $p:(x+1)(x-5)\\le0$，$q:1-m\\le x\\le 1+m\\ (m>0)$。",
+     "answer": null,
+     "explain": "$p:-1\\le x\\le5$。(1) $p$ 是 $q$ 的充分条件，要 $[-1,5]\\subseteq[1-m,1+m]$：$1-m\\le-1$ 且 $1+m\\ge5$，得 $m\\ge4$。(2) $q$ 是 $p$ 的充分不必要条件，要 $[1-m,1+m]\\subsetneqq[-1,5]$：$1-m\\ge-1$ 且 $1+m\\le5$，得 $m\\le2$，又 $m>0$，$m=2$ 时 $[-1,3]\\subsetneqq[-1,5]$ 成立，所以 $0<m\\le2$。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "stem": "(1) 若 $p$ 是 $q$ 的充分条件，则 $m$ 的最小值为 ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "4"
+      },
+      {
+       "stem": "(2) 若 $q$ 是 $p$ 的充分不必要条件，则 $m$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(0,2]",
+       "answerKind": "interval"
+      }
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "设 $x,y\\in\\mathbb R$，则“$x\\ne1$ 或 $y\\ne2$”是“$x+y\\ne3$”的",
+     "answer": 1,
+     "explain": "反着想：“$x+y\\ne3$”推出“$x\\ne1$ 或 $y\\ne2$”，因为若 $x=1$ 且 $y=2$，则 $x+y=3$。但 $x=0,y=3$ 时 $x\\ne1$，而 $x+y=3$，推不回去。所以是必要不充分条件。",
+     "difficulty": 3,
+     "choices": [
+      "充分不必要条件",
+      "必要不充分条件",
+      "充要条件",
+      "既不充分也不必要条件"
+     ]
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "“$x>{a}$”是“$x>{b}$”的",
+     "vars": {
+      "a": [
+       -6,
+       6
+      ],
+      "b": [
+       -6,
+       6
+      ]
+     },
+     "where": "a!=b",
+     "let": {
+      "c1": "a>b ? \"充分不必要条件\" : \"必要不充分条件\"",
+      "c2": "a>b ? \"必要不充分条件\" : \"充分不必要条件\""
+     },
+     "choices": [
+      "{c1}",
+      "{c2}",
+      "充要条件",
+      "既不充分也不必要条件"
+     ],
+     "explain": "比较两个范围：小范围推出大范围。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "已知 $p:{a}\\le x\\le{b}$，$q:m-{c}\\le x\\le m+{c}$。若 $p$ 是 $q$ 的充分条件，则 $m$ 的取值范围是 $[u,v]$，$u,v$ 依次为 ____（用逗号隔开）",
+     "vars": {
+      "a": [
+       -6,
+       3
+      ],
+      "w": [
+       1,
+       6
+      ],
+      "c": [
+       2,
+       6
+      ]
+     },
+     "let": {
+      "b": "a+w"
+     },
+     "where": "w<2*c",
+     "answer": [
+      "b-c",
+      "a+c"
+     ],
+     "answerKind": "tuple",
+     "explain": "$p\\Rightarrow q$ 即 $[{a},{b}]\\subseteq[m-{c},m+{c}]$：$m-{c}\\le{a}$ 且 $m+{c}\\ge{b}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "“$a>{k}$”是“方程 $x^2{p:+}x+a=0$ 没有实数根”的",
+     "vars": {
+      "p": {
+       "choose": [
+        -6,
+        -4,
+        -2,
+        2,
+        4,
+        6
+       ]
+      },
+      "k": [
+       0,
+       10
+      ]
+     },
+     "let": {
+      "t": "p^2/4",
+      "i": "k>t ? 0 : (k<t ? 1 : 2)",
+      "c1": "i==0 ? \"充分不必要条件\" : (i==1 ? \"必要不充分条件\" : \"充要条件\")",
+      "c2": "i==0 ? \"必要不充分条件\" : \"充分不必要条件\"",
+      "c3": "i==2 ? \"必要不充分条件\" : \"充要条件\""
+     },
+     "where": "abs(k-t)<=3",
+     "choices": [
+      "{c1}",
+      "{c2}",
+      "{c3}",
+      "既不充分也不必要条件"
+     ],
+     "explain": "方程没有实根 $\\iff\\Delta={p}^2-4a<0\\iff a>{t}$。再把 $\\{a\\mid a>{k}\\}$ 与 $\\{a\\mid a>{t}\\}$ 比大小。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "judge",
+     "stem": "“$|x|<{a}$”是“$x<{b}$”的充分条件。",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       -2,
+       7
+      ]
+     },
+     "truth": "a<=b",
+     "explain": "$|x|<{a}\\iff-{a}<x<{a}$，它装在 $\\{x\\mid x<{b}\\}$ 里当且仅当 ${a}\\le{b}$。",
+     "difficulty": 2
+    }
+   ],
+   "match": null
+  },
+  "g10au01p05": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：“任意”和“存在”在图上的样子",
+     "body": "图中是 $y=x^2-ax+1$。看两个命题：\n$p$：$\\forall x\\in\\mathbb R$，$x^2-ax+1>0$（抛物线**全部**在 $x$ 轴上方）；\n$\\neg p$：$\\exists x\\in\\mathbb R$，$x^2-ax+1\\le0$（抛物线**至少有一点**不在上方）。\n\n先让 $a=0$：抛物线高高在上，$p$ 真。把 $a$ 慢慢拖到 $2$：顶点往右下方滑，$a=2$ 时顶点正好落在 $x$ 轴上，有一个点 $y=0$，$p$ 就变假了，$\\neg p$ 变真。再把 $a$ 拖到 $-2$，左边也一样。\n\n所以 $p$ 真 $\\iff -2<a<2$。你会发现：$p$ 和 $\\neg p$ **永远一真一假**，图上不可能既“全在上方”又“有一点不在上方”。求“$\\exists$ 为假”的参数时，就去求它的否定“$\\forall$ 为真”。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x^2-a*x+1",
+        "color": 0
+       }
+      ],
+      "params": {
+       "a": [
+        -4,
+        4,
+        0.5,
+        0
+       ]
+      },
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -3,
+       8
+      ],
+      "show": [
+       "vertex",
+       "roots"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "若命题“$\\exists x\\in\\mathbb R$，$x^2-ax+1\\le0$”是假命题，则 $a$ 的取值范围是",
+      "choices": [
+       "$-2<a<2$",
+       "$-2\\le a\\le2$",
+       "$a\\le-2$ 或 $a\\ge2$",
+       "$a<-2$ 或 $a>2$"
+      ],
+      "answer": 0,
+      "explain": "它为假 $\\iff$ 否定“$\\forall x$，$x^2-ax+1>0$”为真 $\\iff\\Delta=a^2-4<0\\iff-2<a<2$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "讲透道理：为什么否定要换量词",
+     "body": "想一想“全班**每个**同学都及格了”什么时候是假的。不需要每个人都不及格，只要**有一个**人没及格，这句话就是假的。所以它的否定是“**存在**一个同学没及格”，而不是“每个同学都没及格”。\n\n写成符号：$\\neg(\\forall x\\in M,\\ p(x))\\iff\\exists x\\in M,\\ \\neg p(x)$。同样，“存在一个同学满分”是假的，意味着“所有同学都没满分”，所以 $\\neg(\\exists x\\in M,\\ p(x))\\iff\\forall x\\in M,\\ \\neg p(x)$。\n\n**范围 $M$ 为什么不变？** 我们讨论的始终是“全班同学”，否定的是对他们的说法，并没有换成别的班。所以 $\\forall x>0$ 的否定是 $\\exists x>0$，不能改成 $x\\le0$。\n\n**一个命题和它的否定一真一假**，这是做参数题的钥匙：$\\forall$ 命题不好直接处理时，可以转而求它的否定为假的条件，反之亦然。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "这样做错在哪？",
+     "body": "**题** 写出命题“$\\exists x>1$，$x^2-2x\\ge3$”的否定。\n\n**三个同学的答案**：\n- 甲：$\\exists x>1$，$x^2-2x<3$。（只否定了结论，**没换量词**）\n- 乙：$\\forall x\\le1$，$x^2-2x<3$。（把范围 $x>1$ 也否定了，**范围不该动**）\n- 丙：$\\forall x>1$，$x^2-2x\\le3$。（“$\\ge$”的反面是“$<$”，**不是“$\\le$”**）\n\n**正确**：$\\forall x>1$，$x^2-2x<3$。\n\n**口诀**：量词要换（$\\exists\\leftrightarrow\\forall$），范围不变，结论取反。结论取反时注意：$>$ 的反面是 $\\le$，$\\ge$ 的反面是 $<$，“都是”的反面是“不都是”，“至少一个”的反面是“一个也没有”。",
+     "check": {
+      "type": "choice",
+      "stem": "命题“$\\forall x\\in\\mathbb Z$，$x^2\\ge x$”的否定是",
+      "choices": [
+       "$\\exists x\\in\\mathbb Z$，$x^2<x$",
+       "$\\exists x\\notin\\mathbb Z$，$x^2<x$",
+       "$\\forall x\\in\\mathbb Z$，$x^2<x$",
+       "$\\exists x\\in\\mathbb Z$，$x^2\\le x$"
+      ],
+      "answer": 0,
+      "explain": "量词 $\\forall$ 换成 $\\exists$，范围 $\\mathbb Z$ 不变，$\\ge$ 取反为 $<$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "命题“$\\exists x\\in\\mathbb R$，$x^2-x+1=0$”的否定是",
+     "answer": 0,
+     "explain": "存在量词改为全称量词，范围不变，“$=$”改为“$\\ne$”。",
+     "difficulty": 1,
+     "choices": [
+      "$\\forall x\\in\\mathbb R$，$x^2-x+1\\ne0$",
+      "$\\exists x\\in\\mathbb R$，$x^2-x+1\\ne0$",
+      "$\\forall x\\notin\\mathbb R$，$x^2-x+1\\ne0$",
+      "$\\forall x\\in\\mathbb R$，$x^2-x+1=0$"
+     ]
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "answer": [
+      true,
+      true,
+      true,
+      false
+     ],
+     "explain": "$x=0\\in\\mathbb N$ 时 $x^2=0\\le0$，第二句真；$x^2=3$ 的解 $\\pm\\sqrt3$ 都是无理数，第四句假。",
+     "difficulty": 1,
+     "statements": [
+      "$\\forall x\\in\\mathbb R$，$x^2+1>0$",
+      "$\\exists x\\in\\mathbb N$，$x^2\\le0$",
+      "$\\forall x\\in\\mathbb Z$，$2x+1$ 是奇数",
+      "$\\exists x\\in\\mathbb Q$，$x^2=3$"
+     ]
+    },
+    {
+     "id": "r3",
+     "type": "match",
+     "style": "选择",
+     "stem": "把每个命题和它的否定连起来。",
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "全称命题的否定是存在命题，存在命题的否定是全称命题，结论都要取反。",
+     "difficulty": 1,
+     "left": [
+      "所有的偶数都能被 $2$ 整除",
+      "有的三角形是直角三角形",
+      "每个人都会游泳",
+      "至少有一个实数 $x$ 满足 $x^2=2$"
+     ],
+     "right": [
+      "所有的三角形都不是直角三角形",
+      "任意实数 $x$ 都满足 $x^2\\ne2$",
+      "存在一个偶数不能被 $2$ 整除",
+      "有的人不会游泳"
+     ]
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "写出命题“$\\forall x>0$，$x+\\frac1x\\ge2$”的否定，正确的是",
+     "answer": 0,
+     "explain": "量词换成 $\\exists$，范围 $x>0$ 不变，$\\ge$ 的反面是 $<$。",
+     "difficulty": 2,
+     "choices": [
+      "$\\exists x>0$，$x+\\frac1x<2$",
+      "$\\exists x\\le0$，$x+\\frac1x<2$",
+      "$\\forall x>0$，$x+\\frac1x<2$",
+      "$\\exists x>0$，$x+\\frac1x\\le2$"
+     ]
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "高考多选",
+     "stem": "下列命题中，既是存在量词命题又是真命题的有",
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "A 是存在命题，$\\sqrt2$ 就是例子，真；B 是存在命题，但 $|x|\\ge0$，假；C 是全称命题；D 中 $x=0$ 或 $1$ 都满足，真。",
+     "difficulty": 2,
+     "choices": [
+      "有些实数是无理数",
+      "$\\exists x\\in\\mathbb R$，$|x|<0$",
+      "每个正方形都是平行四边形",
+      "$\\exists x\\in\\mathbb Z$，$x^2=x$"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知“$\\exists x\\in[1,3]$，$x^2-a\\ge0$”为真命题，求得实数 $a$ 的取值范围为 ____",
+     "answer": "(-∞,9]",
+     "explain": "只要有一个 $x$ 满足 $a\\le x^2$ 就行，所以 $a$ 不超过 $x^2$ 在 $[1,3]$ 上的**最大值** $9$。对比：若是“$\\forall x\\in[1,3]$”，就要 $a$ 不超过最小值 $1$。",
+     "difficulty": 2,
+     "answerKind": "interval"
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "已知命题 $p$：$\\forall x\\in\\mathbb R$，$x^2+2x+2>0$，则",
+     "answer": 0,
+     "explain": "$x^2+2x+2=(x+1)^2+1\\ge1>0$，$p$ 真；否定时量词换、结论取反，$>$ 的反面是 $\\le$。",
+     "difficulty": 2,
+     "choices": [
+      "$p$ 是真命题，$\\neg p$：$\\exists x\\in\\mathbb R$，$x^2+2x+2\\le0$",
+      "$p$ 是假命题，$\\neg p$：$\\exists x\\in\\mathbb R$，$x^2+2x+2\\le0$",
+      "$p$ 是真命题，$\\neg p$：$\\forall x\\in\\mathbb R$，$x^2+2x+2\\le0$",
+      "$p$ 是假命题，$\\neg p$：$\\exists x\\in\\mathbb R$，$x^2+2x+2<0$"
+     ]
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "高考填空",
+     "stem": "已知命题“$\\forall x\\in\\mathbb R$，$ax^2-2ax+1>0$”为假命题，那么实数 $a$ 的取值范围是 ____",
+     "answer": "(-∞,0)∪[1,+∞)",
+     "explain": "先求它为真：$a=0$ 时 $1>0$ 成立；$a\\ne0$ 时需 $a>0$ 且 $\\Delta=4a^2-4a<0$，即 $0<a<1$。所以为真 $\\iff0\\le a<1$，为假就取补集：$a<0$ 或 $a\\ge1$。",
+     "difficulty": 3,
+     "answerKind": "interval"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "高考解答",
+     "stem": "已知命题 $p$：$\\exists x\\in\\mathbb R$，$x^2+2ax+2-a=0$；命题 $q$：$\\forall x\\in[1,2]$，$x^2-a\\ge0$。",
+     "answer": null,
+     "explain": "(1) $p$ 真 $\\iff$ 方程有实根 $\\iff\\Delta=4a^2-4(2-a)\\ge0\\iff(a+2)(a-1)\\ge0\\iff a\\le-2$ 或 $a\\ge1$。(2) $q$ 真 $\\iff a\\le x^2$ 对 $[1,2]$ 上每个 $x$ 成立 $\\iff a\\le1$。两个都真：$a\\le-2$ 或 $a=1$。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "stem": "(1) 若 $p$ 为真命题，则 $a$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(-∞,-2]∪[1,+∞)",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(2) 若 $p$、$q$ 都是真命题，则 $a$ 的取值范围是 ____",
+       "type": "fill",
+       "answer": "(-∞,-2]∪{1}",
+       "answerKind": "interval"
+      }
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "高考单选",
+     "stem": "关于命题 $p$：“$\\exists x\\in\\mathbb R$，$x^2-x+\\frac14\\le0$”，下列说法正确的是",
+     "answer": 0,
+     "explain": "$x^2-x+\\frac14=\\left(x-\\frac12\\right)^2$，$x=\\frac12$ 时等于 $0$，所以 $p$ 真，$\\neg p$ 假。否定的写法是“$\\forall x\\in\\mathbb R$，$x^2-x+\\frac14>0$”。",
+     "difficulty": 3,
+     "choices": [
+      "$\\neg p$：$\\forall x\\in\\mathbb R$，$x^2-x+\\frac14>0$，且 $\\neg p$ 是假命题",
+      "$\\neg p$：$\\forall x\\in\\mathbb R$，$x^2-x+\\frac14>0$，且 $\\neg p$ 是真命题",
+      "$\\neg p$：$\\exists x\\in\\mathbb R$，$x^2-x+\\frac14>0$，且 $\\neg p$ 是真命题",
+      "$\\neg p$：$\\forall x\\in\\mathbb R$，$x^2-x+\\frac14\\ge0$，且 $\\neg p$ 是真命题"
+     ]
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "命题“$\\forall x>{a}$，$x^2>{b}$”的否定是",
+     "vars": {
+      "a": [
+       -5,
+       5
+      ],
+      "b": [
+       1,
+       20
+      ]
+     },
+     "choices": [
+      "$\\exists x>{a}$，$x^2\\le{b}$",
+      "$\\exists x\\le{a}$，$x^2\\le{b}$",
+      "$\\forall x>{a}$，$x^2\\le{b}$",
+      "$\\exists x>{a}$，$x^2<{b}$"
+     ],
+     "explain": "量词换成 $\\exists$，范围 $x>{a}$ 不变，$>$ 取反为 $\\le$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "judge",
+     "stem": "命题“$\\exists x\\in\\mathbb R$，$x^2{p:+}x{q:+}=0$”是真命题。",
+     "vars": {
+      "p": {
+       "choose": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "q": [
+       -9,
+       9
+      ]
+     },
+     "where": "q!=0",
+     "truth": "p^2-4*q>=0",
+     "explain": "存在实数解 $\\iff\\Delta={p}^2-4\\times({q})\\ge0$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "若命题“$\\forall x\\in\\mathbb R$，$x^2{p:+}x+a>0$”是真命题，则 $a$ 的取值范围是 $(m,+\\infty)$，$m=$ ____",
+     "vars": {
+      "p": {
+       "choose": [
+        -8,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+       ]
+      }
+     },
+     "answer": "p^2/4",
+     "answerKind": "number",
+     "explain": "抛物线全在 $x$ 轴上方 $\\iff\\Delta={p}^2-4a<0\\iff a>\\frac{{p}^2}{4}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "若命题“$\\forall x\\in[{l},{r}]$，$x^2\\le a$”是真命题，则实数 $a$ 的最小值为 ____",
+     "vars": {
+      "l": [
+       -4,
+       2
+      ],
+      "r": [
+       1,
+       5
+      ]
+     },
+     "where": "l<r",
+     "answer": "max(l^2,r^2)",
+     "answerKind": "number",
+     "explain": "$a$ 要不小于 $x^2$ 在 $[{l},{r}]$ 上的最大值。区间含负数时，最大值可能在左端点取到，要比较 ${l}^2$ 和 ${r}^2$。",
+     "difficulty": 3
+    }
+   ],
+   "match": null
+  }
+ }
+}

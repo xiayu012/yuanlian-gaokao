@@ -1,0 +1,1221 @@
+{
+ "unit": "g9au03",
+ "points": {
+  "g9au03p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转：什么变了，什么没变",
+     "body": "图里的三角形可以绕旋转中心转动。慢慢转动它，盯住一个顶点 $A$ 和它转到的位置 $A'$。\n\n**看距离**：不管转多少度，$A$ 到旋转中心的距离和 $A'$ 到旋转中心的距离始终一样——$A$ 是在一个以旋转中心为圆心的圆上走。\n\n**看角度**：$A$、$A'$ 与旋转中心连成的角，和 $B$、$B'$ 与旋转中心连成的角，**一样大**，都等于转过的角度，也就是旋转角。\n\n**看形状**：三角形的边长、角都没变，只是位置和方向变了，旋转前后的图形全等。\n\n所以做旋转题，第一反应就是：**对应点到旋转中心的两条线段相等**——它们和对应点连线围成一个等腰三角形。",
+     "explore": {
+      "kind": "transform",
+      "shape": [
+       [
+        1,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        2,
+        2
+       ]
+      ],
+      "op": "rotate",
+      "grid": true
+     },
+     "check": {
+      "type": "choice",
+      "stem": "$\\triangle ABC$ 绕点 $O$ 旋转得到 $\\triangle A'B'C'$，下列结论不一定成立的是",
+      "choices": [
+       "$AB\\parallel A'B'$",
+       "$OA=OA'$",
+       "$\\angle AOA'=\\angle BOB'$",
+       "$\\triangle ABC\\cong\\triangle A'B'C'$"
+      ],
+      "answer": 0,
+      "explain": "旋转改变方向，比如旋转 $90^\\circ$ 时 $AB\\perp A'B'$，所以对应线段不一定平行。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：旋转把分散的线段“搬”到一起",
+     "body": "**例** 正方形 $ABCD$ 中，点 $E$ 在 $BC$ 上，点 $F$ 在 $CD$ 上，$\\angle EAF=45^\\circ$。说明 $EF=BE+DF$。\n\n**想法**：$BE$ 和 $DF$ 隔得远，用旋转把 $DF$“搬”到 $BE$ 旁边。\n\n① 把 $\\triangle ADF$ 绕点 $A$ 顺时针旋转 $90^\\circ$，$AD$ 与 $AB$ 重合，$F$ 落到 $CB$ 延长线上的点 $G$。由旋转性质：$AG=AF$，$BG=DF$，$\\angle GAF=90^\\circ$。\n\n② $\\angle GAE=90^\\circ-45^\\circ=45^\\circ=\\angle EAF$。\n\n③ 在 $\\triangle GAE$ 和 $\\triangle FAE$ 中，$AG=AF$，$\\angle GAE=\\angle FAE$，$AE=AE$，所以两个三角形全等（SAS），$EF=EG=BE+BG=BE+DF$。\n\n**接着做**：若 $BE=2$，$DF=3$，则 $EF=$ ？（答案：$5$。）"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "旋转角找错了",
+     "body": "题目：$\\triangle ABC$ 绕点 $A$ 逆时针旋转得到 $\\triangle ADE$（$B$ 与 $D$、$C$ 与 $E$ 对应），$\\angle BAC=30^\\circ$，$\\angle BAE=110^\\circ$。求旋转角。\n\n小明：旋转角是 $\\angle BAE=110^\\circ$。\n\n**错在哪？** 旋转角必须是**一对对应点**与旋转中心连成的角。$B$ 和 $E$ 不是对应点（$B$ 对应的是 $D$），所以 $\\angle BAE$ 不是旋转角。\n\n**正确**：旋转角是 $\\angle CAE$（或 $\\angle BAD$，两者相等）。$\\angle CAE=\\angle BAE-\\angle BAC=110^\\circ-30^\\circ=80^\\circ$。\n\n找旋转角前，先把对应点**配好对**：$A\\to A$，$B\\to D$，$C\\to E$，再看“同一个点转前、转后”和中心连成的角。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\triangle ABC$ 绕点 $C$ 顺时针旋转得到 $\\triangle DEC$（$A$ 与 $D$ 对应），$\\angle ACE=100^\\circ$，$\\angle ACB=40^\\circ$，则旋转角是 ____°",
+      "answer": "60",
+      "answerKind": "number",
+      "verify": "100-40",
+      "explain": "$B$ 的对应点是 $E$，旋转角是 $\\angle BCE=\\angle ACE-\\angle ACB=60^\\circ$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下列现象中，属于旋转的是",
+     "choices": [
+      "钟表上分针的转动",
+      "电梯的上下运动",
+      "推拉窗的左右移动",
+      "照镜子时镜子里的像"
+     ],
+     "answer": 0,
+     "explain": "分针绕表盘中心转动，是旋转；电梯和推拉窗是平移；镜子里的像是轴对称。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "钟表上，从 $2$ 点整到 $5$ 点整，时针旋转了 ____°",
+     "answer": "90",
+     "answerKind": "number",
+     "verify": "30*3",
+     "explain": "时针每小时转 $360^\\circ\\div12=30^\\circ$，$3$ 小时转 $90^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "旋转前后的两个图形全等。",
+      "旋转中心一定在图形的外面。",
+      "每一对对应点与旋转中心连线所成的角都等于旋转角。",
+      "旋转后，对应线段一定互相平行。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "旋转中心可以在图形上、图形内或图形外；对应线段相等，但一般不平行。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\triangle ABC$ 是等边三角形，点 $D$ 在 $BC$ 上，把 $\\triangle ABD$ 绕点 $A$ 旋转后与 $\\triangle ACE$ 重合。若 $AD=5$，则 $DE=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "5",
+     "explain": "$B$ 转到 $C$，旋转角 $\\angle BAC=60^\\circ$，所以 $\\angle DAE=60^\\circ$，又 $AD=AE$，$\\triangle ADE$ 是等边三角形，$DE=AD=5$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\triangle ABC$ 绕点 $C$ 顺时针旋转 $35^\\circ$ 得到 $\\triangle A'B'C$，$A'B'$ 交 $AC$ 于点 $D$，且 $A'B'\\perp AC$，则 $\\angle A=$ ____°",
+     "answer": "55",
+     "answerKind": "number",
+     "verify": "180-90-35",
+     "explain": "旋转角 $\\angle ACA'=35^\\circ$。在 $\\triangle A'DC$ 中，$\\angle A'DC=90^\\circ$，所以 $\\angle A'=55^\\circ$。对应角相等，$\\angle A=\\angle A'=55^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "正六边形绕它的中心旋转一定角度后能与自身重合，这个角度可以是",
+     "choices": [
+      "$120^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$100^\\circ$"
+     ],
+     "answer": 0,
+     "explain": "正六边形绕中心旋转 $60^\\circ$ 的整数倍时与自身重合，$120^\\circ=2\\times60^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\mathrm{Rt}\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$\\angle B=30^\\circ$，$AC=2$。将 $\\triangle ABC$ 绕点 $C$ 逆时针旋转，使点 $A$ 落在 $AB$ 边上的点 $A'$ 处，则 $AA'=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "$CA=CA'$，且 $\\angle A=60^\\circ$，所以 $\\triangle ACA'$ 是等边三角形，$AA'=AC=2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "点 $P$ 是等边三角形 $ABC$ 内一点，$PA=3$，$PB=4$，$PC=5$，则 $\\angle APB=$ ____°",
+     "answer": "150",
+     "answerKind": "number",
+     "verify": "60+90",
+     "explain": "把 $\\triangle APC$ 绕点 $A$ 旋转，使 $AC$ 与 $AB$ 重合，$P$ 落到 $P'$。则 $AP'=AP=3$，$\\angle PAP'=60^\\circ$，$\\triangle APP'$ 是等边三角形，$PP'=3$，$\\angle APP'=60^\\circ$；$P'B=PC=5$，而 $3^2+4^2=5^2$，所以 $\\angle P'PB=90^\\circ$。$\\angle APB=60^\\circ+90^\\circ=150^\\circ$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "期末压轴",
+     "stem": "正方形 $ABCD$ 的边长为 $6$，点 $E$ 在 $BC$ 上，$BE=2$，点 $F$ 在 $CD$ 上，且 $\\angle EAF=45^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) 把 $\\triangle ADF$ 绕点 $A$ 顺时针旋转 $90^\\circ$ 得到 $\\triangle ABG$，可得",
+       "type": "choice",
+       "choices": [
+        "$EF=BE+DF$",
+        "$EF=DF-BE$",
+        "$EF=2BE$",
+        "$EF=AE$"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) $DF=$ ____",
+       "type": "fill",
+       "answer": "3",
+       "answerKind": "number",
+       "verify": "solve((2+x)**2-16-(6-x)**2,x)[0]"
+      },
+      {
+       "stem": "(3) $\\triangle AEF$ 的面积是 ____",
+       "type": "fill",
+       "answer": "15",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*5*6"
+      }
+     ],
+     "answer": [
+      0,
+      "3",
+      "15"
+     ],
+     "explain": "(1) 旋转后 $\\triangle GAE\\cong\\triangle FAE$，$EF=GE=BE+DF$。(2) 设 $DF=x$，则 $EF=2+x$，$CE=4$，$CF=6-x$，由勾股定理 $(2+x)^2=4^2+(6-x)^2$，$x=3$。(3) $\\triangle AEF\\cong\\triangle AEG$，面积 $=\\frac12\\times GE\\times AB=\\frac12\\times5\\times6=15$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "grid",
+     "style": "操作",
+     "stem": "$\\triangle ABC$ 绕某一点逆时针旋转 $90^\\circ$ 得到 $\\triangle A'B'C'$（$A$ 与 $A'$、$B$ 与 $B'$、$C$ 与 $C'$ 对应）。描出旋转中心。",
+     "grid": {
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       7
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         5,
+         1
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         7,
+         2
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         5,
+         3
+        ]
+       },
+       {
+        "name": "A'",
+        "at": [
+         6,
+         4
+        ]
+       },
+       {
+        "name": "B'",
+        "at": [
+         5,
+         6
+        ]
+       },
+       {
+        "name": "C'",
+        "at": [
+         4,
+         4
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ],
+       [
+        "A'",
+        "B'",
+        "C'"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "points",
+      "points": [
+       [
+        4,
+        3
+       ]
+      ]
+     },
+     "explain": "旋转中心到每对对应点的距离相等，它在 $AA'$、$CC'$ 的垂直平分线的交点上。验证 $O(4,3)$：$C$ 在 $O$ 右边 $1$ 格，$C'$ 在 $O$ 上边 $1$ 格，正好逆时针转了 $90^\\circ$；$A$ 在 $O$ 右 $1$ 下 $2$，$A'$ 在 $O$ 右 $2$ 上 $1$，也对。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "钟表上，从 {h1} 点整到 {h2} 点整，时针旋转了 ____°",
+     "vars": {
+      "h1": [
+       1,
+       10
+      ],
+      "w": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "h2": "h1+w"
+     },
+     "where": "h1+w <= 12",
+     "answer": "30*w",
+     "answerKind": "number",
+     "explain": "时针每小时转 $30^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "$\\triangle ABC$ 绕点 $A$ 逆时针旋转得到 $\\triangle ADE$（$B$ 与 $D$ 对应），点 $D$ 恰好落在 $BC$ 边上。若 $\\angle B={b}^\\circ$，则旋转角的度数为 ____°",
+     "vars": {
+      "b": [
+       46,
+       80
+      ]
+     },
+     "answer": "180-2*b",
+     "answerKind": "number",
+     "explain": "$AB=AD$，$\\angle ADB=\\angle B={b}^\\circ$，旋转角 $\\angle BAD=180^\\circ-2\\times{b}^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "$\\triangle ABC$ 绕点 $C$ 顺时针旋转 ${t}^\\circ$ 得到 $\\triangle A'B'C$，$A'B'$ 交 $AC$ 于点 $D$，且 $A'B'\\perp AC$，则 $\\angle A=$ ____°",
+     "vars": {
+      "t": [
+       15,
+       70
+      ]
+     },
+     "answer": "90-t",
+     "answerKind": "number",
+     "explain": "旋转角 $\\angle ACA'={t}^\\circ$，在直角三角形 $A'DC$ 中求 $\\angle A'$，再用对应角相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "等边三角形 $ABC$ 的边长为 {a}，点 $D$ 在 $BC$ 上，$BD={d}$。把 $\\triangle ABD$ 绕点 $A$ 旋转后与 $\\triangle ACE$ 重合，则 $\\triangle ADE$ 的周长为 ____",
+     "vars": {
+      "k": [
+       1,
+       3
+      ],
+      "s": {
+       "choose": [
+        3,
+        5
+       ]
+      }
+     },
+     "let": {
+      "a": "8*k",
+      "d": "s*k",
+      "ad": "7*k"
+     },
+     "answer": "21*k",
+     "answerKind": "number",
+     "explain": "$\\triangle ADE$ 是等边三角形。作 $AH\\perp BC$，$BH={a}\\div2$，$AH^2=({a})^2-BH^2$，$DH=|BH-{d}|$，求得 $AD={ad}$，周长是 $3AD$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "旋转"
+    ],
+    "any": [
+     "旋转角",
+     "旋转中心",
+     "绕点",
+     "顺时针",
+     "逆时针"
+    ],
+    "none": [
+     "坐标",
+     "原点"
+    ],
+    "nums": "any"
+   }
+  },
+  "g9au03p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：平行四边形的“中心”在哪",
+     "body": "图里是一个平行四边形，画出了两条对角线。拖动它的顶点，把它变宽、变斜。\n\n**看对角线**：无论怎么拖，两条对角线的交点总把每条对角线**平分**成相等的两段。\n\n想象把整个图形绕这个交点转半圈（$180^\\circ$）：$A$ 沿着对角线穿过交点到了对面，正好落在 $C$ 上；$B$ 落在 $D$ 上。整个平行四边形和原来**完全重合**。\n\n所以平行四边形是**中心对称图形**，对角线交点就是对称中心；对称点 $A$、$C$ 的连线经过中心，并且被中心平分。\n\n试着想一个三角形：转半圈后尖朝下，不可能和自己重合，所以三角形不是中心对称图形。",
+     "explore": {
+      "kind": "polygon",
+      "type": "para",
+      "show": [
+       "diagonals",
+       "sides"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "下列图形中，是中心对称图形的是",
+      "choices": [
+       "正八边形",
+       "正五边形",
+       "等腰梯形",
+       "等边三角形"
+      ],
+      "answer": 0,
+      "explain": "边数为偶数的正多边形是中心对称图形；正五边形、等边三角形只是轴对称图形，等腰梯形也只是轴对称图形。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：一条直线同时平分两块图形",
+     "body": "**例** 一块矩形铁皮上挖去了一个圆孔（圆孔的圆心不在矩形中心），要用一条直线把剩下的铁皮分成面积相等的两块，怎么画？\n\n**关键事实**：经过中心对称图形**对称中心**的任何一条直线，都把它分成面积相等的两部分——因为直线两侧的部分绕中心转 $180^\\circ$ 正好互相重合。\n\n矩形的对称中心是对角线交点 $O_1$，圆的对称中心是圆心 $O_2$。\n\n经过 $O_1$ 的直线平分矩形面积；经过 $O_2$ 的直线平分圆面积。所以**过 $O_1$ 和 $O_2$ 画一条直线**，它同时平分矩形和圆，剩下的部分自然也被平分了。\n\n**接着做**：两个大小不同的矩形拼成 L 形，怎么画一条直线平分整个 L 形？（答案：分别找两个矩形的对角线交点，过这两点画直线。）"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "转 120° 重合不算",
+     "body": "**错例 1**：小明说：“等边三角形绕中心转 $120^\\circ$ 就和自己重合了，所以它是中心对称图形。”\n\n错在：中心对称图形要求的是绕某点转 **$180^\\circ$** 后和自身重合。等边三角形转 $180^\\circ$ 后尖朝下，不重合。它是**旋转对称**的，但不是中心对称图形。\n\n**错例 2**：小红说：“$\\triangle ABC$ 和 $\\triangle A'B'C'$ 是中心对称图形。”\n\n错在：“中心对称”说的是**两个图形之间**的位置关系（一个转 $180^\\circ$ 后与另一个重合）；“中心对称图形”说的是**一个图形自身**的特征。两个三角形只能说“关于某点成中心对称”。\n\n正多边形里，边数是**偶数**的才是中心对称图形。",
+     "check": {
+      "type": "judge",
+      "stem": "正九边形是中心对称图形。",
+      "answer": false,
+      "explain": "正九边形绕中心转 $40^\\circ$ 的整数倍才与自身重合，$180^\\circ$ 不是 $40^\\circ$ 的整数倍，所以不是中心对称图形。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下列图形中，是中心对称图形的是",
+     "choices": [
+      "菱形",
+      "等腰三角形",
+      "正五边形",
+      "等腰梯形"
+     ],
+     "answer": 0,
+     "explain": "菱形是平行四边形，是中心对称图形；其他三个只是轴对称图形。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "关于某点成中心对称的两个图形一定全等。",
+      "两个全等的图形一定关于某点成中心对称。",
+      "成中心对称的两个图形中，对应线段相等。",
+      "线段是中心对称图形，它的中点是对称中心。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "全等的两个图形，位置可以随便摆，不一定关于某点成中心对称。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "match",
+     "style": "判断",
+     "stem": "把每个图形和它的类型连起来。",
+     "left": [
+      "正方形",
+      "等边三角形",
+      "平行四边形（不是矩形也不是菱形）",
+      "等腰梯形"
+     ],
+     "right": [
+      "只是轴对称图形",
+      "只是中心对称图形",
+      "既是轴对称图形又是中心对称图形"
+     ],
+     "answer": [
+      2,
+      0,
+      1,
+      0
+     ],
+     "multi": true,
+     "explain": "一般的平行四边形没有对称轴，但绕对角线交点转 $180^\\circ$ 能与自身重合。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\square ABCD$ 的面积为 $24$，经过它的对角线交点 $O$ 任意画一条直线，把它分成两部分，其中一部分的面积是 ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "24/2",
+     "explain": "平行四边形是中心对称图形，过对称中心的直线把它分成面积相等的两部分。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "点 $A$ 与 $A'$、点 $B$ 与 $B'$ 都关于点 $O$ 成中心对称。若 $AB=3$，$\\angle OAB=40^\\circ$，则 $A'B'=$ ____，$\\angle OA'B'=$ ____°",
+     "answer": "3,40",
+     "answerKind": "tuple",
+     "verify": "[3,40]",
+     "explain": "$\\triangle OAB$ 绕 $O$ 旋转 $180^\\circ$ 与 $\\triangle OA'B'$ 重合，两个三角形全等，对应边、对应角相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下列大写英文字母中，是中心对称图形的是",
+     "choices": [
+      "N",
+      "E",
+      "T",
+      "A"
+     ],
+     "answer": 0,
+     "explain": "字母 N 绕中心转 $180^\\circ$ 后仍是 N；E、T、A 转半圈后都倒过来了。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "grid",
+     "style": "操作",
+     "stem": "以点 $O$ 为对称中心，画出折线 $ABC$ 关于点 $O$ 对称的折线（画出两条线段）。",
+     "grid": {
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       6
+      ]
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         2,
+         1
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         4,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         4,
+         3
+        ]
+       },
+       {
+        "name": "O",
+        "at": [
+         5,
+         3
+        ]
+       }
+      ],
+      "segments": [
+       [
+        "A",
+        "B"
+       ],
+       [
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "segment",
+      "segments": [
+       [
+        [
+         8,
+         5
+        ],
+        [
+         6,
+         5
+        ]
+       ],
+       [
+        [
+         6,
+         5
+        ],
+        [
+         6,
+         3
+        ]
+       ]
+      ]
+     },
+     "explain": "每个点到 $O$ 再延长同样长：$A$ 在 $O$ 左 $3$ 下 $2$，对称点在 $O$ 右 $3$ 上 $2$，即 $(8,5)$；$B\\to(6,5)$；$C\\to(6,3)$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\square ABCD$ 的对角线 $AC$、$BD$ 相交于点 $O$，$AB=5$，$AC=6$，$BD=8$，则 $\\square ABCD$ 的面积为 ____",
+     "answer": "24",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*6*8",
+     "explain": "对角线互相平分，$OA=3$，$OB=4$，又 $AB=5$，$3^2+4^2=5^2$，所以 $AC\\perp BD$，这个平行四边形是菱形，面积 $=\\frac12\\times6\\times8=24$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "填空",
+     "stem": "一块长方形草地中间有一个圆形花坛，花坛的圆心不在长方形的中心。要画一条直线同时把草地（长方形）和花坛的面积都平分，这样的直线有 ____ 条",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1",
+     "explain": "直线要同时经过长方形的中心和圆心，两点确定一条直线，所以只有 $1$ 条。如果圆心恰好在长方形中心，就有无数条。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "$\\square ABCD$ 的对角线相交于点 $O$，过点 $O$ 的直线交 $AB$ 于点 $E$，交 $CD$ 于点 $F$。求证：$OE=OF$。按顺序点出证明步骤，并选出理由。",
+     "steps": [
+      "$\\because$ 四边形 $ABCD$ 是平行四边形",
+      "$\\therefore OA=OC$，$AB\\parallel CD$",
+      "$\\therefore \\angle OAE=\\angle OCF$",
+      "又 $\\angle AOE=\\angle COF$",
+      "$\\therefore \\triangle AOE\\cong\\triangle COF$",
+      "$\\therefore OE=OF$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "平行四边形的对角线互相平分，对边平行",
+       "两直线平行，内错角相等",
+       "对顶角相等",
+       "ASA",
+       "全等三角形的对应边相等"
+      ],
+      "answer": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     },
+     "explain": "这也说明：过平行四边形对称中心的直线上，被两边截得的两点关于中心对称。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "judge",
+     "stem": "正{n:cn}边形是中心对称图形。",
+     "vars": {
+      "n": {
+       "choose": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ]
+      }
+     },
+     "truth": "mod(n,2) == 0",
+     "explain": "边数为偶数的正多边形才是中心对称图形。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "$\\square ABCD$ 的对角线相交于点 $O$，$AC={p}$，$BD={q}$，$AB={c}$，则 $\\triangle OCD$ 的周长是 ____",
+     "vars": {
+      "p": {
+       "choose": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+       ]
+      },
+      "q": {
+       "choose": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+       ]
+      },
+      "c": [
+       3,
+       12
+      ]
+     },
+     "where": "abs(p-q)/2 < c and c < (p+q)/2",
+     "answer": "p/2+q/2+c",
+     "answerKind": "number",
+     "explain": "$OC=\\frac12AC$，$OD=\\frac12BD$，$CD=AB$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "点 $A({x},{y})$ 关于点 $M({m},{n})$ 成中心对称的点的坐标是 (____, ____)",
+     "vars": {
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "m": [
+       -4,
+       4
+      ],
+      "n": [
+       -4,
+       4
+      ]
+     },
+     "where": "x != m or y != n",
+     "answer": [
+      "2*m-x",
+      "2*n-y"
+     ],
+     "answerKind": "tuple",
+     "explain": "对称中心 $M$ 是 $A$ 和它的对称点所连线段的中点。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "$\\square ABCD$ 中，$AB={a}$，$BC={b}$，对角线交于点 $O$，过 $O$ 的直线交 $AD$ 于点 $E$、交 $BC$ 于点 $F$，$OE={e}$，则四边形 $EFCD$ 的周长为 ____",
+     "vars": {
+      "a": [
+       3,
+       10
+      ],
+      "b": [
+       4,
+       12
+      ],
+      "e": [
+       1,
+       5
+      ]
+     },
+     "where": "2*e < a",
+     "answer": "2*e+a+b",
+     "answerKind": "number",
+     "explain": "$OF=OE$，$DE=BF$，所以 $DE+FC=BF+FC=BC$，周长 $=EF+BC+CD$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "any": [
+     "中心对称"
+    ],
+    "nums": "any"
+   }
+  },
+  "g9au03p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：三种对称，符号怎么变",
+     "body": "拖动点 $P$，图上同时画出它关于 $x$ 轴、$y$ 轴和原点的对称点。\n\n把 $P$ 放在 $(3,2)$：关于 $x$ 轴的对称点在正下方 $(3,-2)$，只有纵坐标变号；关于 $y$ 轴的在正左方 $(-3,2)$，只有横坐标变号；关于**原点**的在“斜对面” $(-3,-2)$，**两个都变号**。\n\n再把 $P$ 拖到第二象限，比如 $(-2,4)$：关于原点的对称点是 $(2,-4)$，跑到第四象限。\n\n你会发现：$P$ 和它关于原点的对称点、原点三点**在一条直线上**，原点正好是中点。这就是“横纵坐标都取相反数”的来历。",
+     "explore": {
+      "kind": "coord",
+      "x": 3,
+      "y": 2,
+      "show": [
+       "reflect",
+       "quadrant"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "点 $(-2,4)$ 关于原点对称的点在",
+      "choices": [
+       "第四象限",
+       "第二象限",
+       "第三象限",
+       "第一象限"
+      ],
+      "answer": 0,
+      "explain": "对称点是 $(2,-4)$，横坐标正、纵坐标负，在第四象限。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：用对称点的位置反求参数",
+     "body": "**例** 点 $P(a-2,\\ 3-a)$ 关于原点对称的点在第四象限，求 $a$ 的取值范围。\n\n第一步，写出对称点：$P'(2-a,\\ a-3)$。\n\n第二步，第四象限的点“横正纵负”：\n$$2-a>0,\\qquad a-3<0$$\n\n第三步，解不等式组：$a<2$ 且 $a<3$，所以 $a<2$。\n\n也可以换个想法：$P'$ 在第四象限，那 $P$ 就在第二象限（关于原点对称的两点所在象限“斜对着”），直接列 $a-2<0$，$3-a>0$，结果一样。\n\n**接着做**：如果 $P'$ 在第三象限，$a$ 的范围是什么？（$2-a<0$ 且 $a-3<0$，得 $2<a<3$。）"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "绕原点转 90° 的符号陷阱",
+     "body": "题目：点 $A(-3,4)$ 绕原点顺时针旋转 $90^\\circ$，求对应点坐标。\n\n小明：把横纵坐标交换再给横坐标加负号，得 $(-4,-3)$。\n\n**错在哪？** 那是**逆时针**的规律。画个草图：$A$ 在第二象限，顺时针转 $90^\\circ$ 应该转到**第一象限**，而 $(-4,-3)$ 在第三象限，方向反了。\n\n**正确**：顺时针 $90^\\circ$：$(x,y)\\to(y,-x)$，得 $(4,3)$；逆时针 $90^\\circ$：$(x,y)\\to(-y,x)$，得 $(-4,-3)$。\n\n验算：$OA=\\sqrt{9+16}=5$，$(4,3)$ 到原点也是 $5$；向量 $(-3,4)$ 与 $(4,3)$ 的对应坐标乘积和 $-12+12=0$，互相垂直。\n\n记规律不如**画草图看象限**，转完之后点该在哪个象限，一眼就能检查。",
+     "check": {
+      "type": "fill",
+      "stem": "点 $(5,-2)$ 绕原点顺时针旋转 $90^\\circ$ 后的坐标是 (____, ____)",
+      "answer": "-2,-5",
+      "answerKind": "tuple",
+      "verify": "[-2,-5]",
+      "explain": "顺时针 $(x,y)\\to(y,-x)$，得 $(-2,-5)$。原来在第四象限，顺时针转到第三象限，对得上。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "点 $M(-5,0)$ 关于原点对称的点的坐标是 (____, ____)",
+     "answer": "5,0",
+     "answerKind": "tuple",
+     "verify": "[5,0]",
+     "explain": "横、纵坐标都取相反数，$0$ 的相反数还是 $0$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "match",
+     "style": "填空",
+     "stem": "点 $P(2,-3)$ 经过下列变换，把变换和得到的点连起来。",
+     "left": [
+      "关于 $x$ 轴对称",
+      "关于 $y$ 轴对称",
+      "关于原点对称"
+     ],
+     "right": [
+      "$(2,3)$",
+      "$(-2,-3)$",
+      "$(-2,3)$",
+      "$(3,2)$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "关于 $x$ 轴：纵坐标变号；关于 $y$ 轴：横坐标变号；关于原点：都变号。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "点 $(a,b)$ 与点 $(-a,-b)$ 关于原点对称。",
+      "关于原点对称的两个点的连线经过原点。",
+      "点 $(0,3)$ 关于原点对称的点是 $(0,3)$。",
+      "若点 $P$ 在第二象限，则它关于原点对称的点在第四象限。"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "explain": "$(0,3)$ 关于原点对称的点是 $(0,-3)$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "点 $P(2,-3)$ 关于原点对称的点是 $P_1$，$P_1$ 关于 $y$ 轴对称的点是 $P_2$，则 $P_2$ 的坐标是",
+     "choices": [
+      "$(2,3)$",
+      "$(-2,-3)$",
+      "$(-2,3)$",
+      "$(2,-3)$"
+     ],
+     "answer": 0,
+     "explain": "$P_1(-2,3)$，再关于 $y$ 轴对称，横坐标变号：$P_2(2,3)$。也就是 $P$ 关于 $x$ 轴的对称点。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若点 $A(m,-2)$ 与点 $B(3,n)$ 关于原点对称，则 $(m+n)^{2025}=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "(-3+2)**2025",
+     "explain": "$m=-3$，$n=2$，$m+n=-1$，$(-1)^{2025}=-1$（奇数次方）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "点 $P(a+1,\\ 2a-3)$ 关于原点对称的点在第一象限，则 $a$ 的取值范围是 ____",
+     "answer": "(-∞,-1)",
+     "answerKind": "interval",
+     "explain": "对称点 $(-a-1,\\ 3-2a)$ 在第一象限：$-a-1>0$ 且 $3-2a>0$，得 $a<-1$ 且 $a<\\frac32$，所以 $a<-1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "填空",
+     "stem": "点 $B(-2,5)$ 绕原点逆时针旋转 $90^\\circ$ 后得到的点的坐标是 (____, ____)",
+     "answer": "-5,-2",
+     "answerKind": "tuple",
+     "verify": "[-5,-2]",
+     "explain": "逆时针 $(x,y)\\to(-y,x)$，得 $(-5,-2)$。草图检查：$B$ 在第二象限，逆时针转到第三象限。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "正方形 $OABC$ 的顶点 $O$ 是原点，$A(3,1)$，点 $C$ 在第二象限，则点 $B$ 的坐标是 (____, ____)",
+     "answer": "2,4",
+     "answerKind": "tuple",
+     "verify": "[3-1,1+3]",
+     "explain": "$OC$ 是 $OA$ 绕原点逆时针旋转 $90^\\circ$ 得到的，$C(-1,3)$。$B=A+C$ 的对应坐标之和，即 $(3-1,\\ 1+3)=(2,4)$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "grid",
+     "style": "操作",
+     "stem": "在平面直角坐标系中，画出 $\\triangle ABC$ 绕原点 $O$ 顺时针旋转 $90^\\circ$ 后得到的 $\\triangle A'B'C'$。",
+     "grid": {
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "axes": true
+     },
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         1,
+         2
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         4,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         3,
+         4
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     },
+     "answer": {
+      "kind": "shape",
+      "vertices": [
+       [
+        2,
+        -1
+       ],
+       [
+        1,
+        -4
+       ],
+       [
+        4,
+        -3
+       ]
+      ]
+     },
+     "explain": "顺时针 $90^\\circ$：$(x,y)\\to(y,-x)$。$A(1,2)\\to(2,-1)$，$B(4,1)\\to(1,-4)$，$C(3,4)\\to(4,-3)$，图形从第一象限转到第四象限。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "已知点 $A(2,3)$，点 $B$ 与点 $A$ 关于原点对称，点 $C$ 与点 $A$ 关于 $y$ 轴对称。",
+     "parts": [
+      {
+       "stem": "(1) 点 $B$ 的坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "-2,-3",
+       "answerKind": "tuple",
+       "verify": "[-2,-3]"
+      },
+      {
+       "stem": "(2) 点 $C$ 的坐标是 (____, ____)",
+       "type": "fill",
+       "answer": "-2,3",
+       "answerKind": "tuple",
+       "verify": "[-2,3]"
+      },
+      {
+       "stem": "(3) $\\triangle ABC$ 的面积是 ____",
+       "type": "fill",
+       "answer": "12",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*4*6"
+      }
+     ],
+     "answer": [
+      "-2,-3",
+      "-2,3",
+      "12"
+     ],
+     "explain": "$C(-2,3)$ 与 $A$ 同高，$AC=4$；$C$ 与 $B(-2,-3)$ 横坐标相同，$BC=6$，$AC\\perp BC$，面积 $=\\frac12\\times4\\times6=12$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "若点 $A({m},b)$ 与点 $B(a,{n})$ 关于原点对称，则 $a+b=$ ____",
+     "vars": {
+      "m": [
+       -9,
+       9
+      ],
+      "n": [
+       -9,
+       9
+      ]
+     },
+     "where": "m != 0 and n != 0",
+     "let": {
+      "nm": "-m",
+      "nn": "-n"
+     },
+     "answer": "-(m+n)",
+     "answerKind": "number",
+     "explain": "横、纵坐标都互为相反数：$a={nm}$，$b={nn}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "点 $({p},{q})$ 绕原点顺时针旋转 $90^\\circ$ 后得到的点的坐标是 (____, ____)",
+     "vars": {
+      "p": [
+       -8,
+       8
+      ],
+      "q": [
+       -8,
+       8
+      ]
+     },
+     "where": "p != 0 and q != 0",
+     "answer": [
+      "q",
+      "-p"
+     ],
+     "answerKind": "tuple",
+     "explain": "顺时针 $90^\\circ$：$(x,y)\\to(y,-x)$。画草图看象限检查。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "点 $P({p},{q})$ 关于原点对称的点在",
+     "vars": {
+      "p": {
+       "choose": [
+        -7,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      "q": {
+       "choose": [
+        -7,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      }
+     },
+     "let": {
+      "np": "-p",
+      "nq": "-q",
+      "Q": "p<0 and q<0 ? 1 : (p>0 and q<0 ? 2 : (p>0 and q>0 ? 3 : 4))",
+      "Q2": "mod(Q,4)+1",
+      "Q3": "mod(Q+1,4)+1"
+     },
+     "choices": [
+      "第{Q:cn}象限",
+      "第{Q2:cn}象限",
+      "第{Q3:cn}象限"
+     ],
+     "explain": "对称点是 $({np},{nq})$，再看横纵坐标的正负。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "点 $A({x},{y})$ 绕点 $B({m},{n})$ 逆时针旋转 $90^\\circ$ 后得到的点的坐标是 (____, ____)",
+     "vars": {
+      "x": [
+       -5,
+       5
+      ],
+      "y": [
+       -5,
+       5
+      ],
+      "m": [
+       -3,
+       3
+      ],
+      "n": [
+       -3,
+       3
+      ]
+     },
+     "where": "x != m or y != n",
+     "let": {
+      "dx": "x-m",
+      "dy": "y-n",
+      "ndy": "n-y"
+     },
+     "answer": [
+      "m-(y-n)",
+      "n+(x-m)"
+     ],
+     "answerKind": "tuple",
+     "explain": "把 $B$ 看成临时原点：$A$ 相对 $B$ 是 $({dx},{dy})$，逆时针转 $90^\\circ$ 变成 $({ndy},{dx})$，再加回 $B$ 的坐标。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "原点"
+    ],
+    "any": [
+     "对称",
+     "旋转"
+    ],
+    "nums": "any"
+   }
+  }
+ }
+}

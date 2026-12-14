@@ -1,0 +1,1454 @@
+{
+ "unit": "g8au01",
+ "points": {
+  "g8au01p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：把三角形“压扁”",
+     "body": "拖动顶点 $C$，慢慢往底边 $AB$ 上压，同时盯着三条边的长度。\n\n你会看到：$C$ 离 $AB$ 越近，$AC+CB$ 就越接近 $AB$；等 $C$ 正好压到 $AB$ 上，$AC+CB=AB$，三角形被压成了一条线段，**不再是三角形**。\n\n再把 $C$ 往上拉：不管拉到哪里，$AC+CB$ 总比 $AB$ 长一截。因为从 $A$ 到 $B$，直走（线段 $AB$）最短，绕道经过 $C$ 一定更长。\n\n所以三条线段要围成三角形，**两条较短边的和必须严格大于最长边**，“等于”只能得到一条线段。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       6,
+       0
+      ],
+      "C": [
+       2,
+       3
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "长度为 $3$ cm、$4$ cm、$7$ cm 的三根小棒，能围成三角形吗？",
+      "choices": [
+       "能",
+       "不能，因为 $3+4=7$，只能摆成一条线段",
+       "不能，因为 $7-4<3$"
+      ],
+      "answer": 1,
+      "explain": "较短两边的和 $3+4=7$ 恰好等于最长边，不是“大于”，三根小棒只能连成一条线段。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：边长里带字母",
+     "body": "**例** 三角形的三边长分别是 $3$、$1-2a$、$8$，求 $a$ 的取值范围。\n\n第一步，确定“第三边”：已知的两边是 $3$ 和 $8$，所以 $1-2a$ 是第三边。\n\n第二步，用三边关系：第三边大于两边之差、小于两边之和，$8-3<1-2a<8+3$，即 $5<1-2a<11$。\n\n第三步，解不等式组：$4<-2a<10$，两边同除以 $-2$，**不等号要改变方向**，得 $-5<a<-2$。\n\n**接着做**：如果 $a$ 是整数，$a$ 可以取哪些值？（先想一想）$-5<a<-2$ 中的整数是 $-4$ 和 $-3$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：拿错了两条边",
+     "body": "题目：长 $5$、$6$、$12$ 的三条线段能组成三角形吗？\n\n小华：$5+12=17>6$，所以能。\n\n**错在哪？** 他挑了“一长一短”两条边相加，这样当然大于剩下那条。三边关系要求的是**任意**两边之和都大于第三边，最容易不满足的是**两条短边之和与最长边**比较。\n\n正确做法：先找最长边 $12$，再算两条短边 $5+6=11$。因为 $11<12$，所以**不能**组成三角形。\n\n记住口诀：**短 + 短 > 长**，一次就判断完，既快又不会漏。",
+     "check": {
+      "type": "choice",
+      "stem": "下列三条线段，能组成三角形的是",
+      "choices": [
+       "$2,\\ 9,\\ 6$",
+       "$4,\\ 5,\\ 10$",
+       "$6,\\ 7,\\ 12$",
+       "$1,\\ 1,\\ 2$"
+      ],
+      "answer": 2,
+      "explain": "看“短+短>长”：$2+6<9$，$4+5<10$，$6+7=13>12$，$1+1=2$ 不大于 $2$。只有第三组可以。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "现有长 $3$ cm 和 $8$ cm 的两根木棒，要再选一根钉成一个三角形框架，应选取的木棒长是",
+     "choices": [
+      "$4$ cm",
+      "$5$ cm",
+      "$10$ cm",
+      "$12$ cm"
+     ],
+     "answer": 2,
+     "explain": "第三边要满足 $8-3<x<8+3$，即 $5<x<11$，只有 $10$ cm 符合。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "三角形任意两边之差小于第三边。",
+      "等边三角形是特殊的等腰三角形。",
+      "有两条边相等的三角形叫做等边三角形。",
+      "长为 $2$、$3$、$5$ 的三条线段能组成三角形。"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "explain": "有两边相等的是等腰三角形，三边都相等才是等边三角形；$2+3=5$，不大于 $5$，不能组成三角形。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "三角形的两边长分别为 $5$ 和 $9$，则第三边 $x$ 的取值范围是 ____ $<x<$ ____",
+     "answer": "4,14",
+     "answerKind": "tuple",
+     "explain": "第三边大于两边之差 $9-5=4$，小于两边之和 $9+5=14$。",
+     "difficulty": 1,
+     "verify": "[9-5, 9+5]"
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "三角形的三边长分别为 $4$、$9$、$x$，若这个三角形的周长是偶数，则 $x$ 的所有可能值为 ____（用逗号隔开）",
+     "answer": "7,9,11",
+     "answerKind": "set",
+     "explain": "由三边关系 $5<x<13$；周长 $13+x$ 是偶数，$x$ 必须是奇数，所以 $x=7,9,11$。",
+     "difficulty": 2,
+     "verify": "[7,9,11]"
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "等腰三角形的周长为 $20$，其中一边长为 $6$，则另外两边的长是",
+     "choices": [
+      "$6,\\ 8$",
+      "$7,\\ 7$",
+      "$6,\\ 8$ 或 $7,\\ 7$",
+      "$8,\\ 8$"
+     ],
+     "answer": 2,
+     "explain": "若 $6$ 是腰，底边为 $20-12=8$，$6+6>8$，成立；若 $6$ 是底边，腰为 $(20-6)\\div2=7$，成立。两种都可以。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知三角形的两边长分别为 $3$ 和 $5$，第三边长为 $c$，化简 $|c-2|+|c-9|=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "explain": "由三边关系 $2<c<8$，所以 $c-2>0$，$c-9<0$。原式 $=(c-2)+(9-c)=7$。",
+     "difficulty": 3,
+     "verify": "7"
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "填空",
+     "stem": "把三角形已知的两边与第三边 $x$ 的取值范围连起来。",
+     "left": [
+      "两边为 $3$ 和 $5$",
+      "两边为 $4$ 和 $4$",
+      "两边为 $2$ 和 $7$"
+     ],
+     "right": [
+      "$5<x<9$",
+      "$2<x<8$",
+      "$0<x<8$",
+      "$3<x<5$"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "第三边大于两边之差、小于两边之和：$5-3=2$、$5+3=8$；$4-4=0$、$4+4=8$；$7-2=5$、$7+2=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "用一根长 $18$ cm 的细铁丝围成一个等腰三角形，设腰长为 $x$ cm，底边长为 $y$ cm。",
+     "parts": [
+      {
+       "stem": "(1) 用含 $x$ 的式子表示 $y$：$y=$ ____",
+       "type": "fill",
+       "answer": "18-2*x",
+       "answerKind": "expr",
+       "verify": "18-2*x"
+      },
+      {
+       "stem": "(2) $x$ 的取值范围是 ____（写成区间）",
+       "type": "fill",
+       "answer": "(9/2,9)",
+       "answerKind": "interval"
+      },
+      {
+       "stem": "(3) 如果三边长都是整数，这样的等腰三角形共有 ____ 个",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "4"
+      }
+     ],
+     "answer": [
+      "18-2*x",
+      "(9/2,9)",
+      "4"
+     ],
+     "explain": "(1) $2x+y=18$，$y=18-2x$。(2) 底边为正：$18-2x>0$，$x<9$；两腰之和大于底边：$2x>18-2x$，$x>4.5$。(3) $x=5,6,7,8$，共 4 个。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若长为 $x$、$x+3$、$2x$ 的三条线段能组成三角形，则 $x$ 的取值范围是 ____",
+     "answer": "(3/2,+∞)",
+     "answerKind": "interval",
+     "explain": "需要三个不等式都成立：$x+(x+3)>2x$ 恒成立；$x+2x>x+3$ 得 $x>\\frac32$；$(x+3)+2x>x$ 在 $x>0$ 时成立。所以 $x>\\frac32$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "三边长都是整数、周长为 $12$ 且最长边为 $5$ 的三角形共有",
+     "choices": [
+      "$1$ 个",
+      "$2$ 个",
+      "$3$ 个",
+      "$4$ 个"
+     ],
+     "answer": 1,
+     "explain": "另两边之和为 $7$，且每边都不超过 $5$：可以是 $2,5$ 或 $3,4$。检验：$2+5>5$，$3+4>5$，都能组成三角形，共 2 个。",
+     "difficulty": 2,
+     "verify": "2",
+     "choiceValues": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "judge",
+     "stem": "长为 ${a}$、${b}$、${c}$ 的三条线段能组成三角形。",
+     "vars": {
+      "a": [
+       2,
+       12
+      ],
+      "b": [
+       2,
+       12
+      ],
+      "c": [
+       2,
+       12
+      ]
+     },
+     "truth": "a+b>c and a+c>b and b+c>a",
+     "explain": "找出最长的一条，看另外两条的和是否大于它。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "三角形的两边长分别为 ${a}$ 和 ${b}$，则它的周长 $L$ 的取值范围是 ____ $<L<$ ____",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       10,
+       16
+      ]
+     },
+     "answer": [
+      "2*b",
+      "2*(a+b)"
+     ],
+     "answerKind": "tuple",
+     "explain": "第三边在 ${b}-{a}$ 与 ${b}+{a}$ 之间，再加上 ${a}+{b}$ 就是周长的范围。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "等腰三角形的两边长分别为 ${a}$ 和 ${b}$，则它的周长是 ____",
+     "vars": {
+      "a": [
+       2,
+       7
+      ],
+      "d": [
+       0,
+       6
+      ]
+     },
+     "let": {
+      "b": "2*a+d"
+     },
+     "answer": "2*b+a",
+     "answerKind": "number",
+     "explain": "若腰为 ${a}$，则 ${a}+{a}\\le{b}$，不能组成三角形；所以腰为 ${b}$，周长 $={b}+{b}+{a}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "用长 ${a}$ cm 和 ${b}$ cm 的两根小棒，再从下面选一根围成三角形，应选（单位：cm）",
+     "vars": {
+      "a": [
+       3,
+       9
+      ],
+      "b": [
+       10,
+       15
+      ],
+      "k": [
+       1,
+       5
+      ]
+     },
+     "let": {
+      "c": "b-a+k"
+     },
+     "choices": [
+      "=c",
+      "=a+b",
+      "=b-a",
+      "=a+b+2"
+     ],
+     "explain": "第三根要大于 ${b}-{a}$ 且小于 ${b}+{a}$，等于两边之差或两边之和都不行。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "三角形",
+     "第三边|三条边|三边|两边"
+    ],
+    "none": [
+     "面积",
+     "度",
+     "°",
+     "全等",
+     "相似",
+     "直角",
+     "角平分线",
+     "中线"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au01p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：高跑到哪里去了",
+     "body": "图中画出了三角形的三条高。先让三个角都是锐角，你会看到三条高都在三角形**内部**，交于形内一点。\n\n拖动顶点 $C$ 往左，让 $\\angle A$ 慢慢变大：等 $\\angle A=90^\\circ$ 时，有两条高就是两条直角边，三条高交在**直角顶点** $A$ 上。\n\n继续往左拖，$\\angle A$ 变成钝角：从 $B$、$C$ 出发的两条高的垂足跑到了边的**延长线**上，高落在三角形外面，三条高所在直线交于**形外**一点。\n\n所以画高时不要只盯着对边本身：高是向对边**所在直线**作垂线，钝角三角形要先把边延长。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       6,
+       0
+      ],
+      "C": [
+       2,
+       4
+      ],
+      "show": [
+       "altitude"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "一个三角形三条高的交点恰好是它的一个顶点，这个三角形是",
+      "choices": [
+       "锐角三角形",
+       "直角三角形",
+       "钝角三角形",
+       "不能确定"
+      ],
+      "answer": 1,
+      "explain": "只有直角三角形中，两条直角边本身就是高，三条高交于直角顶点。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：中线一刀切出两块一样大的面积",
+     "body": "**例** 在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，$E$ 是 $AD$ 的中点，连接 $BE$、$CE$。若 $\\triangle ABC$ 的面积是 $16$，求 $\\triangle BCE$ 的面积。\n\n第一步：$AD$ 是 $\\triangle ABC$ 的中线，$S_{\\triangle ABD}=S_{\\triangle ACD}=8$。（等底 $BD=CD$，同高）\n\n第二步：在 $\\triangle ABD$ 中，$BE$ 是 $AD$ 边上的中线，$S_{\\triangle BDE}=\\frac12\\times8=4$；同理 $S_{\\triangle CDE}=4$。\n\n第三步：$S_{\\triangle BCE}=4+4=8$。\n\n**接着做**：再取 $CE$ 的中点 $F$，连接 $BF$，$\\triangle BEF$ 的面积是多少？（先想一想）$BF$ 是 $\\triangle BCE$ 的中线，所以面积是 $\\frac12\\times8=4$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：钝角三角形的高画在哪",
+     "body": "题目：$\\triangle ABC$ 中 $\\angle B$ 是钝角，$BC=4$，$BC$ 边上的高是 $5$，求面积。\n\n小林：“$\\angle B$ 是钝角，从 $A$ 往 $BC$ 作垂线，垂足落不到 $BC$ 上，所以 $BC$ 边上**没有高**，没法算。”\n\n**错在哪？** 高是从顶点向对边**所在的直线**作垂线。延长 $CB$，过 $A$ 作 $AD\\perp CB$ 的延长线于 $D$，$AD$ 就是 $BC$ 边上的高，只是它在三角形外部。\n\n正确：$S=\\frac12\\times BC\\times AD=\\frac12\\times4\\times5=10$。\n\n另一个易混点：三角形的**角平分线是线段**（从顶点到对边），而角的平分线是**射线**，两者不要混为一谈。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\triangle ABC$ 中 $\\angle C$ 是钝角，$AC=6$，$AC$ 边上的高 $BD=3$，则 $\\triangle ABC$ 的面积是 ____",
+      "answer": "9",
+      "answerKind": "number",
+      "verify": "Rational(1,2)*6*3",
+      "explain": "高 $BD$ 在三角形外部，但面积照样是 $\\frac12\\times AC\\times BD=\\frac12\\times6\\times3=9$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下列生活中的做法，**没有**利用三角形稳定性的是",
+     "choices": [
+      "自行车的三角形车架",
+      "起重机的三角形吊臂",
+      "用平行四边形做成的伸缩门",
+      "屋顶的人字形支架"
+     ],
+     "answer": 2,
+     "explain": "伸缩门正是利用了四边形**容易变形**的特点，能拉开、能收拢；其余三个都利用了三角形的稳定性。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "三角形的角平分线是一条射线。",
+      "三角形的三条中线交于一点。",
+      "直角三角形只有一条高。",
+      "钝角三角形有两条高在三角形外部。"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "三角形的角平分线是线段；直角三角形也有三条高，其中两条就是直角边；钝角三角形中，钝角两边上的高都在形外。",
+     "difficulty": 2
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$AD$ 是 $\\triangle ABC$ 的角平分线，$\\angle BAD=35^\\circ$，则 $\\angle BAC=$ ____ $^\\circ$",
+     "answer": "70",
+     "answerKind": "number",
+     "explain": "角平分线把 $\\angle BAC$ 分成相等的两份，$\\angle BAC=2\\times35^\\circ=70^\\circ$。",
+     "difficulty": 1,
+     "verify": "2*35"
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=6$，$BC=8$，$AB=10$，则 $AB$ 边上的高为 ____",
+     "answer": "24/5",
+     "answerKind": "number",
+     "explain": "面积 $=\\frac12\\times6\\times8=24$；又面积 $=\\frac12\\times AB\\times h=5h$，所以 $h=\\frac{24}{5}$。这叫“等积法”。",
+     "difficulty": 2,
+     "verify": "Rational(6*8,10)"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$AD$ 是 $\\triangle ABC$ 的中线，$DE$ 是 $\\triangle ADC$ 的中线，$\\triangle ABC$ 的面积为 $24$，则 $\\triangle ADE$ 的面积为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "explain": "$S_{\\triangle ADC}=\\frac12\\times24=12$，$DE$ 是 $\\triangle ADC$ 的中线，$S_{\\triangle ADE}=\\frac12\\times12=6$。",
+     "difficulty": 2,
+     "verify": "24/4"
+    },
+    {
+     "id": "r6",
+     "type": "grid",
+     "style": "操作",
+     "stem": "在网格中画出 $\\triangle ABC$ 中 $BC$ 边上的高 $AD$ 和 $AB$ 边上的中线 $CE$（只画这两条线段）。",
+     "grid": {
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       0,
+       6
+      ]
+     },
+     "answer": {
+      "kind": "segment",
+      "segments": [
+       [
+        "A",
+        [
+         3,
+         1
+        ]
+       ],
+       [
+        "C",
+        [
+         2,
+         3
+        ]
+       ]
+      ]
+     },
+     "explain": "$BC$ 是水平的，从 $A$ 竖直向下画到 $(3,1)$ 就是高；$AB$ 的中点是 $\\left(\\frac{1+3}{2},\\frac{1+5}{2}\\right)=(2,3)$，连接 $C$ 和它就是中线。",
+     "difficulty": 2,
+     "given": {
+      "points": [
+       {
+        "name": "A",
+        "at": [
+         3,
+         5
+        ]
+       },
+       {
+        "name": "B",
+        "at": [
+         1,
+         1
+        ]
+       },
+       {
+        "name": "C",
+        "at": [
+         7,
+         1
+        ]
+       }
+      ],
+      "polygons": [
+       [
+        "A",
+        "B",
+        "C"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，$AB=6$，$AC=8$，$BD$ 是 $AC$ 边上的高，$CE$ 是 $AB$ 边上的高，$BD=3$。",
+     "parts": [
+      {
+       "stem": "(1) $\\triangle ABC$ 的面积是 ____",
+       "type": "fill",
+       "answer": "12",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*8*3"
+      },
+      {
+       "stem": "(2) $CE=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "2*12/6"
+      },
+      {
+       "stem": "(3) 若 $\\angle BAC$ 是钝角，垂足 $D$ 在",
+       "type": "choice",
+       "choices": [
+        "线段 $AC$ 上",
+        "$CA$ 的延长线上（点 $A$ 的外侧）",
+        "$AC$ 的延长线上（点 $C$ 的外侧）"
+       ],
+       "answer": 1
+      }
+     ],
+     "answer": [
+      "12",
+      "4",
+      1
+     ],
+     "explain": "(1) $S=\\frac12\\times AC\\times BD=12$。(2) 换一条底：$\\frac12\\times AB\\times CE=12$，$CE=4$。(3) $\\angle A$ 是钝角时，从 $B$ 向直线 $AC$ 作垂线，垂足落在 $CA$ 延长线上、点 $A$ 的外侧。",
+     "difficulty": 3
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$E$ 是 $AD$ 的中点，连接 $BE$、$CE$，点 $F$ 在 $CE$ 上且 $CF=2EF$。若 $\\triangle ABC$ 的面积为 $12$，则 $\\triangle BEF$ 的面积为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "explain": "$S_{\\triangle BDE}=\\frac12S_{\\triangle ABD}=3$，$S_{\\triangle CDE}=3$，所以 $S_{\\triangle BCE}=6$。$EF=\\frac13CE$，$\\triangle BEF$ 与 $\\triangle BCE$ 同高，面积是它的 $\\frac13$，为 $2$。",
+     "difficulty": 3,
+     "verify": "Rational(12,2)/3"
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "选择",
+     "stem": "关于三角形的高、中线和角平分线，下列说法正确的是（填序号）",
+     "choices": [
+      "三角形的三条中线都在三角形内部",
+      "三角形的三条高都在三角形内部",
+      "三角形的一条中线把它分成面积相等的两部分",
+      "三角形的中线、角平分线、高都是线段",
+      "任何三角形中，至少有一条高在三角形内部"
+     ],
+     "answer": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "explain": "钝角三角形有两条高在形外，所以第二句错；但最长边上的高总在形内，所以最后一句对。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$BE$ 是 $\\triangle ABC$ 的中线，$AE=4.5$，那么 $AC$ 的长是 ____",
+     "answer": "9",
+     "answerKind": "number",
+     "explain": "$BE$ 是 $AC$ 边上的中线，$E$ 是 $AC$ 的中点，$AC=2AE=9$。",
+     "difficulty": 1,
+     "verify": "2*Rational(9,2)"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$AD$ 是 $\\triangle ABC$ 的中线，$\\triangle ABC$ 的面积为 ${s}$，则 $\\triangle ABD$ 的面积为 ____",
+     "vars": {
+      "k": [
+       3,
+       30
+      ]
+     },
+     "let": {
+      "s": "2*k"
+     },
+     "answer": "k",
+     "answerKind": "number",
+     "explain": "中线把三角形分成等底同高的两个三角形，面积各占一半。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "直角三角形的两条直角边长分别为 ${a}$ 和 ${b}$，斜边长为 ${c}$，则斜边上的高为 ____",
+     "vars": {
+      "i": {
+       "choose": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      "k": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "a": "k*(i==0 ? 3 : (i==1 ? 5 : (i==2 ? 8 : 7)))",
+      "b": "k*(i==0 ? 4 : (i==1 ? 12 : (i==2 ? 15 : 24)))",
+      "c": "k*(i==0 ? 5 : (i==1 ? 13 : (i==2 ? 17 : 25)))"
+     },
+     "answer": "a*b/c",
+     "answerKind": "number",
+     "explain": "等积法：$\\frac12\\times{a}\\times{b}=\\frac12\\times{c}\\times h$，所以 $h=\\frac{{a}\\times{b}}{{c}}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "在 $\\triangle ABC$ 中，$D$ 是 $BC$ 的中点，$E$ 是 $AD$ 的中点，$F$ 是 $CE$ 的中点。若 $\\triangle ABC$ 的面积为 ${s}$，则 $\\triangle BEF$ 的面积为 ____",
+     "vars": {
+      "k": [
+       2,
+       15
+      ]
+     },
+     "let": {
+      "s": "4*k"
+     },
+     "answer": "s/4",
+     "answerKind": "number",
+     "explain": "$S_{\\triangle BCE}=\\frac12S_{\\triangle ABC}$，$BF$ 是 $\\triangle BCE$ 的中线，$S_{\\triangle BEF}=\\frac12S_{\\triangle BCE}=\\frac14S_{\\triangle ABC}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle A={a}^\\circ$，$\\angle B={b}^\\circ$，它的三条高所在直线的交点在",
+     "vars": {
+      "a": [
+       20,
+       80
+      ],
+      "b": {
+       "choose": [
+        25,
+        30,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        90,
+        95,
+        100,
+        110
+       ]
+      }
+     },
+     "where": "a+b<170",
+     "let": {
+      "m": "max(a,b,180-a-b)",
+      "k": "m<90 ? 0 : (m==90 ? 1 : 2)",
+      "r1": "k==0 ? \"三角形内部\" : (k==1 ? \"直角顶点处\" : \"三角形外部\")",
+      "r2": "k==0 ? \"三角形外部\" : \"三角形内部\"",
+      "r3": "k==2 ? \"直角顶点处\" : (k==1 ? \"三角形外部\" : \"直角顶点处\")"
+     },
+     "choices": [
+      "{r1}",
+      "{r2}",
+      "{r3}"
+     ],
+     "mathChoices": false,
+     "explain": "先求出第三个角，看最大角是锐角、直角还是钝角。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "三角形",
+     "中线|高线|角平分线|边上的高"
+    ],
+    "none": [
+     "全等",
+     "相似",
+     "垂直平分线",
+     "距离相等",
+     "≌"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au01p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：三个角撕下来拼一拼",
+     "body": "随便拖动三个顶点，把三角形变得又瘦又长，或者又矮又胖，同时看三个内角的度数。\n\n你会看到：一个角变大，别的角就跟着变小，三个角的**和始终是 $180^\\circ$**。打开“撕拼”，把三个角剪下来拼在一起，它们正好拼成一个**平角**。\n\n为什么一定是平角？过顶点作对边的平行线，两旁的角分别和另外两个内角是内错角，三个角就被“搬”到同一个顶点上排成一条直线。\n\n所以：知道两个角，第三个角就定了；一个三角形里最多只能有一个直角或钝角。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       6,
+       0
+      ],
+      "C": [
+       2,
+       4
+      ],
+      "show": [
+       "angles",
+       "sum"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "一个三角形的两个内角分别是 $47^\\circ$ 和 $68^\\circ$，第三个内角是 ____ $^\\circ$",
+      "answer": "65",
+      "answerKind": "number",
+      "verify": "180-47-68",
+      "explain": "$180^\\circ-47^\\circ-68^\\circ=65^\\circ$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：“8 字形”里的角",
+     "body": "**例** 线段 $AD$ 与 $BC$ 相交于点 $O$，连接 $AB$、$CD$。已知 $\\angle A=45^\\circ$，$\\angle B=55^\\circ$，$\\angle C=60^\\circ$，求 $\\angle D$。\n\n第一步：在 $\\triangle AOB$ 中，$\\angle AOB=180^\\circ-\\angle A-\\angle B$。\n\n第二步：在 $\\triangle COD$ 中，$\\angle COD=180^\\circ-\\angle C-\\angle D$。\n\n第三步：$\\angle AOB=\\angle COD$（对顶角相等），所以 $\\angle A+\\angle B=\\angle C+\\angle D$，即 $45^\\circ+55^\\circ=60^\\circ+\\angle D$，$\\angle D=40^\\circ$。\n\n**接着做**：“飞镖形”中，点 $D$ 在 $\\triangle ABC$ 内部，$\\angle A=60^\\circ$，$\\angle ABD=25^\\circ$，$\\angle ACD=30^\\circ$，求 $\\angle BDC$。（先想一想）延长 $BD$ 交 $AC$ 于 $E$，用两次外角：$\\angle BDC=\\angle A+\\angle ABD+\\angle ACD=115^\\circ$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：把外角当成了内角",
+     "body": "题目：$\\angle ACD$ 是 $\\triangle ABC$ 的外角，$\\angle ACD=120^\\circ$，$\\angle A=50^\\circ$，求 $\\angle B$。\n\n小军：$\\angle B=180^\\circ-120^\\circ-50^\\circ=10^\\circ$。\n\n**错在哪？** 他把外角 $\\angle ACD$ 当成了三角形的内角去用内角和。$\\angle ACD$ 在三角形外面，它和内角 $\\angle ACB$ 互补。\n\n正确做法一：外角等于与它不相邻的两个内角的和，$\\angle B=120^\\circ-50^\\circ=70^\\circ$。\n\n正确做法二：$\\angle ACB=180^\\circ-120^\\circ=60^\\circ$，$\\angle B=180^\\circ-50^\\circ-60^\\circ=70^\\circ$。\n\n两种算法结果一样，做完可以互相检验。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\angle ACD$ 是 $\\triangle ABC$ 的外角，$\\angle ACD=135^\\circ$，$\\angle B=2\\angle A$，则 $\\angle A=$ ____ $^\\circ$",
+      "answer": "45",
+      "answerKind": "number",
+      "verify": "Rational(135,3)",
+      "explain": "$\\angle A+\\angle B=135^\\circ$，即 $3\\angle A=135^\\circ$，$\\angle A=45^\\circ$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "直角三角形 $ABC$ 中，$\\angle A$ 是直角，并且 $\\angle B$ 是 $\\angle C$ 的 $2$ 倍，那么 $\\angle C$ 等于 ____ $^\\circ$",
+     "answer": "30",
+     "answerKind": "number",
+     "explain": "$\\angle B+\\angle C=90^\\circ$，$3\\angle C=90^\\circ$，$\\angle C=30^\\circ$。",
+     "difficulty": 1,
+     "verify": "90/3"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "一个三角形中，有一个外角等于与它相邻的内角，这个三角形是",
+     "choices": [
+      "锐角三角形",
+      "直角三角形",
+      "钝角三角形",
+      "无法确定"
+     ],
+     "answer": 1,
+     "explain": "外角与相邻内角互补，又相等，所以都是 $90^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "一个三角形中至少有两个锐角。",
+      "三角形的一个外角大于任何一个内角。",
+      "三角形的三个外角（每个顶点取一个）之和是 $360^\\circ$。",
+      "钝角三角形的两个锐角之和小于 $90^\\circ$。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "外角只大于与它**不相邻**的内角；钝角三角形中外角可能比相邻的钝角小。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "三角形三个内角的度数之比是 $2:3:4$，则它最大的外角是 ____ $^\\circ$",
+     "answer": "140",
+     "answerKind": "number",
+     "explain": "三个内角是 $40^\\circ$、$60^\\circ$、$80^\\circ$。最小内角处的外角最大：$180^\\circ-40^\\circ=140^\\circ$。",
+     "difficulty": 2,
+     "verify": "180-180*2/9"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle B=40^\\circ$，$\\angle C=60^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，则 $\\angle ADC=$ ____ $^\\circ$",
+     "answer": "80",
+     "answerKind": "number",
+     "explain": "$\\angle BAC=80^\\circ$，$\\angle BAD=40^\\circ$。$\\angle ADC$ 是 $\\triangle ABD$ 的外角，$\\angle ADC=\\angle B+\\angle BAD=80^\\circ$。",
+     "difficulty": 2,
+     "verify": "40+(180-40-60)/2"
+    },
+    {
+     "id": "r6",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，$BE$ 是 $AC$ 边上的高，$CF$ 是 $AB$ 边上的高，$BE$、$CF$ 相交于点 $H$（三个内角都是锐角），$\\angle A=65^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) $\\angle ABE=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "25",
+       "answerKind": "number",
+       "verify": "90-65"
+      },
+      {
+       "stem": "(2) $\\angle BHC=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "115",
+       "answerKind": "number",
+       "verify": "90+25"
+      },
+      {
+       "stem": "(3) 若 $\\angle ABC=70^\\circ$，则 $\\angle HCB=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "20",
+       "answerKind": "number",
+       "verify": "90-70"
+      }
+     ],
+     "answer": [
+      "25",
+      "115",
+      "20"
+     ],
+     "explain": "(1) 在 Rt$\\triangle ABE$ 中，$\\angle ABE=90^\\circ-65^\\circ$。(2) $\\angle BHC$ 是 $\\triangle BFH$ 的外角，$=\\angle BFH+\\angle FBH=90^\\circ+25^\\circ$。(3) 在 Rt$\\triangle BCF$ 中，$\\angle HCB=90^\\circ-70^\\circ$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "下列条件中，**不能**判定 $\\triangle ABC$ 是直角三角形的是",
+     "choices": [
+      "$\\angle A+\\angle B=\\angle C$",
+      "$\\angle A:\\angle B:\\angle C=1:2:3$",
+      "$\\angle A=2\\angle B=3\\angle C$",
+      "$\\angle A=\\angle B=\\frac12\\angle C$"
+     ],
+     "answer": 2,
+     "explain": "第三个：设 $\\angle C=2k$，则 $\\angle B=3k$，$\\angle A=6k$，$11k=180^\\circ$，最大角 $6k\\approx98^\\circ$，是钝角三角形。其余三个都能算出一个角是 $90^\\circ$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle A=50^\\circ$，点 $D$、$E$ 分别在 $AB$、$AC$ 上，将 $\\triangle ADE$ 沿 $DE$ 折叠，点 $A$ 落在三角形内部的点 $A'$ 处，则 $\\angle BDA'+\\angle CEA'=$ ____ $^\\circ$",
+     "answer": "100",
+     "answerKind": "number",
+     "explain": "$\\angle ADE+\\angle AED=130^\\circ$，折叠后 $\\angle ADA'+\\angle AEA'=260^\\circ$。两个平角共 $360^\\circ$，所以所求 $=360^\\circ-260^\\circ=100^\\circ$，正好是 $2\\angle A$。",
+     "difficulty": 3,
+     "verify": "2*50"
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\triangle ABC$ 的外角 $\\angle CBD$ 和 $\\angle BCE$ 的平分线相交于点 $P$，$\\angle A=64^\\circ$，则 $\\angle BPC=$ ____ $^\\circ$",
+     "answer": "58",
+     "answerKind": "number",
+     "explain": "两个外角之和 $=360^\\circ-(\\angle ABC+\\angle ACB)=180^\\circ+64^\\circ=244^\\circ$，各取一半共 $122^\\circ$，$\\angle BPC=180^\\circ-122^\\circ=58^\\circ$，即 $90^\\circ-\\frac12\\angle A$。",
+     "difficulty": 3,
+     "verify": "90-64/2"
+    },
+    {
+     "id": "r10",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "如图，已知 $\\triangle ABC$。求证：$\\angle A+\\angle B+\\angle C=180^\\circ$（$\\angle BAC$ 记作 $\\angle A$）。把步骤排好，并选出理由。",
+     "steps": [
+      "过点 $A$ 作直线 $DE\\parallel BC$",
+      "$\\therefore\\angle DAB=\\angle B$",
+      "$\\angle EAC=\\angle C$",
+      "$\\because\\angle DAB+\\angle BAC+\\angle EAC=180^\\circ$",
+      "$\\therefore\\angle B+\\angle BAC+\\angle C=180^\\circ$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "作平行线把三个角“搬”到点 $A$ 处，拼成平角。",
+     "difficulty": 2,
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "过直线外一点有且只有一条直线与已知直线平行",
+       "两直线平行，内错角相等",
+       "两直线平行，同位角相等",
+       "平角的定义",
+       "等量代换"
+      ],
+      "answer": [
+       0,
+       1,
+       1,
+       3,
+       4
+      ]
+     },
+     "svg": "<svg viewBox=\"0 0 240 156\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"106.0\" y1=\"22.0\" x2=\"50.0\" y2=\"134.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"50.0\" y1=\"134.0\" x2=\"218.0\" y2=\"134.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"218.0\" y1=\"134.0\" x2=\"106.0\" y2=\"22.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"22.0\" x2=\"218.0\" y2=\"22.0\" stroke=\"#333\" stroke-width=\"1.8\"/><circle cx=\"106.0\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"101.0\" y=\"14.0\" fill=\"#333\">A</text><circle cx=\"50.0\" cy=\"134.0\" r=\"2.2\" fill=\"#333\"/><text x=\"35.8\" y=\"148.2\" fill=\"#333\">B</text><circle cx=\"218.0\" cy=\"134.0\" r=\"2.2\" fill=\"#333\"/><text x=\"222.2\" y=\"148.2\" fill=\"#333\">C</text><circle cx=\"22.0\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"17.0\" y=\"14.0\" fill=\"#333\">D</text><circle cx=\"218.0\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"213.0\" y=\"14.0\" fill=\"#333\">E</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\angle ACD$ 是 $\\triangle ABC$ 的外角，$\\angle ACD={e}^\\circ$，$\\angle A={a}^\\circ$，则 $\\angle B=$ ____ $^\\circ$",
+     "vars": {
+      "a": [
+       20,
+       80
+      ],
+      "b": [
+       20,
+       80
+      ]
+     },
+     "let": {
+      "e": "a+b"
+     },
+     "answer": "b",
+     "answerKind": "number",
+     "explain": "外角等于与它不相邻的两个内角的和：$\\angle B={e}^\\circ-{a}^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "三角形三个内角的度数之比是 ${p}:{q}:{r}$，则这个三角形最小的外角是 ____ $^\\circ$",
+     "vars": {
+      "s": {
+       "choose": [
+        6,
+        9,
+        10,
+        12,
+        15,
+        18
+       ]
+      },
+      "p": [
+       1,
+       6
+      ],
+      "q": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "r": "s-p-q"
+     },
+     "where": "r >= 1",
+     "answer": "180-180*max(p,q,r)/s",
+     "answerKind": "number",
+     "explain": "先按比例求出最大的内角，最小的外角在最大内角旁边，二者互补。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle ABC$ 的平分线与外角 $\\angle ACD$ 的平分线相交于点 $E$，$\\angle A={a}^\\circ$，则 $\\angle E=$ ____ $^\\circ$",
+     "vars": {
+      "h": [
+       15,
+       60
+      ]
+     },
+     "let": {
+      "a": "2*h"
+     },
+     "answer": "h",
+     "answerKind": "number",
+     "explain": "$\\angle ACD=\\angle A+\\angle ABC$，两边取一半：$\\angle ECD=\\frac12\\angle A+\\angle EBC$；又 $\\angle ECD=\\angle E+\\angle EBC$，所以 $\\angle E=\\frac12\\angle A$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "judge",
+     "stem": "在 $\\triangle ABC$ 中，若 $\\angle A={a}^\\circ$，$\\angle B={b}^\\circ$，则 $\\triangle ABC$ 是钝角三角形。",
+     "vars": {
+      "a": [
+       15,
+       100
+      ],
+      "b": [
+       15,
+       100
+      ]
+     },
+     "where": "a+b<170",
+     "truth": "max(a,b,180-a-b) > 90",
+     "explain": "先算出 $\\angle C=180^\\circ-{a}^\\circ-{b}^\\circ$，再看最大的角是否超过 $90^\\circ$。",
+     "difficulty": 1
+    }
+   ],
+   "match": {
+    "all": [
+     "三角形",
+     "内角|外角|度|°"
+    ],
+    "none": [
+     "边形",
+     "面积",
+     "全等",
+     "相似",
+     "≌"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au01p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：五边形的角加起来是多少",
+     "body": "拖动五边形的任意一个顶点，把它拉得歪歪扭扭（但别让边交叉），盯着五个内角的和。\n\n你会看到：每个角都在变，**和却一直是 $540^\\circ$**。打开对角线：从一个顶点出发能连出 $2$ 条对角线，把五边形切成 $3$ 个三角形，$3\\times180^\\circ=540^\\circ$。\n\n再想想六边形：一个顶点出发连 $3$ 条对角线，切成 $4$ 个三角形，内角和 $720^\\circ$。规律是：$n$ 边形切成 $(n-2)$ 个三角形，内角和 $(n-2)\\times180^\\circ$。\n\n边数每多 $1$，内角和就多 $180^\\circ$；而外角和不管几边形都是 $360^\\circ$。",
+     "explore": {
+      "kind": "polygon",
+      "type": "free",
+      "n": 5,
+      "show": [
+       "angles",
+       "sum",
+       "diagonals"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "七边形的内角和是 ____ $^\\circ$",
+      "answer": "900",
+      "answerKind": "number",
+      "verify": "(7-2)*180",
+      "explain": "$(7-2)\\times180^\\circ=900^\\circ$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：从内角和外角的关系求边数",
+     "body": "**例** 一个正多边形的每个内角都比它相邻的外角大 $100^\\circ$，它是几边形？\n\n第一步，设未知数：设每个内角为 $x^\\circ$，相邻外角为 $(180-x)^\\circ$（内角与相邻外角互补）。\n\n第二步，列方程：$x-(180-x)=100$，解得 $x=140$，每个外角是 $40^\\circ$。\n\n第三步，用外角和求边数：正多边形的外角都相等，外角和 $360^\\circ$，边数 $=360\\div40=9$。\n\n用外角求边数比用内角和列方程更快，因为外角和与边数无关。\n\n**接着做**：这个正九边形一共有几条对角线？（先想一想）$\\frac{9\\times(9-3)}{2}=27$ 条。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：内角和不是随便哪个数",
+     "body": "题目：小明算一个多边形的内角和，得到 $1000^\\circ$，他说这是一个“约 $7.6$ 边形，四舍五入是 $8$ 边形”。\n\n**错在哪？** 内角和 $(n-2)\\times180^\\circ$ 一定是 $180^\\circ$ 的**整数倍**，$1000^\\circ$ 不是，说明他算错了，根本不存在内角和为 $1000^\\circ$ 的多边形。边数也不能“四舍五入”。\n\n这一点反过来很有用：如果小明**漏加了一个内角**才得到 $1000^\\circ$，那真正的内角和是比 $1000^\\circ$ 大、又最接近的 $180^\\circ$ 的倍数，即 $1080^\\circ$，漏掉的角是 $80^\\circ$（内角小于 $180^\\circ$），这是一个八边形。",
+     "check": {
+      "type": "fill",
+      "stem": "小红求一个多边形的内角和时，多加了一个外角，算得 $1350^\\circ$。这个多边形是 ____ 边形",
+      "answer": "9",
+      "answerKind": "number",
+      "verify": "7+2",
+      "explain": "$1350=7\\times180+90$，外角在 $0^\\circ$ 到 $180^\\circ$ 之间，所以内角和是 $1260^\\circ$，$n-2=7$，$n=9$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "从一个多边形的一个顶点出发，可以作 $5$ 条对角线，这个多边形是 ____ 边形",
+     "answer": "8",
+     "answerKind": "number",
+     "explain": "从一个顶点出发能作 $(n-3)$ 条对角线，$n-3=5$，$n=8$。",
+     "difficulty": 1,
+     "verify": "5+3"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下列正多边形中，每个内角都是 $108^\\circ$ 的是",
+     "choices": [
+      "正方形",
+      "正五边形",
+      "正六边形",
+      "正八边形"
+     ],
+     "answer": 1,
+     "explain": "正五边形每个外角是 $360^\\circ\\div5=72^\\circ$，内角 $180^\\circ-72^\\circ=108^\\circ$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "多边形的边数越多，它的外角和越大。",
+      "四边形的内角和与外角和相等。",
+      "正多边形的每个内角都相等。",
+      "一个多边形的内角和可以是 $1000^\\circ$。"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "外角和永远是 $360^\\circ$；四边形内角和也是 $360^\\circ$；内角和必须是 $180^\\circ$ 的整数倍。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "一个多边形的内角和与外角和的和是 $1800^\\circ$，这个多边形是 ____ 边形",
+     "answer": "10",
+     "answerKind": "number",
+     "explain": "内角和为 $1800^\\circ-360^\\circ=1440^\\circ$，$(n-2)\\times180=1440$，$n=10$。",
+     "difficulty": 2,
+     "verify": "1440/180+2"
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "一个正多边形的内角和为 $1260^\\circ$，则它的每个外角是",
+     "choices": [
+      "$30^\\circ$",
+      "$36^\\circ$",
+      "$40^\\circ$",
+      "$45^\\circ$"
+     ],
+     "answer": 2,
+     "explain": "$(n-2)\\times180=1260$，$n=9$，每个外角 $360^\\circ\\div9=40^\\circ$。",
+     "difficulty": 2,
+     "verify": "Rational(360,9)",
+     "choiceValues": [
+      "30",
+      "36",
+      "40",
+      "45"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "填空",
+     "stem": "一个多边形共有 $14$ 条对角线，它的内角和是 ____ $^\\circ$",
+     "answer": "900",
+     "answerKind": "number",
+     "explain": "$\\frac{n(n-3)}{2}=14$，$n(n-3)=28$，$n=7$，内角和 $5\\times180^\\circ=900^\\circ$。",
+     "difficulty": 2,
+     "verify": "(7-2)*180"
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "填空",
+     "stem": "把多边形和它的内角和连起来。",
+     "left": [
+      "五边形",
+      "六边形",
+      "八边形",
+      "十二边形"
+     ],
+     "right": [
+      "$720^\\circ$",
+      "$1800^\\circ$",
+      "$540^\\circ$",
+      "$1080^\\circ$",
+      "$900^\\circ$"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "用 $(n-2)\\times180^\\circ$：$3\\times180=540$，$4\\times180=720$，$6\\times180=1080$，$10\\times180=1800$。$900^\\circ$ 是七边形的，这里用不上。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "一个多边形除去一个内角后，其余各内角的和是 $2570^\\circ$，则除去的这个内角是 ____ $^\\circ$",
+     "answer": "130",
+     "answerKind": "number",
+     "explain": "内角和是 $180^\\circ$ 的倍数，且比 $2570^\\circ$ 大不到 $180^\\circ$：$15\\times180^\\circ=2700^\\circ$，所以除去的角是 $130^\\circ$（这是十七边形）。",
+     "difficulty": 3,
+     "verify": "15*180-2570"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "一个正多边形的每个内角都比它相邻外角的 $4$ 倍还多 $30^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) 它的每个外角是 ____ $^\\circ$",
+       "type": "fill",
+       "answer": "30",
+       "answerKind": "number",
+       "verify": "30"
+      },
+      {
+       "stem": "(2) 它是正 ____ 边形",
+       "type": "fill",
+       "answer": "12",
+       "answerKind": "number",
+       "verify": "360/30"
+      },
+      {
+       "stem": "(3) 它一共有 ____ 条对角线",
+       "type": "fill",
+       "answer": "54",
+       "answerKind": "number",
+       "verify": "12*9/2"
+      }
+     ],
+     "answer": [
+      "30",
+      "12",
+      "54"
+     ],
+     "explain": "(1) 设外角 $x^\\circ$，内角 $180-x=4x+30$，$x=30$。(2) $360\\div30=12$。(3) $\\frac{12\\times9}{2}=54$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "填空",
+     "stem": "写出一个正多边形的边数 $n$，使它的每个内角都是整数度数，并且大于 $140^\\circ$：$n=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "explain": "每个内角 $180^\\circ-\\frac{360^\\circ}{n}>140^\\circ$，即每个外角小于 $40^\\circ$，$n>9$；还要 $360$ 能被 $n$ 整除。$n=10,12,15,18,20,\\dots$ 都可以。",
+     "difficulty": 3,
+     "accept": "v>9 and v==floor(v) and mod(360,v)==0",
+     "answerExample": "10",
+     "reject": [
+      "9",
+      "11",
+      "16"
+     ]
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "{n} 边形共有 ____ 条对角线",
+     "vars": {
+      "n": [
+       4,
+       20
+      ]
+     },
+     "answer": "n*(n-3)/2",
+     "answerKind": "number",
+     "explain": "每个顶点能连出 $({n}-3)$ 条对角线，每条被数了两次：$\\frac{{n}\\times({n}-3)}{2}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "一个多边形的内角和比它的外角和多 ${d}^\\circ$，它是 ____ 边形",
+     "vars": {
+      "m": [
+       1,
+       12
+      ]
+     },
+     "let": {
+      "d": "180*m"
+     },
+     "answer": "m+4",
+     "answerKind": "number",
+     "explain": "内角和 $={d}^\\circ+360^\\circ$，再用 $(n-2)\\times180^\\circ$ 求 $n$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "一个正多边形的每个内角都比它的外角大 ${d}^\\circ$，它是正 ____ 边形",
+     "vars": {
+      "n": {
+       "choose": [
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        15,
+        18,
+        20
+       ]
+      }
+     },
+     "let": {
+      "d": "180-720/n"
+     },
+     "answer": "n",
+     "answerKind": "number",
+     "explain": "内角 + 外角 $=180^\\circ$，内角 − 外角 $={d}^\\circ$，先求出外角，再用 $360^\\circ\\div$ 外角。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "一个多边形的内角和是 ${S}^\\circ$，它是",
+     "vars": {
+      "n": [
+       5,
+       16
+      ]
+     },
+     "let": {
+      "S": "(n-2)*180",
+      "m1": "n-2",
+      "m2": "n-1",
+      "m3": "n+1"
+     },
+     "choices": [
+      "{n} 边形",
+      "{m1} 边形",
+      "{m2} 边形",
+      "{m3} 边形"
+     ],
+     "mathChoices": false,
+     "explain": "${S}\\div180={m1}$，这是三角形的个数，边数还要再加 $2$。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "边形",
+     "内角和|外角和|对角线|每个内角|每个外角"
+    ],
+    "nums": "any"
+   }
+  }
+ }
+}

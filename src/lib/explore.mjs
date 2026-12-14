@@ -21,7 +21,7 @@ export const EXPLORE_PARAMS = {
   coord: ['x', 'y', 'show', 'dx', 'dy'],
   transform: ['shape', 'op', 'grid'],
   vectors: ['a', 'b', 'show', 'k'],
-  dice: ['kind', 'sectors', 'balls'],
+  dice: ['mode', 'sectors', 'balls'],
   data: ['values', 'show'],
   seq: ['type', 'a1', 'd', 'q', 'n', 'show'],
   conic: ['type', 'a', 'b', 'p', 'show'],

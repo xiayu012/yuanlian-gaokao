@@ -1,0 +1,1024 @@
+{
+ "unit": "g5bu06",
+ "points": {
+  "g5bu06p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "合起来：几个 $\\frac17$ 加几个 $\\frac17$",
+     "body": "右边上面一条涂了 $\\frac27$，下面一条涂了 $\\frac37$。点“相加”，把两部分涂色拼到同一条上。\n\n数一数：每一小格都是 $\\frac17$，2 格加 3 格是 5 格，结果是 $\\frac57$。\n\n注意看：拼在一起后，这条还是被分成 **7 份**，每份大小没变——所以分母还是 7，只有涂色的**份数**变了。如果写成 $\\frac{5}{14}$，就成了把一条分成 14 份，每份只有原来的一半，涂色部分反而变少了，不对。\n\n再把分子改成 $\\frac47+\\frac37$：正好涂满一整条，等于 1。\n\n所以：**同分母分数相加减，分母不变，分子相加减**，因为分数单位相同，只要数单位的个数。",
+     "explore": {
+      "kind": "fraction",
+      "n": 2,
+      "d": 7,
+      "n2": 3,
+      "d2": 7,
+      "shape": "bar",
+      "mode": "add"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac{3}{10}+\\frac{4}{10}=$ ____",
+      "answer": "7/10",
+      "answerKind": "number",
+      "verify": "Rational(7,10)",
+      "explain": "3 个 $\\frac1{10}$ 加 4 个 $\\frac1{10}$ 是 7 个 $\\frac1{10}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "一天的时间去哪了",
+     "body": "一天有 24 小时，把一天看作单位“1”，1 小时就是一天的 $\\frac{1}{24}$。\n\n小林算了算自己的一天：\n- 睡觉 9 小时，占一天的 $\\frac{9}{24}$；\n- 在学校 7 小时，占一天的 $\\frac{7}{24}$。\n\n睡觉和上学一共占一天的几分之几？都是以 $\\frac1{24}$ 为单位，直接加份数：$\\frac{9}{24}+\\frac{7}{24}=\\frac{16}{24}$。\n\n$\\frac{16}{24}$ 不够简洁，约分得 $\\frac23$——一天里有三分之二的时间在睡觉和上学。\n\n剩下的时间呢？$1-\\frac{16}{24}=\\frac{24}{24}-\\frac{16}{24}=\\frac{8}{24}=\\frac13$。\n\n用“1”去减时，先把 1 写成分子分母相同的分数，再减。算完记得看看能不能约分。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "分母也跟着减了",
+     "body": "题目：计算 $\\frac59-\\frac29$ 和 $\\frac{7}{12}+\\frac{1}{12}$。\n\n小雅：$\\frac59-\\frac29=\\frac{5-2}{9-9}=\\frac30$；$\\frac{7}{12}+\\frac{1}{12}=\\frac{8}{12}$。\n\n**错在哪？**\n- 第一题分母也减了，得到分母 0——分母是 0 根本没有意义。分母表示“分成几份”，减法前后每份的大小没变，**分母不变**：$\\frac59-\\frac29=\\frac39$；\n- 两道题的结果都**没有约分**：$\\frac39=\\frac13$，$\\frac8{12}=\\frac23$。\n\n对照：\n- 错：分子分母一起算，结果不约分；\n- 对：分母不变，分子相加减，**结果化成最简分数**。\n\n交卷前检查：分子分母还有没有公因数？",
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac{11}{15}-\\frac{2}{15}=$ ____（填最简分数）",
+      "answer": "3/5",
+      "answerKind": "number",
+      "verify": "Rational(9,15)",
+      "explain": "$\\frac{11}{15}-\\frac{2}{15}=\\frac{9}{15}$，9 和 15 有公因数 3，约分得 $\\frac35$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "口算",
+     "stem": "口算：$\\frac{3}{10}+\\frac{1}{10}=$ ____，$\\frac{8}{15}-\\frac{2}{15}=$ ____（填最简分数）",
+     "answer": "2/5,2/5",
+     "answerKind": "tuple",
+     "verify": "[Rational(4,10), Rational(6,15)]",
+     "explain": "$\\frac{4}{10}=\\frac25$，$\\frac{6}{15}=\\frac25$，两题结果都要约分。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的计算对不对。",
+     "statements": [
+      "$\\frac59-\\frac29=\\frac30$",
+      "$\\frac38+\\frac58=1$",
+      "$\\frac{7}{12}-\\frac{1}{12}=\\frac{6}{12}$，结果还要约分成 $\\frac12$。"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "分母不变，只把分子相减：$\\frac59-\\frac29=\\frac39=\\frac13$；$\\frac88=1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "$1-\\frac29$ 的结果是（　）。",
+     "choices": [
+      "$\\frac79$",
+      "$\\frac29$",
+      "$\\frac89$",
+      "$\\frac17$"
+     ],
+     "answer": 0,
+     "explain": "把 1 看作 $\\frac99$，$\\frac99-\\frac29=\\frac79$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$(\\quad)-\\frac{3}{10}=\\frac{1}{10}$，括号里填 ____（填最简分数）。",
+     "answer": "2/5",
+     "answerKind": "number",
+     "verify": "Rational(3,10)+Rational(1,10)",
+     "explain": "被减数 = 差 + 减数：$\\frac1{10}+\\frac3{10}=\\frac4{10}=\\frac25$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "match",
+     "style": "口算",
+     "stem": "算一算，把算式和得数连起来。",
+     "left": [
+      "$\\frac{5}{12}+\\frac{1}{12}$",
+      "$\\frac{11}{12}-\\frac{3}{12}$",
+      "$\\frac{7}{12}+\\frac{5}{12}$"
+     ],
+     "right": [
+      "$1$",
+      "$\\frac12$",
+      "$\\frac23$"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "$\\frac{6}{12}=\\frac12$，$\\frac{8}{12}=\\frac23$，$\\frac{12}{12}=1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一项工程，甲队完成了全部工程的 $\\frac{7}{15}$，乙队完成了 $\\frac{4}{15}$。甲队比乙队多完成全部工程的 ____。",
+     "answer": "1/5",
+     "answerKind": "number",
+     "verify": "Rational(7,15)-Rational(4,15)",
+     "explain": "$\\frac{7}{15}-\\frac{4}{15}=\\frac{3}{15}=\\frac15$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "选择",
+     "stem": "$\\frac58+\\frac18$ ○ $1-\\frac18$，○ 里应填（　）。",
+     "choices": [
+      "$<$",
+      "$>$",
+      "$=$"
+     ],
+     "answer": 0,
+     "explain": "左边 $\\frac68$，右边 $\\frac78$，$\\frac68<\\frac78$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一张彩纸，小红用去了 $\\frac29$，小明比小红多用了这张彩纸的 $\\frac49$。",
+     "parts": [
+      {
+       "stem": "(1) 小明用去了这张彩纸的 ____（填最简分数）。",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "Rational(2,9)+Rational(4,9)"
+      },
+      {
+       "stem": "(2) 两人一共用去了这张彩纸的 ____。",
+       "type": "fill",
+       "answer": "8/9",
+       "answerKind": "number",
+       "verify": "Rational(2,9)+Rational(6,9)"
+      },
+      {
+       "stem": "(3) 这张彩纸还剩 ____。",
+       "type": "fill",
+       "answer": "1/9",
+       "answerKind": "number",
+       "verify": "1-Rational(8,9)"
+      }
+     ],
+     "answer": [
+      "2/3",
+      "8/9",
+      "1/9"
+     ],
+     "explain": "小明用 $\\frac29+\\frac49=\\frac69=\\frac23$；两人共 $\\frac29+\\frac69=\\frac89$；剩 $1-\\frac89=\\frac19$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "从分母是 9 的最简真分数中选三个不同的分数相加，和最大是 ____。",
+     "answer": "20/9",
+     "answerKind": "number",
+     "verify": "Rational(8+7+5,9)",
+     "explain": "分母是 9 的最简真分数有 $\\frac19$、$\\frac29$、$\\frac49$、$\\frac59$、$\\frac79$、$\\frac89$（$\\frac39$、$\\frac69$ 能约分，不算）。最大的三个相加：$\\frac{8+7+5}{9}=\\frac{20}{9}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "一个分母是 12 的分数，加上 $\\frac{5}{12}$ 后，约分得 $\\frac34$。这个分数的分子是 ____。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "9-5",
+     "explain": "$\\frac34=\\frac9{12}$，所以这个分数是 $\\frac9{12}-\\frac5{12}=\\frac4{12}$，分子是 4。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$1-\\frac{{a}}{{b}}=$ ____",
+     "vars": {
+      "b": [
+       3,
+       15
+      ],
+      "a": [
+       1,
+       14
+      ]
+     },
+     "where": "a < b",
+     "answer": "(b-a)/b",
+     "answerKind": "number",
+     "explain": "把 1 写成 $\\frac{{b}}{{b}}$，再减分子，结果能约分的要约分。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "$\\frac{{a}}{{n}}+\\frac{{c}}{{n}}$ 的正确结果是（　）。",
+     "vars": {
+      "n": [
+       5,
+       15
+      ],
+      "a": [
+       1,
+       13
+      ],
+      "c": [
+       1,
+       13
+      ]
+     },
+     "where": "a + c < n",
+     "choices": [
+      "=(a+c)/n",
+      "=(a+c)/(2*n)",
+      "=(a*c)/n",
+      "=(a+c)/(n*n)"
+     ],
+     "explain": "分母不变，分子相加：$\\frac{{a}+{c}}{{n}}$。分母不能相加，也不能相乘。",
+     "difficulty": 1
+    },
+    {
+     "id": "v3",
+     "stem": "一桶油，第一次用去 $\\frac{{a}}{{n}}$，第二次用去 $\\frac{{c}}{{n}}$，还剩这桶油的 ____。",
+     "vars": {
+      "n": [
+       6,
+       15
+      ],
+      "a": [
+       1,
+       9
+      ],
+      "c": [
+       1,
+       9
+      ]
+     },
+     "where": "a + c < n",
+     "answer": "(n-a-c)/n",
+     "answerKind": "number",
+     "explain": "把这桶油看作 1：$1-\\frac{{a}}{{n}}-\\frac{{c}}{{n}}$，结果能约分的要约分。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一个分母是 {n} 的分数，加上 $\\frac{{a}}{{n}}$ 后，约分得 $\\frac{{p}}{{q}}$。这个分数的分子是 ____。",
+     "vars": {
+      "q": [
+       2,
+       6
+      ],
+      "p": [
+       1,
+       5
+      ],
+      "m": [
+       2,
+       4
+      ],
+      "a": [
+       1,
+       15
+      ]
+     },
+     "where": "p < q and gcd(p,q)==1 and a < p*m",
+     "let": {
+      "n": "q*m"
+     },
+     "answer": "p*m-a",
+     "answerKind": "number",
+     "explain": "把 $\\frac{{p}}{{q}}$ 化成分母是 {n} 的分数，再减去 $\\frac{{a}}{{n}}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "\\d+/(\\d+)\\D.*\\d+/\\1(?!\\d)"
+    ],
+    "any": [
+     "一共|还剩|剩下|多|少|用去|吃了"
+    ],
+    "none": [
+     "%|小数|倍|×|÷",
+     "的\\(?\\d+/\\d+"
+    ],
+    "nums": "frac",
+    "ops": "+-",
+    "maxOps": 2,
+    "ans": "any"
+   }
+  },
+  "g5bu06p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "$\\frac12+\\frac13$：先切成一样大",
+     "body": "右边上面一条是 $\\frac12$，下面一条是 $\\frac13$。点“相加”——两部分拼在一起有多少？半条加三分之一条，格子大小不一样，没法直接数。\n\n把两条都切成 **6 份**（6 是 2 和 3 的最小公倍数）：\n- $\\frac12$ 的那一大格变成 3 小格，$\\frac12=\\frac36$；\n- $\\frac13$ 的那一格变成 2 小格，$\\frac13=\\frac26$。\n\n现在格子一样大了：3 格加 2 格是 5 格，$\\frac12+\\frac13=\\frac56$。\n\n所以 $\\frac12+\\frac13$ 不是 $\\frac25$——$\\frac25$ 比 $\\frac12$ 还小，加了东西反而变少，肯定错。\n\n**异分母分数相加减：先通分，把分数单位变成一样，再按同分母的方法算。**",
+     "explore": {
+      "kind": "fraction",
+      "n": 1,
+      "d": 2,
+      "n2": 1,
+      "d2": 3,
+      "shape": "bar",
+      "mode": "add"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac14+\\frac16=$ ____",
+      "answer": "5/12",
+      "answerKind": "number",
+      "verify": "Rational(1,4)+Rational(1,6)",
+      "explain": "4 和 6 的最小公倍数是 12：$\\frac3{12}+\\frac2{12}=\\frac5{12}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "一刻钟加二十分钟",
+     "body": "小明早上跑步用了 $\\frac14$ 小时，又跳绳用了 $\\frac13$ 小时，一共运动了几小时？\n\n换成分钟想一想：1 小时 = 60 分。\n- $\\frac14$ 小时 = 15 分，就是 $\\frac{15}{60}$ 小时；\n- $\\frac13$ 小时 = 20 分，就是 $\\frac{20}{60}$ 小时。\n\n一共 35 分，$\\frac{35}{60}=\\frac{7}{12}$ 小时。\n\n你看，“化成分钟”其实就是在**通分**：把小时都切成 60 份，单位一样了，就能直接加。\n\n更省事的是用 4 和 3 的**最小公倍数 12** 作分母：$\\frac14+\\frac13=\\frac3{12}+\\frac4{12}=\\frac7{12}$（小时），结果一样。\n\n分母不同就像单位不同，先统一单位再加减。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "通分时只改了分母",
+     "body": "题目：计算 $\\frac56-\\frac14$。\n\n小凯：$\\frac56-\\frac14=\\frac5{12}-\\frac1{12}=\\frac4{12}=\\frac13$。\n\n**错在哪？** 通分时他只把分母改成了 12，**分子没跟着变**。$\\frac5{12}$ 比 $\\frac56$ 小了一大截，大小已经变了。\n\n**对的做法**：分母乘几，分子也乘几。\n- $\\frac56=\\frac{5\\times2}{6\\times2}=\\frac{10}{12}$；\n- $\\frac14=\\frac{1\\times3}{4\\times3}=\\frac{3}{12}$。\n\n$\\frac{10}{12}-\\frac3{12}=\\frac7{12}$。\n\n检验小妙招：$\\frac56$ 接近 1，$\\frac14$ 是四分之一，差应该比 $\\frac12$ 大一些。$\\frac13$ 太小，$\\frac7{12}$ 正合适。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac34-\\frac16=$ ____",
+      "answer": "7/12",
+      "answerKind": "number",
+      "verify": "Rational(3,4)-Rational(1,6)",
+      "explain": "$\\frac34=\\frac9{12}$，$\\frac16=\\frac2{12}$，$\\frac9{12}-\\frac2{12}=\\frac7{12}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "口算",
+     "stem": "口算：$\\frac12+\\frac14=$ ____，$\\frac13-\\frac19=$ ____",
+     "answer": "3/4,2/9",
+     "answerKind": "tuple",
+     "verify": "[Rational(1,2)+Rational(1,4), Rational(1,3)-Rational(1,9)]",
+     "explain": "$\\frac24+\\frac14=\\frac34$；$\\frac39-\\frac19=\\frac29$。一个分母是另一个的倍数时，大的分母就是公分母。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "计算 $\\frac23+\\frac14$，下面通分正确的是（　）。",
+     "choices": [
+      "$\\frac8{12}+\\frac3{12}$",
+      "$\\frac2{12}+\\frac1{12}$",
+      "$\\frac8{12}+\\frac1{12}$",
+      "$\\frac37$"
+     ],
+     "answer": 0,
+     "explain": "$\\frac23=\\frac{2\\times4}{3\\times4}=\\frac8{12}$，$\\frac14=\\frac{1\\times3}{4\\times3}=\\frac3{12}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "异分母分数相加，要先通分。",
+      "$\\frac13+\\frac14=\\frac27$",
+      "$\\frac12-\\frac13=\\frac16$"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "$\\frac13+\\frac14=\\frac4{12}+\\frac3{12}=\\frac7{12}$；$\\frac36-\\frac26=\\frac16$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "求差（填最简分数）：$\\frac78-\\frac5{12}=$ ____",
+     "answer": "11/24",
+     "answerKind": "number",
+     "verify": "Rational(7,8)-Rational(5,12)",
+     "explain": "8 和 12 的最小公倍数是 24：$\\frac{21}{24}-\\frac{10}{24}=\\frac{11}{24}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "比 $\\frac35$ 多 $\\frac14$ 的数是 ____；$\\frac35$ 比 $\\frac14$ 多 ____。",
+     "answer": "17/20,7/20",
+     "answerKind": "tuple",
+     "verify": "[Rational(3,5)+Rational(1,4), Rational(3,5)-Rational(1,4)]",
+     "explain": "“比 $\\frac35$ 多 $\\frac14$”用加法：$\\frac{12}{20}+\\frac5{20}=\\frac{17}{20}$；“$\\frac35$ 比 $\\frac14$ 多多少”用减法：$\\frac{12}{20}-\\frac5{20}=\\frac7{20}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "选择",
+     "stem": "下面算式中，结果大于 1 的有（　）。（多选）",
+     "choices": [
+      "$\\frac23+\\frac12$",
+      "$\\frac35+\\frac13$",
+      "$\\frac34+\\frac14$",
+      "$\\frac56+\\frac27$"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "$\\frac76>1$；$\\frac{14}{15}<1$；$\\frac34+\\frac14=1$，等于 1 不算大于；$\\frac{35}{42}+\\frac{12}{42}=\\frac{47}{42}>1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "小明做作业用了 $\\frac34$ 小时，练琴用了 $\\frac23$ 小时。两件事一共用了 ____ 小时。",
+     "answer": "17/12",
+     "answerKind": "number",
+     "verify": "Rational(3,4)+Rational(2,3)",
+     "explain": "$\\frac9{12}+\\frac8{12}=\\frac{17}{12}$（小时），也就是 1 小时 25 分。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一根绳子长 $\\frac{9}{10}$ 米，第一次用去 $\\frac14$ 米，第二次用去 $\\frac25$ 米，还剩 ____ 米。",
+     "answer": "1/4",
+     "answerKind": "number",
+     "verify": "Rational(9,10)-Rational(1,4)-Rational(2,5)",
+     "explain": "10、4、5 的最小公倍数是 20：$\\frac{18}{20}-\\frac{5}{20}-\\frac{8}{20}=\\frac{5}{20}=\\frac14$（米）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "图书角里，故事书占全部图书的 $\\frac25$，科技书比故事书少全部图书的 $\\frac16$，其余是连环画。",
+     "parts": [
+      {
+       "stem": "(1) 科技书占全部图书的 ____。",
+       "type": "fill",
+       "answer": "7/30",
+       "answerKind": "number",
+       "verify": "Rational(2,5)-Rational(1,6)"
+      },
+      {
+       "stem": "(2) 连环画占全部图书的 ____。",
+       "type": "fill",
+       "answer": "11/30",
+       "answerKind": "number",
+       "verify": "1-Rational(2,5)-Rational(7,30)"
+      }
+     ],
+     "answer": [
+      "7/30",
+      "11/30"
+     ],
+     "explain": "科技书 $\\frac25-\\frac16=\\frac{12}{30}-\\frac5{30}=\\frac7{30}$；连环画 $1-\\frac{12}{30}-\\frac{7}{30}=\\frac{11}{30}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "$\\frac1a-\\frac1b=\\frac1{30}$，$a$、$b$ 是两个相邻的非 0 自然数（$a<b$），$a=$ ____。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "[k for k in range(1,30) if Rational(1,k)-Rational(1,k+1)==Rational(1,30)][0]",
+     "explain": "相邻两数时，$\\frac1a-\\frac1{a+1}=\\frac{1}{a\\times(a+1)}$。$a\\times(a+1)=30=5\\times6$，所以 $a=5$。可以验算 $\\frac15-\\frac16=\\frac6{30}-\\frac5{30}=\\frac1{30}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\frac{1}{{a}}+\\frac{1}{{b}}=$ ____",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "k": [
+       2,
+       3
+      ]
+     },
+     "let": {
+      "b": "a*k"
+     },
+     "answer": "1/a+1/b",
+     "answerKind": "number",
+     "explain": "{b} 是 {a} 的倍数，用 {b} 作公分母：$\\frac1{{a}}=\\frac{{k}}{{b}}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "$(\\quad)+\\frac{{c}}{{d}}=\\frac{{a}}{{b}}$，括号里填 ____。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+       ]
+      },
+      "d": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12
+       ]
+      },
+      "a": [
+       1,
+       11
+      ],
+      "c": [
+       1,
+       11
+      ]
+     },
+     "where": "b != d and a < b and c < d and gcd(a,b)==1 and gcd(c,d)==1 and a/b > c/d",
+     "answer": "a/b-c/d",
+     "answerKind": "number",
+     "explain": "一个加数 = 和 − 另一个加数：$\\frac{{a}}{{b}}-\\frac{{c}}{{d}}$，先通分再减。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "一根绳子长 $\\frac{{a}}{{b}}$ 米，用去 $\\frac{{c}}{{d}}$ 米，还剩（　）米。",
+     "vars": {
+      "b": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+       ]
+      },
+      "d": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        12
+       ]
+      },
+      "a": [
+       2,
+       9
+      ],
+      "c": [
+       1,
+       7
+      ]
+     },
+     "where": "b != d and a < b and c < d and gcd(a,b)==1 and gcd(c,d)==1 and a/b > c/d",
+     "choices": [
+      "=a/b-c/d",
+      "=a/b+c/d",
+      "=abs(a-c)/(b+d)"
+     ],
+     "explain": "求还剩多少米用减法，先通分：$\\frac{{a}}{{b}}-\\frac{{c}}{{d}}$。分子分母不能分别相减。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "$\\frac1a-\\frac1b=\\frac{1}{{m}}$，$a$、$b$ 是两个相邻的非 0 自然数（$a<b$），$a=$ ____。",
+     "vars": {
+      "a": [
+       2,
+       12
+      ]
+     },
+     "let": {
+      "m": "a*(a+1)"
+     },
+     "answer": "a",
+     "answerKind": "number",
+     "explain": "$\\frac1a-\\frac1{a+1}=\\frac{1}{a\\times(a+1)}$，找两个相邻的数，乘积是 {m}。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "\\d+/\\d+.*\\d+/\\d+"
+    ],
+    "any": [
+     "一共|还剩|剩下|多|少|用去|吃了"
+    ],
+    "none": [
+     "%|小数|倍|×|÷",
+     "的\\(?\\d+/\\d+",
+     "\\d+/(\\d+)\\D.*\\d+/\\1(?!\\d)"
+    ],
+    "nums": "frac",
+    "ops": "+-",
+    "maxOps": 2,
+    "ans": "any"
+   }
+  },
+  "g5bu06p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "先凑成整数",
+     "body": "右边上面是 $\\frac57$，下面是 $\\frac27$。点“相加”：两部分正好拼满一整条，$\\frac57+\\frac27=1$。\n\n算 $\\frac57+\\frac13+\\frac27$ 时，如果从左往右算，要先通分 $\\frac57+\\frac13=\\frac{22}{21}$，再加 $\\frac27$，又要通分，很麻烦。\n\n观察一下：$\\frac57$ 和 $\\frac27$ 正好能**凑成 1**。用加法交换律把它们放在一起：\n$\\frac57+\\frac27+\\frac13=1+\\frac13=\\frac43$。\n\n把下面的分子改一改，试试 $\\frac37+\\frac47$、$\\frac17+\\frac67$——分母相同、分子加起来等于分母的，都能凑成 1。\n\n简便计算的关键是**先观察**：哪些分数同分母？哪些能凑成整数？",
+     "explore": {
+      "kind": "fraction",
+      "n": 5,
+      "d": 7,
+      "n2": 2,
+      "d2": 7,
+      "shape": "bar",
+      "mode": "add"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "简便计算：$\\frac38+\\frac25+\\frac58=$ ____",
+      "answer": "7/5",
+      "answerKind": "number",
+      "verify": "Rational(3,8)+Rational(2,5)+Rational(5,8)",
+      "explain": "$\\frac38+\\frac58=1$，$1+\\frac25=\\frac75$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "把一个分数拆成两个",
+     "body": "**例** 计算 $\\frac12+\\frac16+\\frac1{12}$。\n\n第一步，观察分母：$2=1\\times2$，$6=2\\times3$，$12=3\\times4$，都是两个相邻数相乘。\n\n第二步，拆开：$\\frac12=1-\\frac12$，$\\frac16=\\frac12-\\frac13$，$\\frac1{12}=\\frac13-\\frac14$。（验算：$\\frac12-\\frac13=\\frac36-\\frac26=\\frac16$ ✓）\n\n第三步，相加，中间的正负抵消：\n$(1-\\frac12)+(\\frac12-\\frac13)+(\\frac13-\\frac14)=1-\\frac14=\\frac34$。\n\n为什么能抵消？$-\\frac12$ 和 $+\\frac12$ 合起来是 0，加法结合律让我们可以这样重新组合。\n\n**接着做**：$\\frac12+\\frac16+\\frac1{12}+\\frac1{20}+\\frac1{30}=$？（$20=4\\times5$，$30=5\\times6$）想好再往下看：拆开后只剩头尾，$1-\\frac16=\\frac56$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "去掉括号，符号忘了变",
+     "body": "题目：计算 $\\frac56-\\left(\\frac13-\\frac14\\right)$。\n\n小飞：$\\frac56-\\frac13-\\frac14=\\frac{10}{12}-\\frac4{12}-\\frac3{12}=\\frac3{12}=\\frac14$。\n\n**错在哪？** 括号前面是减号，括号里减去 $\\frac14$，相当于少减了 $\\frac14$。去掉括号后，括号里的“$-$”要变成“$+$”：\n$\\frac56-\\left(\\frac13-\\frac14\\right)=\\frac56-\\frac13+\\frac14$。\n\n**两种对的做法**：\n- 先算括号：$\\frac13-\\frac14=\\frac1{12}$，$\\frac{10}{12}-\\frac1{12}=\\frac9{12}=\\frac34$；\n- 去括号变号：$\\frac{10}{12}-\\frac4{12}+\\frac3{12}=\\frac9{12}=\\frac34$。\n\n记住：$a-(b+c)=a-b-c$，而 $a-(b-c)=a-b+c$。拿不准时，**老老实实先算括号**。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\frac78-\\left(\\frac12-\\frac14\\right)=$ ____",
+      "answer": "5/8",
+      "answerKind": "number",
+      "verify": "Rational(7,8)-(Rational(1,2)-Rational(1,4))",
+      "explain": "先算括号 $\\frac12-\\frac14=\\frac14$，$\\frac78-\\frac28=\\frac58$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "计算 $\\frac78-\\frac38+\\frac14$ 时，应该先算（　）。",
+     "choices": [
+      "$\\frac78-\\frac38$",
+      "$\\frac38+\\frac14$",
+      "$\\frac78+\\frac14$",
+      "哪两个都可以先算"
+     ],
+     "answer": 0,
+     "explain": "没有括号的加减混合运算，从左往右依次计算。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$\\frac59+\\frac13+\\frac49=1\\frac13$",
+      "$a-b-c=a-(b-c)$",
+      "分数加减混合运算的顺序和整数加减混合运算一样。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "$\\frac59+\\frac49=1$，再加 $\\frac13$ 得 $1\\frac13$；$a-b-c=a-(b+c)$，括号里应该是加号。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "口算",
+     "stem": "先看哪两个数能凑成整数，再口算：$\\frac34+\\frac14-\\frac25=$ ____",
+     "answer": "3/5",
+     "answerKind": "number",
+     "verify": "Rational(3,4)+Rational(1,4)-Rational(2,5)",
+     "explain": "$\\frac34+\\frac14=1$，$1-\\frac25=\\frac35$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "让数带着前面的符号交换位置，简便计算：$\\frac{11}{12}-\\frac57+\\frac1{12}=$ ____",
+     "answer": "2/7",
+     "answerKind": "number",
+     "verify": "Rational(11,12)-Rational(5,7)+Rational(1,12)",
+     "explain": "带着符号交换位置：$\\frac{11}{12}+\\frac1{12}-\\frac57=1-\\frac57=\\frac27$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "order",
+     "style": "操作",
+     "stem": "脱式计算 $\\frac78-\\left(\\frac38-\\frac16\\right)$，选出正确的步骤并排好顺序。",
+     "steps": [
+      "$=\\frac78-\\frac38+\\frac16$",
+      "$=\\frac12+\\frac16$",
+      "$=\\frac23$",
+      "$=\\frac78-\\frac38-\\frac16$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "去括号时，括号里的减号要变成加号；$\\frac78-\\frac38=\\frac48=\\frac12$，$\\frac36+\\frac16=\\frac46=\\frac23$。第 4 步符号没变，是错的。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "选择",
+     "stem": "下面算式中，与 $\\frac56-\\frac14-\\frac1{12}$ 结果相等的有（　）。（多选）",
+     "choices": [
+      "$\\frac56-\\left(\\frac14+\\frac1{12}\\right)$",
+      "$\\frac56-\\left(\\frac14-\\frac1{12}\\right)$",
+      "$\\frac56-\\frac1{12}-\\frac14$",
+      "$\\frac12$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "连续减去两个数，等于减去它们的和，也可以交换减数的顺序。原式 $=\\frac{10}{12}-\\frac3{12}-\\frac1{12}=\\frac6{12}=\\frac12$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "妈妈买来一些水果，苹果占 $\\frac5{12}$，梨占 $\\frac14$，香蕉占 $\\frac16$，其余是橙子。橙子占这些水果的 ____。",
+     "answer": "1/6",
+     "answerKind": "number",
+     "verify": "1-Rational(5,12)-Rational(1,4)-Rational(1,6)",
+     "explain": "$1-\\frac5{12}-\\frac3{12}-\\frac2{12}=\\frac2{12}=\\frac16$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "填空",
+     "stem": "计算，结果化成最简分数：$\\frac34+\\frac56+\\frac{11}{12}=$ ____",
+     "answer": "5/2",
+     "answerKind": "number",
+     "verify": "Rational(3,4)+Rational(5,6)+Rational(11,12)",
+     "explain": "通分：$\\frac9{12}+\\frac{10}{12}+\\frac{11}{12}=\\frac{30}{12}=\\frac52$。也可以看成 $3-(\\frac14+\\frac16+\\frac1{12})=3-\\frac12=\\frac52$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "找规律计算：$\\frac12+\\frac16+\\frac1{12}+\\frac1{20}+\\cdots+\\frac1{90}=$ ____",
+     "answer": "9/10",
+     "answerKind": "number",
+     "verify": "sum(Rational(1,k*(k+1)) for k in range(1,10))",
+     "explain": "每个分母都是相邻两数的积：$\\frac1{90}=\\frac19-\\frac1{10}$。拆开后中间全部抵消，$1-\\frac1{10}=\\frac9{10}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一条路，第一天修了全长的 $\\frac29$，第二天比第一天多修了全长的 $\\frac16$，第三天修完剩下的。",
+     "parts": [
+      {
+       "stem": "(1) 第二天修了全长的 ____。",
+       "type": "fill",
+       "answer": "7/18",
+       "answerKind": "number",
+       "verify": "Rational(2,9)+Rational(1,6)"
+      },
+      {
+       "stem": "(2) 第三天修了全长的 ____。",
+       "type": "fill",
+       "answer": "7/18",
+       "answerKind": "number",
+       "verify": "1-Rational(2,9)-Rational(7,18)"
+      },
+      {
+       "stem": "(3) 哪一天修得最多？",
+       "type": "choice",
+       "choices": [
+        "第二天和第三天一样多",
+        "第一天",
+        "第二天",
+        "第三天"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "7/18",
+      "7/18",
+      0
+     ],
+     "explain": "第二天 $\\frac4{18}+\\frac3{18}=\\frac7{18}$；第三天 $1-\\frac4{18}-\\frac7{18}=\\frac7{18}$。第二天和第三天一样多，都比第一天的 $\\frac4{18}$ 多。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\frac{{a}}{{n}}+\\frac{{b}}{{n}}-\\frac{{c}}{{n}}=$ ____",
+     "vars": {
+      "n": [
+       5,
+       15
+      ],
+      "a": [
+       1,
+       13
+      ],
+      "b": [
+       1,
+       13
+      ],
+      "c": [
+       1,
+       13
+      ]
+     },
+     "where": "a < n and b < n and c < n and a + b > c",
+     "answer": "(a+b-c)/n",
+     "answerKind": "number",
+     "explain": "同分母，从左往右算，分母不变，分子 ${a}+{b}-{c}$，结果能约分的要约分。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "简便计算：$\\frac{{p}}{{q}}-\\frac{{a}}{{n}}-\\frac{{e}}{{n}}=$ ____",
+     "vars": {
+      "n": [
+       5,
+       12
+      ],
+      "a": [
+       1,
+       11
+      ],
+      "q": {
+       "choose": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      "p": [
+       4,
+       17
+      ]
+     },
+     "where": "a < n and p > q and gcd(p,q)==1 and n != q",
+     "let": {
+      "e": "n-a"
+     },
+     "answer": "p/q-1",
+     "answerKind": "number",
+     "explain": "连续减去两个数，等于减去它们的和：$\\frac{{a}}{{n}}+\\frac{{e}}{{n}}=1$，$\\frac{{p}}{{q}}-1$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "$\\frac{{x}}{{y}}-\\left(\\frac{{a}}{{n}}-\\frac{{c}}{{n}}\\right)$ 去掉括号后等于（　）。",
+     "vars": {
+      "y": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "x": [
+       1,
+       5
+      ],
+      "n": [
+       7,
+       12
+      ],
+      "a": [
+       2,
+       10
+      ],
+      "c": [
+       1,
+       9
+      ]
+     },
+     "where": "x < y and gcd(x,y)==1 and c < a and a < n and x/y > (a-c)/n",
+     "choices": [
+      "$\\frac{{x}}{{y}}-\\frac{{a}}{{n}}+\\frac{{c}}{{n}}$",
+      "$\\frac{{x}}{{y}}-\\frac{{a}}{{n}}-\\frac{{c}}{{n}}$",
+      "$\\frac{{x}}{{y}}+\\frac{{a}}{{n}}-\\frac{{c}}{{n}}$",
+      "$\\frac{{x}}{{y}}+\\frac{{a}}{{n}}+\\frac{{c}}{{n}}$"
+     ],
+     "explain": "括号前是减号，去掉括号时括号里的减号要变成加号。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "$\\frac12+\\frac16+\\frac1{12}+\\cdots+\\frac1{{m}}=$ ____",
+     "vars": {
+      "k": [
+       5,
+       12
+      ]
+     },
+     "let": {
+      "m": "k*(k+1)",
+      "j": "k+1"
+     },
+     "answer": "k/(k+1)",
+     "answerKind": "number",
+     "explain": "每一项都能拆成两个分数的差，最后一项 $\\frac1{{m}}=\\frac1{{k}}-\\frac1{{j}}$，中间抵消后剩 $1-\\frac1{{j}}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "\\d+/\\d+.*\\d+/\\d+.*\\d+/\\d+"
+    ],
+    "any": [
+     "一共|还剩|剩下|其余|简便|简算|计算"
+    ],
+    "none": [
+     "%|小数|倍|×|÷",
+     "的\\(?\\d+/\\d+"
+    ],
+    "nums": "frac",
+    "ops": "+-",
+    "maxOps": 4,
+    "ans": "any"
+   }
+  }
+ }
+}

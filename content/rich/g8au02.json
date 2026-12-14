@@ -1,0 +1,1540 @@
+{
+ "unit": "g8au02",
+ "points": {
+  "g8au02p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "转一转：位置变了，大小形状没变",
+     "body": "图中的三角形可以绕一个点旋转。转动它，看看转过去的三角形和原来的三角形有什么关系。\n\n你会看到：三角形的**位置和方向**变了，但每条边的长度、每个角的大小都没变。把它转回原处，它和原来的三角形能**完全重合**。\n\n能完全重合的两个三角形就叫**全等三角形**。平移、旋转、翻折都只是“搬家”，搬完后的三角形和原来的全等。\n\n重合时，跟着一起转的那一对点就是**对应顶点**：从哪个点转过去的，就和哪个点对应。找对应边、对应角，就是想象“它是从哪儿搬过来的”。",
+     "explore": {
+      "kind": "transform",
+      "shape": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        1,
+        3
+       ]
+      ],
+      "op": "rotate",
+      "grid": true
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把一个三角形先平移、再翻折，得到的三角形与原三角形",
+      "choices": [
+       "一定全等",
+       "面积相等但不一定全等",
+       "形状相同但大小可能不同",
+       "不能确定"
+      ],
+      "answer": 0,
+      "explain": "平移、翻折都不改变边长和角的大小，得到的三角形能与原三角形完全重合。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：公共边的两个三角形",
+     "body": "**例** 已知 $\\triangle ABC\\cong\\triangle DCB$，$BC$ 是两个三角形的公共边，$\\angle A=80^\\circ$，$\\angle ABC=60^\\circ$，求 $\\angle DBC$。\n\n第一步，按记号找对应：$\\triangle ABC\\cong\\triangle DCB$ 中，第 1 个字母 $A$ 对 $D$，第 2 个 $B$ 对 $C$，第 3 个 $C$ 对 $B$。\n\n第二步，找 $\\angle DBC$ 对应谁：$\\angle DBC$ 的三个字母 $D、B、C$ 分别对应 $A、C、B$，所以 $\\angle DBC=\\angle ACB$。\n\n第三步，计算：$\\angle ACB=180^\\circ-80^\\circ-60^\\circ=40^\\circ$，所以 $\\angle DBC=40^\\circ$。\n\n**接着做**：如果 $AC=7$，那么 $BD$ 等于多少？（先想一想）$BD$ 的两个字母 $B、D$ 对应 $C、A$，所以 $BD=CA=7$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：按字母表顺序对应",
+     "body": "题目：$\\triangle ABC\\cong\\triangle DFE$，$AB=6$，$BC=8$，$AC=7$，求 $DE$。\n\n小敏：“$D、E、F$ 对应 $A、B、C$，所以 $DE=AB=6$。”\n\n**错在哪？** 她按字母表的顺序去对应，可记号写的是 $\\triangle DFE$，不是 $\\triangle DEF$。对应关系看的是**位置**：第 1 位 $A\\leftrightarrow D$，第 2 位 $B\\leftrightarrow F$，第 3 位 $C\\leftrightarrow E$。\n\n正确：$DE$ 的两个端点 $D、E$ 对应 $A、C$，所以 $DE=AC=7$。\n\n方法：把要求的边（角）的每个字母，在记号里找到它的位置，换成另一个三角形同一位置的字母。",
+     "check": {
+      "type": "fill",
+      "stem": "$\\triangle ABC\\cong\\triangle DFE$，$\\angle A=50^\\circ$，$\\angle B=60^\\circ$，则 $\\angle E=$ ____ $^\\circ$",
+      "answer": "70",
+      "answerKind": "number",
+      "verify": "180-50-60",
+      "explain": "$E$ 在第 3 位，对应 $C$，$\\angle E=\\angle C=180^\\circ-50^\\circ-60^\\circ=70^\\circ$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle ADC$，$AC$ 是公共边，下列结论中**不一定**成立的是",
+     "choices": [
+      "$AB=AD$",
+      "$\\angle B=\\angle D$",
+      "$AB=BC$",
+      "$\\angle BCA=\\angle DCA$"
+     ],
+     "answer": 2,
+     "explain": "$B$ 对 $D$，所以 $AB=AD$，$\\angle B=\\angle D$，$\\angle BCA=\\angle DCA$；$AB$ 和 $BC$ 是同一个三角形的两条边，不一定相等。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "全等三角形的周长相等。",
+      "面积相等的两个三角形全等。",
+      "全等三角形对应边上的中线相等。",
+      "两个等边三角形一定全等。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "面积相等形状可以不同；等边三角形大小可以不同，所以不一定全等。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle DEF$（$A$ 与 $D$、$B$ 与 $E$ 是对应顶点），$\\angle D=40^\\circ$，$\\angle C=65^\\circ$，那么 $\\angle B$ 是 ____ $^\\circ$",
+     "answer": "75",
+     "answerKind": "number",
+     "explain": "$\\angle A=\\angle D=40^\\circ$，在 $\\triangle ABC$ 中 $\\angle B=180^\\circ-40^\\circ-65^\\circ=75^\\circ$。",
+     "difficulty": 1,
+     "verify": "180-40-65"
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在平面直角坐标系中，$A(0,0)$，$B(4,0)$，$C(1,3)$。点 $D$ 在 $x$ 轴上方，且 $\\triangle ABD\\cong\\triangle BAC$（$A$ 与 $B$、$B$ 与 $A$、$D$ 与 $C$ 是对应顶点），则点 $D$ 的坐标是 ( ____ , ____ )",
+     "answer": "3,3",
+     "answerKind": "tuple",
+     "explain": "$AD=BC$，$BD=AC$，$D$ 和 $C$ 关于 $AB$ 的垂直平分线 $x=2$ 对称，$D(4-1,3)=(3,3)$。",
+     "difficulty": 2,
+     "verify": "[4-1, 3]"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "将 $\\triangle ABC$ 沿射线 $BC$ 方向平移得到 $\\triangle DEF$（点 $B$ 与 $E$ 对应），$B、E、C、F$ 在同一条直线上，$BF=11$，$EC=5$，则平移的距离是 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "平移距离 $=BE=CF$。$BE+CF=BF-EC=6$，所以 $BE=3$。",
+     "difficulty": 2,
+     "verify": "(11-5)/2"
+    },
+    {
+     "id": "r6",
+     "type": "multi",
+     "style": "选择",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle CDA$（$A$ 与 $C$、$B$ 与 $D$ 是对应顶点），下列结论正确的是（填序号）",
+     "choices": [
+      "$AB=CD$",
+      "$BC=DA$",
+      "$\\angle BAC=\\angle DCA$",
+      "$\\angle B=\\angle ACD$",
+      "$AB\\parallel CD$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "explain": "按位置对应：$AB\\leftrightarrow CD$，$BC\\leftrightarrow DA$，$\\angle BAC\\leftrightarrow\\angle DCA$。$\\angle B$ 对应 $\\angle D$，不是 $\\angle ACD$。由 $\\angle BAC=\\angle DCA$（内错角相等）得 $AB\\parallel CD$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle ADE$（$B$ 与 $D$、$C$ 与 $E$ 是对应顶点），点 $D$ 在边 $BC$ 上，$\\angle B=70^\\circ$，$\\angle BAD=40^\\circ$。",
+     "parts": [
+      {
+       "stem": "(1) $\\angle ADE=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "70",
+       "answerKind": "number",
+       "verify": "70"
+      },
+      {
+       "stem": "(2) $\\angle ADB=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "70",
+       "answerKind": "number",
+       "verify": "180-70-40"
+      },
+      {
+       "stem": "(3) $\\angle EDC=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "40",
+       "answerKind": "number",
+       "verify": "180-70-70"
+      },
+      {
+       "stem": "(4) $\\angle CAE=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "40",
+       "answerKind": "number",
+       "verify": "40"
+      }
+     ],
+     "answer": [
+      "70",
+      "70",
+      "40",
+      "40"
+     ],
+     "explain": "(1) $\\angle ADE$ 对应 $\\angle ABC$。(2) 在 $\\triangle ABD$ 中求。(3) $B、D、C$ 共线，$\\angle EDC=180^\\circ-\\angle ADB-\\angle ADE$。(4) $\\angle BAC=\\angle DAE$，两边都减去 $\\angle DAC$，得 $\\angle CAE=\\angle BAD$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "填空",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle DEF$，$AB=2x+1$，$DE=3x-4$，$BC=x+5$，则 $EF=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "explain": "$AB=DE$：$2x+1=3x-4$，$x=5$。$EF=BC=5+5=10$。",
+     "difficulty": 2,
+     "verify": "solve(Eq(2*x+1,3*x-4),x)[0]+5"
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "在平面直角坐标系中，$A(-2,0)$，$B(2,0)$，$C(1,3)$。若点 $D$ 与 $C$ 不重合，且以 $A、B、D$ 为顶点的三角形与 $\\triangle ABC$ 全等，则这样的点 $D$ 有",
+     "choices": [
+      "$1$ 个",
+      "$2$ 个",
+      "$3$ 个",
+      "$4$ 个"
+     ],
+     "answer": 2,
+     "explain": "$D$ 可以是 $C$ 关于 $x$ 轴的对称点 $(1,-3)$、关于 $y$ 轴（$AB$ 的垂直平分线）的对称点 $(-1,3)$，以及关于原点的对称点 $(-1,-3)$，共 3 个。",
+     "difficulty": 3,
+     "verify": "3",
+     "choiceValues": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle DEF$（$A$ 与 $D$、$B$ 与 $E$、$C$ 与 $F$ 对应），$\\angle A=2\\angle B$，$\\angle E=\\angle F-20^\\circ$，则 $\\angle D=$ ____ $^\\circ$",
+     "answer": "80",
+     "answerKind": "number",
+     "explain": "$\\angle E=\\angle B$，$\\angle F=\\angle C=\\angle B+20^\\circ$，$\\angle A=2\\angle B$。$2\\angle B+\\angle B+\\angle B+20^\\circ=180^\\circ$，$\\angle B=40^\\circ$，$\\angle D=\\angle A=80^\\circ$。",
+     "difficulty": 3,
+     "verify": "2*solve(Eq(4*x+20,180),x)[0]"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle DEF$，$\\angle D={d}^\\circ$，$\\angle C={c}^\\circ$，则 $\\angle B=$ ____ $^\\circ$",
+     "vars": {
+      "d": [
+       30,
+       80
+      ],
+      "c": [
+       30,
+       80
+      ]
+     },
+     "answer": "180-d-c",
+     "answerKind": "number",
+     "explain": "$\\angle A=\\angle D={d}^\\circ$，再用三角形内角和。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "将 $\\triangle ABC$ 沿射线 $BC$ 方向平移得到 $\\triangle DEF$，$B、E、C、F$ 在同一条直线上，$BF={f}$，$EC={e}$，则平移的距离为 ____",
+     "vars": {
+      "e": [
+       1,
+       6
+      ],
+      "s": [
+       1,
+       8
+      ]
+     },
+     "let": {
+      "f": "e+2*s"
+     },
+     "answer": "s",
+     "answerKind": "number",
+     "explain": "$BE=CF$，且 $BE+CF=BF-EC$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $\\triangle ABC\\cong\\triangle DEF$，$AB={a:c}x{b:+}$，$DE={c:c}x{d:+}$，$BC=x{e:+}$，则 $EF=$ ____",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "c": [
+       2,
+       5
+      ],
+      "x0": [
+       2,
+       8
+      ],
+      "b": [
+       -5,
+       5
+      ],
+      "e": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "d": "a*x0+b-c*x0"
+     },
+     "where": "a != c and a*x0+b > 0",
+     "answer": "x0+e",
+     "answerKind": "number",
+     "explain": "由 $AB=DE$ 列方程求出 $x$，再由 $EF=BC$ 代入。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "在平面直角坐标系中，$A(0,0)$，$B({w},0)$，$C({p},{q})$。点 $D$ 在 $x$ 轴上方，且 $\\triangle ABD\\cong\\triangle BAC$（$A$ 与 $B$、$B$ 与 $A$ 对应），则点 $D$ 的坐标是",
+     "vars": {
+      "w": [
+       4,
+       10
+      ],
+      "p": [
+       1,
+       9
+      ],
+      "q": [
+       1,
+       6
+      ]
+     },
+     "where": "2*p != w and p < w",
+     "let": {
+      "u": "w-p",
+      "nq": "-q"
+     },
+     "choices": [
+      "$({u},{q})$",
+      "$({p},{q})$",
+      "$({u},{nq})$",
+      "$({p},{nq})$"
+     ],
+     "mathChoices": false,
+     "explain": "$D$ 与 $C$ 关于 $AB$ 的垂直平分线 $x=\\frac{{w}}{2}$ 对称，横坐标为 ${w}-{p}$。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "全等"
+    ],
+    "none": [
+     "判定",
+     "SSS",
+     "SAS",
+     "ASA",
+     "AAS",
+     "HL",
+     "边边边",
+     "边角边",
+     "角边角",
+     "角角边"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au02p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：两边定了，形状定了吗",
+     "body": "先看边 $AB$ 和 $AC$：拖动 $C$ 时尽量让 $AC$ 的长度保持不变（让 $C$ 绕着 $A$ 转），只改变 $\\angle A$ 的大小。\n\n你会看到：$AB$、$AC$ 都没变，可是 $\\angle A$ 一变，第三边 $BC$ 就跟着变长或变短，三角形的形状也变了。所以**只知道两条边，三角形还没有确定**。\n\n再想：如果把 $\\angle A$ 也固定（两边**和它们的夹角**都定了），$C$ 就只剩一个位置，$BC$ 也就定了——这就是 **SAS**。\n\n同样，如果三条边都定了，三角形也被“卡死”，这就是 **SSS**。三角形的稳定性说的正是这件事。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       6,
+       0
+      ],
+      "C": [
+       2,
+       3
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "“SAS”判定中，那个角 A 必须是",
+      "choices": [
+       "任意一个角",
+       "两条已知边的夹角",
+       "一条已知边的对角",
+       "直角"
+      ],
+      "answer": 1,
+      "explain": "SAS 是“边、角、边”，角夹在两条边中间，即两边的夹角。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：角是“加”出来的",
+     "body": "**例** 已知 $AB=AC$，$AD=AE$，$\\angle BAC=\\angle DAE$。求证：$BD=CE$。\n\n第一步，找三角形：$BD$ 在 $\\triangle ABD$ 中，$CE$ 在 $\\triangle ACE$ 中，证这两个三角形全等。\n\n第二步，凑夹角：已知的是 $\\angle BAC=\\angle DAE$，两边都减去公共部分 $\\angle DAC$，得 $\\angle BAD=\\angle CAE$。这正是 $AB、AD$ 的夹角和 $AC、AE$ 的夹角。\n\n第三步，写证明：在 $\\triangle ABD$ 和 $\\triangle ACE$ 中，$AB=AC$，$\\angle BAD=\\angle CAE$，$AD=AE$，所以 $\\triangle ABD\\cong\\triangle ACE$（SAS），$BD=CE$。\n\n**接着做**：如果已知改成 $AB=AC$，$AD=AE$，$BD=CE$，能得到 $\\angle BAD=\\angle CAE$ 吗？（先想一想）能，用 SSS 证 $\\triangle ABD\\cong\\triangle ACE$，再由对应角相等得到。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：角不是夹角",
+     "body": "题目：在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$AB=DE$，$AC=DF$，$\\angle B=\\angle E$。这两个三角形全等吗？\n\n小刚：“两边一角相等，是 SAS，全等。”\n\n**错在哪？** $\\angle B$ 不夹在 $AB$ 和 $AC$ 之间，它是 $AC$ 的**对角**。这是“边边角”，不能判定全等。\n\n举个反例：作 $\\angle B=30^\\circ$，$AB=5$，以 $A$ 为圆心、$3$ 为半径画弧，弧和 $\\angle B$ 的另一边交于**两个点** $C_1$、$C_2$。$\\triangle ABC_1$ 和 $\\triangle ABC_2$ 满足同样的条件，却一大一小。\n\n所以写 SAS 前，先确认那个角是**两条已知边的夹角**。",
+     "check": {
+      "type": "choice",
+      "stem": "已知 $AB=DE$，$BC=EF$，要用 SAS 证明 $\\triangle ABC\\cong\\triangle DEF$，还需添加",
+      "choices": [
+       "$\\angle A=\\angle D$",
+       "$\\angle B=\\angle E$",
+       "$\\angle C=\\angle F$",
+       "$AC=DF$"
+      ],
+      "answer": 1,
+      "explain": "$AB$ 与 $BC$ 的夹角是 $\\angle B$，$DE$ 与 $EF$ 的夹角是 $\\angle E$。添 $AC=DF$ 用的是 SSS，不是 SAS。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "用尺规作一个角等于已知角，其依据是",
+     "choices": [
+      "SSS",
+      "SAS",
+      "ASA",
+      "AAS"
+     ],
+     "answer": 0,
+     "explain": "作图时截取的两条半径相等、两段弧之间的弦相等，三边分别相等，依据是 SSS。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "三条边分别相等的两个三角形全等。",
+      "有两条边和一个角分别相等的两个三角形全等。",
+      "两边和它们的夹角分别相等的两个三角形全等。",
+      "三个角分别相等的两个三角形全等。"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "两边一角相等时，只有角是夹角才行；三个角相等只能说明形状一样，大小可以不同。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "在 $\\triangle ABC$ 中，$AB=AC$，$D$ 是 $BC$ 的中点，$\\angle BAC=70^\\circ$，则 $\\angle BAD=$ ____ $^\\circ$",
+     "answer": "35",
+     "answerKind": "number",
+     "explain": "$AB=AC$，$BD=CD$，$AD=AD$，所以 $\\triangle ABD\\cong\\triangle ACD$（SSS），$\\angle BAD=\\angle CAD=35^\\circ$。",
+     "difficulty": 1,
+     "verify": "70/2"
+    },
+    {
+     "id": "r4",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "如图，点 $E$ 在 $AB$ 上，点 $D$ 在 $AC$ 上，$AB=AC$，$AD=AE$。求证：$\\angle B=\\angle C$。把步骤排好，并选出理由。",
+     "steps": [
+      "在 $\\triangle ABD$ 和 $\\triangle ACE$ 中",
+      "$AB=AC$",
+      "$\\angle A=\\angle A$",
+      "$AD=AE$",
+      "$\\therefore\\triangle ABD\\cong\\triangle ACE$",
+      "$\\therefore\\angle B=\\angle C$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "$\\angle A$ 是两个三角形的公共角，也是 $AB、AD$ 和 $AC、AE$ 的夹角。",
+     "difficulty": 2,
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "公共角",
+       "对顶角相等",
+       "SAS",
+       "SSS",
+       "全等三角形的对应角相等"
+      ],
+      "answer": [
+       null,
+       0,
+       1,
+       0,
+       3,
+       5
+      ]
+     },
+     "svg": "<svg viewBox=\"0 0 231 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"115.6\" y1=\"22.0\" x2=\"22.0\" y2=\"178.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"115.6\" y1=\"22.0\" x2=\"209.2\" y2=\"178.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"178.0\" x2=\"209.2\" y2=\"178.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"178.0\" x2=\"171.8\" y2=\"115.6\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"209.2\" y1=\"178.0\" x2=\"59.4\" y2=\"115.6\" stroke=\"#333\" stroke-width=\"1.8\"/><circle cx=\"115.6\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"110.6\" y=\"14.0\" fill=\"#333\">A</text><circle cx=\"22.0\" cy=\"178.0\" r=\"2.2\" fill=\"#333\"/><text x=\"7.8\" y=\"192.2\" fill=\"#333\">B</text><circle cx=\"209.2\" cy=\"178.0\" r=\"2.2\" fill=\"#333\"/><text x=\"213.4\" y=\"192.2\" fill=\"#333\">C</text><circle cx=\"59.4\" cy=\"115.6\" r=\"2.2\" fill=\"#333\"/><text x=\"41.4\" y=\"120.6\" fill=\"#333\">E</text><circle cx=\"171.8\" cy=\"115.6\" r=\"2.2\" fill=\"#333\"/><text x=\"179.8\" y=\"120.6\" fill=\"#333\">D</text></svg>"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "用两根等长的钢条 $AA'$、$BB'$，在中点 $O$ 处连在一起做成卡钳，可以测量零件的内槽宽。若测得 $A'B'=5$ cm，零件的壁厚为 $0.6$ cm，则零件的外径为 ____ cm",
+     "answer": "6.2",
+     "answerKind": "number",
+     "explain": "$OA=OA'$，$OB=OB'$，$\\angle AOB=\\angle A'OB'$（对顶角），$\\triangle AOB\\cong\\triangle A'OB'$（SAS），内槽宽 $AB=A'B'=5$。外径 $=5+2\\times0.6=6.2$。",
+     "difficulty": 2,
+     "verify": "5+2*Rational(6,10)"
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "已知 $AB=DC$，$BC$ 是 $\\triangle ABC$ 和 $\\triangle DCB$ 的公共边，要用 SAS 证明 $\\triangle ABC\\cong\\triangle DCB$，还需添加的条件是",
+     "choices": [
+      "$AC=DB$",
+      "$\\angle ABC=\\angle DCB$",
+      "$\\angle A=\\angle D$",
+      "$\\angle ACB=\\angle DBC$"
+     ],
+     "answer": 1,
+     "explain": "两边是 $AB=DC$、$BC=CB$，它们的夹角是 $\\angle ABC$ 和 $\\angle DCB$。添 $AC=DB$ 是 SSS。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知 $AB=AD$，$AC=AE$，$\\angle BAD=\\angle CAE=20^\\circ$，$\\angle BAC=50^\\circ$，$BC=6$，则 $DE=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "explain": "$\\angle BAC=\\angle BAD+\\angle DAC$，$\\angle DAE=\\angle CAE+\\angle DAC$，所以 $\\angle BAC=\\angle DAE$。由 SAS 得 $\\triangle ABC\\cong\\triangle ADE$，$DE=BC=6$。",
+     "difficulty": 2,
+     "verify": "6"
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "点 $C$ 是线段 $AB$ 的中点，点 $D$、$E$ 在 $AB$ 的同侧，$CD=CE$，$\\angle ACD=\\angle BCE$。",
+     "parts": [
+      {
+       "stem": "(1) 判定 $\\triangle ACD\\cong\\triangle BCE$ 的依据是",
+       "type": "choice",
+       "choices": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "HL"
+       ],
+       "answer": 1
+      },
+      {
+       "stem": "(2) 若 $AD=7$，则 $BE=$ ____",
+       "type": "fill",
+       "answer": "7",
+       "answerKind": "number",
+       "verify": "7"
+      },
+      {
+       "stem": "(3) 若 $\\angle ACD=55^\\circ$，则 $\\angle DCE=$ ____ $^\\circ$",
+       "type": "fill",
+       "answer": "70",
+       "answerKind": "number",
+       "verify": "180-2*55"
+      }
+     ],
+     "answer": [
+      1,
+      "7",
+      "70"
+     ],
+     "explain": "(1) $AC=BC$，$\\angle ACD=\\angle BCE$，$CD=CE$，是 SAS。(2) 对应边相等。(3) $A、C、B$ 共线，$\\angle DCE=180^\\circ-55^\\circ-55^\\circ=70^\\circ$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "选择",
+     "stem": "下列各组条件中，能判定 $\\triangle ABC\\cong\\triangle DEF$ 的是（填序号）",
+     "choices": [
+      "$AB=DE$，$BC=EF$，$AC=DF$",
+      "$AB=DE$，$\\angle B=\\angle E$，$BC=EF$",
+      "$AB=DE$，$\\angle C=\\angle F$，$BC=EF$",
+      "$AB=DE$，$\\angle A=\\angle D$，$AC=DF$",
+      "$\\angle A=\\angle D$，$\\angle B=\\angle E$，$\\angle C=\\angle F$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "第三组的 $\\angle C$ 是 $AB$ 的对角，是“边边角”；第五组三个角相等不能确定大小。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$AB=5$，$AC=3$，$AD$ 是 $BC$ 边上的中线，则 $AD$ 的取值范围是 ____",
+     "answer": "(1,4)",
+     "answerKind": "interval",
+     "explain": "延长 $AD$ 到 $E$，使 $DE=AD$，连接 $BE$。由 $BD=CD$，$\\angle ADC=\\angle EDB$，$AD=ED$ 得 $\\triangle ADC\\cong\\triangle EDB$（SAS），$BE=AC=3$。在 $\\triangle ABE$ 中 $5-3<2AD<5+3$，所以 $1<AD<4$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "judge",
+     "stem": "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$AB=DE$，$BC=EF$，再加上条件 {s}，就一定能判定 $\\triangle ABC\\cong\\triangle DEF$。",
+     "vars": {
+      "i": [
+       0,
+       3
+      ]
+     },
+     "let": {
+      "s": "i==0 ? \"∠B=∠E\" : (i==1 ? \"AC=DF\" : (i==2 ? \"∠A=∠D\" : \"∠C=∠F\"))"
+     },
+     "truth": "i <= 1",
+     "explain": "$AB$、$BC$ 的夹角是 $\\angle B$；加夹角是 SAS，加第三边是 SSS，加对角就成了“边边角”。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在 $\\triangle ABC$ 中，$AB={a}$，$AC={b}$，$AD$ 是 $BC$ 边上的中线，则 ____ $<AD<$ ____",
+     "vars": {
+      "b": [
+       2,
+       8
+      ],
+      "d": [
+       1,
+       8
+      ]
+     },
+     "let": {
+      "a": "b+d"
+     },
+     "answer": [
+      "(a-b)/2",
+      "(a+b)/2"
+     ],
+     "answerKind": "tuple",
+     "explain": "倍长中线：延长 $AD$ 到 $E$ 使 $DE=AD$，由 SAS 得 $BE=AC={b}$，在 $\\triangle ABE$ 中 ${a}-{b}<2AD<{a}+{b}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $AB=AC$，$AD=AE$，$\\angle BAC=\\angle DAE$，$BD={m}$，$\\angle ABD={u}^\\circ$，则 $CE=$ ____，$\\angle ACE=$ ____ $^\\circ$",
+     "vars": {
+      "m": [
+       3,
+       15
+      ],
+      "u": [
+       15,
+       60
+      ]
+     },
+     "answer": [
+      "m",
+      "u"
+     ],
+     "answerKind": "tuple",
+     "explain": "$\\angle BAD=\\angle CAE$，由 SAS 得 $\\triangle ABD\\cong\\triangle ACE$，对应边、对应角相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "已知 {g}，要用 SAS 证明 $\\triangle ABC\\cong\\triangle DEF$，还需添加的条件是",
+     "vars": {
+      "i": [
+       0,
+       3
+      ]
+     },
+     "let": {
+      "g": "i==0 ? \"AB=DE，∠A=∠D\" : (i==1 ? \"AB=DE，∠B=∠E\" : (i==2 ? \"BC=EF，∠C=∠F\" : \"AC=DF，∠C=∠F\"))",
+      "r1": "i==0 ? \"AC=DF\" : (i==1 ? \"BC=EF\" : (i==2 ? \"AC=DF\" : \"BC=EF\"))",
+      "r2": "i==0 ? \"BC=EF\" : (i==1 ? \"AC=DF\" : (i==2 ? \"AB=DE\" : \"AB=DE\"))",
+      "r3": "i==0 ? \"∠B=∠E\" : (i==1 ? \"∠A=∠D\" : (i==2 ? \"∠A=∠D\" : \"∠A=∠D\"))"
+     },
+     "choices": [
+      "{r1}",
+      "{r2}",
+      "{r3}"
+     ],
+     "mathChoices": false,
+     "explain": "已知的角夹在哪两条边之间，就补哪一条边。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "全等|≌"
+    ],
+    "any": [
+     "SSS|SAS|边边边|边角边"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au02p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：两个角和一条边能锁住三角形吗",
+     "body": "先记下 $AB$ 的长和 $\\angle A$、$\\angle B$ 的度数。现在试着拖动顶点 $C$，同时让 $\\angle A$ 和 $\\angle B$ 都保持原来的度数。\n\n你会发现**做不到**：$C$ 只要一动，至少有一个角跟着变。因为 $C$ 是从 $A$、$B$ 两端按固定角度射出的两条射线的**交点**，两条直线只能交于一点。\n\n所以两角及夹边确定了，三角形就确定了——这就是 **ASA**。如果知道的是两个角和其中一个角的对边，用内角和先求出第三个角，又能变成 ASA，这就是 **AAS**。\n\n注意：三个角都知道却不知道边，三角形可以整体放大缩小，不能判定全等。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       6,
+       0
+      ],
+      "C": [
+       2,
+       4
+      ],
+      "show": [
+       "angles",
+       "sides"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$\\angle A=\\angle D$，$\\angle B=\\angle E$，$BC=EF$，判定它们全等的依据是",
+      "choices": [
+       "SAS",
+       "ASA",
+       "AAS",
+       "SSS"
+      ],
+      "answer": 2,
+      "explain": "$BC$ 不在 $\\angle A$ 与 $\\angle B$ 之间，它是 $\\angle A$ 的对边，所以是“角角边”。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：直角三角形用 HL",
+     "body": "**例** 点 $E$、$F$ 在 $BC$ 上，$AE\\perp BC$，$DF\\perp BC$，$AB=DC$，$BF=CE$。求证：$AB\\parallel CD$。\n\n第一步，凑边：$BF=CE$，两边都减去 $EF$，得 $BE=CF$。\n\n第二步，证全等：在 Rt$\\triangle ABE$ 和 Rt$\\triangle DCF$ 中，斜边 $AB=DC$，直角边 $BE=CF$，所以 Rt$\\triangle ABE\\cong$ Rt$\\triangle DCF$（HL）。\n\n第三步，得结论：$\\angle B=\\angle C$，内错角相等，所以 $AB\\parallel CD$。\n\n**接着做**：如果把条件 $AB=DC$ 换成 $AE=DF$，还能证吗？（先想一想）能。$AE=DF$，$\\angle AEB=\\angle DFC=90^\\circ$，$BE=CF$，用 SAS 一样得到全等。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：边没有“对应”上",
+     "body": "题目：在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$\\angle A=\\angle D$，$\\angle B=\\angle E$，$BC=DF$。它们全等吗？\n\n小雨：“两个角和一条边相等，是 AAS，全等。”\n\n**错在哪？** AAS 要求那条边是**对应边**。$BC$ 是 $\\angle A$ 的对边，而 $DF$ 是 $\\angle E$ 的对边，$\\angle A$ 对应的是 $\\angle D$，所以 $BC$ 和 $DF$ 不是一对对应边。\n\n比如两个三角形角都是 $30^\\circ、60^\\circ、90^\\circ$，一个的最短边等于另一个的中间边，它们就不全等。\n\n判断前先把条件**按对应位置排好**：$\\angle A$ 配 $\\angle D$，$BC$ 配 $EF$，排不齐的就不能用。",
+     "check": {
+      "type": "choice",
+      "stem": "已知 $\\angle A=\\angle D$，$\\angle B=\\angle E$，再添加下列条件，**不能**判定 $\\triangle ABC\\cong\\triangle DEF$ 的是",
+      "choices": [
+       "$AB=DE$",
+       "$BC=EF$",
+       "$AC=DF$",
+       "$AC=EF$"
+      ],
+      "answer": 3,
+      "explain": "$AC$ 对应 $DF$，不对应 $EF$。前三个分别是 ASA、AAS、AAS。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "一块三角形玻璃碎成了三块：第①块只带有原三角形的一个完整的角，第②块只带有一段边，第③块带有两个完整的角和它们之间的整条边。要配一块同样的玻璃，最省事的是带",
+     "choices": [
+      "第①块",
+      "第②块",
+      "第③块",
+      "三块都带上"
+     ],
+     "answer": 2,
+     "explain": "第③块保留了两角及夹边，由 ASA 就能确定原来的三角形。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "斜边和一个锐角分别相等的两个直角三角形全等。",
+      "两条直角边分别相等的两个直角三角形全等。",
+      "两个锐角分别相等的两个直角三角形全等。",
+      "有一条边相等的两个等腰直角三角形全等。"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "explain": "第一句是 AAS，第二句是 SAS；只有角相等不能确定大小；最后一句中，那条边可能一个是腰、一个是斜边。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "在 Rt$\\triangle ABC$ 和 Rt$\\triangle DEF$ 中，$\\angle C=\\angle F=90^\\circ$，$AB=DE$，$BC=EF=5$，$AC=12$，则 $\\triangle DEF$ 的面积为 ____",
+     "answer": "30",
+     "answerKind": "number",
+     "explain": "由 HL 得 Rt$\\triangle ABC\\cong$ Rt$\\triangle DEF$，面积相等：$\\frac12\\times5\\times12=30$。",
+     "difficulty": 1,
+     "verify": "Rational(1,2)*5*12"
+    },
+    {
+     "id": "r4",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "如图，四边形 $ABCD$ 中，$\\angle BAC=\\angle DAC$，$\\angle B=\\angle D$。求证：$AB=AD$。请排出证明步骤，并选出每一步的理由。",
+     "steps": [
+      "在 $\\triangle ABC$ 和 $\\triangle ADC$ 中",
+      "$\\angle B=\\angle D$",
+      "$\\angle BAC=\\angle DAC$",
+      "$AC=AC$",
+      "$\\therefore\\triangle ABC\\cong\\triangle ADC$",
+      "$\\therefore AB=AD$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "两个角和其中一个角（$\\angle B$）的对边 $AC$ 相等，用 AAS。",
+     "difficulty": 2,
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "公共边",
+       "AAS",
+       "ASA",
+       "SAS",
+       "全等三角形的对应边相等"
+      ],
+      "answer": [
+       null,
+       0,
+       0,
+       1,
+       2,
+       5
+      ]
+     },
+     "svg": "<svg viewBox=\"0 0 231 200\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"22.0\" y1=\"100.0\" x2=\"115.6\" y2=\"22.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"115.6\" y1=\"22.0\" x2=\"209.2\" y2=\"100.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"209.2\" y1=\"100.0\" x2=\"115.6\" y2=\"178.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"115.6\" y1=\"178.0\" x2=\"22.0\" y2=\"100.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"100.0\" x2=\"209.2\" y2=\"100.0\" stroke=\"#333\" stroke-width=\"1.8\"/><circle cx=\"22.0\" cy=\"100.0\" r=\"2.2\" fill=\"#333\"/><text x=\"4.0\" y=\"105.0\" fill=\"#333\">A</text><circle cx=\"115.6\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"110.6\" y=\"14.0\" fill=\"#333\">B</text><circle cx=\"209.2\" cy=\"100.0\" r=\"2.2\" fill=\"#333\"/><text x=\"217.2\" y=\"105.0\" fill=\"#333\">C</text><circle cx=\"115.6\" cy=\"178.0\" r=\"2.2\" fill=\"#333\"/><text x=\"110.6\" y=\"196.0\" fill=\"#333\">D</text></svg>"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$AD$ 是 $\\triangle ABC$ 的中线，$BE\\perp AD$ 于点 $E$，$CF\\perp AD$ 交 $AD$ 的延长线于点 $F$。若 $BE=3$，则 $CF=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "$BD=CD$，$\\angle BED=\\angle CFD=90^\\circ$，$\\angle BDE=\\angle CDF$（对顶角），由 AAS 得 $\\triangle BDE\\cong\\triangle CDF$，$CF=BE=3$。",
+     "difficulty": 2,
+     "verify": "3"
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "$AB\\perp BD$，$CD\\perp BD$，$AD=CB$，判定 Rt$\\triangle ABD\\cong$ Rt$\\triangle CDB$ 的依据是",
+     "choices": [
+      "SAS",
+      "ASA",
+      "AAS",
+      "HL"
+     ],
+     "answer": 3,
+     "explain": "两个直角三角形中，斜边 $AD=CB$，直角边 $BD=DB$（公共边），用 HL。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "为了测量河两岸 $A$、$B$ 两点的距离（$AB$ 垂直于河岸），在河岸边取 $BD$ 的中点 $C$，从 $D$ 沿垂直于河岸的方向走到点 $E$，使 $A、C、E$ 在一条直线上。若量得 $DE=24$ 米，$BD=60$ 米，则河宽 $AB=$ ____ 米",
+     "answer": "24",
+     "answerKind": "number",
+     "explain": "$BC=DC$，$\\angle ABC=\\angle EDC=90^\\circ$，$\\angle ACB=\\angle ECD$（对顶角），由 ASA 得 $\\triangle ABC\\cong\\triangle EDC$，$AB=DE=24$ 米。$BD=60$ 是多余条件。",
+     "difficulty": 2,
+     "verify": "24"
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=BC$，直线 $MN$ 经过点 $C$，且 $A$、$B$ 在 $MN$ 的同侧，$AD\\perp MN$ 于点 $D$，$BE\\perp MN$ 于点 $E$。",
+     "parts": [
+      {
+       "stem": "(1) 判定 $\\triangle ADC\\cong\\triangle CEB$ 的依据是",
+       "type": "choice",
+       "choices": [
+        "SAS",
+        "ASA",
+        "AAS",
+        "HL"
+       ],
+       "answer": 2
+      },
+      {
+       "stem": "(2) 若 $AD=3$，$BE=5$，则 $CD=$ ____",
+       "type": "fill",
+       "answer": "5",
+       "answerKind": "number",
+       "verify": "5"
+      },
+      {
+       "stem": "(3) 此时 $DE=$ ____",
+       "type": "fill",
+       "answer": "8",
+       "answerKind": "number",
+       "verify": "3+5"
+      }
+     ],
+     "answer": [
+      2,
+      "5",
+      "8"
+     ],
+     "explain": "(1) $\\angle ADC=\\angle CEB=90^\\circ$；$\\angle DAC=90^\\circ-\\angle ACD=\\angle ECB$；$AC=CB$，用 AAS。(2) $CD=BE=5$。(3) $DE=CD+CE=BE+AD=8$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "选择",
+     "stem": "在 Rt$\\triangle ABC$ 和 Rt$\\triangle DEF$ 中，$\\angle C=\\angle F=90^\\circ$。下列条件能判定它们全等的是（填序号）",
+     "choices": [
+      "$AC=DF$，$BC=EF$",
+      "$AB=DE$，$AC=DF$",
+      "$\\angle A=\\angle D$，$AB=DE$",
+      "$\\angle A=\\angle D$，$\\angle B=\\angle E$",
+      "$\\angle A=\\angle E$，$AC=DF$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "依次是 SAS、HL、AAS。第四组只有角；第五组中 $AC$ 是 $\\angle A$ 的邻边，$DF$ 是 $\\angle E$ 的对边，不是对应边。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$AD\\perp BC$ 于点 $D$，点 $E$ 在 $AD$ 上，$BE=AC$，$DE=DC$，则 $\\angle ABC=$ ____ $^\\circ$",
+     "answer": "45",
+     "answerKind": "number",
+     "explain": "在 Rt$\\triangle BDE$ 和 Rt$\\triangle ADC$ 中，$BE=AC$，$DE=DC$，由 HL 得全等，$BD=AD$。Rt$\\triangle ABD$ 是等腰直角三角形，$\\angle ABC=45^\\circ$。",
+     "difficulty": 3,
+     "verify": "45"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "judge",
+     "stem": "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$\\angle A=\\angle D$，$\\angle B=\\angle E$，再加上 {s}，就一定能判定这两个三角形全等。",
+     "vars": {
+      "i": [
+       0,
+       5
+      ]
+     },
+     "let": {
+      "s": "i==0 ? \"AB=DE\" : (i==1 ? \"BC=EF\" : (i==2 ? \"AC=DF\" : (i==3 ? \"AC=EF\" : (i==4 ? \"BC=DF\" : \"∠C=∠F\"))))"
+     },
+     "truth": "i <= 2",
+     "explain": "边必须是对应边：$AB\\leftrightarrow DE$，$BC\\leftrightarrow EF$，$AC\\leftrightarrow DF$；三个角相等不能判定。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=BC$，直线 $MN$ 经过点 $C$，$A$、$B$ 在 $MN$ 同侧，$AD\\perp MN$ 于 $D$，$BE\\perp MN$ 于 $E$。若 $AD={a}$，$BE={b}$，则 $DE=$ ____",
+     "vars": {
+      "a": [
+       1,
+       9
+      ],
+      "b": [
+       1,
+       9
+      ]
+     },
+     "answer": "a+b",
+     "answerKind": "number",
+     "explain": "由 AAS 得 $\\triangle ADC\\cong\\triangle CEB$，$CD=BE$，$CE=AD$，$DE=CD+CE$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$AC=BC$，直线 $MN$ 经过点 $C$ 且与线段 $AB$ 相交，$AD\\perp MN$ 于 $D$，$BE\\perp MN$ 于 $E$。若 $AD={a}$，$BE={b}$，则 $DE=$ ____",
+     "vars": {
+      "a": [
+       2,
+       12
+      ],
+      "b": [
+       1,
+       11
+      ]
+     },
+     "where": "a != b",
+     "answer": "abs(a-b)",
+     "answerKind": "number",
+     "explain": "仍有 $\\triangle ADC\\cong\\triangle CEB$，$CD=BE$，$CE=AD$，但这时 $D$、$E$ 在 $C$ 的同侧，$DE$ 是两者之差。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "在 Rt$\\triangle ABC$ 和 Rt$\\triangle DEF$ 中，$\\angle C=\\angle F=90^\\circ$，已知 {g}，判定它们全等的依据是",
+     "vars": {
+      "i": [
+       0,
+       3
+      ]
+     },
+     "let": {
+      "g": "i==0 ? \"AB=DE，AC=DF\" : (i==1 ? \"AC=DF，BC=EF\" : (i==2 ? \"∠A=∠D，AB=DE\" : \"∠A=∠D，AC=DF\"))",
+      "r1": "i==0 ? \"HL\" : (i==1 ? \"SAS\" : (i==2 ? \"AAS\" : \"ASA\"))",
+      "r2": "i==0 ? \"SAS\" : (i==1 ? \"AAS\" : (i==2 ? \"ASA\" : \"HL\"))",
+      "r3": "i==0 ? \"AAS\" : (i==1 ? \"ASA\" : (i==2 ? \"HL\" : \"SAS\"))",
+      "r4": "i==0 ? \"ASA\" : (i==1 ? \"HL\" : (i==2 ? \"SAS\" : \"AAS\"))"
+     },
+     "choices": [
+      "{r1}",
+      "{r2}",
+      "{r3}",
+      "{r4}"
+     ],
+     "mathChoices": false,
+     "explain": "别忘了直角 $\\angle C=\\angle F$ 也是一个已知角，再看给的边是斜边还是直角边、是夹边还是对边。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "全等|≌"
+    ],
+    "any": [
+     "ASA|AAS|HL|角边角|角角边|斜边"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au02p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：三条角平分线交在哪",
+     "body": "图中画出了三角形三个内角的平分线和它们的交点，还有以交点为圆心、与三边都相切的圆。\n\n随便拖动三个顶点，你会看到：三条角平分线**总是交于同一点**，而且这个点始终在三角形**内部**；那个圆总是同时贴着三条边。\n\n为什么？交点在 $\\angle A$ 的平分线上，所以它到 $AB$、$AC$ 的距离相等；它又在 $\\angle B$ 的平分线上，所以到 $BA$、$BC$ 的距离相等。于是它到三条边的距离**都相等**，正好是那个圆的半径。\n\n把三角形从这一点切成三块，每块的高都是这个距离 $r$，所以面积 $S=\\frac12(a+b+c)r$。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       7,
+       0
+      ],
+      "C": [
+       2,
+       4
+      ],
+      "show": [
+       "bisector",
+       "incircle"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在三角形内部，到三条边距离相等的点是",
+      "choices": [
+       "三条中线的交点",
+       "三条高的交点",
+       "三条角平分线的交点",
+       "三条边的垂直平分线的交点"
+      ],
+      "answer": 2,
+      "explain": "到一个角两边距离相等的点在这个角的平分线上，三条角平分线的交点到三边距离都相等。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：用“距离”算面积",
+     "body": "**例** 在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于点 $D$，$AB=10$，$CD=3$，求 $\\triangle ABD$ 的面积。\n\n第一步，作垂线：过 $D$ 作 $DE\\perp AB$ 于 $E$，$DE$ 就是 $\\triangle ABD$ 中 $AB$ 边上的高。\n\n第二步，用性质：$D$ 在 $\\angle ABC$ 的平分线上，$DC\\perp BC$，$DE\\perp AB$，所以 $DE=DC=3$。\n\n第三步，算面积：$S_{\\triangle ABD}=\\frac12\\times AB\\times DE=\\frac12\\times10\\times3=15$。\n\n这里的关键是：题目没给 $\\triangle ABD$ 的高，角平分线把已知的 $CD$ “搬”成了高。\n\n**接着做**：若再知道 $BC=6$，$\\triangle BCD$ 的面积是多少？（先想一想）$\\frac12\\times6\\times3=9$，所以 $\\triangle ABC$ 的面积是 $15+9=24$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：少了“垂直”和“内部”",
+     "body": "**错误一**：$OC$ 平分 $\\angle AOB$，$P$ 在 $OC$ 上，$D$、$E$ 分别是 $OA$、$OB$ 上的点，小林说“所以 $PD=PE$”。\n\n**错在哪？** 性质说的是**距离**相等，距离是垂线段的长。只有 $PD\\perp OA$、$PE\\perp OB$ 时才有 $PD=PE$；随便取的两点，$PD$ 和 $PE$ 可长可短。\n\n**错误二**：点 $P$ 到 $\\angle AOB$ 两边所在直线的距离相等，小林说“$P$ 一定在 $\\angle AOB$ 的平分线上”。\n\n**错在哪？** 判定要求点在角的**内部**。角外面也有到两边距离相等的点（在它的邻补角的平分线上）。\n\n用这两条结论时，先找“垂直”，再看“内部”，条件齐了才能写。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法对不对。",
+      "statements": [
+       "角平分线上的点到角两边上任意一点的距离相等。",
+       "角的内部到角两边距离相等的点在这个角的平分线上。"
+      ],
+      "answer": [
+       false,
+       true
+      ],
+      "explain": "性质说的是到两边的距离（垂线段），不是到边上任意一点的线段长。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "点 $P$ 在 $\\angle AOB$ 的平分线上，点 $P$ 到 $OA$ 的距离为 $3$，点 $Q$ 是 $OB$ 上的任意一点，则线段 $PQ$ 的最小值为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "$P$ 到 $OB$ 的距离也是 $3$，垂线段最短，所以 $PQ$ 最小是 $3$。",
+     "difficulty": 1,
+     "verify": "3"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "三条公路两两相交，围成一个三角形区域。要在这个区域内建一个加油站，使它到三条公路的距离相等，加油站应建在",
+     "choices": [
+      "三条中线的交点",
+      "三条高的交点",
+      "三个内角的平分线的交点",
+      "三条边的垂直平分线的交点"
+     ],
+     "answer": 2,
+     "explain": "到三条直线距离相等、又在三角形内部的点，是三条内角平分线的交点。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "角的平分线上的点到角的两边的距离相等。",
+      "到角的两边距离相等的点一定在这个角的平分线上。",
+      "三角形三条角平分线的交点到三个顶点的距离相等。"
+     ],
+     "answer": [
+      true,
+      false,
+      false
+     ],
+     "explain": "第二句缺“在角的内部”；三条角平分线的交点到三条**边**的距离相等，不是到顶点。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\triangle ABC$ 的三条角平分线相交于点 $O$，$\\triangle ABC$ 的周长为 $24$，面积为 $24$，则点 $O$ 到 $AB$ 的距离为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "explain": "$O$ 到三边的距离相等，设为 $r$，则 $\\frac12\\times24\\times r=24$，$r=2$。",
+     "difficulty": 2,
+     "verify": "2*24/24"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$BD$ 平分 $\\angle ABC$ 交 $AC$ 于点 $D$，$AB=15$，$CD=4$，则 $\\triangle ABD$ 的面积为 ____",
+     "answer": "30",
+     "answerKind": "number",
+     "explain": "$D$ 到 $AB$ 的距离等于 $DC=4$，$S_{\\triangle ABD}=\\frac12\\times15\\times4=30$。",
+     "difficulty": 2,
+     "verify": "Rational(1,2)*15*4"
+    },
+    {
+     "id": "r6",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "$OP$ 平分 $\\angle AOB$，$PC\\perp OA$ 于点 $C$，$PD\\perp OB$ 于点 $D$，连接 $CD$ 交 $OP$ 于点 $E$。",
+     "parts": [
+      {
+       "stem": "(1) 由“角平分线上的点到角两边的距离相等”可以直接得到",
+       "type": "choice",
+       "choices": [
+        "$PC=PD$",
+        "$OC=OD$",
+        "$CE=DE$"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) 若 $OC=4$，则 $OD=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "4"
+      },
+      {
+       "stem": "(3) $OP$ 与 $CD$ 的位置关系是",
+       "type": "choice",
+       "choices": [
+        "$OP$ 垂直平分 $CD$",
+        "$OP$ 平分 $CD$ 但不垂直",
+        "$OP\\perp CD$ 但不平分",
+        "无法确定"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      0,
+      "4",
+      0
+     ],
+     "explain": "(1) 这是性质本身。(2) 由 HL 得 Rt$\\triangle OCP\\cong$ Rt$\\triangle ODP$，$OD=OC$。(3) $OC=OD$，$PC=PD$，$O$、$P$ 都到 $C$、$D$ 距离相等，所以 $OP$ 垂直平分 $CD$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "如图，在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$DE\\perp AB$ 于点 $E$，点 $F$ 在 $AC$ 上，$DF=DB$。求证：$CF=EB$。把步骤排好，并选出理由。",
+     "steps": [
+      "$\\because AD$ 平分 $\\angle BAC$，$DC\\perp AC$，$DE\\perp AB$",
+      "$\\therefore DC=DE$",
+      "在 Rt$\\triangle DCF$ 和 Rt$\\triangle DEB$ 中，$DF=DB$",
+      "$DC=DE$",
+      "$\\therefore$ Rt$\\triangle DCF\\cong$ Rt$\\triangle DEB$",
+      "$\\therefore CF=EB$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "先用角平分线的性质得到 $DC=DE$，再用 HL。",
+     "difficulty": 3,
+     "constraints": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "角平分线上的点到角两边的距离相等",
+       "已证",
+       "HL",
+       "SAS",
+       "全等三角形的对应边相等"
+      ],
+      "answer": [
+       0,
+       1,
+       0,
+       2,
+       3,
+       5
+      ]
+     },
+     "svg": "<svg viewBox=\"0 0 240 191\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"14\" font-family=\"sans-serif\"><line x1=\"22.0\" y1=\"22.0\" x2=\"22.0\" y2=\"169.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"169.0\" x2=\"218.0\" y2=\"169.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"218.0\" y1=\"169.0\" x2=\"22.0\" y2=\"22.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"22.0\" y1=\"22.0\" x2=\"95.5\" y2=\"169.0\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"95.5\" y1=\"169.0\" x2=\"139.6\" y2=\"110.2\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"95.5\" y1=\"169.0\" x2=\"22.0\" y2=\"71.0\" stroke=\"#333\" stroke-width=\"1.8\"/><circle cx=\"22.0\" cy=\"22.0\" r=\"2.2\" fill=\"#333\"/><text x=\"7.8\" y=\"17.8\" fill=\"#333\">A</text><circle cx=\"218.0\" cy=\"169.0\" r=\"2.2\" fill=\"#333\"/><text x=\"222.2\" y=\"183.2\" fill=\"#333\">B</text><circle cx=\"22.0\" cy=\"169.0\" r=\"2.2\" fill=\"#333\"/><text x=\"7.8\" y=\"183.2\" fill=\"#333\">C</text><circle cx=\"95.5\" cy=\"169.0\" r=\"2.2\" fill=\"#333\"/><text x=\"90.5\" y=\"187.0\" fill=\"#333\">D</text><circle cx=\"139.6\" cy=\"110.2\" r=\"2.2\" fill=\"#333\"/><text x=\"143.8\" y=\"106.0\" fill=\"#333\">E</text><circle cx=\"22.0\" cy=\"71.0\" r=\"2.2\" fill=\"#333\"/><text x=\"4.0\" y=\"76.0\" fill=\"#333\">F</text></svg>"
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=BC$，$AD$ 平分 $\\angle CAB$ 交 $BC$ 于点 $D$，$DE\\perp AB$ 于点 $E$，$AB=10$，则 $\\triangle DEB$ 的周长为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "explain": "$DE=DC$，由 HL 得 $AE=AC=BC$。周长 $=DE+DB+EB=DC+DB+EB=BC+EB=AE+EB=AB=10$。",
+     "difficulty": 3,
+     "verify": "10"
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "在平面内，到 $\\triangle ABC$ 三条边所在直线的距离都相等的点有",
+     "choices": [
+      "$1$ 个",
+      "$2$ 个",
+      "$3$ 个",
+      "$4$ 个"
+     ],
+     "answer": 3,
+     "explain": "三角形内部有 1 个（三条内角平分线的交点）；每两个外角的平分线和第三个内角的平分线也交于一点，在三角形外部，共 3 个。合计 4 个。",
+     "difficulty": 3,
+     "verify": "4",
+     "choiceValues": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$BC=16$，$BD:DC=5:3$，则点 $D$ 到 $AB$ 的距离为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "explain": "$DC=16\\times\\frac38=6$，$D$ 到 $AB$ 的距离等于 $DC$。",
+     "difficulty": 2,
+     "verify": "16*Rational(3,8)"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "在 Rt$\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$BC={a}$，$BD={b}$，则点 $D$ 到 $AB$ 的距离为 ____",
+     "vars": {
+      "c": [
+       2,
+       9
+      ],
+      "b": [
+       3,
+       15
+      ]
+     },
+     "where": "b > c",
+     "let": {
+      "a": "b+c"
+     },
+     "answer": "c",
+     "answerKind": "number",
+     "explain": "$DC={a}-{b}$，而 $D$ 到 $AB$ 的距离等于 $DC$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$BC={n}$，$BD:DC={p}:{q}$，则点 $D$ 到 $AB$ 的距离为 ____",
+     "vars": {
+      "q": [
+       1,
+       4
+      ],
+      "e": [
+       1,
+       3
+      ],
+      "k": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "p": "q+e",
+      "n": "k*(p+q)"
+     },
+     "where": "gcd(p,q)==1",
+     "answer": "n*q/(p+q)",
+     "answerKind": "number",
+     "explain": "先按比例求 $DC$，它就是 $D$ 到 $AB$ 的距离。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "在 $\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC={b}$，$BC={a}$，$AB={c}$，$AD$ 平分 $\\angle BAC$ 交 $BC$ 于点 $D$，$DE\\perp AB$ 于点 $E$，则 $\\triangle BDE$ 的周长为 ____",
+     "vars": {
+      "i": [
+       0,
+       3
+      ],
+      "k": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "b": "k*(i==0 ? 6 : (i==1 ? 5 : (i==2 ? 8 : 9)))",
+      "a": "k*(i==0 ? 8 : (i==1 ? 12 : (i==2 ? 15 : 12)))",
+      "c": "k*(i==0 ? 10 : (i==1 ? 13 : (i==2 ? 17 : 15)))"
+     },
+     "answer": "a+c-b",
+     "answerKind": "number",
+     "explain": "$DE=DC$，由 HL 得 $AE=AC$。周长 $=DE+DB+BE=BC+(AB-AC)$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "$\\triangle ABC$ 的三边长为 $AB={a}$，$BC={b}$，$CA={c}$，三条角平分线相交于点 $O$，点 $O$ 到 $BC$ 的距离为 ${r}$，则 $\\triangle ABC$ 的面积为 ____",
+     "vars": {
+      "i": [
+       0,
+       7
+      ]
+     },
+     "let": {
+      "a": "i==0 ? 3 : (i==1 ? 6 : (i==2 ? 5 : (i==3 ? 9 : (i==4 ? 8 : (i==5 ? 13 : (i==6 ? 10 : 12))))))",
+      "b": "i==0 ? 4 : (i==1 ? 8 : (i==2 ? 12 : (i==3 ? 12 : (i==4 ? 15 : (i==5 ? 14 : (i==6 ? 12 : 16))))))",
+      "c": "i==0 ? 5 : (i==1 ? 10 : (i==2 ? 13 : (i==3 ? 15 : (i==4 ? 17 : (i==5 ? 15 : (i==6 ? 10 : 20))))))",
+      "r": "i==0 ? 1 : (i==1 ? 2 : (i==2 ? 2 : (i==3 ? 3 : (i==4 ? 3 : (i==5 ? 4 : (i==6 ? 3 : 4))))))"
+     },
+     "answer": "r*(a+b+c)/2",
+     "answerKind": "number",
+     "explain": "$O$ 到三边的距离都是 ${r}$，把三角形分成以三边为底、高都是 ${r}$ 的三块：面积 $=\\frac12\\times(\\text{周长})\\times{r}$。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "平分"
+    ],
+    "any": [
+     "距离"
+    ],
+    "none": [
+     "垂直平分线"
+    ],
+    "nums": "any"
+   }
+  }
+ }
+}

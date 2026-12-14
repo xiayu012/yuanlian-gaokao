@@ -1,0 +1,1379 @@
+{
+ "unit": "g8au05",
+ "points": {
+  "g8au05p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：分母为 0 时曲线断开",
+     "body": "图中画的是 $y=\\frac{x-a}{x+b}$。先让 $a=2$，$b=1$，看两个地方：\n\n**断开处**：曲线在 $x=-1$ 处断成两段，这里分母 $x+1=0$，分式**无意义**，根本没有值。拖动 $b$，断开的位置跟着移到 $x=-b$。\n\n**零点**：曲线穿过 $x$ 轴的位置是 $x=2$，这时分子 $x-2=0$，分式的值为 $0$。拖动 $a$，零点跟着移到 $x=a$。\n\n现在把 $a$ 拖到 $-1$，让 $a=-b$：曲线变成一条水平线 $y=1$，**再也碰不到 $x$ 轴**。因为这时分子、分母同时为 $0$，分式没有意义，值不可能是 $0$。\n\n所以“分式的值为 $0$”要同时满足两件事：**分子为 $0$，且分母不为 $0$**。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "(x-a)/(x+b)",
+        "color": 0
+       }
+      ],
+      "params": {
+       "a": [
+        -3,
+        3,
+        1,
+        2
+       ],
+       "b": [
+        -3,
+        3,
+        1,
+        1
+       ]
+      },
+      "x": [
+       -6,
+       6
+      ],
+      "y": [
+       -6,
+       6
+      ],
+      "show": [
+       "roots",
+       "asymptote"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "分式 $\\frac{x-3}{x+2}$ 的值为 $0$ 时，$x$ 等于 ____",
+      "answer": "3",
+      "answerKind": "number",
+      "verify": "3",
+      "explain": "分子 $x-3=0$ 得 $x=3$，此时分母 $5\\ne0$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：带绝对值的“值为零”",
+     "body": "**例** 当 $x$ 为何值时，分式 $\\frac{|x|-2}{x+2}$ 的值为 $0$？\n\n第一步，分子为 $0$：$|x|-2=0$，得 $x=2$ 或 $x=-2$。\n\n第二步，分母不为 $0$：$x+2\\ne0$，即 $x\\ne-2$。\n\n第三步，两个条件取公共部分：只剩 $x=2$。\n\n很多人做到第一步就写“$x=\\pm2$”，忘了 $x=-2$ 会让分母为 $0$。\n\n**接着做**：分式 $\\frac{x^2-1}{x^2+2x+1}$ 的值能为 $0$ 吗？（先想一想）分子为 $0$ 得 $x=\\pm1$；分母 $(x+1)^2$ 要求 $x\\ne-1$，所以只有 $x=1$ 时值为 $0$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：约分只能约“因式”",
+     "body": "看三个错误的约分：\n\n① $\\frac{a+b}{a}=b$　② $\\frac{x^2+x}{x}=x^2+1$　③ $\\frac{a-b}{b-a}=1$\n\n**错在哪？**\n① 分子是“$a+b$”这个和，$a$ 只是其中一**项**，不是因式，不能约。$\\frac{a+b}{a}$ 已经是最简分式。\n② 先把分子分解因式：$x^2+x=x(x+1)$，再约去 $x$，得 $x+1$。\n③ $b-a=-(a-b)$，约分后得 $-1$。\n\n规律：**先分解因式，再约公因式**。约分的依据是分式的基本性质——分子、分母同时除以同一个**不为 0** 的整式。检验时可以代一个数，比如①取 $a=1,b=2$，左边 $3$，右边 $2$，不相等。",
+     "check": {
+      "type": "choice",
+      "stem": "约分 $\\frac{m^2-3m}{9-m^2}$ 的结果是",
+      "choices": [
+       "$-\\frac{m}{m+3}$",
+       "$\\frac{m}{m+3}$",
+       "$-\\frac{m}{3}$",
+       "$\\frac{m}{3-m}$"
+      ],
+      "answer": 0,
+      "explain": "$\\frac{m(m-3)}{(3-m)(3+m)}=\\frac{m(m-3)}{-(m-3)(m+3)}=-\\frac{m}{m+3}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "在 $\\frac1x$，$\\frac x2$，$\\frac{a+b}{\\pi}$，$\\frac{2}{x+1}$，$\\frac{x^2}{x}$ 这五个式子中，分式有",
+     "choices": [
+      "2 个",
+      "3 个",
+      "4 个",
+      "5 个"
+     ],
+     "answer": 1,
+     "explain": "看分母里有没有字母：$\\frac1x$、$\\frac2{x+1}$、$\\frac{x^2}{x}$ 是分式；$\\pi$ 是常数，$\\frac{a+b}{\\pi}$ 是整式。$\\frac{x^2}{x}$ 虽然能约分，但判断时看原来的样子。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "要使分式 $\\frac{3}{2x-4}$ 有意义，$x$ 应满足 $x\\ne$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "explain": "分母 $2x-4\\ne0$，得 $x\\ne2$。",
+     "difficulty": 1,
+     "verify": "solve(2*x-4,x)[0]"
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "分式 $\\frac{x}{x^2+1}$ 对任何实数 $x$ 都有意义",
+      "$\\frac{a}{b}=\\frac{a^2}{b^2}$",
+      "$\\frac{-x}{-y}=\\frac{x}{y}$",
+      "$\\frac{a+2}{b+2}=\\frac{a}{b}$"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "$x^2+1\\ge1$，分母不会为 0；分子分母同时平方不是基本性质；分子分母同乘 $-1$ 值不变；同时加 2 会改变值。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "若分式 $\\frac{x^2-9}{x+3}$ 的值为零，则 $x$ 的值是 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "分子 $x^2-9=0$ 得 $x=\\pm3$；分母 $x+3\\ne0$ 排除 $x=-3$。",
+     "difficulty": 2,
+     "verify": "3"
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "选择",
+     "stem": "不改变分式的值，把 $\\frac{0.2x-1}{0.5x+0.3}$ 的分子、分母中各项系数都化成整数，结果是",
+     "choices": [
+      "$\\frac{2x-10}{5x+3}$",
+      "$\\frac{2x-1}{5x+3}$",
+      "$\\frac{2x-10}{5x+0.3}$",
+      "$\\frac{x-5}{5x+3}$"
+     ],
+     "answer": 0,
+     "explain": "分子、分母同乘 $10$：分子 $2x-10$，分母 $5x+3$。每一项都要乘，常数项 $-1$ 变成 $-10$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "填空",
+     "stem": "化简分式 $\\frac{x^2-4x+4}{x^2-4}$，结果为 ____",
+     "answer": "(x-2)/(x+2)",
+     "answerKind": "expr",
+     "explain": "$\\frac{(x-2)^2}{(x+2)(x-2)}=\\frac{x-2}{x+2}$。",
+     "difficulty": 2,
+     "verify": "cancel((x**2-4*x+4)/(x**2-4))"
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "填空",
+     "stem": "把分式和它约分后的结果连起来。",
+     "left": [
+      "$\\frac{6a^2b}{9ab^2}$",
+      "$\\frac{a^2-ab}{a^2-b^2}$",
+      "$\\frac{a-b}{b^2-a^2}$",
+      "$\\frac{a^2+2ab+b^2}{a+b}$"
+     ],
+     "right": [
+      "$\\frac{2a}{3b}$",
+      "$\\frac{a}{a+b}$",
+      "$-\\frac{1}{a+b}$",
+      "$a+b$",
+      "$\\frac{1}{a+b}$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "先分解因式再约分：$\\frac{a(a-b)}{(a+b)(a-b)}$；$\\frac{a-b}{-(a-b)(a+b)}$；$\\frac{(a+b)^2}{a+b}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知 $\\frac1a-\\frac1b=3$，则分式 $\\frac{2a+3ab-2b}{a-ab-b}$ 的值为 ____",
+     "answer": "3/4",
+     "answerKind": "number",
+     "explain": "由 $\\frac1a-\\frac1b=3$ 得 $b-a=3ab$，即 $a-b=-3ab$。分子 $=2(a-b)+3ab=-3ab$，分母 $=(a-b)-ab=-4ab$，值为 $\\frac34$。",
+     "difficulty": 3,
+     "verify": "Rational(3,4)"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "已知 $\\frac x2=\\frac y3=\\frac z4\\ne0$。",
+     "parts": [
+      {
+       "stem": "(1) $\\frac{x+y}{z}=$ ____",
+       "type": "fill",
+       "answer": "5/4",
+       "answerKind": "number",
+       "verify": "Rational(5,4)"
+      },
+      {
+       "stem": "(2) $\\frac{x+y-z}{x-y+z}=$ ____",
+       "type": "fill",
+       "answer": "1/3",
+       "answerKind": "number",
+       "verify": "Rational(1,3)"
+      },
+      {
+       "stem": "(3) $\\frac{xy+yz+zx}{x^2+y^2+z^2}=$ ____",
+       "type": "fill",
+       "answer": "26/29",
+       "answerKind": "number",
+       "verify": "Rational(26,29)"
+      }
+     ],
+     "answer": [
+      "5/4",
+      "1/3",
+      "26/29"
+     ],
+     "explain": "设比值为 $k$，则 $x=2k$，$y=3k$，$z=4k$（$k\\ne0$），代入后分子分母都能约去 $k$ 或 $k^2$。(1) $\\frac{5k}{4k}$；(2) $\\frac{k}{3k}$；(3) $\\frac{6k^2+12k^2+8k^2}{4k^2+9k^2+16k^2}=\\frac{26}{29}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若分式 $\\frac{|x|-1}{(x-1)(x+2)}$ 的值为 $0$，则 $x=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "explain": "分子为 0：$x=\\pm1$。分母不为 0：$x\\ne1$ 且 $x\\ne-2$。所以 $x=-1$。",
+     "difficulty": 3,
+     "verify": "-1"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "要使分式 $\\frac{{m}}{x{b:+}}$ 有意义，$x$ 不能等于 ____",
+     "vars": {
+      "m": [
+       1,
+       9
+      ],
+      "b": [
+       -9,
+       9
+      ]
+     },
+     "where": "b != 0",
+     "answer": "-b",
+     "answerKind": "number",
+     "explain": "分母 $x{b:+}\\ne0$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "若分式 $\\frac{x^2-{p2}}{x+{p}}$ 的值为零，则 $x=$ ____",
+     "vars": {
+      "p": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "p2": "p^2"
+     },
+     "answer": "p",
+     "answerKind": "number",
+     "explain": "分子为 0 得 $x=\\pm{p}$，分母不为 0 排除 $x=-{p}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $\\frac1a-\\frac1b={k}$，则 $\\frac{{m:c}a+{n:c}ab-{m:c}b}{a-ab-b}$ 的值为 ____",
+     "vars": {
+      "k": [
+       1,
+       6
+      ],
+      "m": [
+       1,
+       4
+      ],
+      "n": [
+       1,
+       5
+      ]
+     },
+     "where": "m*k != n",
+     "answer": "(m*k-n)/(k+1)",
+     "answerKind": "number",
+     "explain": "由已知得 $a-b=-{k}ab$，代入分子得 $({n}-{m}\\times{k})ab$，分母得 $(-{k}-1)ab$，约去 $ab$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "把分式 ${e}$ 中的 $x$、$y$ 都扩大为原来的 ${k}$ 倍，分式的值",
+     "vars": {
+      "t": {
+       "choose": [
+        0,
+        1,
+        2
+       ]
+      },
+      "k": [
+       2,
+       5
+      ]
+     },
+     "let": {
+      "e": "t==0 ? \"\\\\frac{x+y}{xy}\" : (t==1 ? \"\\\\frac{x^2}{x+y}\" : \"\\\\frac{2x}{x-y}\")",
+      "sh": "concat(\"缩小为原来的 $\\\\frac{1}{\", string(k), \"}$\")",
+      "gr": "concat(\"扩大为原来的 \", string(k), \" 倍\")",
+      "sq": "concat(\"扩大为原来的 \", string(k^2), \" 倍\")",
+      "c1": "t==0 ? sh : (t==1 ? gr : \"不变\")",
+      "c2": "t==2 ? gr : \"不变\"",
+      "c3": "t==0 ? gr : sh"
+     },
+     "choices": [
+      "{c1}",
+      "{c2}",
+      "{c3}",
+      "{sq}"
+     ],
+     "mathChoices": false,
+     "explain": "把 $x$ 换成 ${k}x$、$y$ 换成 ${k}y$，看分子、分母各多出几个因数 ${k}$，再约分比较。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "分式"
+    ],
+    "any": [
+     "有意义|无意义|值为0|值为零|约分|基本性质|最简分式"
+    ],
+    "none": [
+     "方程"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au05p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：分数怎么加，分式就怎么加",
+     "body": "图里是 $\\frac12+\\frac13$。两块大小不一样，不能直接数——先把它们都切成**六分之一**：$\\frac12=\\frac36$，$\\frac13=\\frac26$，合起来是 $\\frac56$。这一步叫通分，$6$ 是 $2$ 和 $3$ 的最小公倍数。\n\n分式完全照搬这个做法。比如 $\\frac1x+\\frac1{x+1}$：\n\n第一步，找最简公分母：$x(x+1)$。\n\n第二步，通分：$\\frac{x+1}{x(x+1)}+\\frac{x}{x(x+1)}$。\n\n第三步，分母不变，分子相加：$\\frac{2x+1}{x(x+1)}$。\n\n可以拖动图里的分子分母再试几组，体会“先化成同样大小的份，再相加”。分式的乘除也和分数一样：乘法分子乘分子、分母乘分母；除以一个分式，等于乘它的倒数。",
+     "explore": {
+      "kind": "fraction",
+      "n": 1,
+      "d": 2,
+      "n2": 1,
+      "d2": 3,
+      "mode": "add"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "计算 $\\frac1x-\\frac1{x+1}$，结果为 ____",
+      "answer": "1/(x*(x+1))",
+      "answerKind": "expr",
+      "verify": "1/(x*(x+1))",
+      "explain": "通分：$\\frac{x+1-x}{x(x+1)}=\\frac{1}{x(x+1)}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：化简求值，代数要挑",
+     "body": "**例** 先化简 $\\left(\\frac{3}{x+1}-x+1\\right)\\div\\frac{x^2+4x+4}{x+1}$，再从 $-2,-1,0,1$ 中选一个合适的数代入求值。\n\n第一步，括号里通分：把 $-x+1$ 看成 $\\frac{-(x-1)(x+1)}{x+1}$，得 $\\frac{3-(x^2-1)}{x+1}=\\frac{4-x^2}{x+1}=\\frac{-(x-2)(x+2)}{x+1}$。\n\n第二步，除法变乘法：$\\frac{-(x-2)(x+2)}{x+1}\\cdot\\frac{x+1}{(x+2)^2}=\\frac{2-x}{x+2}$。\n\n第三步，选数：原式中 $x+1$、$x+2$ 都作过分母，所以 $x\\ne-1$，$x\\ne-2$。可以选 $0$ 或 $1$。取 $x=0$，值为 $\\frac{2}{2}=1$。\n\n**接着做**：取 $x=1$，值是多少？（先想一想）$\\frac{2-1}{1+2}=\\frac13$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：把分式当方程，减号后漏括号",
+     "body": "看小吴的两道题：\n\n① $\\frac{x+1}{x-2}-\\frac{x-1}{x-2}=\\frac{x+1-x-1}{x-2}=0$\n② $\\frac{x}{x-1}-\\frac{1}{x-1}=x-1$（他说：两边同乘 $x-1$）\n\n**错在哪？**\n① 分子相减时，$x-1$ 是一个整体，要加括号：$x+1-(x-1)=2$，结果是 $\\frac{2}{x-2}$。\n② 这是化简，不是解方程——没有等号的另一边，不能“两边同乘”去分母。正确做法：$\\frac{x-1}{x-1}=1$。\n\n还有一个常见错：$a\\div b\\times\\frac1b$ 要从左往右算，等于 $\\frac{a}{b^2}$，不能先算 $b\\times\\frac1b=1$。",
+     "check": {
+      "type": "choice",
+      "stem": "化简 $\\frac{a^2}{a-1}-\\frac{a+1}{a-1}\\cdot a$ 的结果是",
+      "choices": [
+       "$-\\frac{a}{a-1}$",
+       "$\\frac{a^2-a-1}{a-1}$",
+       "$-a$",
+       "$a$"
+      ],
+      "answer": 0,
+      "explain": "先算乘法：$\\frac{a(a+1)}{a-1}=\\frac{a^2+a}{a-1}$。再相减，分子要加括号：$\\frac{a^2-(a^2+a)}{a-1}=-\\frac{a}{a-1}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "计算 $\\frac{a}{a-b}-\\frac{b}{a-b}$，结果为 ____",
+     "answer": "1",
+     "answerKind": "number",
+     "explain": "同分母相减：$\\frac{a-b}{a-b}=1$。",
+     "difficulty": 1,
+     "verify": "simplify(a/(a-b)-b/(a-b))"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "$\\frac{2a}{b^2}\\div\\frac{4a^2}{b}$ 的结果是",
+     "choices": [
+      "$\\frac{1}{2ab}$",
+      "$\\frac{8a^3}{b^3}$",
+      "$2ab$",
+      "$\\frac{b}{2a}$"
+     ],
+     "answer": 0,
+     "explain": "除以一个分式等于乘它的倒数：$\\frac{2a}{b^2}\\cdot\\frac{b}{4a^2}=\\frac{1}{2ab}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$\\frac1a+\\frac1b=\\frac{2}{a+b}$",
+      "$\\frac ab\\div\\frac ba=\\frac{a^2}{b^2}$",
+      "$\\frac{x}{x-y}+\\frac{y}{y-x}=1$",
+      "$\\left(-\\frac ba\\right)^3=-\\frac{b^3}{a^3}$"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      true
+     ],
+     "explain": "$\\frac1a+\\frac1b=\\frac{a+b}{ab}$；第三个把 $\\frac{y}{y-x}$ 写成 $-\\frac{y}{x-y}$，得 $\\frac{x-y}{x-y}=1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "化简 $\\frac{2}{x^2-1}-\\frac{1}{x-1}$，结果为 ____",
+     "answer": "-1/(x+1)",
+     "answerKind": "expr",
+     "explain": "最简公分母 $(x+1)(x-1)$：$\\frac{2-(x+1)}{(x+1)(x-1)}=\\frac{1-x}{(x+1)(x-1)}=-\\frac{1}{x+1}$。",
+     "difficulty": 2,
+     "verify": "simplify(2/(x**2-1)-1/(x-1))"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "先化简 $\\left(1-\\frac{1}{x+1}\\right)\\div\\frac{x}{x^2-1}$，再从 $-1,0,1,2$ 中选一个使原式有意义的数代入，结果为 ____",
+     "answer": "1",
+     "answerKind": "number",
+     "explain": "$1-\\frac1{x+1}=\\frac{x}{x+1}$，除法变乘法：$\\frac{x}{x+1}\\cdot\\frac{(x+1)(x-1)}{x}=x-1$。$x$ 不能取 $-1$、$0$、$1$，只能取 $2$，值为 $1$。",
+     "difficulty": 2,
+     "verify": "2-1"
+    },
+    {
+     "id": "r6",
+     "type": "match",
+     "style": "填空",
+     "stem": "把算式和它的结果连起来。",
+     "left": [
+      "$\\frac{x}{y}\\cdot\\frac{y^2}{x^2}$",
+      "$\\frac{x}{y}\\div\\frac{x^2}{y}$",
+      "$\\frac1x+\\frac1y$",
+      "$\\frac1x-\\frac1y$"
+     ],
+     "right": [
+      "$\\frac yx$",
+      "$\\frac1x$",
+      "$\\frac{x+y}{xy}$",
+      "$\\frac{y-x}{xy}$",
+      "$\\frac{x-y}{xy}$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "乘法直接约分；除法乘倒数 $\\frac xy\\cdot\\frac{y}{x^2}=\\frac1x$；加减先通分，公分母是 $xy$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "选择",
+     "stem": "一项工作，甲单独做要 $a$ 天完成，乙单独做要 $b$ 天完成。两人合作，完成这项工作需要的天数是",
+     "choices": [
+      "$\\frac{ab}{a+b}$",
+      "$\\frac{a+b}{2}$",
+      "$a+b$",
+      "$\\frac{1}{a+b}$"
+     ],
+     "answer": 0,
+     "explain": "甲每天做 $\\frac1a$，乙每天做 $\\frac1b$，合作每天做 $\\frac1a+\\frac1b=\\frac{a+b}{ab}$。天数 $=1\\div\\frac{a+b}{ab}=\\frac{ab}{a+b}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知 $x+\\frac1x=3$，则 $\\frac{x^2}{x^4+x^2+1}$ 的值为 ____",
+     "answer": "1/8",
+     "answerKind": "number",
+     "explain": "先求倒数：$\\frac{x^4+x^2+1}{x^2}=x^2+1+\\frac{1}{x^2}$。由 $(x+\\frac1x)^2=9$ 得 $x^2+\\frac1{x^2}=7$，倒数的值为 $8$，所以原式 $=\\frac18$。",
+     "difficulty": 3,
+     "verify": "Rational(1,8)"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "规律探究",
+     "stem": "观察：$\\frac{1}{1\\times2}=1-\\frac12$，$\\frac{1}{2\\times3}=\\frac12-\\frac13$，$\\frac{1}{3\\times4}=\\frac13-\\frac14$，……",
+     "parts": [
+      {
+       "stem": "(1) 照这个规律，$\\frac{1}{n(n+1)}=$ ____（写成两个分式的差）",
+       "type": "fill",
+       "answer": "1/n-1/(n+1)",
+       "answerKind": "expr",
+       "verify": "1/n-1/(n+1)"
+      },
+      {
+       "stem": "(2) $\\frac{1}{1\\times2}+\\frac{1}{2\\times3}+\\cdots+\\frac{1}{2025\\times2026}=$ ____",
+       "type": "fill",
+       "answer": "2025/2026",
+       "answerKind": "number",
+       "verify": "Rational(2025,2026)"
+      },
+      {
+       "stem": "(3) 化简 $\\frac{1}{x(x+1)}+\\frac{1}{(x+1)(x+2)}+\\frac{1}{(x+2)(x+3)}$，结果为 ____",
+       "type": "fill",
+       "answer": "3/(x*(x+3))",
+       "answerKind": "expr",
+       "verify": "simplify(1/(x*(x+1))+1/((x+1)*(x+2))+1/((x+2)*(x+3)))"
+      }
+     ],
+     "answer": [
+      "1/n-1/(n+1)",
+      "2025/2026",
+      "3/(x*(x+3))"
+     ],
+     "explain": "(1) $\\frac1n-\\frac1{n+1}=\\frac{n+1-n}{n(n+1)}$。(2) 拆开后中间各项两两抵消，只剩 $1-\\frac1{2026}$。(3) 同样拆开：$\\frac1x-\\frac1{x+3}=\\frac{3}{x(x+3)}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若 $ab=1$，则 $\\frac{1}{1+a}+\\frac{1}{1+b}$ 的值为 ____",
+     "answer": "1",
+     "answerKind": "number",
+     "explain": "把 $b=\\frac1a$ 代入：$\\frac1{1+b}=\\frac{1}{1+\\frac1a}=\\frac{a}{a+1}$，原式 $=\\frac{1+a}{1+a}=1$。",
+     "difficulty": 3,
+     "verify": "simplify((1/(1+a)+1/(1+b)).subs(b,1/a))"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "计算 $\\frac{{p}}{ x}+\\frac{{q}}{ x}$ 的结果是",
+     "vars": {
+      "p": [
+       1,
+       9
+      ],
+      "q": [
+       2,
+       9
+      ]
+     },
+     "where": "p != q and p*q != p+q",
+     "let": {
+      "s": "p+q",
+      "r": "p*q"
+     },
+     "choices": [
+      "$\\frac{{s}}{ x}$",
+      "$\\frac{{s}}{2x}$",
+      "$\\frac{{r}}{ x}$",
+      "$\\frac{{s}}{x^2}$"
+     ],
+     "mathChoices": false,
+     "explain": "同分母相加：分母不变，分子相加。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "化简后求值：$\\left(1-\\frac{{a}}{x+{a}}\\right)\\div\\frac{ x}{x^2-{a2}}$，其中 $x={x0}$。结果为 ____",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "x0": [
+       -9,
+       9
+      ]
+     },
+     "where": "x0 != 0 and x0 != a and x0 != -a",
+     "let": {
+      "a2": "a^2"
+     },
+     "answer": "x0-a",
+     "answerKind": "number",
+     "explain": "括号内 $=\\frac{ x}{x+{a}}$，除法变乘法后约分得 $x-{a}$，再代入。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 $x+\\frac1x={k}$，则 $\\frac{x^2}{x^4+x^2+1}$ 的值为 ____",
+     "vars": {
+      "k": [
+       3,
+       9
+      ]
+     },
+     "answer": "1/(k^2-1)",
+     "answerKind": "number",
+     "explain": "先求它的倒数 $x^2+1+\\frac1{x^2}=(x+\\frac1x)^2-1={k}^2-1$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "一项工作，甲单独做要 ${a}$ 天完成，乙单独做要 ${b}$ 天完成。两人合作 ____ 天能完成",
+     "vars": {
+      "i": {
+       "choose": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "a": "i==0 ? 3 : (i==1 ? 4 : (i==2 ? 6 : (i==3 ? 10 : (i==4 ? 12 : 20))))",
+      "b": "i==0 ? 6 : (i==1 ? 12 : (i==2 ? 12 : (i==3 ? 15 : (i==4 ? 24 : 30))))"
+     },
+     "answer": "a*b/(a+b)",
+     "answerKind": "number",
+     "explain": "合作每天完成 $\\frac1{{a}}+\\frac1{{b}}$，用 $1$ 除以它。",
+     "difficulty": 2
+    }
+   ],
+   "match": {
+    "all": [
+     "分式|化简"
+    ],
+    "any": [
+     "化简|计算|通分|求值"
+    ],
+    "none": [
+     "方程",
+     "增根",
+     "有意义|无意义"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au05p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：往左一步，减半一次",
+     "body": "图上的点是 $y=2^x$ 在整数处的值。从右往左看：$2^3=8$，$2^2=4$，$2^1=2$——每往左走一步，值就**除以 2**。\n\n照这个规律继续往左走：\n$2^0=2\\div2=1$，\n$2^{-1}=1\\div2=\\frac12$，\n$2^{-2}=\\frac12\\div2=\\frac14$，\n$2^{-3}=\\frac18$。\n\n所以 $2^{-n}=\\frac{1}{2^n}$：负指数不是“负数”，而是“倒数”。图上所有点都在 $x$ 轴上方，$2$ 的任何整数次幂都是正数。\n\n把底数换成 $3$ 试试，规律一样：$3^0=1$，$3^{-2}=\\frac19$。一般地，$a^0=1$，$a^{-n}=\\frac{1}{a^n}$（$a\\ne0$）。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "a^x",
+        "color": 0
+       }
+      ],
+      "params": {
+       "a": [
+        2,
+        3,
+        1,
+        2
+       ]
+      },
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -1,
+       10
+      ],
+      "show": [
+       "points"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$2^{-3}$ 等于 ____",
+      "answer": "1/8",
+      "answerKind": "number",
+      "verify": "Rational(1,8)",
+      "explain": "$2^{-3}=\\frac{1}{2^3}=\\frac18$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：用科学记数法表示很小的数",
+     "body": "**例** 一种病毒的直径约为 $0.000\\,000\\,207$ 米，用科学记数法表示，并计算 $1000$ 个这样的病毒排成一排有多长。\n\n第一步，移小数点：把小数点向右移到第一个非零数字 $2$ 的后面，得 $2.07$，共移了 $7$ 位。\n\n第二步，写成 $a\\times10^{n}$：向右移了 $7$ 位，$n=-7$，所以是 $2.07\\times10^{-7}$ 米。\n\n第三步，计算：$2.07\\times10^{-7}\\times10^3=2.07\\times10^{-4}$ 米。\n\n小窍门：$n$ 的绝对值等于原数**第一个非零数字前面所有 0 的个数**（包括小数点前那个 0）。$0.000\\,000\\,207$ 前面有 $7$ 个 0。\n\n**接着做**：$0.000\\,05$ 写成科学记数法是什么？（先想一想）前面有 $5$ 个 0，是 $5\\times10^{-5}$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：负指数不是负数",
+     "body": "看四个常见错误：\n\n① $3^{-2}=-9$　② $(-2)^0=-1$　③ $2a^{-1}=\\frac{1}{2a}$　④ $0.000\\,34=3.4\\times10^{-3}$\n\n**改正**：\n① 负指数表示倒数，不表示负数：$3^{-2}=\\frac{1}{9}$。\n② 任何不等于 0 的数的 0 次幂都是 $1$：$(-2)^0=1$。\n③ 指数 $-1$ 只管 $a$，不管 $2$：$2a^{-1}=\\frac{2}{a}$；要是 $(2a)^{-1}$ 才等于 $\\frac{1}{2a}$。\n④ 数一数第一个非零数字 $3$ 前面的 0：一共 $4$ 个，应为 $3.4\\times10^{-4}$。",
+     "check": {
+      "type": "choice",
+      "stem": "下面四个式子中，值最小的是",
+      "choices": [
+       "$-2^{-1}$",
+       "$2^{-1}$",
+       "$(-2)^0$",
+       "$-2^0$"
+      ],
+      "answer": 3,
+      "explain": "$-2^{-1}=-\\frac12$，$2^{-1}=\\frac12$，$(-2)^0=1$，$-2^0=-1$。最小的是 $-1$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\left(-\\frac12\\right)^{-2}$ 的值是 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "explain": "$\\left(-\\frac12\\right)^{-2}=\\frac{1}{\\left(-\\frac12\\right)^2}=\\frac{1}{\\frac14}=4$。",
+     "difficulty": 1,
+     "verify": "Rational(-1,2)**-2"
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "用科学记数法表示 $0.000\\,005\\,6$，正确的是",
+     "choices": [
+      "$5.6\\times10^{-6}$",
+      "$5.6\\times10^{-5}$",
+      "$56\\times10^{-7}$",
+      "$0.56\\times10^{-5}$"
+     ],
+     "answer": 0,
+     "explain": "第一个非零数字 5 前面有 6 个 0，所以 $n=-6$。$a$ 必须满足 $1\\le a<10$，$56$ 和 $0.56$ 都不行。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$a^0=1$ 对任何数 $a$ 都成立",
+      "$2^{-3}=\\frac18$",
+      "$3a^{-2}=\\frac{1}{3a^2}$",
+      "$(10^{-1})^2=10^{-2}$"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "$a^0=1$ 要求 $a\\ne0$；$3a^{-2}=\\frac{3}{a^2}$；幂的乘方对负指数照样成立。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "计算 $(-1)^{2025}+(\\pi-3)^0-\\left(\\frac13\\right)^{-1}$ 的结果是 ____",
+     "answer": "-3",
+     "answerKind": "number",
+     "explain": "$-1+1-3=-3$。",
+     "difficulty": 2,
+     "verify": "(-1)**2025+1-3"
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "化简 $(a^{-2}b)^{-3}\\cdot a^{-4}b^{2}$，结果写成只含正整数指数的形式：____",
+     "answer": "a^2/b",
+     "answerKind": "expr",
+     "explain": "$(a^{-2}b)^{-3}=a^{6}b^{-3}$，再乘 $a^{-4}b^2$ 得 $a^{2}b^{-1}=\\frac{a^2}{b}$。",
+     "difficulty": 2,
+     "verify": "a**2/b"
+    },
+    {
+     "id": "r6",
+     "type": "match",
+     "style": "填空",
+     "stem": "把每个数和它的科学记数法连起来。",
+     "left": [
+      "$0.000\\,3$",
+      "$0.000\\,305$",
+      "$0.000\\,035$",
+      "$0.03$"
+     ],
+     "right": [
+      "$3\\times10^{-4}$",
+      "$3.05\\times10^{-4}$",
+      "$3.5\\times10^{-5}$",
+      "$3\\times10^{-2}$",
+      "$3.5\\times10^{-4}$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "数第一个非零数字前面的 0 的个数：$4$ 个、$4$ 个、$5$ 个、$2$ 个。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "选择",
+     "stem": "设 $a=(-2)^{-2}$，$b=(-2)^0$，$c=\\left(-\\frac12\\right)^{-1}$，则 $a$、$b$、$c$ 的大小关系是",
+     "choices": [
+      "$b>a>c$",
+      "$a>b>c$",
+      "$c>a>b$",
+      "$b>c>a$"
+     ],
+     "answer": 0,
+     "explain": "$a=\\frac14$，$b=1$，$c=-2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "已知 $3^{-m}=\\frac{1}{27}$，$\\left(\\frac12\\right)^n=16$，则 $m^n$ 的值为 ____",
+     "answer": "1/81",
+     "answerKind": "number",
+     "explain": "$3^{-m}=3^{-3}$，$m=3$；$\\left(\\frac12\\right)^n=2^{-n}=2^4$，$n=-4$。$m^n=3^{-4}=\\frac1{81}$。",
+     "difficulty": 3,
+     "verify": "Rational(1,81)"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "实际问题",
+     "stem": "1 纳米 $=10^{-9}$ 米。某种芯片的线宽是 $7$ 纳米，一根头发的直径约为 $0.000\\,07$ 米。",
+     "parts": [
+      {
+       "stem": "(1) $7$ 纳米 $=7\\times10^{n}$ 米，则 $n=$ ____",
+       "type": "fill",
+       "answer": "-9",
+       "answerKind": "number",
+       "verify": "-9"
+      },
+      {
+       "stem": "(2) 头发直径用科学记数法表示为",
+       "type": "choice",
+       "choices": [
+        "$7\\times10^{-5}$ 米",
+        "$7\\times10^{-4}$ 米",
+        "$7\\times10^{-6}$ 米",
+        "$0.7\\times10^{-4}$ 米"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(3) 头发直径是芯片线宽的 ____ 倍",
+       "type": "fill",
+       "answer": "10000",
+       "answerKind": "number",
+       "verify": "Rational(7,10**5)/(7*Rational(1,10**9))"
+      }
+     ],
+     "answer": [
+      "-9",
+      0,
+      "10000"
+     ],
+     "explain": "(1) $7\\times10^{-9}$。(2) 7 前面有 5 个 0。(3) $\\frac{7\\times10^{-5}}{7\\times10^{-9}}=10^{-5-(-9)}=10^4$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若 $(x-1)^{x+2}=1$，则 $x$ 的值为 ____（有几个写几个，用逗号隔开）",
+     "answer": "-2,0,2",
+     "answerKind": "set",
+     "explain": "分三种情况：① 指数为 0 且底数不为 0：$x=-2$，底数 $-3\\ne0$；② 底数为 1：$x=2$；③ 底数为 $-1$ 且指数为偶数：$x=0$，指数 $2$ 是偶数。",
+     "difficulty": 3,
+     "verify": "[-2,0,2]"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\left(\\frac{1}{{a}}\\right)^{-{n}}$ 的值是 ____",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "n": [
+       1,
+       3
+      ]
+     },
+     "answer": "a^n",
+     "answerKind": "number",
+     "explain": "$\\left(\\frac{1}{{a}}\\right)^{-{n}}=\\frac{1}{\\left(\\frac1{{a}}\\right)^{{n}}}={a}^{{n}}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "计算 $({a}\\times10^{-{m}})\\times({b}\\times10^{-{n}})$，结果写成 $c\\times10^{ k}$（$1\\le c<10$），则 $k=$ ____",
+     "vars": {
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       2,
+       4
+      ],
+      "m": [
+       2,
+       6
+      ],
+      "n": [
+       2,
+       6
+      ]
+     },
+     "where": "a*b < 10",
+     "answer": "-(m+n)",
+     "answerKind": "number",
+     "explain": "系数相乘 ${a}\\times{b}$ 仍小于 10，$10$ 的幂相乘指数相加。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "已知 ${b}^{-m}=\\frac{1}{{p}}$，$\\left(\\frac1{{c}}\\right)^{ n}={q}$，则 $m^n$ 的值为 ____",
+     "vars": {
+      "b": [
+       2,
+       3
+      ],
+      "m0": [
+       2,
+       4
+      ],
+      "c": [
+       2,
+       3
+      ],
+      "k": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "p": "b^m0",
+      "q": "c^k"
+     },
+     "answer": "m0^(-k)",
+     "answerKind": "number",
+     "explain": "$\\frac1{{p}}={b}^{-{m0}}$，所以 $m={m0}$；$\\left(\\frac1{{c}}\\right)^n={c}^{-n}={c}^{{k}}$，所以 $n=-{k}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "choice",
+     "stem": "${b}^{-{n}}$ 等于",
+     "vars": {
+      "b": [
+       2,
+       5
+      ],
+      "n": [
+       2,
+       3
+      ]
+     },
+     "choices": [
+      "=b^(-n)",
+      "=-b^n",
+      "=-(b^(-n))",
+      "=b^n"
+     ],
+     "explain": "负整数指数表示倒数：${b}^{-{n}}=\\frac{1}{{b}^{{n}}}$，结果是正数。",
+     "difficulty": 1
+    }
+   ],
+   "match": {
+    "any": [
+     "科学记数法|负整数指数|零指数|纳米|微米|10\\^\\{?-"
+    ],
+    "none": [
+     "分式方程"
+    ],
+    "nums": "any"
+   }
+  },
+  "g8au05p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：方程的解就是交点",
+     "body": "图中画了 $y=\\frac{2}{x-3}$ 和 $y=\\frac{3}{x}$ 两条曲线。方程 $\\frac{2}{x-3}=\\frac3x$ 的解，就是两条曲线**交点的横坐标**。\n\n在图上找交点：它在 $x=9$ 处，这时两边都等于 $\\frac13$。\n\n用代数方法验证：两边同乘 $x(x-3)$，得 $2x=3(x-3)$，解得 $x=9$。检验：$x(x-3)=54\\ne0$，所以 $x=9$ 是原方程的解。\n\n再看曲线断开的地方：$x=3$ 和 $x=0$。在那里分式无意义，曲线根本没有点，所以方程的解**绝不可能**是 $3$ 或 $0$。如果去分母后算出了 $3$ 或 $0$，它就是**增根**，必须舍去。这就是解分式方程一定要检验的原因。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "2/(x-3)",
+        "color": 0
+       },
+       {
+        "f": "3/x",
+        "color": 1
+       }
+      ],
+      "x": [
+       -4,
+       12
+      ],
+      "y": [
+       -4,
+       4
+      ],
+      "show": [
+       "asymptote"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "方程 $\\frac{1}{x-2}=\\frac{2}{x}$ 的解是 $x=$ ____",
+      "answer": "4",
+      "answerKind": "number",
+      "verify": "solve(Eq(1/(x-2),2/x),x)[0]",
+      "explain": "两边同乘 $x(x-2)$：$x=2(x-2)$，$x=4$。检验 $4\\times2\\ne0$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "先看例题：解出来的根被舍掉",
+     "body": "**例** 解方程 $\\frac{x}{x-1}-1=\\frac{3}{(x-1)(x+2)}$。\n\n第一步，去分母：两边同乘最简公分母 $(x-1)(x+2)$，**每一项都要乘**，包括 $-1$：\n$x(x+2)-(x-1)(x+2)=3$。\n\n第二步，展开整理：$x^2+2x-(x^2+x-2)=3$，即 $x+2=3$，$x=1$。\n\n第三步，检验：$x=1$ 时 $(x-1)(x+2)=0$，所以 $x=1$ 是增根，**原方程无解**。\n\n去分母时乘的是含 $x$ 的式子，它可能等于 0，所以方程可能“多出”根，这一步不能省。\n\n**接着做**：方程 $\\frac{x}{x-1}-1=\\frac{3}{x+2}$ 呢？（先想一想）乘 $(x-1)(x+2)$ 得 $x+2=3(x-1)$，$x=\\frac52$，检验分母不为 0，是原方程的解。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "易错对照：漏乘常数项、忘了变号",
+     "body": "小郑解方程 $\\frac{1}{x-2}+3=\\frac{1-x}{2-x}$：\n\n两边同乘 $x-2$，得 $1+3=1-x$，所以 $x=-3$。\n\n**错在哪？**\n① 常数项 $3$ 也要乘 $x-2$，他漏乘了，应为 $1+3(x-2)$。\n② 右边分母是 $2-x=-(x-2)$，乘以 $x-2$ 后得 $-(1-x)=x-1$，他没有变号。\n\n**正确过程**：$1+3(x-2)=x-1$，$3x-5=x-1$，$x=2$。检验：$x=2$ 时分母 $x-2=0$，是增根，原方程**无解**。\n\n三条提醒：每一项都要乘；分母互为相反数时先变号；最后一定检验。",
+     "check": {
+      "type": "choice",
+      "stem": "解方程 $\\frac{x}{x-3}-2=\\frac{1}{3-x}$，去分母后得到的方程是",
+      "choices": [
+       "$x-2(x-3)=-1$",
+       "$x-2=-1$",
+       "$x-2(x-3)=1$",
+       "$x-2x-3=-1$"
+      ],
+      "answer": 0,
+      "explain": "右边 $\\frac{1}{3-x}=-\\frac{1}{x-3}$，两边同乘 $x-3$：$x-2(x-3)=-1$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面关于 $x$ 的方程中，属于分式方程的是",
+     "choices": [
+      "$\\frac x2+\\frac x3=1$",
+      "$\\frac{x-1}{\\pi}=2$",
+      "$\\frac1x+2=3$",
+      "$\\frac{x+1}{2}=\\frac x5$"
+     ],
+     "answer": 2,
+     "explain": "分母里含有未知数的方程才是分式方程。$\\pi$ 是常数。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "方程 $\\frac3x=\\frac{2}{x-1}$ 的解为 $x=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "两边同乘 $x(x-1)$：$3(x-1)=2x$，$x=3$。检验 $3\\times2\\ne0$。",
+     "difficulty": 1,
+     "verify": "solve(Eq(3/x,2/(x-1)),x)[0]"
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "分式方程去分母后得到的整式方程的解，一定是原方程的解",
+      "解分式方程必须检验",
+      "方程 $\\frac{x}{x-1}=\\frac{1}{x-1}$ 无解",
+      "方程 $\\frac{x^2-1}{x+1}=0$ 的解是 $x=\\pm1$"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "整式方程的解可能使分母为 0，成为增根。第三个去分母得 $x=1$，是增根。第四个 $x=-1$ 使分母为 0，只有 $x=1$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "choice",
+     "style": "选择",
+     "stem": "方程 $\\frac{x}{x-2}-1=\\frac{8}{x^2-4}$ 的解的情况是",
+     "choices": [
+      "$x=2$",
+      "$x=-2$",
+      "无解",
+      "$x=4$"
+     ],
+     "answer": 2,
+     "explain": "两边同乘 $(x+2)(x-2)$：$x(x+2)-(x^2-4)=8$，$2x+4=8$，$x=2$。检验：分母为 0，是增根，原方程无解。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "学校买篮球和足球，篮球的单价比足球贵 $30$ 元。用 $1200$ 元买篮球的个数与用 $900$ 元买足球的个数相同，则足球的单价为 ____ 元",
+     "answer": "90",
+     "answerKind": "number",
+     "explain": "设足球 $x$ 元，$\\frac{1200}{x+30}=\\frac{900}{x}$，$1200x=900x+27000$，$x=90$。检验 $x(x+30)\\ne0$。",
+     "difficulty": 2,
+     "verify": "solve(Eq(1200/(x+30),900/x),x)[0]"
+    },
+    {
+     "id": "r6",
+     "type": "order",
+     "style": "解答",
+     "stem": "解方程 $\\frac{2}{x-1}=\\frac{3}{x+1}$。请把解题步骤按正确的顺序排好。",
+     "steps": [
+      "方程两边同乘 $(x+1)(x-1)$，得 $2(x+1)=3(x-1)$",
+      "去括号，得 $2x+2=3x-3$",
+      "移项、合并同类项，得 $-x=-5$",
+      "系数化为 1，得 $x=5$",
+      "检验：当 $x=5$ 时，$(x+1)(x-1)=24\\ne0$",
+      "所以原方程的解是 $x=5$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "去分母 → 去括号 → 移项合并 → 系数化为 1 → 检验 → 写结论。检验必须在下结论之前。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "fill",
+     "style": "填空",
+     "stem": "已知 $x=2$ 是关于 $x$ 的方程 $\\frac kx+\\frac{x-3}{x-1}=1$ 的解，则 $k=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "explain": "把 $x=2$ 代入：$\\frac k2+\\frac{-1}{1}=1$，$\\frac k2=2$，$k=4$。",
+     "difficulty": 2,
+     "verify": "solve(Eq(x/2-1,1),x)[0]"
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "当 $m$ 取 ____ 时，关于 $x$ 的方程 $\\frac{2}{x-2}+\\frac{mx}{x^2-4}=\\frac{3}{x+2}$ 会产生增根（有几个写几个，用逗号隔开）",
+     "answer": "-4,6",
+     "answerKind": "set",
+     "explain": "去分母：$2(x+2)+mx=3(x-2)$，整理得 $(m-1)x=-10$。增根只能是 $x=2$ 或 $x=-2$：$x=2$ 时 $2(m-1)=-10$，$m=-4$；$x=-2$ 时 $-2(m-1)=-10$，$m=6$。",
+     "difficulty": 3,
+     "verify": "[-4,6]"
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "某工程由甲、乙两队合作 $12$ 天可以完成。已知甲队单独完成所需的天数是乙队单独完成的 $1.5$ 倍。设乙队单独完成需要 $x$ 天。",
+     "parts": [
+      {
+       "stem": "(1) 根据题意列出的方程是",
+       "type": "choice",
+       "choices": [
+        "$\\frac1x+\\frac{1}{1.5x}=\\frac1{12}$",
+        "$x+1.5x=12$",
+        "$\\frac1x+\\frac{1.5}{x}=\\frac1{12}$",
+        "$\\frac{12}{x}=\\frac{12}{1.5x}$"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) 乙队单独完成需要 ____ 天",
+       "type": "fill",
+       "answer": "20",
+       "answerKind": "number",
+       "verify": "solve(Eq(1/x+1/(Rational(3,2)*x),Rational(1,12)),x)[0]"
+      },
+      {
+       "stem": "(3) 甲队单独完成需要 ____ 天",
+       "type": "fill",
+       "answer": "30",
+       "answerKind": "number",
+       "verify": "Rational(3,2)*20"
+      }
+     ],
+     "answer": [
+      0,
+      "20",
+      "30"
+     ],
+     "explain": "(1) 乙每天完成 $\\frac1x$，甲每天完成 $\\frac{1}{1.5x}$，合作每天完成 $\\frac1{12}$。(2) 两边同乘 $3x$（注意 $1.5x=\\frac32x$）：$3+2=\\frac{3x}{12}$，$x=20$，检验 $x\\ne0$。(3) $1.5\\times20=30$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "若关于 $x$ 的分式方程 $\\frac{m}{x-1}+\\frac{3}{1-x}=1$ 无解，则 $m=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "explain": "去分母：$m-3=x-1$，$x=m-2$。无解说明这个根是增根，$x=1$，即 $m-2=1$，$m=3$。",
+     "difficulty": 3,
+     "verify": "3"
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "方程 $\\frac{{a}}{ x}=\\frac{{b}}{x+{c}}$ 的解为 $x=$ ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "d": [
+       1,
+       4
+      ],
+      "x0": [
+       1,
+       9
+      ]
+     },
+     "where": "mod(d*x0, a) == 0",
+     "let": {
+      "b": "a+d",
+      "c": "d*x0/a"
+     },
+     "answer": "x0",
+     "answerKind": "number",
+     "explain": "两边同乘 $x(x+{c})$：${a}(x+{c})={b}x$，解得后检验分母不为 0。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "若关于 $x$ 的方程 $\\frac{x{p:+}}{x-{r}}=\\frac{ m}{x-{r}}$ 有增根，则 $m=$ ____",
+     "vars": {
+      "r": [
+       1,
+       9
+      ],
+      "p": [
+       -9,
+       9
+      ]
+     },
+     "where": "p != 0",
+     "answer": "r+p",
+     "answerKind": "number",
+     "explain": "去分母得 $x{p:+}=m$。增根只能是使分母为 0 的 $x={r}$，代入得 $m$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "甲种笔的单价比乙种笔贵 ${d}$ 元，用 ${A}$ 元买甲种笔的支数与用 ${B}$ 元买乙种笔的支数相同，则乙种笔的单价为 ____ 元",
+     "vars": {
+      "x0": [
+       2,
+       20
+      ],
+      "d": [
+       1,
+       10
+      ],
+      "k": [
+       5,
+       30
+      ]
+     },
+     "let": {
+      "A": "k*(x0+d)",
+      "B": "k*x0"
+     },
+     "answer": "x0",
+     "answerKind": "number",
+     "explain": "设乙种笔 $x$ 元，$\\frac{{A}}{x+{d}}=\\frac{{B}}{ x}$，去分母求解，再检验。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "若关于 $x$ 的分式方程 $\\frac{{s}x}{x-{r}}-{k}=\\frac{ m}{x-{r}}$ 无解，则 $m=$ ____",
+     "vars": {
+      "s": [
+       2,
+       5
+      ],
+      "k": [
+       1,
+       6
+      ],
+      "r": [
+       1,
+       6
+      ]
+     },
+     "where": "s != k",
+     "answer": "s*r",
+     "answerKind": "number",
+     "explain": "去分母：${s}x-{k}(x-{r})=m$，即 $({s}-{k})x=m-{k}\\times{r}$。系数不为 0，无解只能是解出的根为增根 $x={r}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "any": [
+     "分式方程|增根"
+    ],
+    "nums": "any"
+   }
+  }
+ }
+}

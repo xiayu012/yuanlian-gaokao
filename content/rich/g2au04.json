@@ -1,0 +1,1526 @@
+{
+ "unit": "g2au04",
+ "points": {
+  "g2au04p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：横着看、竖着看",
+     "body": "点子图每行 4 个，有 3 行。\n\n**横着看**：$4+4+4$，是 3 个 4。\n\n**竖着看**：每列 3 个，有 4 列，$3+3+3+3$，是 4 个 3。\n\n拖一拖行数：多一行，就多加一个 4。\n\n点子一共 12 个，没有变。所以 3 个 4 和 4 个 3 一样多，都可以写成 $4\\times 3$ 或 $3\\times 4$。\n\n乘法，就是“**几个几**”的快写法。",
+     "explore": {
+      "kind": "array",
+      "r": 3,
+      "c": 4,
+      "mode": "dots"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "每行 5 个点，有 2 行。写成乘法：$5\\times 2=$ ____",
+      "answer": "10",
+      "answerKind": "number",
+      "verify": "5*2",
+      "explain": "2 个 5 相加：$5+5=10$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "小火车太长了，加法写不下",
+     "body": "游乐场的小火车有 5 节车厢，每节坐 4 人。一共坐多少人？\n\n用加法写：$4+4+4+4+4=20$。还好，不太长。\n\n可是如果小火车有 30 节车厢呢？要写 30 个 4，写都写不下！\n\n于是人们想出一个好办法：**5 个 4，就写成 $4\\times 5$**，读作“4 乘 5”。\n\n加数都一样的时候，就可以用乘法，又短又清楚。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "数加数，不是数加号",
+     "body": "小芳把 $3+3+3+3$ 写成 $3\\times 3$。\n\n**错在哪？** 她数的是**加号**：有 3 个加号。可是加数 3 一共有 **4 个**。要数相同的加数有几个：4 个 3，写成 $3\\times 4$。\n\n小军把 $4\\times 3$ 算成 7。\n\n**也错了！** 他把乘号当成了加号。$4\\times 3$ 是 3 个 4 相加：$4+4+4=12$。\n\n记住：乘法算式里，一个数是“**每个几**”，一个数是“**有几个**”。",
+     "check": {
+      "type": "choice",
+      "stem": "$2+2+2+2+2+2$ 写成乘法是",
+      "choices": [
+       "$2\\times 6$",
+       "$2\\times 5$",
+       "$6+2$"
+      ],
+      "answer": 0,
+      "explain": "有 6 个 2（5 个加号），写成 $2\\times 6$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$3\\times 5$ 表示 ____ 个 3 相加。",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "5",
+     "explain": "$3\\times 5$ 表示 5 个 3 相加，也可以表示 3 个 5 相加。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "“7 个 2 相加”写成乘法算式是",
+     "choices": [
+      "$2\\times 7$",
+      "$2+7$",
+      "$7+7$",
+      "$2\\times 2$"
+     ],
+     "answer": 0,
+     "explain": "7 个 2，写成 $2\\times 7$（或 $7\\times 2$）。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$4\\times 2$ 读作 4 乘 2。",
+      "$3\\times 4$ 就是 $3+4$。",
+      "乘法算式中，乘号两边的数都叫因数。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "$3\\times 4$ 是 4 个 3 相加，得 12，不是 $3+4$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "match",
+     "style": "选择",
+     "stem": "把加法算式和乘法算式连起来。",
+     "left": [
+      "$5+5+5$",
+      "$3+3+3+3+3$",
+      "$2+2+2+2$"
+     ],
+     "right": [
+      "$2\\times 4$",
+      "$5\\times 3$",
+      "$3\\times 5$"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "数一数相同加数有几个：3 个 5、5 个 3、4 个 2。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$4+4+4+4+4$ 写成乘法算式：____ $\\times$ ____（依次填两个因数，用逗号隔开）",
+     "answer": "4,5",
+     "answerKind": "tuple",
+     "explain": "有 5 个 4，写成 $4\\times 5$，也可以写成 $5\\times 4$。",
+     "difficulty": 2,
+     "accept": "(v1==4 and v2==5) or (v1==5 and v2==4)",
+     "acceptCount": 2,
+     "answerExample": "4,5",
+     "reject": [
+      "4,4",
+      "5,5"
+     ]
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面的问题中，能用 $4\\times 3$ 计算的是",
+     "choices": [
+      "3 个盒子，每盒 4 支笔，一共几支笔？",
+      "4 个盒子里一共有 3 支笔，一共几支？",
+      "有 4 支红笔和 3 支蓝笔，一共几支？"
+     ],
+     "answer": 0,
+     "explain": "3 个盒子每盒 4 支，是 3 个 4，用 $4\\times 3$。后两个不是“几个几”。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "选择",
+     "stem": "（多选）下面哪些加法算式，可以直接写成一个乘法算式？",
+     "choices": [
+      "$7+7+7$",
+      "$4+4+5$",
+      "$1+1+1+1$",
+      "$9+9$",
+      "$2+3+2$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "加数都相同，才能直接写成乘法：3 个 7、4 个 1、2 个 9。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "小明说：“$3\\times 4$ 表示 3 个 4 相加。”小红说：“$3\\times 4$ 表示 4 个 3 相加。”谁说得对？",
+     "choices": [
+      "两人都对",
+      "只有小明对",
+      "只有小红对"
+     ],
+     "answer": 0,
+     "explain": "3 个 4 和 4 个 3 都是 12，都可以写成 $3\\times 4$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "把 $5+5+5+4$ 改写成：$5\\times$ ____ $-1$。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "(5+5+5+4+1)/5",
+     "explain": "$5+5+5+4$ 是 3 个 5 再加 4，也就是 4 个 5 少 1：$5\\times 4-1=19$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "steps",
+     "style": "期末压轴",
+     "stem": "三个小组种树：第一组种了 5 棵，第二组种了 5 棵，第三组种了 6 棵。",
+     "parts": [
+      {
+       "stem": "(1) 三个小组一共种了 ____ 棵。",
+       "type": "fill",
+       "answer": "16",
+       "answerKind": "number",
+       "verify": "5+5+6"
+      },
+      {
+       "stem": "(2) 能直接用一个乘法算式表示吗？",
+       "type": "choice",
+       "choices": [
+        "不能，因为加数不都相同",
+        "能，写成 $5\\times 3$",
+        "能，写成 $6\\times 3$"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "16",
+      0
+     ],
+     "explain": "$5+5+6=16$（棵）。加数不完全相同，不能直接写成一个乘法算式。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "{n} 个 {a} 相加，和是 ____。",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "n": [
+       2,
+       5
+      ]
+     },
+     "answer": "a*n",
+     "answerKind": "number",
+     "explain": "{n} 个 {a}，可以写成 {a}×{n}。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "{n} 个 {a} 相加，写成乘法算式是",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "n": [
+       2,
+       6
+      ]
+     },
+     "where": "a!=n",
+     "choices": [
+      "{a}×{n}",
+      "{a}+{n}",
+      "{a}×{a}",
+      "{n}+{n}"
+     ],
+     "explain": "加数是 {a}，有 {n} 个，写成 {a}×{n}。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "{n} 个 {a} 相加的和，比 {m} 个 {a} 相加的和多 ____。",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "n": [
+       3,
+       6
+      ],
+      "m": [
+       2,
+       5
+      ]
+     },
+     "where": "m<n",
+     "answer": "a*(n-m)",
+     "answerKind": "number",
+     "explain": "多了 {n}−{m} 个 {a}。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "每"
+    ],
+    "nums": "int",
+    "max": 6,
+    "ops": "*",
+    "maxOps": 1,
+    "ans": "int"
+   }
+  },
+  "g2au04p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：每多一行，多 5 个",
+     "body": "点子图每行 5 个点。\n\n拖动行数，从 1 行慢慢拖到 5 行，每次数一数点子：5、10、15、20、25。\n\n每多一行，就多 5 个。\n\n拖到 4 行时，是 4 个 5，20 个点：**四五二十**。拖到 5 行，是**五五二十五**。\n\n你还会发现：5 的口诀里，积的个位**不是 5 就是 0**。",
+     "explore": {
+      "kind": "array",
+      "r": 4,
+      "c": 5,
+      "mode": "dots"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "5 行，每行 5 个点，一共 ____ 个点。",
+      "answer": "25",
+      "answerKind": "number",
+      "verify": "5*5",
+      "explain": "五五二十五。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "钟面上 5 个 5 个地数",
+     "body": "看钟面：分针从 12 走到 1，是 **5 分**。\n\n走到 2，是 2 个 5 分：**二五一十**，10 分。\n\n走到 3，是 3 个 5 分：**三五十五**，15 分。\n\n走到 4，**四五二十**，20 分。走到 5，**五五二十五**，25 分。\n\n再伸出手：一只手 5 根手指，两只手就是 2 个 5。\n\n5 的口诀，藏在钟面和小手里。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "“三五”不是 35",
+     "body": "小乐背完口诀，写：$3\\times 5=35$。\n\n**错在哪？** 口诀是“三五**十五**”。“三五”只是说 3 和 5 相乘，后面的“十五”才是积。他把“三五”直接写成了 35。\n\n小美写：$2\\times 5=7$。**也错了**，这是把乘法当加法了。\n\n检查的好办法：5 个 5 个地数。$3\\times 5$：5、10、15，是 15。\n\n记住：**口诀后半句才是积**。",
+     "check": {
+      "type": "fill",
+      "stem": "$4\\times 5=$ ____",
+      "answer": "20",
+      "answerKind": "number",
+      "verify": "4*5",
+      "explain": "四五二十，积是 20。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "口诀“三五十五”的积是 ____。",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "3*5",
+     "explain": "口诀后半句“十五”是积。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "计算 $5\\times 4$，用的口诀是",
+     "choices": [
+      "四五二十",
+      "五五二十五",
+      "三五十五",
+      "四四十六"
+     ],
+     "answer": 0,
+     "explain": "5 和 4 相乘，小数在前：四五二十。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "order",
+     "style": "操作",
+     "stem": "把 5 的乘法口诀按顺序排一排。",
+     "steps": [
+      "一五得五",
+      "二五一十",
+      "三五十五",
+      "四五二十",
+      "五五二十五"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "积依次是 5、10、15、20、25，每句多 5。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "5 的乘法口诀一共有 5 句。",
+      "$2\\times 5=7$",
+      "“一五得五”可以算 $1\\times 5$ 和 $5\\times 1$。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "$2\\times 5$ 是 2 个 5，等于 10，不是 7。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "按规律填数：25、20、15、____、5。",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "15-5",
+     "explain": "每次少 5：$15-5=10$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "选择",
+     "stem": "在 ○ 里填上 >、< 或 =：$5\\times 3$ ○ $4\\times 4$",
+     "choices": [
+      "$<$",
+      "$>$",
+      "$=$"
+     ],
+     "answer": 0,
+     "explain": "$5\\times 3=15$，$4\\times 4=16$，$15<16$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一个五角星有 5 个角。",
+     "parts": [
+      {
+       "stem": "(1) 4 个五角星一共有 ____ 个角。",
+       "type": "fill",
+       "answer": "20",
+       "answerKind": "number",
+       "verify": "5*4"
+      },
+      {
+       "stem": "(2) 再画 1 个五角星，一共有 ____ 个角。",
+       "type": "fill",
+       "answer": "25",
+       "answerKind": "number",
+       "verify": "20+5"
+      },
+      {
+       "stem": "(3) 第 (2) 问也可以用哪句口诀直接算？",
+       "type": "choice",
+       "choices": [
+        "五五二十五",
+        "四五二十",
+        "一五得五"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      "20",
+      "25",
+      0
+     ],
+     "explain": "4 个 5 是 20；再加 1 个 5，是 5 个 5，五五二十五。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "小明家的楼梯，每层有 5 级台阶。他从 1 楼走到 4 楼，一共要走 ____ 级台阶。",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "5*3",
+     "explain": "从 1 楼到 4 楼，只走了 3 层楼梯（1→2、2→3、3→4），$5\\times 3=15$（级）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "$\\triangle+\\triangle+\\triangle=15$，$\\triangle+\\bigcirc=9$，$\\bigcirc=$ ____。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "9-5",
+     "explain": "3 个 △ 是 15，三五十五，△ $=5$；$5+$○$=9$，○ $=4$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "multi",
+     "style": "期末压轴",
+     "stem": "（多选）□ $\\times 5$ 的积比 10 大、比 22 小。□ 里可以填",
+     "choices": [
+      "3",
+      "4",
+      "2",
+      "5"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$3\\times 5=15$，$4\\times 5=20$ 都在 10 和 22 之间；$2\\times 5=10$ 不比 10 大；$5\\times 5=25$ 太大。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "计算 {p}×5，用的口诀是",
+     "vars": {
+      "p": [
+       1,
+       5
+      ]
+     },
+     "let": {
+      "c1": "[\"一五得五\",\"二五一十\",\"三五十五\",\"四五二十\",\"五五二十五\"][number(p)]",
+      "c2": "[\"一五得五\",\"二五一十\",\"三五十五\",\"四五二十\",\"五五二十五\"][number(mod(p,5)+1)]",
+      "c3": "[\"一五得五\",\"二五一十\",\"三五十五\",\"四五二十\",\"五五二十五\"][number(mod(p+1,5)+1)]"
+     },
+     "choices": [
+      "{c1}",
+      "{c2}",
+      "{c3}"
+     ],
+     "explain": "{p} 个 5，口诀小数在前。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "□×5 的积比 {n} 小，□ 里最大填 ____。",
+     "vars": {
+      "n": [
+       7,
+       29
+      ]
+     },
+     "where": "mod(n,5)!=1",
+     "answer": "floor((n-1)/5)",
+     "answerKind": "number",
+     "explain": "5 个 5 个地数，找到比 {n} 小的最大的积。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "{p}×5={r}",
+     "vars": {
+      "p": [
+       1,
+       5
+      ],
+      "w": [
+       0,
+       3
+      ]
+     },
+     "let": {
+      "r": "w<=1 ? 5*p : (w==2 ? 5*p+5 : p+5)"
+     },
+     "truth": "r==5*p",
+     "explain": "{p} 个 5 是 {p}×5，用口诀算一算。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "楼梯每层有 5 级台阶，从 1 楼走到 {f} 楼，一共要走 ____ 级台阶。",
+     "vars": {
+      "f": [
+       2,
+       6
+      ]
+     },
+     "answer": "5*(f-1)",
+     "answerKind": "number",
+     "explain": "从 1 楼到 {f} 楼，只走了 {f}−1 层楼梯。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "(?<![0-9])5(?![0-9])",
+     "每"
+    ],
+    "nums": "int",
+    "max": 5,
+    "ops": "*",
+    "maxOps": 1,
+    "ans": "int"
+   }
+  },
+  "g2au04p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "一张点子图，算两道乘法",
+     "body": "点子图有 3 行，每行 4 个。\n\n拖动列数，从 1 列拖到 4 列，每次多 3 个点：3、6、9、12。这就是 3 的口诀：一三得三、二三得六、三三得九、**三四十二**。\n\n再横着看：每行 4 个，3 行就是 3 个 4，也是 12。\n\n所以：**一句口诀“三四十二”，能算 $3\\times 4$ 和 $4\\times 3$ 两道题**。\n\n拖成 2 行试试，你能说出二几得几吗？",
+     "explore": {
+      "kind": "array",
+      "r": 3,
+      "c": 4,
+      "mode": "dots"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "口诀“二四得八”可以计算",
+      "choices": [
+       "$2\\times 4$ 和 $4\\times 2$",
+       "$2+4$ 和 $4+2$",
+       "只能算 $2\\times 4$"
+      ],
+      "answer": 0,
+      "explain": "一句口诀可以算两道乘法。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "steps",
+     "title": "口诀忘了？四步推出来",
+     "body": "忘了“四四十六”，别着急，拆成四小步：\n\n**第 1 步：找邻居。** 想一句记得的、离它最近的：三四十二。\n\n**第 2 步：看差几个。** 三四十二是 3 个 4，四四是 4 个 4，多 1 个 4。\n\n**第 3 步：加上去。** $12+4=16$。\n\n**第 4 步：说一遍。** 四四十六，记牢。\n\n往小推也行：二三得六忘了，就想三三得九，少 1 个 3，$9-3=6$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "“三三”不是“三加三”",
+     "body": "小亮背：“三三得六，四四得八。”\n\n**错在哪？** 他把乘法当成了加法：$3+3=6$，$4+4=8$。\n\n三三是 **3 个 3**：$3+3+3=9$，所以是“三三得九”。\n\n四四是 **4 个 4**：$4+4+4+4=16$，所以是“四四十六”。\n\n只有 2 有点特别：二二得四，$2+2$ 也是 4，所以更要想清楚是“2 个 2”。",
+     "check": {
+      "type": "fill",
+      "stem": "$3\\times 3=$ ____",
+      "answer": "9",
+      "answerKind": "number",
+      "verify": "3*3",
+      "explain": "3 个 3：$3+3+3=9$，三三得九。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "match",
+     "style": "口算",
+     "stem": "把口诀和它能算的算式连起来。",
+     "left": [
+      "二四得八",
+      "三三得九",
+      "一四得四"
+     ],
+     "right": [
+      "$3\\times 3$",
+      "$1\\times 4$",
+      "$2\\times 4$"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "explain": "口诀前两个字是两个因数，后面是积。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "口诀“三四十二”不能计算的是",
+     "choices": [
+      "$3+4$",
+      "$3\\times 4$",
+      "$4\\times 3$"
+     ],
+     "answer": 0,
+     "explain": "$3+4$ 是加法，等于 7，不能用乘法口诀算。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一辆自行车有 2 个轮子，4 辆自行车有 ____ 个轮子。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*4",
+     "explain": "4 个 2，二四得八。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$4\\times 4=8$",
+      "$2\\times 3$ 和 $3\\times 2$ 的积相等。",
+      "4 的乘法口诀有 4 句。"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "$4\\times 4$ 是 4 个 4，等于 16，不是 8。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$4\\times$ ____ $=2\\times 4$",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "8/4",
+     "explain": "$2\\times 4=8$，$4\\times 2=8$，填 2。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面算式中，得数最大的是",
+     "choices": [
+      "$4\\times 3$",
+      "$3\\times 3$",
+      "$2\\times 4$",
+      "$1\\times 4+4$"
+     ],
+     "answer": 0,
+     "explain": "分别是 12、9、8、8。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一只青蛙有 4 条腿，池塘边有 3 只青蛙。",
+     "parts": [
+      {
+       "stem": "(1) 3 只青蛙一共有 ____ 条腿。",
+       "type": "fill",
+       "answer": "12",
+       "answerKind": "number",
+       "verify": "4*3"
+      },
+      {
+       "stem": "(2) 又跳来 1 只青蛙，现在一共有 ____ 条腿。",
+       "type": "fill",
+       "answer": "16",
+       "answerKind": "number",
+       "verify": "12+4"
+      }
+     ],
+     "answer": [
+      "12",
+      "16"
+     ],
+     "explain": "3 个 4 是 12；再来 1 只，是 4 个 4，16。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "2 个 4 相加，再加上 3 个 4，一共是 ____ 个 4，和是 ____。（依次填，用逗号隔开）",
+     "answer": "5,20",
+     "answerKind": "tuple",
+     "verify": "[5,20]",
+     "explain": "2 个 4 和 3 个 4 合起来是 5 个 4：$4\\times 5=20$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "□ $\\times 3$ 的积在 4 和 10 之间，□ 里可以填",
+     "choices": [
+      "2 或 3",
+      "只能填 2",
+      "1 或 2",
+      "只能填 3"
+     ],
+     "answer": 0,
+     "explain": "$2\\times 3=6$，$3\\times 3=9$，都在 4 和 10 之间；$1\\times 3=3$ 太小，$4\\times 3=12$ 太大。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "一张方桌四边各坐 1 人，可以坐 4 人。把 3 张方桌拼成一长条，一共能坐 ____ 人。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "3*2+2",
+     "explain": "拼起来以后，相接的边不能坐人。长边两侧各坐 3 人，两头各坐 1 人：$3\\times 2+2=8$（人）。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "口诀“{c}”的积是 ____。",
+     "vars": {
+      "i": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "c": "[\"一二得二\",\"二二得四\",\"一三得三\",\"二三得六\",\"三三得九\",\"一四得四\",\"二四得八\",\"三四十二\",\"四四十六\"][number(i)]"
+     },
+     "answer": "[2,4,3,6,9,4,8,12,16][number(i)]",
+     "answerKind": "number",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "{a}×{b} ○ {e}×{f}，○ 里应该填",
+     "vars": {
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       2,
+       4
+      ],
+      "e": [
+       1,
+       4
+      ],
+      "f": [
+       2,
+       4
+      ]
+     },
+     "let": {
+      "c": "a*b-e*f",
+      "s1": "c>0 ? \"$>$\" : (c<0 ? \"$<$\" : \"$=$\")",
+      "s2": "c>0 ? \"$<$\" : \"$>$\"",
+      "s3": "c==0 ? \"$<$\" : \"$=$\""
+     },
+     "where": "a!=e or b!=f",
+     "choices": [
+      "{s1}",
+      "{s2}",
+      "{s3}"
+     ],
+     "explain": "先用口诀算出两边的积，再比。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "{a}×{b}={r}",
+     "vars": {
+      "a": [
+       2,
+       4
+      ],
+      "b": [
+       2,
+       4
+      ],
+      "w": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "r": "w==1 ? a*b : a+b"
+     },
+     "where": "a+b!=a*b",
+     "truth": "r==a*b",
+     "explain": "{a}×{b} 是 {b} 个 {a}，不是 {a}+{b}。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一张方桌四边各坐 1 人。把 {n} 张方桌拼成一长条，一共能坐 ____ 人。",
+     "vars": {
+      "n": [
+       2,
+       6
+      ]
+     },
+     "answer": "2*n+2",
+     "answerKind": "number",
+     "explain": "长边两侧各坐 {n} 人，两头各坐 1 人。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "每"
+    ],
+    "nums": "int",
+    "max": 4,
+    "ops": "*",
+    "maxOps": 1,
+    "ans": "int"
+   }
+  },
+  "g2au04p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：整齐的用乘，零散的再加",
+     "body": "点子图每行 3 个，有 4 行，是 $3\\times 4=12$ 个。\n\n旁边还放着 2 个零散的点。一共多少个？整齐的几行先用乘法算：12；零散的再加上：$12+2=14$。这就是**乘加**：$3\\times 4+2$。\n\n拖一拖，把行数加到 5 行。$3\\times 4+3$ 正好就是 $3\\times 5$：**多出的正好是一行，就能并进乘法里**。",
+     "explore": {
+      "kind": "array",
+      "r": 4,
+      "c": 3,
+      "mode": "dots"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$3\\times 4+3=3\\times$ ____",
+      "answer": "5",
+      "answerKind": "number",
+      "verify": "(3*4+3)/3",
+      "explain": "4 个 3 再添 1 个 3，是 5 个 3。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "买文具，付钱找钱",
+     "body": "小明买了 4 本笔记本，每本 5 元；又买了 1 支笔，3 元。一共多少元？\n\n笔记本：4 个 5 元，$5\\times 4=20$（元）。再加笔：$20+3=23$（元）。列成一个算式：$5\\times 4+3=23$。这是**乘加**。\n\n他付了 30 元，应找回多少？$30-23=7$（元）。\n\n如果只买笔记本，付 30 元：$30-5\\times 4=10$（元）。这是**乘减**。\n\n不管乘法在前还是在后，都**先算乘法**。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "加号在前，也要先乘",
+     "body": "算 $3+2\\times 4$。\n\n小刚从左往右算：$3+2=5$，$5\\times 4=20$。\n\n**错！** 算式里有乘法又有加法，**先算乘法**，不管它在前在后。\n\n正确：先算 $2\\times 4=8$，再算 $3+8=11$。\n\n对照着看：\n\n- $3+2\\times 4=11$（先乘后加）\n- $(3+2)\\times 4=20$（有括号才先加）",
+     "check": {
+      "type": "fill",
+      "stem": "$6+3\\times 4=$ ____",
+      "answer": "18",
+      "answerKind": "number",
+      "verify": "6+3*4",
+      "explain": "先算 $3\\times 4=12$，再算 $6+12=18$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "口算",
+     "stem": "口算（注意先算什么）：$2+3\\times 3=$ ____",
+     "answer": "11",
+     "answerKind": "number",
+     "verify": "2+3*3",
+     "explain": "先算 $3\\times 3=9$，再算 $2+9=11$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "match",
+     "style": "口算",
+     "stem": "把算式和得数连起来。",
+     "left": [
+      "$3\\times 4+1$",
+      "$5\\times 2-3$",
+      "$4+4\\times 2$"
+     ],
+     "right": [
+      "$7$",
+      "$12$",
+      "$13$"
+     ],
+     "answer": [
+      2,
+      0,
+      1
+     ],
+     "explain": "$12+1=13$；$10-3=7$；$4+8=12$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "$5+2\\times 3=21$",
+      "$4\\times 3+4$ 就是 4 个 4。",
+      "计算乘减算式，要先算乘法。"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "$5+2\\times 3$ 先算 $2\\times 3=6$，再算 $5+6=11$，不是 21。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "车上每排坐 4 人，坐满了 3 排，还有 2 人站着。",
+     "parts": [
+      {
+       "stem": "(1) 车上一共有 ____ 人。",
+       "type": "fill",
+       "answer": "14",
+       "answerKind": "number",
+       "verify": "4*3+2"
+      },
+      {
+       "stem": "(2) 站着的人想再坐满一排，还差 ____ 人。",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "4-2"
+      }
+     ],
+     "answer": [
+      "14",
+      "2"
+     ],
+     "explain": "(1) $4\\times 3+2=14$（人）。(2) 一排 4 人，有 2 人，还差 $4-2=2$（人）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "选择",
+     "stem": "下面哪个算式不能表示“3 个 4 再添 2”？",
+     "choices": [
+      "$3+4+2$",
+      "$4\\times 3+2$",
+      "$4+4+4+2$",
+      "$3\\times 4+2$"
+     ],
+     "answer": 0,
+     "explain": "3 个 4 是 $4\\times 3$ 或 $4+4+4$，$3+4$ 不是 3 个 4。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一本练习本 3 元，小明买了 4 本，付了 20 元，应找回 ____ 元。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "20-3*4",
+     "explain": "先算花了多少：$3\\times 4=12$（元），再算 $20-12=8$（元）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "order",
+     "style": "操作",
+     "stem": "计算 $3+4\\times 4-5$。选出正确的步骤，按顺序排好。",
+     "steps": [
+      "先算 $4\\times 4=16$",
+      "再算 $3+16=19$",
+      "最后算 $19-5=14$",
+      "先算 $3+4=7$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "先算乘法，再从左往右算加减。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "在两个 ○ 里填运算符号，使 $3$ ○ $3$ ○ $3=6$ 成立。依次填",
+     "choices": [
+      "×，−",
+      "+，+",
+      "×，+",
+      "+，−"
+     ],
+     "answer": 0,
+     "explain": "试一试：$3\\times 3-3=6$ 对；$3+3+3=9$，$3\\times 3+3=12$，$3+3-3=3$ 都不对。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "小红有 4 盒彩笔，每盒 5 支。小红的彩笔比小明多 3 支，小明有 ____ 支彩笔。",
+     "answer": "17",
+     "answerKind": "number",
+     "verify": "5*4-3",
+     "explain": "小红有 $5\\times 4=20$（支）；小红比小明多，小明少：$20-3=17$（支）。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "想一想几个 2，填一填：$2\\times 5+2\\times 3=2\\times$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "(2*5+2*3)/2",
+     "explain": "5 个 2 加上 3 个 2，是 8 个 2。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "计算 {a}+{b}×{c}，第一步先算",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       2,
+       5
+      ],
+      "c": [
+       2,
+       5
+      ]
+     },
+     "choices": [
+      "{b}×{c}",
+      "{a}+{b}"
+     ],
+     "explain": "有乘法又有加法，先算乘法。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "{a}+{b}×{c}= ____",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       2,
+       5
+      ],
+      "c": [
+       2,
+       5
+      ]
+     },
+     "answer": "a+b*c",
+     "answerKind": "number",
+     "explain": "先算 {b}×{c}，再加 {a}。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "{a}×{b}+{a}={a}×____",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "b": [
+       2,
+       4
+      ]
+     },
+     "answer": "b+1",
+     "answerKind": "number",
+     "explain": "{b} 个 {a} 再添 1 个 {a}，是 {b}+1 个 {a}。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一本练习本 {p} 元，买了 {n} 本，付了 {m} 元，应找回 ____ 元。",
+     "vars": {
+      "p": [
+       2,
+       5
+      ],
+      "n": [
+       2,
+       5
+      ],
+      "m": {
+       "choose": [
+        30,
+        50
+       ]
+      }
+     },
+     "answer": "m-p*n",
+     "answerKind": "number",
+     "explain": "先算花了 {p}×{n} 元，再从 {m} 元里减去。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "每"
+    ],
+    "nums": "int",
+    "max": 30,
+    "ops": "*+-",
+    "maxOps": 2,
+    "ans": "int"
+   }
+  },
+  "g2au04p05": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：6 个 6 个地加",
+     "body": "点子图每行 6 个点。\n\n拖动行数，从 1 行拖到 6 行，数一数：6、12、18、24、30、36。每多一行，多 6 个。\n\n拖到 4 行，是 4 个 6：**四六二十四**。拖到 6 行：**六六三十六**。\n\n想一想：4 行是 24，5 行是多少？只要在 24 上**再加 6**：30。\n\n所以，6 的口诀每句都比上一句多 6。",
+     "explore": {
+      "kind": "array",
+      "r": 4,
+      "c": 6,
+      "mode": "dots"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "5 行，每行 6 个点，一共 ____ 个点。",
+      "answer": "30",
+      "answerKind": "number",
+      "verify": "6*5",
+      "explain": "五六三十。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "鸡蛋盒里的 6 = 5 + 1",
+     "body": "超市的小鸡蛋盒，一盒正好 6 个蛋。\n\n妈妈买了 4 盒，一共几个？\n\n想不起来 6 的口诀？可以把每盒看成“**5 个再加 1 个**”。4 盒里，先数 5 个的：4 个 5 是 20；每盒还多 1 个，4 盒多 4 个。$20+4=24$。\n\n这就是**四六二十四**。\n\n用会的 5 的口诀，也能推出 6 的口诀。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "五六三十，不是三十五",
+     "body": "小雨背：“五六三十五。”\n\n**错在哪？** 拿上一句检查：四六二十四，再加一个 6，$24+6=30$。所以是“五六**三十**”。\n\n她把“五六”和“三十”连在一起，多念了一个“五”。\n\n还有人背“六六三十二”。用五六三十来查：$30+6=36$，是“六六三十六”。\n\n记口诀，可以**用上一句加 6 来检查**。",
+     "check": {
+      "type": "fill",
+      "stem": "$6\\times 5=$ ____",
+      "answer": "30",
+      "answerKind": "number",
+      "verify": "6*5",
+      "explain": "五六三十。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "解决问题",
+     "stem": "一只蚂蚁有 6 条腿，3 只蚂蚁有 ____ 条腿。",
+     "answer": "18",
+     "answerKind": "number",
+     "verify": "6*3",
+     "explain": "3 个 6，三六十八。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "计算 $6\\times 5$，用的口诀是",
+     "choices": [
+      "五六三十",
+      "六六三十六",
+      "四六二十四"
+     ],
+     "answer": 0,
+     "explain": "5 和 6 相乘，小数在前：五六三十。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "6 的乘法口诀有 6 句。",
+      "$3\\times 6$ 和 $6\\times 3$ 都用“三六十八”计算。",
+      "$6\\times 2=8$"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "$6\\times 2$ 是 2 个 6，等于 12，不是 8。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "按规律填数：36、30、____、18、12。",
+     "answer": "24",
+     "answerKind": "number",
+     "verify": "30-6",
+     "explain": "每次少 6：$30-6=24$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "选择",
+     "stem": "在 ○ 里填上 >、< 或 =：$6\\times 4$ ○ $4\\times 5+4$",
+     "choices": [
+      "$=$",
+      "$>$",
+      "$<$"
+     ],
+     "answer": 0,
+     "explain": "$6\\times 4=24$，$4\\times 5+4=24$，相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "match",
+     "style": "口算",
+     "stem": "先算一算，再把算式和得数连一连。",
+     "left": [
+      "$6\\times 6$",
+      "$6\\times 3+6$",
+      "$6\\times 2+6$"
+     ],
+     "right": [
+      "$18$",
+      "$36$",
+      "$24$"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "$6\\times 6=36$；$18+6=24$；$12+6=18$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "解决问题",
+     "stem": "一个笔袋 6 元，一把尺子 4 元。",
+     "parts": [
+      {
+       "stem": "(1) 买 3 个笔袋要 ____ 元。",
+       "type": "fill",
+       "answer": "18",
+       "answerKind": "number",
+       "verify": "6*3"
+      },
+      {
+       "stem": "(2) 买 3 个笔袋和 1 把尺子，一共要 ____ 元。",
+       "type": "fill",
+       "answer": "22",
+       "answerKind": "number",
+       "verify": "6*3+4"
+      }
+     ],
+     "answer": [
+      "18",
+      "22"
+     ],
+     "explain": "(1) $6\\times 3=18$（元）。(2) $18+4=22$（元）。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "6 个同样的数相加，和是 24，这个数是 ____。",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "24/6",
+     "explain": "几乘 6 等于 24？四六二十四，这个数是 4。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "multi",
+     "style": "期末压轴",
+     "stem": "（多选）下面得数是 24 的算式有",
+     "choices": [
+      "$4\\times 6$",
+      "$5\\times 5-1$",
+      "$6\\times 3+6$",
+      "$6\\times 5-5$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$4\\times 6=24$，$25-1=24$，$18+6=24$，$30-5=25$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "同学们站队，站成 4 排，每排 6 人。如果改成每排 4 人，可以站成 ____ 排。",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "6*4/4",
+     "explain": "一共有 $6\\times 4=24$（人）。每排 4 人，几个 4 是 24？四六二十四，站成 6 排。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "计算 {p}×6，用的口诀是",
+     "vars": {
+      "p": [
+       1,
+       6
+      ]
+     },
+     "let": {
+      "c1": "[\"一六得六\",\"二六十二\",\"三六十八\",\"四六二十四\",\"五六三十\",\"六六三十六\"][number(p)]",
+      "c2": "[\"一六得六\",\"二六十二\",\"三六十八\",\"四六二十四\",\"五六三十\",\"六六三十六\"][number(mod(p,6)+1)]",
+      "c3": "[\"一六得六\",\"二六十二\",\"三六十八\",\"四六二十四\",\"五六三十\",\"六六三十六\"][number(mod(p+1,6)+1)]"
+     },
+     "choices": [
+      "{c1}",
+      "{c2}",
+      "{c3}"
+     ],
+     "explain": "{p} 个 6，口诀小数在前。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "□×6 的积比 {n} 小，□ 里最大填 ____。",
+     "vars": {
+      "n": [
+       8,
+       37
+      ]
+     },
+     "where": "mod(n,6)!=1",
+     "answer": "floor((n-1)/6)",
+     "answerKind": "number",
+     "explain": "6 个 6 个地数，找到比 {n} 小的最大的积。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "{p}×6={r}",
+     "vars": {
+      "p": [
+       2,
+       6
+      ],
+      "w": [
+       0,
+       3
+      ]
+     },
+     "let": {
+      "r": "w<=1 ? 6*p : (w==2 ? 6*p+6 : 6*p-2)"
+     },
+     "truth": "r==6*p",
+     "explain": "用口诀算 {p}×6，也可以用上一句加 6 来检查。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "一个数乘 6，积是 {r}。这个数再加上 {k}，结果是 ____。",
+     "vars": {
+      "x": [
+       1,
+       6
+      ],
+      "k": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "r": "6*x"
+     },
+     "answer": "x+k",
+     "answerKind": "number",
+     "explain": "几乘 6 得 {r}？先用口诀找出这个数，再加 {k}。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "(?<![0-9])6(?![0-9])",
+     "每"
+    ],
+    "nums": "int",
+    "max": 6,
+    "ops": "*",
+    "maxOps": 1,
+    "ans": "int"
+   }
+  }
+ }
+}

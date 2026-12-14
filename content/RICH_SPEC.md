@@ -97,7 +97,7 @@
 | `coord` | 平面直角坐标系、点的坐标、象限、对称、平移 | `x`(3) `y`(2)（拖动点），`show`：可含 "quadrant" "reflect"(关于轴/原点对称点) "translate"(参数 `dx` `dy`) "distance" |
 | `transform` | 图形的平移、旋转、轴对称、位似 | `shape`([[0,0],[3,0],[1,2]])，`op`："translate"/"rotate"/"reflect"/"scale"，`grid`(true) |
 | `vectors` | 向量加减、数乘、数量积、投影、坐标 | `a`([3,1]) `b`([1,2])（拖动终点），`show`：可含 "sum" "diff" "scale"(参数 `k`) "dot" "proj" "coords" |
-| `dice` | 随机事件、频率和概率、古典概型 | `kind`："coin"/"die"/"twodice"(两个骰子点数和)/"spinner"/"bag"，`sectors`（spinner 的份数，默认 [1,1,1,1]），`balls`（bag：如 {"红":3,"白":2}）；按钮“做 10 次”“做 100 次”，频率条和理论概率对比 |
+| `dice` | 随机事件、频率和概率、古典概型 | `mode`："coin"/"die"/"twodice"(两个骰子点数和)/"spinner"/"bag"（不写 mode 时：有 balls 就是 bag，有 sectors 就是 spinner，否则 die），`sectors`（spinner 的份数，默认 [1,1,1,1]），`balls`（bag：如 {"红":3,"白":2}）；按钮“做 10 次”“做 100 次”，频率条和理论概率对比 |
 | `data` | 平均数、中位数、众数、极差、方差、箱线 | `values`([3,5,5,7,9])（拖动数据点），`show`：可含 "mean" "median" "mode" "range" "var" "box" |
 | `seq` | 等差、等比数列，求和（倒序相加、错位相减） | `type`："arith"/"geo"，`a1`(2) `d`(3) `q`(2) `n`(8)，`show`：可含 "sum" "pair"(首尾配对) |
 | `conic` | 椭圆、双曲线、抛物线的定义和性质 | `type`："ellipse"/"hyperbola"/"parabola"，`a`(4) `b`(3) `p`(2)，`show`：可含 "foci" "sum"(到两焦点距离和/差) "directrix" "asym" |

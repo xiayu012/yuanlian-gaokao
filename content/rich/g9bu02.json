@@ -1,0 +1,1493 @@
+{
+ "unit": "g9bu02",
+ "points": {
+  "g9bu02p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：中位线是最特殊的一刀",
+     "body": "图中 $D$、$E$ 是 $AB$、$AC$ 的中点。随便拖三个顶点，量一量：$DE$ 始终平行于 $BC$，而且 $DE$ 总是 $BC$ 的一半。\n\n这正是“平行线分线段成比例”最特殊的情形：$AD:DB=1:1$，于是 $AE:EC$ 也是 $1:1$，$DE:BC=AD:AB=1:2$。\n\n现在想象把 $D$ 从中点往 $B$ 挪，挪到 $AB$ 的 $\\frac23$ 处，再过 $D$ 作 $BC$ 的平行线。它和 $AC$ 的交点 $E$ 也会落在 $AC$ 的 $\\frac23$ 处，$DE$ 是 $BC$ 的 $\\frac23$。\n\n结论：**平行于一边的直线，把另外两边按同样的比例切开**；切出来的小段 $DE$ 和 $BC$ 的比，要用 $AD:AB$（整条边），不是 $AD:DB$。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       1,
+       5
+      ],
+      "B": [
+       0,
+       0
+      ],
+      "C": [
+       6,
+       0
+      ],
+      "show": [
+       "midline",
+       "sides"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，$D$、$E$ 分别在 $AB$、$AC$ 上，$AD:DB=3:2$，$AC=10$，则 $AE=$ ____",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "10*Rational(3,5)",
+      "explain": "$AE:EC=AD:DB=3:2$，所以 $AE=10\\times\\frac35=6$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：交叉的“8 字型”",
+     "body": "**例** 线段 $AB$ 与 $CD$ 相交于点 $O$，$AC\\parallel BD$，$AO=3$，$BO=6$，$CO=2$，求 $DO$。\n\n第一步，认图形：$AC\\parallel BD$，两条线段交叉，像一个“8”字，上下两个三角形是 $\\triangle AOC$ 和 $\\triangle BOD$。\n\n第二步，找对应：$A$ 和 $B$ 在同一条直线 $AB$ 上，$C$ 和 $D$ 在同一条直线 $CD$ 上，所以 $AO$ 对应 $BO$，$CO$ 对应 $DO$。\n\n第三步，列比例：$\\frac{AO}{BO}=\\frac{CO}{DO}$，即 $\\frac36=\\frac2{DO}$，$DO=4$。\n\n**接着做**：如果再知道 $AC=2.5$，那么 $BD$ 等于多少？（先想再看）$\\frac{AC}{BD}=\\frac{AO}{BO}=\\frac12$，所以 $BD=5$。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "“上比下”能用在第三边吗？",
+     "body": "题目：在 $\\triangle ABC$ 中，$DE\\parallel BC$，$D$、$E$ 在 $AB$、$AC$ 上，$AD=2$，$DB=4$，$DE=3$，求 $BC$。\n\n小强：$\\frac{AD}{DB}=\\frac{DE}{BC}$，$\\frac24=\\frac3{BC}$，$BC=6$。\n\n**错在哪？** “上比下”$\\frac{AD}{DB}=\\frac{AE}{EC}$ 只能用在被截的两条边上。$DE$ 和 $BC$ 是两个三角形 $\\triangle ADE$、$\\triangle ABC$ 的对应边，必须用**整条边**来比：\n\n$\\frac{DE}{BC}=\\frac{AD}{AB}=\\frac{2}{6}$，所以 $BC=9$。\n\n对照记：两条腰上，$\\frac{AD}{DB}=\\frac{AE}{EC}$ ✓；第三边，$\\frac{DE}{BC}=\\frac{AD}{AB}$ ✓，$\\frac{DE}{BC}=\\frac{AD}{DB}$ ✗。",
+     "check": {
+      "type": "fill",
+      "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，$AD=3$，$DB=1$，$BC=8$，则 $DE=$ ____",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "8*Rational(3,4)",
+      "explain": "$\\frac{DE}{BC}=\\frac{AD}{AB}=\\frac34$，$DE=6$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "若 $3a=4b$（$b\\ne0$），则 $\\frac ab=$ ____（填分数）",
+     "answer": "4/3",
+     "answerKind": "number",
+     "verify": "Rational(4,3)",
+     "explain": "两边同除以 $3b$，得 $\\frac ab=\\frac43$。也可以记成“系数交叉”：$3a=4b$ 则 $a:b=4:3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "若 $\\frac ab=\\frac cd$（$a,b,c,d$ 都不为 $0$），则 $\\frac ac=\\frac bd$。",
+      "$2$ cm、$3$ cm、$4$ cm、$6$ cm 这四条线段是成比例线段。",
+      "所有的菱形都相似。"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "由 $\\frac ab=\\frac cd$ 得 $ad=bc$，两边同除以 $cd$ 得 $\\frac ac=\\frac bd$；$\\frac23=\\frac46$；菱形的角可以不同，不一定相似。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "已知 $\\frac a2=\\frac b3=\\frac c4\\ne0$，则 $\\frac{a+b}{c}$ 的值是",
+     "choices": [
+      "$\\frac54$",
+      "$\\frac45$",
+      "$\\frac59$",
+      "$\\frac94$"
+     ],
+     "answer": 0,
+     "verify": "Rational(5,4)",
+     "choiceValues": [
+      "5/4",
+      "4/5",
+      "5/9",
+      "9/4"
+     ],
+     "explain": "设 $\\frac a2=\\frac b3=\\frac c4=k$，则 $a=2k$，$b=3k$，$c=4k$，$\\frac{a+b}c=\\frac{5k}{4k}=\\frac54$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "直线 $l_1\\parallel l_2\\parallel l_3$，直线 $m$ 依次交它们于 $A$、$B$、$C$，直线 $n$ 依次交它们于 $D$、$E$、$F$。若 $\\frac{AB}{BC}=\\frac23$，$DF=15$，则 $EF=$ ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "15*Rational(3,5)",
+     "explain": "$DE:EF=AB:BC=2:3$，$EF$ 占 $DF$ 的 $\\frac35$，$EF=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "线段 $AD$ 与 $BC$ 相交于点 $O$，$AB\\parallel CD$。若 $AO=4$，$OD=6$，$BC=15$，则 $BO=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "15*Rational(4,10)",
+     "explain": "“8 字型”：$\\frac{BO}{OC}=\\frac{AO}{OD}=\\frac46$，$BO$ 占 $BC$ 的 $\\frac4{10}$，$BO=6$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "舞台 $AB$ 长 $20$ 米，主持人站在舞台的黄金分割点 $C$ 处，且 $C$ 靠近 $A$ 端（$AC<BC$），则 $AC=$ ____ 米",
+     "answer": "30-10*sqrt(5)",
+     "answerKind": "number",
+     "verify": "20-20*(sqrt(5)-1)/2",
+     "explain": "较长的一段 $BC=\\frac{\\sqrt5-1}2\\times20=10\\sqrt5-10$，较短的一段 $AC=20-BC=30-10\\sqrt5\\approx7.64$ 米。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "match",
+     "style": "填空",
+     "stem": "$a$、$b$ 都不为 $0$。把左边的条件和由它得到的 $\\frac ab$ 的值连起来。",
+     "left": [
+      "$3a=2b$",
+      "$\\frac{a-b}{b}=\\frac13$",
+      "$\\frac{a}{a+b}=\\frac14$"
+     ],
+     "right": [
+      "$\\frac ab=\\frac13$",
+      "$\\frac ab=\\frac23$",
+      "$\\frac ab=\\frac43$"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "$3a=2b$ 得 $\\frac ab=\\frac23$；$\\frac ab-1=\\frac13$ 得 $\\frac ab=\\frac43$；$4a=a+b$ 得 $b=3a$，$\\frac ab=\\frac13$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，点 $D$ 在 $AB$ 上，$DE\\parallel BC$ 交 $AC$ 于点 $E$，$EF\\parallel AB$ 交 $BC$ 于点 $F$。已知 $AD=3$，$DB=2$，$BC=10$。",
+     "parts": [
+      {
+       "stem": "(1) $\\frac{AE}{EC}=$ ____（填分数）",
+       "type": "fill",
+       "answer": "3/2",
+       "answerKind": "number",
+       "verify": "Rational(3,2)"
+      },
+      {
+       "stem": "(2) $DE=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "10*Rational(3,5)"
+      },
+      {
+       "stem": "(3) $FC=$ ____",
+       "type": "fill",
+       "answer": "4",
+       "answerKind": "number",
+       "verify": "10-10*Rational(3,5)"
+      }
+     ],
+     "explain": "$\\frac{AE}{EC}=\\frac{AD}{DB}=\\frac32$；$\\frac{DE}{BC}=\\frac{AD}{AB}=\\frac35$，$DE=6$；四边形 $DBFE$ 两组对边分别平行，是平行四边形，$BF=DE=6$，$FC=4$。",
+     "difficulty": 3,
+     "answer": [
+      "3/2",
+      "6",
+      "4"
+     ]
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "线段 $AB=2$，点 $C$、$D$ 都是 $AB$ 的黄金分割点，且 $AC>BC$，$BD>AD$，则 $CD=$ ____",
+     "answer": "2*sqrt(5)-4",
+     "answerKind": "number",
+     "verify": "2*(sqrt(5)-1)-2",
+     "explain": "$AC=BD=\\frac{\\sqrt5-1}2\\times2=\\sqrt5-1$。两段重叠的部分就是 $CD$：$CD=AC+BD-AB=2\\sqrt5-2-2=2\\sqrt5-4$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "若 $\\frac{a+b}{c}=\\frac{b+c}{a}=\\frac{c+a}{b}=k$，则 $k$ 的值为",
+     "choices": [
+      "$2$ 或 $-1$",
+      "$2$",
+      "$-1$",
+      "$-2$ 或 $1$"
+     ],
+     "answer": 0,
+     "explain": "三式分别化为 $a+b=kc$，$b+c=ka$，$c+a=kb$，相加得 $2(a+b+c)=k(a+b+c)$。若 $a+b+c\\ne0$，$k=2$；若 $a+b+c=0$，则 $a+b=-c$，$k=-1$。两种都要考虑。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "若 ${p}a={q}b$（$ab\\ne0$），则 $\\dfrac ab=$ ____",
+     "vars": {
+      "p": [
+       2,
+       9
+      ],
+      "q": [
+       2,
+       9
+      ]
+     },
+     "where": "p != q",
+     "answer": "q/p",
+     "answerKind": "number",
+     "explain": "两边同除以 ${p}b$，得 $\\dfrac ab=\\dfrac{ {q} }{ {p} }$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，$D$、$E$ 分别在 $AB$、$AC$ 上，$AD={a}$，$DB={b}$，$BC={c}$，则 $DE=$ ____",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "m": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "c": "m*(a+b)"
+     },
+     "answer": "a*m",
+     "answerKind": "number",
+     "explain": "第三边要用整条边来比：$\\dfrac{DE }{ BC }=\\dfrac{AD }{ AB }=\\dfrac{ {a} }{ {a}+{b} }$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "choice",
+     "stem": "线段 $AD$ 与 $BC$ 相交于点 $O$，$AB\\parallel CD$，$AO={a}$，$OD={d}$，$BO={b}$，则 $OC=$",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "d": [
+       2,
+       9
+      ],
+      "t": {
+       "choose": [
+        2,
+        3
+       ]
+      }
+     },
+     "where": "a != d",
+     "let": {
+      "b": "a*t"
+     },
+     "choices": [
+      "=d*t",
+      "=a*d/b",
+      "=a*b/d",
+      "=b+d-a"
+     ],
+     "explain": "“8 字型”中 $A$ 对应 $D$、$B$ 对应 $C$：$\\dfrac{AO }{ OD }=\\dfrac{BO }{ OC }$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "已知 $\\dfrac{ x }{ {p} }=\\dfrac{ y }{ {q} }=\\dfrac{ z }{ {r} }$，且 $x+y-z={s}$，则 $x=$ ____",
+     "vars": {
+      "p": [
+       2,
+       6
+      ],
+      "q": [
+       2,
+       6
+      ],
+      "r": [
+       1,
+       6
+      ],
+      "k0": {
+       "choose": [
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     },
+     "where": "p+q != r",
+     "let": {
+      "s": "k0*(p+q-r)"
+     },
+     "answer": "p*k0",
+     "answerKind": "number",
+     "explain": "设比值为 $k$，则 $x={p}k$，$y={q}k$，$z={r}k$，代入得 $k={k0}$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "比例中项|黄金分割|比例线段|分线段成比例"
+    ],
+    "none": [
+     "比例尺"
+    ],
+    "nums": "any"
+   }
+  },
+  "g9bu02p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：直角三角形里的三个相似",
+     "body": "图中 $A(0,0)$、$B(10,0)$、$C(2,4)$，$\\angle ACB=90^\\circ$。从 $C$ 向 $AB$ 作高 $CD$，大三角形被分成两个小直角三角形。\n\n看角：$\\angle A$ 是 $\\triangle ACD$ 和 $\\triangle ABC$ 的公共角；$\\angle BCD$ 和 $\\angle A$ 都与 $\\angle B$ 互余，所以相等。三个直角三角形每两个都有两角相等，**两两相似**。\n\n量一量：$AD=2$，$BD=8$，$CD=4$，正好 $CD^2=16=AD\\cdot BD$。\n\n再拖动 $C$，让 $\\angle ACB$ 不再是直角：两个小三角形不再相似，$CD^2$ 和 $AD\\cdot BD$ 也不相等了。\n\n结论：**直角 + 斜边上的高**，就会出现三个两两相似的三角形，这个结论离不开那个直角。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       0,
+       0
+      ],
+      "B": [
+       10,
+       0
+      ],
+      "C": [
+       2,
+       4
+      ],
+      "show": [
+       "altitude",
+       "angles",
+       "sides"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在 Rt$\\triangle ABC$ 中，$\\angle ACB=90^\\circ$，$CD\\perp AB$ 于点 $D$，下列等式**不一定**成立的是",
+      "choices": [
+       "$AC\\cdot BC=AB\\cdot CD$",
+       "$AC^2=AD\\cdot AB$",
+       "$BC^2=BD\\cdot AB$",
+       "$AD=BD$"
+      ],
+      "answer": 3,
+      "explain": "前三个分别来自面积和两组相似，一定成立；$AD=BD$ 只有 $AC=BC$ 时才成立。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "formal",
+     "title": "为什么两个角相等就够了？",
+     "body": "已知 $\\angle A=\\angle A'$，$\\angle B=\\angle B'$，要说明 $\\triangle ABC\\sim\\triangle A'B'C'$。\n\n在 $A'B'$ 上截取 $A'D=AB$，过 $D$ 作 $DE\\parallel B'C'$ 交 $A'C'$ 于 $E$。\n\n① 平行于一边，所以 $\\triangle A'DE\\sim\\triangle A'B'C'$；\n\n② $\\angle A'DE=\\angle B'=\\angle B$，$A'D=AB$，$\\angle A'=\\angle A$，由 ASA 得 $\\triangle A'DE\\cong\\triangle ABC$；\n\n③ 所以 $\\triangle ABC\\sim\\triangle A'B'C'$。\n\n可以看出：**相似的判定就是“放大缩小后的全等判定”**。SSS 对应“三边成比例”，SAS 对应“两边成比例且夹角相等”，ASA 对应“两角相等”（相似不管边长，所以连一条边都不需要）。全等里 SSA 不能判定，相似里“两边成比例 + 一边的对角相等”也不能判定，道理一样。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "对应顶点写错了",
+     "body": "题目：在 $\\triangle ABC$ 中，点 $D$ 在 $AB$ 上，点 $E$ 在 $AC$ 上，$\\angle AED=\\angle B$，$AD=2$，$AB=6$，$AE=3$，求 $AC$。\n\n小敏：$\\triangle ADE\\sim\\triangle ABC$，所以 $\\frac{AD}{AB}=\\frac{AE}{AC}$，$\\frac26=\\frac3{AC}$，$AC=9$。\n\n**错在哪？** 相等的角是 $\\angle AED$ 和 $\\angle B$，所以 $E$ 对应 $B$，$D$ 对应 $C$，应该写成 $\\triangle AED\\sim\\triangle ABC$。对应边是 $\\frac{AE}{AB}=\\frac{AD}{AC}$：$\\frac36=\\frac2{AC}$，$AC=4$。\n\n这种 $DE$ 和 $BC$ 不平行的“反 A 字型”最容易错。办法：**先写出哪两个角相等，再按对应顶点的顺序写相似式**，比例式照着字母位置抄，不会错。",
+     "check": {
+      "type": "fill",
+      "stem": "在 $\\triangle ABC$ 中，点 $D$ 在 $AB$ 上，点 $E$ 在 $AC$ 上，$\\angle ADE=\\angle C$，$AE=4$，$AB=8$，$AD=3$，则 $AC=$ ____",
+      "answer": "6",
+      "answerKind": "number",
+      "verify": "Rational(3*8,4)",
+      "explain": "$\\angle A$ 公共，$\\angle ADE=\\angle C$，所以 $\\triangle ADE\\sim\\triangle ACB$，$\\frac{AD}{AC}=\\frac{AE}{AB}$，$\\frac3{AC}=\\frac48$，$AC=6$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "在 $\\triangle ABC$ 和 $\\triangle DEF$ 中，$\\angle A=40^\\circ$，$\\angle B=80^\\circ$，$\\angle E=80^\\circ$，$\\angle F=60^\\circ$，则下列结论正确的是",
+     "choices": [
+      "$\\triangle ABC\\sim\\triangle DEF$",
+      "$\\triangle ABC\\sim\\triangle EDF$",
+      "$\\triangle ABC\\sim\\triangle DFE$",
+      "两个三角形不相似"
+     ],
+     "answer": 0,
+     "explain": "$\\angle C=60^\\circ$，$\\angle D=40^\\circ$。$A\\leftrightarrow D$，$B\\leftrightarrow E$，$C\\leftrightarrow F$，写成 $\\triangle ABC\\sim\\triangle DEF$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "有一个锐角相等的两个直角三角形相似。",
+      "两个等腰三角形一定相似。",
+      "有一个角是 $100^\\circ$ 的两个等腰三角形相似。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "直角加一个锐角，就是两角相等；等腰三角形顶角可以不同；$100^\\circ$ 只能是顶角，底角都是 $40^\\circ$，两角相等。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\triangle ABC$ 的三边长为 $6$、$8$、$10$，与它相似的 $\\triangle DEF$ 的最短边长为 $9$，则 $\\triangle DEF$ 的最长边长为 ____",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "10*Rational(9,6)",
+     "explain": "最短边对应最短边，相似比 $\\frac96=\\frac32$，最长边 $10\\times\\frac32=15$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "等边 $\\triangle ABC$ 的边长为 $6$，点 $P$ 在 $BC$ 上，$BP=2$，点 $D$ 在 $AC$ 上，且 $\\angle APD=60^\\circ$，则 $CD=$ ____",
+     "answer": "4/3",
+     "answerKind": "number",
+     "verify": "Rational(2*4,6)",
+     "explain": "“一线三等角”：$\\angle B=\\angle APD=\\angle C=60^\\circ$，可得 $\\angle BAP=\\angle CPD$，$\\triangle ABP\\sim\\triangle PCD$。$\\frac{AB}{PC}=\\frac{BP}{CD}$，$\\frac64=\\frac2{CD}$，$CD=\\frac43$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "中考选择",
+     "stem": "（多选）点 $D$ 在 $\\triangle ABC$ 的边 $AC$ 上，添加下列哪些条件，能使 $\\triangle ABD\\sim\\triangle ACB$？",
+     "choices": [
+      "$\\angle ABD=\\angle C$",
+      "$\\angle ADB=\\angle ABC$",
+      "$AB^2=AD\\cdot AC$",
+      "$\\frac{AD}{AB}=\\frac{BD}{BC}$"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$\\angle A$ 是公共角。前两个各再给一组角；第三个即 $\\frac{AB}{AC}=\\frac{AD}{AB}$，夹角正是 $\\angle A$。第四个两边的夹角不是 $\\angle A$，不能判定。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "填空",
+     "stem": "在 $\\square ABCD$ 中，点 $E$ 在 $BC$ 上，$BE:EC=2:1$，$AE$ 与 $BD$ 交于点 $F$，则 $\\frac{BF}{FD}=$ ____（填分数）",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "Rational(2,3)",
+     "explain": "$BE\\parallel AD$，$\\triangle BEF\\sim\\triangle DAF$，$\\frac{BF}{FD}=\\frac{BE}{AD}=\\frac{BE}{BC}=\\frac23$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "order",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，$AB=AC$，点 $D$、$E$ 分别在 $BC$、$AC$ 上，$\\angle ADE=\\angle B$。求证：$\\triangle ABD\\sim\\triangle DCE$。按顺序点出证明步骤，并选出理由。",
+     "steps": [
+      "$\\because AB=AC$，$\\therefore \\angle B=\\angle C$",
+      "$\\because \\angle ADC=\\angle B+\\angle BAD$",
+      "又 $\\angle ADC=\\angle ADE+\\angle EDC$，$\\angle ADE=\\angle B$",
+      "$\\therefore \\angle BAD=\\angle EDC$",
+      "$\\therefore \\triangle ABD\\sim\\triangle DCE$",
+      "$\\therefore \\triangle ABD\\cong\\triangle DCE$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "alternatives": [
+      [
+       1,
+       0,
+       2,
+       3,
+       4
+      ],
+      [
+       1,
+       2,
+       0,
+       3,
+       4
+      ],
+      [
+       1,
+       2,
+       3,
+       0,
+       4
+      ]
+     ],
+     "reasons": {
+      "options": [
+       "已知",
+       "等边对等角",
+       "三角形的一个外角等于与它不相邻的两个内角的和",
+       "等量代换",
+       "两角分别相等的两个三角形相似",
+       "两边成比例且夹角相等的两个三角形相似"
+      ],
+      "answer": [
+       1,
+       2,
+       0,
+       3,
+       4,
+       null
+      ]
+     },
+     "explain": "关键是用外角把 $\\angle BAD$ 和 $\\angle EDC$ 联系起来：$\\angle B+\\angle BAD=\\angle ADE+\\angle EDC$，而 $\\angle ADE=\\angle B$。再加上 $\\angle B=\\angle C$，两角相等，相似。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 Rt$\\triangle ABC$ 中，$\\angle C=90^\\circ$，$AC=8$ cm，$BC=6$ cm。点 $P$ 从 $A$ 出发沿 $AC$ 以 $2$ cm/s 的速度向 $C$ 运动，点 $Q$ 从 $C$ 出发沿 $CB$ 以 $1$ cm/s 的速度向 $B$ 运动，两点同时出发。当 $\\triangle PCQ$ 与 $\\triangle ACB$ 相似时，运动时间 $t=$ ____ s（两个答案用逗号隔开）",
+     "answer": "12/5,32/11",
+     "answerKind": "set",
+     "verify": "[Rational(12,5),Rational(32,11)]",
+     "explain": "$PC=8-2t$，$CQ=t$。$\\frac{PC}{AC}=\\frac{CQ}{BC}$ 时 $\\frac{8-2t}8=\\frac t6$，$t=\\frac{12}5$；$\\frac{PC}{BC}=\\frac{CQ}{AC}$ 时 $\\frac{8-2t}6=\\frac t8$，$t=\\frac{32}{11}$。两个都在 $0<t\\le4$ 内。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，$AB=AC=10$，$BC=12$，点 $D$ 在 $BC$ 上（不与 $B$、$C$ 重合），点 $E$ 在 $AC$ 上，$\\angle ADE=\\angle B$。设 $BD=x$，$CE=y$。",
+     "parts": [
+      {
+       "stem": "(1) $y$ 关于 $x$ 的函数解析式是 $y=$ ____",
+       "type": "fill",
+       "answer": "x*(12-x)/10",
+       "answerKind": "expr",
+       "verify": "x*(12-x)/10"
+      },
+      {
+       "stem": "(2) 当 $BD=4$ 时，$CE=$ ____",
+       "type": "fill",
+       "answer": "16/5",
+       "answerKind": "number",
+       "verify": "Rational(4*8,10)"
+      },
+      {
+       "stem": "(3) $CE$ 的最大值是 ____",
+       "type": "fill",
+       "answer": "18/5",
+       "answerKind": "number",
+       "verify": "Rational(6*6,10)"
+      }
+     ],
+     "explain": "同“一线三等角”，$\\triangle ABD\\sim\\triangle DCE$，$\\frac{AB}{DC}=\\frac{BD}{CE}$，$\\frac{10}{12-x}=\\frac xy$，$y=\\frac{x(12-x)}{10}$。$x=6$ 时取最大值 $\\frac{36}{10}=\\frac{18}5$。",
+     "difficulty": 3,
+     "answer": [
+      "x*(12-x)/10",
+      "16/5",
+      "18/5"
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "在单位正方形网格中，格点 $A(0,0)$、$B(1,1)$、$C(3,1)$。下列三边长的三角形中，与 $\\triangle ABC$ 相似的是",
+     "choices": [
+      "$1,\\sqrt2,\\sqrt5$",
+      "$2,\\sqrt5,\\sqrt{13}$",
+      "$1,2,\\sqrt5$",
+      "$\\sqrt2,\\sqrt5,3$"
+     ],
+     "answer": 0,
+     "explain": "$AB=\\sqrt2$，$BC=2$，$AC=\\sqrt{10}$，三边比为 $1:\\sqrt2:\\sqrt5$。只有第一组三边成同样的比。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\triangle ABC$ 的三边长分别为 {a}、{b}、{c}，与它相似的 $\\triangle DEF$ 的最短边长为 {s}，则 $\\triangle DEF$ 的最长边长为 ____",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "d1": [
+       1,
+       3
+      ],
+      "d2": [
+       1,
+       3
+      ],
+      "m": [
+       2,
+       4
+      ]
+     },
+     "where": "a > d2",
+     "let": {
+      "b": "a+d1",
+      "c": "a+d1+d2",
+      "s": "a*m"
+     },
+     "answer": "c*m",
+     "answerKind": "number",
+     "explain": "最短边对应最短边，相似比为 ${s}:{a}={m}$，最长边为 ${c}\\times{m}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "在 $\\triangle ABC$ 中，点 $D$、$E$ 分别在边 $AB$、$AC$ 上，$\\angle ADE=\\angle C$，$AD={d}$，$AB={g}$，$AE={e}$，则 $AC=$ ____",
+     "vars": {
+      "e": [
+       2,
+       5
+      ],
+      "k": [
+       2,
+       4
+      ],
+      "d": [
+       2,
+       6
+      ]
+     },
+     "where": "d < e*k and e < d*k",
+     "let": {
+      "g": "e*k"
+     },
+     "answer": "d*k",
+     "answerKind": "number",
+     "explain": "$\\angle A$ 公共，$\\angle ADE=\\angle C$，所以 $\\triangle ADE\\sim\\triangle ACB$，$\\dfrac{AD }{ AC }=\\dfrac{AE }{ AB }$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "在 $\\triangle ABC$ 与 $\\triangle DEF$ 中，$\\angle A=\\angle D$，$AB={a}$，$AC={b}$，$DE={c}$，$DF={d}$，则 $\\triangle ABC\\sim\\triangle DEF$。",
+     "vars": {
+      "a": [
+       2,
+       9
+      ],
+      "b": [
+       2,
+       9
+      ],
+      "m": {
+       "choose": [
+        2,
+        3
+       ]
+      },
+      "z": {
+       "choose": [
+        0,
+        1
+       ]
+      }
+     },
+     "where": "a != b",
+     "let": {
+      "c": "a*m",
+      "d": "b*m+z"
+     },
+     "truth": "a*d == b*c",
+     "explain": "夹角相等时，看两边是否成比例：$\\dfrac{AB }{ DE }$ 与 $\\dfrac{AC }{ DF }$ 是否相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "等边 $\\triangle ABC$ 的边长为 {a}，点 $P$ 在 $BC$ 上，$BP={p}$，点 $D$ 在 $AC$ 上，$\\angle APD=60^\\circ$，则 $CD=$ ____",
+     "vars": {
+      "a": {
+       "choose": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        12
+       ]
+      },
+      "p": [
+       1,
+       5
+      ]
+     },
+     "where": "p < a",
+     "answer": "p*(a-p)/a",
+     "answerKind": "number",
+     "explain": "$\\triangle ABP\\sim\\triangle PCD$，$\\dfrac{AB }{ PC }=\\dfrac{BP }{ CD }$，$CD=\\dfrac{ {p}\\times({a}-{p}) }{ {a} }$。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "相似"
+    ],
+    "any": [
+     "判定",
+     "相似的是",
+     "∽",
+     "使.*相似",
+     "与.*相似"
+    ],
+    "none": [
+     "面积比",
+     "周长比",
+     "面积之比",
+     "周长之比",
+     "位似",
+     "影"
+    ],
+    "nums": "any"
+   }
+  },
+  "g9bu02p03": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：四个一模一样的小三角形",
+     "body": "图中连出了三角形的三条中位线，它把 $\\triangle ABC$ 分成了 **4 个全等的小三角形**。拖动顶点，面积怎么变，小三角形都正好是大三角形的 $\\frac14$。\n\n看顶上的 $\\triangle ADE$：它和 $\\triangle ABC$ 相似，边长都是一半，相似比 $1:2$，可面积是 $\\frac14$，比是 $1:4$，**不是 $1:2$**。\n\n再想一步：如果把每条边三等分，画平行线，大三角形会被分成 $9$ 个小三角形，顶上那个与原三角形的相似比是 $1:3$，面积比 $1:9$。\n\n道理是：面积是“长 × 高”，长和高**都**缩成原来的 $k$ 倍，面积就缩成 $k^2$ 倍。所以：线的比 = 相似比，面积比 = 相似比的平方。",
+     "explore": {
+      "kind": "triangle",
+      "A": [
+       2,
+       5
+      ],
+      "B": [
+       0,
+       0
+      ],
+      "C": [
+       8,
+       0
+      ],
+      "show": [
+       "midline",
+       "area"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把一个三角形的三条边都扩大为原来的 $3$ 倍，它的面积扩大为原来的",
+      "choices": [
+       "$9$ 倍",
+       "$3$ 倍",
+       "$6$ 倍",
+       "$27$ 倍"
+      ],
+      "answer": 0,
+      "explain": "得到的三角形与原三角形相似，相似比 $3$，面积比 $3^2=9$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：三角形余料上裁正方形",
+     "body": "**例** 一块三角形余料，$BC=60$ cm，$BC$ 边上的高 $AD=40$ cm。要裁出一个正方形，一边在 $BC$ 上，另外两个顶点分别在 $AB$、$AC$ 上，正方形的边长是多少？\n\n第一步，设边长为 $x$。正方形上边 $PN\\parallel BC$，所以 $\\triangle APN\\sim\\triangle ABC$。\n\n第二步，用**对应高**：$\\triangle APN$ 的高是 $AD$ 减去正方形的边，等于 $40-x$。相似三角形对应高的比等于相似比：$\\frac{PN}{BC}=\\frac{40-x}{40}$。\n\n第三步，解方程：$\\frac x{60}=\\frac{40-x}{40}$，$40x=2400-60x$，$x=24$。\n\n**接着做**：另一块余料 $BC=30$ cm、高 $20$ cm，同样裁正方形，边长是多少？（先想再看）$\\frac x{30}=\\frac{20-x}{20}$，$x=12$ cm。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "面积比当成了周长比",
+     "body": "题目：两个相似三角形的面积比为 $9:16$，周长相差 $4$，求较大三角形的周长。\n\n小华：周长比是 $9:16$，设周长为 $9k$、$16k$，$7k=4$，$k=\\frac47$，较大周长 $\\frac{64}7$。\n\n**错在哪？** 周长比等于相似比，相似比要由面积比**开平方**：$\\sqrt{9:16}=3:4$。\n\n正确：设周长为 $3k$、$4k$，$4k-3k=4$，$k=4$，较大三角形周长为 $16$。\n\n对照：已知相似比 $a:b$，面积比 $a^2:b^2$（平方）；已知面积比，线段的比（周长、高、中线）要开平方。做完问自己一句：我算的是“线”还是“面”？",
+     "check": {
+      "type": "fill",
+      "stem": "两个相似三角形对应中线的比为 $2:5$，面积之和为 $58$，则较小三角形的面积为 ____",
+      "answer": "8",
+      "answerKind": "number",
+      "verify": "58*Rational(4,29)",
+      "explain": "面积比 $4:25$，设面积为 $4k$、$25k$，$29k=58$，$k=2$，较小的面积为 $8$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "fill",
+     "style": "填空",
+     "stem": "$\\triangle ABC\\sim\\triangle DEF$，相似比为 $3:5$，若 $\\triangle ABC$ 的一条角平分线长为 $6$，则 $\\triangle DEF$ 中对应的角平分线长为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "6*Rational(5,3)",
+     "explain": "对应角平分线的比等于相似比，$6\\times\\frac53=10$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "相似三角形对应中线的比等于相似比。",
+      "两个相似三角形的面积比为 $4:9$，则它们的周长比也是 $4:9$。",
+      "若两个相似三角形的相似比为 $1:2$，则它们的面积比为 $1:4$。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "周长比等于相似比，面积比 $4:9$ 时相似比是 $2:3$，所以周长比是 $2:3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "两个相似三角形的面积分别为 $8$ 和 $18$，则它们的相似比为",
+     "choices": [
+      "$2:3$",
+      "$4:9$",
+      "$3:2$",
+      "$\\sqrt2:\\sqrt3$"
+     ],
+     "answer": 0,
+     "explain": "面积比 $8:18=4:9$，相似比是它的算术平方根 $2:3$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$DE\\parallel BC$，分别交 $AB$、$AC$ 于 $D$、$E$。若 $S_{\\triangle ADE}:S_{四边形DBCE}=1:8$，则 $\\frac{AD}{DB}=$ ____（填分数）",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Rational(1,2)",
+     "explain": "$S_{\\triangle ADE}:S_{\\triangle ABC}=1:9$，相似比 $AD:AB=1:3$，所以 $AD:DB=1:2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，$BC=12$，$BC$ 边上的高为 $6$。矩形 $EFGH$ 的边 $EF$ 在 $BC$ 上，顶点 $G$、$H$ 分别在 $AC$、$AB$ 上，且 $EF=2EH$，则 $EH=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(Eq((6-x)/6,2*x/12),x)[0]",
+     "explain": "设 $EH=x$，则 $HG=2x$。$\\triangle AHG\\sim\\triangle ABC$，对应高的比等于相似比：$\\frac{2x}{12}=\\frac{6-x}6$，$x=3$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "梯形 $ABCD$ 中，$AD\\parallel BC$，对角线 $AC$、$BD$ 交于点 $O$，$AD=2$，$BC=6$，$S_{\\triangle AOD}=3$，则 $S_{\\triangle BOC}$ 和 $S_{\\triangle AOB}$ 依次是 ____（用逗号隔开）",
+     "answer": "27,9",
+     "answerKind": "tuple",
+     "verify": "[3*9,3*3]",
+     "explain": "$\\triangle AOD\\sim\\triangle COB$，相似比 $1:3$，$S_{\\triangle BOC}=27$。$\\triangle AOD$ 与 $\\triangle AOB$ 同高，底 $OD:OB=1:3$，所以 $S_{\\triangle AOB}=9$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "选择",
+     "stem": "（多选）若 $\\triangle ABC\\sim\\triangle A'B'C'$，相似比为 $2:3$，则下列说法正确的有",
+     "choices": [
+      "对应高之比为 $2:3$",
+      "周长之比为 $4:9$",
+      "面积之比为 $4:9$",
+      "对应角平分线之比为 $2:3$",
+      "$\\angle A:\\angle A'=2:3$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "高、角平分线、周长的比都等于相似比 $2:3$；面积比是 $4:9$；对应角相等。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\triangle ABC$ 的面积为 $36$，点 $D$、$F$ 在 $AB$ 上，且 $AD=DF=FB$，过 $D$、$F$ 分别作 $BC$ 的平行线交 $AC$ 于 $E$、$G$，则四边形 $DFGE$ 的面积为 ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "36*Rational(4,9)-36*Rational(1,9)",
+     "explain": "$S_{\\triangle ADE}=36\\times\\frac19=4$，$S_{\\triangle AFG}=36\\times\\left(\\frac23\\right)^2=16$，四边形 $DFGE$ 面积 $=16-4=12$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "在 $\\triangle ABC$ 中，点 $D$ 在 $AB$ 上，$\\angle ACD=\\angle B$，$AD=4$，$BD=5$。",
+     "parts": [
+      {
+       "stem": "(1) $AC=$ ____",
+       "type": "fill",
+       "answer": "6",
+       "answerKind": "number",
+       "verify": "sqrt(4*9)"
+      },
+      {
+       "stem": "(2) $\\triangle ACD$ 与 $\\triangle ABC$ 的相似比为 ____（填分数）",
+       "type": "fill",
+       "answer": "2/3",
+       "answerKind": "number",
+       "verify": "Rational(4,6)"
+      },
+      {
+       "stem": "(3) 若 $S_{\\triangle ACD}=8$，则 $S_{\\triangle BCD}=$ ____",
+       "type": "fill",
+       "answer": "10",
+       "answerKind": "number",
+       "verify": "8*Rational(9,4)-8"
+      }
+     ],
+     "explain": "$\\triangle ACD\\sim\\triangle ABC$，$AC^2=AD\\cdot AB=36$，$AC=6$；相似比 $\\frac{AD}{AC}=\\frac46=\\frac23$；面积比 $\\frac49$，$S_{\\triangle ABC}=18$，$S_{\\triangle BCD}=18-8=10$。",
+     "difficulty": 3,
+     "answer": [
+      "6",
+      "2/3",
+      "10"
+     ]
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "在 $\\triangle ABC$ 中，点 $D$、$E$ 分别在 $AB$、$AC$ 上，$DE\\parallel BC$，$BE$ 与 $CD$ 交于点 $O$。若 $S_{\\triangle DOE}:S_{\\triangle COB}=1:9$，则 $S_{\\triangle DOE}:S_{\\triangle DOB}=$ ____（填分数）",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "Rational(1,3)",
+     "explain": "$\\triangle DOE\\sim\\triangle COB$，相似比 $1:3$，所以 $OE:OB=1:3$。$\\triangle DOE$ 与 $\\triangle DOB$ 有公共顶点 $D$，底在同一直线上，面积比等于底的比 $1:3$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "$\\triangle ABC\\sim\\triangle DEF$，相似比为 ${a}:{b}$，$\\triangle ABC$ 的周长为 {p}，则 $\\triangle DEF$ 的周长为 ____",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       2,
+       7
+      ],
+      "m": [
+       2,
+       6
+      ]
+     },
+     "where": "a != b and gcd(a,b) == 1",
+     "let": {
+      "p": "a*m"
+     },
+     "answer": "b*m",
+     "answerKind": "number",
+     "explain": "周长比等于相似比：${p}\\times\\dfrac{ {b} }{ {a} }$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "两个相似三角形的面积比为 ${A}:{B}$，则它们对应中线的比为",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "b": [
+       2,
+       7
+      ]
+     },
+     "where": "a < b and gcd(a,b) == 1",
+     "let": {
+      "A": "a^2",
+      "B": "b^2"
+     },
+     "choices": [
+      "=a/b",
+      "=A/B",
+      "=b/a",
+      "=a/(a+b)"
+     ],
+     "explain": "中线的比等于相似比，相似比是面积比的算术平方根。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "两个相似三角形的面积比为 ${A}:{B}$，它们的周长相差 {d}，则较大三角形的周长为 ____",
+     "vars": {
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       2,
+       6
+      ],
+      "k": [
+       1,
+       5
+      ]
+     },
+     "where": "a < b and gcd(a,b) == 1",
+     "let": {
+      "A": "a^2",
+      "B": "b^2",
+      "d": "(b-a)*k"
+     },
+     "answer": "b*k",
+     "answerKind": "number",
+     "explain": "周长比 $={a}:{b}$（面积比开平方），设周长为 ${a}k$、${b}k$，则 $({b}-{a})k={d}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "梯形 $ABCD$ 中，$AD\\parallel BC$，对角线 $AC$、$BD$ 交于点 $O$，$AD={a}$，$BC={b}$，$S_{\\triangle AOD}={s}$，则梯形 $ABCD$ 的面积为 ____",
+     "vars": {
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       2,
+       8
+      ],
+      "t": [
+       1,
+       3
+      ]
+     },
+     "where": "a < b",
+     "let": {
+      "s": "a^2*t"
+     },
+     "answer": "t*(a+b)^2",
+     "answerKind": "number",
+     "explain": "$\\triangle AOD\\sim\\triangle COB$，相似比 ${a}:{b}$；$S_{\\triangle AOB}=S_{\\triangle COD}=S_{\\triangle AOD}\\times\\dfrac{ {b} }{ {a} }$，四块相加。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "相似"
+    ],
+    "any": [
+     "面积比",
+     "周长比",
+     "面积之比",
+     "周长之比",
+     "相似比"
+    ],
+    "none": [
+     "位似"
+    ],
+    "nums": "any"
+   }
+  },
+  "g9bu02p04": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：位似就是“从一个点放大”",
+     "body": "图中三角形顶点是 $(1,1)$、$(3,1)$、$(2,3)$，操作是以原点为中心缩放。\n\n把放大倍数调到 $2$：三个顶点变成 $(2,2)$、$(6,2)$、$(4,6)$，**每个坐标都乘 $2$**。用直尺比一比：原点、$(1,1)$、$(2,2)$ 在一条直线上，而且新点到原点的距离正好是原来的 $2$ 倍；新三角形每条边都和原来的对应边平行。\n\n这就是位似：对应点的连线都经过同一点（位似中心），对应边平行。位似图形一定相似，位似比就是相似比。\n\n如果要在原点的**另一侧**画，就把坐标都乘 $-2$：$(1,1)$ 变成 $(-2,-2)$，图形翻到了对面，倒过来了，但仍然位似。",
+     "explore": {
+      "kind": "transform",
+      "shape": [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "op": "scale",
+      "grid": true
+     },
+     "check": {
+      "type": "fill",
+      "stem": "以原点为位似中心，相似比为 $3$，在点 $P$ 的同侧把点 $P(-1,2)$ 放大，对应点的坐标为 ____（用逗号隔开）",
+      "answer": "-3,6",
+      "answerKind": "tuple",
+      "verify": "[-3,6]",
+      "explain": "同侧放大，横、纵坐标都乘 $3$：$(-3,6)$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "example",
+     "title": "例题：用标杆测树高",
+     "body": "**例** 小明的眼睛离地 $1.6$ m，他在离自己 $1$ m 处竖一根 $2.4$ m 的标杆，再往前 $9$ m 是一棵树。他发现眼睛、标杆顶端、树顶恰好在一条直线上，求树高。\n\n第一步，构造相似：过眼睛作一条**水平线**，分别交标杆和树于两点。这样得到两个直角三角形，它们共用眼睛这个顶点，形成“A 字型”。\n\n第二步，算各段：标杆高出眼睛 $2.4-1.6=0.8$ m，水平距离 $1$ m；设树高 $h$，树高出眼睛 $h-1.6$，水平距离 $1+9=10$ m。\n\n第三步，列比例：$\\frac{0.8}{1}=\\frac{h-1.6}{10}$，$h-1.6=8$，$h=9.6$ m。\n\n**接着做**：如果标杆只有 $2$ m，其余不变，树高多少？（先想再看）$\\frac{0.4}1=\\frac{h-1.6}{10}$，$h=5.6$ m。别忘了最后加回眼睛的高度。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "位似坐标漏了一种",
+     "body": "题目：以原点为位似中心，相似比为 $2$，把点 $A(3,-1)$ 放大，求对应点坐标。\n\n小李：$(6,-2)$。小王：$(1.5,-0.5)$。\n\n**错在哪？** 小王把“放大 2 倍”做成了除以 $2$；小李只写了一种。题目没说在哪一侧，对应点可能在 $A$ 的同侧，也可能在原点的另一侧：\n\n同侧：$(3\\times2,-1\\times2)=(6,-2)$；异侧：$(-6,2)$。答案是 $(6,-2)$ 或 $(-6,2)$。\n\n还要分清“谁比谁”：$\\triangle ABC$ 与 $\\triangle A'B'C'$ 的相似比是 $1:2$，说明 $\\triangle A'B'C'$ 是大的那个，坐标乘 $2$；若是 $2:1$，就乘 $\\frac12$。",
+     "check": {
+      "type": "choice",
+      "stem": "$\\triangle ABC$ 与 $\\triangle A'B'C'$ 以原点为位似中心，相似比为 $1:2$，点 $A(-2,1)$，则 $A'$ 的坐标是",
+      "choices": [
+       "$(-4,2)$ 或 $(4,-2)$",
+       "$(-4,2)$",
+       "$\\left(-1,\\frac12\\right)$",
+       "$\\left(-1,\\frac12\\right)$ 或 $\\left(1,-\\frac12\\right)$"
+      ],
+      "answer": 0,
+      "explain": "$\\triangle A'B'C'$ 较大，坐标乘 $2$ 或 $-2$，得 $(-4,2)$ 或 $(4,-2)$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "位似图形一定是相似图形。",
+      "位似图形的对应边一定平行。",
+      "位似图形上任意一对对应点到位似中心的距离之比等于位似比。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "位似图形的对应边平行**或在同一条直线上**，所以“一定平行”不对。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "fill",
+     "style": "填空",
+     "stem": "以原点 $O$ 为位似中心，把 $\\triangle ABC$ 缩小为原来的 $\\frac12$（与原图形在点 $O$ 的同侧），若点 $B(6,-4)$，则对应点 $B'$ 的坐标为 ____（用逗号隔开）",
+     "answer": "3,-2",
+     "answerKind": "tuple",
+     "verify": "[3,-2]",
+     "explain": "同侧缩小为 $\\frac12$，坐标都乘 $\\frac12$：$(3,-2)$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "小孔成像：蜡烛高 $20$ cm，到小孔的距离为 $30$ cm，屏幕到小孔的距离为 $15$ cm，则蜡烛在屏幕上的像高 ____ cm",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "20*Rational(15,30)",
+     "explain": "光线过小孔交叉成“8 字型”，像高 : 蜡烛高 = 屏幕到小孔 : 蜡烛到小孔，$20\\times\\frac{15}{30}=10$。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "为测量河宽 $AB$，在对岸选定目标 $A$，在近岸取点 $B$，使 $AB\\perp BC$；在 $BC$ 上取点 $E$，过 $C$ 作 $CD\\perp BC$，使 $A$、$E$、$D$ 在一条直线上。测得 $BE=20$ m，$CE=10$ m，$CD=6$ m，则河宽 $AB=$ ____ m",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "6*Rational(20,10)",
+     "explain": "$\\triangle ABE\\sim\\triangle DCE$，$\\frac{AB}{CD}=\\frac{BE}{CE}$，$AB=6\\times2=12$ m。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "在平面直角坐标系中，线段 $AB$ 的端点 $A(2,4)$、$B(4,2)$。以原点为位似中心，在第一象限内把线段 $AB$ 缩小为原来的 $\\frac12$ 得到线段 $CD$，则 $CD$ 的长为",
+     "choices": [
+      "$\\sqrt2$",
+      "$2\\sqrt2$",
+      "$1$",
+      "$2$"
+     ],
+     "answer": 0,
+     "verify": "sqrt(2)",
+     "choiceValues": [
+      "sqrt(2)",
+      "2*sqrt(2)",
+      "1",
+      "2"
+     ],
+     "explain": "$AB=\\sqrt{2^2+2^2}=2\\sqrt2$，缩小一半得 $\\sqrt2$。也可以先求 $C(1,2)$、$D(2,1)$ 再算。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "$\\triangle ABC$ 与 $\\triangle DEF$ 位似，位似中心为点 $O$，点 $A$ 与 $D$ 是对应点，$A$ 在线段 $OD$ 上，且 $OA:AD=1:2$。若 $\\triangle ABC$ 的面积为 $3$，则 $\\triangle DEF$ 的面积为 ____",
+     "answer": "27",
+     "answerKind": "number",
+     "verify": "3*3**2",
+     "explain": "$OA:AD=1:2$，则 $OA:OD=1:3$，位似比 $1:3$，面积比 $1:9$，$3\\times9=27$。注意不是 $1:2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "steps",
+     "style": "中考解答",
+     "stem": "$\\triangle ABC$ 的顶点 $A(2,2)$、$B(4,0)$、$C(6,4)$。以原点 $O$ 为位似中心，在原点的另一侧画 $\\triangle A'B'C'$，使它与 $\\triangle ABC$ 的相似比为 $\\frac12$。",
+     "parts": [
+      {
+       "stem": "(1) 点 $A'$ 的坐标为 ____（用逗号隔开）",
+       "type": "fill",
+       "answer": "-1,-1",
+       "answerKind": "tuple",
+       "verify": "[-1,-1]"
+      },
+      {
+       "stem": "(2) 点 $C'$ 的坐标为 ____（用逗号隔开）",
+       "type": "fill",
+       "answer": "-3,-2",
+       "answerKind": "tuple",
+       "verify": "[-3,-2]"
+      },
+      {
+       "stem": "(3) $\\triangle A'B'C'$ 的面积为 ____",
+       "type": "fill",
+       "answer": "3/2",
+       "answerKind": "number",
+       "verify": "Rational(1,2)*Abs(2*2-4*(-2))*Rational(1,4)"
+      }
+     ],
+     "explain": "另一侧缩小一半，坐标都乘 $-\\frac12$。$\\triangle ABC$ 的面积可用割补法求得 $6$，面积比 $1:4$，所以 $\\triangle A'B'C'$ 的面积为 $\\frac32$。",
+     "difficulty": 2,
+     "answer": [
+      "-1,-1",
+      "-3,-2",
+      "3/2"
+     ]
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "身高 $1.5$ m 的小明晚上站在路灯下的 $A$ 处，影长 $1$ m；他向路灯方向走了 $2$ m 到 $B$ 处，影长变为 $0.5$ m，则路灯高 ____ m",
+     "answer": "15/2",
+     "answerKind": "number",
+     "verify": "Rational(3,2)*(solve(Eq(1/(x+1),Rational(1,2)/(x-Rational(3,2))),x)[0]+1)",
+     "explain": "设 $A$ 到灯杆的距离为 $d$，灯高 $H$。$\\frac{1.5}H=\\frac1{d+1}=\\frac{0.5}{(d-2)+0.5}$，解得 $d=4$，$H=1.5\\times5=7.5$ m。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "中考填空",
+     "stem": "以点 $P(1,1)$ 为位似中心，在点 $P$ 的同侧把点 $A(3,2)$ 按位似比 $2$ 放大，对应点 $A'$ 的坐标为 ____（用逗号隔开）",
+     "answer": "5,3",
+     "answerKind": "tuple",
+     "verify": "[1+2*(3-1),1+2*(2-1)]",
+     "explain": "位似中心不是原点时，不能直接乘 $2$。从 $P$ 到 $A$ 是向右 $2$、向上 $1$，放大后变成向右 $4$、向上 $2$，所以 $A'(5,3)$。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "中考选择",
+     "stem": "身高相同的甲、乙两人站在同一盏路灯下（灯杆竖直），甲离灯杆 $3$ m，影长 $1.5$ m；乙离灯杆 $5$ m，则乙的影长是",
+     "choices": [
+      "$2.5$ m",
+      "$1.5$ m",
+      "$3$ m",
+      "$2$ m"
+     ],
+     "answer": 0,
+     "verify": "Rational(5,2)",
+     "choiceValues": [
+      "5/2",
+      "3/2",
+      "3",
+      "2"
+     ],
+     "explain": "设灯高 $H$、人高 $h$，影长 $s=\\frac{h}{H-h}d$，身高相同时影长与到灯杆的距离成正比：$\\frac{1.5}3=\\frac s5$，$s=2.5$ m。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "以原点 $O$ 为位似中心，相似比为 {k}，在原点的另一侧把点 $A({x},{y})$ 放大，对应点的坐标为 ____（用逗号隔开）",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        3
+       ]
+      },
+      "x": [
+       -4,
+       4
+      ],
+      "y": [
+       -4,
+       4
+      ]
+     },
+     "where": "x != 0 and y != 0",
+     "answer": [
+      "-k*x",
+      "-k*y"
+     ],
+     "answerKind": "tuple",
+     "explain": "在原点另一侧，横、纵坐标都乘 $-{k}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "小孔成像：物体高 {a} cm，到小孔的距离为 {d1} cm，屏幕到小孔的距离为 {d2} cm，则像高 ____ cm",
+     "vars": {
+      "a": {
+       "choose": [
+        10,
+        12,
+        15,
+        20,
+        24,
+        30
+       ]
+      },
+      "d1": {
+       "choose": [
+        10,
+        15,
+        20,
+        30,
+        40
+       ]
+      },
+      "d2": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      }
+     },
+     "where": "d1 != d2",
+     "answer": "a*d2/d1",
+     "answerKind": "number",
+     "explain": "两个三角形是“8 字型”相似，像高 $={a}\\times\\dfrac{ {d2} }{ {d1} }$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "路灯高 {H} m，一根 {h} m 高的木杆竖直立在路灯下，影长 {s} m，则木杆离灯杆底部 ____ m",
+     "vars": {
+      "h": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "s": [
+       1,
+       4
+      ],
+      "H": {
+       "choose": [
+        4,
+        5,
+        6,
+        8,
+        9
+       ]
+      }
+     },
+     "answer": "s*(H-h)/h",
+     "answerKind": "number",
+     "explain": "设距离为 $d$，$\\dfrac{ {h} }{ {H} }=\\dfrac{ {s} }{ d+{s} }$，解出 $d$。",
+     "difficulty": 2
+    },
+    {
+     "id": "v4",
+     "stem": "以点 $P({p},{q})$ 为位似中心，在点 $P$ 的同侧把点 $A({x},{y})$ 按位似比 {k} 放大，对应点 $A'$ 的坐标为 ____（用逗号隔开）",
+     "vars": {
+      "p": [
+       -2,
+       2
+      ],
+      "q": [
+       -2,
+       2
+      ],
+      "x": [
+       -3,
+       4
+      ],
+      "y": [
+       -3,
+       4
+      ],
+      "k": {
+       "choose": [
+        2,
+        3
+       ]
+      }
+     },
+     "where": "x != p and y != q",
+     "answer": [
+      "p+k*(x-p)",
+      "q+k*(y-q)"
+     ],
+     "answerKind": "tuple",
+     "explain": "从 $P$ 到 $A$ 的横向、纵向距离都乘 {k}，再从 $P$ 出发走过去。",
+     "difficulty": 3
+    }
+   ],
+   "match": {
+    "all": [
+     "影",
+     "同一时刻|同时|同一时间"
+    ],
+    "any": [
+     "高",
+     "长"
+    ],
+    "none": [
+     "路灯",
+     "灯光"
+    ],
+    "nums": "any"
+   }
+  }
+ }
+}

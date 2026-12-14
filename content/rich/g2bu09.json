@@ -1,0 +1,646 @@
+{
+ "unit": "g2bu09",
+ "points": {
+  "g2bu09p01": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "画个表，打 √ 和 ×",
+     "body": "小兔、小猴、小熊各吃一样东西：萝卜、桃子、蜂蜜。\n\n小猴说：“我不吃萝卜，也不吃蜂蜜。”小熊说：“我不吃萝卜。”\n\n看图上的表。小猴那一行，萝卜、蜂蜜打 ×，只剩桃子，打 √。\n\n桃子被小猴吃了，小熊那一格也打 ×；小熊又不吃萝卜，只剩蜂蜜，打 √。\n\n最后小兔只能吃萝卜。\n\n**每一行、每一列只能有一个 √**。先从知道得最多的人想起，确定一个，就在同一行、同一列打 ×。",
+     "explore": {
+      "kind": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 244 124\" width=\"244\" height=\"124\"><rect x=\"2\" y=\"2\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"32.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\"></text><rect x=\"62\" y=\"2\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">萝卜</text><rect x=\"122\" y=\"2\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"152.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">桃子</text><rect x=\"182\" y=\"2\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"212.0\" y=\"22.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">蜂蜜</text><rect x=\"2\" y=\"32\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"32.0\" y=\"52.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">小兔</text><rect x=\"62\" y=\"32\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"52.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">√</text><rect x=\"122\" y=\"32\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"152.0\" y=\"52.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"182\" y=\"32\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"212.0\" y=\"52.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"2\" y=\"62\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"32.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">小猴</text><rect x=\"62\" y=\"62\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"122\" y=\"62\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"152.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">√</text><rect x=\"182\" y=\"62\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"212.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"2\" y=\"92\" width=\"60\" height=\"30\" fill=\"#eef4ff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"32.0\" y=\"112.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">小熊</text><rect x=\"62\" y=\"92\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"92.0\" y=\"112.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"122\" y=\"92\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"152.0\" y=\"112.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">×</text><rect x=\"182\" y=\"92\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"212.0\" y=\"112.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#036\">√</text></svg>"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "红、黄、绿三支笔分给甲、乙、丙，每人一支。甲拿的不是红笔，也不是绿笔；乙拿的不是红笔。乙拿的是",
+      "choices": [
+       "绿笔",
+       "黄笔",
+       "红笔"
+      ],
+      "answer": 0,
+      "explain": "甲不是红也不是绿，甲拿黄笔。乙不是红笔，黄笔又被甲拿了，乙拿绿笔。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "story",
+     "title": "谁的个子最高？",
+     "body": "体育课排队，老师要按个子从高到矮排。\n\n朵朵说：“我比豆豆高。”\n\n豆豆说：“我比乐乐高。”\n\n谁最高？我们排一排：朵朵在豆豆前面，豆豆又在乐乐前面。\n\n朵朵 → 豆豆 → 乐乐。\n\n所以朵朵最高，乐乐最矮。朵朵和乐乐没有站在一起比，可是**通过豆豆**，我们也知道朵朵比乐乐高。\n\n推理就是这样：**把知道的条件连起来**，就能知道没说出来的事。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "一个“不是”，不能马上定",
+     "body": "盒子里有红、黄、蓝三个球，东东、西西、南南各拿一个。\n\n东东说：“我拿的不是红球。”\n\n小林马上说：“那东东拿的是黄球！”\n\n**错在哪？** 东东不是红球，还可能是黄球，**也可能是蓝球**，只排除了一个，还剩两种可能，不能定下来。\n\n要再找别的条件。比如南南说：“我拿的是蓝球。”这时蓝球有人拿了，东东不是红、也不是蓝，才能确定是**黄球**。\n\n还剩几种可能，就要再找几次条件。",
+     "check": {
+      "type": "judge",
+      "stem": "甲、乙、丙各拿一种水果：苹果、梨、桃。只知道“甲拿的不是梨”，就能确定甲拿的是苹果。",
+      "answer": false,
+      "explain": "甲不是梨，还可能是苹果，也可能是桃，还不能确定。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "choice",
+     "style": "选择",
+     "stem": "小雨、小雪两人，一人戴帽子，一人戴围巾。小雨说：“我没有戴帽子。”戴帽子的是",
+     "choices": [
+      "小雪",
+      "小雨",
+      "不能确定"
+     ],
+     "answer": 0,
+     "explain": "只有两个人，小雨没戴帽子，那戴帽子的就是小雪。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "judge",
+     "style": "判断",
+     "stem": "判断下面的说法对不对。",
+     "statements": [
+      "甲比乙重，乙比丙重，那么三个人里甲最重。",
+      "小红比小兰矮，所以小红更高。",
+      "三个人各拿三样东西中的一样，知道了两个人拿的，第三个人拿的也就知道了。"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "甲比乙重、乙比丙重，甲最重；小红比小兰矮，就是小兰比小红高，所以“小红高”不对；三样东西三个人各拿一样，两人确定了，第三人也就确定了。",
+     "difficulty": 1
+    },
+    {
+     "id": "r3",
+     "type": "choice",
+     "style": "选择",
+     "stem": "一、二、三三个班比赛拔河。一班赢了二班，二班赢了三班，每次都是力气大的班赢。力气最小的可能是",
+     "choices": [
+      "三班",
+      "一班",
+      "二班"
+     ],
+     "answer": 0,
+     "explain": "一班比二班力气大，二班比三班力气大，连起来：一班 → 二班 → 三班，三班力气最小。",
+     "difficulty": 1
+    },
+    {
+     "id": "r4",
+     "type": "match",
+     "style": "操作",
+     "stem": "小猫、小狗、小鸡各住一层楼：一楼、二楼、三楼。小猫说：“我不住一楼，也不住三楼。”小鸡说：“我住的比小狗高。”连一连。",
+     "left": [
+      "小猫",
+      "小狗",
+      "小鸡"
+     ],
+     "right": [
+      "一楼",
+      "二楼",
+      "三楼"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "explain": "小猫不住一楼和三楼，住二楼。剩下一楼和三楼，小鸡住得比小狗高，小鸡住三楼，小狗住一楼。",
+     "difficulty": 2
+    },
+    {
+     "id": "r5",
+     "type": "fill",
+     "style": "填空",
+     "stem": "甲、乙、丙三人跑步，分别得了第 1、2、3 名。甲说：“我不是第 1 名。”乙说：“我是第 3 名。”甲是第 ____ 名。",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "2",
+     "explain": "乙是第 3 名，甲就只能是第 1 或第 2 名；甲又不是第 1 名，所以甲是第 2 名。",
+     "difficulty": 2
+    },
+    {
+     "id": "r6",
+     "type": "order",
+     "style": "操作",
+     "stem": "四个小朋友比体重：明明比亮亮重，亮亮比芳芳重，红红比明明重。按从重到轻排一排。",
+     "steps": [
+      "红红",
+      "明明",
+      "亮亮",
+      "芳芳"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "把条件连起来：红红 → 明明 → 亮亮 → 芳芳，从重到轻就是这样。",
+     "difficulty": 2
+    },
+    {
+     "id": "r7",
+     "type": "multi",
+     "style": "选择",
+     "stem": "红、黄、蓝三个盒子里，只有一个装着糖。小刚看了红盒子，里面没有糖。糖可能在哪个盒子里？（多选）",
+     "choices": [
+      "黄盒子",
+      "红盒子",
+      "蓝盒子"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "红盒子已经看过了，没有糖；黄盒子和蓝盒子都还没看，都有可能。",
+     "difficulty": 2
+    },
+    {
+     "id": "r8",
+     "type": "steps",
+     "style": "期末压轴",
+     "stem": "小青、小白、小黑三人分别穿红衣服、白衣服、黑衣服。小黑说：“我穿的不是红衣服，和我的名字颜色也不一样。”小青说：“我穿的不是黑衣服。”",
+     "parts": [
+      {
+       "stem": "(1) 小黑穿的是",
+       "type": "choice",
+       "choices": [
+        "白衣服",
+        "红衣服",
+        "黑衣服"
+       ],
+       "answer": 0
+      },
+      {
+       "stem": "(2) 小白穿的是",
+       "type": "choice",
+       "choices": [
+        "黑衣服",
+        "白衣服",
+        "红衣服"
+       ],
+       "answer": 0
+      }
+     ],
+     "answer": [
+      0,
+      0
+     ],
+     "explain": "小黑不穿红的，也不穿黑的，只能穿白衣服。剩下红和黑，小青不穿黑的，就穿红衣服，小白穿黑衣服。",
+     "difficulty": 3
+    },
+    {
+     "id": "r9",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "甲、乙、丙三人中，一人是老师，一人是医生，一人是司机。甲比老师年纪大；丙和医生不一样大；医生比乙年纪小。医生是",
+     "choices": [
+      "甲",
+      "乙",
+      "丙"
+     ],
+     "answer": 0,
+     "explain": "医生比乙小，医生不是乙；丙和医生不一样大，医生也不是丙，所以医生是甲。",
+     "difficulty": 3
+    },
+    {
+     "id": "r10",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "有 A、B、C 三袋糖，分别有 5 块、8 块、12 块。A 袋比 C 袋少，B 袋不是最多的，A 袋也不是最少的。A 袋有 ____ 块。",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "8",
+     "explain": "B 袋不是最多的，A 袋比 C 袋少，也不是最多的，所以 C 袋最多，有 12 块。A 袋不是最少的，那 A 袋有 8 块，B 袋有 5 块。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "type": "choice",
+     "stem": "{A}、{Bn}、{Cn}三人各拿一样：{i0}、{i1}、{i2}。{A}拿的是{ia}，{Bn}拿的不是{ic}。{Cn}拿的是",
+     "vars": {
+      "t": [
+       0,
+       2
+      ],
+      "g": [
+       0,
+       2
+      ],
+      "i": [
+       0,
+       5
+      ]
+     },
+     "let": {
+      "pa": "i==0 ? 0 : (i==1 ? 0 : (i==2 ? 1 : (i==3 ? 1 : (i==4 ? 2 : (2)))))",
+      "pb": "i==0 ? 1 : (i==1 ? 2 : (i==2 ? 0 : (i==3 ? 2 : (i==4 ? 0 : (1)))))",
+      "pc": "i==0 ? 2 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 0 : (i==4 ? 1 : (0)))))",
+      "ia": "t==0 ? (pa==0 ? \"红球\" : (pa==1 ? \"黄球\" : \"蓝球\")) : (t==1 ? (pa==0 ? \"语文书\" : (pa==1 ? \"数学书\" : \"故事书\")) : (pa==0 ? \"苹果\" : (pa==1 ? \"梨\" : \"香蕉\")))",
+      "ib": "t==0 ? (pb==0 ? \"红球\" : (pb==1 ? \"黄球\" : \"蓝球\")) : (t==1 ? (pb==0 ? \"语文书\" : (pb==1 ? \"数学书\" : \"故事书\")) : (pb==0 ? \"苹果\" : (pb==1 ? \"梨\" : \"香蕉\")))",
+      "ic": "t==0 ? (pc==0 ? \"红球\" : (pc==1 ? \"黄球\" : \"蓝球\")) : (t==1 ? (pc==0 ? \"语文书\" : (pc==1 ? \"数学书\" : \"故事书\")) : (pc==0 ? \"苹果\" : (pc==1 ? \"梨\" : \"香蕉\")))",
+      "A": "g==0 ? \"小东\" : (g==1 ? \"丁丁\" : \"甲\")",
+      "Bn": "g==0 ? \"小西\" : (g==1 ? \"冬冬\" : \"乙\")",
+      "Cn": "g==0 ? \"小南\" : (g==1 ? \"当当\" : \"丙\")",
+      "i0": "t==0 ? \"红球\" : (t==1 ? \"语文书\" : \"苹果\")",
+      "i1": "t==0 ? \"黄球\" : (t==1 ? \"数学书\" : \"梨\")",
+      "i2": "t==0 ? \"蓝球\" : (t==1 ? \"故事书\" : \"香蕉\")"
+     },
+     "choices": [
+      "{ic}",
+      "{ia}",
+      "{ib}"
+     ],
+     "explain": "{ia}被{A}拿了；{Bn}不拿{ic}，就拿{ib}；剩下的{ic}给{Cn}。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "type": "choice",
+     "stem": "{nx}比{ny}高，{nz}比{nx}高。三人中{w}的是",
+     "vars": {
+      "i": [
+       0,
+       5
+      ],
+      "q": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "x": "i==0 ? 0 : (i==1 ? 0 : (i==2 ? 1 : (i==3 ? 1 : (i==4 ? 2 : (2)))))",
+      "y": "i==0 ? 1 : (i==1 ? 2 : (i==2 ? 0 : (i==3 ? 2 : (i==4 ? 0 : (1)))))",
+      "z": "i==0 ? 2 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 0 : (i==4 ? 1 : (0)))))",
+      "nx": "x==0 ? \"小红\" : (x==1 ? \"小明\" : \"小刚\")",
+      "ny": "y==0 ? \"小红\" : (y==1 ? \"小明\" : \"小刚\")",
+      "nz": "z==0 ? \"小红\" : (z==1 ? \"小明\" : \"小刚\")",
+      "ans": "q==0 ? nz : ny",
+      "o1": "q==0 ? nx : nx",
+      "o2": "q==0 ? ny : nz",
+      "w": "q==0 ? \"最高\" : \"最矮\""
+     },
+     "choices": [
+      "{ans}",
+      "{o1}",
+      "{o2}"
+     ],
+     "explain": "连起来：{nz} → {nx} → {ny}，从高到矮。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "type": "judge",
+     "stem": "{nx}比{ny}重，{ny}比{nz}重。所以{nm}{w}。",
+     "vars": {
+      "i": [
+       0,
+       5
+      ],
+      "m": [
+       0,
+       2
+      ],
+      "h": [
+       0,
+       1
+      ]
+     },
+     "let": {
+      "x": "i==0 ? 0 : (i==1 ? 0 : (i==2 ? 1 : (i==3 ? 1 : (i==4 ? 2 : (2)))))",
+      "y": "i==0 ? 1 : (i==1 ? 2 : (i==2 ? 0 : (i==3 ? 2 : (i==4 ? 0 : (1)))))",
+      "z": "i==0 ? 2 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 0 : (i==4 ? 1 : (0)))))",
+      "nx": "x==0 ? \"甲\" : (x==1 ? \"乙\" : \"丙\")",
+      "ny": "y==0 ? \"甲\" : (y==1 ? \"乙\" : \"丙\")",
+      "nz": "z==0 ? \"甲\" : (z==1 ? \"乙\" : \"丙\")",
+      "nm": "m==0 ? nx : (m==1 ? ny : nz)",
+      "w": "h==0 ? \"最重\" : \"最轻\""
+     },
+     "truth": "(h==0 and m==0) or (h==1 and m==2)",
+     "explain": "连起来：{nx} → {ny} → {nz}，{nx}最重，{nz}最轻。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "stem": "甲、乙、丙三人比赛，分别得了第 1、2、3 名。甲说：“我不是第 {ra1} 名，也不是第 {ra2} 名。”乙说：“我不是第 {rb} 名。”丙是第 ____ 名。",
+     "vars": {
+      "i": [
+       0,
+       5
+      ]
+     },
+     "let": {
+      "pa": "i==0 ? 0 : (i==1 ? 0 : (i==2 ? 1 : (i==3 ? 1 : (i==4 ? 2 : (2)))))",
+      "pb": "i==0 ? 1 : (i==1 ? 2 : (i==2 ? 0 : (i==3 ? 2 : (i==4 ? 0 : (1)))))",
+      "pc": "i==0 ? 2 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 0 : (i==4 ? 1 : (0)))))",
+      "a1": "pa==0 ? 2 : 1",
+      "a2": "pa==2 ? 2 : 3",
+      "rb": "pc+1",
+      "ra1": "a1",
+      "ra2": "a2"
+     },
+     "answer": "pc+1",
+     "answerKind": "number",
+     "explain": "甲不是第 {ra1}、{ra2} 名，就是剩下的那个名次；乙不是第 {rb} 名，再排除甲的名次，丙就是剩下的那一个。",
+     "difficulty": 2
+    }
+   ],
+   "match": null
+  },
+  "g2bu09p02": {
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "一行一列一起看",
+     "body": "图上 4×4 的方格，每行、每列都要有 1、2、3、4，不能重复。\n\n看红色的“?”。它在第二行，这一行已经有 **1**；它在第二列，这一列已经有 **1**。只看这些，还剩 2、3、4，定不下来。\n\n先找别的格子：第一行有 1 和 4，第四行有 4 和 2……把能填的先填上，“?”这一行、这一列里出现的数就会越来越多。\n\n等“?”所在的行和列一共出现了 3 个不同的数，剩下那个就是答案。\n\n**一个格子填几，要同时看它的行和它的列。**",
+     "explore": {
+      "kind": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"142.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"122\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "4×4 的方格，每行、每列都有 1、2、3、4。一个空格所在的行里已经有 1 和 3，所在的列里已经有 4。这个空格填 ____。",
+      "answer": "2",
+      "answerKind": "number",
+      "verify": "10-1-3-4",
+      "explain": "1、3、4 都出现过了，只剩下 2。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "steps",
+     "title": "三步填完一个方格",
+     "body": "3×3 的方格，每行、每列都有 1、2、3。第一行：□、2、□；第二行：□、□、1；第三行：3、□、□。\n\n**第一步：找只差一个数的行或列。** 已经有两个数的，马上能填。这里每行每列都只有一个数，先跳过。\n\n**第二步：行和列交叉着看。** 第一行第一格：这一行有 2，这一列有 3，只能填 **1**。\n\n**第三步：填一个，再找下一个。** 第一行有了 1、2，最后一格填 3。第三列有了 3、1，第三行最后一格填 2，第三行中间填 1。第二列有了 2、1，第二行中间填 3，第二行第一格填 2。\n\n填完后一行一行、一列一列地检查，没有重复就对了。"
+    },
+    {
+     "id": "w3",
+     "kind": "mistake",
+     "title": "只看了一行，忘了看列",
+     "body": "4×4 的方格，“?”所在的行里已经有 1、2，小乐说：“还剩 3 和 4，我就填 3 吧。”\n\n**错在哪？** 他只看了行，没看列。“?”所在的列里已经有 **3** 了，填 3 这一列就重复了，所以只能填 **4**。\n\n还有人凭感觉随便填一个，后面才发现别的格子填不下去，只好全部擦掉。\n\n记住两点：\n- 每个格子都要**行、列一起看**；\n- 有两种可能时，先别急着填，**先去填能确定的格子**。",
+     "check": {
+      "type": "choice",
+      "stem": "4×4 方格中，“?”所在的行里有 2 和 4，所在的列里有 1。“?”填",
+      "choices": [
+       "3",
+       "1",
+       "2",
+       "4"
+      ],
+      "answer": 0,
+      "explain": "2、4 在行里，1 在列里，都不能填，只剩 3。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "r1",
+     "type": "judge",
+     "style": "判断",
+     "stem": "在 3×3 方格里填 1、2、3，使每行、每列的数都不重复。判断下面的说法对不对。",
+     "statements": [
+      "每一列里，1、2、3 都要出现一次。",
+      "一行里已经有 1 和 2，这一行的空格一定填 3。",
+      "填好后，斜着的一条线上的数也一定不重复。"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "每列也要 1、2、3 各一个；一行已有 1 和 2，剩下的只能是 3；规则只管行和列，斜着的一条线不要求不重复。",
+     "difficulty": 1
+    },
+    {
+     "id": "r2",
+     "type": "choice",
+     "style": "选择",
+     "stem": "每行、每列都有 1、2、3，不重复。看图，“?”应该是几？",
+     "choices": [
+      "2",
+      "1",
+      "3"
+     ],
+     "answer": 0,
+     "explain": "“?”所在的第一行已经有 3 和 1，只差 2。",
+     "difficulty": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 124\" width=\"124\" height=\"124\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r3",
+     "type": "fill",
+     "style": "填空",
+     "stem": "每行、每列都有 1、2、3，不重复。“?”在第一列，这一列已经有 2 和 3，“?”填 ____。",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "6-2-3",
+     "explain": "第一列已经有 2 和 3，只差 1。",
+     "difficulty": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 124\" width=\"124\" height=\"124\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r4",
+     "type": "fill",
+     "style": "填空",
+     "stem": "每行、每列都有 1、2、3，不重复。把第二行从左往右填完整：____（用逗号隔开）",
+     "answer": "3,1,2",
+     "answerKind": "tuple",
+     "verify": "[3, 1, 2]",
+     "explain": "第二行最后一格已经是 2。第二格所在的列里有 3，这一行又有 2，只能填 1；第一格填剩下的 3。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 124\" width=\"124\" height=\"124\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r5",
+     "type": "multi",
+     "style": "选择",
+     "stem": "每行、每列都有 1、2、3、4，不重复。只看图上已经填的数，“?”可能填哪些数？（多选）",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "“?”这一行已经有 1，这一列已经有 3，1 和 3 都不能填，还剩 2 和 4，现在还定不下来。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r6",
+     "type": "steps",
+     "style": "操作",
+     "stem": "每行、每列都有 1、2、3、4，不重复。看图填出第一行的 A 和 B。",
+     "parts": [
+      {
+       "stem": "(1) A 填 ____。",
+       "type": "fill",
+       "answer": "1",
+       "answerKind": "number",
+       "verify": "1"
+      },
+      {
+       "stem": "(2) B 填 ____。",
+       "type": "fill",
+       "answer": "2",
+       "answerKind": "number",
+       "verify": "2"
+      }
+     ],
+     "answer": [
+      "1",
+      "2"
+     ],
+     "explain": "第一行已经有 3 和 4，A 和 B 只能是 1 和 2。B 所在的第二列已经有 1，B 不能填 1，所以 B 填 2，A 填 1。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">A</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">B</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"142.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"142.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r7",
+     "type": "choice",
+     "style": "选择",
+     "stem": "每行、每列都有 1、2、3，不重复。“?”填几？",
+     "choices": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "explain": "“?”在第三行，这一行有 3；在第二列，这一列有 2。3 和 2 都不能填，只剩 1。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 124 124\" width=\"124\" height=\"124\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">3</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r8",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "每行、每列都有 1、2、3、4，不重复。把第四行从左往右填完整：____（用逗号隔开）",
+     "answer": "4,3,2,1",
+     "answerKind": "tuple",
+     "verify": "[4, 3, 2, 1]",
+     "explain": "第四行最后一格是 1。第二格：这一列有 2、4，这一行有 1，只能填 3。第三格：这一列有 4，这一行有 1、3，只能填 2。第一格填剩下的 4。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"62.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"142.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text></svg>"
+    },
+    {
+     "id": "r9",
+     "type": "fill",
+     "style": "期末压轴",
+     "stem": "每行、每列都有 1、2、3、4，不重复。“?”应该填 ____。",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "1",
+     "explain": "“?”这一行有 4，这一列有 2 和 4，还剩 1 和 3。先看第二行第一格：这一列有 2、4，这一行有 1，只能填 3。这样第一列有了 2、3、4，“?”只能填 1。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><rect x=\"2\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c00\">?</text><rect x=\"42\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"2\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"142.0\" y=\"28.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"2\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"102.0\" y=\"68.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">1</text><rect x=\"122\" y=\"42\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"108.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">2</text><rect x=\"42\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"82\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"2\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"22.0\" y=\"148.0\" font-size=\"18\" text-anchor=\"middle\" fill=\"#036\">4</text><rect x=\"42\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"82\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"122\" y=\"122\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "r10",
+     "type": "choice",
+     "style": "期末压轴",
+     "stem": "一个 4×4 的方格按规则填好了（每行、每列都有 1、2、3、4，不重复）。整个方格里一共有几个 4？",
+     "choices": [
+      "4 个",
+      "1 个",
+      "16 个",
+      "8 个"
+     ],
+     "answer": 0,
+     "explain": "每一行都正好有一个 4，一共 4 行，所以一共有 4 个 4。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "v1",
+     "stem": "在 3×3 方格里填 1、2、3，每行都不重复。一行里已经填了 {a} 和 {b}，空格里填 ____。",
+     "vars": {
+      "i": [
+       0,
+       5
+      ]
+     },
+     "let": {
+      "a": "i==0 ? 1 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 2 : (i==4 ? 3 : (3)))))",
+      "b": "i==0 ? 2 : (i==1 ? 3 : (i==2 ? 1 : (i==3 ? 3 : (i==4 ? 1 : (2)))))"
+     },
+     "answer": "6-a-b",
+     "answerKind": "number",
+     "explain": "1、2、3 加起来是 6，少了哪个就填哪个：已经有 {a} 和 {b}。",
+     "difficulty": 1
+    },
+    {
+     "id": "v2",
+     "stem": "3×3 方格，每行、每列都有 1、2、3。一个空格所在的行里有 {x}，所在的列里有 {y}。这个空格填 ____。",
+     "vars": {
+      "i": [
+       0,
+       5
+      ]
+     },
+     "let": {
+      "x": "i==0 ? 1 : (i==1 ? 1 : (i==2 ? 2 : (i==3 ? 2 : (i==4 ? 3 : (3)))))",
+      "y": "i==0 ? 2 : (i==1 ? 3 : (i==2 ? 1 : (i==3 ? 3 : (i==4 ? 1 : (2)))))"
+     },
+     "answer": "6-x-y",
+     "answerKind": "number",
+     "explain": "{x} 在行里，{y} 在列里，都不能填，剩下的就是答案。",
+     "difficulty": 2
+    },
+    {
+     "id": "v3",
+     "stem": "4×4 方格，每行、每列都有 1、2、3、4。一个空格所在的行里有 {u} 和 {v}，所在的列里有 {w}。这个空格填 ____。",
+     "vars": {
+      "i": [
+       0,
+       23
+      ]
+     },
+     "let": {
+      "u": "i==0 ? 1 : (i==1 ? 1 : (i==2 ? 1 : (i==3 ? 1 : (i==4 ? 1 : (i==5 ? 1 : (i==6 ? 2 : (i==7 ? 2 : (i==8 ? 2 : (i==9 ? 2 : (i==10 ? 2 : (i==11 ? 2 : (i==12 ? 3 : (i==13 ? 3 : (i==14 ? 3 : (i==15 ? 3 : (i==16 ? 3 : (i==17 ? 3 : (i==18 ? 4 : (i==19 ? 4 : (i==20 ? 4 : (i==21 ? 4 : (i==22 ? 4 : (4)))))))))))))))))))))))",
+      "v": "i==0 ? 2 : (i==1 ? 2 : (i==2 ? 3 : (i==3 ? 3 : (i==4 ? 4 : (i==5 ? 4 : (i==6 ? 1 : (i==7 ? 1 : (i==8 ? 3 : (i==9 ? 3 : (i==10 ? 4 : (i==11 ? 4 : (i==12 ? 1 : (i==13 ? 1 : (i==14 ? 2 : (i==15 ? 2 : (i==16 ? 4 : (i==17 ? 4 : (i==18 ? 1 : (i==19 ? 1 : (i==20 ? 2 : (i==21 ? 2 : (i==22 ? 3 : (3)))))))))))))))))))))))",
+      "w": "i==0 ? 3 : (i==1 ? 4 : (i==2 ? 2 : (i==3 ? 4 : (i==4 ? 2 : (i==5 ? 3 : (i==6 ? 3 : (i==7 ? 4 : (i==8 ? 1 : (i==9 ? 4 : (i==10 ? 1 : (i==11 ? 3 : (i==12 ? 2 : (i==13 ? 4 : (i==14 ? 1 : (i==15 ? 4 : (i==16 ? 1 : (i==17 ? 2 : (i==18 ? 2 : (i==19 ? 3 : (i==20 ? 1 : (i==21 ? 3 : (i==22 ? 1 : (2)))))))))))))))))))))))"
+     },
+     "answer": "10-u-v-w",
+     "answerKind": "number",
+     "explain": "{u}、{v}、{w} 都出现过了，1、2、3、4 里只剩一个。",
+     "difficulty": 3
+    },
+    {
+     "id": "v4",
+     "type": "judge",
+     "stem": "3×3 方格每行、每列都有 1、2、3。有一行填的是 {a}、{b}、{c}，这一行填得对。",
+     "vars": {
+      "a": [
+       1,
+       3
+      ],
+      "b": [
+       1,
+       3
+      ],
+      "c": [
+       1,
+       3
+      ]
+     },
+     "truth": "a != b and b != c and a != c",
+     "explain": "对的一行要正好有 1、2、3 各一个，不能重复。",
+     "difficulty": 2
+    }
+   ],
+   "match": null
+  }
+ }
+}
