@@ -1,0 +1,12 @@
+/** @type {import('next').NextConfig} */
+export default {
+  basePath: '/gaokao',
+  reactStrictMode: true,
+  serverExternalPackages: ['@vowpalwabbit/vowpalwabbit'],
+  outputFileTracingIncludes: {
+    '/api/rank': ['./node_modules/@vowpalwabbit/vowpalwabbit/**/*'],
+    '/api/train': ['./node_modules/@vowpalwabbit/vowpalwabbit/**/*'],
+    '/api/collect': ['./public/content/graph.json'],
+  },
+  poweredByHeader: false,
+};

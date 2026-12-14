@@ -1,15 +1,22 @@
 {
   "name": "yuanlian-gaokao",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "node scripts/build-content.mjs && next build",
+    "start": "next start",
+    "validate": "python3 scripts/validate_content.py content/units/*.json && node scripts/validate_templates.mjs content/units/*.json",
+    "simulate": "node scripts/simulate.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "mathjs": "^14.9.1"
-  }
+    "@vercel/blob": "^2.9.0",
+    "@vowpalwabbit/vowpalwabbit": "^0.0.10",
+    "katex": "^0.16.47",
+    "marked": "^15.0.12",
+    "mathjs": "^14.9.1",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true
 }
