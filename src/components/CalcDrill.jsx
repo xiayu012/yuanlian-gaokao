@@ -6,6 +6,7 @@ import { pointKeys } from '@/lib/mathinput';
 import { fmtTime } from '@/lib/scoring.mjs';
 import { Question } from './Practice';
 import { BottomBar, Loading, Progress } from './ui';
+import { nowMs } from '@/lib/clock.mjs';
 
 export const CALC_N = 5;
 
@@ -71,7 +72,7 @@ export default function CalcDrill({ onDone }) {
       setMs(total);
       update(s => {
         const c = s.calc || (s.calc = { n: 0, ok: 0, ms: 0, runs: 0, seen: {} });
-        c.last = Date.now(); c.runs = (c.runs || 0) + 1;
+        c.last = nowMs(); c.runs = (c.runs || 0) + 1;
         c.n += items.length; c.ok += nOk; c.ms += total;
         c.seen = c.seen || {};
         for (const it of items) if (!it.gen && it.id) c.seen[it.id] = 1;

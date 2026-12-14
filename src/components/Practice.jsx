@@ -10,6 +10,7 @@ import { pointsOf, multiScore, stepsScore, targetSec, fmtTime } from '@/lib/scor
 import { genFromTemplate } from '@/lib/templates.mjs';
 import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
 import { pointKeys, slotCount, valueHtml, answerTex } from '@/lib/mathinput';
+import { nowMs, isDev } from '@/lib/clock.mjs';
 
 // 出一道题（题库题或模板现生成的新题）
 export async function makeItem(st, pid, mode, opts = {}) {
@@ -71,7 +72,7 @@ function Timer({ t0, stop, onLong }) {
   return <span className="tm">{fmtTime(Math.max(0, sec))}</span>;
 }
 
-function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', extra, disabled, meta }) {
+function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', extra, disabled, meta, exam = false }) {
   const hs = !!meta?.hs;
   const [t0] = useState(() => Date.now());
   const [tEnd, setTEnd] = useState(null);
@@ -130,6 +131,17 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
     setRes(ok ? 'ok' : 'no'); setKp(false);
     onAnswer?.(ok, input, inf);
   }, [res, disabled, W, isChoice, isMulti, item, multi, slots, onAnswer, hs, t0]);
+  // 开发者模式：不用会做，直接按“答对 / 答错”往下走（照常记录，只记在本机）
+  const devAnswer = good => {
+    if (res) return;
+    const end = Date.now();
+    const inf = { ms: Math.round(targetSec(item) * 1000 * (good ? 0.6 : 0.9)), dev: true };
+    if (item.type === 'steps') { const sc = stepsScore(item, null); inf.max = sc.max; inf.score = good ? sc.max : 0; inf.part1 = good; }
+    if (isMulti) { inf.max = 6; inf.score = good ? 6 : 0; setMulti(good ? [...(item.answer || [])] : []); }
+    if (isChoice) setSel(good ? item.answer : (item.answer + 1) % item.choices.length);
+    setTEnd(end); setInfo(inf); setRes(good ? 'ok' : 'no'); setKp(false);
+    onAnswer?.(good, null, inf);
+  };
   // 卡住了：先跳过（算错，给出答案，之后错题重做）
   const skip = () => {
     if (res) return;
@@ -210,6 +222,14 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
           <Timer t0={t0} stop={tEnd} onLong={() => setLong(true)} />
         </div>
       )}
+      {isDev() && !res && !disabled && (
+        <div className="devq">
+          <span>开发</span>
+          <button type="button" onClick={() => devAnswer(true)}>答对</button>
+          <button type="button" onClick={() => devAnswer(false)}>答错</button>
+          <button type="button" onClick={skip}>跳过</button>
+        </div>
+      )}
       <div className="stem" onClick={tap} dangerouslySetInnerHTML={{ __html: html }} />
       {item.svg && <div className="diagram" dangerouslySetInnerHTML={{ __html: item.svg }} />}
       {isFill && stem.mode === 'below' && (
@@ -232,7 +252,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       )}
       {W && <div className="widget"><W q={item} disabled={!!res || disabled} onSubmit={v => submit(v)} /></div>}
 
-      {res && (
+      {res && !exam && (
         <div className={`fb ${res}`}>
           <div className="fb-mark">{res === 'ok' ? '✓' : '✗'}</div>
           {score && <div className="fb-score">{score}</div>}
@@ -245,7 +265,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
         </div>
       )}
 
-      {res && onContinue && (
+      {res && onContinue && !exam && (
         <BottomBar>
           <button type="button" className="btn" onClick={onContinue}>{continueLabel}</button>
           {extra}
@@ -296,7 +316,7 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
     update(s => {
       markSeen(s, pid, item.id);
       after = recordAnswer(s, pid, okM, { mode: recMode, guess: guessOf(item), slow: !!info.slow, qid: item.gen ? null : item.id, src: !!item.src });
-      if (mode === 'challenge') { s.pts[pid].ch = Date.now(); }
+      if (mode === 'challenge') { s.pts[pid].ch = nowMs(); }
     });
     onResult?.(okM);
     logEvent({ k: 'ans', pid, q: item.id, ok: okM ? 1 : 0, m: mode, gen: item.gen ? 1 : 0, res: resourceShown || null, d: item.difficulty || 0, ms: info.ms || 0, slow: info.slow ? 1 : 0, sc: info.score ?? null });

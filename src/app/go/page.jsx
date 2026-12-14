@@ -5,8 +5,10 @@ import { useApp } from '@/lib/store';
 import { nextTask, finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
 import Practice from '@/components/Practice';
 import CalcDrill from '@/components/CalcDrill';
+import Paper from '@/components/Paper';
 import { LessonLoader } from '@/components/Lesson';
 import { BottomBar, Loading } from '@/components/ui';
+import { nowMs } from '@/lib/clock.mjs';
 
 // 一条线：系统决定下一件事，学生只管点“继续”
 export default function Go() {
@@ -18,13 +20,18 @@ export default function Go() {
   const unplaced = !!st && !st.placedAt;
   useEffect(() => { if (unplaced) router.replace('/'); }, [unplaced]); // eslint-disable-line
   useEffect(() => {
-    if (graph && st && st.placedAt && !task) setTask(nextTask(st, graph, Date.now(), { hasCalc: !!graph.calc }));
+    if (graph && st && st.placedAt && !task) setTask(nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc }));
   }, [graph, st, task]);
+  // 开发者面板要显示“现在这一屏是哪条规则排的”
+  useEffect(() => {
+    window.__ylgkTask = task; window.dispatchEvent(new Event('ylgk-task'));
+    return () => { window.__ylgkTask = null; window.dispatchEvent(new Event('ylgk-task')); };
+  }, [task]);
   if (!graph || !st || !task) return <Loading />;
   const cur = task;
   const done = () => {
     let nt;
-    update(s => { finishTask(s, cur); nt = nextTask(s, graph, Date.now(), { hasCalc: !!graph.calc }); });
+    update(s => { finishTask(s, cur); nt = nextTask(s, graph, nowMs(), { hasCalc: !!graph.calc }); });
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
@@ -42,6 +49,8 @@ export default function Go() {
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
+    case 'paper':
+      return <Paper key={k} onDone={done} />;
     case 'daydone':
       return (
         <div className="center" key={k}>

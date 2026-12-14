@@ -1,0 +1,153 @@
+'use client';
+// 整卷实战：19 题、120 分钟，按新高考卷结构出一套（单选 8、多选 3、填空 3、解答 5），做完再看分。
+import { useEffect, useMemo, useState } from 'react';
+import { Question } from './Practice';
+import { BottomBar, Loading } from './ui';
+import { useApp, loadUnit, logEvent } from '@/lib/store';
+import { recordAnswer, markSeen, known, unitOf, bandOf } from '@/lib/engine.mjs';
+import { pointKeys } from '@/lib/mathinput';
+import { fmtTime } from '@/lib/scoring.mjs';
+import { nowMs } from '@/lib/clock.mjs';
+
+const LIMIT = 120 * 60 * 1000;
+// 新高考卷：题型、分值
+const SLOTS = [
+  ...Array(8).fill(['choice', 5]), ...Array(3).fill(['multi', 6]), ...Array(3).fill(['fill', 5]),
+  ['steps', 13], ['steps', 15], ['steps', 15], ['steps', 17], ['steps', 17],
+];
+const KIND = { choice: '单选', multi: '多选', fill: '填空', steps: '解答' };
+// 选择填空建议用时（分钟），按目标分档：目标越高越要省出时间给大题
+const SMALL_MIN = { 1: 55, 2: 45, 3: 35 };
+
+const isFillQ = q => q.type === 'fill' || (!q.type && q.answer != null);
+
+async function buildPaper(st, graph) {
+  const units = graph.units.filter(u => u.grade >= 10 && u.gaokao);
+  const data = await Promise.all(units.map(u => loadUnit(u.id)));
+  const used = new Set(st.paperSeen || []);
+  const pool = { choice: [], multi: [], fill: [], steps: [] };
+  data.forEach(ud => ud.points.forEach(p => p.questions.forEach(q => {
+    const t = q.type === 'choice' || q.type === 'multi' || q.type === 'steps' ? q.type : isFillQ(q) ? 'fill' : null;
+    if (!t) return;
+    // 真题优先，其次没做过的，再按难度
+    const w = (q.src ? 0 : 10) + (used.has(q.id) ? 20 : 0) + Math.random() * 3;
+    pool[t].push({ pid: p.id, qid: q.id, d: q.difficulty || 2, w });
+  })));
+  for (const k in pool) pool[k].sort((a, b) => a.w - b.w);
+  const taken = new Set(), out = [];
+  for (const [t, pts] of SLOTS) {
+    const c = pool[t].find(x => !taken.has(x.qid));
+    if (!c) continue;
+    taken.add(c.qid); out.push({ pid: c.pid, qid: c.qid, t, pts, d: c.d });
+  }
+  // 同一类题从易到难（和真卷一样，压轴在后）
+  const order = Object.keys(KIND);
+  out.sort((a, b) => order.indexOf(a.t) - order.indexOf(b.t) || a.d - b.d);
+  return out;
+}
+
+export default function Paper({ onDone }) {
+  const { st, graph, update } = useApp();
+  const run = st.paperRun;
+  const [item, setItem] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [now, setNow] = useState(() => Date.now());
+  const i = run ? run.ans.length : 0;
+  const finished = !!run && (i >= run.qs.length || run.end);
+  useEffect(() => {
+    if (!run || finished) return;
+    const h = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(h);
+  }, [run, finished]);
+  // 到时间就收卷：没做的按 0 分
+  useEffect(() => {
+    if (run && !finished && now - run.t0 >= LIMIT) update(s => { s.paperRun.end = s.paperRun.t0 + LIMIT; });
+  }, [now]); // eslint-disable-line
+  useEffect(() => {
+    let on = true; setItem(null);
+    if (!run || finished) return;
+    const q = run.qs[i];
+    loadUnit(unitOf(q.pid)).then(ud => {
+      const p = ud.points.find(x => x.id === q.pid);
+      const it = p.questions.find(x => x.id === q.qid);
+      if (on) setItem({ ...it, pid: q.pid, keys: pointKeys(p) });
+    });
+    return () => { on = false; };
+  }, [run && run.t0, i, finished]); // eslint-disable-line
+
+  if (!graph) return <Loading />;
+  if (!run) {
+    const start = async () => {
+      setBusy(true);
+      const qs = await buildPaper(st, graph);
+      update(s => { s.paperRun = { t0: Date.now(), qs, ans: [] }; });
+      setBusy(false);
+    };
+    return (
+      <div className="center">
+        <div className="ask">整卷实战</div>
+        <div className="line">19 题 · 120 分钟 · 满分 150</div>
+        <div className="line">像高考一样从头做到尾，做完再看分</div>
+        <BottomBar><button type="button" className="btn" disabled={busy} onClick={start}>{busy ? '正在出卷…' : '开始'}</button></BottomBar>
+      </div>
+    );
+  }
+  if (finished) return <PaperResult run={run} st={st} graph={graph} update={update} onDone={onDone} />;
+  if (!item) return <Loading />;
+  const q = run.qs[i];
+  const left = Math.max(0, LIMIT - (now - run.t0));
+  const onAnswer = (ok, _input, info = {}) => {
+    let pts = 0;
+    if (q.t === 'multi') pts = info.score != null ? info.score : ok ? 6 : 0;
+    else if (q.t === 'steps') pts = info.max ? Math.round((q.pts * (info.score || 0)) / info.max) : ok ? q.pts : 0;
+    else pts = ok ? q.pts : 0;
+    update(s => {
+      markSeen(s, q.pid, q.qid);
+      recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow });
+      s.paperRun.ans.push({ ok: ok ? 1 : 0, pts, ms: info.ms || 0, skip: info.skipped ? 1 : 0 });
+    });
+    logEvent({ k: 'ans', pid: q.pid, q: q.qid, ok: ok ? 1 : 0, m: 'paper', ms: info.ms || 0, sc: pts });
+  };
+  return (
+    <>
+      <div className="paper-top"><span>第 {i + 1} / {run.qs.length} 题 · {KIND[q.t]}</span><span className="tm">剩 {fmtTime(Math.floor(left / 1000))}</span></div>
+      <Question item={item} exam onAnswer={onAnswer} meta={{ hs: true, label: item.src || '', noPts: false }} />
+    </>
+  );
+}
+
+function PaperResult({ run, st, graph, update, onDone }) {
+  const band = useMemo(() => bandOf(st, graph), []); // eslint-disable-line
+  const total = run.qs.reduce((s, q) => s + q.pts, 0);
+  const got = run.ans.reduce((s, a) => s + a.pts, 0);
+  const used = (run.end || run.t0 + run.ans.reduce((s, a) => s + a.ms, 0)) - run.t0;
+  const smallN = run.qs.filter(q => q.t !== 'steps').length;
+  const smallMs = run.ans.slice(0, smallN).reduce((s, a) => s + a.ms, 0);
+  const target = SMALL_MIN[band] || 45;
+  const wrong = run.ans.filter(a => !a.ok).length;
+  const finish = () => {
+    update(s => {
+      (s.papers = s.papers || []).push({ at: nowMs(), got, total, ms: used, smallMs });
+      s.paperSeen = [...(s.paperSeen || []), ...run.qs.map(q => q.qid)].slice(-400);
+      delete s.paperRun;
+    });
+    onDone?.();
+  };
+  return (
+    <div className="paper-res">
+      <div className="ask">{got} <span className="of">/ {total}</span></div>
+      <div className="line">用时 {fmtTime(Math.round(used / 1000))}{run.end ? '（到时间收卷）' : ''}</div>
+      <div className={`line ${smallMs / 60000 > target ? 'warn' : ''}`}>
+        选择填空用了 {Math.round(smallMs / 60000)} 分钟，你这一档建议不超过 {target} 分钟
+      </div>
+      <div className="paper-grid">
+        {run.qs.map((q, k) => {
+          const a = run.ans[k];
+          return <div key={k} className={`pc ${!a ? 'none' : a.pts >= q.pts ? 'ok' : a.pts > 0 ? 'part' : 'no'}`}><b>{k + 1}</b><span>{a ? a.pts : 0}/{q.pts}</span></div>;
+        })}
+      </div>
+      {wrong > 0 && <div className="line">做错的 {wrong} 题已放进错题重做</div>}
+      <BottomBar><button type="button" className="btn" onClick={finish}>继续</button></BottomBar>
+    </div>
+  );
+}

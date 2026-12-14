@@ -2,8 +2,11 @@
 import { createContext, useContext, useEffect, useRef, useState, useCallback } from 'react';
 import { newState, indexGraph } from './engine.mjs';
 import { asset } from './base';
+import { isDev, setDev } from './clock.mjs';
 
-const KEY = 'ylgk-state-v1';
+// 开发者模式用另一份进度：切回正常模式，真实进度原样还在
+const KEY_REAL = 'ylgk-state-v1', KEY_DEV = 'ylgk-state-dev-v1';
+export const stateKey = () => (isDev() ? KEY_DEV : KEY_REAL);
 const Ctx = createContext(null);
 const unitCache = {};
 
@@ -29,19 +32,23 @@ export function AppProvider({ children }) {
   const ref = useRef(null);
   useEffect(() => {
     fetch(asset('/content/graph.json')).then(r => r.json()).then(g => { indexGraph(g); setGraph(g); });
+    // ?dev=1 打开开发者模式，?dev=0 关掉（记在本机）
+    try { const q = new URLSearchParams(location.search).get('dev'); if (q === '1') setDev(true); else if (q === '0') setDev(false); } catch {}
     let s = null;
-    try { s = JSON.parse(localStorage.getItem(KEY)); } catch {}
+    try { s = JSON.parse(localStorage.getItem(stateKey())); } catch {}
     s = s && s.v === 1 ? s : newState();
     ref.current = s; setSt({ ...s });
   }, []);
   // 所有修改都走 update：改完立即存到浏览器
   const update = useCallback(fn => {
     const s = ref.current; fn(s);
-    try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {}
+    try { localStorage.setItem(stateKey(), JSON.stringify(s)); } catch {}
     setSt({ ...s });
   }, []);
-  const reset = useCallback(() => { const s = newState(); ref.current = s; localStorage.setItem(KEY, JSON.stringify(s)); setSt({ ...s }); }, []);
-  return <Ctx.Provider value={{ graph, st, update, reset }}>{children}</Ctx.Provider>;
+  const reset = useCallback(() => { const s = newState(); ref.current = s; localStorage.setItem(stateKey(), JSON.stringify(s)); setSt({ ...s }); }, []);
+  // 开发者模式：整份换掉（预设学生）
+  const replace = useCallback(ns => { ref.current = ns; try { localStorage.setItem(stateKey(), JSON.stringify(ns)); } catch {} setSt({ ...ns }); }, []);
+  return <Ctx.Provider value={{ graph, st, update, reset, replace }}>{children}</Ctx.Provider>;
 }
 export const useApp = () => useContext(Ctx);
 
@@ -49,6 +56,7 @@ export const useApp = () => useContext(Ctx);
 const queue = [];
 let timer = null;
 export function logEvent(ev) {
+  if (isDev()) return; // 开发者模式的操作不进推荐模型
   queue.push({ ...ev, u: uid(), t: Date.now() });
   if (!timer) timer = setTimeout(flush, 4000);
 }

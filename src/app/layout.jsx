@@ -2,6 +2,7 @@ import 'katex/dist/katex.min.css';
 import './globals.css';
 import { AppProvider } from '@/lib/store';
 import Header from '@/components/Header';
+import DevPanel from '@/components/DevPanel';
 
 export const metadata = {
   title: '愿联高考',
@@ -22,6 +23,7 @@ export default function RootLayout({ children }) {
         <AppProvider>
           <Header />
           <main className="wrap">{children}</main>
+          <DevPanel />
         </AppProvider>
       </body>
     </html>

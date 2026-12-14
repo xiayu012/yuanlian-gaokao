@@ -7,6 +7,7 @@ import { asset } from '@/lib/base';
 import Rich from '@/components/Rich';
 import Practice from '@/components/Practice';
 import { Progress, BottomBar, Loading } from '@/components/ui';
+import { isDev } from '@/lib/clock.mjs';
 
 // 一节课（讲解 → 视频 → 练习到掌握）。onNext：学会后去哪
 export function LessonLoader({ pid, onNext }) {
@@ -100,7 +101,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
       const items = (r.items || []).filter(it => !it.pid || it.pid === pid);
       items.sort((a, b) => (a.pid ? 0 : 1) - (b.pid ? 0 : 1) || (a.rank ?? 99) - (b.rank ?? 99));
       let ordered = items;
-      if (items.length > 1) {
+      if (items.length > 1 && !isDev()) {
         try {
           const ctx = { grade: st.grade, fmt: st.prefs?.fmt || {}, hour: new Date().getHours(), mobile: typeof window !== 'undefined' && window.innerWidth < 700, pL: st.pts[pid]?.pL || 0 };
           const feats = items.map(it => ({ id: it.id, type: it.type, source: it.source, author: it.author, rank: it.rank, plays: it.signals?.plays, dur: it.signals?.duration }));

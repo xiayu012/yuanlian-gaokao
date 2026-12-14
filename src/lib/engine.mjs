@@ -1,6 +1,7 @@
 // 愿联高考 学习引擎：掌握度（BKT）、间隔复习、主线进度、课表、自适应定级、高考预测分。
 // 纯函数，浏览器和 Node（模拟学生）共用。
 
+import { nowMs } from './clock.mjs';
 export const DAY = 86400000;
 // 间隔复习：间隔逐步拉长（spacing effect + retrieval practice）。单位：天。
 export const INTERVALS = [1, 3, 7, 16, 35, 80, 180];
@@ -9,7 +10,7 @@ const P_INIT = 0.2, P_LEARN = 0.15, P_SLIP = 0.1;
 export const MASTERED_AT = 0.95;
 const PLACED_PL = 0.85;
 
-export function newState(now = Date.now()) {
+export function newState(now = nowMs()) {
   return { v: 1, created: now, grade: null, placedAt: null, startSeq: 0, pts: {}, pace: 5, prefs: {}, seen: {}, streak: { days: 0, last: null }, history: [] };
 }
 
@@ -52,7 +53,7 @@ function bkt(pL, correct, guess) {
 // 记录一次作答。mode: learn | review | challenge | placement
 // slow：答对了但明显超时（还不够熟）——算对，但证据弱、不延长间隔。qid：题目 id（错题重做用）。unit+src：真题作答（校准预测分）
 export const REDO_DAYS = [3, 21, 90];
-export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = Date.now(), slow = false, qid = null, src = false } = {}) {
+export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = nowMs(), slow = false, qid = null, src = false } = {}) {
   const r = rec(st, pid);
   if (slow && correct) guess = Math.max(guess, 0.5);
   r.n++; if (correct) { r.ok++; if (!slow) r.run++; } else r.run = 0;
@@ -124,13 +125,13 @@ export function bandOf(st, graph) {
   return m < 80 ? 1 : m < 100 ? 2 : 3;
 }
 export const BAND_FOCUS = ['', '先拿稳选择、填空和大题第一问', '把解三角形、立体几何、概率统计大题拿满', '攻导数和圆锥曲线压轴题'];
-export function dueReviews(st, now = Date.now(), limit = 50) {
+export function dueReviews(st, now = nowMs(), limit = 50) {
   return Object.entries(st.pts)
     .filter(([, r]) => r.rv && r.rv.due <= now && (r.s === 'mastered' || r.s === 'placed'))
     .sort((a, b) => a[1].rv.due - b[1].rv.due).slice(0, limit).map(([id]) => id);
 }
 // 挑战：系统主动找上门的难题——最近学会的知识点里挑难度 3 的题
-export function challengePoint(st, graph, now = Date.now()) {
+export function challengePoint(st, graph, now = nowMs()) {
   const { byPoint } = indexGraph(graph);
   const cands = Object.entries(st.pts).filter(([id, r]) => r.s === 'mastered' && byPoint[id] && (!r.ch || now - r.ch > 2 * DAY))
     .sort((a, b) => (b[1].masteredAt || 0) - (a[1].masteredAt || 0)).slice(0, 6);
@@ -174,7 +175,7 @@ export function placementRecord(pl, correct) {
   return true;
 }
 // 把定级结果写进状态：之前的单元记为"已会（待复习确认）"
-export function applyPlacement(st, graph, firstUnknownUnit, now = Date.now()) {
+export function applyPlacement(st, graph, firstUnknownUnit, now = nowMs()) {
   const units = graph.units;
   for (let i = 0; i < firstUnknownUnit; i++) {
     const dist = firstUnknownUnit - i; // 越靠近当前位置的越早抽查
@@ -195,7 +196,7 @@ export function applyPlacement(st, graph, firstUnknownUnit, now = Date.now()) {
 
 // ---------- 课表 ----------
 // 照搬学校节奏：每个单元按教材课时，周一到周五每天一节数学新课；单元内按知识点平分课时。
-export function buildTimetable(st, graph, days = 14, now = Date.now()) {
+export function buildTimetable(st, graph, days = 14, now = nowMs()) {
   const { order } = indexGraph(graph);
   const from = st.scheduleFrom || st.placedAt || now;
   // 从定级起点开始，计算每个知识点"按学校进度"应该上课的日期
@@ -289,12 +290,12 @@ export function markSeen(st, pid, itemId) {
 // 学生只点"继续"。今天的计划：错题重做 → 到期复习（交错、每天最多 10 题）→ 计算（高中每天一组）→ 一节新课 → 一道难题 →
 // "今天的任务完成了"（只出现一次）→ 之后继续上新课。新课学完了（或高三）进入一轮/二轮/三轮。
 export const REVIEWS_PER_DAY = 10;
-export function dayState(st, now = Date.now()) {
+export function dayState(st, now = nowMs()) {
   const k = dayKey(now);
-  if (!st.day || st.day.k !== k) st.day = { k, rv: 0, calc: 0, les: 0, ch: 0, done: 0, ph: 0 };
+  if (!st.day || st.day.k !== k) st.day = { k, rv: 0, calc: 0, les: 0, ch: 0, done: 0, ph: 0, paper: 0 };
   return st.day;
 }
-export function dueRedos(st, now = Date.now(), graph = null) {
+export function dueRedos(st, now = nowMs(), graph = null) {
   const idx = graph ? indexGraph(graph).byPoint : null;
   return Object.entries(st.wrong || {}).filter(([id, w]) => w.due <= now && (!idx || idx[id])).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
 }
@@ -309,7 +310,7 @@ export function interleave(pids, graph) {
 }
 export function bjMonth(now) { return new Date(now + 8 * 3600000).getUTCMonth() + 1; }
 // 高三阶段：9~2 月一轮（按章复习），3~4 月二轮（专题：题型交错），5~6 月三轮（真题限时）；7~8 月按一轮
-export function seniorPhase(now = Date.now()) {
+export function seniorPhase(now = nowMs()) {
   const m = bjMonth(now);
   return m >= 3 && m <= 4 ? 2 : m >= 5 && m <= 6 ? 3 : 1;
 }
@@ -335,7 +336,7 @@ export function markPhaseSeen(st, pid) { const ph = (st.phase = st.phase || {});
 
 // 返回下一件事：{ kind: redo|review|calc|lesson|challenge|phase|daydone, pid?, phase?, avoid? }
 // hasCalc：计算专项题库是否存在（没有就跳过）
-export function nextTask(st, graph, now = Date.now(), { hasCalc = false } = {}) {
+export function nextTask(st, graph, now = nowMs(), { hasCalc = false } = {}) {
   const day = dayState(st, now);
   const { byPoint } = indexGraph(graph);
   const redo = dueRedos(st, now, graph);
@@ -362,6 +363,9 @@ export function nextTask(st, graph, now = Date.now(), { hasCalc = false } = {}) 
   }
   // 新课全部学完（或高三）：复习三轮
   const phase = seniorPhase(now);
+  // 整卷实战：三轮每周一套、二轮每两周一套（19 题 120 分钟）；做到一半离开，下次接着做
+  if (st.paperRun) return { kind: 'paper', phase };
+  if (phase >= 2 && !day.paper && !day.ph && (!st.paperAt || now - st.paperAt >= (phase === 3 ? 7 : 14) * DAY)) return { kind: 'paper', phase };
   if (day.ph >= 8 && !day.done) return { kind: 'daydone', phase };
   const pid = phasePick(st, graph, phase, now, band);
   if (pid) return known(st, pid) || phase !== 1 ? { kind: 'phase', phase, pid } : { kind: 'lesson', pid, phase };
@@ -370,7 +374,7 @@ export function nextTask(st, graph, now = Date.now(), { hasCalc = false } = {}) 
   return { kind: 'done' };
 }
 // 做完一件事后记账
-export function finishTask(st, task, now = Date.now()) {
+export function finishTask(st, task, now = nowMs()) {
   const day = dayState(st, now);
   if (task.kind === 'review') { day.rv++; day.lastRv = task.pid; }
   else if (task.kind === 'calc') day.calc = 1;
@@ -378,6 +382,7 @@ export function finishTask(st, task, now = Date.now()) {
   else if (task.kind === 'challenge') day.ch = 1;
   else if (task.kind === 'daydone') day.done = 1;
   else if (task.kind === 'phase') { day.ph++; markPhaseSeen(st, task.pid); }
+  else if (task.kind === 'paper') { day.paper = 1; day.ph = Math.max(day.ph, 8); st.paperAt = now; }
 }
 export function taskLabel(task, graph) {
   const t = graph ? indexGraph(graph).byPoint[task.pid]?.title : '';
@@ -388,6 +393,7 @@ export function taskLabel(task, graph) {
     case 'lesson': return task.phase ? `${PHASE_NAMES[task.phase]}：${t}` : t ? `新课：${t}` : '新课';
     case 'challenge': return '一道难题';
     case 'phase': return PHASE_NAMES[task.phase];
+    case 'paper': return '整卷实战';
     case 'daydone': return '今天的任务完成了';
     default: return '';
   }

@@ -5,6 +5,7 @@ import { useApp } from '@/lib/store';
 import { buildTimetable, indexGraph, startOfDay, known, nextLesson, seniorPhase, PHASE_NAMES } from '@/lib/engine.mjs';
 import { fmtDate } from '@/lib/labels';
 import { Loading } from '@/components/ui';
+import { nowMs } from '@/lib/clock.mjs';
 
 export default function Schedule() {
   const { graph, st } = useApp() || {};
@@ -12,10 +13,10 @@ export default function Schedule() {
   if (!graph || !st) return <Loading />;
   if (!tt) return <div className="center"><div className="ask">先定级</div><Link className="btn quiet" href="/">去定级</Link></div>;
   const { byPoint } = indexGraph(graph);
-  const today = startOfDay(Date.now());
+  const today = startOfDay(nowMs());
   // 高三或主线学完：标出现在是第几轮复习
   const senior = (st.grade || 0) >= 12 || !nextLesson(st, graph);
-  const phase = senior ? PHASE_NAMES[seniorPhase(Date.now())] : '';
+  const phase = senior ? PHASE_NAMES[seniorPhase(nowMs())] : '';
   const revByDay = {};
   for (const r of Object.values(st.pts)) if (r.rv && (r.s === 'mastered' || r.s === 'placed')) { const d = Math.max(today, startOfDay(r.rv.due)); revByDay[d] = (revByDay[d] || 0) + 1; }
   return (

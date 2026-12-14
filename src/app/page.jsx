@@ -5,6 +5,7 @@ import { useApp } from '@/lib/store';
 import { nextTask, taskLabel, buildTimetable } from '@/lib/engine.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { Loading } from '@/components/ui';
+import { nowMs } from '@/lib/clock.mjs';
 
 export default function Home() {
   const { graph, st, update } = useApp() || {};
@@ -28,7 +29,7 @@ export default function Home() {
 function Today({ graph, st }) {
   const router = useRouter();
   const v = useMemo(() => {
-    const t = nextTask(st, graph, Date.now(), { hasCalc: !!graph.calc });
+    const t = nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc });
     const tt = buildTimetable(st, graph, 1);
     return { label: taskLabel(t, graph), lead: tt.lead, kind: t.kind };
   }, [graph, st]);
