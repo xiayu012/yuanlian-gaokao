@@ -60,10 +60,12 @@ const vscore = (v, kws) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs 
 async function baike(term) {
   try {
     const u = 'https://baike.baidu.com/item/' + encodeURIComponent(term);
-    const r = await fetch(u, { headers: { 'user-agent': UA }, redirect: 'manual' });
-    if (r.status !== 200) return null;
+    const r = await fetch(u, { headers: { 'user-agent': UA, 'accept-language': 'zh-CN,zh;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
+    if (r.status !== 200 || !/baike\.baidu\.com\/item\//.test(r.url)) return null;
     const html = await r.text();
-    if (!/lemma|J-lemma-content|lemmaSummary/i.test(html)) return null;
+    // 真词条页才收：要有正文/摘要，不能是“百科尚未收录”或搜索页
+    if (/尚未收录|百科尚未收录|search\/none/.test(html)) return null;
+    if (!/lemma|J-lemma-content|lemmaSummary|lemmaWgt|<meta name="description"/i.test(html)) return null;
     return u;
   } catch { return null; }
 }
