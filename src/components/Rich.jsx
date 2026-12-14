@@ -14,14 +14,22 @@ export function renderRich(src, inline = false) {
   // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首
   // 长公式（nwl）内部仍可在运算符处换行：换行与否看两侧的最近公共祖先，公式内部是 katex-html（可换），公式和标点之间是 nw（不换）
   // 长公式外面包 nw 不够（浏览器仍会在公式末尾和标点之间断行），所以把标点放进公式最后一段 base 里
-  html = html.replace(/@@M(\d+)@@([，。、；：！？）」』”]+)/g, (_, i, p) => short[+i] ? `<span class="nw">${math[+i]}${p}</span>` : `<span class="nwl">${glue(math[+i], p)}</span>`);
+  html = html.replace(/([（「『“]*)@@M(\d+)@@([，。、；：！？）」』”]*)/g, (all, a, i, p) => (!a && !p) ? all : short[+i] ? `<span class="nw">${a}${math[+i]}${p}</span>` : `<span class="nwl">${glue(math[+i], a, p)}</span>`);
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
 }
-function glue(m, p) {
-  let at = m.length;
-  for (let n = 0; n < 3; n++) { at = m.lastIndexOf('</span>', at - 1); if (at < 0) return m + p; }
-  return m.slice(0, at) + `<span class="kp">${p}</span>` + m.slice(at);
+function glue(m, a, p) {
+  if (p) {
+    let at = m.length;
+    for (let n = 0; n < 3; n++) { at = m.lastIndexOf('</span>', at - 1); if (at < 0) return a + m + p; }
+    m = m.slice(0, at) + `<span class="kpn">${p}</span>` + m.slice(at);
+  }
+  if (a) {
+    const k = '<span class="base">', at = m.indexOf(k);
+    if (at < 0) return a + m;
+    m = m.slice(0, at + k.length) + `<span class="kpn">${a}</span>` + m.slice(at + k.length);
+  }
+  return m;
 }
 // 手机上行内分数太小：含分数的行内公式按课本习惯用正常大小排
 function k(tex, display) {

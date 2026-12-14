@@ -17,7 +17,7 @@ function texOk(s, where) {
   const t = String(s || '');
   // 公式外不能留 LaTeX 命令、空花括号、落单的 $（页面会原样显示出来）
   const out = t.replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, '');
-  const res = out.match(/\\[a-zA-Z]+|\{\}|\$|\[\[/g);
+  const res = out.match(/\\[a-zA-Z%, ]+|\{\}|\$|\[\[/g);
   if (res) { ok = false; for (const r of res) texErr['outside ' + r] = (texErr['outside ' + r] || 0) + 1; }
   for (const m of t.matchAll(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g)) {
     nMath++;

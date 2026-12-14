@@ -231,7 +231,7 @@ body.hs .fb-mark { font-size: 40px; }
 
 .rich .nw{white-space:nowrap}
 .rich .nwl .katex-html{white-space:normal}
-.rich .katex .kp{font:17px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;font-size:.8265em;font-style:normal}
+.rich .katex .kpn{font:17px/1 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;font-size:.8265em;font-style:normal}
 .pslot:has(.mfrac) { padding-top: 10px; padding-bottom: 10px; vertical-align: baseline; }
 .pslot:focus-visible { outline: none; }
 
