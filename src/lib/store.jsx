@@ -17,16 +17,16 @@ export async function loadUnit(id) {
 // 真高考题库（方法表、每个方法的题目引用、整套卷）
 let realIdx = null;
 export function loadReal() {
-  if (!realIdx) realIdx = fetch(asset('/content/real/index.json')).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  if (!realIdx) realIdx = fetch(asset('/content/zhenti/index.json')).then(r => (r.ok ? r.json() : null)).catch(() => null);
   return realIdx;
 }
 const realM = {}, realP = {};
 export function loadRealMethod(mid) {
-  if (!realM[mid]) realM[mid] = fetch(asset(`/content/real/m/${mid}.json`)).then(r => (r.ok ? r.json() : [])).catch(() => []);
+  if (!realM[mid]) realM[mid] = fetch(asset(`/content/zhenti/m/${mid}.json`)).then(r => (r.ok ? r.json() : [])).catch(() => []);
   return realM[mid];
 }
 export function loadRealPaper(slug) {
-  if (!realP[slug]) realP[slug] = fetch(asset(`/content/real/p/${slug}.json`)).then(r => r.json());
+  if (!realP[slug]) realP[slug] = fetch(asset(`/content/zhenti/p/${slug}.json`)).then(r => r.json());
   return realP[slug];
 }
 const resCache = {};

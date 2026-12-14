@@ -6,7 +6,7 @@ import katex from 'katex';
 import { checkAnswer } from '../src/lib/check.mjs';
 import { itemKeys, baseKeys, completeGroups } from '../src/lib/mathinput.js';
 
-const dir = process.argv[2] || 'content/real';
+const dir = process.argv[2] || 'content/zhenti';
 const list = process.argv.includes('--list');
 const base = new Set([...baseKeys('g12a'), 'sin', 'cos', 'tan', '×', '+', '(', ')']);
 const bad = { tex: [], ans: [], keys: [] };

@@ -5,7 +5,7 @@ import * as E from '../src/lib/engine.mjs';
 import { makePreset, PRESETS } from '../src/lib/devpresets.mjs';
 const root = path.dirname(path.dirname(new URL(import.meta.url).pathname));
 const graph = JSON.parse(fs.readFileSync(path.join(root, 'public/content/graph.json'), 'utf8'));
-const real = JSON.parse(fs.readFileSync(path.join(root, 'public/content/real/index.json'), 'utf8'));
+const real = JSON.parse(fs.readFileSync(path.join(root, 'public/content/zhenti/index.json'), 'utf8'));
 const ok = (c, m) => { if (!c) { console.log('FAIL', m); process.exitCode = 1; } else console.log('ok  ', m); };
 let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const mids = new Set(real.methods.map(m => m.id));

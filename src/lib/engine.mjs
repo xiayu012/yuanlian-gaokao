@@ -356,7 +356,7 @@ function phasePick(st, graph, phase, now, band = 3) {
 export function markPhaseSeen(st, pid) { const ph = (st.phase = st.phase || {}); ph.seen = ph.seen || {}; ph.seen[pid] = 1; ph.last = pid; }
 
 // ---------- 真题方法层：按“方法/题型”刷真高考题 ----------
-// real = content/real/index.json：methods [{id,u(单元或*),k,b(档),name,n(可练真题数),n1,sv}]
+// real = content/zhenti/index.json：methods [{id,u(单元或*),k,b(档),name,n(可练真题数),n1,sv}]
 // st.meth[mid] = { n 做过, ok 对, run 连对, fast 连续限时内对, lv 熟练级, due 下次, w 错了待重做 }
 // 熟：连对 3 题且其中至少 2 题在目标时间内。熟了按间隔复习；错了 3 天后换一道同方法的题重做。
 export const METH_REDO_DAYS = 3;

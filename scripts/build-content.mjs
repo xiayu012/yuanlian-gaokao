@@ -89,9 +89,9 @@ for (const u of skeleton) {
   if (fs.existsSync(rf)) fs.copyFileSync(rf, path.join(out, 'r', u.id + '.json'));
 }
 // 计算专项（每天一组短计算）：单独一个文件，不进主线
-// 真高考题库：content/real（由真题拆解脚本生成）原样拷到 public/content/real
-const realDir = path.join(root, 'content/real');
-if (fs.existsSync(path.join(realDir, 'index.json'))) { fs.cpSync(realDir, path.join(out, 'real'), { recursive: true }); graph.real = 1; }
+// 高考真题库：content/zhenti（由真题拆解脚本生成）原样拷到 public/content/zhenti
+const ztDir = path.join(root, 'content/zhenti');
+if (fs.existsSync(path.join(ztDir, 'index.json'))) { fs.cpSync(ztDir, path.join(out, 'zhenti'), { recursive: true }); graph.real = 1; }
 const calcF = path.join(root, 'content/calc.json');
 if (fs.existsSync(calcF)) { try { JSON.parse(fs.readFileSync(calcF, 'utf8')); fs.copyFileSync(calcF, path.join(out, 'u', 'calc.json')); graph.calc = 1; } catch (e) { console.warn(`skip calc.json: ${e.message}`); } }
 // 知识图谱的节点位置和连线（地图页只画学生自己走到的那一片）

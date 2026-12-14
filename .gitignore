@@ -5,4 +5,4 @@ node_modules
 .env*
 scripts/__pycache__/
 .tmp
-public/content/real/
+public/content/zhenti/
