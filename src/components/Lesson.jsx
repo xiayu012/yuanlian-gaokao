@@ -222,7 +222,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
   const onStuck = () => {
     const w = nextWay();
     if (w) return showWay(w, 'prac');
-    if (weak && !alt?.repaired && !used.includes('repair')) { setUsed(u => [...u, 'repair']); setAlt({ kind: 'repair', back: 'prac' }); logEvent({ k: 'repair', pid, q: weak.id }); return; }
+    if (weak && !alt?.repaired && !used.includes('repair')) { setUsed(u => [...u, 'repair']); setAlt({ kind: 'repair', back: 'prac', q: weak }); logEvent({ k: 'repair', pid, q: weak.id }); return; }
     setAlt({ kind: 'park', back: 'prac' });
   };
   const learnWay = ok => {
@@ -265,10 +265,10 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
       <Progress value={prog} />
       {alt.kind === 'way' && alt.phase === 'way' && <WayView w={alt.w} title={p.title} kicker={`换个讲法 · ${WAY_NAMES[alt.w.kind] || '讲解'}`} />}
       {alt.kind === 'way' && alt.phase === 'way' && (
-        <BottomBar><button type="button" className="btn" onClick={() => (alt.w.check ? setAlt({ ...alt, phase: 'k' }) : endAlt())}>{alt.w.check ? '试一试' : '接着做题'}</button></BottomBar>
+        <BottomBar><button type="button" className="btn" onClick={() => (alt.w.check ? setAlt({ ...alt, phase: 'k' }) : endAlt())}>{alt.w.check ? '试一试' : alt.back === 'prac' ? '接着做题' : '继续'}</button></BottomBar>
       )}
-      {alt.kind === 'way' && alt.phase === 'k' && <Check w={alt.w} p={p} pid={pid} onDone={endAlt} label="接着做题" />}
-      {alt.kind === 'repair' && <Repair q={weak} update={update} onPass={endAlt} onFail={() => { update(s => { const r = s.pts[weak.id]; if (r && (r.s === 'mastered' || r.s === 'placed')) { r.s = 'learning'; r.pL = Math.min(r.pL, 0.5); r.rv = null; } }); onNext(); }} />}
+      {alt.kind === 'way' && alt.phase === 'k' && <Check w={alt.w} p={p} pid={pid} onDone={endAlt} label={alt.back === 'prac' ? '接着做题' : '继续'} />}
+      {alt.kind === 'repair' && <Repair q={alt.q} onPass={endAlt} onFail={() => { update(s => { const r = s.pts[alt.q.id]; if (r && (r.s === 'mastered' || r.s === 'placed')) { r.s = 'learning'; r.pL = Math.min(r.pL, 0.5); r.rv = null; } }); onNext(); }} />}
       {alt.kind === 'park' && (
         <div className="center">
           <div className="ask">这一课先放一放？</div>
@@ -373,7 +373,7 @@ function Check({ w, p, pid, onDone, label }) {
 }
 
 // 回头补前置：看一眼前面那一课的讲法，做几道（连对两道就回来；错了就先回去把它学好）
-function Repair({ q, update, onPass, onFail }) {
+function Repair({ q, onPass, onFail }) {
   const [ud, setUd] = useState(null);
   const [phase, setPhase] = useState('look');
   const bad = useRef(false);
