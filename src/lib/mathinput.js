@@ -45,6 +45,9 @@ export function completeGroups(s) {
   if (iv) GROUPS[0].forEach(k => s.add(k));
   if (GROUPS[1].some(k => s.has(k))) GROUPS[1].forEach(k => s.add(k));
   if (iv && s.has('∞')) s.add('-');
+  // 答案是含字母的式子（如 3x−2）：加减号、括号都给，不让键盘暴露符号，也能写 3(x−1)
+  if ([...s].some(k => /^[a-zA-Z]$/.test(k) && k !== 'e')) ['+', '-', '(', ')'].forEach(k => s.add(k));
+  if (s.has('(') || s.has(')')) { s.add('('); s.add(')'); }
   return s;
 }
 

@@ -226,7 +226,10 @@ export function pickItem(st, unitData, pid, { rnd = Math.random, mode = 'learn' 
     const age = seen.length - 1 - at;
     return age < 3 ? 50 - age : 5 + Math.max(0, 8 - age);
   };
-  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) : 0.5 + countRecent(seen, it.id) * 2) + rnd();
+  const exQ = new Set(p.questions.filter(q => q.ex).map(q => q.id));
+  // 和课上例题一模一样的题，上课练习时排在没做过的题后面（复习时照常出）
+  const exPen = id => (mode === 'learn' && exQ.has(id) ? 30 : 0);
+  const score = it => Math.abs(it.d - target) * 2 + (it.kind === 'q' ? seenPen(it.id) + exPen(it.id) : 0.5 + countRecent(seen, it.id) * 2) + rnd();
   pool.sort((a, b) => score(a) - score(b));
   return pool[0];
 }
