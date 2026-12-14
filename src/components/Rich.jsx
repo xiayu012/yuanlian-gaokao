@@ -13,7 +13,9 @@ export function renderRich(src, inline = false) {
   html = html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
   return html;
 }
+// 手机上行内分数太小：含分数的行内公式按课本习惯用正常大小排
 function k(tex, display) {
+  if (!display && /\\frac/.test(tex)) tex = '\\displaystyle ' + tex;
   try { return katex.renderToString(tex, { displayMode: display, throwOnError: false, strict: false, output: 'html' }); }
   catch { return tex; }
 }

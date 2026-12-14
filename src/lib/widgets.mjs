@@ -502,3 +502,58 @@ export function validateWidget(q) {
   } catch (e) { errs.push(e.message); }
   return errs;
 }
+
+// —— 初中写法的解集：x≥-2、-1<x≤3、x<-1 或 x>2、m>-6 且 m≠-4、全体实数 ——
+const CMP = { '<': c => c < 0, '>': c => c > 0, '≤': c => c <= 0, '≥': c => c >= 0, '≠': c => c !== 0 };
+function cleanIneq(src) {
+  return String(src ?? '').normalize('NFKC').replace(/\s+/g, '').replace(/[−–—]/g, '-')
+    .replace(/>=|⩾|≧/g, '≥').replace(/<=|⩽|≦/g, '≤').replace(/!=/g, '≠')
+    .replace(/[,，;；]|并且|and/g, '且').replace(/或者|or/g, '或').replace(/。$/, '');
+}
+function chain(atom, nums) {
+  const toks = atom.split(/(≤|≥|<|>|≠)/);
+  if (toks.length < 3 || toks.length % 2 === 0) throw new Error('看不懂的不等式');
+  const isVar = t => /^[a-z]$/.test(t);
+  if (toks.filter((t, i) => i % 2 === 0 && isVar(t)).length !== 1) throw new Error('看不懂的不等式');
+  const vals = toks.map((t, i) => (i % 2 ? t : isVar(t) ? null : fr(t)));
+  vals.forEach((v, i) => { if (i % 2 === 0 && v) nums.push(v); });
+  const cs = [];
+  for (let i = 1; i < toks.length; i += 2) {
+    const a = vals[i - 1], op = toks[i], b = vals[i + 1];
+    cs.push(x => CMP[op]((a ?? x).compare(b ?? x)));
+  }
+  return x => cs.every(c => c(x));
+}
+export function looksLikeIneq(src) { return /[a-z≠≤≥<>⩽⩾≦≧]|且|或|实数|无解|空集/.test(String(src ?? '').normalize('NFKC').replace(/inf/g, '')); }
+export function ineqSetEqual(src, S) {
+  const s = cleanIneq(src);
+  const nums = [];
+  let pred;
+  if (/^(全体实数|一切实数|任意实数|任何实数|R|ℝ)$/.test(s)) pred = () => true;
+  else if (/^(无解|空集|∅)$/.test(s)) pred = () => false;
+  else {
+    const alts = s.split('或').map(alt => alt.split('且').map(a => chain(a, nums)));
+    pred = x => alts.some(conj => conj.every(c => c(x)));
+  }
+  const m = new Map();
+  for (const b of [...boundary(S), ...nums]) m.set(b.toFraction(), b);
+  const bs = [...m.values()].sort((a, b) => a.compare(b));
+  const xs = bs.length ? [bs[0].sub(1)] : [M.fraction(0)];
+  bs.forEach((b, i) => { xs.push(b); if (i + 1 < bs.length) xs.push(b.add(bs[i + 1]).div(2)); });
+  if (bs.length) xs.push(bs[bs.length - 1].add(1));
+  return xs.every(x => inSet(S, x) === pred(x));
+}
+// 区间答案 → 初中写法（显示标准答案用）
+export function setToIneq(S, v = 'x') {
+  const f = x => x.toFraction();
+  const ivs = [...S.ivs].sort((a, b) => (a.lo === null ? -1 : b.lo === null ? 1 : a.lo.compare(b.lo)));
+  if (!ivs.length && !S.pts.length) return '无解';
+  if (ivs.length === 1 && ivs[0].lo === null && ivs[0].hi === null) return '全体实数';
+  const one = iv => iv.lo === null ? `${v}${iv.hiC ? '≤' : '<'}${f(iv.hi)}`
+    : iv.hi === null ? `${v}${iv.loC ? '≥' : '>'}${f(iv.lo)}`
+    : `${f(iv.lo)}${iv.loC ? '≤' : '<'}${v}${iv.hiC ? '≤' : '<'}${f(iv.hi)}`;
+  if (ivs.length === 2 && !S.pts.length && ivs[0].hi && ivs[1].lo && ivs[0].hi.equals(ivs[1].lo) && !ivs[0].hiC && !ivs[1].loC) {
+    return `${one({ lo: ivs[0].lo, hi: ivs[1].hi, loC: ivs[0].loC, hiC: ivs[1].hiC })}且${v}≠${f(ivs[0].hi)}`;
+  }
+  return [...ivs.map(one), ...S.pts.map(p => `${v}=${f(p)}`)].join('或');
+}

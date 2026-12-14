@@ -769,7 +769,7 @@
     {
      "id": "q11",
      "type": "fill",
-     "stem": "$\\odot O$ 的半径为 $3$，直线 $l$ 与 $\\odot O$ 相交，则圆心 $O$ 到直线 $l$ 的距离 $d$ 的取值范围是 ____（写成区间）",
+     "stem": "$\\odot O$ 的半径为 $3$，直线 $l$ 与 $\\odot O$ 相交，则圆心 $O$ 到直线 $l$ 的距离 $d$ 的取值范围是 ____",
      "answer": "[0,3)",
      "answerKind": "interval",
      "explain": "直线与圆相交 $\\Leftrightarrow d<r$，而距离 $d\\ge0$，所以 $0\\le d<3$。",

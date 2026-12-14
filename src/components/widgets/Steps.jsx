@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
 import Keypad from '../Keypad';
-import { answerKeys, valueHtml } from '@/lib/mathinput';
+import { itemKeys, sortKeys, valueHtml } from '@/lib/mathinput';
 import s from './widgets.module.css';
 import Rich from '../Rich';
 import { keyed, Submit, useMode, cx } from './common';
@@ -32,7 +32,7 @@ function PartFill({ p, keys, onDone }) {
       if (e.key === 'Enter') { e.preventDefault(); go(); }
       else if (e.key === 'Backspace') { e.preventDefault(); back(); }
       else if (e.key === 'Escape') setOpen(false);
-      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]√π<>]$/.test(e.key)) { e.preventDefault(); type(e.key); }
     };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);
@@ -94,10 +94,9 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
   const parts = q.parts || [];
   // 整道题所有填空小问答案用到的符号的并集（不暴露某一问的答案）
   const keys = useMemo(() => {
-    const set = new Set();
-    for (const p of parts) if (!p.type || p.type === 'fill') answerKeys(p.answer, set);
-    const order = ['-', '.', '/', '√', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '^', '(', ')', '[', ']', ',', '∞', '∪', '+', '×'];
-    return [...set].sort((a, b) => ((order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99)) || a.localeCompare(b));
+    const set = new Set(q.keys || []);
+    for (const p of parts) if (!p.type || p.type === 'fill') itemKeys(p, set);
+    return sortKeys(set);
   }, [parts]);
   const [done, setDone] = useState(false);
   const { ro } = useMode({ disabled, solution, value }, done);

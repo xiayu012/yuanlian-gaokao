@@ -13,6 +13,18 @@ let np = 0, nq = 0;
 for (const u of skeleton) {
   const f = path.join(root, 'content/units', u.id + '.json');
   const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+  // 初中课本不用区间记号，解集写成 x≥-2、-1<x<2：给这些题标上变量，答题和显示都用不等式
+  if (+u.id.match(/^g(\d+)/)[1] <= 9) {
+    const mark = (q, stem) => {
+      if (q.answerKind !== 'interval') return;
+      const m = String(q.stem || stem || '').match(/\$([a-z])\$\s*的取值范围/);
+      q.ineqVar = m ? m[1] : 'x';
+    };
+    for (const p of d.points) {
+      for (const q of p.questions) { mark(q); for (const pt of q.parts || []) mark(pt, pt.stem); }
+      for (const t of p.templates || []) mark(t);
+    }
+  }
   const points = d.points.map(p => ({ id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords }));
   np += points.length; nq += points.reduce((s, p) => s + p.nq, 0);
   graph.units.push({ ...u, points });

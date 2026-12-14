@@ -1,7 +1,7 @@
 // 判题：学生输入和标准答案按数值/代数等价比对（3/6 = 1/2 = 0.5，2√2 = √8，x+1 = 1+x）。
 import { create, all } from 'mathjs';
 const math = create(all, {});
-import { parseSet, setsEqual } from './widgets.mjs';
+import { parseSet, setsEqual, looksLikeIneq, ineqSetEqual, setToIneq } from './widgets.mjs';
 
 export function normalize(s) {
   // 先把上标换掉，再做全角转半角（中文输入法会打出 －４、（ ）、＋ 这类全角符号）
@@ -42,7 +42,11 @@ export function checkAnswer(item, input) {
       return !!math.evaluate(item.accept, scope);
     }
     // 区间 / 解集：[1,3)、(-∞,2]∪(3,+∞)、{1,2}
-    if (kind === 'interval') return setsEqual(parseSet(String(input).normalize('NFKC').replace(/\s+/g, '')), parseSet(String(item.answer)));
+    if (kind === 'interval') {
+      const A = parseSet(String(item.answer));
+      if (looksLikeIneq(input)) return ineqSetEqual(input, A); // x≥-2、-1<x<3 这类写法
+      return setsEqual(parseSet(String(input).normalize('NFKC').replace(/\s+/g, '')), A);
+    }
     if (kind === 'number') return close(num(input), num(item.answer));
     if (kind === 'tuple' || kind === 'set') {
       const a = parts(input).map(num), b = parts(item.answer).map(num);
@@ -70,6 +74,7 @@ export function displayAnswer(item) {
   if (item.type === 'choice') return String.fromCharCode(65 + item.answer);
   if (item.type === 'multi') return [...(item.answer || [])].sort((x, y) => x - y).map(i => String.fromCharCode(65 + i)).join('');
   if (item.accept && item.answerExample) return String(item.answerExample);
+  if (item.answerKind === 'interval' && item.ineqVar) return setToIneq(parseSet(String(item.answer)), item.ineqVar);
   if (item.answerKind === 'interval') return String(item.answer).replace(/inf/g, '∞');
   const s = String(item.answer);
   if (/\d\.\d/.test(item.stem || '')) {
