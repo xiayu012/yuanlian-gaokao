@@ -17,10 +17,11 @@ const noGrade = s => String(s || '').replace(/[一二三四五六七八九]年�
 const texQuotes = s => String(s || '').replace(/``/g, '“').replace(/''/g, '”');
 import { typeToPoint } from '../src/lib/types.mjs';
 const normTex = s => s.replace(/\\dfrac|\\tfrac/g, '\\frac').replace(/\\left|\\right|\\limits|\s/g, '');
-function exampleDup(lesson, q) {
-  const i = lesson.search(/\*\*例/); if (i < 0) return false;
-  const ex = normTex(lesson.slice(i));
-  const segs = [...String(q.stem || '').matchAll(/\$([^$]+)\$/g)].map(m => normTex(m[1])).filter(x => x.length >= 3);
+function exampleDup(lesson, q, ways = []) {
+  const i = lesson.search(/\*\*例/);
+  const ex = normTex((i < 0 ? '' : lesson.slice(i)) + ' ' + ways.map(w => [w.body, w.text, w.check?.stem].filter(Boolean).join(' ')).join(' '));
+  if (!ex.trim()) return false;
+  const segs = [...String(q.stem || '').matchAll(/\$([^$]+)\$/g)].map(m => normTex(m[1]).replace(/=+$/, '')).filter(x => x.length >= 3);
   if (!segs.length || !segs.some(x => x.length >= 5)) return false;
   return segs.every(x => ex.includes(x));
 }
@@ -71,7 +72,7 @@ for (const u of skeleton) {
   // 和课上“例”题完全一样的练习题：刚看过答案，课后练习里先不出，留给以后复习
   for (const p of d.points) {
     if (typeof p.lesson !== 'string') continue;
-    for (const q of p.questions) if (exampleDup(p.lesson, q)) q.ex = 1;
+    for (const q of p.questions) if (exampleDup(p.lesson || '', q, p.ways || [])) q.ex = 1;
   }
   const points = d.points.map(p => {
     const g = { id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords };

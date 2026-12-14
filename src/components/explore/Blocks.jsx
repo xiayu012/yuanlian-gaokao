@@ -160,7 +160,7 @@ function Blocks2({ n0, max, P, dec }) {
           return (
             <g key={i}>
               {k > 0 && <line x1={col.x - GAP / 2} x2={col.x - GAP / 2} y1={4} y2={yDig + 8} stroke={K.line} />}
-              <text x={cx} y={15} fontSize="14" textAnchor="middle" fill={K.mute}>{NAME[i]}</text>
+              <text x={cx} y={15} fontSize="14" textAnchor="middle" fill={K.mute}>{dec ? NAME[i] : ['个位', '十位', '百位', '千位'][i]}</text>
               {ps.map(([px, py], j) => <Piece key={j} i={i} u={u} x={ox + px} y={HEAD + py} onClick={i > 0 ? () => brk(i) : undefined} />)}
               <text x={cx} y={yDig} fontSize="24" fontWeight="600" textAnchor="middle" fill={c[i] >= 10 ? K.warm : K.ink}>{c[i]}</text>
               {[-1, 1].map(sg => (

@@ -720,8 +720,42 @@ LEXICON = [
     (r'比例', 'g6bu04'),
 ]
 
+OPND = re.compile(r'列式：\$?\s*(.+?)\s*(÷|\\div|×|\\times)\s*(.+?)\s*=')
+
+def opnd_kind(x):
+    if '%' in x:
+        return 'pct'
+    if re.fullmatch(r'\\frac\{\d+\}\{1\}', x.strip()):
+        return 'int'
+    if 'frac' in x or '/' in x:
+        return 'frac'
+    return 'dec' if '.' in x else 'int'
+
+# titles that say exactly which operand is which kind: (op, rule over the two operand kinds)
+STRICT = [
+    ('除数是整数', '/', lambda a, b: a == 'dec' and b == 'int'),
+    ('一个数除以小数', '/', lambda a, b: b == 'dec'),
+    ('小数乘整数', '*', lambda a, b: {a, b} == {'dec', 'int'}),
+    ('小数乘小数', '*', lambda a, b: a == 'dec' and b == 'dec'),
+    ('分数乘整数', '*', lambda a, b: {a, b} == {'frac', 'int'}),
+    ('分数乘分数', '*', lambda a, b: a == 'frac' and b == 'frac'),
+]
+
+def strict_ok(title, it):
+    for key, op, ok in STRICT:
+        if key in title:
+            if it['nops'] != 1 or it['ops'] != op:
+                return False
+            m = OPND.search(it['explain'])
+            if not m:
+                return False
+            return ok(opnd_kind(m.group(1)), opnd_kind(m.group(3)))
+    return True
+
 def title_ok(title, it):
     """the problem must actually use what the point's title is about"""
+    if not strict_ok(title, it):
+        return False
     ops = it['ops']
     kinds = it['kinds']
     if '小数' in title and '分数' not in title and 'dec' not in kinds and '.' not in it['answer']:

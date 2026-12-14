@@ -93,17 +93,6 @@
    {
     "id": "a9",
     "type": "fill",
-    "stem": "一辆汽车从甲地开往乙地，每小时行60千米，$\\frac{2}{5}$小时刚好行到全程的中点处，甲、乙两地相距多少千米？____千米",
-    "answer": "24",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：12×2=24",
-    "ref": "ape:360213"
-   },
-   {
-    "id": "a10",
-    "type": "fill",
     "stem": "一条绳子长$\\frac{2}{5}$米，10条绳子共长多少米？____米",
     "answer": "4",
     "answerKind": "number",
@@ -113,7 +102,7 @@
     "ref": "ape:822927"
    },
    {
-    "id": "a11",
+    "id": "a10",
     "type": "fill",
     "stem": "商店运来苹果和香蕉共120千克。其中香蕉占$\\frac{2}{5}$，香蕉有多少千克？____千克",
     "answer": "48",
@@ -124,18 +113,7 @@
     "ref": "ape:243803"
    },
    {
-    "id": "a12",
-    "type": "fill",
-    "stem": "足球和排球共买来100只，足球售价是15元，排球售价是20元，当足球全部售完，排球售出还剩下$\\frac{1}{4}$时，足球和排球一共售得多少元？____元",
-    "answer": "1500",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：15×100=1500",
-    "ref": "ape:106623"
-   },
-   {
-    "id": "a13",
+    "id": "a11",
     "type": "fill",
     "stem": "学校有排球和篮球一共36个，其中$\\frac{4}{9}$是排球，排球有多少个？____个",
     "answer": "16",
@@ -146,7 +124,7 @@
     "ref": "ape:631830"
    },
    {
-    "id": "a14",
+    "id": "a12",
     "type": "fill",
     "stem": "甲、乙两筐苹果共重120千克，甲筐取出$\\frac{1}{4}$，乙筐取出$\\frac{1}{4}$。两次共取出苹果多少千克？____千克",
     "answer": "30",
@@ -157,7 +135,7 @@
     "ref": "ape:480788"
    },
    {
-    "id": "a15",
+    "id": "a13",
     "type": "fill",
     "stem": "一列火车每小时形驶180km，$\\frac{2}{3}$小时行驶多少千米？____千米",
     "answer": "120",
@@ -168,18 +146,7 @@
     "ref": "ape:888245"
    },
    {
-    "id": "a16",
-    "type": "fill",
-    "stem": "一台磨面机每小时磨面粉$\\frac{2}{3}$吨，$\\frac{3}{4}$小时磨面粉多少吨？____吨",
-    "answer": "1/2",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{2}{3}\\times \\frac{3}{4}=\\frac{1}{2}$",
-    "ref": "ape:905703"
-   },
-   {
-    "id": "a17",
+    "id": "a14",
     "type": "fill",
     "stem": "一袋盐重$\\frac{11}{20}$千克，食堂里买了30袋这样的食盐，一共重多少千克？____千克",
     "answer": "16.5",
@@ -190,7 +157,29 @@
     "ref": "ape:779321"
    },
    {
-    "id": "a18",
+    "id": "a15",
+    "type": "fill",
+    "stem": "小红从家到学校一共走了18分钟。如果她平均每分钟走$\\frac{1}{20}$千米，她家到学校的路程是多少千米？____千米",
+    "answer": "0.9",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{20}\\times 18=0.9$",
+    "ref": "ape:629999"
+   },
+   {
+    "id": "a16",
+    "type": "fill",
+    "stem": "小汽车每分钟行$\\frac{5}{6}$千米，飞机的速度是小汽车的24倍，飞机每分钟飞行多少千米？____千米",
+    "answer": "20",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{5}{6}\\times 24=20$",
+    "ref": "ape:881279"
+   },
+   {
+    "id": "a17",
     "type": "fill",
     "stem": "刘洋妈妈在永辉超市看到一套衣服标价300元，如果上衣降价$\\frac{1}{6}$，裤子也降价$\\frac{1}{6}$，那么这套衣服共降价多少元元？____元",
     "answer": "50",
@@ -201,7 +190,7 @@
     "ref": "ape:462636"
    },
    {
-    "id": "a19",
+    "id": "a18",
     "type": "fill",
     "stem": "甲、乙两桶油共重15千克，从甲桶里取出$\\frac{1}{5}$，从乙桶里也取出$\\frac{1}{5}$，共取出多少千克？____千克",
     "answer": "3",
@@ -212,235 +201,246 @@
     "ref": "ape:127617"
    },
    {
-    "id": "a20",
+    "id": "a19",
     "type": "fill",
-    "stem": "每吨花生可榨油$\\frac{8}{25}$吨，$\\frac{25}{39}$吨花生可以榨油多少吨？____吨",
-    "answer": "8/39",
+    "stem": "合唱队共有45人，其中$\\frac{2}{3}$是女生，这个合唱队女生有多少人？____人",
+    "answer": "30",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{25}{39}\\times \\frac{8}{25}=\\frac{8}{39}$",
-    "ref": "ape:83047"
+    "explain": "列式：$45\\times \\frac{2}{3}=30$",
+    "ref": "ape:567337"
+   },
+   {
+    "id": "a20",
+    "type": "fill",
+    "stem": "小强从家到博物馆一共走了19分钟。如果他平均每分钟走$\\frac{1}{25}$千米，他家到博物馆的路程是多少千米？____千米",
+    "answer": "0.76",
+    "answerKind": "number",
+    "difficulty": 1,
+    "src": "练习题库",
+    "explain": "列式：$\\frac{1}{25}\\times 19=0.76$",
+    "ref": "ape:627646"
    },
    {
     "id": "a21",
     "type": "fill",
-    "stem": "小红每天用$\\frac{5}{6}$小时完成家庭作业，其中语文作业占了$\\frac{2}{5}$，语文作业用了多少时间？____时",
-    "answer": "1/3",
+    "stem": "一种钢材每米重$\\frac{8}{125}$千克，现在有这种钢材500米，共重多少千克？____千克",
+    "answer": "32",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{6}\\times \\frac{2}{5}=\\frac{1}{3}$",
-    "ref": "ape:73690"
+    "explain": "列式：$\\frac{8}{125}\\times 500=32$",
+    "ref": "ape:126110"
    },
    {
     "id": "a22",
     "type": "fill",
-    "stem": "朝阳小学五年级共有学生135人参加植树造林活动。计划每个男生植树5棵，每个女生植树4棵，而实际上有$\\frac{1}{5}$的男生没有去，其他同学都按计划完成了自己的植树任务，同学们一共植树多少棵？____棵",
-    "answer": "540",
+    "stem": "五年级共有40位同学参加体操训练，其中男生占了$\\frac{2}{5}$，有多少名男生参加了体操训练？____名",
+    "answer": "16",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：135×4=540",
-    "ref": "ape:20806"
+    "explain": "列式：$40\\times \\frac{2}{5}=16$",
+    "ref": "ape:356299"
    },
    {
     "id": "a23",
     "type": "fill",
-    "stem": "某工厂有一堆煤共$\\frac{4}{5}$吨，用去$\\frac{2}{3}$。用去了多少吨？____吨",
-    "answer": "8/15",
+    "stem": "人类目前共进行了123次的探月活动，成功的次数占$\\frac{20}{41}$，探月活动成功了多少次？____次",
+    "answer": "60",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{4}{5}\\times \\frac{2}{3}=\\frac{8}{15}$",
-    "ref": "ape:534097"
+    "explain": "列式：$123\\times \\frac{20}{41}=60$",
+    "ref": "ape:413603"
    },
    {
     "id": "a24",
     "type": "fill",
-    "stem": "把$\\frac{3}{4}$吨煤平均分给4户农民，每户分得$\\frac{3}{4}$吨($\\frac{1}{4}$)，每户分得多少吨？____吨",
-    "answer": "3/16",
+    "stem": "一辆自行车每分钟行驶$\\frac{3}{10}$千米，半小时行驶多少千米？____千米",
+    "answer": "9",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{3}{4}\\times \\frac{1}{4}=\\frac{3}{16}$",
-    "ref": "ape:71437"
+    "explain": "列式：$\\frac{3}{10}\\times 30=9$",
+    "ref": "ape:405480"
    },
    {
     "id": "a25",
     "type": "fill",
-    "stem": "每吨黄豆榨油$\\frac{13}{100}$吨，$\\frac{25}{39}$吨黄豆可以榨油多少吨？____吨",
-    "answer": "1/12",
+    "stem": "小红骑车每小时行32千米，从家到学校用了$\\frac{1}{8}$小时，家到学校的路程是多少千米？____千米",
+    "answer": "4",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{25}{39}\\times \\frac{13}{100}=\\frac{1}{12}$",
-    "ref": "ape:420069"
+    "explain": "列式：$32\\times \\frac{1}{8}=4$",
+    "ref": "ape:1218991"
    },
    {
     "id": "a26",
     "type": "fill",
-    "stem": "爸爸骑车去上班，每分钟行$\\frac{3}{5}$千米，他$\\frac{10}{3}$分钟共行多少千米？____千米",
-    "answer": "2",
+    "stem": "一袋化肥重$\\frac{1}{15}$吨，李大爷买了10袋这样的化肥，一共重多少吨？____吨",
+    "answer": "2/3",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{3}{5}\\times \\frac{10}{3}=2$",
-    "ref": "ape:630001"
+    "explain": "列式：$\\frac{1}{15}\\times 10=\\frac{2}{3}$",
+    "ref": "ape:353185"
    },
    {
     "id": "a27",
     "type": "fill",
-    "stem": "一辆汽车以每时45千米的速度从甲地驶往乙地，$\\frac{3}{4}$时正好走到两地的中点处，求甲、乙两地之间公路长多少千米？____千米",
-    "answer": "67.5",
+    "stem": "小明从家到学校走了25分钟，如果平均每分钟走$\\frac{1}{20}$千米，他家到学校的路程是多少千米？____千米",
+    "answer": "1.25",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$45\\times \\frac{3}{4}\\times 2=67.5$",
-    "ref": "ape:626606"
+    "explain": "列式：$\\frac{1}{20}\\times 25=1.25$",
+    "ref": "ape:846091"
    },
    {
     "id": "a28",
     "type": "fill",
-    "stem": "学校食堂购进一批酸奶30盒，每盒有8杯，每杯酸奶$\\frac{4}{15}$升，这批酸奶共多少升？____升",
-    "answer": "64",
+    "stem": "一根绳子长$\\frac{9}{10}$米，2根这样的绳子共长多少米？____米",
+    "answer": "9/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$30\\times 8\\times \\frac{4}{15}=64$",
-    "ref": "ape:99179"
+    "explain": "列式：$\\frac{9}{10}\\times 2=\\frac{9}{5}$",
+    "ref": "ape:1083829"
    },
    {
     "id": "a29",
     "type": "fill",
-    "stem": "某校共有学生1800人，其中少先队员占$\\frac{1}{3}$，少先队员中女队员占$\\frac{2}{5}$，女队员有多少人？____人",
-    "answer": "240",
+    "stem": "六年级共有180名学生，其中男生占$\\frac{3}{5}$，六年级有男生多少人？____人",
+    "answer": "108",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$1800\\times \\frac{1}{3}\\times \\frac{2}{5}=240$",
-    "ref": "ape:880497"
+    "explain": "列式：$180\\times \\frac{3}{5}=108$",
+    "ref": "ape:925309"
    },
    {
     "id": "a30",
     "type": "fill",
-    "stem": "为了预防流感，洋洋妈妈买了一盒感冒冲剂共24包。儿童每次服用$\\frac{1}{48}$盒，成人每次服用$\\frac{1}{24}$盒，每日三次。洋洋每天服用多少包？____包",
-    "answer": "3/2",
+    "stem": "小丽买4个气球，一个气球$\\frac{4}{5}$元，共需要花多少钱？____元",
+    "answer": "16/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$24\\times \\frac{1}{48}\\times 3=\\frac{3}{2}$",
-    "ref": "ape:875019"
+    "explain": "列式：$\\frac{4}{5}\\times 4=\\frac{16}{5}$",
+    "ref": "ape:626826"
    },
    {
     "id": "a31",
     "type": "fill",
-    "stem": "一辆汽车每小时行驶45千米，从甲地到乙地行驶了$\\frac{8}{15}$小时，正好到达了两地的中点。甲乙两地全程多少千米？____千米",
-    "answer": "48",
+    "stem": "小芳将一根丝带剪成同样长的8段，每段长$\\frac{5}{12}$米。这根丝带原来长多少米？____米",
+    "answer": "10/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$45\\times \\frac{8}{15}\\times 2=48$",
-    "ref": "ape:1201631"
+    "explain": "列式：$8\\times \\frac{5}{12}=\\frac{10}{3}$",
+    "ref": "ape:921523"
    },
    {
     "id": "a32",
     "type": "fill",
-    "stem": "每千克花生仁约含油$\\frac{2}{5}$千克，1吨花生仁含油多少千克？____千克",
-    "answer": "400",
+    "stem": "一辆汽车每分钟行驶$\\frac{3}{2}$千米，平均每小时行驶多少千米？____千米",
+    "answer": "90",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{2}{5}\\times 1\\times 1000=400$",
-    "ref": "ape:233929"
+    "explain": "列式：$\\frac{3}{2}\\times 60=90$",
+    "ref": "ape:680083"
    },
    {
     "id": "a33",
     "type": "fill",
-    "stem": "爸爸、妈妈和小华喜欢喝汤。某顿晚饭平均每人喝汤$\\frac{1}{4}$升，他们三人共喝汤多少毫升？____毫升",
-    "answer": "750",
+    "stem": "小明同学看一本童话故事书，这本书共有350页，还剩下$\\frac{3}{7}$没有看，他还有多少页没有看完？____页",
+    "answer": "150",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{1}{4}\\times 1000\\times 3=750$",
-    "ref": "ape:152774"
+    "explain": "列式：$350\\times \\frac{3}{7}=150$",
+    "ref": "ape:1205227"
    },
    {
     "id": "a34",
     "type": "fill",
-    "stem": "一台拖拉机每小时耕地$\\frac{5}{7}$公顷，5台拖拉机工作$\\frac{28}{5}$小时，一共耕地多少公顷？____公顷",
-    "answer": "20",
+    "stem": "一辆货车每小时运54吨粮食，$\\frac{8}{9}$小时能运多少吨粮食？____吨",
+    "answer": "48",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{7}\\times 5\\times \\frac{28}{5}=20$",
-    "ref": "ape:534395"
+    "explain": "列式：$54\\times \\frac{8}{9}=48$",
+    "ref": "ape:666501"
    },
    {
     "id": "a35",
     "type": "fill",
-    "stem": "一辆汽车每小时行驶45千米，从甲地出发到乙地行驶了$1\\frac{1}{5}$小时，正好到达了两地的中点，甲乙两地相距多少千米？____千米",
-    "answer": "108",
+    "stem": "做一个中国结需要$\\frac{5}{6}$米彩绳，小兰做了12个，一共用彩绳多少米？____米",
+    "answer": "10",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$45\\times 1\\frac{1}{5}\\times 2=108$",
-    "ref": "ape:650937"
+    "explain": "列式：$\\frac{5}{6}\\times 12=10$",
+    "ref": "ape:792265"
    },
    {
     "id": "a36",
     "type": "fill",
-    "stem": "幼儿园买来50箱酸奶，每箱8杯，每杯酸奶$\\frac{7}{25}$升。这些酸奶一共有多少升？____升",
-    "answer": "112",
+    "stem": "植树节到了，同学们纷纷来到山间植树，实验小学共植树3000棵，其中白杨树占$\\frac{1}{6}$，白杨树有多少棵？____棵",
+    "answer": "500",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$50\\times 8\\times \\frac{7}{25}=112$",
-    "ref": "ape:529078"
+    "explain": "列式：$3000\\times \\frac{1}{6}=500$",
+    "ref": "ape:357974"
    },
    {
     "id": "a37",
     "type": "fill",
-    "stem": "书店新到一套古典名著《三国演义》，定价50元，为了促销，书店决定每套降价$\\frac{1}{5}$出售。如果买上两套，共便宜多少元？____元",
-    "answer": "20",
+    "stem": "蜂鸟每分钟飞行$\\frac{3}{10}$千米，5分钟飞行多少千米？____千米",
+    "answer": "1.5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$50\\times \\frac{1}{5}\\times 2=20$",
-    "ref": "ape:998125"
+    "explain": "列式：$\\frac{3}{10}\\times 5=1.5$",
+    "ref": "ape:263925"
    },
    {
     "id": "a38",
     "type": "fill",
-    "stem": "一辆汽车以每小时72千米的速度从甲地到乙地，$\\frac{2}{3}$小时正好行驶到两地的中点处，甲、乙两地相距多远？____",
-    "answer": "96",
+    "stem": "一辆摩托车每分钟行驶$\\frac{1}{2}$千米，$\\frac{1}{2}$小时行驶多少千米？____千米",
+    "answer": "15",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$72\\times \\frac{2}{3}\\times 2=96$",
-    "ref": "ape:1160831"
+    "explain": "列式：$30\\times \\frac{1}{2}=15$",
+    "ref": "ape:352971"
    },
    {
     "id": "a39",
     "type": "fill",
-    "stem": "一台粉碎机每小时可粉碎饲料$\\frac{1}{2}$吨，5台机器$\\frac{2}{3}$小时可粉碎饲料多少吨？____吨",
-    "answer": "5/3",
+    "stem": "小芳将一根丝带剪成同样长的8段，每段长$\\frac{1}{10}$m。这根丝带原来长多少米？____米",
+    "answer": "4/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{1}{2}\\times \\frac{2}{3}\\times 5=\\frac{5}{3}$",
-    "ref": "ape:196146"
+    "explain": "列式：$8\\times \\frac{1}{10}=\\frac{4}{5}$",
+    "ref": "ape:625872"
    },
    {
     "id": "a40",
     "type": "fill",
-    "stem": "面对水资源缺乏的局面，某小区300户居民开展集体节水活动。若平均每户每月节约水$\\frac{5}{6}$吨，这个小区一年可节约水多少吨？____吨",
-    "answer": "3000",
+    "stem": "一辆小汽车每小时行54千米，$\\frac{5}{6}$小时行多少千米？____千米",
+    "answer": "45",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{6}\\times 300\\times 12=3000$",
-    "ref": "ape:1206701"
+    "explain": "列式：$54\\times \\frac{5}{6}=45$",
+    "ref": "ape:629205"
    }
   ],
   "g6au01p02": [
@@ -458,431 +458,431 @@
    {
     "id": "a42",
     "type": "fill",
-    "stem": "果园里有苹果树240棵，杏树的棵数相当于梨树的$\\frac{2}{5}$，梨树的棵数是苹果树的$\\frac{5}{8}$，梨树有多少棵？____棵",
-    "answer": "150",
+    "stem": "小立买了一瓶饮料重$\\frac{1}{4}$千克，饮了这瓶饮料的$\\frac{1}{2}$，饮了多少千克？____千克",
+    "answer": "1/8",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$240\\times \\frac{5}{8}=150$",
-    "ref": "ape:1176983"
+    "explain": "列式：$\\frac{1}{4}\\times \\frac{1}{2}=\\frac{1}{8}$",
+    "ref": "ape:628197"
    },
    {
     "id": "a43",
     "type": "fill",
-    "stem": "如果把$\\frac{3}{7}$和$\\frac{7}{10}$通分，他们的公分母是多少？____",
-    "answer": "70",
+    "stem": "一个平行四边形的底是$\\frac{12}{13}$米，高是$\\frac{26}{27}$米，它的面积是多少平方米？____平方米",
+    "answer": "8/9",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：7×10=70",
-    "ref": "ape:188942"
+    "explain": "列式：$\\frac{12}{13}\\times \\frac{26}{27}=\\frac{8}{9}$",
+    "ref": "ape:604707"
    },
    {
     "id": "a44",
     "type": "fill",
-    "stem": "甲数是乙数的$\\frac{1}{2}$，丙数是乙数的$\\frac{1}{3}$，丙数是甲数的多少？____",
-    "answer": "2/3",
+    "stem": "一根长$\\frac{7}{8}$米的绳子，用去一部分后还剩$\\frac{4}{5}$，还剩多少米？____米",
+    "answer": "7/10",
     "answerKind": "number",
     "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{1}{3}\\times 2=\\frac{2}{3}$",
-    "ref": "ape:222198"
+    "explain": "列式：$\\frac{7}{8}\\times \\frac{4}{5}=\\frac{7}{10}$",
+    "ref": "ape:83675"
    },
    {
     "id": "a45",
     "type": "fill",
-    "stem": "一本书280页，小华第一天看了这本书的$\\frac{1}{7}$，第二天看的页数是第一天的$\\frac{5}{4}$倍，小华第二天看了多少页？____页",
-    "answer": "50",
+    "stem": "小明早上喝$\\frac{1}{4}$千克的牛奶。已知每千克牛奶含钙$\\frac{6}{5}$克，则小明早上喝的牛奶含钙多少克？____克",
+    "answer": "0.3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$280\\times \\frac{1}{7}\\times \\frac{5}{4}=50$",
-    "ref": "ape:1085157"
+    "explain": "列式：$\\frac{1}{4}\\times \\frac{6}{5}=0.3$",
+    "ref": "ape:629202"
    },
    {
     "id": "a46",
     "type": "fill",
-    "stem": "学校图书室有连环画450本。故事书的本数是连环画的$\\frac{4}{5}$，又是科技书的$\\frac{1}{5}$，图书室有科技书多少本？____本",
-    "answer": "1800",
+    "stem": "小明做作业用了$\\frac{2}{5}$小时，体育锻炼的时间是写作业时间的$\\frac{10}{3}$，小明体育锻炼用了多少小时？____小时",
+    "answer": "4/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$450\\times \\frac{4}{5}\\div \\frac{1}{5}=1800$",
-    "ref": "ape:1074275"
+    "explain": "列式：$\\frac{2}{5}\\times \\frac{10}{3}=\\frac{4}{3}$",
+    "ref": "ape:532661"
    },
    {
     "id": "a47",
     "type": "fill",
-    "stem": "花圊里茶花有24株，刚好占菊花的$\\frac{3}{8}$，桂花的数量是菊花的$\\frac{5}{4}$，桂花有多少棵？____棵",
-    "answer": "80",
+    "stem": "$\\frac{12}{5}$小时的$\\frac{7}{24}$是多少小时？____小时",
+    "answer": "7/10",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$24\\div \\frac{3}{8}\\times \\frac{5}{4}=80$",
-    "ref": "ape:1100167"
+    "explain": "列式：$\\frac{12}{5}\\times \\frac{7}{24}=\\frac{7}{10}$",
+    "ref": "ape:53253"
    },
    {
     "id": "a48",
     "type": "fill",
-    "stem": "一辆汽车从甲地到乙地送货，每小时行45千米，$\\frac{4}{3}$小时送到。返回时速度是原来的$\\frac{6}{5}$倍，几小时返回？____小时",
-    "answer": "10/9",
+    "stem": "一根竹竿长$\\frac{8}{3}$米，$\\frac{1}{4}$根这样的竹竿长多少米？____米",
+    "answer": "2/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$45\\times \\frac{4}{3}\\div (45\\times \\frac{6}{5})=\\frac{10}{9}$",
-    "ref": "ape:1205089"
+    "explain": "列式：$\\frac{8}{3}\\times \\frac{1}{4}=\\frac{2}{3}$",
+    "ref": "ape:1115135"
    },
    {
     "id": "a49",
     "type": "fill",
-    "stem": "同学们去公园游玩，他们以每小时$\\frac{7}{2}$千米的速度步行，$\\frac{2}{5}$小时行了全程的$\\frac{7}{8}$。学校到公园的路程长多少千米？____千米",
-    "answer": "8/5",
+    "stem": "食堂运来$\\frac{7}{8}$吨的煤，用去$\\frac{3}{4}$，用去多少吨？____吨",
+    "answer": "21/32",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{7}{2}\\times \\frac{2}{5}\\div \\frac{7}{8}=\\frac{8}{5}$",
-    "ref": "ape:1118199"
+    "explain": "列式：$\\frac{7}{8}\\times \\frac{3}{4}=\\frac{21}{32}$",
+    "ref": "ape:1002165"
    },
    {
     "id": "a50",
     "type": "fill",
-    "stem": "停车场里有36辆小汽车，大汽车是小汽车的$\\frac{1}{4}$，又是货车的$\\frac{3}{5}$，货车有多少辆？____辆",
-    "answer": "15",
+    "stem": "一节课的时间是$\\frac{2}{3}$小时，做实验的时间占了$\\frac{3}{5}$，做实验用了多少小时？____小时",
+    "answer": "2/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$36\\times \\frac{1}{4}\\div \\frac{3}{5}=15$",
-    "ref": "ape:30915"
+    "explain": "列式：$\\frac{2}{3}\\times \\frac{3}{5}=\\frac{2}{5}$",
+    "ref": "ape:239445"
    },
    {
     "id": "a51",
     "type": "fill",
-    "stem": "一个梯形上下两底之和为$\\frac{8}{9}$米，高$\\frac{2}{3}$米，求梯形的面积是多少平方米？____平方米",
-    "answer": "8/27",
+    "stem": "一个长方形的长是$\\frac{4}{5}$米，宽是$\\frac{3}{5}$米。这个长方形的面积是多少平方米？____平方米",
+    "answer": "12/25",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{8}{9}\\times \\frac{2}{3}\\div 2=\\frac{8}{27}$",
-    "ref": "ape:580846"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{3}{5}=\\frac{12}{25}$",
+    "ref": "ape:84684"
    },
    {
     "id": "a52",
     "type": "fill",
-    "stem": "某牛奶厂的新鲜牛奶每$\\frac{1}{8}$升装一杯，照这样计算，如果每人喝$\\frac{1}{2}$杯，一壶有$\\frac{3}{4}$升的牛奶够多少个人喝？____个",
-    "answer": "12",
+    "stem": "一堆煤，第一天用去$\\frac{4}{5}$吨，第二天用去的是第一天的$\\frac{1}{5}$，第二天用去多少吨？____吨",
+    "answer": "4/25",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{3}{4}\\div (\\frac{1}{8}\\times \\frac{1}{2})=12$",
-    "ref": "ape:504085"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{1}{5}=\\frac{4}{25}$",
+    "ref": "ape:1125903"
    },
    {
     "id": "a53",
     "type": "fill",
-    "stem": "一个三角形的面积是$\\frac{4}{5}$平方米，已知三角形的高是$\\frac{4}{9}$米，它的底是多少米？____米",
-    "answer": "18/5",
+    "stem": "某工厂食堂原来每月烧煤$3\\frac{9}{10}$吨，现在每月烧煤里是原来的$\\frac{8}{13}$，现在每月烧煤多少吨？____吨",
+    "answer": "2.4",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{4}{5}\\times 2\\div \\frac{4}{9}=\\frac{18}{5}$",
-    "ref": "ape:357662"
+    "explain": "列式：$3\\frac{9}{10}\\times \\frac{8}{13}=2.4$",
+    "ref": "ape:946149"
    },
    {
     "id": "a54",
     "type": "fill",
-    "stem": "师徒俩人加工同样多的零件。当师傅完成了$\\frac{1}{2}$时，徒弟完成了120个。当师傅完成了任务时，徒弟完成了$\\frac{4}{5}$，这批零件共有多少个？____个",
-    "answer": "600",
+    "stem": "一堆煤重$\\frac{5}{6}$吨，用了它的$\\frac{3}{4}$，用了多少吨？____吨",
+    "answer": "5/8",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$120\\div (\\frac{1}{2}\\times \\frac{4}{5})\\times 2=600$",
-    "ref": "ape:338410"
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{3}{4}=\\frac{5}{8}$",
+    "ref": "ape:204823"
    },
    {
     "id": "a55",
     "type": "fill",
-    "stem": "实验小学六年级有6个班，每班有学生50人，占全校学生总人数的$\\frac{1}{6}$。五年级学生人数占全校学生总人数的$\\frac{2}{9}$，五年级有学生多少人？____人",
-    "answer": "400",
+    "stem": "姚明的身高是$2\\frac{13}{50}$米，小明的身高是他的$\\frac{3}{5}$，则小明的身高是多少米？____米",
+    "answer": "339/250",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$50\\times 6\\div \\frac{1}{6}\\times \\frac{2}{9}=400$",
-    "ref": "ape:54333"
+    "explain": "列式：$2\\frac{13}{50}\\times \\frac{3}{5}=\\frac{339}{250}$",
+    "ref": "ape:6257"
    },
    {
     "id": "a56",
     "type": "fill",
-    "stem": "某小区一块1200平方米的空地，种花的面积是这块地的$\\frac{2}{5}$，种树的面积是种花面积的$\\frac{5}{6}$，种树的面积是多少平方米？____平方米",
-    "answer": "400",
+    "stem": "一堆沙子的重量是$\\frac{3}{10}$吨的$\\frac{5}{6}$，这堆沙子重多少吨？____吨",
+    "answer": "1/4",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$1200\\times \\frac{2}{5}\\times \\frac{5}{6}=400$",
-    "ref": "ape:103102"
+    "explain": "列式：$\\frac{3}{10}\\times \\frac{5}{6}=\\frac{1}{4}$",
+    "ref": "ape:935851"
    },
    {
     "id": "a57",
     "type": "fill",
-    "stem": "食堂运进一堆煤共重$\\frac{5}{8}$吨。第一天烧了这堆煤的$\\frac{1}{7}$，第二天烧的是第一天的$\\frac{1}{7}$，第二天烧了多少吨？____吨",
-    "answer": "5/392",
+    "stem": "一块地是$\\frac{4}{5}$公顷，这块地的$\\frac{1}{7}$是多少公顷？____公顷",
+    "answer": "4/35",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{8}\\times \\frac{1}{7}\\times \\frac{1}{7}=\\frac{5}{392}$",
-    "ref": "ape:649711"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{1}{7}=\\frac{4}{35}$",
+    "ref": "ape:489681"
    },
    {
     "id": "a58",
     "type": "fill",
-    "stem": "甲是乙的$\\frac{3}{5}$，乙是丙的$\\frac{2}{3}$，甲是丙的____。",
-    "answer": "2/5",
+    "stem": "一袋食盐$\\frac{1}{2}$千克，用去它的$\\frac{2}{3}$。用去了多少千克？____千克",
+    "answer": "1/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$1\\times \\frac{3}{5}\\div (1\\div \\frac{2}{3})=\\frac{2}{5}$",
-    "ref": "ape:495432"
+    "explain": "列式：$\\frac{1}{2}\\times \\frac{2}{3}=\\frac{1}{3}$",
+    "ref": "ape:629095"
    },
    {
     "id": "a59",
     "type": "fill",
-    "stem": "甲班有学生50人，从甲班选出$\\frac{2}{5}$的人参加团体操，甲班选出的人数刚好是乙班选出人数的一半，如果从乙班选$\\frac{5}{8}$的学生参加排练，乙班应选出多少人？____人",
-    "answer": "25",
+    "stem": "操场占学校面积的$\\frac{1}{4}$，绿化面积是操场的$\\frac{2}{3}$，绿化面积是学校面积的____。",
+    "answer": "1/6",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$50\\times \\frac{2}{5}\\times 2\\times \\frac{5}{8}=25$",
-    "ref": "ape:1056121"
+    "explain": "列式：$\\frac{1}{4}\\times \\frac{2}{3}=\\frac{1}{6}$",
+    "ref": "ape:21623"
    },
    {
     "id": "a60",
     "type": "fill",
-    "stem": "一个长方体的长和宽都是$\\frac{3}{8}$分米，高是宽的$\\frac{2}{3}$。这个长方体的体积是多少立方分米？____立方分米",
-    "answer": "9/256",
+    "stem": "粮店运来大米$\\frac{4}{5}$吨，运来的面粉是大米的$\\frac{3}{4}$，运来的面粉多少吨？____吨",
+    "answer": "3/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{3}{8}\\times \\frac{3}{8}\\times \\frac{3}{8}\\times \\frac{2}{3}=\\frac{9}{256}$",
-    "ref": "ape:737109"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{3}{4}=\\frac{3}{5}$",
+    "ref": "ape:37387"
    },
    {
     "id": "a61",
     "type": "fill",
-    "stem": "猎豹是世界上跑的最快的哺乳动物，它每小时可跑120千米，狮子的时速相当于猎豹时速的$\\frac{1}{2}$，相当于鸵鸟时速的$\\frac{6}{7}$，鸵鸟每小时可跑多少米？____米",
-    "answer": "70000",
+    "stem": "修路队修一条公路，已修的是剩下的$\\frac{1}{5}$，还剩下$\\frac{2}{5}$千米，已经修了多少千米？____千米",
+    "answer": "2/25",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$120\\times \\frac{1}{2}\\div \\frac{6}{7}\\times 1000=70000$",
-    "ref": "ape:1110665"
+    "explain": "列式：$\\frac{2}{5}\\times \\frac{1}{5}=\\frac{2}{25}$",
+    "ref": "ape:484555"
    },
    {
     "id": "a62",
     "type": "fill",
-    "stem": "李晓东看一本132页的书，第一天看了全书的$\\frac{2}{3}$，第二天看的是第一天的$\\frac{3}{4}$，小华第二天看了多少页？____页",
-    "answer": "66",
+    "stem": "修一条$\\frac{3}{4}$千米的水渠，已修了$\\frac{3}{4}$，修了多少千米？____千米",
+    "answer": "9/16",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$132\\times \\frac{2}{3}\\times \\frac{3}{4}=66$",
-    "ref": "ape:124540"
+    "explain": "列式：$\\frac{3}{4}\\times \\frac{3}{4}=\\frac{9}{16}$",
+    "ref": "ape:208822"
    },
    {
     "id": "a63",
     "type": "fill",
-    "stem": "$10\\frac{1}{41}$千克的金属铁熔化后可制成$8\\frac{2}{41}$千克的螺帽，$\\frac{4}{5}$千克的金属铁可以制成多少千克的螺帽？____千克",
-    "answer": "88/137",
+    "stem": "一块长方形菜地，长$\\frac{5}{8}$km，宽$\\frac{1}{4}$km，这块菜地的面积是多少平方千米？____平方千米",
+    "answer": "5/32",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$8\\frac{2}{41}\\div 10\\frac{1}{41}\\times \\frac{4}{5}=\\frac{88}{137}$",
-    "ref": "ape:605926"
+    "explain": "列式：$\\frac{5}{8}\\times \\frac{1}{4}=\\frac{5}{32}$",
+    "ref": "ape:1166381"
    },
    {
     "id": "a64",
     "type": "fill",
-    "stem": "一个长方形沙坑，长是$\\frac{4}{5}$米，宽是长的$\\frac{1}{2}$，这个沙坑占地多少平方米？____平方米",
-    "answer": "8/25",
+    "stem": "一段路，第一周修全长的$\\frac{2}{5}$，第二周修第一周$\\frac{2}{5}$，第二周修全长的____。",
+    "answer": "4/25",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{4}{5}\\times \\frac{4}{5}\\times \\frac{1}{2}=\\frac{8}{25}$",
-    "ref": "ape:131721"
+    "explain": "列式：$\\frac{2}{5}\\times \\frac{2}{5}=\\frac{4}{25}$",
+    "ref": "ape:1214345"
    },
    {
     "id": "a65",
     "type": "fill",
-    "stem": "平行四边形的底是$\\frac{8}{3}$米，是高的$\\frac{2}{3}$，平行四边形的面积是多少平方米？____平方米",
-    "answer": "32/3",
+    "stem": "小卫平均每天做作业的时间是$\\frac{2}{5}$小时，体育锻炼的时间是做作业时间的$\\frac{5}{6}$。小卫每天体育锻炼的时间是多少小时？____小时",
+    "answer": "1/3",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{8}{3}\\times \\frac{8}{3}\\div \\frac{2}{3}=\\frac{32}{3}$",
-    "ref": "ape:485151"
+    "explain": "列式：$\\frac{2}{5}\\times \\frac{5}{6}=\\frac{1}{3}$",
+    "ref": "ape:56933"
    },
    {
     "id": "a66",
     "type": "fill",
-    "stem": "明明在一次100千米的自行车越野赛中，第一小时行了全程的$\\frac{8}{25}$，第二小时行的路程是第一小时的$\\frac{15}{16}$。第二小时行了多少米？____米",
-    "answer": "30000",
+    "stem": "一根绳子长为$\\frac{9}{7}$米，它的$\\frac{5}{6}$是多少米？____米",
+    "answer": "15/14",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$100\\times \\frac{8}{25}\\times \\frac{15}{16}\\times 1000=30000$",
-    "ref": "ape:358852"
+    "explain": "列式：$\\frac{9}{7}\\times \\frac{5}{6}=\\frac{15}{14}$",
+    "ref": "ape:778287"
    },
    {
     "id": "a67",
     "type": "fill",
-    "stem": "黄豆中蛋白质含量约占$\\frac{9}{25}$。如果有黄豆$\\frac{5}{6}$吨，能从中提取多少千克的蛋白质？____千克",
-    "answer": "300",
+    "stem": "一瓶水的质量是$\\frac{3}{5}$kg，小明喝了$\\frac{1}{3}$。小明喝了多少千克？____千克",
+    "answer": "1/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{6}\\times \\frac{9}{25}\\times 1000=300$",
-    "ref": "ape:301223"
+    "explain": "列式：$\\frac{3}{5}\\times \\frac{1}{3}=\\frac{1}{5}$",
+    "ref": "ape:820001"
    },
    {
     "id": "a68",
     "type": "fill",
-    "stem": "东门小学学生总数的$\\frac{2}{5}$等于西门小学学生总数的$\\frac{1}{3}$，东门小学有学生320人，西门小学有学生多少人？____人",
-    "answer": "384",
+    "stem": "一种大豆每千克含油$\\frac{4}{5}$千克，$\\frac{5}{8}$千克这样的大豆含油多少千克？____千克",
+    "answer": "1/2",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$320\\times \\frac{2}{5}\\div \\frac{1}{3}=384$",
-    "ref": "ape:861829"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{5}{8}=\\frac{1}{2}$",
+    "ref": "ape:631315"
    },
    {
     "id": "a69",
     "type": "fill",
-    "stem": "信誉超市运来480千克水果，其中苹果占$\\frac{3}{8}$，3天卖出苹果总数的$\\frac{5}{6}$，求平均每天卖出苹果多少千克？____千克",
-    "answer": "50",
+    "stem": "一块布长$\\frac{4}{5}$米，用去了它的$\\frac{3}{8}$，用去了多少米？____米",
+    "answer": "3/10",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$480\\times \\frac{3}{8}\\times \\frac{5}{6}\\div 3=50$",
-    "ref": "ape:49506"
+    "explain": "列式：$\\frac{4}{5}\\times \\frac{3}{8}=\\frac{3}{10}$",
+    "ref": "ape:628279"
    },
    {
     "id": "a70",
     "type": "fill",
-    "stem": "笑笑看一本图画书，第一天看了全书的$\\frac{3}{8}$，第二天看的相当于第一天的$\\frac{2}{3}$，第二天正好看了48页，这本图画书有多少页？____页",
-    "answer": "192",
+    "stem": "饭店买来面粉$\\frac{7}{8}$吨，用去这批面粉的$\\frac{3}{14}$，用去面粉多少吨？____吨",
+    "answer": "3/16",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$48\\div (1\\times \\frac{3}{8}\\times \\frac{2}{3})=192$",
-    "ref": "ape:361952"
+    "explain": "列式：$\\frac{7}{8}\\times \\frac{3}{14}=\\frac{3}{16}$",
+    "ref": "ape:655727"
    },
    {
     "id": "a71",
     "type": "fill",
-    "stem": "商店售出2筐橙子，每筐24千克，占运来水果总数的$\\frac{3}{11}$，售出的苹果占水果总数的$\\frac{1}{4}$，售出的苹果多少千克？____千克",
-    "answer": "44",
+    "stem": "小伟家果园的占地面积是$\\frac{3}{4}$公顷，其中的$\\frac{1}{3}$种的是梨树，梨树占地多少公顷？____公顷",
+    "answer": "1/4",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$24\\times 2\\div \\frac{3}{11}\\times \\frac{1}{4}=44$",
-    "ref": "ape:529734"
+    "explain": "列式：$\\frac{3}{4}\\times \\frac{1}{3}=\\frac{1}{4}$",
+    "ref": "ape:883665"
    },
    {
     "id": "a72",
     "type": "fill",
-    "stem": "甲、乙两堆货物，甲堆货物的$\\frac{1}{4}$与乙堆货物的$\\frac{3}{5}$相等，已知甲堆货物重240千克，乙堆货物重多少千克？____千克",
-    "answer": "100",
+    "stem": "一条彩带长$\\frac{8}{5}$m。需用这条彩带的$\\frac{3}{8}$装饰黑板，装饰黑板需要彩带多少米？____米",
+    "answer": "3/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$240\\times 1\\div (\\frac{3}{5}\\div \\frac{1}{4})=100$",
-    "ref": "ape:938283"
+    "explain": "列式：$\\frac{8}{5}\\times \\frac{3}{8}=\\frac{3}{5}$",
+    "ref": "ape:924717"
    },
    {
     "id": "a73",
     "type": "fill",
-    "stem": "一艘客轮和一艘货轮从甲乙两个码头同时相对开出，当客轮行了全程的$\\frac{3}{7}$时，货轮行了36千米，当客轮到达乙码头时，货轮行了全程的$\\frac{7}{10}$。甲乙两个码头相距多少千米？____千米",
-    "answer": "120",
+    "stem": "一个饮料瓶能装$\\frac{7}{10}$升的橙汁，小明一次喝了这瓶橙汁的$\\frac{5}{14}$，小明一次喝了多少升橙汁？____升",
+    "answer": "1/4",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$36\\div (\\frac{3}{7}\\times \\frac{7}{10})=120$",
-    "ref": "ape:1224051"
+    "explain": "列式：$\\frac{7}{10}\\times \\frac{5}{14}=\\frac{1}{4}$",
+    "ref": "ape:758335"
    },
    {
     "id": "a74",
     "type": "fill",
-    "stem": "汽车以每小时75千米的速度从甲地开往乙地，$\\frac{2}{3}$小时行了全程的$\\frac{2}{5}$。照这样计算，行完全程共要多少小时？____小时",
-    "answer": "5/3",
+    "stem": "一个平行四边形的底是$\\frac{4}{15}$米，底边上的高是$\\frac{5}{8}$米，这个平行四边形的面积是多少平方米？____平方米",
+    "answer": "1/6",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$75\\times \\frac{2}{3}\\div \\frac{2}{5}\\div 75=\\frac{5}{3}$",
-    "ref": "ape:1154525"
+    "explain": "列式：$\\frac{4}{15}\\times \\frac{5}{8}=\\frac{1}{6}$",
+    "ref": "ape:489776"
    },
    {
     "id": "a75",
     "type": "fill",
-    "stem": "一个三角形的面积是$\\frac{7}{5}$平方分米，底是$\\frac{1}{2}$分米，高是多少厘米？____厘米",
-    "answer": "56",
+    "stem": "平行四边形的底是$\\frac{5}{3}$米，高是底的$\\frac{3}{4}$，高是多少米？____米",
+    "answer": "5/4",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{7}{5}\\times 2\\div \\frac{1}{2}\\times 10=56$",
-    "ref": "ape:27518"
+    "explain": "列式：$\\frac{5}{3}\\times \\frac{3}{4}=\\frac{5}{4}$",
+    "ref": "ape:125935"
    },
    {
     "id": "a76",
     "type": "fill",
-    "stem": "六沙果园有橙园$\\frac{5}{8}$公顷，占果园总面积的$\\frac{1}{4}$，果园总面积有多少平方米？____平方米",
-    "answer": "25000",
+    "stem": "修路队要抢修一段长$\\frac{18}{25}$千米的公路，已经完成了全长的$\\frac{5}{9}$，抢修了多少千米？____千米",
+    "answer": "2/5",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{5}{8}\\div \\frac{1}{4}\\times 10000=25000$",
-    "ref": "ape:1224579"
+    "explain": "列式：$\\frac{18}{25}\\times \\frac{5}{9}=\\frac{2}{5}$",
+    "ref": "ape:629635"
    },
    {
     "id": "a77",
     "type": "fill",
-    "stem": "甲仓库有货物700吨，从甲仓库运出$\\frac{2}{3}$，运出的货物刚好是乙仓库的一半，如果从乙仓库运出$\\frac{3}{8}$，应运出多少吨？____吨",
-    "answer": "350",
+    "stem": "$\\frac{9}{10}$kg的$\\frac{1}{3}$是多少千克？____千克",
+    "answer": "3/10",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$700\\times \\frac{2}{3}\\times 2\\times \\frac{3}{8}=350$",
-    "ref": "ape:998315"
+    "explain": "列式：$\\frac{9}{10}\\times \\frac{1}{3}=\\frac{3}{10}$",
+    "ref": "ape:1022275"
    },
    {
     "id": "a78",
     "type": "fill",
-    "stem": "乐乐家所在小区有一块长52米、宽46米的长方形草坪，预计明年将草坪的长扩大到原来的$\\frac{9}{5}$倍，宽扩大到原来的$\\frac{3}{2}$倍，扩大后的草坪面积是多少平方米？____平方米",
-    "answer": "6458.4",
+    "stem": "甲是乙的$\\frac{5}{6}$，如果乙是$\\frac{5}{6}$米，那么甲是多少米？____米",
+    "answer": "25/36",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$52\\times \\frac{9}{5}\\times 46\\times \\frac{3}{2}=6458.4$",
-    "ref": "ape:520995"
+    "explain": "列式：$\\frac{5}{6}\\times \\frac{5}{6}=\\frac{25}{36}$",
+    "ref": "ape:656559"
    },
    {
     "id": "a79",
     "type": "fill",
-    "stem": "食堂有一批面粉，蒸馒头用去$\\frac{1}{4}$吨，正好是做面条的$\\frac{2}{3}$，做面条用去的面粉是做糕点的$\\frac{3}{5}$，做糕点用去面粉多少千克？____千克",
-    "answer": "625",
+    "stem": "一根竹竿长$\\frac{15}{6}$米，这根竹竿的$\\frac{3}{5}$长是多少米？____米",
+    "answer": "3/2",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{1}{4}\\div \\frac{2}{3}\\div \\frac{3}{5}\\times 1000=625$",
-    "ref": "ape:56817"
+    "explain": "列式：$\\frac{15}{6}\\times \\frac{3}{5}=\\frac{3}{2}$",
+    "ref": "ape:219264"
    },
    {
     "id": "a80",
     "type": "fill",
-    "stem": "一个三角形的底是$\\frac{4}{7}$米，高是底的$\\frac{3}{4}$，这个三角形的面积是多少平方米？____平方米",
-    "answer": "6/49",
+    "stem": "一种大豆每千克含油$\\frac{4}{25}$千克，$\\frac{5}{8}$千克这样的大豆含油多少千克？____千克",
+    "answer": "1/10",
     "answerKind": "number",
-    "difficulty": 2,
+    "difficulty": 1,
     "src": "练习题库",
-    "explain": "列式：$\\frac{4}{7}\\times \\frac{4}{7}\\times \\frac{3}{4}\\div 2=\\frac{6}{49}$",
-    "ref": "ape:592034"
+    "explain": "列式：$\\frac{4}{25}\\times \\frac{5}{8}=\\frac{1}{10}$",
+    "ref": "ape:163751"
    }
   ],
   "g6au01p03": [
@@ -1386,6 +1386,17 @@
    {
     "id": "a126",
     "type": "fill",
+    "stem": "一本书280页，小华第一天看了这本书的$\\frac{1}{7}$，第二天看的页数是第一天的$\\frac{5}{4}$倍，小华第二天看了多少页？____页",
+    "answer": "50",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$280\\times \\frac{1}{7}\\times \\frac{5}{4}=50$",
+    "ref": "ape:1085157"
+   },
+   {
+    "id": "a127",
+    "type": "fill",
     "stem": "一块长方形的地，长为80米，宽比长少$\\frac{1}{4}$，这块地的面积是多少平方米？____平方米",
     "answer": "4800",
     "answerKind": "number",
@@ -1395,7 +1406,7 @@
     "ref": "ape:1128697"
    },
    {
-    "id": "a127",
+    "id": "a128",
     "type": "fill",
     "stem": "一个等腰三角形的周长是20分米，它的底边长是周长的$\\frac{1}{5}$，它的一条腰长是多少分米？____分米",
     "answer": "8",
@@ -1406,7 +1417,7 @@
     "ref": "ape:566098"
    },
    {
-    "id": "a128",
+    "id": "a129",
     "type": "fill",
     "stem": "一个植树队三月份计划植树3000棵，上半月完成了计划的$\\frac{3}{5}$，下半月完成了计划的$\\frac{7}{10}$。这个植树队三月份比计划多植树多少棵？____棵",
     "answer": "900",
@@ -1417,7 +1428,7 @@
     "ref": "ape:877581"
    },
    {
-    "id": "a129",
+    "id": "a130",
     "type": "fill",
     "stem": "一块木板长4米，宽是长的$\\frac{9}{16}$。这块木板的面积是多少平方米？____平方米",
     "answer": "9",
@@ -1428,7 +1439,7 @@
     "ref": "ape:816563"
    },
    {
-    "id": "a130",
+    "id": "a131",
     "type": "fill",
     "stem": "少年宫合唱兴趣小组男生人数占总人数的$\\frac{2}{5}$。已知女生有36人，男生有多少人？____人",
     "answer": "24",
@@ -1439,7 +1450,7 @@
     "ref": "ape:1182169"
    },
    {
-    "id": "a131",
+    "id": "a132",
     "type": "fill",
     "stem": "一根铁丝的$\\frac{4}{5}$是8米，这根铁丝的一半是多少米？____米",
     "answer": "5",
@@ -1450,7 +1461,7 @@
     "ref": "ape:838137"
    },
    {
-    "id": "a132",
+    "id": "a133",
     "type": "fill",
     "stem": "甲乙两地相距380千米，一列动力火车从甲站出发行驶了全程的$\\frac{5}{19}$，离乙地还有多少千米？____千米",
     "answer": "280",
@@ -1461,7 +1472,18 @@
     "ref": "ape:630812"
    },
    {
-    "id": "a133",
+    "id": "a134",
+    "type": "fill",
+    "stem": "学校图书室有连环画450本。故事书的本数是连环画的$\\frac{4}{5}$，又是科技书的$\\frac{1}{5}$，图书室有科技书多少本？____本",
+    "answer": "1800",
+    "answerKind": "number",
+    "difficulty": 2,
+    "src": "练习题库",
+    "explain": "列式：$450\\times \\frac{4}{5}\\div \\frac{1}{5}=1800$",
+    "ref": "ape:1074275"
+   },
+   {
+    "id": "a135",
     "type": "fill",
     "stem": "小红看一本120页的故事书，第一天看了40页，第二天看了余下的$\\frac{1}{4}$。小红还有多少页故事书没有看？____页",
     "answer": "60",
@@ -1472,7 +1494,7 @@
     "ref": "ape:947463"
    },
    {
-    "id": "a134",
+    "id": "a136",
     "type": "fill",
     "stem": "长方形的地，长42米宽是长的$\\frac{5}{7}$，这块地的面积是多少平方米？____平方米",
     "answer": "1260",
@@ -1483,7 +1505,7 @@
     "ref": "ape:39300"
    },
    {
-    "id": "a135",
+    "id": "a137",
     "type": "fill",
     "stem": "一本故事书有260页，一本科技书的页数比故事书多$\\frac{2}{5}$，这本科技书有多少页？____页",
     "answer": "364",
@@ -1494,7 +1516,7 @@
     "ref": "ape:467951"
    },
    {
-    "id": "a136",
+    "id": "a138",
     "type": "fill",
     "stem": "明明打一份16000字的稿件，第一天打了总数的$\\frac{1}{4}$，第二天打了余下的$\\frac{2}{5}$。第二天打了多少个字？____个",
     "answer": "4800",
@@ -1505,7 +1527,7 @@
     "ref": "ape:1145009"
    },
    {
-    "id": "a137",
+    "id": "a139",
     "type": "fill",
     "stem": "六年五班有男生35人，女生37人。已知六年五班人数的$\\frac{5}{6}$比六年一班的人数少9人。六年一班有多少人？____人",
     "answer": "69",
@@ -1516,18 +1538,7 @@
     "ref": "ape:530229"
    },
    {
-    "id": "a138",
-    "type": "fill",
-    "stem": "同学们为班级图书角捐书，故事书有126本，文艺书是故事书的$\\frac{5}{6}$，科技书比文艺书多$\\frac{1}{3}$，捐的科技书比文艺书多多少本？____本",
-    "answer": "35",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$126\\times \\frac{5}{6}\\times \\frac{1}{3}=35$",
-    "ref": "ape:53592"
-   },
-   {
-    "id": "a139",
+    "id": "a140",
     "type": "fill",
     "stem": "一辆汽车在公路上行驶，行了全长的$\\frac{1}{4}$，离中点还有14千米，行了多少千米？____千米",
     "answer": "14",
@@ -1536,17 +1547,6 @@
     "src": "练习题库",
     "explain": "列式：$14\\div (\\frac{1}{2}-\\frac{1}{4})\\times \\frac{1}{4}=14$",
     "ref": "ape:1167703"
-   },
-   {
-    "id": "a140",
-    "type": "fill",
-    "stem": "甲仓库比乙仓库多存粮20吨。如果把甲仓库所存粮食的$\\frac{1}{5}$运进乙仓库，那么两个仓库存粮的数量相等。甲仓库存粮多少吨？____吨",
-    "answer": "50",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$20\\div (\\frac{1}{5}\\times 2)=50$",
-    "ref": "ape:102009"
    },
    {
     "id": "a141",
