@@ -56,10 +56,14 @@ export function genFromTemplate(t, rnd = Math.random, tries = 400) {
       for (const [name, expr] of Object.entries(t.let || {})) scope[name] = limited(String(expr), scope);
       if (t.where) { const ok = limited(String(t.where), scope); if (!ok || (ok.valueOf && !ok.valueOf())) continue; }
       // {名字} 原样；{名字:tex} 写成分数线；{名字:abs} 绝对值（自己写正负号时用）
-      const fill = str0 => str0.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)(?::(tex|abs))?\}/g, (m, nm, f, off, str) => {
+      // {名字:c} 当系数写（1 不写、-1 只写负号）；{名字:+} 当加上的一项写（+3、-3，0 整项不写）；{名字:cn} 写成汉字（1~10）
+      const fill = str0 => str0.replace(/\{([a-zA-Z_][a-zA-Z0-9_]*)(?::(tex|abs|c|\+|cn))?\}/g, (m, nm, f, off, str) => {
         if (!(nm in scope)) throw new Error('unknown placeholder ' + nm);
         let v = scope[nm];
         if (f === 'abs') v = math.abs(v);
+        if (f === 'c') { const t0 = texOf(v); return t0 === '1' ? '' : t0 === '-1' ? '-' : t0; }
+        if (f === '+') { const t0 = texOf(v); return t0 === '0' ? '' : t0.startsWith('-') ? t0 : '+' + t0; }
+        if (f === 'cn') { const k = Number(valueToString(v)); return '零一二三四五六七八九十'[k] ?? String(k); }
         const s = f === 'tex' ? texOf(v) : display(v);
         if (s.startsWith('-') && /[+\-×÷*·]$/.test(str.slice(0, off).trimEnd())) return `(${s})`;
         return s;
