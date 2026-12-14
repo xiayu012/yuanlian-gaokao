@@ -4,7 +4,6 @@ import { useRouter } from 'next/navigation';
 import { useApp, logEvent } from '@/lib/store';
 import { createPlacement, placementNext, placementRecord, applyPlacement, markSeen, nextLesson } from '@/lib/engine.mjs';
 import { makeItem, Question } from '@/components/Practice';
-import { gradeTerm } from '@/lib/labels';
 import { Progress, BottomBar, Loading } from '@/components/ui';
 
 // 自适应定级：在课程序列上二分查找"第一个还没掌握的单元"
@@ -45,7 +44,7 @@ export default function Placement() {
   if (result !== null) {
     // 起点 = 系统排的第一节新课（基础课都会了就是高考题型课）
     const p = result.nl;
-    const where = p ? (p.kind === 'type' ? `高考题型 · ${p.title}` : `${gradeTerm(p.unit)} · ${p.unit.title}`) : '全部学完了';
+    const where = p ? (p.kind === 'type' ? `高考题型 · ${p.title}` : p.title) : '全部学完了';
     return (
       <div className="center">
         <div className="line">起点</div>

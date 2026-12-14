@@ -9,6 +9,7 @@ import Practice from '@/components/Practice';
 import { Progress, BottomBar, Loading } from '@/components/ui';
 import { isDev } from '@/lib/clock.mjs';
 import { setChatCtx } from '@/lib/chatctx';
+import { cleanVideoTitle, videoFits } from '@/lib/vtitle.mjs';
 
 // 一节课（讲解 → 视频 → 练习到掌握）。onNext：学会后去哪
 export function LessonLoader({ pid, onNext }) {
@@ -109,7 +110,9 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need }) {
   useEffect(() => {
     let on = true;
     loadResources(unitId).then(async r => {
-      const items = (r.items || []).filter(it => !it.pid || it.pid === pid);
+      const items = (r.items || [])
+        .filter(it => (!it.pid || it.pid === pid) && (it.type !== 'video' || videoFits(it.title, pid)))
+        .map(it => ({ ...it, raw: it.title, title: cleanVideoTitle(it.title, p.title) }));
       items.sort((a, b) => (a.pid ? 0 : 1) - (b.pid ? 0 : 1) || (a.rank ?? 99) - (b.rank ?? 99));
       let ordered = items;
       if (items.length > 1 && !isDev()) {

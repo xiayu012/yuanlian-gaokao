@@ -1,4 +1,5 @@
 // Bundle content/ into public/content/ for the app: graph.json (index) + u/<unit>.json (full) + r/<unit>.json (resources).
+import { mapLayout } from './map-layout.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 const root = path.dirname(path.dirname(new URL(import.meta.url).pathname));
@@ -55,7 +56,8 @@ for (const u of skeleton) {
     return g;
   });
   np += points.length; nq += points.reduce((s, p) => s + p.nq, 0);
-  graph.units.push({ ...u, points });
+  // 学生看不到年级：标题里给编者看的“（初中）”“（高中）”去掉
+  graph.units.push({ ...u, title: u.title.replace(/[（(](小学|初中|高中)[)）]/g, ''), points });
   fs.writeFileSync(path.join(out, 'u', u.id + '.json'), JSON.stringify(d));
   const rf = path.join(resDir, u.id + '.json');
   if (fs.existsSync(rf)) fs.copyFileSync(rf, path.join(out, 'r', u.id + '.json'));
@@ -63,5 +65,7 @@ for (const u of skeleton) {
 // 计算专项（每天一组短计算）：单独一个文件，不进主线
 const calcF = path.join(root, 'content/calc.json');
 if (fs.existsSync(calcF)) { try { JSON.parse(fs.readFileSync(calcF, 'utf8')); fs.copyFileSync(calcF, path.join(out, 'u', 'calc.json')); graph.calc = 1; } catch (e) { console.warn(`skip calc.json: ${e.message}`); } }
+// 知识图谱的节点位置和连线（地图页只画学生自己走到的那一片）
+graph.map = mapLayout(graph.units);
 fs.writeFileSync(path.join(out, 'graph.json'), JSON.stringify(graph));
 console.log(`content: ${graph.units.length} units, ${np} points, ${nq} questions`);

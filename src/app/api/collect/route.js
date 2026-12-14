@@ -4,6 +4,7 @@ import path from 'node:path';
 import { waitUntil } from '@vercel/functions';
 import { q, hasDB, kvGet } from '@/lib/db.server';
 import { session, sign, UA, lessonLike } from '@/lib/bili.server';
+import { videoFits } from '@/lib/vtitle.mjs';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -25,7 +26,8 @@ async function biliSearch(keyword) {
   }));
 }
 // 口碑过滤：播放量、收藏率、时长合理、标题和知识点相关
-function goodVideo(v, kws) {
+function goodVideo(v, kws, pid) {
+  if (pid && !videoFits(v.title, pid)) return false;
   if (v.duration < 120 || v.duration > 3 * 3600 || lessonLike(v.title, v.duration)) return false;
   const rel = kws.some(k => k && v.title.includes(k));
   if (!rel) return false;
@@ -60,7 +62,7 @@ async function collectUnit(unit, dead = {}) {
   for (const p of unit.points) {
     const kws = [...new Set([p.title.replace(/[（(].*?[)）]/g, ''), ...(p.kw || [])])].filter(k => k.length >= 2).slice(0, 6);
     for (const q of [`人教版 ${g} 数学 ${p.title}`, `${p.title} ${g}数学 讲解`]) {
-      try { (await biliSearch(q)).filter(v => goodVideo(v, kws)).slice(0, 6).forEach(v => add(p.id, v, kws)); }
+      try { (await biliSearch(q)).filter(v => goodVideo(v, kws, p.id)).slice(0, 6).forEach(v => add(p.id, v, kws)); }
       catch (e) { errors.push(String(e.message || e)); }
       await new Promise(r => setTimeout(r, 700));
     }
@@ -69,7 +71,7 @@ async function collectUnit(unit, dead = {}) {
       if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
     }
   }
-  try { (await biliSearch(`人教版 ${g} 数学 ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')])).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
+  try { (await biliSearch(`人教版 ${g} 数学 ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')], unit.points?.[0]?.id || unit.id + 'p01')).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
   catch (e) { errors.push(String(e.message || e)); }
   // 默认排序：每个知识点内按口碑分数
   const by = {};
@@ -103,7 +105,10 @@ export async function GET(req) {
   const only = url.searchParams.get('unit');
   const done = new Map((await q('SELECT unit, at FROM resources')).map(r => [r.unit, new Date(r.at).getTime()]));
   const stale = Date.now() - 30 * 864e5;
-  const pending = graph.units.filter(u => (only ? u.id === only : !done.has(u.id) || done.get(u.id) < stale));
+  // empty=1：只补体检后一个视频都不剩的单元
+  const empty = url.searchParams.get('empty') === '1';
+  const noVid = empty ? new Set((await q("SELECT unit FROM resources r WHERE NOT EXISTS (SELECT 1 FROM jsonb_array_elements(r.data->'items') it WHERE it->>'type' = 'video')")).map(r => r.unit)) : null;
+  const pending = graph.units.filter(u => (only ? u.id === only : empty ? noVid.has(u.id) : !done.has(u.id) || done.get(u.id) < stale));
   const out = [];
   const dead = (await kvGet('vcheck:state'))?.dead || {}; // 体检判过放不了/不是讲课的，不再收回来
   for (const unit of pending) {
@@ -123,7 +128,7 @@ export async function GET(req) {
   const chain = (+url.searchParams.get('chain') || 0) + 1;
   if (!only && left > 0 && !blocked && chain <= 300 && process.env.VERCEL_PROJECT_PRODUCTION_URL && process.env.CRON_SECRET) {
     // 只负责把下一批叫起来，不等它跑完（等的话会被本函数的时限一起掐掉）
-    waitUntil(fetch(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}/gaokao/api/collect?chain=${chain}`, { headers: { authorization: `Bearer ${process.env.CRON_SECRET}` }, signal: AbortSignal.timeout(8000) }).catch(() => {}));
+    waitUntil(fetch(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}/gaokao/api/collect?chain=${chain}${empty ? '&empty=1' : ''}`, { headers: { authorization: `Bearer ${process.env.CRON_SECRET}` }, signal: AbortSignal.timeout(8000) }).catch(() => {}));
   }
   return NextResponse.json({ ran: out, left, chain });
 }

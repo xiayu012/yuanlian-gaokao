@@ -271,3 +271,35 @@ body.hs .fb-mark { font-size: 40px; }
 .pc { display: flex; flex-direction: column; align-items: center; border-radius: 8px; padding: 6px 0; font-size: 12px; background: var(--soft); color: var(--mute); }
 .pc b { font-size: 14px; color: var(--ink); }
 .pc.ok { background: #e7f4ee; } .pc.part { background: #fdf3e1; } .pc.no { background: #fbe9e7; }
+
+/* 知识图谱：整屏画布，节点连线，可拖动缩放 */
+.kmap { position: fixed; top: 56px; left: 0; right: 0; bottom: 0; background: var(--page); overflow: hidden; }
+.kmap-svg { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+.kmap-svg .e { stroke: #c9d3ce; stroke-width: 1.4; }
+.kmap-svg .e.f { stroke: #e3e8e5; stroke-dasharray: 3 4; }
+.kmap-svg .n { cursor: pointer; }
+.kmap-svg .n circle { fill: #fff; stroke: #c9d3ce; stroke-width: 2; }
+.kmap-svg .n.mastered circle { fill: var(--g); stroke: var(--g); }
+.kmap-svg .n.placed circle { fill: #8fc5b2; stroke: #8fc5b2; }
+.kmap-svg .n.learning circle { fill: #ffe7a6; stroke: #d9a521; }
+.kmap-svg .n.next circle { fill: #fff; stroke: var(--g2); stroke-dasharray: 3 2.5; }
+.kmap-svg .n.cur circle { fill: var(--g2); stroke: #fff; stroke-width: 3; }
+.kmap-svg .n.cur .halo { fill: var(--g3); stroke: none; animation: kpulse 1.8s ease-in-out infinite; }
+.kmap-svg .n.ghost { cursor: default; }
+.kmap-svg .n.ghost circle { fill: #e9eeeb; stroke: none; }
+.kmap-svg .n.sel circle { stroke: var(--ink); stroke-width: 2.5; }
+.kmap-svg text { font-size: 11px; fill: var(--ink); paint-order: stroke; stroke: var(--page); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.kmap-svg .n.cur text { font-weight: 600; font-size: 12px; }
+@keyframes kpulse { 0%, 100% { opacity: .9; } 50% { opacity: .35; } }
+.kmap-leg { position: absolute; top: 8px; left: 0; right: 0; display: flex; justify-content: center; gap: 16px; font-size: 13px; color: var(--mute); pointer-events: none; z-index: 2; }
+.kmap-leg span { display: inline-flex; align-items: center; gap: 6px; }
+.kmap-leg .d { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 2px solid; }
+.kmap-leg .d.mastered { background: var(--g); border-color: var(--g); }
+.kmap-leg .d.learning { background: #ffe7a6; border-color: #d9a521; }
+.kmap-leg .d.next { background: #fff; border-color: var(--g2); border-style: dashed; }
+.kmap-ctl { position: absolute; right: 12px; bottom: calc(16px + var(--safe-b)); display: flex; flex-direction: column; gap: 8px; z-index: 2; }
+.kmap-ctl button { border: 0; border-radius: 20px; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.12); padding: 8px 14px; font-size: 14px; cursor: pointer; }
+.kmap-card { position: absolute; left: 12px; right: 12px; bottom: calc(16px + var(--safe-b)); max-width: 420px; margin: 0 auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,.12); padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px; z-index: 3; }
+.kmap-st { grid-column: 1; font-size: 13px; color: var(--mute); line-height: 1.3; }
+.kmap-t { grid-column: 1; font-size: 16px; font-weight: 600; line-height: 1.4; }
+.kmap-go { grid-column: 2; grid-row: 1 / span 2; background: var(--g); color: #fff; border-radius: 12px; padding: 10px 16px; font-size: 15px; }
