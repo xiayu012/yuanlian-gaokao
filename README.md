@@ -12,7 +12,7 @@
 
 ## 内容
 - `content/skeleton.json`：143 个单元（人教版目录）。`content/units/*.json`：512 个知识点、3711 道题（答案经 SymPy 复核）、760 个题目模板（答案由代码计算）。
-- `content/resources/*.json`：外部资源链接（B 站讲解视频、百度百科），由 `/api/collect` 收集，按播放量、收藏率、相关度默认排序。
+- `content/resources/*.json`：外部资源链接（B 站讲解视频、百度百科），按播放量、收藏率、相关度默认排序。`/api/collect` 已写好但还没运行过（自动抓取需要 xia 点头），所以目前没有收录任何外部资源。
 - 校验：`npm run validate`；模拟学生：`npm run simulate`。
 
 ## 部署
