@@ -217,7 +217,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       {hs && (
         <div className="qmeta">
           <span className="ql">{meta.label || ''}</span>
-          {!meta.noPts && <span className="qv">{pointsOf(item)} 分</span>}
+          {!meta.noPts && <span className="qv">{meta.pts ?? pointsOf(item)} 分</span>}
           {long && !res && <button type="button" className="qskip" onClick={skip}>先跳过</button>}
           <Timer t0={t0} stop={tEnd} onLong={() => setLong(true)} />
         </div>

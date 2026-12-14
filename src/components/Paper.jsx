@@ -7,7 +7,7 @@ import { useApp, loadUnit, logEvent } from '@/lib/store';
 import { recordAnswer, markSeen, known, unitOf, bandOf } from '@/lib/engine.mjs';
 import { pointKeys } from '@/lib/mathinput';
 import { fmtTime } from '@/lib/scoring.mjs';
-import { nowMs } from '@/lib/clock.mjs';
+import { nowMs, isDev } from '@/lib/clock.mjs';
 
 const LIMIT = 120 * 60 * 1000;
 // 新高考卷：题型、分值
@@ -31,14 +31,16 @@ async function buildPaper(st, graph) {
     if (!t) return;
     // 真题优先，其次没做过的，再按难度
     const w = (q.src ? 0 : 10) + (used.has(`${p.id}:${q.id}`) ? 20 : 0) + Math.random() * 3;
-    pool[t].push({ pid: p.id, qid: q.id, d: q.difficulty || 2, w });
+    pool[t].push({ pid: p.id, qid: q.id, d: q.difficulty || 2, w, src: q.src || '' });
   })));
   for (const k in pool) pool[k].sort((a, b) => a.w - b.w);
-  const taken = new Set(), out = [];
+  // 同一道真题的不同小问不放进同一套卷
+  const taken = new Set(), srcs = new Set(), out = [];
   for (const [t, pts] of SLOTS) {
-    const c = pool[t].find(x => !taken.has(`${x.pid}:${x.qid}`));
+    const c = pool[t].find(x => !taken.has(`${x.pid}:${x.qid}`) && !(x.src && srcs.has(x.src)));
     if (!c) continue;
-    taken.add(`${c.pid}:${c.qid}`); out.push({ pid: c.pid, qid: c.qid, t, pts, d: c.d });
+    taken.add(`${c.pid}:${c.qid}`); if (c.src) srcs.add(c.src);
+    out.push({ pid: c.pid, qid: c.qid, t, pts, d: c.d });
   }
   // 同一类题从易到难（和真卷一样，压轴在后）
   const order = Object.keys(KIND);
@@ -104,14 +106,14 @@ export default function Paper({ onDone }) {
     update(s => {
       markSeen(s, q.pid, q.qid);
       recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow });
-      s.paperRun.ans.push({ ok: ok ? 1 : 0, pts, ms: info.ms || 0, skip: info.skipped ? 1 : 0 });
+      s.paperRun.ans.push({ ok: ok ? 1 : 0, pts, ms: info.ms || 0, skip: info.skipped ? 1 : 0, at: Date.now() });
     });
     logEvent({ k: 'ans', pid: q.pid, q: q.qid, ok: ok ? 1 : 0, m: 'paper', ms: info.ms || 0, sc: pts });
   };
   return (
     <>
       <div className="paper-top"><span>第 {i + 1} / {run.qs.length} 题 · {KIND[q.t]}</span><span className="tm">剩 {fmtTime(Math.floor(left / 1000))}</span></div>
-      <Question item={item} exam onAnswer={onAnswer} meta={{ hs: true, label: item.src || '', noPts: false }} />
+      <Question item={item} exam onAnswer={onAnswer} meta={{ hs: true, label: item.src || '', pts: q.pts }} />
     </>
   );
 }
@@ -120,7 +122,10 @@ function PaperResult({ run, st, graph, update, onDone }) {
   const band = useMemo(() => bandOf(st, graph), []); // eslint-disable-line
   const total = run.qs.reduce((s, q) => s + q.pts, 0);
   const got = run.ans.reduce((s, a) => s + a.pts, 0);
-  const used = (run.end || run.t0 + run.ans.reduce((s, a) => s + a.ms, 0)) - run.t0;
+  // 用时按真实时间算；开发者模式点“答对/答错”是模拟作答，按模拟用时算，和“选择填空用了几分钟”对得上
+  const sumMs = run.ans.reduce((s, a) => s + a.ms, 0);
+  const last = run.ans.reduce((m, a) => Math.max(m, a.at || 0), 0);
+  const used = run.end ? run.end - run.t0 : isDev() ? sumMs : (last || run.t0 + sumMs) - run.t0;
   const smallN = run.qs.filter(q => q.t !== 'steps').length;
   const smallMs = run.ans.slice(0, smallN).reduce((s, a) => s + a.ms, 0);
   const target = SMALL_MIN[band] || 45;
