@@ -36,9 +36,12 @@ function goodVideo(v, kws, pid) {
 // 相关：标题里出现知识点名，或某个搜索短语的头一个词（“鸡兔同笼 假设法”里的“鸡兔同笼”）
 const norm = s => String(s || '').replace(/[～~—–\-至到]/g, '~').replace(/\s+/g, '');
 const heads = kws => kws.map(k => String(k).split(/\s+/)[0]).filter(k => k.length >= 2 && !/^(一|二|三|四|五|六|七|八|九)年级$|^高[一二三]$|^人教/.test(k));
+// 只靠核心词对上时（“搭配”“路线图”“方阵”这类词别处也常用），标题里还得看得出是数学课
+const MATHY = /数学|年级|小学|初中|高中|高[一二三]|初[一二三]|奥数|人教|北师|苏教|口算|算术|计算|速算|讲解|精讲|例题|习题|真题|应用题|解题|题型|考点|知识点|课堂|课程|网课|公开课|优质课|动画|学霸|同步|预习|复习|期末|期中|中考|高考|向量|几何|函数|方程/;
 function relevant(title, kws) {
   const t = norm(title);
-  return kws.some(k => k && t.includes(norm(k))) || heads(kws).some(h => t.includes(norm(h)));
+  if (kws.some(k => k && t.includes(norm(k)))) return true;
+  return MATHY.test(title) && heads(kws).some(h => t.includes(norm(h)));
 }
 const vscore = (v, kws) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) + (v.title.includes('人教') ? 0.5 : 0) + kws.filter(k => v.title.includes(k)).length * 0.3;
 
@@ -73,7 +76,7 @@ async function collectUnit(unit, dead = {}) {
       catch (e) { errors.push(String(e.message || e)); }
       await new Promise(r => setTimeout(r, 700));
     }
-    for (const term of [...new Set([...kws.filter(k => !/\s/.test(k)), ...heads(kws)])].slice(0, 3)) {
+    for (const term of kws.filter(k => !/\s/.test(k)).slice(0, 3)) {
       const u = await baike(term);
       if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
     }

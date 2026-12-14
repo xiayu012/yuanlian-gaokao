@@ -67,7 +67,7 @@ const STAGE_OF = [
 export function stageOfPid(pid) { const g = +String(pid).match(/^g(\d+)/)?.[1]; return g <= 6 ? 'p' : g <= 9 ? 'm' : 'h'; }
 export function videoFits(title, pid) {
   const t = String(title || '');
-  if (/物理|化学|生物|电路|测绘|CASS|【C】|C语言|编程|Python|Excel/i.test(t)) return false;
+  if (/物理|化学|生物|电路|测绘|CASS|【C】|C语言|编程|Python|Excel|公务员|行测|考公|事业编|线代|线性代数|行列式|临床/i.test(t)) return false;
   const said = STAGE_OF.filter(([, re]) => re.test(t)).map(([k]) => k);
   if (!said.length) return true;
   const me = stageOfPid(pid);
