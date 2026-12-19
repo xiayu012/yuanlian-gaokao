@@ -135,7 +135,7 @@ export default function Paper({ onDone, real = null }) {
         (item.m || []).forEach((m, j) => { const r = recordMethod(s, m, ok, { main: j === 0 }); if (!ok && j === 0) r.wq = item.id; });
       } else {
         markSeen(s, q.pid, q.qid);
-        recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow });
+        recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow, book: true, graph });
       }
       s.paperRun.ans.push({ ok: ok ? 1 : 0, pts, ms: info.ms || 0, skip: info.skipped ? 1 : 0, at: Date.now() });
     });

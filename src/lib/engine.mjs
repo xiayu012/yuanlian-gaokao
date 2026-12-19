@@ -53,48 +53,49 @@ function bkt(pL, correct, guess) {
 // 记录一次作答。mode: learn | review | challenge | placement
 // slow：答对了但明显超时（还不够熟）——算对，但证据弱、不延长间隔。qid：题目 id（错题重做用）。unit+src：真题作答（校准预测分）
 export const REDO_DAYS = [3, 21, 90];
-export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = nowMs(), slow = false, qid = null, src = false } = {}) {
+// book：答错要不要进错题本。上课学新知识时答错是学习的一部分，学会以后靠间隔复习检验，不再进错题本（否则错题重做会挤掉新课）；
+// 难题、整卷、复习里答错（以为会了其实不会）才进错题本。graph：给了就把复习的功劳分给前置知识点（见 implicitCredit）
+export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', now = nowMs(), slow = false, qid = null, src = false, book = mode !== 'learn', graph = null } = {}) {
   const r = rec(st, pid);
   if (slow && correct) guess = Math.max(guess, 0.5);
   r.n++; if (correct) { r.ok++; if (!slow) r.run++; } else r.run = 0;
   r.last = now;
   if (src) { const re = (st.real = st.real || {}); const u = unitOf(pid); const x = re[u] || (re[u] = { n: 0, ok: 0 }); x.n++; if (correct) x.ok++; }
-  if (mode !== 'placement' && mode !== 'redo' && !correct) {
+  if (mode !== 'placement' && mode !== 'redo' && !correct && book) {
     const w = (st.wrong = st.wrong || {});
     w[pid] = { due: now + REDO_DAYS[0] * DAY, k: 0, run: 0, q: qid };
   }
   if (mode === 'redo') {
     // 错题闭卷重做：连对两次才过关，间隔 3 天 → 3 周 → 3 个月，三关都过就移出错题本
     r.pL = bkt(r.pL, correct, guess);
-    const w = st.wrong?.[pid];
-    if (w) {
-      if (correct) {
-        w.run++;
-        if (w.run >= 2) { w.k++; w.run = 0; if (w.k >= REDO_DAYS.length) delete st.wrong[pid]; else w.due = now + REDO_DAYS[w.k] * DAY; }
-      } else { w.k = 0; w.run = 0; w.due = now + REDO_DAYS[0] * DAY; if (qid) w.q = qid; }
-    }
+    redoStep(st, pid, correct, now, qid);
   } else if (mode === 'review') {
     const k = r.rv?.k ?? 0;
     if (correct && slow) {
       r.pL = Math.min(0.995, bkt(r.pL, true, guess));
       r.rv = { k, due: now + INTERVALS[k] * DAY };
     } else if (correct) {
+      // 复习时这个点做对了：错题本里同一个点也算过了一次（不然错题越积越多，复习和重做重复考同一个点）
+      if (st.wrong?.[pid] && st.wrong[pid].due <= now + 7 * DAY) redoStep(st, pid, true, now);
       const nk = Math.min(k + 1, INTERVALS.length - 1);
       r.rv = { k: nk, due: now + INTERVALS[nk] * DAY };
       r.pL = Math.min(0.995, bkt(r.pL, true, guess));
       if (r.s === 'placed' && nk >= 2) { r.s = 'mastered'; r.masteredAt = r.masteredAt || now; }
+      if (graph) implicitCredit(st, graph, pid, now);
     } else {
       r.misses = (r.misses || 0) + 1;
       r.pL = bkt(r.pL, false, guess) * 0.8;
       r.rv = { k: 0, due: now + INTERVALS[0] * DAY };
       // 定级时以为会、复习发现不会：退回主线重学（这就是"随时重新定级"）
-      if (r.pL < 0.6) { r.s = 'learning'; r.rv = null; }
+      // 退回主线重学时，错题本里这个点就不用再单独重做了（新课会重新教、重新练）
+      if (r.pL < 0.6) { r.s = 'learning'; r.rv = null; if (st.wrong) delete st.wrong[pid]; }
     }
   } else {
     r.pL = bkt(r.pL, correct, guess);
     if (r.s === 'new') r.s = 'learning';
     if (r.s === 'learning' && r.pL >= MASTERED_AT && r.n >= 3 && r.run >= 2) {
       r.s = 'mastered'; r.masteredAt = now; r.rv = { k: 0, due: now + INTERVALS[0] * DAY };
+      if (graph) implicitCredit(st, graph, pid, now);
     }
   }
   touchStreak(st, now);
@@ -103,6 +104,33 @@ export function recordAnswer(st, pid, correct, { guess = 0.05, mode = 'learn', n
   return r;
 }
 
+// 做对一个靠后的知识点，等于顺带复习了它用到的前置知识点（Math Academy 的“隐式复习”思路）：
+// 前两层前置里快到期（两天内）的复习往后推一档，不用再单独出题。最多顺带 12 个，免得一次推太多。
+export function implicitCredit(st, graph, pid, now = nowMs()) {
+  const seen = new Set([pid]);
+  let front = [pid], n = 0;
+  for (let depth = 0; depth < 2 && n < 12; depth++) {
+    const nx = [];
+    for (const q of front) for (const pr of prereqsOf(graph, q)) {
+      if (seen.has(pr)) continue; seen.add(pr); nx.push(pr);
+      const r = st.pts[pr];
+      if (!r?.rv || !(r.s === 'mastered' || r.s === 'placed') || r.rv.due > now + 2 * DAY) continue;
+      const nk = Math.min(r.rv.k + 1, INTERVALS.length - 1);
+      r.rv = { k: nk, due: now + INTERVALS[nk] * DAY }; r.imp = (r.imp || 0) + 1;
+      if (++n >= 12) break;
+    }
+    front = nx;
+  }
+  return n;
+}
+function redoStep(st, pid, correct, now, qid = null) {
+  const w = st.wrong?.[pid];
+  if (!w) return;
+  if (correct) {
+    w.run++;
+    if (w.run >= 2) { w.k++; w.run = 0; if (w.k >= REDO_DAYS.length) delete st.wrong[pid]; else w.due = now + REDO_DAYS[w.k] * DAY; }
+  } else { w.k = 0; w.run = 0; w.due = now + REDO_DAYS[0] * DAY; if (qid) w.q = qid; }
+}
 export function dayKey(t) { const d = new Date(t + 8 * 3600000); return d.toISOString().slice(0, 10); } // 北京时间
 function touchStreak(st, now) {
   const k = dayKey(now), s = st.streak;
@@ -311,6 +339,7 @@ export function markSeen(st, pid, itemId) {
 // 学生只点"继续"。今天的计划：错题重做 → 到期复习（交错、每天最多 10 题）→ 计算（高中每天一组）→ 一节新课 → 一道难题 →
 // "今天的任务完成了"（只出现一次）→ 之后继续上新课。新课学完了（或高三）进入一轮/二轮/三轮。
 export const REVIEWS_PER_DAY = 10;
+export const REDO_BEFORE = 3, REVIEW_BEFORE = 5; // 新课前最多先做几道错题、几道复习
 export function dayState(st, now = nowMs()) {
   const k = dayKey(now);
   if (!st.day || st.day.k !== k) st.day = { k, rv: 0, calc: 0, les: 0, ch: 0, done: 0, ph: 0, paper: 0 };
@@ -385,7 +414,7 @@ function unitsKnown(st, graph) {
   return out;
 }
 // 挑下一个要练的方法：到期的错型 > 到期复习 > 还不熟的（按分值×高考出现频率排，单元交错）
-export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = null, avoidUnit = null } = {}) {
+export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = null, avoidUnit = null, avoidMids = null } = {}) {
   if (!real?.methods?.length) return null;
   const ku = unitsKnown(st, graph);
   const gradeOf = Object.fromEntries(graph.units.map(u => [u.id, u.grade]));
@@ -395,7 +424,8 @@ export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = nu
   const pool = real.methods.filter(ok);
   if (!pool.length) return null;
   const M = st.meth || {};
-  const notLast = list => list.find(m => !avoidUnit || m.u !== avoidUnit) || list[0];
+  // 交错练：今天刚练过的方法和上一题的单元先避开（有别的可选时）
+  const notLast = list => list.find(m => (!avoidUnit || m.u !== avoidUnit) && !avoidMids?.has(m.id)) || list.find(m => !avoidMids?.has(m.id)) || list[0];
   const wrong = pool.filter(m => M[m.id]?.w && M[m.id].due <= now).sort((a, b) => M[a.id].due - M[b.id].due);
   if (wrong.length) return { mid: notLast(wrong).id, why: 'redo' };
   const due = pool.filter(m => M[m.id] && !M[m.id].w && M[m.id].due && M[m.id].due <= now).sort((a, b) => M[a.id].due - M[b.id].due);
@@ -413,16 +443,14 @@ export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = nu
 export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = null } = {}) {
   const day = dayState(st, now);
   const { byPoint } = indexGraph(graph);
+  // 每天先做一点错题和复习，然后一定上一节新课，剩下的错题、复习放在新课后面：
+  // 不然基础弱的学生错题和复习越积越多，天天做旧题、学不到新东西
   const redo = dueRedos(st, now, graph);
-  if (redo.length) return { kind: 'redo', pid: redo[0], avoid: st.wrong[redo[0]].q };
-  if (day.rv < REVIEWS_PER_DAY) {
-    const due = dueReviews(st, now, 60).filter(id => byPoint[id]);
-    if (due.length) {
-      const lastU = day.lastRv ? unitOf(day.lastRv) : null;
-      const seq = interleave(due, graph);
-      return { kind: 'review', pid: seq.find(id => unitOf(id) !== lastU) || seq[0] };
-    }
-  }
+  const redoTask = () => ({ kind: 'redo', pid: redo[0], avoid: st.wrong[redo[0]].q });
+  const due = day.rv < REVIEWS_PER_DAY ? dueReviews(st, now, 60).filter(id => byPoint[id]) : [];
+  const reviewTask = () => { const lastU = day.lastRv ? unitOf(day.lastRv) : null; const seq = interleave(due, graph); return { kind: 'review', pid: seq.find(id => unitOf(id) !== lastU) || seq[0] }; };
+  if (redo.length && (day.rd || 0) < REDO_BEFORE) return redoTask();
+  if (due.length && day.rv < REVIEW_BEFORE) return reviewTask();
   const band = bandOf(st, graph);
   const next = nextLesson(st, graph, band);
   const hsNow = (st.grade || 0) >= 10 || (next ? next.unit.grade >= 10 : Object.keys(st.pts).some(id => byPoint[id]?.unit.grade >= 10));
@@ -431,14 +459,18 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
   const senior = (st.grade || 0) >= 12 && (!next || next.unit.grade >= 10);
   if (next && !senior) {
     if (!day.les) return { kind: 'lesson', pid: next.id };
+    if (redo.length) return redoTask();
+    if (due.length) return reviewTask();
     if (!day.ch) { const ch = challengePoint(st, graph, now); if (ch) return { kind: 'challenge', pid: ch }; }
     // 高中学过的章节：每天一道真高考题（按方法挑），让学生知道学的东西在高考里长什么样
-    if (!day.dr && real) { const pm = pickMethod(st, graph, real, { now, band: Math.min(band, 2) }); if (pm) return { kind: 'drill', mid: pm.mid, why: pm.why }; }
+    if (!day.dr && real) { const pm = pickMethod(st, graph, real, { now, band: Math.min(band, 2), avoidMids: new Set(day.drs || []) }); if (pm) return { kind: 'drill', mid: pm.mid, why: pm.why }; }
     if (!day.done) return { kind: 'daydone' };
     return { kind: 'lesson', pid: next.id };
   }
   // 新课全部学完（或高三）：复习三轮
   const phase = seniorPhase(now);
+  if (redo.length) return redoTask();
+  if (due.length) return reviewTask();
   // 整卷实战：三轮每周一套、二轮每两周一套（19 题 120 分钟）；做到一半离开，下次接着做
   if (st.paperRun) return { kind: 'paper', phase };
   if (phase >= 2 && !day.paper && !day.ph && (!st.paperAt || now - st.paperAt >= (phase === 3 ? 7 : 14) * DAY)) return { kind: 'paper', phase };
@@ -449,10 +481,12 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
     const lastU = ph.last ? unitOf(ph.last) : null;
     const lastMu = (real.methods.find(m => m.id === day.lastDr) || {}).u || null;
     const wantDrill = phase === 2 ? (day.ph % 3 !== 2) : phase === 3 ? (day.ph % 2 === 1) : (day.ph % 2 === 1);
-    const pmw = pickMethod(st, graph, real, { now, band, avoidUnit: lastMu });
+    const avoidMids = new Set(day.drs || []);
+    const pmw = pickMethod(st, graph, real, { now, band, avoidUnit: lastMu, avoidMids });
     if (pmw && pmw.why === 'redo') return { kind: 'drill', phase, mid: pmw.mid, why: 'redo' };
     if (wantDrill) {
-      const pm = phase === 1 && lastU ? (pickMethod(st, graph, real, { now, band, unit: lastU }) || pmw) : pmw;
+      let pm = phase === 1 && lastU ? (pickMethod(st, graph, real, { now, band, unit: lastU, avoidMids }) || pmw) : pmw;
+      if (pm && avoidMids.has(pm.mid) && pmw) pm = pmw; // 本章只剩今天做过的方法：换别的章，不连着刷同一种
       if (pm) return { kind: 'drill', phase, mid: pm.mid, why: pm.why };
     }
   }
@@ -466,12 +500,13 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
 export function finishTask(st, task, now = nowMs()) {
   const day = dayState(st, now);
   if (task.kind === 'review') { day.rv++; day.lastRv = task.pid; }
+  else if (task.kind === 'redo') day.rd = (day.rd || 0) + 1;
   else if (task.kind === 'calc') day.calc = 1;
   else if (task.kind === 'lesson') { day.les++; if (task.phase) { day.ph += 3; markPhaseSeen(st, task.pid); } }
   else if (task.kind === 'challenge') day.ch = 1;
   else if (task.kind === 'daydone') day.done = 1;
   else if (task.kind === 'phase') { day.ph++; markPhaseSeen(st, task.pid); }
-  else if (task.kind === 'drill') { day.dr = (day.dr || 0) + 1; day.lastDr = task.mid; if (task.phase) day.ph++; }
+  else if (task.kind === 'drill') { day.dr = (day.dr || 0) + 1; day.lastDr = task.mid; day.drs = [...(day.drs || []), task.mid].slice(-6); if (task.phase) day.ph++; }
   else if (task.kind === 'paper') { day.paper = 1; day.ph = Math.max(day.ph, 8); st.paperAt = now; }
 }
 export function taskLabel(task, graph) {

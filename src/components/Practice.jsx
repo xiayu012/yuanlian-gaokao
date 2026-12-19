@@ -349,7 +349,7 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
     let after;
     update(s => {
       markSeen(s, pid, item.id);
-      after = recordAnswer(s, pid, okM, { mode: recMode, guess: guessOf(item), slow: !!info.slow, qid: item.gen ? null : item.id, src: !!item.src });
+      after = recordAnswer(s, pid, okM, { mode: recMode, guess: guessOf(item), slow: !!info.slow, qid: item.gen ? null : item.id, src: !!item.src, book: mode !== 'learn' && mode !== 'challenge', graph });
       if (mode === 'challenge') { s.pts[pid].ch = nowMs(); }
     });
     onResult?.(okM);
