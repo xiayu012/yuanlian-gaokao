@@ -133,17 +133,6 @@
     "src": "练习题库",
     "explain": "列式：8+7=15",
     "ref": "ape:47366"
-   },
-   {
-    "id": "a13",
-    "type": "fill",
-    "stem": "找规律填数。2，8，5，20，7，28，11，44，多少，12。____",
-    "answer": "3",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：12÷4=3",
-    "ref": "ape:245911"
    }
   ]
  },

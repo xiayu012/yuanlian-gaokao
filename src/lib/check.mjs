@@ -15,6 +15,8 @@ export function normalize(s) {
     .replace(/ln\(/g, 'log('); // ln 就是 mathjs 的 log
   t = t.replace(/√\(/g, 'sqrt(').replace(/√([0-9.]+|[a-z])/g, 'sqrt($1)');
   t = t.replace(/(\d)(pi|sqrt|[a-z(])/g, '$1*$2').replace(/\)(\d|[a-z(])/g, ')*$1');
+  // π 后面直接跟字母、数字、根号或括号也是乘法：4π√3、10πt、π(r+1)
+  t = t.replace(/pi(?=[a-z0-9(])/g, 'pi*');
   // 单个字母后面跟括号或 e^ 是乘法：n(n-1)、x(x+1)、xe^x（sin(、log( 这类函数名是多个字母，不受影响）
   t = t.replace(/(^|[^a-z])([a-z])(?=\()/g, '$1$2*').replace(/(^|[^a-z])([a-df-z])e(?=\^)/g, '$1$2*e')
     .replace(/(^|[^a-z])([a-z])(?=(log|sin|cos|tan|sqrt|pi)\b|(log|sin|cos|tan|sqrt)\()/g, '$1$2*');

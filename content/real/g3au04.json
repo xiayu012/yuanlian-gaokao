@@ -14,17 +14,6 @@
     "ref": "ape:878875"
    },
    {
-    "id": "a2",
-    "type": "fill",
-    "stem": "小明乘索道缆车上山途中发现从对面过来的缆车有100个，那么在这条索道上共有缆车多少个？____个",
-    "answer": "101",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：100+1=101",
-    "ref": "ape:182204"
-   },
-   {
     "id": "a3",
     "type": "fill",
     "stem": "小灰兔的地里一共收570个萝卜，小白兔的地里一共收360个萝卜。两只小兔的地里一共收了多少个萝卜？____个",
@@ -753,17 +742,6 @@
     "ref": "ape:487013"
    },
    {
-    "id": "a69",
-    "type": "fill",
-    "stem": "有100个连续自然数，请你按某种顺序排列，然后计算相邻三个数的和，其中和为偶数的最多有多少个？____个",
-    "answer": "97",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：100−2−1=97",
-    "ref": "ape:310554"
-   },
-   {
     "id": "a70",
     "type": "fill",
     "stem": "妈妈拿200元买衣服，买上衣用了154元，余下的钱刚好买了一条裤子，上衣比裤子贵多少钱？____元",
@@ -885,73 +863,6 @@
     "ref": "ape:582316"
    }
   ],
-  "g3au04p03": [
-   {
-    "id": "a81",
-    "type": "fill",
-    "stem": "不能给782−450=332验算的算式是多少？____",
-    "answer": "1114",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：782+332=1114",
-    "ref": "ape:591197"
-   },
-   {
-    "id": "a82",
-    "type": "fill",
-    "stem": "不能给596+327=923验算的是多少？____",
-    "answer": "923",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：596+327=923",
-    "ref": "ape:8304"
-   },
-   {
-    "id": "a83",
-    "type": "fill",
-    "stem": "验算780−129=651正确的方法为多少？____",
-    "answer": "780",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：780−129+129=780",
-    "ref": "ape:173630"
-   },
-   {
-    "id": "a84",
-    "type": "fill",
-    "stem": "用加法验算408−219=189的算式是多少？____",
-    "answer": "408",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：219+408−219=408",
-    "ref": "ape:580714"
-   },
-   {
-    "id": "a85",
-    "type": "fill",
-    "stem": "验算965−209=756正确的方法为多少？____",
-    "answer": "965",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：209+965−209=965",
-    "ref": "ape:173376"
-   },
-   {
-    "id": "a86",
-    "type": "fill",
-    "stem": "验算965−252=713正确的算式是多少？____",
-    "answer": "965",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：965−252+252=965",
-    "ref": "ape:654775"
-   }
-  ]
+  "g3au04p03": []
  }
 }

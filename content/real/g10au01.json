@@ -628,7 +628,7 @@
      "$\\varnothing $"
     ],
     "answer": 1,
-    "explain": "$A\\subseteq B$，$A\\ne \\varnothing $．$\\Rightarrow $$3\\leqslant 2a+1\\leqslant 3a-5\\leqslant 22$，$\\Rightarrow $$6\\leqslant a\\leqslant 9$",
+    "explain": "$A\\subseteq B$，$A\\ne \\varnothing $．$\\Rightarrow 3\\leqslant 2a+1\\leqslant 3a-5\\leqslant 22$，$\\Rightarrow 6\\leqslant a\\leqslant 9$",
     "difficulty": 3,
     "src": "1998年全国高中数学联赛竞赛一试第2题6分",
     "challenge": 1

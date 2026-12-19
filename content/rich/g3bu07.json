@@ -919,7 +919,8 @@
      "answer": "m-(10*a+b+10*c+d)/10",
      "answerKind": "number",
      "explain": "先算一共花了多少：{a}.{b}+{c}.{d}，再用 {m} 元去减。",
-     "difficulty": 3
+     "difficulty": 3,
+     "where": "10*a+b+10*c+d < 10*m"
     },
     {
      "id": "v4",

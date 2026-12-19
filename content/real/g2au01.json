@@ -102,28 +102,6 @@
     "ref": "ape:1209973"
    },
    {
-    "id": "a10",
-    "type": "fill",
-    "stem": "小马虎身高143厘米，教室的门高2米，小马虎比教室的门矮多少？____",
-    "answer": "57",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：2×100−143=57",
-    "ref": "ape:334830"
-   },
-   {
-    "id": "a11",
-    "type": "fill",
-    "stem": "一根1米长的包装丝带，包装礼盒用去85厘米，这根丝带现在还剩多长？____",
-    "answer": "15",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：1×100−85=15",
-    "ref": "ape:841861"
-   },
-   {
     "id": "a12",
     "type": "fill",
     "stem": "江赛热身高130厘米，教室的门高3米，江赛热比门矮多少厘米？____厘米",
@@ -179,17 +157,6 @@
     "src": "练习题库",
     "explain": "列式：8×(8−1)÷2=28",
     "ref": "ape:155204"
-   },
-   {
-    "id": "a17",
-    "type": "fill",
-    "stem": "6个点可以连成多少条线段？____条",
-    "answer": "15",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：6×5÷2=15",
-    "ref": "ape:643323"
    },
    {
     "id": "a18",

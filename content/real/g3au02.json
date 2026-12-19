@@ -190,17 +190,6 @@
     "ref": "ape:77588"
    },
    {
-    "id": "a18",
-    "type": "fill",
-    "stem": "小巧已经做了29道题，还有28道没有做，一共做几道？____道",
-    "answer": "57",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：29+28=57",
-    "ref": "ape:634653"
-   },
-   {
     "id": "a19",
     "type": "fill",
     "stem": "杉杉捡了20个贝壳，还要捡39个，一共要捡多少个贝壳？____个",
@@ -267,17 +256,6 @@
     "src": "练习题库",
     "explain": "列式：78−39=39",
     "ref": "ape:531851"
-   },
-   {
-    "id": "a25",
-    "type": "fill",
-    "stem": "小明有63张卡片，小丽有45张，小丽给小明多少张后两人的卡片一样多？____张",
-    "answer": "18",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：63−45=18",
-    "ref": "cmath:dev:188"
    },
    {
     "id": "a26",
@@ -366,17 +344,6 @@
     "src": "练习题库",
     "explain": "列式：92−54=38",
     "ref": "cmath:dev:117"
-   },
-   {
-    "id": "a34",
-    "type": "fill",
-    "stem": "两个数相加，如其中的一个加数增加14，另一个加数减少11，那么和多少？____",
-    "answer": "3",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：14−11=3",
-    "ref": "ape:703481"
    },
    {
     "id": "a35",

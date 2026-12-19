@@ -190,7 +190,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
       else if (e.key === 'Escape') setKp(false);
       else if (e.key === 'Tab' || ((e.key === ',' || e.key === '，') && n > 1)) { if (n > 1) { e.preventDefault(); setActive(a => (a + (e.shiftKey ? n - 1 : 1)) % n); } }
       else if (e.key === '，') { e.preventDefault(); type(','); }
-      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]√π<>]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]√π<>=]$/.test(e.key)) { e.preventDefault(); type(e.key); }
     };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);

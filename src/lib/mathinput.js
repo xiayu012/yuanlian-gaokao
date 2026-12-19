@@ -30,7 +30,7 @@ export function itemKeys(q, out = new Set()) {
     let t = ans;
     try { t = setToIneq(parseSet(String(ans)), q.ineqVar); } catch {}
     out.add(q.ineqVar); ['<', '>', '≤', '≥'].forEach(k => out.add(k));
-    for (const c of String(t)) if (/[-./≠且或]/.test(c)) out.add(c);
+    for (const c of String(t)) if (/[-./≠=且或]/.test(c)) out.add(c);
     return out;
   }
   return answerKeys(ans, out);
@@ -75,6 +75,8 @@ export function pointKeys(p) {
   if (keyCache.has(p.id)) return keyCache.get(p.id);
   const s = new Set(baseKeys(p.id));
   const add = q => itemKeys(q, s);
+  // 课上“换个讲法”里的小测也用这个键盘
+  for (const w of p.ways || []) if (w.check && (!w.check.type || w.check.type === 'fill')) add(w.check);
   for (const q of p.questions || []) {
     if (q.type === 'fill') add(q);
     if (q.type === 'steps') for (const part of q.parts || []) if (!part.type || part.type === 'fill') add(part);

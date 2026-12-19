@@ -214,7 +214,7 @@
      "${{60}^{\\circ }}$"
     ],
     "answer": 0,
-    "explain": "$\\triangle ABC$的面积${{S}_{\\triangle ABC}}$$=\\frac{1}{2}\\times AB\\times AC\\times \\sin \\angle BAC$ $=\\frac{1}{2}\\times 2\\times 3\\times \\sin \\angle BAC$$=\\frac{3}{2}$， 所以$\\sin \\angle BAC=\\frac{1}{2}$， 又由已知$\\angle BAC$为纯角。……",
+    "explain": "$\\triangle ABC$的面积${{S}_{\\triangle ABC}}=\\frac{1}{2}\\times AB\\times AC\\times \\sin \\angle BAC=\\frac{1}{2}\\times 2\\times 3\\times \\sin \\angle BAC=\\frac{3}{2}$， 所以$\\sin \\angle BAC=\\frac{1}{2}$， 又由已知$\\angle BAC$为钝角。……",
     "difficulty": 3,
     "src": "2021年吉林全国高中数学联赛竞赛初赛第1题5分",
     "challenge": 1

@@ -512,7 +512,7 @@
      "$2$"
     ],
     "answer": 1,
-    "explain": "设$a=\\sqrt{4+\\sqrt{7}}-\\sqrt{4-\\sqrt{7}}$， 则${{a}^{2}}=4+\\sqrt{7}-2\\sqrt{(4+\\sqrt{7})(4-\\sqrt{7})}+4-\\sqrt{7}=2$， 于是$\\sqrt{4+\\sqrt{7}}-\\sqrt{4-\\sqrt{7}}=$\\sqrt{2}$$．",
+    "explain": "设$a=\\sqrt{4+\\sqrt{7}}-\\sqrt{4-\\sqrt{7}}$， 则${{a}^{2}}=4+\\sqrt{7}-2\\sqrt{(4+\\sqrt{7})(4-\\sqrt{7})}+4-\\sqrt{7}=2$， 于是$\\sqrt{4+\\sqrt{7}}-\\sqrt{4-\\sqrt{7}}=\\sqrt{2}$．",
     "difficulty": 3,
     "src": "2012年第23届全国希望杯初二竞赛复赛第4题4分",
     "challenge": 1

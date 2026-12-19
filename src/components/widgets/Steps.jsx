@@ -35,7 +35,7 @@ function PartFill({ p, keys, onDone }) {
       if (e.key === 'Enter') { e.preventDefault(); go(); }
       else if (e.key === 'Backspace') { e.preventDefault(); back(); }
       else if (e.key === 'Escape') setOpen(false);
-      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]√π<>]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+      else if (/^[0-9a-zA-Z.\-+/^()*,\[\]√π<>=]$/.test(e.key)) { e.preventDefault(); type(e.key); }
     };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);

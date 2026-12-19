@@ -47,17 +47,6 @@
     "ref": "ape:1041105"
    },
    {
-    "id": "a5",
-    "type": "fill",
-    "stem": "在比中，前项扩大4倍，要使比值不变，后项应除以多少？____",
-    "answer": "1/4",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$1\\div 4=\\frac{1}{4}$",
-    "ref": "ape:205660"
-   },
-   {
     "id": "a6",
     "type": "fill",
     "stem": "3：2的前项加上6，后项加上多少，才能使比值不变。____",
@@ -111,17 +100,6 @@
     "src": "练习题库",
     "explain": "列式：$\\frac{3}{4}\\times \\frac{2}{3}=\\frac{1}{2}$",
     "ref": "ape:161196"
-   },
-   {
-    "id": "a11",
-    "type": "fill",
-    "stem": "数A除数B的商是1.2，那么A与B的比值是多少？____",
-    "answer": "5/6",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$1\\div 1.2=\\frac{5}{6}$",
-    "ref": "ape:217066"
    },
    {
     "id": "a12",
@@ -188,17 +166,6 @@
     "src": "练习题库",
     "explain": "列式：$(9-5)\\div 5=\\frac{4}{5}$",
     "ref": "ape:1032669"
-   },
-   {
-    "id": "a18",
-    "type": "fill",
-    "stem": "一个比的前项就是7，如果前项增加14，要使比值不变，那么比的后项应该是多少？____",
-    "answer": "1/3",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$1\\div ((14+7)\\div 7)=\\frac{1}{3}$",
-    "ref": "ape:721353"
    },
    {
     "id": "a19",
@@ -467,94 +434,6 @@
     "ref": "ape:525165"
    },
    {
-    "id": "a43",
-    "type": "fill",
-    "stem": "把分数比$\\frac{2}{5}$：$\\frac{1}{4}$化简是多少？____",
-    "answer": "8/5",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{2}{5}\\div \\frac{1}{4}=\\frac{8}{5}$",
-    "ref": "ape:193466"
-   },
-   {
-    "id": "a44",
-    "type": "fill",
-    "stem": "把0.2：0.1，化简比是多少？____",
-    "answer": "2",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：0.2÷0.1=2",
-    "ref": "ape:193087"
-   },
-   {
-    "id": "a45",
-    "type": "fill",
-    "stem": "在分母小于15的最简分数中，比0.6小，并且最接近0.4的是多少？____",
-    "answer": "5/12",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$5\\div 12=\\frac{5}{12}$",
-    "ref": "ape:1087275"
-   },
-   {
-    "id": "a46",
-    "type": "fill",
-    "stem": "((0.4)/(5.4))的最简整数比是多少？____",
-    "answer": "2/27",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$0.4\\div 5.4=\\frac{2}{27}$",
-    "ref": "ape:215875"
-   },
-   {
-    "id": "a47",
-    "type": "fill",
-    "stem": "把((0.8)/16)化成最简单的整数比是多少？____",
-    "answer": "1/20",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$0.8\\div 16=\\frac{1}{20}$",
-    "ref": "ape:463927"
-   },
-   {
-    "id": "a48",
-    "type": "fill",
-    "stem": "把$\\frac{2}{9}$：$\\frac{5}{6}$化成最简单的整数比是多少？____",
-    "answer": "4/15",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{2}{9}\\div \\frac{5}{6}=\\frac{4}{15}$",
-    "ref": "ape:192994"
-   },
-   {
-    "id": "a49",
-    "type": "fill",
-    "stem": "一个分数的分子、分母的最简比是1：2，分子、分母同时加上12以后，约分后的最简分数为$\\frac{3}{5}$，求这个分数。____",
-    "answer": "1/2",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：$1\\div 2=\\frac{1}{2}$",
-    "ref": "ape:858341"
-   },
-   {
-    "id": "a50",
-    "type": "fill",
-    "stem": "把0.2：0.01，化简后的比是多少？____",
-    "answer": "20",
-    "answerKind": "number",
-    "difficulty": 1,
-    "src": "练习题库",
-    "explain": "列式：0.2÷0.01=20",
-    "ref": "ape:192982"
-   },
-   {
     "id": "a51",
     "type": "fill",
     "stem": "有两个分母相同的最简真分数，它们的和是$\\frac{3}{7}$，两个分子的比是4：5，这两个分数中较大的一个是多少？____",
@@ -566,17 +445,6 @@
     "ref": "ape:242609"
    },
    {
-    "id": "a52",
-    "type": "fill",
-    "stem": "一项工程甲独做10天完成，乙独做15天完成，甲乙工作效率的最简比是多少？____",
-    "answer": "3/2",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$1\\div 10\\div (1\\div 15)=\\frac{3}{2}$",
-    "ref": "ape:211099"
-   },
-   {
     "id": "a53",
     "type": "fill",
     "stem": "一个分数的最简分数是$\\frac{3}{5}$，原分数的分母比分子大8，原来分数的分子是多少？____",
@@ -586,28 +454,6 @@
     "src": "练习题库",
     "explain": "列式：3×8÷(5−3)=12",
     "ref": "ape:190936"
-   },
-   {
-    "id": "a54",
-    "type": "fill",
-    "stem": "一个分数的分子、分母的最小公倍数是80，如果分子加4，则是一个最小的假分数，如果约成最简分数，则分子比分母少1，原来的分数是多少？____",
-    "answer": "4/5",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$4\\times 4\\div (80\\div 4)=\\frac{4}{5}$",
-    "ref": "ape:125637"
-   },
-   {
-    "id": "a55",
-    "type": "fill",
-    "stem": "甲乙两个最简分数的分子相同，分母的比是3：2。若甲乙之和是$\\frac{25}{12}$，则甲数是多少？____",
-    "answer": "5/4",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$\\frac{25}{12}\\times 3\\div (3+2)=\\frac{5}{4}$",
-    "ref": "ape:190908"
    },
    {
     "id": "a56",
@@ -630,17 +476,6 @@
     "src": "练习题库",
     "explain": "列式：$4\\div (4+1+2)=\\frac{4}{7}$",
     "ref": "ape:56278"
-   },
-   {
-    "id": "a58",
-    "type": "fill",
-    "stem": "甲比乙多$\\frac{1}{10}$，甲与乙的最简比是多少？____",
-    "answer": "11/10",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：$(10+1)\\div 10=\\frac{11}{10}$",
-    "ref": "ape:193532"
    },
    {
     "id": "a59",
@@ -676,39 +511,6 @@
     "ref": "ape:374971"
    },
    {
-    "id": "a62",
-    "type": "fill",
-    "stem": "一个分数，分子比分母大12，化成最简分数后是$1\\frac{3}{5}$。那么原来的分数是多少？____",
-    "answer": "8/5",
-    "answerKind": "number",
-    "difficulty": 3,
-    "src": "练习题库",
-    "explain": "列式：$12\\div (8-5)\\times 8\\div (12\\div (8-5)\\times 5)=\\frac{8}{5}$",
-    "ref": "ape:190909"
-   },
-   {
-    "id": "a63",
-    "type": "fill",
-    "stem": "一个分数，分子比分母大20，将它化为最简分数结果是$\\frac{7}{3}$。原来这个分数是多少？____",
-    "answer": "7/3",
-    "answerKind": "number",
-    "difficulty": 3,
-    "src": "练习题库",
-    "explain": "列式：$20\\div (7-3)\\times 7\\div (3\\times 20\\div (7-3))=\\frac{7}{3}$",
-    "ref": "ape:1223283"
-   },
-   {
-    "id": "a64",
-    "type": "fill",
-    "stem": "一个最简分数，如果分子加1，分子则比分母少2；如果分母加1，则分数值等于$\\frac{3}{5}$，原分数是多少？____",
-    "answer": "2/3",
-    "answerKind": "number",
-    "difficulty": 3,
-    "src": "练习题库",
-    "explain": "列式：$(3\\div 5+3\\div 5\\times 2+3\\div 5)\\div (1-3\\div 5)\\div ((3\\div 5+3\\div 5\\times 2+3\\div 5)\\div (1-3\\div 5)+1+2)=\\frac{2}{3}$",
-    "ref": "ape:1186041"
-   },
-   {
     "id": "a65",
     "type": "fill",
     "stem": "一个最简分数，分子比分母少12。如果分子减少1，分母加3，所得新分数为$\\frac{3}{5}$。原分数是多少？____",
@@ -718,28 +520,6 @@
     "src": "练习题库",
     "explain": "列式：$((12+1+3)\\div 2\\times 3+1)\\div ((12+1+3)\\div 2\\times 5-3)=\\frac{25}{37}$",
     "ref": "ape:135207"
-   },
-   {
-    "id": "a66",
-    "type": "fill",
-    "stem": "一个分数，分子比分母小25，这个分数化简后得$\\frac{4}{9}$，原来的分数是多少？____",
-    "answer": "4/9",
-    "answerKind": "number",
-    "difficulty": 3,
-    "src": "练习题库",
-    "explain": "列式：$4\\div 9\\times 25\\div (1-4\\div 9)\\div (4\\div 9\\times 25\\div (1-4\\div 9)+25)=\\frac{4}{9}$",
-    "ref": "ape:542505"
-   },
-   {
-    "id": "a67",
-    "type": "fill",
-    "stem": "五、六年级同学去植树，平均每个年级植树90棵，三个年级植树的最简整数比是2：3：4。六年级比四年级多植树多少棵？____棵",
-    "answer": "60",
-    "answerKind": "number",
-    "difficulty": 3,
-    "src": "练习题库",
-    "explain": "列式：90×3×(4÷(2+3+4)−2÷(2+3+4))=60",
-    "ref": "ape:536177"
    }
   ],
   "g6au04p03": [
@@ -841,17 +621,6 @@
     "src": "练习题库",
     "explain": "列式：2060×3÷(3+100)=60",
     "ref": "ape:597309"
-   },
-   {
-    "id": "a77",
-    "type": "fill",
-    "stem": "一个水池有甲乙两个进水管，甲乙两管一分钟出水量的比是4：5。单独打开甲管20分钟可以把空池注满，如果单独打开乙管，需要多少分钟能把空池注满？____分钟",
-    "answer": "16",
-    "answerKind": "number",
-    "difficulty": 2,
-    "src": "练习题库",
-    "explain": "列式：20÷(5÷4)=16",
-    "ref": "ape:88193"
    },
    {
     "id": "a78",

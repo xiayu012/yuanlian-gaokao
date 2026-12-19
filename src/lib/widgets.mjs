@@ -505,14 +505,14 @@ export function validateWidget(q) {
 }
 
 // —— 初中写法的解集：x≥-2、-1<x≤3、x<-1 或 x>2、m>-6 且 m≠-4、全体实数 ——
-const CMP = { '<': c => c < 0, '>': c => c > 0, '≤': c => c <= 0, '≥': c => c >= 0, '≠': c => c !== 0 };
+const CMP = { '=': c => c === 0, '<': c => c < 0, '>': c => c > 0, '≤': c => c <= 0, '≥': c => c >= 0, '≠': c => c !== 0 };
 function cleanIneq(src) {
   return String(src ?? '').normalize('NFKC').replace(/\s+/g, '').replace(/[−–—]/g, '-')
     .replace(/>=|⩾|≧/g, '≥').replace(/<=|⩽|≦/g, '≤').replace(/!=/g, '≠')
     .replace(/[,，;；]|并且|and/g, '且').replace(/或者|or/g, '或').replace(/。$/, '');
 }
 function chain(atom, nums) {
-  const toks = atom.split(/(≤|≥|<|>|≠)/);
+  const toks = atom.split(/(≤|≥|<|>|≠|=)/);
   if (toks.length < 3 || toks.length % 2 === 0) throw new Error('看不懂的不等式');
   const isVar = t => /^[a-z]$/.test(t);
   if (toks.filter((t, i) => i % 2 === 0 && isVar(t)).length !== 1) throw new Error('看不懂的不等式');
@@ -525,7 +525,7 @@ function chain(atom, nums) {
   }
   return x => cs.every(c => c(x));
 }
-export function looksLikeIneq(src) { return /[a-z≠≤≥<>⩽⩾≦≧]|且|或|实数|无解|空集/.test(String(src ?? '').normalize('NFKC').replace(/inf/g, '')); }
+export function looksLikeIneq(src) { return /[a-z≠≤≥<>⩽⩾≦≧=]|且|或|实数|无解|空集/.test(String(src ?? '').normalize('NFKC').replace(/inf/g, '')); }
 export function ineqSetEqual(src, S) {
   const s = cleanIneq(src);
   const nums = [];
