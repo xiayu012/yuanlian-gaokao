@@ -61,6 +61,7 @@ export default function ZhRead({ task, B, onDone }) {
       {paper ? (
         <div className="zh-paper">这本书还在版权保护期内，这里不能放原文。请读纸书或正版电子书里的《{it.t}》这一篇，读完回来做题。</div>
       ) : <Text paras={it.paras} />}
+      {!paper && it.notes?.length > 0 && <div className="zh-notes rd">{it.notes.map((x, j) => <div key={j}>{x}</div>)}</div>}
       {!paper && <div className="zh-src">{it.own ? '愿联编写' : isBook ? '公版文本' : '公版文本'}</div>}
       <BottomBar>
         <button type="button" className="btn" onClick={() => { setI(0); window.scrollTo(0, 0); }}>读完了，做题</button>
