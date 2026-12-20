@@ -65,7 +65,7 @@ export default function ZhRead({ task, B, onDone }) {
       <BottomBar>
         <button type="button" className="btn" onClick={() => { setI(0); window.scrollTo(0, 0); }}>读完了，做题</button>
         {paper && task.n === 1 && (
-          <button type="button" className="link" onClick={() => { update(x => skipBook(rdState(zhState(x), x.grade), task.b)); onDone(); }}>我手边没有这本书</button>
+          <button type="button" className="link zh-skip" onClick={() => { update(x => skipBook(rdState(zhState(x), x.grade), task.b)); onDone(); }}>我手边没有这本书</button>
         )}
       </BottomBar>
     </div>
@@ -75,7 +75,7 @@ export default function ZhRead({ task, B, onDone }) {
     return (
       <div className="center">
         <div className="en-score"><b>{sum.got}</b>/{sum.tot}<span>{n ? `这次读了 ${wan(n)} 字，一共读了 ${wan(total)} 字` : ''}</span></div>
-        <div className="ask">{sum.got === sum.tot ? '读懂了' : '有的地方没读准，看看解析再回原文找一找'}</div>
+        <div className="ask">{sum.got === sum.tot ? '都读懂了' : `错了 ${sum.tot - sum.got} 题`}</div>
         <BottomBar><button type="button" className="btn" onClick={onDone}>继续</button></BottomBar>
       </div>
     );
