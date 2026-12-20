@@ -329,7 +329,7 @@ body.hs .fb-mark { font-size: 40px; }
 .en-ph { text-align: center; color: var(--mute); font-size: 17px; font-family: "Lucida Sans Unicode", "Arial Unicode MS", -apple-system, sans-serif; }
 .en-zh { text-align: center; font-size: 22px; margin: 18px 0 6px; line-height: 1.6; }
 .en-zh.big { font-size: 24px; margin: 7vh 0 18px; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
-.en-ex { margin-top: 28px; padding: 14px 16px; background: var(--soft); border-radius: 14px; }
+.en-exs { margin-top: 28px; padding: 14px 16px; background: var(--soft); border-radius: 14px; }
 .en-sen { font-size: 18px; line-height: 1.65; }
 .en-sen b { color: var(--g); }
 .en-src { font-size: 13px; color: var(--mute); margin-top: 6px; }

@@ -51,7 +51,8 @@ export default function EnRead({ ids, W, onDone }) {
   const right = q.opts.findIndex((_, i) => L(i) === q.ans);
   const choose = i => {
     if (done) return;
-    setPick(i);
+    setPick(i); setShowText(false); // 收起原文，看得见对错
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     const ok = i === right;
     const r = [...res, ok]; setRes(r);
     logEvent({ en: 1, it: it.id, n: q.n, ok: ok ? 1 : 0 });

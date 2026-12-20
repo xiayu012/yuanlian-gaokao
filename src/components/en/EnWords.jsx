@@ -67,7 +67,7 @@ function Card({ w, W, ex, onNext }) {
       <div className="en-word">{word} <Say text={word} auto /></div>
       {ph && <div className="en-ph">/{ph}/</div>}
       <div className="en-zh">{zh}</div>
-      {e && <div className="en-ex"><Sentence s={e[0]} word={word} /><div className="en-src">{e[1]}</div></div>}
+      {e && <div className="en-exs"><Sentence s={e[0]} word={word} /><div className="en-src">{e[1]}</div></div>}
       <BottomBar><button type="button" className="btn" onClick={onNext}>记住了</button></BottomBar>
     </div>
   );

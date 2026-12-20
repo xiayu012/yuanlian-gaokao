@@ -262,6 +262,11 @@ export function devForce(st, idx, kind) {
   const en = enState(st);
   if (kind === 'entest') { en.force = { kind: 'entest' }; return; }
   if (kind === 'enwords') { en.force = { kind: 'enwords', extra: true }; return; }
+  if (kind === 'spell') { // 几个学过两轮的词今天到期：这组复习是拼写
+    const now = nowMs();
+    for (let w = en.start, n = 0; n < 4; w++) if (!en.w[w]) { en.w[w] = { s: 'known', k: 2, due: now - 1000, n: 3, ok: 3, run: 2 }; n++; }
+    en.force = { kind: 'enwords' }; return;
+  }
   const pool = idx.items.filter(x => x.k === kind);
   const pick = pool.filter(x => !en.it[x.id]).sort((a, b) => coverage(en, b) - coverage(en, a))[0] || pool[0];
   if (kind === 'read') en.force = { kind: 'enread', id: pick.id };
