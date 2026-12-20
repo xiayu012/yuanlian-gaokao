@@ -8,11 +8,30 @@ import { select } from 'd3-selection';
 import { useApp } from '@/lib/store';
 import { nextLesson, known } from '@/lib/engine.mjs';
 import { Loading } from '@/components/ui';
+import EnMap from '@/components/en/EnMap';
 
 const STATE_NAME = { mastered: '已掌握', placed: '已掌握', learning: '在学', cur: '现在学', next: '接下来', ghost: '' };
 const short = t => (t.length > 7 ? t.slice(0, 6) + '…' : t);
 
+// 数学、英语两张地图：学过英语才出现切换
 export default function MapPage() {
+  const { st } = useApp() || {};
+  const [sub, setSub] = useState('m');
+  const hasEn = !!st?.en?.p;
+  return (
+    <>
+      {hasEn && (
+        <div className="kmap-sw">
+          <button type="button" className={sub === 'm' ? 'on' : ''} onClick={() => setSub('m')}>数学</button>
+          <button type="button" className={sub === 'en' ? 'on' : ''} onClick={() => setSub('en')}>英语</button>
+        </div>
+      )}
+      {sub === 'en' && hasEn ? <EnMap st={st} /> : <MathMap sw={hasEn} />}
+    </>
+  );
+}
+
+function MathMap({ sw }) {
   const { graph, st } = useApp() || {};
   const svgRef = useRef(null), gRef = useRef(null), zRef = useRef(null);
   const [k, setK] = useState(1);
@@ -79,7 +98,7 @@ export default function MapPage() {
   const r = s => (s === 'cur' ? 11 : s === 'ghost' ? 4 : 8);
   return (
     <div className="kmap">
-      <div className="kmap-leg">
+      <div className={`kmap-leg ${sw ? 'low' : ''}`}>
         <span><i className="d mastered" />已掌握</span>
         <span><i className="d learning" />在学</span>
         <span><i className="d next" />接下来</span>

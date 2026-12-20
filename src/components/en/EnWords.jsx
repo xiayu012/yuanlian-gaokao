@@ -119,10 +119,10 @@ function Spell({ w, W, onAnswer, onNext }) {
   };
   return (
     <div className="q en-q">
-      <div className="tag">拼出这个词</div>
+      <div className="tag">拼出这个词（首字母已给）</div>
       <div className="en-zh big">{W[w][2]} <Say text={word} auto /></div>
       <button type="button" className={`en-input ${res || ''}`} onClick={() => !res && setOpen(true)}>
-        {v || <span className="ph">{'_ '.repeat(Math.min(word.length, 14)).trim()}</span>}{!res && open && <span className="caret" />}
+        {v || <span className="ph">{word[0] + ' ' + '_ '.repeat(Math.min(word.length - 1, 13)).trim()}</span>}{!res && open && <span className="caret" />}
       </button>
       {res === 'no' && <div className="fb no"><div className="fb-ans">{word}</div>{W[w][1] && <div className="en-ph">/{W[w][1]}/</div>}</div>}
       {res === 'no' && <BottomBar><button type="button" className="btn" onClick={() => onNext(false)}>继续</button></BottomBar>}
