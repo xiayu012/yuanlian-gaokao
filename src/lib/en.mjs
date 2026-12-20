@@ -195,6 +195,7 @@ export function recordItem(en, item, results, now = nowMs()) {
 export function nextEn(st, idx, nWords, now = nowMs(), { extra = false } = {}) {
   if (!enOn(st)) return null;
   const en = enState(st), day = enDay(en, now);
+  if (en.force) return en.force; // 开发者模式：指定下一件
   if (!en.p) return { kind: 'entest' };
   const due = dueWords(en, now);
   const newLeft = Math.max(0, NEW_PER_DAY - day.nw);
@@ -208,6 +209,7 @@ export function nextEn(st, idx, nWords, now = nowMs(), { extra = false } = {}) {
 }
 export function finishEn(st, task, now = nowMs()) {
   const en = enState(st), day = enDay(en, now);
+  en.force = null;
   if (task.kind === 'enwords') day.sets++;
   if (task.kind === 'enread') day.rd++;
   if (task.kind === 'enex') day.ex++;
@@ -244,4 +246,25 @@ export const normSpell = s => String(s || '').trim().toLowerCase().replace(/[’
 export function checkFill(input, answers) {
   const a = normSpell(input);
   return (answers || []).some(x => normSpell(x) === a);
+}
+
+// 开发者模式：直接把词汇量设成某个水平（不用做测试）
+export function devSetVocab(st, size, now = nowMs()) {
+  const en = enState(st);
+  en.w = {}; en.q = []; en.it = {}; en.kd = {}; en.gp = {}; en.day = null; en.force = null;
+  en.p = BANDS.map(([a, b]) => Math.max(0, Math.min(1, (size - a) / (b - a) * 0.9 + (size > b ? 0.1 : 0))));
+  const sb = en.p.findIndex(x => x < 0.85);
+  en.start = BANDS[sb < 0 ? BANDS.length - 1 : sb][0];
+  en.tested = now; en.size0 = vocabSize(st);
+}
+// 开发者模式：下一件直接做某种英语任务
+export function devForce(st, idx, kind) {
+  const en = enState(st);
+  if (kind === 'entest') { en.force = { kind: 'entest' }; return; }
+  if (kind === 'enwords') { en.force = { kind: 'enwords', extra: true }; return; }
+  const pool = idx.items.filter(x => x.k === kind);
+  const pick = pool.filter(x => !en.it[x.id]).sort((a, b) => coverage(en, b) - coverage(en, a))[0] || pool[0];
+  if (kind === 'read') en.force = { kind: 'enread', id: pick.id };
+  else if (kind === 'mcq') en.force = { kind: 'enex', ek: 'mcq', ids: pool.filter(x => !en.it[x.id]).slice(0, 5).map(x => x.id) };
+  else en.force = { kind: 'enex', ek: kind, ids: [pick.id] };
 }

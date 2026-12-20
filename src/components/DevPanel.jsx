@@ -10,6 +10,9 @@ import { PRESETS, makePreset } from '@/lib/devpresets.mjs';
 import { explainTask } from '@/lib/devinfo.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { BASE } from '@/lib/base';
+import { pickAny, isEn, enLabel } from '@/lib/plan.mjs';
+import { loadEn } from '@/lib/enload';
+import { devSetVocab, devForce, vocabSize, coverage, KIND_NAMES } from '@/lib/en.mjs';
 
 const WD = '日一二三四五六';
 function fmtDay(t) {
@@ -25,6 +28,8 @@ export default function DevPanel() {
   const [task, setTask] = useState(null);
   const [real, setReal] = useState(null);
   useEffect(() => { loadReal().then(setReal); }, []);
+  const [en, setEn] = useState(null);
+  useEffect(() => { loadEn().then(setEn); }, []);
   const [grade, setGrade] = useState(11);
   const [unit, setUnit] = useState('');
   const path = usePathname();
@@ -38,10 +43,20 @@ export default function DevPanel() {
   const now = on ? nowMs() : 0;
   const shown = useMemo(() => {
     if (!on || !graph || !st || !st.placedAt) return null;
-    return task || nextTask(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc, real });
-  }, [on, graph, st, task, now, real]);
+    return task || pickAny(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc, real, en });
+  }, [on, graph, st, task, now, real, en]);
   if (!on || !graph || !st) return null;
-  const lines = shown ? explainTask(shown, st, graph, now) : ['还没定级：先选年级（或用下面的预设学生）'];
+  const enLines = t => {
+    const e = st.en || {};
+    const out = [`英语：${enLabel(t)}（数学英语轮流，上一件是${st.lastSubj === 'en' ? '英语' : '数学'}）`];
+    if (e.p) out.push(`估计词汇量 ${vocabSize(st)}，从第 ${e.start} 个词往后背；今天新词 ${e.day?.nw || 0}，背词 ${e.day?.sets || 0} 组`);
+    if (t.kind === 'enread' && en) { const x = en.idx.items.find(i => i.id === t.id); if (x) out.push(`${x.s}，认识的词约 ${Math.round(coverage(e, x) * 100)}%（目标 93%~98%）`); }
+    if (t.kind === 'enex') out.push(`题型练习：${KIND_NAMES[t.ek]}，挑做得最差的题型`);
+    return out;
+  };
+  const lines = shown ? (isEn(shown) ? enLines(shown) : explainTask(shown, st, graph, now)) : ['还没定级：先选年级（或用下面的预设学生）'];
+  const enSet = n => { app.update(s => { devSetVocab(s, n, nowMs()); s.lastSubj = 'm'; }); setOpen(false); if (path !== '/') router.push('/'); };
+  const enGo = k => { app.update(s => { devForce(s, en.idx, k); s.lastSubj = 'm'; }); setOpen(false); location.href = BASE + '/go'; };
   const where = task ? '这一屏' : '点“继续”会出';
 
   const travel = d => { setDevOffset(devOffset() + d); location.reload(); };
@@ -92,6 +107,20 @@ export default function DevPanel() {
               </button>
             ))}
           </div>
+
+          {en && st.placedAt && (
+            <div className="devsec">
+              <div className="devt">英语</div>
+              <div className="devline mute">设定词汇量（不做测试），下一次点“继续”出英语</div>
+              <div className="devrow">
+                {[600, 2000, 3500, 5500].map(n => <button key={n} type="button" onClick={() => enSet(n)}>{n} 词</button>)}
+              </div>
+              <div className="devline mute">马上做</div>
+              <div className="devrow">
+                {[['entest', '词汇测试'], ['enwords', '背单词'], ['read', '阅读'], ['cloze', '完形'], ['seven', '七选五'], ['gfill', '语法填空'], ['mcq', '单选']].map(([k, l]) => <button key={k} type="button" onClick={() => enGo(k)}>{l}</button>)}
+              </div>
+            </div>
+          )}
 
           <div className="devsec">
             <div className="devt">看功能</div>
