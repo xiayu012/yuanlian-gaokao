@@ -74,6 +74,40 @@ for (const k of kinds) {
     }
   }
 }
+// ---------- 泛读文章（ext）和听力（lis）：VOA 公有领域材料 + 仿高考格式听力 ----------
+// 专有名词：词表里没有、在本篇里只以大写出现的词，不算“不认识”（行首的人名 Anna 也一样）
+function stats(text) {
+  const toks = tokens(text);
+  const lower = new Set((text.match(/\b[a-z][a-z']*/g) || []));
+  const cnt = new Map(); let oov = 0, n = 0; const lx = {};
+  for (const x of toks) {
+    if (x.wid >= 0) { cnt.set(x.wid, (cnt.get(x.wid) || 0) + 1); n++; lx[x.t.toLowerCase()] = x.wid; }
+    else if (/^[A-Z]/.test(x.t) && !lower.has(x.t.toLowerCase())) continue;
+    else if (!x.gloss && x.t.length > 1) { oov++; n++; }
+  }
+  return { n, oov, wl: [...cnt.entries()].sort((a, b) => a[0] - b[0]).flat(), lx };
+}
+const qText = qs => qs.flatMap(q => [q.stem, ...q.opts]).join('\n');
+let nExt = 0, nLis = 0, nLq = 0;
+const extF = path.join(src, 'ext.json');
+if (fs.existsSync(extF)) for (const it of JSON.parse(fs.readFileSync(extF, 'utf8'))) {
+  const body = it.text.replace(/^[^:\n]{1,30}: /gm, ''); // 对话行首的说话人
+  const { n, oov, wl, lx } = stats(body + '\n' + it.title + '\n' + qText(it.qs));
+  idx.push({ id: it.id, k: 'ext', s: it.src, nq: it.qs.length, n, oov, wl });
+  fs.writeFileSync(path.join(out, 'i', it.id + '.json'), JSON.stringify({ ...it, lx }));
+  nExt++; nQs += it.qs.length;
+}
+const lisF = path.join(src, 'listen.json');
+if (fs.existsSync(lisF)) for (const u of JSON.parse(fs.readFileSync(lisF, 'utf8'))) {
+  const text = u.parts.map(p => p.lines.map(l => l.en).join('\n') + '\n' + qText(p.qs)).join('\n');
+  const { n, oov, wl, lx } = stats(text);
+  const nq = u.parts.reduce((s, p) => s + p.qs.length, 0);
+  idx.push({ id: u.id, k: 'lis', f: u.fmt, p: u.p, s: u.src, nq, n, oov, wl });
+  fs.writeFileSync(path.join(out, 'i', u.id + '.json'), JSON.stringify({ ...u, kind: 'lis', lx }));
+  nLis++; nLq += nq;
+}
+console.log(`en: ${nExt} easy texts, ${nLis} listening units (${nLq} questions)`);
+
 const W = words.map((w, i) => {
   const a = [w.w, w.ph || '', w.zh, w.lv, w.r || 0]; if (w.alt?.length) a.push(w.alt);
   return a;

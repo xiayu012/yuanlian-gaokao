@@ -13,7 +13,10 @@ export const NEW_PER_DAY = 10, NEW_PER_SET = 5, REVIEWS_PER_SET = 12;
 export const EX_MIN_SIZE = 1700; // 词汇量到初中毕业水平才开始练高考题型
 export const READ_MIN = 0.93, READ_BEST = 0.97; // 认识的词占比：低于 0.93 先不推这篇；越接近 0.97 越优先
 export const EN_FROM_GRADE = 3; // 义务教育课标：三年级起开英语
-export const KIND_NAMES = { read: '阅读理解', cloze: '完形填空', seven: '七选五', gfill: '语法填空', mcq: '单项选择' };
+export const KIND_NAMES = { read: '阅读理解', ext: '阅读', lis: '听力', cloze: '完形填空', seven: '七选五', gfill: '语法填空', mcq: '单项选择' };
+// 听力：听懂要认识约 95% 的词（van Zeeland & Schmitt 2013）。词汇量是测出来的估计，偏保守（认识的段也只估到九成左右），
+// 所以门槛和阅读一样从 93% 起，越接近 97.5% 越优先；听不懂可以再听、答完看原文
+export const LIS_MIN = 0.93, LIS_BEST = 0.975;
 
 export function enOn(st) { return !!st && (st.grade == null || st.grade >= EN_FROM_GRADE); }
 export function enState(st) {
@@ -22,7 +25,7 @@ export function enState(st) {
 }
 export function enDay(en, now = nowMs()) {
   const k = dayKey(now);
-  if (!en.day || en.day.k !== k) en.day = { k, nw: 0, sets: 0, rd: 0, ex: 0 };
+  if (!en.day || en.day.k !== k) en.day = { k, nw: 0, sets: 0, rd: 0, ex: 0, ls: 0 };
   return en.day;
 }
 
@@ -158,11 +161,44 @@ export function lookedUp(en, w) {
 
 // ---------- 真题：阅读和题型 ----------
 // en.it[id] = { at, n, ok }  en.kd[kind] = { n, ok }  en.gp[语法点] = { n, ok }
+// 真题阅读（read）和简单文章（ext：VOA 入门课、VOA 慢速英语、分级短文）一起排，挑认识的词最接近 97% 的一篇。
+// 同一篇材料，听过就不再拿来读（反过来也一样），免得题目重复。
+function usedParents(en, idx) {
+  const s = new Set();
+  for (const x of idx.items) if (x.p && en.it[x.id]) s.add(x.p);
+  return s;
+}
 export function pickRead(en, idx, now = nowMs()) {
-  const c = idx.items.filter(x => x.k === 'read' && !en.it[x.id]).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= READ_MIN);
+  const used = usedParents(en, idx);
+  const c = idx.items.filter(x => (x.k === 'read' || x.k === 'ext') && x.n && !en.it[x.id] && !used.has(x.id)).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= READ_MIN);
   if (!c.length) return null;
-  c.sort((a, b) => Math.abs(a.c - READ_BEST) - Math.abs(b.c - READ_BEST) || b.x.y - a.x.y);
+  c.sort((a, b) => Math.abs(a.c - READ_BEST) - Math.abs(b.c - READ_BEST) || (b.x.y || 0) - (a.x.y || 0));
   return c[0].x.id;
+}
+// 听力：认识 95% 以上的词才推。词汇量到初中毕业水平后，仿高考格式和真人原声（VOA）轮着来；
+// 仿高考一套一套按顺序做（第一节 5 段短对话一组，第二节每段一组）。入门课按课的顺序（安娜的故事是连着的）。
+export const isGk = f => f === 'gk1' || f === 'gk2';
+export function pickListen(en, idx, size = 0) {
+  const c = idx.items.filter(x => x.k === 'lis' && x.n && !en.it[x.id] && !en.it[x.p]).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= LIS_MIN);
+  if (!c.length) return null;
+  const gk = c.filter(o => isGk(o.x.f)), other = c.filter(o => !isGk(o.x.f));
+  const wantGk = gk.length && (!other.length || (size >= EX_MIN_SIZE && en.lsLast !== 'gk'));
+  if (wantGk) return gk.sort((a, b) => a.x.id.localeCompare(b.x.id, 'en', { numeric: true }))[0].x.id;
+  // 入门课和分级短文：同一课/同一级里按顺序；不同材料之间挑最接近 98.5% 的
+  other.sort((a, b) => Math.abs(a.c - LIS_BEST) - Math.abs(b.c - LIS_BEST));
+  const best = other[0].x;
+  if (best.f === 'lle') {
+    const same = other.filter(o => o.x.f === 'lle').sort((a, b) => a.x.id.localeCompare(b.x.id, 'en', { numeric: true }));
+    return same[0].x.id;
+  }
+  return best.id;
+}
+// 听力题按题型记对错（en.lt），讲解时针对最常错的题型给方法
+export function recordListen(en, unit, results, now = nowMs()) {
+  recordItem(en, { id: unit.id, kind: 'lis' }, results, now);
+  en.lt = en.lt || {};
+  for (const r of results) if (r.t) { const g = en.lt[r.t] || (en.lt[r.t] = { n: 0, ok: 0 }); g.n++; if (r.ok) g.ok++; }
+  en.lsLast = isGk(unit.fmt) ? 'gk' : 'other';
 }
 // 题型练习：完形、七选五、语法填空、单选轮着来，做得最差的题型优先；语法填空挑含最弱语法点的一篇
 export const EX_KINDS = ['gfill', 'seven', 'cloze', 'mcq'];
@@ -202,6 +238,7 @@ export function nextEn(st, idx, nWords, now = nowMs(), { extra = false } = {}) {
   const hasNew = nextNewWord(en, nWords) != null;
   if (due.length >= 6 || (due.length && day.sets === 0) || (newLeft > 0 && hasNew && day.sets < 2)) return { kind: 'enwords' };
   if (idx && !day.rd) { const id = pickRead(en, idx, now); if (id) return { kind: 'enread', id }; }
+  if (idx && !day.ls) { const id = pickListen(en, idx, vocabSize(st)); if (id) return { kind: 'enlisten', id }; }
   if (idx && !day.ex && vocabSize(st) >= EX_MIN_SIZE) { const ex = pickExercise(en, idx); if (ex) return { kind: 'enex', ...ex }; }
   if (due.length) return { kind: 'enwords' };
   if (extra && hasNew) return { kind: 'enwords', extra: true };
@@ -213,10 +250,11 @@ export function finishEn(st, task, now = nowMs()) {
   if (task.kind === 'enwords') day.sets++;
   if (task.kind === 'enread') day.rd++;
   if (task.kind === 'enex') day.ex++;
+  if (task.kind === 'enlisten') day.ls = (day.ls || 0) + 1;
 }
 export function enLabel(t) {
   if (!t) return '';
-  return { entest: '英语词汇量测试', enwords: '背单词', enread: '英语阅读', enex: `英语${KIND_NAMES[t.ek] || '题型练习'}` }[t.kind] || '英语';
+  return { entest: '英语词汇量测试', enwords: '背单词', enread: '英语阅读', enlisten: '英语听力', enex: `英语${KIND_NAMES[t.ek] || '题型练习'}` }[t.kind] || '英语';
 }
 
 // ---------- 选项 ----------
@@ -266,6 +304,18 @@ export function devForce(st, idx, kind) {
     const now = nowMs();
     for (let w = en.start, n = 0; n < 4; w++) if (!en.w[w]) { en.w[w] = { s: 'known', k: 2, due: now - 1000, n: 3, ok: 3, run: 2 }; n++; }
     en.force = { kind: 'enwords' }; return;
+  }
+  if (['lis', 'gk1', 'gk2', 'voa', 'lle', 'easy'].includes(kind)) {
+    const pool = idx.items.filter(x => x.k === 'lis' && x.n && (kind === 'lis' || x.f === kind));
+    const pick = pool.filter(x => !en.it[x.id]).sort((a, b) => coverage(en, b) - coverage(en, a))[0] || pool[0];
+    if (pick) en.force = { kind: 'enlisten', id: pick.id };
+    return;
+  }
+  if (kind === 'ext') {
+    const pool = idx.items.filter(x => x.k === 'ext' && x.n);
+    const pick = pool.filter(x => !en.it[x.id]).sort((a, b) => Math.abs(coverage(en, a) - READ_BEST) - Math.abs(coverage(en, b) - READ_BEST))[0] || pool[0];
+    if (pick) en.force = { kind: 'enread', id: pick.id };
+    return;
   }
   const pool = idx.items.filter(x => x.k === kind);
   const pick = pool.filter(x => !en.it[x.id]).sort((a, b) => coverage(en, b) - coverage(en, a))[0] || pool[0];

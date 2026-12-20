@@ -2,7 +2,7 @@
 // node scripts/sim_en.mjs
 import fs from 'node:fs';
 import { newState, DAY } from '../src/lib/engine.mjs';
-import { enState, createTest, testNext, testRecord, testFinish, vocabSize, nextEn, finishEn, nextNewWord, dueWords, learnWord, recordWord, reviewMode, recordItem, enDay, NEW_PER_SET, REVIEWS_PER_SET, coverage } from '../src/lib/en.mjs';
+import { enState, createTest, testNext, testRecord, testFinish, vocabSize, nextEn, finishEn, nextNewWord, dueWords, learnWord, recordWord, reviewMode, recordItem, recordListen, enDay, NEW_PER_SET, REVIEWS_PER_SET, coverage } from '../src/lib/en.mjs';
 const W = JSON.parse(fs.readFileSync(new URL('../public/content/en/words.json', import.meta.url)));
 const idx = JSON.parse(fs.readFileSync(new URL('../public/content/en/idx.json', import.meta.url)));
 let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
@@ -23,7 +23,7 @@ for (const [name, trueN, grade] of [['小学生', 250, 4], ['初中生', 1500, 8
   const est = vocabSize(st);
   console.log(`${name}: 真实约 ${knows.size}，测 ${asked} 题，估 ${est}，从第 ${st.en.start} 个词开始背`);
   check(Math.abs(est - knows.size) < Math.max(400, knows.size * 0.25), `估计偏差太大 ${est} vs ${knows.size}`);
-  const counts = { enwords: 0, enread: 0, enex: 0 };
+  const counts = { enwords: 0, enread: 0, enex: 0, enlisten: 0 }; const kinds = {};
   for (let d = 0; d < 60; d++) {
     now = t0 + d * DAY + 10 * 3600000;
     for (let s = 0; s < 12; s++) {
@@ -36,19 +36,26 @@ for (const [name, trueN, grade] of [['小学生', 250, 4], ['初中生', 1500, 8
         for (const w of due) { const ok = knows.has(w) || rnd() < 0.85; recordWord(en, w, ok, { now }); if (ok && reviewMode(en.w[w]) === 'spell') knows.add(w); }
         const day = enDay(en, now);
         for (let i = 0; i < NEW_PER_SET && day.nw < 10; i++) { const w = nextNewWord(en, W.length); if (w == null) break; learnWord(en, w, now); recordWord(en, w, true, { now, first: true }); day.nw++; }
+      } else if (task.kind === 'enlisten') {
+        const x = idx.items.find(i => i.id === task.id); kinds['lis:' + x.f] = (kinds['lis:' + x.f] || 0) + 1;
+        check(coverage(en, x) >= 0.93, `听力太难 ${x.id}`);
+        recordListen(en, { id: x.id, fmt: x.f }, Array.from({ length: x.nq }, () => ({ ok: rnd() < coverage(en, x) - 0.15, t: 'detail' })), now);
       } else if (task.kind === 'enread' || task.kind === 'enex') {
         const ids = task.ids || [task.id];
-        for (const id of ids) { const x = idx.items.find(i => i.id === id); recordItem(en, { id, kind: x.k }, Array.from({ length: x.nq }, () => ({ ok: rnd() < coverage(en, x) - 0.2 }))); }
+        for (const id of ids) { const x = idx.items.find(i => i.id === id); kinds[x.k] = (kinds[x.k] || 0) + 1; recordItem(en, { id, kind: x.k }, Array.from({ length: x.nq }, () => ({ ok: rnd() < coverage(en, x) - 0.2 }))); }
       }
       finishEn(st, task, now);
       now += 20 * 60000;
     }
   }
   const learned = Object.values(st.en.w).filter(r => r.s === 'known').length;
-  console.log(`  60 天：背词 ${counts.enwords} 组，阅读 ${counts.enread} 篇，题型 ${counts.enex} 次；背会 ${learned}，估计词汇量 ${vocabSize(st)}`);
+  console.log(`  60 天：背词 ${counts.enwords} 组，阅读 ${counts.enread} 篇，听力 ${counts.enlisten} 段，题型 ${counts.enex} 次；背会 ${learned}，估计词汇量 ${vocabSize(st)}`, JSON.stringify(kinds));
   check(counts.enwords >= 60, '背词组数太少');
   if (trueN >= 2600) check(counts.enread >= 10, '高中生阅读太少');
-  if (trueN <= 250) check(counts.enread === 0, '小学生不该推高考阅读');
+  if (trueN <= 250) check(!kinds.read, '小学生不该推高考阅读');
+  if (trueN >= 250 && trueN < 2600) check((kinds.ext || 0) >= 10, '小学初中该有简单文章读');
+  if (trueN >= 1500) check(counts.enlisten >= 20, '听力太少');
+  if (trueN >= 2600) check((kinds['lis:gk1'] || 0) + (kinds['lis:gk2'] || 0) >= 10, '高中生该练仿高考听力');
 }
 // 数学英语同一条“继续”：轮流出，英语今天的事做完才出“今天完成”
 {

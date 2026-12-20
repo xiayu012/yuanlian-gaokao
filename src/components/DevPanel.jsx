@@ -127,7 +127,7 @@ export default function DevPanel() {
               </div>
               <div className="devline mute">马上做</div>
               <div className="devrow">
-                {[['entest', '词汇测试'], ['enwords', '背单词'], ['spell', '拼写复习'], ['read', '阅读'], ['cloze', '完形'], ['seven', '七选五'], ['gfill', '语法填空'], ['mcq', '单选']].map(([k, l]) => <button key={k} type="button" onClick={() => enGo(k)}>{l}</button>)}
+                {[['entest', '词汇测试'], ['enwords', '背单词'], ['spell', '拼写复习'], ['read', '阅读'], ['ext', '简单文章'], ['lis', '听力'], ['gk1', '仿高考听力一节'], ['gk2', '仿高考听力二节'], ['voa', 'VOA 原声'], ['lle', '入门课听力'], ['easy', '短文听力'], ['cloze', '完形'], ['seven', '七选五'], ['gfill', '语法填空'], ['mcq', '单选']].map(([k, l]) => <button key={k} type="button" onClick={() => enGo(k)}>{l}</button>)}
               </div>
             </div>
           )}

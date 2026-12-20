@@ -9,6 +9,7 @@ import EnTest from '@/components/en/EnTest';
 import EnWords from '@/components/en/EnWords';
 import EnRead from '@/components/en/EnRead';
 import EnEx from '@/components/en/EnEx';
+import EnListen from '@/components/en/EnListen';
 import Practice from '@/components/Practice';
 import CalcDrill from '@/components/CalcDrill';
 import Paper from '@/components/Paper';
@@ -69,6 +70,8 @@ export default function Go() {
       return <EnWords key={k} W={en.W} ex={ex} extra={!!cur.extra} onDone={done} />;
     case 'enread':
       return <EnRead key={k} ids={[cur.id]} W={en.W} onDone={done} />;
+    case 'enlisten':
+      return <EnListen key={k} id={cur.id} W={en.W} onDone={done} />;
     case 'enex':
       return cur.ek === 'mcq' ? <EnRead key={k} ids={cur.ids} W={en.W} onDone={done} /> : <EnEx key={k} id={cur.ids[0]} W={en.W} onDone={done} />;
     case 'calc':

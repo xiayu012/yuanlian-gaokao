@@ -9,6 +9,17 @@ import { nowMs } from '@/lib/clock.mjs';
 import { setChatCtx } from '@/lib/chatctx';
 import { BottomBar, Loading, Progress } from '../ui';
 import EnText from './EnText';
+import { asset } from '@/lib/base';
+
+// 短文配了录音：边听边读（低年级读不熟时有用）
+function ReadAloud({ src }) {
+  const [a] = useState(() => (typeof Audio !== 'undefined' ? new Audio(asset(src)) : null));
+  const [on, setOn] = useState(false);
+  useEffect(() => { if (!a) return; const e = () => setOn(false); a.addEventListener('ended', e); return () => { a.pause(); a.removeEventListener('ended', e); }; }, [a]);
+  if (!a) return null;
+  const tog = () => { if (on) { a.pause(); setOn(false); } else { a.currentTime = 0; a.play().then(() => setOn(true)).catch(() => {}); } };
+  return <button type="button" className="link en-back" onClick={tog}>{on ? '停' : '听一遍'}</button>;
+}
 
 const L = i => String.fromCharCode(65 + i);
 
@@ -29,8 +40,9 @@ export default function EnRead({ ids, W, onDone }) {
   const look = id => update(s => lookedUp(enState(s), id));
   if (phase === 'read' && !isMcq) return (
     <div className="en-read">
-      <div className="tag">{it0.src} · 阅读理解</div>
+      <div className="tag">{it0.src} · {it0.kind === 'ext' ? '阅读' : '阅读理解'}</div>
       {it0.title && <div className="en-title">{it0.title}</div>}
+      {it0.a && <ReadAloud src={it0.a} />}
       <EnText text={it0.text} lx={it0.lx} W={W} onLookup={look} />
       <div className="line en-tip">不认识的词点一下</div>
       <BottomBar><button type="button" className="btn" onClick={() => setPhase('q')}>读完了，做题</button></BottomBar>
