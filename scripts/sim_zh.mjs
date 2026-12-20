@@ -48,3 +48,28 @@ function sim(grade, days, pRight) {
 }
 sim(2, 60, 0.85); sim(5, 60, 0.85); sim(8, 90, 0.85); sim(10, 120, 0.85); sim(12, 120, 0.7);
 console.log(fails ? `${fails} FAIL` : 'all ok');
+// 三科同一条“继续”：轮流出，三科今天的事都做完才出“今天完成”
+{
+  const { newState, applyPlacement } = await import('../src/lib/engine.mjs');
+  const { pickAny, finishAny } = await import('../src/lib/plan.mjs');
+  const graph = JSON.parse(fs.readFileSync('public/content/graph.json'));
+  const t0 = Date.UTC(2026, 9, 12, 2);
+  const st = newState(t0); st.grade = 10;
+  applyPlacement(st, graph, graph.units.find(u => u.grade === 10).id, t0);
+  const seq = []; let now = t0;
+  for (let i = 0; i < 40; i++) {
+    const t = pickAny(st, graph, now, { zh: data });
+    seq.push(t.kind);
+    if (t.kind === 'daydone') break;
+    if (t.kind === 'lesson') { const r = st.pts[t.pid] || (st.pts[t.pid] = { s: 'new', pL: .2, n: 0, ok: 0, run: 0 }); r.s = 'mastered'; r.pL = .99; r.masteredAt = now; r.rv = { k: 0, due: now + 86400000 }; }
+    if (t.kind === 'zhpoem') { const p = P.find(x => x.id === t.pid); const zh = zhState(st); const z = zh.pz[p.id] || (zh.pz[p.id] = { s: 'learn', c: 0 }); z.c = t.c + 1; if (z.c >= chunks(p).length) z.s = 'known'; }
+    if (t.kind === 'zhcheck') markKnown(zhState(st), P.find(x => x.id === t.pid), now);
+    if (t.kind === 'zhwords') { const zh = zhState(st); for (const k of nextNewSenses(zh, W, 6)) { recordSense(zh, k, true, { now, first: true }); zhDay(zh, now).nw++; } }
+    if (t.kind === 'zhreal') zhState(st).it[t.id] = { at: now };
+    finishAny(st, t, now); now += 10 * 60000;
+  }
+  console.log('一天的顺序：', seq.join(' → '));
+  ok(seq[seq.length - 1] === 'daydone', 'day ends with daydone');
+  ok(seq.slice(0, 4).some(k => k.startsWith('zh')), 'zh in rotation early');
+}
+console.log(fails ? `${fails} FAIL` : 'all ok (rotation)');

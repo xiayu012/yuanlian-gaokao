@@ -248,6 +248,7 @@ export function zhLabel(t, data) {
 // 开发者模式：下一件直接做某种语文任务
 export function devForceZh(st, data, kind, now = nowMs()) {
   const zh = zhState(st);
+  if (kind.startsWith('poem:')) { const p = data.P.find(x => x.id === kind.slice(5)); if (p) { const c = Math.min(zh.pz[p.id]?.c || 0, chunks(p).length - 1); zh.force = { kind: 'zhpoem', pid: p.id, c }; } return; }
   if (kind === 'poem') { const t = nextPoemTask(st, data.P, now); zh.force = t && t.kind === 'zhpoem' ? t : { kind: 'zhpoem', pid: data.P.find(p => p.st === stageOf(st.grade))?.id || data.P[0].id, c: 0 }; return; }
   if (kind === 'check') { const t = nextCheck(st, data.P) || { kind: 'zhcheck', pid: data.P.find(p => p.st === 'j' && !zh.pz[p.id])?.id || data.P[80].id }; zh.force = t; return; }
   if (kind === 'recite') { // 把一篇会背的诗排成今天到期
