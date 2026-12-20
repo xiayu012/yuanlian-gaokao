@@ -441,3 +441,72 @@ body.hs .fb-mark { font-size: 40px; }
 .en-stext b { font-family: -apple-system, sans-serif; font-size: 14px; color: var(--mute); font-weight: 600; }
 .en-stext .en-text p { margin: 0; display: inline; }
 .en-stext .en-text { display: inline; }
+
+/* 语文 */
+.zh-q .zh-ctx { color: var(--mute); font-size: 17px; line-height: 1.8; margin-top: 14px; }
+.zh-line { font-size: 22px; line-height: 2; margin: 10px 0 6px; font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
+.zh-blank { display: inline-block; min-width: 3em; padding: 0 6px; border-bottom: 2px solid var(--g); color: var(--g); font-weight: 600; }
+.zh-blank.ok { color: var(--ok); border-color: var(--ok); }
+.zh-blank.no { color: var(--bad); border-color: var(--bad); }
+.zh-diff { margin-top: 14px; font-size: 20px; line-height: 1.9; text-align: center; }
+.zh-diff .bad, .zh-fa .bad { color: var(--bad); text-decoration: underline; }
+.zh-you { color: var(--mute); }
+.zh-diff-n { display: block; font-size: 13px; color: var(--mute); }
+.zh-tiles { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; }
+.zh-tile { width: 52px; height: 52px; border: 0; border-radius: 12px; background: var(--soft); font-size: 24px; font-family: "Songti SC", "STSong", serif; cursor: pointer; }
+.zh-tile.used { opacity: .25; }
+.zh-tile.back { font-size: 20px; color: var(--mute); }
+.zh-type { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.zh-type input, .zh-fill input { width: 100%; min-height: 54px; padding: 10px 14px; border: 2px solid var(--line, #dfe6e2); border-radius: 14px; font-size: 21px; background: #fff; }
+.zh-type input:focus, .zh-fill input:focus { outline: none; border-color: var(--g); }
+.zh-rule { margin: 4px 0; font-size: 13px; }
+.zh-read { padding-top: 6px; padding-bottom: 150px; }
+.zh-title { font-size: 24px; font-weight: 700; text-align: center; margin-top: 6px; }
+.zh-au { text-align: center; color: var(--mute); font-size: 14px; margin: 4px 0 14px; }
+.zh-text { font-size: 20px; line-height: 2.05; font-family: "Songti SC", "STSong", "Noto Serif SC", serif; }
+.zh-text.shi { text-align: center; }
+.zh-text.shi span { display: block; }
+.zh-text p { margin: 0 0 10px; }
+.zh-text.wen p { text-indent: 2em; }
+.zh-text p.pre { font-size: 16px; color: var(--mute); }
+.zh-text .done, .zh-text .later { color: #a3ada8; }
+.zh-text .cur { color: inherit; }
+.zh-tip { text-align: center; margin-top: 10px; }
+.zh-card { text-align: center; padding-top: 10px; }
+.zh-char { font-size: 64px; font-family: "Songti SC", "STSong", serif; margin-top: 10px; }
+.zh-m { font-size: 22px; font-weight: 600; margin: 6px 0 16px; }
+.zh-exs { text-align: left; }
+.zh-ex, .zh-sen { font-size: 19px; line-height: 1.9; font-family: "Songti SC", "STSong", serif; }
+.zh-ex { margin-bottom: 12px; }
+.zh-sen { margin-top: 16px; font-size: 22px; }
+.zh-src { font-size: 13px; color: var(--mute); }
+.zh-dot { color: var(--g); text-decoration: underline dotted; text-underline-offset: 6px; text-decoration-thickness: 3px; }
+.zh-trap { margin-top: 12px; font-size: 15px; color: #8a5a00; background: #fbf1dc; border-radius: 10px; padding: 8px 12px; text-align: left; }
+.zh-real { padding-top: 6px; padding-bottom: 150px; }
+.zh-pass { font-size: 17px; line-height: 1.9; margin: 8px 0; }
+.zh-pass p { margin: 0 0 8px; text-indent: 2em; }
+.zh-pass.small { font-size: 15px; background: var(--soft); border-radius: 12px; padding: 10px 12px; max-height: 45vh; overflow: auto; }
+.zh-notes { font-size: 13px; color: var(--mute); margin-top: 8px; line-height: 1.7; }
+.zh-look { margin: 4px 0 8px; }
+.zh-stem { font-size: 18px; line-height: 1.8; margin: 8px 0; white-space: pre-line; }
+.zh-sent { font-size: 19px; line-height: 1.9; background: var(--soft); border-radius: 12px; padding: 10px 14px; font-family: "Songti SC", "STSong", serif; }
+.zh-area { width: 100%; margin-top: 12px; padding: 10px 14px; border: 2px solid var(--line, #dfe6e2); border-radius: 14px; font-size: 17px; line-height: 1.7; resize: vertical; }
+.zh-yours { margin-top: 12px; font-size: 15px; color: var(--mute); white-space: pre-line; }
+.zh-ref { margin-top: 12px; font-size: 17px; line-height: 1.8; background: #e8f3ee; border-radius: 12px; padding: 10px 14px; }
+.zh-ref b { display: block; font-size: 13px; color: var(--g); }
+.zh-pts { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+.zh-pt { display: flex; align-items: flex-start; gap: 10px; text-align: left; padding: 10px 12px; border: 2px solid transparent; border-radius: 12px; background: var(--soft); font-size: 16px; line-height: 1.6; cursor: pointer; }
+.zh-pt i { flex: none; width: 22px; height: 22px; border-radius: 6px; border: 2px solid #b8c4be; font-style: normal; text-align: center; line-height: 18px; color: #fff; }
+.zh-pt.on { border-color: var(--g); background: var(--g3); }
+.zh-pt.on i { background: var(--g); border-color: var(--g); }
+.zh-pt span { flex: 1; }
+.zh-pt em { flex: none; font-style: normal; color: var(--mute); font-size: 13px; }
+.zh-fill { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.zh-fill span { flex: none; color: var(--mute); }
+.zh-fa { font-size: 19px; line-height: 1.8; padding: 6px 10px; border-radius: 10px; }
+.zh-fa.ok { background: #d8efe2; } .zh-fa.no { background: #f8dcd9; }
+.zh-fa s { color: var(--mute); margin-right: 6px; }
+.zh-fa b { font-weight: 500; }
+.zhmap-list { margin-top: 10px; }
+.zhmap-bar { flex: none; width: 40%; height: 8px; border-radius: 4px; background: var(--soft); overflow: hidden; align-self: center; }
+.zhmap-bar i { display: block; height: 100%; background: var(--g); }

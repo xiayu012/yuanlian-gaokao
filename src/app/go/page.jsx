@@ -5,6 +5,10 @@ import { useApp, loadReal } from '@/lib/store';
 import { finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
 import { pickAny, finishAny } from '@/lib/plan.mjs';
 import { loadEn, loadEnEx } from '@/lib/enload';
+import { loadZh } from '@/lib/zhload';
+import ZhPoem from '@/components/zh/ZhPoem';
+import ZhWords from '@/components/zh/ZhWords';
+import ZhReal from '@/components/zh/ZhReal';
 import EnTest from '@/components/en/EnTest';
 import EnWords from '@/components/en/EnWords';
 import EnRead from '@/components/en/EnRead';
@@ -32,11 +36,14 @@ export default function Go() {
   const [en, setEn] = useState(undefined);
   const [ex, setEx] = useState(null);
   useEffect(() => { loadEn().then(e => setEn(e || null)); loadEnEx().then(setEx); }, []);
+  // 语文：篇目、字词、真题索引（载不到就不排语文）
+  const [zh, setZh] = useState(undefined);
+  useEffect(() => { loadZh().then(z => setZh(z || null)); }, []);
   const unplaced = !!st && !st.placedAt;
   useEffect(() => { if (unplaced) router.replace('/'); }, [unplaced]); // eslint-disable-line
   useEffect(() => {
-    if (graph && st && st.placedAt && !task && real !== undefined && en !== undefined) setTask(pickAny(st, graph, nowMs(), { hasCalc: !!graph.calc, real, en }));
-  }, [graph, st, task, real, en]);
+    if (graph && st && st.placedAt && !task && real !== undefined && en !== undefined && zh !== undefined) setTask(pickAny(st, graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh }));
+  }, [graph, st, task, real, en, zh]);
   // 开发者面板要显示“现在这一屏是哪条规则排的”
   useEffect(() => {
     window.__ylgkTask = task; window.dispatchEvent(new Event('ylgk-task'));
@@ -46,11 +53,11 @@ export default function Go() {
   const cur = task;
   const done = () => {
     let nt;
-    update(s => { finishAny(s, cur); nt = pickAny(s, graph, nowMs(), { hasCalc: !!graph.calc, real, en }); });
+    update(s => { finishAny(s, cur); nt = pickAny(s, graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh }); });
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
-  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || ''}`;
+  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || ''}-${cur.c ?? ''}`;
   switch (cur.kind) {
     case 'lesson':
       return <LessonLoader key={k} pid={cur.pid} onNext={done} />;
@@ -74,6 +81,16 @@ export default function Go() {
       return <EnListen key={k} id={cur.id} W={en.W} onDone={done} />;
     case 'enex':
       return cur.ek === 'mcq' ? <EnRead key={k} ids={cur.ids} W={en.W} onDone={done} /> : <EnEx key={k} id={cur.ids[0]} W={en.W} onDone={done} />;
+    case 'zhpoem':
+      return <ZhPoem key={k} P={zh.P} mode="learn" pid={cur.pid} c={cur.c} onDone={done} />;
+    case 'zhcheck':
+      return <ZhPoem key={k} P={zh.P} mode="check" pid={cur.pid} onDone={done} />;
+    case 'zhrecite':
+      return <ZhPoem key={k} P={zh.P} mode="recite" onDone={done} />;
+    case 'zhwords':
+      return <ZhWords key={k} W={zh.W} extra={!!cur.extra} onDone={done} />;
+    case 'zhreal':
+      return <ZhReal key={k} id={cur.id} onDone={done} />;
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
     case 'paper':

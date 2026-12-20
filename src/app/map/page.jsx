@@ -9,24 +9,27 @@ import { useApp } from '@/lib/store';
 import { nextLesson, known } from '@/lib/engine.mjs';
 import { Loading } from '@/components/ui';
 import EnMap from '@/components/en/EnMap';
+import ZhMap from '@/components/zh/ZhMap';
 
 const STATE_NAME = { mastered: '已掌握', placed: '已掌握', learning: '在学', cur: '现在学', next: '接下来', ghost: '' };
 const short = t => (t.length > 7 ? t.slice(0, 6) + '…' : t);
 
-// 数学、英语两张地图：学过英语才出现切换
+// 数学、英语、语文三张地图：学过英语/语文才出现切换
 export default function MapPage() {
   const { st } = useApp() || {};
   const [sub, setSub] = useState('m');
-  const hasEn = !!st?.en?.p;
+  const hasEn = !!st?.en?.p, hasZh = !!st?.zh && Object.keys(st.zh.pz || {}).length > 0;
+  const sw = hasEn || hasZh;
   return (
     <>
-      {hasEn && (
+      {sw && (
         <div className="kmap-sw">
           <button type="button" className={sub === 'm' ? 'on' : ''} onClick={() => setSub('m')}>数学</button>
-          <button type="button" className={sub === 'en' ? 'on' : ''} onClick={() => setSub('en')}>英语</button>
+          {hasEn && <button type="button" className={sub === 'en' ? 'on' : ''} onClick={() => setSub('en')}>英语</button>}
+          {hasZh && <button type="button" className={sub === 'zh' ? 'on' : ''} onClick={() => setSub('zh')}>语文</button>}
         </div>
       )}
-      {sub === 'en' && hasEn ? <EnMap st={st} /> : <MathMap sw={hasEn} />}
+      {sub === 'en' && hasEn ? <EnMap st={st} /> : sub === 'zh' && hasZh ? <ZhMap st={st} /> : <MathMap sw={sw} />}
     </>
   );
 }

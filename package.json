@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/build-content.mjs && node scripts/build-en.mjs && next build",
+    "build": "node scripts/build-content.mjs && node scripts/build-en.mjs && node scripts/build-zh.mjs && next build",
     "start": "next start",
     "validate": "python3 scripts/validate_content.py content/units/*.json && node scripts/validate_templates.mjs content/units/*.json && node scripts/validate_interactive.mjs content/units/*.json && node scripts/validate_types.mjs content/types/*.json",
     "simulate": "node scripts/simulate.mjs"
