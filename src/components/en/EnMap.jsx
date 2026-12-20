@@ -31,11 +31,20 @@ export default function EnMap({ st }) {
       )}
       <div className="enmap-sec">
         <div className="enmap-h">题型</div>
-        {['read', 'cloze', 'seven', 'gfill', 'mcq'].map(k => {
+        {['lis', 'ext', 'read', 'cloze', 'seven', 'gfill', 'mcq'].map(k => {
           const r = en.kd[k];
           return <div key={k} className="enmap-row"><span>{KIND_NAMES[k]}</span><span className="mute">{r?.n ? `做过 ${r.n} 题，对 ${Math.round((r.ok / r.n) * 100)}%` : '还没练'}</span></div>;
         })}
       </div>
+      {en.lt && Object.keys(en.lt).length > 0 && (
+        <div className="enmap-sec">
+          <div className="enmap-h">听力题型</div>
+          {Object.entries(en.lt).filter(([t]) => LT[t]).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([t, r]) => (
+            <div key={t} className="enmap-row"><span>{LT[t]}</span><span className="mute">做过 {r.n} 题，对 {Math.round((r.ok / r.n) * 100)}%</span></div>
+          ))}
+        </div>
+      )}
     </div>
   );
 }
+const LT = { gist: '主旨', topic: '话题', detail: '细节', number: '数字', reason: '原因', next: '下一步做什么', inference: '推断', attitude: '态度', feeling: '感受', place: '地点', relation: '关系', activity: '在做什么', meaning: '词义' };

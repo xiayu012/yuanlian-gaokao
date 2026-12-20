@@ -60,6 +60,7 @@ export default function DevPanel() {
     const e = st.en || {};
     const out = [`英语：${enLabel(t)}（数学英语轮流，上一件是${st.lastSubj === 'en' ? '英语' : '数学'}）`];
     if (e.p) out.push(`估计词汇量 ${vocabSize(st)}，从第 ${e.start} 个词往后背；今天新词 ${e.day?.nw || 0}，背词 ${e.day?.sets || 0} 组`);
+    if (t.kind === 'enlisten' && en) { const x = en.idx.items.find(i => i.id === t.id); if (x) out.push(`听力 ${x.s}，认识的词约 ${Math.round(coverage(e, x) * 100)}%（目标 93%~98%）`); }
     if (t.kind === 'enread' && en) { const x = en.idx.items.find(i => i.id === t.id); if (x) out.push(`${x.s}，认识的词约 ${Math.round(coverage(e, x) * 100)}%（目标 93%~98%）`); }
     if (t.kind === 'enex') out.push(`题型练习：${KIND_NAMES[t.ek]}，挑做得最差的题型`);
     return out;

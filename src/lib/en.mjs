@@ -105,7 +105,9 @@ export function knowP(en, w) {
   if (r) return r.s === 'learning' ? 0.4 : r.miss ? 0.6 : 1;
   if (en.q.includes(w)) return 0;
   const p = en.p?.[bandOfWord(w)] ?? 0;
-  return w < en.start ? Math.max(p, 0.9) : p;
+  // 起背点以下的段测出来已经会了（每段只抽 8 个词，偶尔点错一个会把这段估成八成多）：按 97% 算，
+  // 否则常用词全打九折，认识的词占比永远到不了 93%，阅读和听力一篇都推不出来
+  return w < en.start ? Math.max(p, 0.97) : p;
 }
 // 一篇文章学生认识的词占比（不在词表里的词算不认识；专有名词、带中文注释的不算）
 export function coverage(en, item) {
@@ -168,10 +170,18 @@ function usedParents(en, idx) {
   for (const x of idx.items) if (x.p && en.it[x.id]) s.add(x.p);
   return s;
 }
-export function pickRead(en, idx, now = nowMs()) {
+// 词汇量到初中毕业水平以后：真题阅读和 VOA 文章轮着来，不再推入门课和分级短文（除非别的都没有）
+const easyId = id => /^(lle|e\d)/.test(id);
+export function pickRead(en, idx, now = nowMs(), size = 0) {
   const used = usedParents(en, idx);
-  const c = idx.items.filter(x => (x.k === 'read' || x.k === 'ext') && x.n && !en.it[x.id] && !used.has(x.id)).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= READ_MIN);
+  let c = idx.items.filter(x => (x.k === 'read' || x.k === 'ext') && x.n && !en.it[x.id] && !used.has(x.id)).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= READ_MIN);
   if (!c.length) return null;
+  if (size >= EX_MIN_SIZE) {
+    const hard = c.filter(o => !easyId(o.x.id));
+    if (hard.length) c = hard;
+    const real = c.filter(o => o.x.k === 'read'), voa = c.filter(o => o.x.k === 'ext');
+    if (real.length && voa.length) c = en.rdLast === 'read' ? voa : real;
+  }
   c.sort((a, b) => Math.abs(a.c - READ_BEST) - Math.abs(b.c - READ_BEST) || (b.x.y || 0) - (a.x.y || 0));
   return c[0].x.id;
 }
@@ -181,7 +191,11 @@ export const isGk = f => f === 'gk1' || f === 'gk2';
 export function pickListen(en, idx, size = 0) {
   const c = idx.items.filter(x => x.k === 'lis' && x.n && !en.it[x.id] && !en.it[x.p]).map(x => ({ x, c: coverage(en, x) })).filter(o => o.c >= LIS_MIN);
   if (!c.length) return null;
-  const gk = c.filter(o => isGk(o.x.f)), other = c.filter(o => !isGk(o.x.f));
+  const gk = c.filter(o => isGk(o.x.f));
+  let other = c.filter(o => !isGk(o.x.f));
+  // 词汇量到初中毕业水平以后，非仿高考的部分只听 VOA 原声；VOA 听完了才回到入门材料
+  if (size >= EX_MIN_SIZE && other.some(o => o.x.f === 'voa')) other = other.filter(o => o.x.f === 'voa');
+  else if (size >= EX_MIN_SIZE && gk.length) other = [];
   const wantGk = gk.length && (!other.length || (size >= EX_MIN_SIZE && en.lsLast !== 'gk'));
   if (wantGk) return gk.sort((a, b) => a.x.id.localeCompare(b.x.id, 'en', { numeric: true }))[0].x.id;
   // 入门课和分级短文：同一课/同一级里按顺序；不同材料之间挑最接近 98.5% 的
@@ -221,6 +235,7 @@ export function recordItem(en, item, results, now = nowMs()) {
   // results: [{n, ok, gp?}]
   const ok = results.filter(r => r.ok).length;
   en.it[item.id] = { at: now, n: results.length, ok };
+  if (item.kind === 'read' || item.kind === 'ext') en.rdLast = item.kind;
   const kd = en.kd[item.kind] || (en.kd[item.kind] = { n: 0, ok: 0 });
   kd.n += results.length; kd.ok += ok;
   for (const r of results) if (r.gp) { const g = en.gp[r.gp] || (en.gp[r.gp] = { n: 0, ok: 0 }); g.n++; if (r.ok) g.ok++; }
@@ -237,7 +252,7 @@ export function nextEn(st, idx, nWords, now = nowMs(), { extra = false } = {}) {
   const newLeft = Math.max(0, NEW_PER_DAY - day.nw);
   const hasNew = nextNewWord(en, nWords) != null;
   if (due.length >= 6 || (due.length && day.sets === 0) || (newLeft > 0 && hasNew && day.sets < 2)) return { kind: 'enwords' };
-  if (idx && !day.rd) { const id = pickRead(en, idx, now); if (id) return { kind: 'enread', id }; }
+  if (idx && !day.rd) { const id = pickRead(en, idx, now, vocabSize(st)); if (id) return { kind: 'enread', id }; }
   if (idx && !day.ls) { const id = pickListen(en, idx, vocabSize(st)); if (id) return { kind: 'enlisten', id }; }
   if (idx && !day.ex && vocabSize(st) >= EX_MIN_SIZE) { const ex = pickExercise(en, idx); if (ex) return { kind: 'enex', ...ex }; }
   if (due.length) return { kind: 'enwords' };
