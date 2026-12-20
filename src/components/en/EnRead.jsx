@@ -18,7 +18,7 @@ function ReadAloud({ src }) {
   useEffect(() => { if (!a) return; const e = () => setOn(false); a.addEventListener('ended', e); return () => { a.pause(); a.removeEventListener('ended', e); }; }, [a]);
   if (!a) return null;
   const tog = () => { if (on) { a.pause(); setOn(false); } else { a.currentTime = 0; a.play().then(() => setOn(true)).catch(() => {}); } };
-  return <button type="button" className="link en-back" onClick={tog}>{on ? '停' : '听一遍'}</button>;
+  return <button type="button" className="link en-back" onClick={tog}>{on ? '停下' : '听一遍'}</button>;
 }
 
 const L = i => String.fromCharCode(65 + i);

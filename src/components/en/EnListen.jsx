@@ -92,7 +92,7 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
     audio.current = a;
     return () => { a.pause(); a.removeEventListener('timeupdate', tu); a.removeEventListener('ended', end); a.src = ''; };
   }, [part.a]);
-  const left = part.rep - plays;
+  const left = checked ? 99 : part.rep - plays; // 答完以后随便听
   const play = () => {
     const a = audio.current; if (!a || state === 'play' || left <= 0) return;
     stopAt.current = null; setLineOn(-1);
@@ -111,7 +111,7 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
   const heard = plays > 0 || state === 'play';
   const allPicked = part.qs.every(q => picks[q.n] != null);
   const check = () => {
-    if (state === 'play') { audio.current?.pause(); setState('idle'); setPlays(p => p + 1); }
+    if (state === 'play') { audio.current?.pause(); setState('idle'); }
     setChecked(true);
     for (const q of part.qs) logEvent({ en: 1, it: u.id, n: q.n, ok: L(picks[q.n]) === q.ans ? 1 : 0 });
   };
@@ -136,7 +136,7 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
         </button>
         <div className="en-pbar">
           <div className="en-pbar-t"><i style={{ width: `${dur ? Math.min(100, (state === 'play' ? t : (plays ? dur : 0)) / dur * 100) : 0}%` }} /></div>
-          <div className="en-pbar-l">{err ? '音频没载入，请检查网络' : state === 'play' ? '正在播放' : left > 0 ? (plays ? `还能再听 ${left} 遍` : '点播放开始听') : '已经听完'}</div>
+          <div className="en-pbar-l">{err ? '音频没载入，请检查网络' : state === 'play' ? '正在播放' : checked ? '可以再听全文' : left > 0 ? (plays ? `还能再听 ${left} 遍` : '点播放开始听') : '已经听完'}</div>
         </div>
       </div>
       {part.qs.map(q => {
@@ -175,7 +175,7 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
       <BottomBar>
         {checked
           ? <button type="button" className="btn" onClick={next}>继续</button>
-          : <button type="button" className="btn" disabled={!allPicked || !heard} onClick={check}>{allPicked ? '看对错' : heard ? '选好答案' : '先听'}</button>}
+          : <button type="button" className="btn" disabled={!allPicked || plays < 1} onClick={check}>{plays < 1 ? (heard ? (allPicked ? '听完再看对错' : '边听边选') : '先听') : allPicked ? '看对错' : '选好答案'}</button>}
       </BottomBar>
     </div>
   );
