@@ -40,6 +40,16 @@ export default function DevPanel() {
     h(); window.addEventListener('ylgk-task', h);
     return () => window.removeEventListener('ylgk-task', h);
   }, []);
+  // 网址一步到位（自测用）：?dev=1&preset=g10&vocab=3500&en=read
+  useEffect(() => {
+    if (!on || !graph || !en || !st) return;
+    const q = new URLSearchParams(location.search);
+    const pr = q.get('preset'), vb = q.get('vocab'), ek = q.get('en');
+    if (!pr && !vb && !ek) return;
+    if (pr) { const { state, at } = makePreset(pr, graph); setDevOffset(at - Date.now()); replace(state); }
+    app.update(s => { if (vb) devSetVocab(s, +vb, nowMs()); if (ek) devForce(s, en.idx, ek); if (vb || ek) s.lastSubj = 'm'; });
+    location.replace(BASE + (ek ? '/go' : '/'));
+  }, [on, graph, en, !!st]); // eslint-disable-line
   const now = on ? nowMs() : 0;
   const shown = useMemo(() => {
     if (!on || !graph || !st || !st.placedAt) return null;
