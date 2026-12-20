@@ -73,7 +73,7 @@ export default function ZhPoem({ P, mode, pid, c = 0, onDone }) {
     const p = byId[pid], ok = wrong === 0;
     return (
       <div className="center">
-        <div className={`mark ${ok ? 'ok' : ''}`}>{ok ? '✓' : '·'}</div>
+        {ok && <div className="mark ok">✓</div>}
         <div className="ask">{ok ? `《${p.t}》会背` : `《${p.t}》有几句没记牢`}</div>
         <div className="line">{ok ? '以后隔一段时间抽几句复习' : '接下来会带你重新背一遍'}</div>
         <BottomBar><button type="button" className="btn" onClick={() => {

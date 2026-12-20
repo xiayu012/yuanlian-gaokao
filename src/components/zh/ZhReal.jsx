@@ -122,7 +122,7 @@ function Fill({ q, auto, onDone }) {
               <input value={x} lang="zh-CN" autoComplete="off" autoCorrect="off" spellCheck={false} onChange={e => setV(a => a.map((y, i) => (i === j ? e.target.value : y)))} />
             </div>
           ))}
-          <BottomBar><button type="submit" className="btn">{auto ? '交' : '看参考答案'}</button></BottomBar>
+          <BottomBar><button type="submit" className="btn">{auto ? '交答案' : '看参考答案'}</button></BottomBar>
         </form>
       )}
       {show && (

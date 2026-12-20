@@ -42,21 +42,20 @@ export default function Cloze({ p, i, n = 0, tap = false, tag, onAnswer, onNext 
     if (u.length === need) judge(val);
   };
   const back = () => { if (res) return; const u = used.slice(0, -1); setUsed(u); setV(u.map(j => ts.find(x => x.j === j).c).join('')); };
-  const shown = tap ? v : v;
   return (
     <div className="q zh-q">
       <div className="tag">{tag || `《${p.t}》${p.a ? ' ' + p.a : ''}`}</div>
       {i > 0 && <div className="zh-ctx">{us[i - 1]}</div>}
       <div className="zh-line">
         {c.pre}
-        <span className={`zh-blank ${res || ''}`}>{res === 'no' ? c.ans.replace(/[，。？！；：、]$/, '') : (shown || '\u3000'.repeat(Math.min(need, 8)))}</span>
+        <span className={`zh-blank ${res || ''}`}>{res === 'no' ? c.ans.replace(/[，。？！；：、]$/, '') : (v || '\u3000'.repeat(Math.min(need, 8)))}</span>
         {c.ans.match(/[，。？！；：、]$/)?.[0] || ''}{c.post}
       </div>
-      {res === 'no' && (
+      {res === 'no' && v && (
         <div className="zh-diff">
-          {v ? <>你写的：<span className="zh-you">{v}</span><br /></> : null}
+          你写的：<span className="zh-you">{v}</span><br />
           {diffChars(v, c.ans).map(([ch, ok], j) => <span key={j} className={ok ? '' : 'bad'}>{ch}</span>)}
-          {v ? <span className="zh-diff-n">（红字是写错或漏掉的）</span> : null}
+          <span className="zh-diff-n">（红字是写错或漏掉的）</span>
         </div>
       )}
       {!res && tap && (
