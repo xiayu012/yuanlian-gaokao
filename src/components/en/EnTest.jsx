@@ -35,7 +35,7 @@ export default function EnTest({ W, onDone }) {
       <div className="line">你大约认识</div>
       <div className="big-n">{size.toLocaleString()}</div>
       <div className="line">个英语单词</div>
-      <div className="en-goal">高考要求约 3,200 个；阅读想稳拿高分，要 5,000 个以上。接下来每天背一点、读一篇。</div>
+      <div className="en-goal">高考要求约 3,200 个；阅读想稳拿高分，要 5,000 个以上。{size >= 1700 ? '接下来每天背一点、读一篇。' : '接下来每天背一点，认识的词够了就开始读高考真题文章。'}</div>
       <BottomBar><button type="button" className="btn" onClick={onDone}>继续</button></BottomBar>
     </div>
   );
