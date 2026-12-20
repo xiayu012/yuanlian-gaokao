@@ -25,7 +25,7 @@ export function zhState(st) {
 }
 export function zhDay(zh, now = nowMs()) {
   const k = dayKey(now);
-  if (!zh.day || zh.day.k !== k) zh.day = { k, np: 0, ck: 0, rs: 0, nw: 0, ws: 0, rl: 0 };
+  if (!zh.day || zh.day.k !== k) zh.day = { k, np: 0, ck: 0, rs: 0, nw: 0, ws: 0, rl: 0, rd: 0 };
   return zh.day;
 }
 export const stageOf = g => (g == null ? 'h' : g <= 6 ? 'p' : g <= 9 ? 'j' : 'h');
@@ -200,6 +200,65 @@ export function recordReal(zh, item, got, tot, now = nowMs()) {
 }
 export const qScore = q => (q.type === 'mcq' ? (q.score || (Array.isArray(q.ans) ? 5 : 3)) : q.type === 'fill' ? (q.ans?.length || 1) : (q.score || (q.pts || []).reduce((a, p) => a + (+p.v || 0), 0) || 4));
 
+// ---------- 阅读积累：现代文 + 整本书 ----------
+// 调研文档二.3、四.5：课标阅读量必修、选择性必修各不低于 150 万字；整本书读一部长篇小说和一部学术著作；
+// 阅读量对语言能力的解释率高中约 30%（Mol & Bus 2011），见效最慢，软件能做的是保证每天在读、读得懂。
+// 现代文按难度 1–7（小学三四年级 … 高三），读完 3 道选择题；全对往上调，错一半以上往下调。
+// 整本书按教材顺序一章一章读，每章 2–3 道题确认读过。每天一件，现代文和整本书轮流。
+export const READ_FROM_GRADE = 3, LIT = new Set(['sw', 'xs', 'sh']);
+export function readStart(g) { return g == null ? 5 : g <= 4 ? 1 : g <= 6 ? 2 : g === 7 ? 3 : g <= 9 ? 4 : g === 10 ? 5 : 6; }
+export function rdState(zh, g) {
+  if (!zh.rd) zh.rd = { lv: readStart(g), h: {}, ch: 0, bk: {}, alt: 0, lg: null };
+  return zh.rd;
+}
+// 挑一篇：没读过、难度最接近当前水平（略高一点可以，太高不行），初中起文学类和论述/信息类交替
+export function pickText(rd, idx, g) {
+  const want = rd.lv, prefLit = g != null && g >= 7 ? !LIT.has(rd.lg || 'xx') : null;
+  let best = null, bs = 1e9;
+  for (const t of idx) {
+    if (rd.h[t.id]) continue;
+    let s = Math.abs(t.lv - want) + (t.lv > want + 1 ? 3 : 0);
+    if (prefLit != null && LIT.has(t.g) !== prefLit) s += 0.6;
+    if (s < bs) { bs = s; best = t; }
+  }
+  return best ? best.id : null;
+}
+export function recordText(rd, t, got, tot, now = nowMs()) {
+  rd.h[t.id] = { got, tot, at: now };
+  rd.ch += t.n || 0; rd.lg = t.g;
+  const r = tot ? got / tot : 0;
+  rd.lv = Math.max(1, Math.min(7, rd.lv + (r >= 1 ? 0.3 : r >= 0.6 ? 0 : r > 0 ? -0.4 : -0.6)));
+}
+// 这个学生该读的书（按教材顺序；年级靠后的先读本年级的）
+const BOOK_ORDER = { 7: ['zhxs', 'xyj', 'ltxz', 'jdct'], 8: ['jdct', 'zhxs', 'ltxz', 'xyj'], 9: ['ltxz', 'jdct', 'zhxs', 'xyj'], h: ['xtzg', 'hlm', 'zhxs', 'ltxz', 'jdct', 'xyj'] };
+export function bookList(g) { return g == null || g >= 10 ? BOOK_ORDER.h : g >= 7 ? BOOK_ORDER[g] : []; }
+export function curBook(rd, books, g) {
+  for (const id of bookList(g)) {
+    const b = books.find(x => x.id === id); if (!b) continue;
+    const z = rd.bk[id];
+    if (z && (z.skip || z.c > b.ch.length)) continue;
+    return { b, c: z?.c || 1 };
+  }
+  return null;
+}
+export function recordChapter(rd, b, n, got, tot, len, now = nowMs()) {
+  const z = rd.bk[b.id] || (rd.bk[b.id] = { c: 1, got: 0, tot: 0, at: now });
+  z.c = Math.max(z.c, n + 1); z.got += got; z.tot += tot; z.at = now;
+  rd.ch += len || 0;
+}
+export function skipBook(rd, id) { (rd.bk[id] ||= { c: 1, got: 0, tot: 0 }).skip = 1; }
+export function nextRead(st, data, now = nowMs()) {
+  const g = st.grade;
+  if (g != null && g < READ_FROM_GRADE) return null;
+  const zh = zhState(st), rd = rdState(zh, g);
+  const bk = data.B ? curBook(rd, data.B, g) : null;
+  const tid = data.T ? pickText(rd, data.T, g) : null;
+  const useBook = bk && (rd.alt % 2 === 1 || !tid);
+  if (useBook) return { kind: 'zhbook', b: bk.b.id, n: bk.c };
+  if (tid) return { kind: 'zhtext', id: tid };
+  return null;
+}
+
 // ---------- 今天语文排什么 ----------
 // data: { P 篇目, W 字词, R 真题 }
 export function nextZh(st, data, now = nowMs(), { extra = false } = {}) {
@@ -217,12 +276,14 @@ export function nextZh(st, data, now = nowMs(), { extra = false } = {}) {
     const left = nextNewSenses(zh, data.W, 1).length && day.nw < NEW_SENSES;
     if ((wd.length >= 6 || (wd.length && day.ws === 0) || left) && day.ws < (wd.length >= 12 ? 2 : 1)) return { kind: 'zhwords' };
   }
+  if (!day.rd) { const t = nextRead(st, data, now); if (t) return t; }
   if (data.R && (g == null || g >= REAL_FROM_GRADE) && !day.rl) {
     const known = data.P.filter(p => p.st === 'h' && zh.pz[p.id]?.s === 'known').length;
     const id = pickReal(zh, data.R, known); if (id) return { kind: 'zhreal', id };
   }
   if (due.length && day.rs < RECITE_SETS) return { kind: 'zhrecite' };
   if (extra && due.length < BACKLOG) { const t = nextPoemTask(st, data.P, now); if (t) return { ...t, extra: true }; }
+  if (extra && day.rd < 4) { const t = nextRead(st, data, now); if (t) return { ...t, extra: true }; }
   return null;
 }
 export function finishZh(st, task, now = nowMs()) {
@@ -233,6 +294,7 @@ export function finishZh(st, task, now = nowMs()) {
   if (task.kind === 'zhrecite') day.rs++;
   if (task.kind === 'zhwords') day.ws++;
   if (task.kind === 'zhreal') day.rl++;
+  if (task.kind === 'zhtext' || task.kind === 'zhbook') { day.rd = (day.rd || 0) + 1; const rd = rdState(zh, st.grade); rd.alt = (rd.alt || 0) + 1; }
 }
 export function zhLabel(t, data) {
   if (!t) return '';
@@ -241,6 +303,8 @@ export function zhLabel(t, data) {
   if (t.kind === 'zhcheck') return `抽查《${p?.t || ''}》`;
   if (t.kind === 'zhrecite') return '古诗文默写复习';
   if (t.kind === 'zhwords') return '文言字词';
+  if (t.kind === 'zhtext') { const x = data?.T?.find(y => y.id === t.id); return `现代文阅读《${x?.t || ''}》`; }
+  if (t.kind === 'zhbook') { const b = data?.B?.find(y => y.id === t.b); return `读《${b?.t || ''}》${b?.ch?.find(c => c.n === t.n)?.t || ''}`; }
   if (t.kind === 'zhreal') { const r = data?.R?.find(x => x.id === t.id); return `语文${KIND_NAMES[r?.k] || '真题'}`; }
   return '语文';
 }
@@ -256,6 +320,12 @@ export function devForceZh(st, data, kind, now = nowMs()) {
     units(p).forEach((_, i) => { zh.u[ukey(p.id, i)] = { k: 2, due: now - 1000, n: 2, ok: 2 }; });
     zh.pz[p.id] = { s: 'known', c: chunks(p).length, at: now };
     zh.force = { kind: 'zhrecite' }; return;
+  }
+  if (kind === 'text' || kind.startsWith('text:')) { const rd = rdState(zh, st.grade); const id = kind.slice(5) || pickText(rd, data.T, st.grade); if (id) zh.force = { kind: 'zhtext', id }; return; }
+  if (kind === 'book' || kind.startsWith('book:')) { // book 或 book:hlm 或 book:hlm:5
+    const [, b, n] = kind.split(':'); const rd = rdState(zh, st.grade);
+    const cb = b ? { b: data.B.find(x => x.id === b), c: +n || rd.bk[b]?.c || 1 } : curBook(rd, data.B, st.grade) || { b: data.B[0], c: 1 };
+    if (cb?.b) zh.force = { kind: 'zhbook', b: cb.b.id, n: Math.min(cb.c, cb.b.ch.length) }; return;
   }
   if (kind === 'words') { zh.force = { kind: 'zhwords', extra: true }; return; }
   if (REAL_KINDS.includes(kind)) { const it = data.R.find(x => x.k === kind && !zh.it[x.id]) || data.R.find(x => x.k === kind); if (it) zh.force = { kind: 'zhreal', id: it.id }; }

@@ -14,3 +14,17 @@ for (const r of R) fs.writeFileSync(path.join(out, 'real', r.id + '.json'), JSON
 fs.writeFileSync(path.join(out, 'real', 'idx.json'), JSON.stringify(idx));
 const P = JSON.parse(fs.readFileSync(path.join(src, 'poems.json'), 'utf8'));
 console.log(`zh: ${P.length} 篇, ${R.length} 组真题 ${R.reduce((a, r) => a + r.qs.length, 0)} 小题`);
+// 阅读积累：read/idx.json（篇目信息）+ read/<id>.json；books/idx.json（书和每章信息）+ books/<书>/<章>.json
+{
+  fs.mkdirSync(path.join(out, 'read'), { recursive: true });
+  const T = JSON.parse(fs.readFileSync(path.join(src, 'read.json'), 'utf8'));
+  for (const t of T) fs.writeFileSync(path.join(out, 'read', t.id + '.json'), JSON.stringify(t));
+  fs.writeFileSync(path.join(out, 'read', 'idx.json'), JSON.stringify(T.map(t => ({ id: t.id, t: t.t, a: t.a, lv: t.lv, g: t.g, n: t.n }))));
+  const B = JSON.parse(fs.readFileSync(path.join(src, 'books.json'), 'utf8'));
+  for (const b of B) {
+    fs.mkdirSync(path.join(out, 'books', b.id), { recursive: true });
+    for (const c of b.ch) fs.writeFileSync(path.join(out, 'books', b.id, c.n + '.json'), JSON.stringify(c));
+  }
+  fs.writeFileSync(path.join(out, 'books', 'idx.json'), JSON.stringify(B.map(b => ({ id: b.id, t: b.t, a: b.a, st: b.st, o: b.o, pd: b.pd, intro: b.intro, ch: b.ch.map(c => ({ n: c.n, t: c.t, len: c.len })) }))));
+  console.log(`zh 阅读: ${T.length} 篇, ${B.length} 本书 ${B.reduce((a, b) => a + b.ch.length, 0)} 章`);
+}

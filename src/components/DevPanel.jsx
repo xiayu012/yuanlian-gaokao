@@ -73,7 +73,8 @@ export default function DevPanel() {
     const z = st.zh || { pz: {}, u: {}, w: {} };
     const known = Object.values(z.pz).filter(x => x.s === 'known').length;
     return [`语文：${zhLabel(t, zh)}（三科轮流，上一件是${{ m: '数学', en: '英语', zh: '语文' }[st.lastSubj] || '数学'}）`,
-      `学段：${STAGES[stageOf(st.grade)]}；会背 ${known} 篇，今天到期默写 ${dueUnits(z, now).length} 句；字词记录 ${Object.keys(z.w).length} 个义项`];
+      `学段：${STAGES[stageOf(st.grade)]}；会背 ${known} 篇，今天到期默写 ${dueUnits(z, now).length} 句；字词记录 ${Object.keys(z.w).length} 个义项`,
+      `阅读：难度 ${z.rd ? z.rd.lv.toFixed(2) : '-'}，读过 ${z.rd ? Object.keys(z.rd.h).length : 0} 篇，累计 ${z.rd?.ch || 0} 字；书 ${z.rd ? Object.entries(z.rd.bk).map(([b, x]) => `${b}:${x.c - 1}${x.skip ? '跳过' : ''}`).join(' ') : '-'}`];
   };
   const lines = shown ? (isEn(shown) ? enLines(shown) : isZh(shown) ? zhLines(shown) : explainTask(shown, st, graph, now)) : ['还没定级：先选年级（或用下面的预设学生）'];
   const zhGo = k => { app.update(s => { devForceZh(s, zh, k, nowMs()); s.lastSubj = 'en'; }); setOpen(false); location.href = BASE + '/go'; };
@@ -149,7 +150,7 @@ export default function DevPanel() {
               <div className="devt">语文</div>
               <div className="devline mute">马上做</div>
               <div className="devrow">
-                {[['poem', '新背一篇'], ['check', '抽查旧篇'], ['recite', '默写复习'], ['words', '文言字词'], ['wenyan', '文言文真题'], ['shige', '古诗真题'], ['moxie', '默写真题'], ['yymcq', '语言运用选择'], ['yyzg', '语言运用填写'], ['xdmcq', '论述类阅读'], ['wenxue', '文学类阅读'], ['shiyong', '实用类阅读']].map(([k, l]) => <button key={k} type="button" onClick={() => zhGo(k)}>{l}</button>)}
+                {[['poem', '新背一篇'], ['check', '抽查旧篇'], ['recite', '默写复习'], ['words', '文言字词'], ['text', '现代文阅读'], ['book', '整本书下一章'], ['book:xtzg:1', '乡土中国'], ['book:hlm:1', '红楼梦'], ['wenyan', '文言文真题'], ['shige', '古诗真题'], ['moxie', '默写真题'], ['yymcq', '语言运用选择'], ['yyzg', '语言运用填写'], ['xdmcq', '论述类阅读'], ['wenxue', '文学类阅读'], ['shiyong', '实用类阅读']].map(([k, l]) => <button key={k} type="button" onClick={() => zhGo(k)}>{l}</button>)}
               </div>
             </div>
           )}

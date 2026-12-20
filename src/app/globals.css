@@ -510,3 +510,6 @@ body.hs .fb-mark { font-size: 40px; }
 .zhmap-list { margin-top: 10px; }
 .zhmap-bar { flex: none; width: 40%; height: 8px; border-radius: 4px; background: var(--soft); overflow: hidden; align-self: center; }
 .zhmap-bar i { display: block; height: 100%; background: var(--g); }
+.zh-text.rd { font-size: 19px; line-height: 1.95; }
+.zh-guide { background: var(--soft); border-radius: 12px; padding: 10px 14px; font-size: 15px; line-height: 1.7; color: var(--mute); margin: 6px 0 14px; }
+.zh-paper { font-size: 17px; line-height: 1.8; margin: 18px 0; }

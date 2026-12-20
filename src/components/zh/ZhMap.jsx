@@ -26,6 +26,17 @@ export default function ZhMap({ st }) {
           })}
         </div>
       </div>
+      {zh.rd && (zh.rd.ch > 0 || Object.keys(zh.rd.bk).length > 0) && (
+        <div className="enmap-sec">
+          <div className="enmap-h">阅读</div>
+          <div className="enmap-row"><span>一共读了</span><span className="mute">{zh.rd.ch >= 10000 ? `${(zh.rd.ch / 10000).toFixed(1)} 万字` : `${zh.rd.ch} 字`}</span></div>
+          <div className="enmap-row"><span>现代文</span><span className="mute">{Object.keys(zh.rd.h).length} 篇</span></div>
+          {(d.B || []).filter(b => zh.rd.bk[b.id] && !zh.rd.bk[b.id].skip).map(b => {
+            const c = Math.min(zh.rd.bk[b.id].c - 1, b.ch.length);
+            return <div key={b.id} className="enmap-row"><span>《{b.t}》</span><span className="mute">{c >= b.ch.length ? '读完了' : `${c} / ${b.ch.length}`}</span></div>;
+          })}
+        </div>
+      )}
       {sense > 0 && (
         <div className="enmap-sec">
           <div className="enmap-h">文言字词</div>

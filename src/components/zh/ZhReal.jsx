@@ -24,7 +24,7 @@ function Passage({ it, open = true }) {
 }
 
 // 选择题（有的旧卷选两项）
-function Mcq({ q, onDone }) {
+export function Mcq({ q, onDone }) {
   const multi = Array.isArray(q.ans), need = multi ? q.ans.length : 1;
   const [sel, setSel] = useState([]);
   const [done, setDone] = useState(false);

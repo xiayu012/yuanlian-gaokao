@@ -9,6 +9,7 @@ import { loadZh } from '@/lib/zhload';
 import ZhPoem from '@/components/zh/ZhPoem';
 import ZhWords from '@/components/zh/ZhWords';
 import ZhReal from '@/components/zh/ZhReal';
+import ZhRead from '@/components/zh/ZhRead';
 import EnTest from '@/components/en/EnTest';
 import EnWords from '@/components/en/EnWords';
 import EnRead from '@/components/en/EnRead';
@@ -57,7 +58,7 @@ export default function Go() {
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
-  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || ''}-${cur.c ?? ''}`;
+  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || cur.b || ''}-${cur.c ?? cur.n ?? ''}`;
   switch (cur.kind) {
     case 'lesson':
       return <LessonLoader key={k} pid={cur.pid} onNext={done} />;
@@ -91,6 +92,9 @@ export default function Go() {
       return <ZhWords key={k} W={zh.W} extra={!!cur.extra} onDone={done} />;
     case 'zhreal':
       return <ZhReal key={k} id={cur.id} onDone={done} />;
+    case 'zhtext':
+    case 'zhbook':
+      return <ZhRead key={k} task={cur} B={zh.B} onDone={done} />;
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
     case 'paper':
