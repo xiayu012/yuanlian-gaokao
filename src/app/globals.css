@@ -321,3 +321,75 @@ body.hs .fb-mark { font-size: 40px; }
 .teach-r { display: flex; gap: 8px; align-items: baseline; }
 .teach-src { font-size: 12px; color: var(--mute, #999); text-decoration: none; margin-top: 2px; }
 .teach-k { flex: none; color: var(--g); font-weight: 600; font-size: 13px; }
+
+/* ---------- 英语 ---------- */
+.en-q { padding-top: 10px; }
+.en-word { font-size: 40px; font-weight: 700; text-align: center; margin: 7vh 0 6px; display: flex; align-items: center; justify-content: center; gap: 6px; word-break: break-word; font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; }
+.en-card .en-word { margin-top: 5vh; }
+.en-ph { text-align: center; color: var(--mute); font-size: 17px; font-family: "Lucida Sans Unicode", "Arial Unicode MS", -apple-system, sans-serif; }
+.en-zh { text-align: center; font-size: 22px; margin: 18px 0 6px; line-height: 1.6; }
+.en-zh.big { font-size: 24px; margin: 7vh 0 18px; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.en-ex { margin-top: 28px; padding: 14px 16px; background: var(--soft); border-radius: 14px; }
+.en-sen { font-size: 18px; line-height: 1.65; }
+.en-sen b { color: var(--g); }
+.en-src { font-size: 13px; color: var(--mute); margin-top: 6px; }
+.say { border: 0; background: none; color: var(--g); width: 44px; height: 44px; display: inline-grid; place-items: center; cursor: pointer; vertical-align: middle; border-radius: 50%; flex: none; }
+.say:active { background: var(--g3); }
+.en-input { display: block; width: 100%; min-height: 64px; border: 0; border-bottom: 3px solid var(--g); background: none; font-size: 30px; font-weight: 600; text-align: center; color: var(--ink); letter-spacing: .04em; cursor: text; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.en-input .ph { color: #c8d0cc; font-weight: 400; letter-spacing: .1em; }
+.en-input .caret { display: inline-block; width: 2px; height: 1em; background: var(--g); margin-left: 2px; vertical-align: -0.1em; animation: caret 1s steps(1) infinite; }
+.en-input.ok { border-color: var(--ok); color: var(--ok); }
+.en-input.no { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.big-n { font-size: 64px; font-weight: 700; color: var(--g); line-height: 1.1; }
+.en-goal { color: #4a5450; font-size: 16px; line-height: 1.7; margin-top: 10px; text-align: left; background: var(--soft); padding: 14px 16px; border-radius: 14px; }
+/* 字母键盘 */
+.lt-row { display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px; margin-bottom: 6px; }
+.lt-row.r2 { padding: 0 5%; grid-template-columns: repeat(9, 1fr); }
+.lt-row:nth-child(4) { grid-template-columns: 1.3fr repeat(7, 1fr) 1.3fr; }
+.lt-row.last { grid-template-columns: 1fr 3fr 1.6fr; margin-bottom: 0; }
+.key.lt { height: 48px; font-size: 22px; padding: 0; min-width: 0; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.key.lt.fn { background: #dde3df; font-size: 19px; }
+.key.lt.sp { font-size: 15px; color: var(--mute); }
+.key.lt.okk { background: var(--g); color: #fff; font-size: 17px; font-weight: 600; }
+.lt-row .sp { display: block; }
+/* 文章 */
+.en-read { padding-top: 6px; }
+.en-title { font-size: 22px; font-weight: 700; margin: 4px 0 8px; font-family: Georgia, "Times New Roman", serif; }
+.en-text { font-family: Georgia, "Times New Roman", "PingFang SC", serif; font-size: 19px; line-height: 1.8; color: #222; }
+.en-text p { margin: 0 0 .8em; }
+.en-text.small { font-size: 16px; line-height: 1.65; }
+.tw { cursor: pointer; border-radius: 3px; }
+.tw.on { background: var(--g3); }
+.en-tip { text-align: center; margin: 4px 0 10px; font-size: 14px; }
+.pop-bg { position: fixed; inset: 0; z-index: 30; }
+.en-pop { position: fixed; left: 12px; right: 12px; bottom: calc(96px + var(--safe-b)); z-index: 31; max-width: 520px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 12px 18px 14px; box-shadow: 0 6px 28px rgba(0,0,0,.16); font-family: -apple-system, "PingFang SC", sans-serif; animation: up .15s ease; }
+.en-pop-w { font-size: 24px; font-weight: 700; display: flex; align-items: center; gap: 4px; }
+.en-pop .en-ph { text-align: left; font-size: 15px; }
+.en-pop-zh { font-size: 17px; margin-top: 2px; }
+.en-pop-zh.mute { color: var(--mute); font-size: 15px; }
+.en-pop-n { font-size: 12px; color: var(--mute); margin-top: 4px; }
+.en-stem { font-size: 20px; line-height: 1.6; font-family: Georgia, "Times New Roman", "PingFang SC", serif; }
+.en-q .opt { font-size: 18px; line-height: 1.45; }
+.en-back { padding: 4px 0 8px; color: var(--g); }
+.en-mini { max-height: 46vh; overflow-y: auto; background: var(--soft); border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; -webkit-overflow-scrolling: touch; }
+/* 完形、七选五、语法填空的空格 */
+.en-b { display: inline-flex; align-items: baseline; gap: 3px; min-width: 3.2em; padding: 0 .35em; margin: 0 .1em; border: 0; border-bottom: 2px solid #b9c5bf; background: none; color: var(--g); font: inherit; font-weight: 600; cursor: pointer; border-radius: 4px 4px 0 0; line-height: 1.5; }
+.en-b i { font-style: normal; font-size: 11px; color: var(--mute); font-weight: 400; font-family: -apple-system, sans-serif; }
+.en-b.on { background: var(--g3); border-color: var(--g); }
+.en-b.ok { border-color: var(--ok); color: var(--ok); }
+.en-b.no { border-color: var(--bad); color: var(--bad); background: var(--nobg); }
+.en-b.seven { min-width: 2.2em; }
+.en-seven { margin-top: 10px; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; gap: 8px; font-family: Georgia, "Times New Roman", serif; }
+.en-seven > div { padding: 8px 12px; background: var(--soft); border-radius: 10px; }
+.en-seven > div.used { opacity: .45; }
+.en-seven b { color: var(--g); font-family: -apple-system, sans-serif; margin-right: 4px; }
+.en-sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 25; background: #fff; border-radius: 18px 18px 0 0; box-shadow: 0 -4px 24px rgba(0,0,0,.10); padding: 8px 14px calc(12px + var(--safe-b)); max-height: 48vh; overflow-y: auto; animation: up .18s ease; }
+.en-sheet-h { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--mute); max-width: 540px; margin: 0 auto; }
+.en-sheet-o { display: flex; flex-direction: column; gap: 8px; max-width: 540px; margin: 0 auto; }
+.opt.sm { min-height: 48px; padding: 8px 14px; font-size: 17px; border-radius: 12px; }
+.en-sol { max-width: 540px; margin: 0 auto 8px; font-size: 16px; }
+.en-sol .fb-ans { font-size: 18px; margin-top: 4px; }
+.en-sol .fb-exp { margin-top: 8px; font-size: 15px; }
+.en-score { text-align: center; font-size: 18px; color: var(--mute); margin: 6px 0 12px; }
+.en-score b { font-size: 40px; color: var(--g); }
+.en-score span { display: block; font-size: 13px; }

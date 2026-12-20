@@ -2,7 +2,13 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useApp, loadReal } from '@/lib/store';
-import { nextTask, finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
+import { finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
+import { pickAny, finishAny } from '@/lib/plan.mjs';
+import { loadEn, loadEnEx } from '@/lib/enload';
+import EnTest from '@/components/en/EnTest';
+import EnWords from '@/components/en/EnWords';
+import EnRead from '@/components/en/EnRead';
+import EnEx from '@/components/en/EnEx';
 import Practice from '@/components/Practice';
 import CalcDrill from '@/components/CalcDrill';
 import Paper from '@/components/Paper';
@@ -21,11 +27,15 @@ export default function Go() {
   // 真高考题库（方法表）：先载入，系统才能排“按方法刷真题”
   const [real, setReal] = useState(undefined);
   useEffect(() => { loadReal().then(r => setReal(r || null)); }, []);
+  // 英语：词表和真题索引（载不到就只排数学）
+  const [en, setEn] = useState(undefined);
+  const [ex, setEx] = useState(null);
+  useEffect(() => { loadEn().then(e => setEn(e || null)); loadEnEx().then(setEx); }, []);
   const unplaced = !!st && !st.placedAt;
   useEffect(() => { if (unplaced) router.replace('/'); }, [unplaced]); // eslint-disable-line
   useEffect(() => {
-    if (graph && st && st.placedAt && !task && real !== undefined) setTask(nextTask(st, graph, nowMs(), { hasCalc: !!graph.calc, real }));
-  }, [graph, st, task, real]);
+    if (graph && st && st.placedAt && !task && real !== undefined && en !== undefined) setTask(pickAny(st, graph, nowMs(), { hasCalc: !!graph.calc, real, en }));
+  }, [graph, st, task, real, en]);
   // 开发者面板要显示“现在这一屏是哪条规则排的”
   useEffect(() => {
     window.__ylgkTask = task; window.dispatchEvent(new Event('ylgk-task'));
@@ -35,11 +45,11 @@ export default function Go() {
   const cur = task;
   const done = () => {
     let nt;
-    update(s => { finishTask(s, cur); nt = nextTask(s, graph, nowMs(), { hasCalc: !!graph.calc, real }); });
+    update(s => { finishAny(s, cur); nt = pickAny(s, graph, nowMs(), { hasCalc: !!graph.calc, real, en }); });
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
-  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || ''}`;
+  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || ''}`;
   switch (cur.kind) {
     case 'lesson':
       return <LessonLoader key={k} pid={cur.pid} onNext={done} />;
@@ -53,6 +63,14 @@ export default function Go() {
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
     case 'drill':
       return <><div className="tag">{cur.why === 'redo' ? '错型重做' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={real} onDone={done} /></>;
+    case 'entest':
+      return <EnTest key={k} W={en.W} onDone={done} />;
+    case 'enwords':
+      return <EnWords key={k} W={en.W} ex={ex} extra={!!cur.extra} onDone={done} />;
+    case 'enread':
+      return <EnRead key={k} ids={[cur.id]} W={en.W} onDone={done} />;
+    case 'enex':
+      return cur.ek === 'mcq' ? <EnRead key={k} ids={cur.ids} W={en.W} onDone={done} /> : <EnEx key={k} id={cur.ids[0]} W={en.W} onDone={done} />;
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
     case 'paper':

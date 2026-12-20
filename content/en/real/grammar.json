@@ -1,0 +1,92 @@
+[
+ {
+  "id": "tense",
+  "zh": "时态",
+  "n": 24
+ },
+ {
+  "id": "voice",
+  "zh": "被动语态",
+  "n": 9
+ },
+ {
+  "id": "nonfinite-inf",
+  "zh": "不定式",
+  "n": 20
+ },
+ {
+  "id": "nonfinite-ing",
+  "zh": "动名词/现在分词",
+  "n": 22
+ },
+ {
+  "id": "nonfinite-ed",
+  "zh": "过去分词",
+  "n": 7
+ },
+ {
+  "id": "relative",
+  "zh": "定语从句",
+  "n": 13
+ },
+ {
+  "id": "nounclause",
+  "zh": "名词性从句",
+  "n": 3
+ },
+ {
+  "id": "adverbial-clause",
+  "zh": "状语从句",
+  "n": 3
+ },
+ {
+  "id": "article",
+  "zh": "冠词",
+  "n": 16
+ },
+ {
+  "id": "preposition",
+  "zh": "介词",
+  "n": 18
+ },
+ {
+  "id": "conjunction",
+  "zh": "连词",
+  "n": 7
+ },
+ {
+  "id": "pronoun",
+  "zh": "代词",
+  "n": 9
+ },
+ {
+  "id": "noun-plural",
+  "zh": "名词复数",
+  "n": 10
+ },
+ {
+  "id": "adj-adv",
+  "zh": "形容词/副词",
+  "n": 32
+ },
+ {
+  "id": "compare",
+  "zh": "比较级/最高级",
+  "n": 15
+ },
+ {
+  "id": "word-form",
+  "zh": "词性转换",
+  "n": 17
+ },
+ {
+  "id": "agreement",
+  "zh": "主谓一致",
+  "n": 3
+ },
+ {
+  "id": "other",
+  "zh": "其他",
+  "n": 2
+ }
+]

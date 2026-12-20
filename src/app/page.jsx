@@ -2,7 +2,9 @@
 import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import { useApp, loadReal } from '@/lib/store';
-import { nextTask, taskLabel, buildTimetable } from '@/lib/engine.mjs';
+import { pickAny, isEn, enLabel } from '@/lib/plan.mjs';
+import { loadEn } from '@/lib/enload';
+import { taskLabel, buildTimetable } from '@/lib/engine.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { Loading } from '@/components/ui';
 import { nowMs } from '@/lib/clock.mjs';
@@ -29,12 +31,13 @@ export default function Home() {
 function Today({ graph, st }) {
   const router = useRouter();
   const [real, setReal] = useState(null);
-  useEffect(() => { loadReal().then(setReal); }, []);
+  const [en, setEn] = useState(null);
+  useEffect(() => { loadReal().then(setReal); loadEn().then(setEn); }, []);
   const v = useMemo(() => {
-    const t = nextTask(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real });
+    const t = pickAny(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real, en });
     const tt = buildTimetable(st, graph, 1);
-    return { label: taskLabel(t, graph), lead: tt.lead, kind: t.kind };
-  }, [graph, st, real]);
+    return { label: isEn(t) ? enLabel(t) : taskLabel(t, graph), lead: tt.lead, kind: t.kind };
+  }, [graph, st, real, en]);
   const line = [];
   if (v.kind === 'done') line.push('全部学完了');
   else if (v.label) line.push(v.kind === 'daydone' ? v.label : `接下来：${v.label}`);
