@@ -68,6 +68,7 @@ export default function EnListen({ id, W, onDone }) {
 function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
   const { update } = useApp();
   const audio = useRef(null);
+  const modeRef = useRef('idle'), playsRef = useRef(0), checkedRef = useRef(false);
   const stopAt = useRef(null);
   const [state, setState] = useState('idle'); // idle | play | line
   const [plays, setPlays] = useState(0);
@@ -82,22 +83,29 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
     a.preload = 'auto';
     const tu = () => {
       setT(a.currentTime);
-      if (stopAt.current != null && a.currentTime >= stopAt.current) { a.pause(); stopAt.current = null; setState('idle'); setLineOn(-1); }
+      if (stopAt.current != null && a.currentTime >= stopAt.current) { a.pause(); stopAt.current = null; modeRef.current = 'idle'; setState('idle'); setLineOn(-1); }
     };
-    const end = () => { setState(s => { if (s === 'play') setPlays(p => p + 1); return 'idle'; }); setLineOn(-1); stopAt.current = null; };
+    // 第二节和真高考一样连放两遍：第一遍放完停 3 秒自动放第二遍
+    const end = () => {
+      const wasPlay = modeRef.current === 'play';
+      modeRef.current = 'idle'; setState('idle'); setLineOn(-1); stopAt.current = null;
+      if (!wasPlay) return;
+      playsRef.current += 1; setPlays(playsRef.current);
+      if (u.fmt === 'gk2' && playsRef.current === 1 && !checkedRef.current) { modeRef.current = 'gap'; setState('gap'); setTimeout(() => { if (modeRef.current === 'gap' && !checkedRef.current && audio.current) { audio.current.currentTime = 0; audio.current.play().then(() => { modeRef.current = 'play'; setState('play'); }).catch(() => { modeRef.current = 'idle'; setState('idle'); }); } }, 3000); }
+    };
     a.addEventListener('timeupdate', tu);
     a.addEventListener('ended', end);
     a.addEventListener('loadedmetadata', () => { if (isFinite(a.duration)) setDur(a.duration); });
     a.addEventListener('error', () => setErr(true));
     audio.current = a;
     return () => { a.pause(); a.removeEventListener('timeupdate', tu); a.removeEventListener('ended', end); a.src = ''; };
-  }, [part.a]);
+  }, [part.a]); // eslint-disable-line
   const left = checked ? 99 : part.rep - plays; // 答完以后随便听
   const play = () => {
-    const a = audio.current; if (!a || state === 'play' || left <= 0) return;
+    const a = audio.current; if (!a || state === 'play' || state === 'gap' || left <= 0) return;
     stopAt.current = null; setLineOn(-1);
     try { a.currentTime = 0; } catch { /* 还没载入，从头放 */ }
-    a.play().then(() => setState('play')).catch(() => setErr(true));
+    a.play().then(() => { modeRef.current = 'play'; setState('play'); }).catch(() => setErr(true));
     logEvent({ en: 1, lis: u.id, play: plays + 1 });
   };
   const playLine = (i) => {
@@ -106,12 +114,13 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
     a.pause();
     try { a.currentTime = Math.max(0, t0 - 0.05); } catch { return; }
     stopAt.current = t1 + 0.15; setLineOn(i);
-    a.play().then(() => setState('line')).catch(() => setErr(true));
+    a.play().then(() => { modeRef.current = 'line'; setState('line'); }).catch(() => setErr(true));
   };
   const heard = plays > 0 || state === 'play';
   const allPicked = part.qs.every(q => picks[q.n] != null);
   const check = () => {
-    if (state === 'play') { audio.current?.pause(); setState('idle'); }
+    if (state === 'play' || state === 'gap') { audio.current?.pause(); modeRef.current = 'idle'; setState('idle'); }
+    checkedRef.current = true;
     setChecked(true);
     for (const q of part.qs) logEvent({ en: 1, it: u.id, n: q.n, ok: L(picks[q.n]) === q.ans ? 1 : 0 });
   };
@@ -131,12 +140,12 @@ function Part({ u, part, pi, done: doneQs, total, W, tip, first, onFinish }) {
       {!gk && u.title && <div className="en-title small">{u.title}</div>}
       {!checked && (first && pi === 0 ? <div className="line en-tip">先看题，猜猜会听到什么，再点播放</div> : tip ? <div className="line en-tip">{tip}</div> : null)}
       <div className="en-player">
-        <button type="button" className={`en-play ${state === 'play' ? 'on' : ''}`} disabled={state === 'play' || left <= 0 || err} onClick={play} aria-label="播放">
+        <button type="button" className={`en-play ${state === 'play' ? 'on' : ''}`} disabled={state === 'play' || state === 'gap' || left <= 0 || err} onClick={play} aria-label="播放">
           {state === 'play' ? <span className="bars"><i /><i /><i /></span> : <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>}
         </button>
         <div className="en-pbar">
           <div className="en-pbar-t"><i style={{ width: `${dur ? Math.min(100, (state === 'play' ? t : (plays ? dur : 0)) / dur * 100) : 0}%` }} /></div>
-          <div className="en-pbar-l">{err ? '音频没载入，请检查网络' : state === 'play' ? '正在播放' : checked ? '可以再听全文' : left > 0 ? (plays ? `还能再听 ${left} 遍` : '点播放开始听') : '已经听完'}</div>
+          <div className="en-pbar-l">{err ? '音频没载入，请检查网络' : state === 'play' ? (plays ? `正在放第 ${plays + 1} 遍` : '正在播放') : state === 'gap' ? '马上放第二遍' : checked ? '可以再听全文' : left > 0 ? (plays ? `还能再听 ${left} 遍` : '点播放开始听') : '已经听完'}</div>
         </div>
       </div>
       {part.qs.map(q => {
