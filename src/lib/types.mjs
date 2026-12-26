@@ -9,7 +9,7 @@ export function typeToPoint(t, { svg = false } = {}) {
   const fig = e => (svg && e?.svg ? `\n${String(e.svg).replace(/\s*\n\s*/g, ' ')}` : '');
   const [e1, e2] = t.examples || [];
   const parts = [`**通法：${t.method.name}**`, stepsMd(t.method.steps)];
-  if (t.norm) parts.push(t.norm);
+  if (t.norm) parts.push(svg ? `**卷面上这样写**\n\n${t.norm}` : t.norm);
   if (e1) parts.push(`**例1** ${e1.stem}${fig(e1)}`, `解：\n\n${stepsMd(e1.steps)}`);
   if (e2) parts.push(`**例2** ${e2.stem}${fig(e2)}`, `解：\n\n${stepsMd(e2.steps)}\n\n最后一步你来写。`);
   const qs = [];
