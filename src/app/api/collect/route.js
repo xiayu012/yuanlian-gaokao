@@ -5,7 +5,7 @@ import { waitUntil } from '@vercel/functions';
 import { q, hasDB, kvGet } from '@/lib/db.server';
 import { session, sign, UA, lessonLike } from '@/lib/bili.server';
 import { videoFits } from '@/lib/vtitle.mjs';
-import { misfit } from '@/lib/vidpick.mjs';
+import { misfit, lessony } from '@/lib/vidpick.mjs';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -84,7 +84,7 @@ async function collectPh(unit, rules, dead = {}, gap = 450) {
       if ([...got.values()].filter(x => x.v.plays >= 5000).length >= 10) break;
     }
     // 播放量够的排前面；搜索里越靠前、标题越贴着知识点越好
-    const score = ({ v, pos }) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) - pos * 0.04 + (norm(v.title).includes(norm(t)) ? 1 : 0) + (S === '高中物理' && /高中|高考|高[一二三]/.test(v.title) ? 0.4 : 0);
+    const score = ({ v, pos }) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) - pos * 0.04 + (lessony(v.title) ? 0 : -1.5) + (norm(v.title).includes(norm(t)) ? 1 : 0) + (S === '高中物理' && /高中|高考|高[一二三]/.test(v.title) ? 0.4 : 0);
     const all = [...got.values()].sort((a, b) => score(b) - score(a));
     const main = all.filter(x => x.v.plays >= 3000);
     (main.length >= 4 ? main : [...main, ...all.filter(x => x.v.plays < 3000)]).slice(0, 8).forEach((x, i) => items.push({ ...item(p.id, x.v), rank: i + 1 }));
