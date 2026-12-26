@@ -13,6 +13,7 @@ export function renderRich(src, inline = false) {
   s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); short.push(m.length <= 24); return `@@M${math.length - 1}@@`; });
   s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
+  html = html.replace(/(<img[^>]*>)(?:\s*<br\s*\/?>)+/g, '$1'); // 图自己占一行，后面的换行会多出一行空白
   // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首
   // 长公式（nwl）内部仍可在运算符处换行：换行与否看两侧的最近公共祖先，公式内部是 katex-html（可换），公式和标点之间是 nw（不换）
   // 长公式外面包 nw 不够（浏览器仍会在公式末尾和标点之间断行），所以把标点放进公式最后一段 base 里

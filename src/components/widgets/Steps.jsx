@@ -221,7 +221,7 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
         <div className={s.part} key={idx}>
           {parts[idx].stem && !(parts[idx].ph && (!parts[idx].type || parts[idx].type === 'fill')) && <div className={s.pstem}><Rich text={parts[idx].stem} /></div>}
           {parts[idx].svg && <div className={s.dsvg} dangerouslySetInnerHTML={{ __html: parts[idx].svg }} />}
-          <PartInput p={parts[idx]} keys={keys} quiet={(idx === 0 && (!!q.svg || /!\[/.test(q.stem || ''))) || /!\[/.test(parts[idx].stem || '')} onDone={commit} />
+          <PartInput p={parts[idx]} keys={keys} quiet={(idx === 0 && (!!q.svg || /!\[/.test(q.stem || '') || (q.ph && String(q.stem || '').length > 140))) || /!\[/.test(parts[idx].stem || '')} onDone={commit} />
         </div>
       )}
     </div>

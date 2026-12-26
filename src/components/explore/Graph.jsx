@@ -52,7 +52,7 @@ function isBuiltinNumber(name) {
 }
 
 // “时间 / s” → 名称和单位；U/I 这种不带空格的斜杠不拆
-function axisName(s) { const k = String(s || '').lastIndexOf(' / '); return k > 0 ? { t: s, n: s.slice(0, k), u: ' ' + s.slice(k + 3).replace(/^\((.*)\)$/, '$1') } : { t: s || '', n: s || '', u: '' }; }
+function axisName(s) { const k = String(s || '').lastIndexOf(' / '); return k > 0 ? { t: s, n: s.slice(0, k), u: (/^10[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]/.test(s.slice(k + 3)) ? '×' : ' ') + s.slice(k + 3).replace(/^\((.*)\)$/, '$1') } : { t: s || '', n: s || '', u: '' }; }
 
 function normFns(raw) {
   const arr = Array.isArray(raw) ? raw : raw ? [raw] : [];
@@ -453,10 +453,10 @@ export default function Graph({ p }) {
         const a = an[i]; if (!a || !a.ext) return;
         a.ext.forEach((e, j) => { keyDots.push({ x: e.x, y: e.y, c: COLORS[fn.ci], hollow: true }); if (vLabels.length < 4) vLabels.push({ ...e, ci: fn.ci }); });
         if (!a.ext.length) return;
-        parts.push({ ci: fn.ci, text: a.ext.length === 1 ? `(${fxx(a.ext[0].x)}, ${fx(a.ext[0].y)})` : a.ext.slice(0, 3).map(e => (e.max ? '高' : '低') + `(${fxx(e.x)}, ${fx(e.y)})`).join(' ') + (a.ext.length > 3 ? ' …' : '') });
+        parts.push({ ci: fn.ci, text: named ? `${fxx(a.ext[0].x).replace('≈', '约 ')}${ax.u}` : a.ext.length === 1 ? `(${fxx(a.ext[0].x)}, ${fx(a.ext[0].y)})` : a.ext.slice(0, 3).map(e => (e.max ? '高' : '低') + `(${fxx(e.x)}, ${fx(e.y)})`).join(' ') + (a.ext.length > 3 ? ' …' : '') });
       });
       const many = fns.some((fn, i) => an[i]?.ext?.length > 1);
-      items.push(parts.length ? { label: many ? '最高/最低点 ' : '顶点 ', parts } : { label: '看不到顶点', parts: [] });
+      items.push(parts.length ? { label: named ? `最高点的${ax.n} ` : many ? '最高/最低点 ' : '顶点 ', parts } : { label: '看不到顶点', parts: [] });
     }
     if (has('asymptote')) {
       const names = [];
@@ -477,10 +477,11 @@ export default function Graph({ p }) {
   const trVals = fns.map((fn, i) => (fn.ok ? evals[i](trX) : NaN));
   const showTracer = !(tan && tParam);
   const nx = v => fx(v).replace('≈', '约 ');
+  const nm = t => String(t).replace(/（[^）]*）/g, ''); // 读数里不带括号说明
   const trText = named ? (
     <>
-      {ax.n} {nx(trX)}{ax.u}：{fns.map((fn, i) => (
-        <span key={i} style={{ color: COLORS[fn.ci] }}>{i > 0 ? '，' : ''}{fns.length > 1 ? `${fn.name} ` : `${ay.n} `}{isF(trVals[i]) ? nx(trVals[i]) + ay.u : '无'}</span>
+      {nm(ax.n)} {nx(trX)}{ax.u}：{fns.map((fn, i) => (
+        <span key={i} style={{ color: COLORS[fn.ci] }}>{i > 0 ? '，' : ''}{fns.length > 1 ? `${nm(fn.name)} ` : `${nm(ay.n)} `}{isF(trVals[i]) ? nx(trVals[i]) + ay.u : '无'}</span>
       )).slice(0, 4)}
     </>
   ) : (
@@ -500,7 +501,7 @@ export default function Graph({ p }) {
     ))
   ) : showTracer ? trText : null;
 
-  const axisLabelY = xAxisY != null && xAxisY + 16 <= H - 4 ? xAxisY + 16 : B + 16;
+  const axisLabelY = named ? B + 16 : xAxisY != null && xAxisY + 16 <= H - 4 ? xAxisY + 16 : B + 16;
   const yLabX = yAxisX != null && yAxisX - 5 >= L - 2 ? yAxisX - 5 : L - 5;
   const handleY = xAxisY != null ? xAxisY : B;
 
@@ -523,7 +524,7 @@ export default function Graph({ p }) {
           {!named && yAxisX != null && <text x={yAxisX + 7} y={T + 4} fontSize="13" fill={K.mute} fontStyle="italic">y</text>}
           {!grid && xAxisY != null && xt.map((x, i) => <line key={'tx' + i} x1={P.X(x)} x2={P.X(x)} y1={xAxisY - 3} y2={xAxisY + 3} stroke={K.mute} />)}
           {!grid && yAxisX != null && yt.map((y, i) => <line key={'ty' + i} y1={P.Y(y)} y2={P.Y(y)} x1={yAxisX - 3} x2={yAxisX + 3} stroke={K.mute} />)}
-          {xt.map((x, i) => (originBoth && Math.abs(x) < 1e-12 ? null : <text key={'lx' + i} x={P.X(x)} y={axisLabelY} fontSize="11" fill={K.mute} textAnchor="middle" stroke="#fff" strokeWidth="3" paintOrder="stroke">{xlab[i]}</text>))}
+          {xt.map((x, i) => (originBoth && Math.abs(x) < 1e-12 && Math.abs(axisLabelY - xAxisY) < 20 ? null : <text key={'lx' + i} x={P.X(x)} y={axisLabelY} fontSize="11" fill={K.mute} textAnchor="middle" stroke="#fff" strokeWidth="3" paintOrder="stroke">{xlab[i]}</text>))}
           {yt.map((y, i) => (originBoth && Math.abs(y) < 1e-12 ? null : <text key={'ly' + i} x={yLabX} y={P.Y(y) + 4} fontSize="11" fill={K.mute} textAnchor="end" stroke="#fff" strokeWidth="3" paintOrder="stroke">{ylab[i]}</text>))}
           {originBoth && <text x={yAxisX - 5} y={xAxisY + 14} fontSize="11" fill={K.mute} textAnchor="end">O</text>}
 
@@ -559,7 +560,7 @@ export default function Graph({ p }) {
           ))}
           {vLabels.filter(e => inX(e.x) && inY(e.y)).map((e, i) => {
             const px = clamp(P.X(e.x), L + 30, R - 30), py = P.Y(e.y) + (e.max ? -11 : 19);
-            return <text key={'vl' + i} x={px} y={clamp(py, T + 10, B - 3)} fontSize="12" fill={COLORS[e.ci]} textAnchor="middle" stroke="#fff" strokeWidth="3" paintOrder="stroke" fontWeight="600">({fxx(e.x)}, {fx(e.y)})</text>;
+            return <text key={'vl' + i} x={px} y={clamp(py, T + 10, B - 3)} fontSize="12" fill={COLORS[e.ci]} textAnchor="middle" stroke="#fff" strokeWidth="3" paintOrder="stroke" fontWeight="600">{named ? `${fxx(e.x)}${ax.u}` : `(${fxx(e.x)}, ${fx(e.y)})`}</text>;
           })}
           {/* 追踪点 */}
           {showTracer && fns.map((fn, i) => (isF(trVals[i]) && inY(trVals[i]) ? <circle key={'tp' + i} cx={P.X(trX)} cy={P.Y(trVals[i])} r={4.5} fill="#fff" stroke={COLORS[fn.ci]} strokeWidth="2.2" /> : null))}
