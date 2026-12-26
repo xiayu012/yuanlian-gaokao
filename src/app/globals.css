@@ -522,5 +522,7 @@ body.hs .fb-mark { font-size: 40px; }
 .stem-ph { line-height: 1.9; overflow-wrap: anywhere; } .stem-ph p { margin: 0 0 6px; } .stem-ph img { max-width: 100%; height: auto; }
 .stem-ph .slots-row { justify-content: flex-start; margin: 10px 0 4px; font-size: 22px; }
 .figure { display: block; text-align: center; margin: 12px 0; } .figure svg { max-width: 100%; height: auto; }
+/* 物理题图太高时压到一屏以内，题干和图能一起看 */
+.stem img[src*="/ph-img/"], .rich img[src*="/ph-img/"], .fb-exp img[src*="/ph-img/"] { max-height: 340px; width: auto; }
 /* 物理选项是图时压矮，四个选项少翻几屏 */
-.opt img[src*="/ph-img/"] { max-height: 190px; width: auto; margin: 2px 0; border-radius: 6px; }
+.opts .opt img[src*="/ph-img/"] { max-height: 190px; width: auto; margin: 2px 0; border-radius: 6px; }

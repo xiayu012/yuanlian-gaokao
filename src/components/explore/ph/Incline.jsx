@@ -81,7 +81,7 @@ export default function Incline({ p }) {
   // 几何：斜面顶点在左下，向右上升
   const Lp = Math.min(262, 172 / Math.max(sin, 1e-6));
   const BX = (W - Lp * cos) / 2; // 居中
-  const pos0 = 0.56, room = move > 0 ? pos0 - 0.08 : 0.92 - pos0;
+  const pos0 = 0.6, room = move > 0 ? pos0 - 0.3 : 0.9 - pos0; // 停在离坡底还有一段的地方，字不压倾角
   const T = acc > 0 ? Math.sqrt((2 * room * LEN) / acc) : 1;
   const c = useClock(T, T / clamp(T, 0.9, 4));
   const s = acc > 0 ? (acc * c.t * c.t) / 2 / LEN : 0;
