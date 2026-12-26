@@ -5,6 +5,23 @@ import path from 'node:path';
 import { mapLayout } from './map-layout.mjs';
 import { typeToPoint } from '../src/lib/types.mjs';
 import { fixTemplate, markPh } from '../src/lib/phbuild.mjs';
+// 讲解分段：单个换行也算分段；一段超过 130 字就在句号处断开，“结论”单独一段，手机上不挤成一整块
+const vis = t => t.replace(/\$[^$]*\$/g, 'xxx').replace(/\*\*/g, '').length;
+const even = t => (t.match(/\$/g) || []).length % 2 === 0 && (t.match(/\*\*/g) || []).length % 2 === 0;
+function paras(md) {
+  if (typeof md !== 'string') return md;
+  if (/\$\$/.test(md)) return md;
+  return md.replace(/([^\n])\n(?!\n|\d+\. |[-*|] |\||$)/g, '$1\n\n').split(/\n\s*\n/).flatMap(p => {
+    if (vis(p) <= 130 || /^(\d+\. |[-*|#] |\||<svg|!\[)/.test(p) || /\n/.test(p)) return [p];
+    const out = []; let cur = '';
+    for (const x of p.match(/[^。！？]+[。！？]+[”’」）]?|[^。！？]+$/g) || [p]) {
+      if (cur && even(cur) && (/^结论/.test(x) || vis(cur) >= 90 || (vis(cur) >= 45 && vis(cur) + vis(x) > 120))) { out.push(cur); cur = ''; }
+      cur += x;
+    }
+    if (cur) { if (out.length && (vis(cur) < 14 || !even(cur))) out[out.length - 1] += cur; else out.push(cur); }
+    return out;
+  }).join('\n\n');
+}
 const root = path.dirname(path.dirname(new URL(import.meta.url).pathname));
 const src = path.join(root, 'content/ph'), out = path.join(root, 'public/content/ph');
 const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -22,7 +39,7 @@ for (const u of read(path.join(src, 'skeleton.json'))) {
   const d = read(f);
   const points = [];
   for (const p of d.points) {
-    points.push({ ...p, questions: p.questions.map(q => markPh(q)), templates: (p.templates || []).map(t => ({ ...markPh(fixTemplate(t)) })), ways: (p.ways || []).map(w => ({ ...w, ...(w.check ? { check: markPh(w.check) } : {}), ...(w.explore?.kind === 'graph' && w.explore.fns.some(f => /pi\*x\/|sin\(a\*x\+/.test(f.f)) ? { explore: { ...w.explore, trig: false } } : {}) })) });
+    points.push({ ...p, questions: p.questions.map(q => markPh(q)), templates: (p.templates || []).map(t => ({ ...markPh(fixTemplate(t)) })), lesson: paras(p.lesson), ways: (p.ways || []).map(w => ({ ...w, body: paras(w.body), ...(w.check ? { check: markPh(w.check) } : {}), ...(w.explore?.kind === 'graph' && w.explore.fns.some(f => /pi\*x\/|sin\(a\*x\+/.test(f.f)) ? { explore: { ...w.explore, trig: false } } : {}) })) });
   }
   for (const t of d.types || []) {
     const p = typeToPoint(t, { svg: true });
