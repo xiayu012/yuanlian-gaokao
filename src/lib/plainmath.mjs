@@ -26,6 +26,14 @@ export function scripts(src) {
   for (let i = 0; i < s.length; i++) {
     const ch = s[i];
     if (ch === '$') { const j = s.indexOf('$', i + 1); if (j > 0) { out += s.slice(i, j + 1); i = j; continue; } }
+    // log2 3、log0.5 x：底数写成下标（log1=0 这种不是底数，不动）
+    const lg = ch === 'l' && s.slice(i).match(/^log(\d(?:\.\d+)?)(?=\s?[\d(|{a-zA-Zα-ω])/);
+    if (lg) { out += `log<sub>${lg[1]}</sub>`; i += lg[0].length - 1; continue; }
+    // a1、x1x2、F1F2、A1B1C1：字母后的一位数字是下标（sin2x、ln2、PM2.5、x12 不动）
+    if (/\d/.test(ch) && i && !/[\d.%个]/.test(s[i + 1] || '') && (/[A-Z]/.test(s[i - 1]) || (/[a-zα-ω]/.test(s[i - 1]) && !/[a-zA-Z]/.test(s[i - 2] || '')))) {
+      const n = /[abST]/.test(s[i - 1]) && /^[2-9][nk](?![a-zA-Z\d])/.test(s.slice(i)) ? 2 : 1; // a2n 是 a₂ₙ
+      out += `<sub>${s.slice(i, i + n)}</sub>`; i += n - 1; continue;
+    }
     if ((ch !== '^' && ch !== '_') || !i || /[\s_]/.test(s[i - 1]) || !s[i + 1] || /[\s_]/.test(s[i + 1])) { out += esc(ch); continue; }
     const rest = s.slice(i + 1);
     let body = null, n = 0;
