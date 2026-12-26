@@ -14,7 +14,9 @@ export function parseRules(txt) {
   return out;
 }
 // —— 数学 ——
-const NOT_MA = /物理|化学|生物|地理|历史|政治|英语|日语|语文|编程|考研|大一|专升本|成考|自考|竞赛|IMO|AMC|SAT|GRE|IB数学|A-?level|大学|微积分|线代|公务员|公考|行测|国考|省考|考公|事业编|机器学习|神经网络|游戏|手游|说播课|培智|特殊教育|管综|MBA|会计(?!算)|CAD|PLC|数控|钓鱼|股票|期货|彩票|麻将|扑克|投资|玄学|风水|歌$|之歌|ASMR|小品|相声|电影|动漫|教学设计|教学反思|听课|评课|磨课|教研|备课|板书/i;
+const NOT_MA = /物理|化学|生物|地理|历史|政治|英语|日语|语文|编程|考研|大一|专升本|成考|自考|竞赛|IMO|AMC|SAT|GRE|IB数学|A-?level|大学|微积分|线代|公务员|公考|行测|国考|省考|考公|事业编|机器学习|神经网络|游戏|手游|说播课|培智|特殊教育|管综|MBA|会计(?!算)|CAD|PLC|数控|钓鱼|股票|期货|彩票|麻将|扑克|投资|玄学|风水|歌$|之歌|ASMR|小品|相声|电影|动漫|教学设计|教学反思|听课|评课|磨课|教研|备课|板书|越狱|iOS|僵尸|攻速|什么梗|完结文|完结|力扣|LeetCode|回溯|剪枝|计组|原码|几何画板|小说|剧情|实况|攻略/i;
+// 小学的词太日常（搭配、付钱、位置），标题里还得看得出是数学课；很短的标题就是课名，放过
+const LOOKS = /数学|年级|人教|奥数|小学|微课|[上下]册|课时|公开课|优质课|第.{1,3}[课讲节集单]|单元|[一二三四五六][上下]|\d\.\d|幼小衔接|应用题|计算|口算|竖式|知识点|讲解|算术|数感|思维|例题|L\d/;
 const SEC = /高中|高[一二三](?!角)|高考|新高考|必修|选修|选必|中职|职高|高职|单招|春考|对口|学考|会考|强基|一数|一轮|二轮/;
 const MID = /初中|初[一二三](?!步)|中考|[七八九]年级|[七八九][上下](?![a-z])|八升九/;
 const PRI = /小学|小升初|[一二三四五六]年级|(^|[^第十])[一二三四五六][上下](?=$|[^面图述底边列课册方])|附小|小奥|幼小/;
@@ -24,6 +26,7 @@ function gradesSaid(t) {
   const out = [];
   for (const m of t.matchAll(/([一二三四五六七八九])年级|(?:^|[^第十])([一二三四五六七八九])[上下](?=$|[^面图述底边列课册方])/g)) out.push(CNUM.indexOf(m[1] || m[2]) + 1);
   for (const m of t.matchAll(/(?<!\d)([1-9])年级/g)) out.push(+m[1]);
+  for (const m of t.matchAll(/([一二三四五六七八九])年数学|(?<![A-Za-z])L([1-9])(?=[-—]|第)/g)) out.push(m[2] ? +m[2] : CNUM.indexOf(m[1]) + 1);
   return out;
 }
 function misfitMath(title, pid, rule) {
@@ -34,6 +37,8 @@ function misfitMath(title, pid, rule) {
   if (!videoFits(title, pid)) return 'stage';
   const said = gradesSaid(t);
   if (g <= 6 && said.length && !said.some(x => Math.abs(x - g) <= 1)) return 'grade';
+  if (g <= 6 && /(^|[^\d.])[12]\d\.\d/.test(t)) return 'grade'; // 初中课本的章节号
+  if (g <= 6 && t.length > 18 && !LOOKS.test(t)) return 'not maths lesson';
   if (!rule) return null;
   if (!new RegExp(rule.must, 'i').test(t)) return 'topic';
   if (rule.not && new RegExp(rule.not, 'i').test(t)) return 'other topic';

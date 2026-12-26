@@ -13,7 +13,7 @@ export const maxDuration = 300;
 // 资源收集（维护用，需密钥）：在 B 站搜每个知识点的讲解视频，按各点规则和口碑信号挑、给默认排序。
 // 只存链接，不存内容。结果存进独立库的 resources 表。
 const GRADE_Q = ['', '一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级', '高一', '高二', '高三'];
-const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, ' ').trim();
+const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/&#x?27;|&#39;/g, "'").replace(/&#?\w+;/g, ' ').trim();
 const dur = s => String(s || '0').split(':').reduce((a, b) => a * 60 + (+b || 0), 0);
 async function biliSearch(keyword) {
   const s = await session();
