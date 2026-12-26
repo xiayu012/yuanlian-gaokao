@@ -86,7 +86,7 @@ async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = 
     if (dead[bv]) return false;
     if (playable.has(bv)) return playable.get(bv);
     let ok = null;
-    try { const c = await checkVideo(bv); ok = c.ok; if (!ok) bad[bv] = c.why; } catch (e) { errors.push('check ' + String(e.message || e)); }
+    try { const c = await checkVideo(bv); ok = c.ok; if (ok === false) bad[bv] = c.why; } catch (e) { ok = undefined; errors.push('check ' + String(e.message || e)); }
     playable.set(bv, ok); await wait();
     return ok;
   };
@@ -111,9 +111,11 @@ async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = 
         - secondBest(v.title) - (v.plays < 3000 ? 0.8 : 0) - (v.duration > 3000 ? 0.5 : 0) + (v.title.includes('人教') ? 0.3 : 0);
       for (const { v } of [...got.values()].sort((a, b) => score(b) - score(a)).slice(0, need * 3)) {
         if (mine.length >= need) break;
-        if (await plays(v.bvid)) mine.push({ id: 'bv:' + v.bvid, pid: p.id, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
+        const ok = await plays(v.bvid);
+        if (ok === true || ok === null) mine.push( // null = 被限流没问出来：先收下，每天的体检会再查
+         { id: 'bv:' + v.bvid, pid: p.id, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
           embed: `https://player.bilibili.com/player.html?isOutside=true&bvid=${v.bvid}&p=1&autoplay=0&danmaku=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
-          signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, fresh: true });
+          signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, fresh: true, ...(ok === null && { unsure: true }) });
       }
     }
     mine.forEach((i, k) => items.push({ ...i, rank: k + 1 }));
@@ -144,7 +146,7 @@ export async function GET(req) {
   if (ask1 && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
     const out = [];
     for (const bv of ask1.split(',').filter(b => /^BV\w{10}$/.test(b))) {
-      try { const c = await checkVideo(bv); out.push(`${bv} ${c.ok ? 'ok' : c.why}`); } catch (e) { out.push(`${bv} ? ${e.message}`); }
+      try { const c = await checkVideo(bv); out.push(`${bv} ${c.ok ? 'ok' : (c.ok === null ? '? ' : '') + c.why}`); } catch (e) { out.push(`${bv} ? ${e.message}`); }
       await new Promise(x => setTimeout(x, 250));
     }
     return new NextResponse(out.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
@@ -169,7 +171,7 @@ export async function GET(req) {
         const m = items.filter(i => i.pid === p.id), f = m.filter(i => i.fresh);
         if (next && p.id >= next) break;
         out.push(`=${p.id} ${m.length - f.length}+${f.length}`);
-        for (const i of m) if (i.fresh) out.push(url.searchParams.get('full') ? [nm(i), i.title, i.author, i.signals.plays, i.signals.duration].join('|') : i.title);
+        for (const i of m) if (i.fresh) out.push(url.searchParams.get('full') ? [nm(i), i.title, i.author, i.signals.plays, i.signals.duration].join('|') : i.title + (i.unsure ? ' ??' : ''));
       }
       out.push(...errors.map(e => '!' + e));
       if (next) { out.push('!next ' + next); break; }
@@ -207,7 +209,7 @@ export async function GET(req) {
     if (Date.now() - t0 > 180e3) break;
     const had = (await q('SELECT data FROM resources WHERE unit = $1', [unit.id]))[0]?.data?.items || [];
     const { items, errors } = unit.id.startsWith('ph') ? await collectPh(unit, rules, dead, 450, had) : await collectMath(unit, mrules, dead, { had });
-    items.forEach(i => delete i.fresh);
+    items.forEach(i => { delete i.fresh; delete i.unsure; });
     if (!unit.id.startsWith('ph')) items.push(...had.filter(i => i.type !== 'video'));
     const videos = items.filter(i => i.type === 'video').length;
     // 什么都没收到就别把原来有的冲掉

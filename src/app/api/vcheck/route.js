@@ -63,6 +63,7 @@ export async function GET(req) {
       let r;
       try { r = await checkVideo(bvid); } catch (e) { errors++; r = null; }
       await new Promise(res => setTimeout(res, 350));
+      if (r && r.ok === null) { errors++; r = null; } // 被限流没问出来：留着，下次再查
       if (!r) { keep.push(it); continue; }
       checked++;
       state.checked[bvid] = Date.now();

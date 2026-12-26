@@ -35,7 +35,7 @@ const nap = ms => new Promise(r => setTimeout(r, ms));
 // B 站嫌问得太快时，不说错，只给一张空答卷（code 0 + v_voucher，或 -352/-412/-799）。这不等于视频放不了：
 // 换个游客身份、歇一会儿再问；问了几次还是这样就抛错，由调用的地方当“还不知道”处理，绝不能当成放不了。
 const THROTTLED = new Set([-352, -412, -799, -509, -403]);
-async function ask(makeUrl) {
+async function ask(makeUrl, tries = 3) {
   for (let i = 0; ; i++) {
     const s = await session();
     const h = { 'user-agent': UA, cookie: s.cookie, referer: 'https://www.bilibili.com/' };
@@ -43,11 +43,12 @@ async function ask(makeUrl) {
     const r = await fetch(makeUrl(s), { headers: h, signal: AbortSignal.timeout(8000) });
     try { j = await r.json(); } catch {}
     if (j && !THROTTLED.has(j.code) && !j.data?.v_voucher) return j;
-    if (i >= 2) throw new Error('throttled');
+    if (i >= tries - 1) throw new Error('throttled');
     sess = null; await nap(1500 * (i + 1));
   }
 }
-// 一个视频现在还能不能在外链播放器里放：稿件正常、不是充电/付费专属、html5 能拿到播放地址
+// 一个视频现在还能不能在外链播放器里放：稿件正常、不是充电/付费专属、html5 能拿到播放地址。
+// ok: true 能放，false 放不了，null 被限流没问出来
 export async function checkVideo(bvid) {
   const v = await ask(() => 'https://api.bilibili.com/x/web-interface/view?bvid=' + bvid);
   if (v.code !== 0) return { ok: false, why: `view ${v.code} ${v.message || ''}`.trim() };
@@ -58,7 +59,13 @@ export async function checkVideo(bvid) {
   if (bad) return { ok: false, why: bad, title: d.title, duration: d.duration };
   const cid = d.cid || d.pages?.[0]?.cid;
   if (!cid) return { ok: false, why: 'no cid' };
-  const p = await ask(s => 'https://api.bilibili.com/x/player/wbi/playurl?' + sign({ bvid, cid, qn: 16, fnval: 1, platform: 'html5', high_quality: 1 }, s.mixin));
+  const base = { bvid, cid, qn: 16, fnval: 1, platform: 'html5', high_quality: 1 };
+  let p;
+  try { p = await ask(s => 'https://api.bilibili.com/x/player/wbi/playurl?' + sign(base, s.mixin), 1); }
+  catch { // 被限流：换老接口再问；还是不肯说，就记“不知道”（稿件本身是正常的），以后再查
+    try { p = await ask(() => 'https://api.bilibili.com/x/player/playurl?' + new URLSearchParams(base), 2); }
+    catch { return { ok: null, why: 'throttled', duration: d.duration, title: d.title }; }
+  }
   if (p.code !== 0) return { ok: false, why: `play ${p.code} ${p.message || ''}`.trim() };
   if (!(p.data?.durl?.length || p.data?.dash)) return { ok: false, why: 'no stream' };
   // 真能放的流，长度应该和稿件时长对得上；只给几秒（试看、占位片）的算放不了
