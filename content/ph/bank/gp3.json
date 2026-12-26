@@ -1,0 +1,705 @@
+[
+ {
+  "id": "gp-301",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某小组用如图所示的电桥测量一个压敏元件在某压力下的电阻 $R_x$（约几百欧）。$R_M$ 是电阻箱，$R_a$、$R_b$ 是定值电阻，标称值分别为 $100\\ \\Omega$ 和 $200\\ \\Omega$，G 是零刻度在中央的灵敏电流计，$R$ 是保护用的滑动变阻器。电源左端为正极，A 端电势比 B 端高。已知电流从 C 流向 D 通过 G 时，指针向左偏。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 10 320 208\"><line x1=\"50\" y1=\"42\" x2=\"270\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"122\" x2=\"270\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"42\" x2=\"270\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"42\" x2=\"160\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"82\" y=\"34\" width=\"46\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"34\" width=\"46\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"58\" x2=\"224.6\" y2=\"33.4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"231,27 227.5,36.2 221.8,30.5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><rect x=\"82\" y=\"114\" width=\"46\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"114\" width=\"46\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"82\" r=\"13\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><text x=\"105\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan font-size=\"10\" dy=\"4\">x</tspan><tspan dy=\"-4\">&#8203;</tspan></text><text x=\"204\" y=\"25\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">R<tspan font-size=\"10\" dy=\"4\">M</tspan><tspan dy=\"-4\">&#8203;</tspan></text><text x=\"105\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan font-size=\"10\" dy=\"4\">a</tspan><tspan dy=\"-4\">&#8203;</tspan></text><text x=\"215\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan font-size=\"10\" dy=\"4\">b</tspan><tspan dy=\"-4\">&#8203;</tspan></text><circle cx=\"50\" cy=\"82\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"38\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"270\" cy=\"82\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"282\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"160\" cy=\"42\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"160\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"160\" cy=\"122\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"160\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><line x1=\"50\" y1=\"185\" x2=\"90\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"172\" x2=\"90\" y2=\"198\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"97\" y1=\"178\" x2=\"97\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"97\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"185\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"176\" cy=\"185\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"150\" y1=\"185\" x2=\"173\" y2=\"173\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"163\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><line x1=\"176\" y1=\"185\" x2=\"270\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"202\" y=\"177\" width=\"40\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"222\" y1=\"206\" x2=\"222\" y2=\"203\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"222,194 226,203 218,203\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><polyline points=\"222,206 252,206 252,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"196\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><text x=\"82\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text></svg>",
+  "parts": [
+   {
+    "type": "choice",
+    "stem": "(1) 闭合 S，指针向左偏。此时 C、D 两点的电势关系和应做的调节是",
+    "choices": [
+     "C 点电势较高，应调小 $R_M$",
+     "C 点电势较高，应调大 $R_M$",
+     "D 点电势较高，应调小 $R_M$",
+     "D 点电势较高，应调大 $R_M$"
+    ],
+    "answer": 0,
+    "sol": "指针向左偏，电流从 C 流向 D，所以 $\\varphi_C>\\varphi_D$。\n\nC 点比 B 点高出的电压就是 $R_M$ 分到的电压。要降低 $\\varphi_C$，应让 $R_M$ 少分一些电压，即调小 $R_M$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 调节电阻箱使 G 示零，读得 $R_1=652.0\\ \\Omega$。按标称值计算，$R_x=$ ____ $\\Omega$",
+    "answer": "326",
+    "sol": "G 示零时 C、D 等电势，G 中没有电流，$R_x$ 与 $R_M$ 电流相同，$R_a$ 与 $R_b$ 电流相同。\n\n$\\dfrac{R_x}{R_1}=\\dfrac{R_a}{R_b}$，$R_x=\\dfrac{100}{200}\\times652.0\\ \\Omega=326\\ \\Omega$。",
+    "verify": "652*100/200"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 小组怀疑 $R_a$、$R_b$ 的实际阻值与标称值不符。他们只把 $R_a$ 与 $R_b$ 的位置对调，重新调节电阻箱使 G 示零，读得 $R_2=167.3\\ \\Omega$。消去 $R_a$、$R_b$ 的误差后，$R_x=$ ____ $\\Omega$（保留三位有效数字）",
+    "answer": "330",
+    "sol": "对调前 $\\dfrac{R_x}{R_1}=\\dfrac{R_a}{R_b}$，对调后 $\\dfrac{R_x}{R_2}=\\dfrac{R_b}{R_a}$。\n\n两式相乘，右边等于 $1$，$R_x=\\sqrt{R_1R_2}=\\sqrt{652.0\\times167.3}\\ \\Omega\\approx330\\ \\Omega$。",
+    "verify": "sqrt(652*167.3)"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 由两次读数还能知道 $R_a$ 与 $R_b$ 的实际比值 $\\dfrac{R_a}{R_b}=$ ____（保留三位有效数字）",
+    "answer": "0.507",
+    "sol": "两式相除：$\\dfrac{R_2}{R_1}=\\left(\\dfrac{R_a}{R_b}\\right)^2$。\n\n$\\dfrac{R_a}{R_b}=\\sqrt{\\dfrac{167.3}{652.0}}\\approx0.507$，比标称的 $0.500$ 大，所以第 (2) 问的结果偏小。",
+    "verify": "sqrt(167.3/652)"
+   },
+   {
+    "type": "choice",
+    "stem": "(5) 如果第二次不对调 $R_a$、$R_b$，改用下面哪种操作并重新使 G 示零，同样能消去 $R_a$、$R_b$ 的误差",
+    "choices": [
+     "对调 $R_M$ 与 $R_b$",
+     "对调 $R_x$ 与 $R_M$",
+     "对调电源的正、负极",
+     "对调 G 的两个接线柱"
+    ],
+    "answer": 1,
+    "sol": "对调 $R_x$ 与 $R_M$：$\\dfrac{R_2'}{R_x}=\\dfrac{R_a}{R_b}$，与 $\\dfrac{R_x}{R_1}=\\dfrac{R_a}{R_b}$ 比较，得 $R_x=\\sqrt{R_1R_2'}$。\n\n对调 $R_M$ 与 $R_b$ 后，平衡时 $R_x\\cdot R_M'=R_aR_b$，出现的是乘积，与第一式合起来仍含 $R_a$ 或 $R_b$。对调电源或 G 的接线，平衡条件不变，得不到新的关系。"
+   }
+  ],
+  "m": [
+   "ph.cc.new",
+   "ph.cc.closed"
+  ],
+  "d": 4,
+  "pat": "两中点等电势得比例式，对调比例臂后两式相乘，不准的比值就消去",
+  "trap": "把标称值当准确值；或以为对调 $R_M$ 与 $R_b$ 也能消去误差"
+ },
+ {
+  "id": "gp-302",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）粗细不均匀的电阻丝 AB 两端接电源，触头 P 压在 AB 中点附近固定不动。待测电阻 $R_x$ 与电阻箱串联后也接在 A、B 两端，$R_x$ 靠近 A 端。灵敏电流计 G 一端接 P，另一端接在 $R_x$ 与电阻箱的连接点上。调节电阻箱，G 示零时读数为 $205.0\\ \\Omega$；把 $R_x$ 与电阻箱对调，重新调到 G 示零，读数为 $195.0\\ \\Omega$。下列说法正确的是",
+  "choices": [
+   "$R_x=\\sqrt{205.0\\times195.0}\\ \\Omega\\approx199.9\\ \\Omega$",
+   "AP 段的电阻比 PB 段的小",
+   "G 的内阻越大，$R_x$ 的测量值偏差越大",
+   "对调后若把 P 移动一段距离再使 G 示零，仍有 $R_x$ 等于两次读数乘积的平方根"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "第一次平衡：$\\dfrac{R_x}{205.0\\ \\Omega}=\\dfrac{R_{AP}}{R_{PB}}$；对调后：$\\dfrac{195.0\\ \\Omega}{R_x}=\\dfrac{R_{AP}}{R_{PB}}$。\n\n两式联立得 $R_x=\\sqrt{205.0\\times195.0}\\ \\Omega\\approx199.9\\ \\Omega$，A 对。\n\n$\\dfrac{R_{AP}}{R_{PB}}=\\dfrac{199.9}{205.0}<1$，AP 段电阻较小，B 对。\n\nG 示零时没有电流通过，内阻不影响平衡条件，C 错。\n\nP 移动后比值 $\\dfrac{R_{AP}}{R_{PB}}$ 变了，两式不能消去它，D 错。",
+  "m": [
+   "ph.cc.new",
+   "ph.cc.closed"
+  ],
+  "d": 3,
+  "pat": "把两段电阻丝当成比例臂，两次平衡列两个比例式，相乘求阻值、相除求比值",
+  "trap": "对调后若触头又移动，两次的比例臂不同，就不能再开方"
+ },
+ {
+  "id": "gp-303",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "用磁通压缩装置可以在很短时间内得到极强的磁场，俯视图如图所示。半径 $r_0=30\\ \\mathrm{mm}$ 的铜环紧贴在同轴的驱动线圈内侧，环内预先有竖直向上的匀强磁场，磁感应强度 $B_0=2.0\\ \\mathrm{T}$，这时铜环中没有电流。驱动线圈共 $4$ 匝，紧密绕在一起，接通电容器组后，其中沿逆时针方向的电流在几微秒内由零增大到 $5.0\\times10^5\\ \\mathrm{A}$。铜环电阻极小，可以认为穿过铜环所围面积的总磁通量始终不变。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 172\"><circle cx=\"150\" cy=\"108\" r=\"72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"108\" r=\"60\" fill=\"none\" stroke=\"#b5651d\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"80\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"80\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"122\" cy=\"108\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"108\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"122\" cy=\"136\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"136\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"150\" cy=\"80\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"80\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"150\" cy=\"108\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"108\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"150\" cy=\"136\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"136\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"178\" cy=\"80\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"80\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"178\" cy=\"108\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"108\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"178\" cy=\"136\" r=\"4\" fill=\"#fff\" stroke=\"#7b8580\" stroke-width=\"1\"/><circle cx=\"178\" cy=\"136\" r=\"1.3\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><line x1=\"220.8\" y1=\"71.3\" x2=\"202.3\" y2=\"45.4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"197.1,38 205.5,43 199,47.7\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"214\" y=\"48\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">I</text><line x1=\"217.6\" y1=\"132.7\" x2=\"246\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"250\" y=\"141\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">驱动线圈</text><line x1=\"193.9\" y1=\"148.9\" x2=\"240\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"244\" y=\"171\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">铜环</text></svg>",
+  "parts": [
+   {
+    "type": "choice",
+    "stem": "(1) 线圈电流增大时，从上往下看，铜环中感应电流的方向和铜环受力的趋势是",
+    "choices": [
+     "逆时针，向外扩张",
+     "逆时针，向内收缩",
+     "顺时针，向外扩张",
+     "顺时针，向内收缩"
+    ],
+    "answer": 3,
+    "sol": "线圈电流逆时针增大，它在环内产生的向上的磁通量增加。由楞次定律，环中电流的磁场向下，电流为顺时针。\n\n环与线圈的电流方向相反，互相排斥，铜环被向内压。也可以用“收缩来阻碍磁通量增加”判断。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 铜环还没有明显收缩、线圈电流达到 $5.0\\times10^5\\ \\mathrm{A}$ 时，铜环中的电流约为 ____ $\\mathrm{A}$",
+    "answer": "2*10^6",
+    "sol": "总磁通量不变，所以线圈电流在环内增加的磁通量，要由环中电流反向抵消。\n\n环与线圈几乎重合，产生同样多磁通量所需的总电流也几乎相同：$I_环\\approx NI=4\\times5.0\\times10^5\\ \\mathrm{A}=2.0\\times10^6\\ \\mathrm{A}$。",
+    "verify": "4*5*10^5"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 设此时铜环所在处竖直方向磁感应强度的平均值为 $25\\ \\mathrm{T}$，铜环上每 $1.0\\ \\mathrm{cm}$ 长的一小段受到的安培力大小约为 ____ $\\mathrm{N}$",
+    "answer": "5*10^5",
+    "sol": "这一小段可看成直导线，磁场与电流垂直，$F=BIl$。\n\n$F=25\\times2.0\\times10^6\\times0.010\\ \\mathrm{N}=5.0\\times10^5\\ \\mathrm{N}$，所以铜环能在极短时间内被压缩。",
+    "verify": "25*2*10^6*0.01"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 铜环半径被压缩到 $2.0\\ \\mathrm{mm}$ 时，环内磁场看成匀强磁场，磁感应强度约为 ____ $\\mathrm{T}$",
+    "answer": "450",
+    "sol": "接通前穿过铜环的总磁通量为 $B_0\\pi r_0^2$，压缩过程中保持不变：$B_0\\pi r_0^2=B\\pi r^2$。\n\n$B=B_0\\left(\\dfrac{r_0}{r}\\right)^2=2.0\\times15^2\\ \\mathrm{T}=450\\ \\mathrm{T}$。",
+    "verify": "2*(30/2)^2"
+   },
+   {
+    "type": "choice",
+    "stem": "(5) 若铜环上原来就有一道细缝，使它不闭合，接通线圈后",
+    "choices": [
+     "环中仍有感应电流，只是略小一些",
+     "环中没有感应电动势，环内磁场保持不变",
+     "环中有感应电动势但没有感应电流，不会被压缩",
+     "环中感应电流反向，铜环向外扩张"
+    ],
+    "answer": 2,
+    "sol": "磁通量仍在变化，环上仍有感应电动势；但回路断开，没有感应电流，也就没有使环收缩的安培力，磁场不能被压缩。"
+   }
+  ],
+  "m": [
+   "ph.ind.eddy",
+   "ph.ind.lenz",
+   "ph.gen.info"
+  ],
+  "d": 4,
+  "pat": "紧耦合又几乎没有电阻，环的总磁通量不变，由此定电流大小，再由 $BS$ 不变求压缩后的 $B$",
+  "trap": "漏掉线圈匝数，或以为感应电流一定远小于原电流"
+ },
+ {
+  "id": "gp-304",
+  "src": "仿真题",
+  "type": "choice",
+  "stem": "单匝线圈和一个超薄铜环形状、大小相同，同轴紧贴着叠放，铜环电阻极小。线圈中先通有大小为 $I_0$ 的恒定电流，足够长时间后，在极短时间内把线圈电流减小到 $\\dfrac{I_0}{4}$，方向不变。此时铜环中的感应电流",
+  "choices": [
+   "大小约为 $\\dfrac{I_0}{4}$，与线圈电流同向",
+   "大小约为 $\\dfrac{3I_0}{4}$，与线圈电流同向",
+   "大小约为 $\\dfrac{3I_0}{4}$，与线圈电流反向",
+   "远小于 $\\dfrac{I_0}{4}$，与线圈电流同向"
+  ],
+  "answer": 1,
+  "explain": "通恒定电流足够久后，铜环中没有电流，穿过环的磁通量由 $I_0$ 产生。\n\n铜环电阻极小、时间极短，磁通量来不及变。线圈电流减少了 $\\dfrac{3I_0}{4}$，少掉的磁通量要由环中电流补上。\n\n两者几乎重合，所以环中电流约为 $\\dfrac{3I_0}{4}$，与原电流同向，选 B。电流增大时环中电流反向，电流减小时同向，道理都是“补偿变化量”。",
+  "m": [
+   "ph.ind.eddy",
+   "ph.ind.lenz"
+  ],
+  "d": 3,
+  "pat": "看电流的变化量：环中电流补上线圈减少的那部分磁通量",
+  "trap": "套用“大小相等、方向相反”的结论，没看清抵消的是变化量"
+ },
+ {
+  "id": "gp-305",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某轨道检修车的涡流制动装置可简化为：足够长的铝板固定在车底，车带着铝板向右运动，从固定的电磁铁两极之间穿过，俯视图如图所示。磁场只存在于磁极正下方边长 $a=0.10\\ \\mathrm{m}$ 的正方形区域（虚线框）内，方向垂直纸面向里，磁感应强度 $B=0.50\\ \\mathrm{T}$。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 22 320 172\"><rect x=\"20\" y=\"50\" width=\"250\" height=\"110\" fill=\"#eef0ec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"117.5\" y1=\"77.5\" x2=\"124.5\" y2=\"84.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"84.5\" x2=\"124.5\" y2=\"77.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"93.5\" x2=\"124.5\" y2=\"100.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"100.5\" x2=\"124.5\" y2=\"93.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"109.5\" x2=\"124.5\" y2=\"116.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"116.5\" x2=\"124.5\" y2=\"109.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"125.5\" x2=\"124.5\" y2=\"132.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"132.5\" x2=\"124.5\" y2=\"125.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"77.5\" x2=\"140.5\" y2=\"84.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"84.5\" x2=\"140.5\" y2=\"77.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"93.5\" x2=\"140.5\" y2=\"100.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"100.5\" x2=\"140.5\" y2=\"93.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"109.5\" x2=\"140.5\" y2=\"116.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"116.5\" x2=\"140.5\" y2=\"109.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"125.5\" x2=\"140.5\" y2=\"132.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"133.5\" y1=\"132.5\" x2=\"140.5\" y2=\"125.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"77.5\" x2=\"156.5\" y2=\"84.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"84.5\" x2=\"156.5\" y2=\"77.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"93.5\" x2=\"156.5\" y2=\"100.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"100.5\" x2=\"156.5\" y2=\"93.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"109.5\" x2=\"156.5\" y2=\"116.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"116.5\" x2=\"156.5\" y2=\"109.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"125.5\" x2=\"156.5\" y2=\"132.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"132.5\" x2=\"156.5\" y2=\"125.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"77.5\" x2=\"172.5\" y2=\"84.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"84.5\" x2=\"172.5\" y2=\"77.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"93.5\" x2=\"172.5\" y2=\"100.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"100.5\" x2=\"172.5\" y2=\"93.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"109.5\" x2=\"172.5\" y2=\"116.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"116.5\" x2=\"172.5\" y2=\"109.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"125.5\" x2=\"172.5\" y2=\"132.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><line x1=\"165.5\" y1=\"132.5\" x2=\"172.5\" y2=\"125.5\" stroke=\"#7b8580\" stroke-width=\"1.2\"/><rect x=\"111\" y=\"71\" width=\"68\" height=\"68\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"272\" y1=\"105\" x2=\"295\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"304,105 295,109 295,101\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"290\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">v</text><line x1=\"111\" y1=\"150\" x2=\"111\" y2=\"184\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"179\" y1=\"150\" x2=\"179\" y2=\"184\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"135\" y1=\"178\" x2=\"121\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"112,178 121,174 121,182\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"155\" y1=\"178\" x2=\"169\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"178,178 169,182 169,174\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"145\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"145\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">磁极正下方</text><line x1=\"145\" y1=\"44\" x2=\"145\" y2=\"69\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"52\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">铝板</text></svg>",
+  "parts": [
+   {
+    "type": "choice",
+    "stem": "(1) 铝板中，虚线框左侧、右侧附近涡流的绕行方向分别是",
+    "choices": [
+     "顺时针、顺时针",
+     "顺时针、逆时针",
+     "逆时针、顺时针",
+     "逆时针、逆时针"
+    ],
+    "answer": 2,
+    "sol": "铝板向右运动，框左侧的部分正在进入磁场，向里的磁通量增加，涡流的磁场向外，为逆时针。\n\n框右侧的部分正在离开磁场，向里的磁通量减少，涡流的磁场向里，为顺时针。"
+   },
+   {
+    "type": "choice",
+    "stem": "(2) 磁极正下方的铝板中，电流方向和它受到的安培力方向（在图中）分别是",
+    "choices": [
+     "向上，向左",
+     "向上，向右",
+     "向下，向左",
+     "向下，向右"
+    ],
+    "answer": 0,
+    "sol": "左侧逆时针回路的右边、右侧顺时针回路的左边都在框内，电流都向上，两股合成一股。用右手定则直接判断也得到向上。\n\n由左手定则，磁场向里、电流向上，安培力向左，与运动方向相反。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 把框内的铝板看成长为 $a$ 的导体棒，框外的铝板是它的外电路，整个回路的等效电阻 $R=1.0\\times10^{-3}\\ \\Omega$ 且保持不变。车速 $v=4.0\\ \\mathrm{m/s}$ 时，铝板受到的制动力大小为 ____ $\\mathrm{N}$",
+    "answer": "10",
+    "sol": "$E=Bav=0.50\\times0.10\\times4.0\\ \\mathrm{V}=0.20\\ \\mathrm{V}$，$I=\\dfrac ER=200\\ \\mathrm{A}$。\n\n$F=BIa=0.50\\times200\\times0.10\\ \\mathrm{N}=10\\ \\mathrm{N}$。",
+    "verify": "0.5^2*0.1^2*4/0.001"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 车和铝板的总质量 $m=5.0\\ \\mathrm{kg}$（缩小的模型车），以 $4.0\\ \\mathrm{m/s}$ 的速度进入制动状态，其他阻力不计，它从开始制动到停下通过的路程为 ____ $\\mathrm{m}$",
+    "answer": "8",
+    "sol": "制动力 $F=\\dfrac{B^2a^2v}{R}$ 与 $v$ 成正比，不是匀减速，用动量定理累加：$\\dfrac{B^2a^2}{R}\\sum v\\Delta t=mv_0$。\n\n$\\dfrac{B^2a^2}{R}=2.5\\ \\mathrm{N\\cdot s/m}$，$x=\\dfrac{mv_0}{2.5\\ \\mathrm{N\\cdot s/m}}=\\dfrac{5.0\\times4.0}{2.5}\\ \\mathrm{m}=8.0\\ \\mathrm{m}$。",
+    "verify": "5*4*0.001/(0.5^2*0.1^2)"
+   },
+   {
+    "type": "choice",
+    "stem": "(5) 为了减弱涡流制动的效果，在铝板上开许多窄缝，效果最明显的开法是",
+    "choices": [
+     "窄缝与运动方向平行",
+     "窄缝与运动方向垂直",
+     "只在铝板的四个角上开缝",
+     "在铝板前端开一条垂直运动方向的缝"
+    ],
+    "answer": 0,
+    "sol": "磁极下方的电流沿垂直运动方向流动。平行于运动方向的窄缝正好把这股电流切断，只能在很窄的条内形成小回路，涡流大大减弱。\n\n垂直运动方向的窄缝与这股电流平行，几乎不影响它。"
+   }
+  ],
+  "m": [
+   "ph.ind.eddy",
+   "ph.ind.rod",
+   "ph.ind.charge"
+  ],
+  "d": 4,
+  "pat": "按进入侧、离开侧分两个回路判涡流，再把磁极下的那块板等效成切割磁感线的棒",
+  "trap": "把整块板当成一个回路，或者两侧都判成同一绕行方向"
+ },
+ {
+  "id": "gp-306",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）水平放置的大铜板静止不动，一块强磁铁 N 极朝下，紧贴铜板上方水平向右平移，磁铁正下方的磁场竖直向下。从上往下看，下列说法正确的是",
+  "choices": [
+   "磁铁右侧附近铜板中的涡流沿逆时针方向",
+   "磁铁左侧附近铜板中的涡流沿逆时针方向",
+   "铜板受到水平向右的安培力",
+   "磁铁正下方两股涡流方向相反，互相抵消，铜板不受水平力"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "磁铁向右移动，右侧铜板中向下的磁通量增加，涡流的磁场向上，为逆时针，A 对。\n\n左侧铜板中向下的磁通量减少，涡流的磁场向下，为顺时针，B 错。\n\n右侧回路的左边、左侧回路的右边都在磁铁正下方，电流方向相同，合成一股较大的电流，D 错。\n\n涡流阻碍相对运动，铜板有跟着磁铁走的趋势，受到向右的安培力，C 对。",
+  "m": [
+   "ph.ind.eddy",
+   "ph.ind.lenz"
+  ],
+  "d": 3,
+  "pat": "磁铁动、板不动时，磁铁前方是磁通量增加的一侧，后方是减少的一侧",
+  "trap": "只记“左逆右顺”，没有先判断哪一侧在进入磁场"
+ },
+ {
+  "id": "gp-307",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图，竖直固定的粗糙长直杆上套着质量 $m=2.0\\ \\mathrm{kg}$ 的滑环。轻弹性绳一端固定在 $P$ 点，穿过光滑小孔 $Q$ 后拴在滑环上，$P$、$Q$ 和杆上的 $C$ 点等高，绳的原长恰好等于 $PQ$。$Q$ 到杆的距离 $h=0.20\\ \\mathrm{m}$，绳的弹力与伸长量成正比，劲度系数 $k=200\\ \\mathrm{N/m}$，始终在弹性限度内。滑环与杆间的动摩擦因数 $\\mu=0.15$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$。滑环从 $C$ 点由静止释放。（弹性势能 $E_p=\\dfrac12kx^2$，$x$ 为伸长量）",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 18 320 175\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"32\" x2=\"33\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"42\" x2=\"33\" y2=\"49\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"52\" x2=\"33\" y2=\"59\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"62\" x2=\"33\" y2=\"69\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"72\" x2=\"33\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"55\" x2=\"130\" y2=\"55\" stroke=\"#b5651d\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"55\" r=\"4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"59\" x2=\"230\" y2=\"128\" stroke=\"#b5651d\" stroke-width=\"2\"/><line x1=\"134\" y1=\"55\" x2=\"222\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><rect x=\"227\" y=\"25\" width=\"6\" height=\"165\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"220\" y=\"117\" width=\"20\" height=\"22\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"48\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><text x=\"130\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Q</text><text x=\"243\" y=\"60\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">C</text><circle cx=\"230\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"250\" y=\"133\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">滑环</text><text x=\"178\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">h</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 滑环滑动时受到的摩擦力大小为 ____ $\\mathrm{N}$",
+    "answer": "6",
+    "sol": "设 $Q$ 到滑环的距离为 $l$，伸长量就是 $l$，拉力 $F=kl$。\n\n拉力的水平分力 $kl\\cdot\\dfrac hl=kh=40\\ \\mathrm{N}$，与位置无关。杆的弹力 $F_N=kh=40\\ \\mathrm{N}$，$f=\\mu F_N=6.0\\ \\mathrm{N}$，恒定。",
+    "verify": "0.15*200*0.2"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 滑环第一次下滑中，在 $C$ 下方 ____ $\\mathrm{m}$ 处速度最大，最大速度为 ____ $\\mathrm{m/s}$",
+    "answer": "0.07,0.7",
+    "sol": "滑环在 $C$ 下方 $s$ 处，拉力的竖直分力为 $ks$，向上。速度最大时 $mg=f+ks$，$s_1=\\dfrac{20-6}{200}\\ \\mathrm{m}=0.070\\ \\mathrm{m}$。\n\n弹性势能增加 $\\dfrac12k(h^2+s_1^2)-\\dfrac12kh^2=\\dfrac12ks_1^2$。由功能关系 $(mg-f)s_1-\\dfrac12ks_1^2=\\dfrac12mv_m^2$。\n\n$0.98-0.49=\\dfrac12\\times2.0\\times v_m^2$，$v_m=0.70\\ \\mathrm{m/s}$。",
+    "verify": [
+     "(20-6)/200",
+     "sqrt(((20-6)*0.07-100*0.07^2))"
+    ],
+    "answerKind": "tuple"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 滑环从释放到第一次速度减为零，经过的时间为 ____ $\\mathrm{s}$（保留两位有效数字；弹簧振子的周期 $T=2\\pi\\sqrt{\\dfrac mk}$）",
+    "answer": "0.31",
+    "sol": "取平衡位置 $s_1=0.070\\ \\mathrm{m}$ 为原点，设滑环相对它向下的位移为 $y$，合力（向下为正）$=mg-f-k(s_1+y)=-ky$，是简谐运动，振幅 $0.070\\ \\mathrm{m}$。\n\n从释放点到最低点是半个周期：$t=\\pi\\sqrt{\\dfrac mk}=\\pi\\sqrt{\\dfrac{2.0}{200}}\\ \\mathrm{s}\\approx0.31\\ \\mathrm{s}$。",
+    "verify": "pi*sqrt(2/200)",
+    "range": [
+     0.31,
+     0.32
+    ]
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 滑环最终静止在 $C$ 下方 ____ $\\mathrm{m}$ 处",
+    "answer": "0.12",
+    "sol": "第一次最低点由对称性在 $C$ 下方 $0.14\\ \\mathrm{m}$。此处竖直分力 $ks=28\\ \\mathrm{N}>mg+f=26\\ \\mathrm{N}$，滑环要返回。\n\n上滑时摩擦力向下，新的平衡位置满足 $ks_2=mg+f$，$s_2=0.13\\ \\mathrm{m}$，振幅 $0.01\\ \\mathrm{m}$，所以上滑到 $0.12\\ \\mathrm{m}$ 处速度为零。\n\n此处 $ks=24\\ \\mathrm{N}$，比重力大 $4\\ \\mathrm{N}$，小于最大静摩擦力 $6\\ \\mathrm{N}$，滑环静止。",
+    "verify": "2*(20+6)/200-2*(20-6)/200"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 整个过程摩擦产生的热量为 ____ $\\mathrm{J}$",
+    "answer": "0.96",
+    "sol": "摩擦力大小恒定，乘总路程：$Q=f(0.14+0.02)\\ \\mathrm{m}=6.0\\times0.16\\ \\mathrm{J}=0.96\\ \\mathrm{J}$。\n\n验算：重力势能减少 $mg\\times0.12\\ \\mathrm{m}=2.4\\ \\mathrm{J}$，弹性势能增加 $\\dfrac12\\times200\\times0.12^2\\ \\mathrm{J}=1.44\\ \\mathrm{J}$，差值 $0.96\\ \\mathrm{J}$，一致。",
+    "verify": "6*(0.14+0.02)"
+   }
+  ],
+  "m": [
+   "ph.en.relation",
+   "ph.vib.shm",
+   "ph.st.hooke"
+  ],
+  "d": 5,
+  "pat": "把绳的拉力沿杆、垂直杆分解：垂直分力 $kh$ 恒定，沿杆分力 $ks$ 线性变化，运动就是一段段简谐",
+  "trap": "以为绳越长摩擦力越大；到最低点后不比较受力就认为停住"
+ },
+ {
+  "id": "gp-308",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图，粗糙水平长杆上套着质量为 $m$ 的滑环，轻弹性绳上端固定在 $P$ 点，穿过光滑小孔 $Q$ 拴在滑环上，绳的原长恰好等于 $PQ$。$Q$ 在杆上 $O$ 点正上方 $h$ 处，绳的劲度系数为 $k$，始终在弹性限度内，且 $kh>mg$，滑环与杆间的动摩擦因数为 $\\mu$。把滑环拉到离 $O$ 较远处由静止释放，它多次越过 $O$ 点往返运动。只考虑每次都能越过 $O$ 点的那些单程，下列说法正确的是",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 14 320 165\"><line x1=\"100\" y1=\"30\" x2=\"220\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"104\" y1=\"30\" x2=\"110\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"114\" y1=\"30\" x2=\"120\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"30\" x2=\"130\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"30\" x2=\"140\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"144\" y1=\"30\" x2=\"150\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"154\" y1=\"30\" x2=\"160\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"30\" x2=\"170\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"174\" y1=\"30\" x2=\"180\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"30\" x2=\"190\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"30\" x2=\"200\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"30\" x2=\"210\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"30\" x2=\"220\" y2=\"23\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"60\" stroke=\"#b5651d\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"64\" r=\"4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"164\" y1=\"67\" x2=\"252\" y2=\"136\" stroke=\"#b5651d\" stroke-width=\"2\"/><line x1=\"160\" y1=\"68\" x2=\"160\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><rect x=\"20\" y=\"137\" width=\"280\" height=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"243\" y=\"129\" width=\"20\" height=\"22\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"140\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"160\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"170\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><text x=\"146\" y=\"69\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">Q</text><text x=\"152\" y=\"108\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">h</text><text x=\"253\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">m</text></svg>",
+  "choices": [
+   "滑环通过每个单程所用的时间都相等",
+   "相邻两次速度为零的位置，到 $O$ 点的距离相差 $\\dfrac{2\\mu(kh-mg)}{k}$",
+   "每个单程中，滑环经过 $O$ 点时速度最大",
+   "释放点离 $O$ 越远，第一个单程用时越长"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explain": "滑环离 $O$ 为 $s$ 时，绳的伸长量是 $l=\\sqrt{h^2+s^2}$，拉力的竖直分力为 $kh$，沿杆分力为 $ks$、指向 $O$。\n\n竖直方向 $F_N=kh-mg$（杆对环向下），所以 $f=\\mu(kh-mg)$ 恒定。\n\n每个单程中合力为零的位置在 $s_0=\\dfrac fk$ 处（还没到 $O$），速度在这里最大，C 错。相对这一点，合力与位移成正比、方向相反，是半个周期的简谐运动，用时 $\\pi\\sqrt{\\dfrac mk}$，与振幅无关，A 对，D 错。\n\n从离 $O$ 为 $s_1$ 处出发，振幅 $s_1-s_0$，停在 $O$ 另一侧 $s_1-2s_0$ 处，距离减少 $2s_0=\\dfrac{2\\mu(kh-mg)}{k}$，B 对。也可用能量验证：$\\dfrac12k(s_1^2-s_2^2)=f(s_1+s_2)$。",
+  "m": [
+   "ph.vib.shm",
+   "ph.en.relation"
+  ],
+  "d": 5,
+  "pat": "垂直杆的分力恒为 $kh$，摩擦恒定；每个单程是以“合力为零处”为中心的半个简谐",
+  "trap": "误以为 $O$ 点速度最大、释放得越远单程用时越长"
+ },
+ {
+  "id": "gp-309",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "山谷的竖直截面如图所示，左侧是竖直崖壁，右侧坡面是以崖顶 $O$ 点为圆心、半径 $R=20\\ \\mathrm{m}$ 的 $\\dfrac14$ 圆弧，圆弧最高点与 $O$ 等高。救援人员从 $O$ 点以大小 $v_0=12\\ \\mathrm{m/s}$ 的速度把物资抛向坡面，抛射方向可以在竖直截面内任意调节，图中虚线是其中一次的轨迹。物资可视为质点，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 15 320 200\"><polyline points=\"20,75 70,75 70,205\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,205 75.1,204.9 80.2,204.6 85.3,204.1 90.3,203.4 95.4,202.5 100.3,201.4 105.3,200.1 110.2,198.6 115,197 119.7,195.1 124.4,193.1 129,190.8 133.5,188.4 137.9,185.8 142.2,183.1 146.4,180.2 150.5,177.1 154.4,173.9 158.2,170.5 161.9,166.9 165.5,163.2 168.9,159.4 172.1,155.5 175.2,151.4 178.1,147.2 180.8,142.9 183.4,138.5 185.8,134 188.1,129.4 190.1,124.7 192,120 193.6,115.2 195.1,110.3 196.4,105.3 197.5,100.4 198.4,95.3 199.1,90.3 199.6,85.2 199.9,80.1 200,75\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"200\" y1=\"75\" x2=\"240\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"75\" x2=\"200\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"70\" cy=\"75\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"60\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><polyline points=\"70,75 72.9,70.8 75.8,67 78.7,63.4 81.6,60.1 84.5,57.1 87.4,54.3 90.3,51.9 93.2,49.8 96.1,47.9 99,46.3 102,45.1 104.9,44.1 107.8,43.4 110.7,43 113.6,42.8 116.5,43 119.4,43.4 122.3,44.2 125.2,45.2 128.1,46.5 131,48.1 133.9,50 136.8,52.2 139.7,54.7 142.6,57.4 145.5,60.5 148.4,63.8 151.3,67.4 154.2,71.3 157.1,75.5 160.1,80 163,84.8 165.9,89.9 168.8,95.2 171.7,100.9 174.6,106.8 177.5,113 180.4,119.5 183.3,126.3 186.2,133.4\" fill=\"none\" stroke=\"#2f6fb0\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><line x1=\"70\" y1=\"75\" x2=\"90.1\" y2=\"45.2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"95.2,37.7 93.4,47.4 86.8,42.9\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"108\" y=\"37\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v<tspan font-size=\"10\" dy=\"4\">0</tspan><tspan dy=\"-4\">&#8203;</tspan></text><text x=\"150\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><line x1=\"30\" y1=\"75\" x2=\"24\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"75\" x2=\"34\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"75\" x2=\"44\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"75\" x2=\"54\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"85\" x2=\"63\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"95\" x2=\"63\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"105\" x2=\"63\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"115\" x2=\"63\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"125\" x2=\"63\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"135\" x2=\"63\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"145\" x2=\"63\" y2=\"152\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"155\" x2=\"63\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"165\" x2=\"63\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"175\" x2=\"63\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"185\" x2=\"63\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"195\" x2=\"63\" y2=\"202\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 设物资落到坡面时比 $O$ 点低 $h$，落到坡面的速度大小为 ____（用 $v_0$、$g$、$h$ 表示）",
+    "answer": "sqrt(v_{0}^2+2*g*h)",
+    "answerKind": "expr",
+    "vars": [
+     "v_{0}",
+     "g",
+     "h"
+    ],
+    "sol": "只有重力做功，机械能守恒：$\\dfrac12mv_0^2+mgh=\\dfrac12mv^2$，$v=\\sqrt{v_0^2+2gh}$。\n\n它与抛射方向无关，所以落速最小就是 $h$ 最小。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 设飞行时间为 $t$，则 $h=$ ____（用 $v_0$、$R$、$g$、$t$ 表示，不含抛射角）",
+    "answer": "g*t^2/4+R^2/(g*t^2)-v_{0}^2/g",
+    "answerKind": "expr",
+    "vars": [
+     "v_{0}",
+     "R",
+     "g",
+     "t"
+    ],
+    "sol": "设抛射角为 $\\theta$：$x=v_0\\cos\\theta\\cdot t$，$\\dfrac12gt^2-h=v_0\\sin\\theta\\cdot t$。\n\n平方相加：$x^2+h^2-gt^2h+\\dfrac14g^2t^4=v_0^2t^2$。\n\n落点在圆弧上，$x^2+h^2=R^2$，代入得 $h=\\dfrac{gt^2}{4}+\\dfrac{R^2}{gt^2}-\\dfrac{v_0^2}{g}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 要使物资落到坡面时的速度最小，飞行时间为 ____ $\\mathrm{s}$",
+    "answer": "2",
+    "sol": "$\\dfrac{gt^2}{4}$ 与 $\\dfrac{R^2}{gt^2}$ 的积为定值 $\\dfrac{R^2}{4}$，两者相等时和最小。\n\n$\\dfrac{gt^2}{4}=\\dfrac{R^2}{gt^2}$，$t=\\sqrt{\\dfrac{2R}{g}}=2.0\\ \\mathrm{s}$。",
+    "verify": "sqrt(2*20/10)"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 落到坡面的最小速度为 ____ $\\mathrm{m/s}$",
+    "answer": "16",
+    "sol": "$h_{min}=R-\\dfrac{v_0^2}{g}=20\\ \\mathrm{m}-14.4\\ \\mathrm{m}=5.6\\ \\mathrm{m}$。\n\n$v_{min}=\\sqrt{12^2+2\\times10\\times5.6}\\ \\mathrm{m/s}=16\\ \\mathrm{m/s}$。",
+    "verify": "sqrt(144+20*(20-14.4))"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 此时抛射方向与水平方向夹角的正弦值为 ____",
+    "answer": "0.6",
+    "sol": "竖直方向 $\\dfrac12gt^2-h=v_0\\sin\\theta\\cdot t$：$20-5.6=24\\sin\\theta$，$\\sin\\theta=0.60$，约为 $37^\\circ$，斜向上。\n\n验算：$x=12\\times0.8\\times2\\ \\mathrm{m}=19.2\\ \\mathrm{m}$，$x^2+h^2=368.64+31.36=400=R^2$，落点确实在圆弧上。",
+    "verify": "(20-5.6)/(12*2)"
+   }
+  ],
+  "m": [
+   "ph.cur.oblique",
+   "ph.gen.extreme",
+   "ph.cur.limit"
+  ],
+  "d": 5,
+  "pat": "落速最小就是下落高度最小；两分方向平方相加消去抛射角，得到只含 $t$ 的函数求最值",
+  "trap": "想当然取 $45^\\circ$，忘了落点还要在圆弧上"
+ },
+ {
+  "id": "gp-310",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）竖直平面内有一段以 $O$ 为圆心、半径为 $R$ 的 $\\dfrac14$ 圆弧面，从与 $O$ 等高处一直延伸到 $O$ 的正下方。从 $O$ 点以大小为 $v_0$ 的速度向圆弧面抛出小球，抛射方向可任意选择，$v_0^2<gR$，不计空气阻力，重力加速度为 $g$。对每个确定的 $v_0$，都选出落到圆弧面时速度最小的那次抛射，下列说法正确的是",
+  "choices": [
+   "飞行时间都是 $\\sqrt{\\dfrac{2R}{g}}$，与 $v_0$ 无关",
+   "$v_0$ 越大，落到圆弧面的最小速度越大",
+   "$v_0$ 越大，对应的抛射方向与水平方向的夹角越大",
+   "落到圆弧面时的速度方向与抛出时的速度方向垂直"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explain": "水平、竖直两个方程消去抛射角，并用 $x^2+h^2=R^2$，得 $h=\\dfrac{gt^2}{4}+\\dfrac{R^2}{gt^2}-\\dfrac{v_0^2}{g}$。\n\n前两项相等时 $h$ 最小，$t=\\sqrt{\\dfrac{2R}{g}}$，与 $v_0$ 无关，A 对。\n\n$h_{min}=R-\\dfrac{v_0^2}{g}$，$v_{min}=\\sqrt{v_0^2+2gh_{min}}=\\sqrt{2gR-v_0^2}$，$v_0$ 越大它反而越小，B 错。\n\n由 $\\dfrac12gt^2-h=v_0\\sin\\theta\\cdot t$ 得 $\\sin\\theta=\\dfrac{v_0}{\\sqrt{2gR}}$，$v_0$ 越大 $\\theta$ 越大，C 对。\n\n取竖直向上为正，抛出时竖直分速度 $v_0\\sin\\theta$，落到圆弧面时为 $v_0\\sin\\theta-gt$。两个速度水平分量之积加竖直分量之积为 $v_0^2-v_0\\sin\\theta\\cdot gt=v_0^2-v_0^2=0$，所以互相垂直，D 对。",
+  "m": [
+   "ph.cur.oblique",
+   "ph.gen.extreme"
+  ],
+  "d": 5,
+  "pat": "先求出 $h_{min}=R-v_0^2/g$ 和 $t=\\sqrt{2R/g}$，再逐项看它们怎样随 $v_0$ 变化",
+  "trap": "以为抛得越快，落到圆弧面时一定越快"
+ },
+ {
+  "id": "gp-311",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图，长 $L=1.0\\ \\mathrm{m}$ 的轻绳一端固定在细钉 $O$ 上，另一端悬挂质量 $m=0.20\\ \\mathrm{kg}$ 的小球。与 $O$ 等高、相距 $d=0.60\\ \\mathrm{m}$ 处固定着另一根细钉 $N$，$A$ 点在 $N$ 的正上方。小球在最低点获得水平向右的速度 $v_0=6.0\\ \\mathrm{m/s}$，绳转到水平时碰到钉 $N$，之后小球绕 $N$ 运动。小球可视为质点，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 35 320 175\"><circle cx=\"90\" cy=\"95\" r=\"3.2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"80\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"90\" y1=\"95\" x2=\"90\" y2=\"189\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"195\" r=\"6\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"98\" y1=\"195\" x2=\"127\" y2=\"195\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"136,195 127,199 127,191\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"144\" y=\"200\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v<tspan font-size=\"10\" dy=\"4\">0</tspan><tspan dy=\"-4\">&#8203;</tspan></text><polyline points=\"90,195 93.9,194.9 97.8,194.7 101.8,194.3 105.6,193.8 109.5,193.1 113.3,192.2 117.1,191.2 120.9,190.1 124.6,188.8 128.3,187.4 131.9,185.8 135.4,184.1 138.9,182.2 142.2,180.3 145.6,178.1 148.8,175.9 151.9,173.5 154.9,171 157.9,168.4 160.7,165.7 163.4,162.9 166,159.9 168.5,156.9 170.9,153.8 173.1,150.6 175.3,147.2 177.2,143.9 179.1,140.4 180.8,136.9 182.4,133.3 183.8,129.6 185.1,125.9 186.2,122.1 187.2,118.3 188.1,114.5 188.8,110.6 189.3,106.8 189.7,102.8 189.9,98.9 190,95\" fill=\"none\" stroke=\"#7b8580\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"190,95 190,93.4 189.9,91.9 189.7,90.3 189.5,88.7 189.2,87.2 188.9,85.7 188.5,84.1 188,82.6 187.5,81.2 187,79.7 186.3,78.3 185.6,76.8 184.9,75.5 184.1,74.1 183.3,72.8 182.4,71.5 181.4,70.2 180.4,69 179.4,67.8 178.3,66.7 177.2,65.6 176,64.6 174.8,63.6 173.5,62.6 172.2,61.7 170.9,60.9 169.5,60.1 168.2,59.4 166.7,58.7 165.3,58 163.8,57.5 162.4,57 160.9,56.5 159.3,56.1 157.8,55.8 156.3,55.5 154.7,55.3 153.1,55.1 151.6,55 150,55\" fill=\"none\" stroke=\"#7b8580\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"95\" x2=\"190\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"95\" r=\"3.2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"150\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><text x=\"120\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">d</text><text x=\"82\" y=\"150\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">L</text><circle cx=\"150\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"142\" y=\"51\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 小球刚获得速度时，绳的拉力大小为 ____ $\\mathrm{N}$",
+    "answer": "9.2",
+    "sol": "圆心为 $O$，半径为 $L$：$T_0-mg=m\\dfrac{v_0^2}{L}$，$T_0=2.0\\ \\mathrm{N}+7.2\\ \\mathrm{N}=9.2\\ \\mathrm{N}$。",
+    "verify": "2+0.2*36/1"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 绳碰到钉 $N$ 前、后的瞬间，绳的拉力大小分别为 ____ $\\mathrm{N}$ 和 ____ $\\mathrm{N}$",
+    "answer": "3.2,8",
+    "sol": "从最低点到绳水平，机械能守恒：$\\dfrac12mv_0^2=mgL+\\dfrac12mv_1^2$，$v_1=4.0\\ \\mathrm{m/s}$。\n\n碰钉时拉力与速度垂直，速度大小不变，半径由 $L$ 变为 $r=L-d=0.40\\ \\mathrm{m}$。\n\n绳水平时重力沿切线，只有拉力提供向心力：碰前 $T_1=m\\dfrac{v_1^2}{L}=3.2\\ \\mathrm{N}$，碰后 $T_2=m\\dfrac{v_1^2}{r}=8.0\\ \\mathrm{N}$。",
+    "verify": [
+     "0.2*16/1",
+     "0.2*16/0.4"
+    ],
+    "answerKind": "tuple"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 小球经过 $A$ 点时，绳的拉力大小为 ____ $\\mathrm{N}$",
+    "answer": "2",
+    "sol": "从绳水平到 $A$ 点，再升高 $r$：$\\dfrac12mv_1^2=mgr+\\dfrac12mv_A^2$，$v_A^2=8.0\\ \\mathrm{m^2/s^2}$。\n\n在 $A$ 点 $T+mg=m\\dfrac{v_A^2}{r}=4.0\\ \\mathrm{N}$，$T=2.0\\ \\mathrm{N}$。",
+    "verify": "0.2*8/0.4-2"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 要使小球能通过 $A$ 点且绳不松弛，$v_0$ 的最小值为 ____ $\\mathrm{m/s}$（保留两位有效数字，或写根式）",
+    "answer": "4*sqrt(2)",
+    "sol": "恰好通过 $A$ 点时绳的拉力为零，用新半径：$mg=m\\dfrac{v^2}{r}$，$v^2=gr=4.0\\ \\mathrm{m^2/s^2}$。\n\n从最低点到 $A$ 点升高 $L+r=1.4\\ \\mathrm{m}$：$\\dfrac12mv_{0}'^2=mg(L+r)+\\dfrac12mv^2$。\n\n$v_0'=\\sqrt{28+4}\\ \\mathrm{m/s}=4\\sqrt2\\ \\mathrm{m/s}\\approx5.7\\ \\mathrm{m/s}$。",
+    "verify": "sqrt(2*10*1.4+4)",
+    "range": [
+     5.6,
+     5.7
+    ]
+   },
+   {
+    "type": "fill",
+    "stem": "(5) $v_0$ 仍为 $6.0\\ \\mathrm{m/s}$，绳能承受的最大拉力为 $12.8\\ \\mathrm{N}$。把钉 $N$ 沿水平线向远离 $O$ 的方向移动，要使绳碰到钉的瞬间不断，$O$、$N$ 间的距离最大为 ____ $\\mathrm{m}$",
+    "answer": "0.75",
+    "sol": "碰钉瞬间速度仍是 $v_1=4.0\\ \\mathrm{m/s}$，拉力 $m\\dfrac{v_1^2}{L-d'}\\le12.8\\ \\mathrm{N}$。\n\n$L-d'\\ge\\dfrac{0.20\\times16}{12.8}\\ \\mathrm{m}=0.25\\ \\mathrm{m}$，$d'\\le0.75\\ \\mathrm{m}$。钉离小球越近，绳越容易断。",
+    "verify": "1-0.2*16/12.8"
+   }
+  ],
+  "m": [
+   "ph.cir.vertical",
+   "ph.en.mech"
+  ],
+  "d": 4,
+  "pat": "碰钉瞬间速度不变、半径变小，拉力突变；临界条件用新半径，能量用总高度",
+  "trap": "过 $A$ 点的临界速度仍用原绳长 $L$ 算；碰钉后当成速度也变了"
+ },
+ {
+  "id": "gp-312",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图，长为 $L$ 的轻绳一端固定在 $O$ 点，另一端系着质量为 $m$ 的小球。$O$ 点正下方 $\\dfrac{2L}{3}$ 处的 $D$ 点有一根细钉。把绳拉直到水平，由静止释放小球，绳竖直时碰到钉子。小球可视为质点，不计空气阻力，重力加速度为 $g$，绳足够结实。下列说法正确的是",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 18 320 160\"><line x1=\"70\" y1=\"38\" x2=\"150\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"74\" y1=\"38\" x2=\"80\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"84\" y1=\"38\" x2=\"90\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"94\" y1=\"38\" x2=\"100\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"104\" y1=\"38\" x2=\"110\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"114\" y1=\"38\" x2=\"120\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"38\" x2=\"130\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"38\" x2=\"140\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"144\" y1=\"38\" x2=\"150\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"110\" cy=\"38\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"98\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"110\" y1=\"38\" x2=\"230\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"236\" cy=\"38\" r=\"6\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"236,38 235.9,42.9 235.6,47.9 235.1,52.8 234.4,57.7 233.6,62.6 232.5,67.4 231.3,72.2 229.8,76.9 228.2,81.6 226.4,86.2 224.4,90.8 222.3,95.2 219.9,99.6 217.4,103.8 214.8,108 211.9,112.1 208.9,116 205.8,119.8 202.5,123.5 199.1,127.1 195.5,130.5 191.8,133.8 188,136.9 184.1,139.9 180,142.8 175.8,145.4 171.6,147.9 167.2,150.3 162.8,152.4 158.2,154.4 153.6,156.2 148.9,157.8 144.2,159.3 139.4,160.5 134.6,161.6 129.7,162.4 124.8,163.1 119.9,163.6 114.9,163.9 110,164\" fill=\"none\" stroke=\"#7b8580\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"38\" x2=\"110\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"110\" cy=\"122\" r=\"3.2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"98\" y=\"127\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><text x=\"170\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text><line x1=\"48\" y1=\"122\" x2=\"90\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"80\" x2=\"62\" y2=\"51\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"62,42 66,51 58,51\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"62\" y1=\"82\" x2=\"62\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"62,121 58,112 66,112\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"56\" y=\"84\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2L/3</text></svg>",
+  "choices": [
+   "碰到钉子前后瞬间，小球的角速度变为原来的 $3$ 倍",
+   "碰到钉子前后瞬间，绳的拉力由 $3mg$ 变为 $9mg$",
+   "碰到钉子前后瞬间，绳的拉力由 $3mg$ 变为 $7mg$",
+   "此后小球绕钉子上升，还没到 $D$ 的正上方绳就松弛了"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "到最低点 $mgL=\\dfrac12mv^2$，$v^2=2gL$，碰钉瞬间速度大小不变。\n\n半径由 $L$ 变为 $\\dfrac L3$，$\\omega=\\dfrac vr$ 变为 $3$ 倍，A 对。\n\n碰前 $T_1-mg=m\\dfrac{2gL}{L}$，$T_1=3mg$；碰后 $T_2-mg=m\\dfrac{2gL}{L/3}=6mg$，$T_2=7mg$。向心力变为 $3$ 倍，但拉力还要加上重力，B 错，C 对。\n\n到 $D$ 正上方比最低点高 $\\dfrac{2L}{3}$，$v'^2=2gL-\\dfrac{4gL}{3}=\\dfrac{2gL}{3}$，大于绳不松弛所需的 $gr=\\dfrac{gL}{3}$，能到达，D 错。",
+  "m": [
+   "ph.cir.vertical",
+   "ph.en.mech"
+  ],
+  "d": 3,
+  "pat": "碰钉前后速度不变，$\\omega$、拉力按新半径 $L/3$ 重算",
+  "trap": "向心力变为 3 倍，就误以为拉力也变为 3 倍"
+ },
+ {
+  "id": "gp-313",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图，质量 $M=1.8\\ \\mathrm{kg}$ 的槽静止在足够长的光滑水平地面上，槽内有半径 $R=0.60\\ \\mathrm{m}$ 的 $\\dfrac14$ 光滑圆弧面，最低点与地面相切。质量 $m=0.60\\ \\mathrm{kg}$ 的小滑块（可视为质点）从圆弧面最高点由静止滑下，离开槽后与右侧的固定竖直墙碰撞，以原速率弹回，再追上槽。$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 45 320 125\"><line x1=\"15\" y1=\"150\" x2=\"290\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"19\" y1=\"150\" x2=\"13\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"29\" y1=\"150\" x2=\"23\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"39\" y1=\"150\" x2=\"33\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"49\" y1=\"150\" x2=\"43\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"59\" y1=\"150\" x2=\"53\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"69\" y1=\"150\" x2=\"63\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"79\" y1=\"150\" x2=\"73\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"89\" y1=\"150\" x2=\"83\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"99\" y1=\"150\" x2=\"93\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"109\" y1=\"150\" x2=\"103\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"119\" y1=\"150\" x2=\"113\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"129\" y1=\"150\" x2=\"123\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"139\" y1=\"150\" x2=\"133\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"149\" y1=\"150\" x2=\"143\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"159\" y1=\"150\" x2=\"153\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"169\" y1=\"150\" x2=\"163\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"179\" y1=\"150\" x2=\"173\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"189\" y1=\"150\" x2=\"183\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"199\" y1=\"150\" x2=\"193\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"209\" y1=\"150\" x2=\"203\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"219\" y1=\"150\" x2=\"213\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"229\" y1=\"150\" x2=\"223\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"239\" y1=\"150\" x2=\"233\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"249\" y1=\"150\" x2=\"243\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"259\" y1=\"150\" x2=\"253\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"269\" y1=\"150\" x2=\"263\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"279\" y1=\"150\" x2=\"273\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"35,150 35,75 55,75 55.1,77.9 55.2,80.9 55.5,83.8 55.9,86.7 56.4,89.6 57.1,92.5 57.8,95.4 58.7,98.2 59.6,101 60.7,103.7 61.9,106.4 63.2,109 64.6,111.6 66.1,114.2 67.6,116.7 69.3,119.1 71.1,121.4 73,123.7 74.9,125.9 77,128 79.1,130.1 81.3,132 83.6,133.9 85.9,135.7 88.3,137.4 90.8,138.9 93.4,140.4 96,141.8 98.6,143.1 101.3,144.3 104,145.4 106.8,146.3 109.6,147.2 112.5,147.9 115.4,148.6 118.3,149.1 121.2,149.5 124.1,149.8 127.1,149.9 130,150\" fill=\"#e6e8e3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"64\" cy=\"75\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"72\" x2=\"297\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"82\" x2=\"297\" y2=\"89\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"92\" x2=\"297\" y2=\"99\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"102\" x2=\"297\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"112\" x2=\"297\" y2=\"119\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"122\" x2=\"297\" y2=\"129\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"132\" x2=\"297\" y2=\"139\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"142\" x2=\"297\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"46\" y=\"136\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"80\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">m</text><line x1=\"130\" y1=\"75\" x2=\"81\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"130\" cy=\"75\" r=\"2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"116\" y=\"111\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 滑块第一次滑到槽的最低点时，滑块、槽的速度大小分别为 ____ $\\mathrm{m/s}$ 和 ____ $\\mathrm{m/s}$",
+    "answer": "3,1",
+    "sol": "水平方向动量守恒：$mv_1=Mv_2$，$v_1=3v_2$。\n\n系统机械能守恒：$mgR=\\dfrac12mv_1^2+\\dfrac12Mv_2^2$，即 $3.6=0.30v_1^2+0.90v_2^2$（SI 单位）。\n\n解得 $v_1=3.0\\ \\mathrm{m/s}$，$v_2=1.0\\ \\mathrm{m/s}$，方向相反。",
+    "verify": [
+     "sqrt(2*10*0.6*1.8/2.4)",
+     "sqrt(2*10*0.6*1.8/2.4)*0.6/1.8"
+    ],
+    "answerKind": "tuple"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 此时槽对滑块的支持力大小为 ____ $\\mathrm{N}$",
+    "answer": "22",
+    "sol": "滑块相对槽做半径为 $R$ 的圆周运动，相对速度 $v_{相对}=v_1+v_2=4.0\\ \\mathrm{m/s}$。\n\n在最低点，槽水平方向不受力，加速度为零，可以把它当惯性系：$F_N-mg=m\\dfrac{v_{相对}^2}{R}$。\n\n$F_N=6.0\\ \\mathrm{N}+0.60\\times\\dfrac{16}{0.60}\\ \\mathrm{N}=22\\ \\mathrm{N}$。若误用 $3.0\\ \\mathrm{m/s}$，会得到 $15\\ \\mathrm{N}$。",
+    "verify": "6+0.6*16/0.6"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 滑块弹回后再次冲上槽，在槽上能到达的最大高度（离地面）为 ____ $\\mathrm{m}$",
+    "answer": "0.15",
+    "sol": "弹回后滑块以 $3.0\\ \\mathrm{m/s}$ 向左，槽以 $1.0\\ \\mathrm{m/s}$ 向左，能追上。到最高处时两者速度相同：$mv_1+Mv_2=(m+M)v$，$v=1.5\\ \\mathrm{m/s}$。\n\n$mgh=\\dfrac12mv_1^2+\\dfrac12Mv_2^2-\\dfrac12(m+M)v^2=3.6\\ \\mathrm{J}-2.7\\ \\mathrm{J}=0.90\\ \\mathrm{J}$，$h=0.15\\ \\mathrm{m}$，小于 $R$，没有冲出槽口。",
+    "verify": "(3.6-0.5*2.4*1.5^2)/6"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 滑块第二次离开槽后，滑块、槽的速度大小分别为 ____ $\\mathrm{m/s}$ 和 ____ $\\mathrm{m/s}$",
+    "answer": "0,2",
+    "sol": "从追上到再次离开，水平动量守恒、机械能不变，和弹性碰撞一样（向左为正）：$mv_1+Mv_2=mv_1'+Mv_2'$，且相对速度大小不变、方向相反，$v_2'-v_1'=v_1-v_2=2.0\\ \\mathrm{m/s}$。\n\n$0.60v_1'+1.8(v_1'+2.0)=3.6$，得 $v_1'=0$，$v_2'=2.0\\ \\mathrm{m/s}$。",
+    "verify": [
+     "(6*3+18*1-18*2)/24",
+     "((1.8-0.6)*1+2*0.6*3)/2.4"
+    ],
+    "answerKind": "tuple"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 滑块第二次即将离开槽（位于槽的最低点）时，槽对它的支持力大小为 ____ $\\mathrm{N}$",
+    "answer": "10",
+    "sol": "此时滑块对地速度为零，但槽以 $2.0\\ \\mathrm{m/s}$ 向左运动，相对速度大小为 $2.0\\ \\mathrm{m/s}$。\n\n$F_N=mg+m\\dfrac{v_{相对}^2}{R}=6.0\\ \\mathrm{N}+0.60\\times\\dfrac{4.0}{0.60}\\ \\mathrm{N}=10\\ \\mathrm{N}$，不等于重力 $6.0\\ \\mathrm{N}$。",
+    "verify": "6+0.6*4/0.6"
+   }
+  ],
+  "m": [
+   "ph.mo.groove",
+   "ph.cir.vertical",
+   "ph.mo.combine"
+  ],
+  "d": 5,
+  "pat": "动量、能量用对地速度；最低点向心力用滑块相对槽的速度，因为它相对槽才做圆周运动",
+  "trap": "把对地速度 $3\\ \\mathrm{m/s}$ 直接代入 $m\\dfrac{v^2}{R}$，漏了槽在后退"
+ },
+ {
+  "id": "gp-314",
+  "src": "仿真题",
+  "type": "choice",
+  "stem": "如图，质量为 $M=2m$ 的小车静止在光滑水平轨道上，车下的支点用长为 $L$ 的轻绳悬挂质量为 $m$ 的小球，小球可以在轨道下方自由摆动。把绳拉直到水平，由静止同时释放小车和小球，重力加速度为 $g$，不计空气阻力。小球第一次摆到最低点时，绳的拉力大小为",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 175\"><line x1=\"20\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"80\" x2=\"300\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"48\" width=\"90\" height=\"22\" fill=\"#e6e8e3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"128\" cy=\"75\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"182\" cy=\"75\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><rect x=\"152\" y=\"70\" width=\"6\" height=\"22\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"155\" cy=\"92\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"155\" y1=\"92\" x2=\"239\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"245\" cy=\"92\" r=\"6\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"245,92 244.9,95.5 244.7,99.1 244.4,102.6 243.9,106.1 243.3,109.6 242.5,113 241.6,116.4 240.6,119.8 239.4,123.2 238.1,126.4 236.7,129.7 235.2,132.9 233.5,136 231.7,139 229.8,142 227.8,144.9 225.7,147.7 223.4,150.5 221.1,153.1 218.6,155.6 216.1,158.1 213.5,160.4 210.7,162.7 207.9,164.8 205,166.8 202,168.7 199,170.5 195.9,172.2 192.7,173.7 189.4,175.1 186.2,176.4 182.8,177.6 179.4,178.6 176,179.5 172.6,180.3 169.1,180.9 165.6,181.4 162.1,181.7 158.5,181.9 155,182\" fill=\"none\" stroke=\"#7b8580\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"198\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text><text x=\"260\" y=\"97\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">m</text></svg>",
+  "choices": [
+   "$\\dfrac73mg$",
+   "$3mg$",
+   "$4mg$",
+   "$5mg$"
+  ],
+  "answer": 2,
+  "explain": "水平方向动量守恒：$mv_1=2mv_2$，$v_1=2v_2$。\n\n机械能守恒：$mgL=\\dfrac12mv_1^2+\\dfrac12\\cdot2mv_2^2=3mv_2^2$，$v_2^2=\\dfrac{gL}{3}$。\n\n两者速度方向相反，相对速度 $v_1+v_2=3v_2$，其平方为 $3gL$。\n\n最低点绳竖直，小车水平方向不受力，加速度为零：$T-mg=m\\dfrac{3gL}{L}$，$T=4mg$，选 C。用对地速度会得到 $\\dfrac73mg$；当成小车不动会得到 $3mg$。",
+  "m": [
+   "ph.mo.groove",
+   "ph.cir.vertical"
+  ],
+  "d": 4,
+  "pat": "小球相对小车做圆周运动，最低点用两者的相对速度求向心力",
+  "trap": "用小球对地速度代入 $m\\dfrac{v^2}{L}$，或忘了小车也分走一部分能量"
+ },
+ {
+  "id": "gp-315",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图，真空中两块足够大的平行金属板 M、N 水平放置，间距为 $d$，M 板接地，两板原来都不带电。M 板上方有垂直纸面向外的匀强磁场，磁感应强度为 $B$。紧贴 M 板上表面的粒子源 $S$ 沿纸面向 M 板上方各个方向发射质量为 $m$、电荷量为 $q$（$q>0$）、速度大小都为 $v$ 的粒子。M 板上有一小孔 $Q$，$SQ=\\dfrac{\\sqrt3mv}{qB}$。粒子碰到金属板就被吸收，板上电荷均匀分布，不计重力、粒子间的作用和边缘效应。",
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 18 330 178\"><circle cx=\"45\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"45\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"45\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"91\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"91\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"91\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"137\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"137\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"137\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"183\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"183\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"183\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"229\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"229\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"229\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"275\" cy=\"38\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"275\" cy=\"62\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><circle cx=\"275\" cy=\"86\" r=\"1.8\" fill=\"#7b8580\" stroke=\"#7b8580\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"110\" x2=\"204\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"216\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"20\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"210\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Q</text><circle cx=\"110\" cy=\"107\" r=\"3.4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"110\" y=\"99\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><text x=\"310\" y=\"114\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"310\" y=\"185\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><text x=\"24\" y=\"32\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><line x1=\"40\" y1=\"112\" x2=\"40\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"121\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"40,112 44,121 36,121\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"40\" y1=\"150\" x2=\"40\" y2=\"169\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"40,178 36,169 44,169\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"50\" y=\"150\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">d</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 能从小孔 $Q$ 进入两板间的粒子，速度方向与 M 板所夹的锐角为 ____ °",
+    "answer": "60",
+    "sol": "粒子在磁场中 $qvB=m\\dfrac{v^2}{r}$，$r=\\dfrac{mv}{qB}$，所以弦长 $SQ=\\sqrt3r$。\n\n设速度与 M 板夹角为 $\\alpha$，弦长 $2r\\sin\\alpha=\\sqrt3r$，$\\sin\\alpha=\\dfrac{\\sqrt3}{2}$，$\\alpha=60^\\circ$ 或 $120^\\circ$。\n\n所以有两束粒子通过 $Q$，一束斜向右下，一束斜向左下，与板的锐角都是 $60^\\circ$。",
+    "verify": "asin(sqrt(3)/2)*180/pi"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 两板还没有带电时，这两束粒子打在 N 板上的两个位置相距 ____（用 $d$ 表示）",
+    "answer": "2*sqrt(3)*d/3",
+    "answerKind": "expr",
+    "vars": [
+     "d",
+     "m",
+     "q",
+     "v",
+     "B"
+    ],
+    "sol": "两板间没有电场，粒子做匀速直线运动，每束的水平位移为 $\\dfrac{d}{\\tan60^\\circ}=\\dfrac{\\sqrt3}{3}d$。\n\n两束分居 $Q$ 正下方两侧，相距 $\\dfrac{2\\sqrt3}{3}d$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 两板间的电压逐渐升高，最后稳定在 $U_m=$ ____（用 $m$、$q$、$v$ 表示）",
+    "answer": "3*m*v^2/(8*q)",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "q",
+     "v",
+     "d",
+     "B"
+    ],
+    "sol": "N 板吸收正电荷，板间电场向上，粒子竖直方向减速、水平方向匀速。\n\n粒子恰好到不了 N 板时，竖直分速度减为零，电压不再升高：$qU_m=\\dfrac12m(v\\sin60^\\circ)^2$。\n\n$U_m=\\dfrac{3mv^2}{8q}$。粒子到最低处时还有水平速度，所以比 $\\dfrac{mv^2}{2q}$ 小。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 两板间电压为 $\\dfrac{U_m}{2}$ 时，粒子打到 N 板的动能为 ____（用 $m$、$v$ 表示）",
+    "answer": "5*m*v^2/16",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "q",
+     "v",
+     "d",
+     "B"
+    ],
+    "sol": "由动能定理 $-q\\dfrac{U_m}{2}=E_k-\\dfrac12mv^2$。\n\n$E_k=\\dfrac12mv^2-\\dfrac{3}{16}mv^2=\\dfrac{5}{16}mv^2$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 电压稳定后，从 $Q$ 进入的两束粒子都落回 M 板下表面，两个落点相距 ____（用 $d$ 表示）",
+    "answer": "8*sqrt(3)*d/3",
+    "answerKind": "expr",
+    "vars": [
+     "d",
+     "m",
+     "q",
+     "v",
+     "B"
+    ],
+    "sol": "加速度 $a=\\dfrac{qU_m}{md}=\\dfrac{3v^2}{8d}$，方向向上。\n\n粒子像斜抛一样返回，$t=\\dfrac{2v\\sin60^\\circ}{a}=\\dfrac{8\\sqrt3d}{3v}$。\n\n每束的水平位移 $v\\cos60^\\circ\\cdot t=\\dfrac{4\\sqrt3}{3}d$，两束在 $Q$ 的两侧，相距 $\\dfrac{8\\sqrt3}{3}d$。"
+   }
+  ],
+  "m": [
+   "ph.mag.combine",
+   "ph.el.deflect",
+   "ph.mag.limit"
+  ],
+  "d": 5,
+  "pat": "等长的弦对应两个入射方向；电压升到“垂直板的分速度恰好减为零”才稳定",
+  "trap": "直接用 $qU=\\dfrac12mv^2$，没看到粒子是斜着进入板间的"
+ },
+ {
+  "id": "gp-316",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）真空中两块足够大的平行金属板 M、N 相距 $d$，彼此绝缘，原来都不带电。用单色光持续照射 M 板的内侧面，逸出的光电子最大初动能为 $E_k$，向各个方向运动，打到 N 板或落回 M 板的光电子都被吸收，N 板不受光照。电子电荷量的大小为 $e$，不计重力、电子间的作用和边缘效应。足够长时间后两板间电压稳定，下列说法正确的是",
+  "choices": [
+   "稳定时两板间的电压为 $\\dfrac{E_k}{e}$",
+   "若把 $d$ 加倍，稳定时两板间的电压也加倍",
+   "稳定后，以最大初动能、与 M 板成 $45^\\circ$ 角逸出的电子，离 M 板的最远距离为 $\\dfrac d2$",
+   "稳定后，以最大初动能、与 M 板成 $45^\\circ$ 角逸出的电子，落回 M 板时离逸出点的距离为 $2d$"
+  ],
+  "answer": [
+   0,
+   2,
+   3
+  ],
+  "explain": "N 板吸收电子带负电，板间电场使电子减速。最难挡住的是以最大初动能垂直 M 板逸出的电子，它恰好到不了 N 板时电压稳定：$eU=E_k$，A 对；$U$ 与 $d$ 无关，B 错。\n\n设 $E_k=\\dfrac12mv^2$，电子的加速度 $a=\\dfrac{eU}{md}=\\dfrac{v^2}{2d}$。\n\n与板成 $45^\\circ$ 逸出时，垂直板的分速度 $v_\\perp=\\dfrac{\\sqrt2}{2}v$，最远距离 $\\dfrac{v_\\perp^2}{2a}=\\dfrac d2$，C 对。\n\n飞行时间 $t=\\dfrac{2v_\\perp}{a}$，沿板位移 $v_\\parallel t=\\dfrac{v^2}{a}=2d$，D 对。一般地，落点距离为 $2d\\sin2\\alpha$。",
+  "m": [
+   "ph.el.deflect",
+   "ph.atom.photo"
+  ],
+  "d": 4,
+  "pat": "电压升到“垂直逸出的最快电子恰好到不了 N 板”就稳定，斜着逸出的按斜抛处理",
+  "trap": "以为间距变大稳定电压也变大；或以为所有电子都恰好到达 N 板"
+ }
+]
