@@ -71,7 +71,7 @@ async function collectPh(unit, rules, dead = {}, gap = 450, had = []) {
 
 // 数学：同样按每个知识点自己的规则挑，并且收的时候就问一遍能不能放；每个点凑够 need 个
 const mathStage = g => (g <= 6 ? '小学数学' : g <= 9 ? '初中数学' : '高中数学');
-async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = [], until = Infinity } = {}) {
+async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = [], until = Infinity, log = null } = {}) {
   const items = [], errors = [], cache = new Map(), bad = {}, playable = new Map();
   const S = mathStage(unit.grade), G = unit.grade <= 9 ? GRADE_Q[unit.grade] + '数学' : S;
   const wait = () => new Promise(x => setTimeout(x, gap));
@@ -104,7 +104,7 @@ async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = 
       const qs = [...new Set([...(rule?.q || []), `${t} ${G}`, ...(p.kw || []).map(k => (/年级|数学|高考|奥数/.test(k) ? k : `${k} ${G}`))])].slice(0, 5);
       const enough = () => [...got.values()].filter(x => x.v.plays >= 3000 && !secondBest(x.v.title)).length >= need * 2;
       for (const q of qs) {
-        (await search(q)).forEach((v, i) => { if (okay(v) && !seen.has('bv:' + v.bvid) && !misfit(v.title, p.id, rule)) { const o = got.get(v.bvid); if (!o || o.pos > i) got.set(v.bvid, { v, pos: i }); } });
+        (await search(q)).forEach((v, i) => { if (log) log.push(`~${p.id}|${q}|${v.title}|${v.plays}|${v.duration}|${okay(v) ? misfit(v.title, p.id, rule) || 'ok' : 'weak'}`); if (okay(v) && !seen.has('bv:' + v.bvid) && !misfit(v.title, p.id, rule)) { const o = got.get(v.bvid); if (!o || o.pos > i) got.set(v.bvid, { v, pos: i }); } });
         if (enough()) break;
       }
       const score = ({ v, pos }) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) - pos * 0.05 + (lessony(v.title) ? 0 : -1.2) + (norm(v.title).includes(norm(t)) ? 1 : 0)
@@ -165,7 +165,7 @@ export async function GET(req) {
       const nm = v => v.id.slice(3), all = pid => u.points.filter(p => !misfit(pid.title, p.id, mrules[p.id])).map(p => p.id);
       for (const i of had) { const w = i.pid ? misfit(i.title, i.pid, mrules[i.pid]) : all(i).length ? null : 'unit'; if (w && url.searchParams.get('bad') !== '0') out.push(`-|${i.pid || u.id + '*'}|${nm(i)}|${w}|${i.title}`); }
       if (dry) continue;
-      const { items, errors, bad, next } = await collectMath({ ...u, points }, mrules, {}, { gap: 200, need, had, until });
+      const { items, errors, bad, next } = await collectMath({ ...u, points }, mrules, {}, { gap: 200, need, had, until, log: url.searchParams.get('raw') ? out : null });
       for (const [b, w] of Object.entries(bad)) if (had.some(i => nm(i) === b)) out.push(`x|${b}|${w}`);
       for (const p of points) {
         const m = items.filter(i => i.pid === p.id), f = m.filter(i => i.fresh);
