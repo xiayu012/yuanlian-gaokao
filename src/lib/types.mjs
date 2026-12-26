@@ -14,7 +14,7 @@ export function typeToPoint(t, { svg = false } = {}) {
   if (e2) parts.push(`**例2** ${e2.stem}${fig(e2)}`, `解：\n\n${stepsMd(e2.steps)}\n\n最后一步你来写。`);
   const qs = [];
   if (e2?.last) {
-    qs.push({ ...e2.last, id: 'fade', lead: 1, difficulty: 1, ...(svg && e2.svg && !e2.last.svg ? { svg: e2.svg } : {}), stem: `${e2.stem}\n\n前面已经写到：\n\n${stepsMd(e2.steps)}\n\n${e2.last.stem}`, explain: (e2.last.explain || '').replace(/^第\d+步：/, `第${e2.steps.length + 1}步：`) });
+    qs.push({ ...e2.last, id: 'fade', lead: 1, difficulty: 1, stem: `${e2.stem}${e2.last.svg ? '' : fig(e2)}\n\n前面已经写到：\n\n${stepsMd(e2.steps)}\n\n${e2.last.stem}`, explain: (e2.last.explain || '').replace(/^第\d+步：/, `第${e2.steps.length + 1}步：`) });
   }
   for (const q of t.questions || []) qs.push({ ...q, difficulty: TIER_D[q.tier] || q.difficulty || 2 });
   return {

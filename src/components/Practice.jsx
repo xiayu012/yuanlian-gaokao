@@ -76,7 +76,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const kpKeys = useMemo(() => { const k = item.keys || []; return oneSet && !k.includes(',') ? [...k, ','] : k; }, [item, oneSet]);
   const [active, setActive] = useState(0);
   // 填空题直接弹出键盘，省一次点击；题目带图时先不弹，免得键盘盖住图（点空格再弹）
-  const [kp, setKp] = useState(() => isFill && !disabled && !item.svg && !/!\[[^\]]*\]\(/.test(item.stem || ''));
+  const [kp, setKp] = useState(() => isFill && !disabled && !item.svg && !/!\[[^\]]*\]\(|<svg/.test(item.stem || '') && !(item.ph && String(item.stem || '').length > 140));
   const [sel, setSel] = useState(null);
   const [multi, setMulti] = useState([]);
   const [res, setRes] = useState(null);
@@ -95,6 +95,16 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
     document.body.dataset.fb = res || '';
     return () => { delete document.body.dataset.fb; };
   }, [res]);
+  // 题很长时，对错和解析在屏幕外：答完滑到能看见的位置
+  useEffect(() => {
+    if (!res || exam || !onContinue) return;
+    const t = setTimeout(() => {
+      const el = document.querySelector('.fb'); if (!el) return;
+      const top = el.getBoundingClientRect().top;
+      if (top > window.innerHeight - 260) window.scrollBy({ top: top - window.innerHeight * 0.3, behavior: 'smooth' });
+    }, 80);
+    return () => clearTimeout(t);
+  }, [res]); // eslint-disable-line
   useEffect(() => {
     document.body.classList.toggle('kp-open', kp);
     return () => document.body.classList.remove('kp-open');

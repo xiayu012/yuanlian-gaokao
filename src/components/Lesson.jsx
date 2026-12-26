@@ -46,7 +46,8 @@ function splitLesson(md) {
   for (const x of ps) {
     const l = len(x);
     const marker = /^(\*\*)?(例|易错|注意|小结|总结|想一想|练一练|方法)/.test(x) || /^#/.test(x);
-    if (cur && !headOnly && (curLen >= 150 || (marker && curLen >= 30) || curLen + l > 320)) { out.push(cur); cur = ''; curLen = 0; }
+    const tail = x === ps[ps.length - 1] && l <= 20 && !marker; // 只剩一句短话时不单独占一屏
+    if (cur && !headOnly && !tail && (curLen >= 150 || (marker && curLen >= 30) || curLen + l > 320)) { out.push(cur); cur = ''; curLen = 0; }
     const first = !cur;
     cur = cur ? `${cur}\n\n${x}` : x; curLen += l;
     headOnly = first && /^(\*\*[^*\n]+\*\*[:：]?|#+ .*)$/.test(x);
