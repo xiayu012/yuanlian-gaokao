@@ -13,6 +13,7 @@ fs.rmSync(out, { recursive: true, force: true });
 for (const d of ['u', 'zhenti/m', 'zhenti/p']) fs.mkdirSync(path.join(out, d), { recursive: true });
 
 // ---------- 单元 ----------
+// 横轴是距离、位置的正弦图：刻度写成普通数，不写成 π 的倍数（trig: false）
 const graph = { version: Date.now(), max: 100, units: [] };
 let np = 0, nq = 0;
 for (const u of read(path.join(src, 'skeleton.json'))) {
@@ -21,7 +22,7 @@ for (const u of read(path.join(src, 'skeleton.json'))) {
   const d = read(f);
   const points = [];
   for (const p of d.points) {
-    points.push({ ...p, questions: p.questions.map(q => markPh(q)), templates: (p.templates || []).map(t => ({ ...markPh(fixTemplate(t)) })), ways: (p.ways || []).map(w => (w.check ? { ...w, check: markPh(w.check) } : w)) });
+    points.push({ ...p, questions: p.questions.map(q => markPh(q)), templates: (p.templates || []).map(t => ({ ...markPh(fixTemplate(t)) })), ways: (p.ways || []).map(w => ({ ...w, ...(w.check ? { check: markPh(w.check) } : {}), ...(w.explore?.kind === 'graph' && w.explore.fns.some(f => /pi\*x\/|sin\(a\*x\+/.test(f.f)) ? { explore: { ...w.explore, trig: false } } : {}) })) });
   }
   for (const t of d.types || []) {
     const p = typeToPoint(t, { svg: true });

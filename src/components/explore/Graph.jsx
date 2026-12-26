@@ -302,7 +302,7 @@ export default function Graph({ p }) {
     const has = k => show.includes(k);
     const grid = !(p.grid === false || p.grid === 'false' || p.grid === 0);
     const points = has('points');
-    const trig = fns.some(fn => /\b(sin|cos|tan)\(([^()]|\([^()]*\))*x/.test(fn.src)) && x1 - x0 >= 2 && x1 - x0 <= 40;
+    const trig = p.trig !== false && fns.some(fn => /\b(sin|cos|tan)\(([^()]|\([^()]*\))*x/.test(fn.src)) && x1 - x0 >= 2 && x1 - x0 <= 40;
 
     // 刻度
     let xt = [], xlab = [];

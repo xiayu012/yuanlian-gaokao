@@ -58,8 +58,8 @@ export default function Levels({ p }) {
       <Readout>{a === b ? `停在 n=${a}` : `${nm(a)} → ${nm(b)}：${down ? '放出' : ion ? '电离至少要' : '吸收'} ${fmt(dE)} eV${ion ? '' : ' 光子'}`}</Readout>
       <Note>{note}</Note>
       {all && <Note>{a === 1 ? '基态不会自发放出光子' : `一群原子最多放出 ${cnt} 种光子，一个原子最多 ${a - 1} 种`}</Note>}
-      <Slider label="从 n" value={a} min={1} max={6} step={1} onChange={setA} />
-      <Slider label="到 n" value={b} min={1} max={7} step={1} onChange={setB} show={nm} />
+      <Slider label="从 n" value={a} min={1} max={6} step={1} onChange={z => setA(Math.round(z))} />
+      <Slider label="到 n" value={b} min={1} max={7} step={1} onChange={z => setB(Math.round(z))} show={nm} />
       <Row><Btn on={all} onClick={() => setAll(v => !v)}>一群原子的全部谱线</Btn></Row>
     </Frame>
   );

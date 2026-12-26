@@ -60,8 +60,9 @@ export default function Collide({ p }) {
   const q = p || {};
   const m10 = clamp(num(q.m1, 1), 0.001, 1e5), m2 = clamp(num(q.m2, 2), 0.001, 1e5), v2 = clamp(num(q.v2, 0), -1e3, 1e3), v10 = clamp(num(q.v1, 4), -1e3, 1e3);
   const [m1, setM1] = useState(m10);
+  const [v1, setV1] = useState(v10), vTop = Math.max(1, Math.ceil(Math.abs(v10)));
   const [e, setE] = useState(clamp(num(q.e, 1), 0, 1));
-  const v1 = v10, M = m1 + m2, hit = v1 > v2 + 1e-9;
+  const M = m1 + m2, hit = v1 > v2 + 1e-9;
   const vc = (m1 * v1 + m2 * v2) / M, d = v1 - v2;
   const u1 = hit ? vc - (e * m2 * d) / M : v1, u2 = hit ? vc + (e * m1 * d) / M : v2;
   // 时间按“碰前 1 份、碰后 1 份”走；x 是接触面的位置，碰撞在 x = 0、t = 1
@@ -128,6 +129,7 @@ export default function Collide({ p }) {
       </div>
       <Slider label="e" value={e} min={0} max={1} step={0.05} onChange={setE} show={z => (z === 1 ? '弹性' : z === 0 ? '粘住' : fmt(z))} />
       <Slider label="m₁" value={m1} min={m10 / 4} max={Math.max(m10, m2) * 4} step={m10 / 4} onChange={setM1} show={z => `${fmt(z, 3)} kg`} />
+      <Slider label="v₁" value={v1} min={-vTop} max={2 * vTop} step={0.5} onChange={setV1} show={z => `${fmt(z)} m/s`} />
     </Frame>
   );
 }
