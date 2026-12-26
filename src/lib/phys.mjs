@@ -185,7 +185,7 @@ export function texNode(n) {
       if (n.a.k === '*') return texNode(n.a.a) + '\\times ' + texNode({ k: '/', a: n.a.b, b: n.b });
       return `\\frac{${texNode(strip(n.a))}}{${texNode(strip(n.b))}}`;
     }
-    case 'j': return n.xs.map(texNode).join('');
+    case 'j': return n.xs.map((x, i) => texNode(x) + (x.k === 'f' && n.xs[i + 1] && n.xs[i + 1].k !== 'f' ? '\\,' : '')).join('');
     case '^': return `${n.a.k === '√' || n.a.k === 'f' ? `{${texNode(n.a)}}` : texNode(n.a)}^{${texNode(strip(n.b))}}`;
     case '√': return `\\sqrt{${texNode(strip(n.a))}}`;
     case 'f': return `\\${n.f}${n.pw ? `^{${texNode(strip(n.pw))}}` : ''}${n.a.k === '()' ? texNode(n.a) : ' ' + texNode(n.a)}${n.f !== 'ln' && pureNum(n.a) ? '^{\\circ}' : ''} `;
