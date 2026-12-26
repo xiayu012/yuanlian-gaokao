@@ -48,7 +48,7 @@ function PhMap() {
       <BottomBar><button type="button" className="btn" onClick={() => update(s => { delete s.ph.off; })}>开始学物理</button></BottomBar>
     </div>
   );
-  if (!st.ph?.placedAt) return <div className="center"><div className="ask">还没开始学物理</div><div className="line">点“继续”，学到物理时会先测一测起点</div></div>;
+  if (!st.ph?.placedAt) return <div className="center"><div className="ask">还没开始学物理</div><div className="line">学到物理时会先测一测起点</div><BottomBar><Link className="btn" href="/go">继续</Link></BottomBar></div>;
   return <PhScope><MathMap sw foot={high ? <button type="button" onClick={() => update(s => { s.ph.off = 1; })}>我不考物理</button> : null} /></PhScope>;
 }
 
