@@ -46,7 +46,7 @@ export function cleanVideoTitle(raw, fallback = '') {
   s = s.replace(/(^|\s)[一二三四五六七八九十]+(?=\s)/g, ' ');
   s = s.replace(/(^|[\s\-—|｜:：])\d{1,3}[.．、](?![\d、])\s*/g, '$1');
   s = s.replace(/^[\s\d]+[:：\-—_]+\s*/, '');
-  s = s.replace(/^(\s*数学)+(?=[\s｜|:：，,]|$)/, '');
+  s = s.replace(/^(\s*(数学|物理))+(?=[\s｜|:：，,]|$)/, '');
   if (!s.includes('】')) s = s.replace(/【/g, ' ');
   if (!s.includes('【')) s = s.replace(/】/g, ' ');
   s = s.replace(/^\d{1,3}\s+/, '');
@@ -64,10 +64,11 @@ const STAGE_OF = [
   ['m', /初中|初[一二三]|[七八九]年级|[七八九][上下](?![a-z])|中考|八升九|一元[一二]次|二元一次|因式分解|勾股定理|二次函数|反比例函数|相似三角形/],
   ['h', /解析几何|空间(中|向量)|导数|微积分|高中|高[一二三](?!角)|新高一|必修|选修|中职|职高|高职|单招|春考|大学|强基|考研/],
 ];
-export function stageOfPid(pid) { const g = +String(pid).match(/^g(\d+)/)?.[1]; return g <= 6 ? 'p' : g <= 9 ? 'm' : 'h'; }
+export function stageOfPid(pid) { const ph = String(pid).match(/^ph(\d)?/); if (ph) return ph[1] ? 'm' : 'h'; const g = +String(pid).match(/^g(\d+)/)?.[1]; return g <= 6 ? 'p' : g <= 9 ? 'm' : 'h'; }
 export function videoFits(title, pid) {
   const t = String(title || '');
-  if (/物理|化学|生物|电路|测绘|CASS|【C】|C语言|编程|Python|Excel|公务员|行测|考公|事业编|线代|线性代数|行列式|临床/i.test(t)) return false;
+  const ph = String(pid).startsWith('ph');
+  if (ph ? /数学|化学|生物|语文|英语|历史|地理|政治|编程|Python|Excel|公务员|行测|考公|事业编|考研|大学物理|普通物理|竞赛|CAD|电工证|单片机/i.test(t) : /物理|化学|生物|电路|测绘|CASS|【C】|C语言|编程|Python|Excel|公务员|行测|考公|事业编|线代|线性代数|行列式|临床/i.test(t)) return false;
   const said = STAGE_OF.filter(([, re]) => re.test(t)).map(([k]) => k);
   if (!said.length) return true;
   const me = stageOfPid(pid);

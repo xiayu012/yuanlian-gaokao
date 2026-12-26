@@ -5,12 +5,13 @@ import { useEffect, useMemo, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { useApp, loadReal } from '@/lib/store';
 import { isDev, setDev, devOffset, setDevOffset, nowMs } from '@/lib/clock.mjs';
-import { nextTask, seniorPhase, PHASE_NAMES, DAY } from '@/lib/engine.mjs';
+import { nextTask, seniorPhase, PHASE_NAMES, DAY, predictScore } from '@/lib/engine.mjs';
 import { PRESETS, makePreset } from '@/lib/devpresets.mjs';
 import { explainTask } from '@/lib/devinfo.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { BASE } from '@/lib/base';
-import { pickAny, isEn, enLabel, isZh, zhLabel } from '@/lib/plan.mjs';
+import { pickAny, isEn, enLabel, isZh, zhLabel, isPh, phLabel, SUBJ_NAMES } from '@/lib/plan.mjs';
+import { devForcePh, lessonGap } from '@/lib/ph.mjs';
 import { loadZh } from '@/lib/zhload';
 import { devForceZh, zhState, stageOf, STAGES, dueUnits } from '@/lib/zh.mjs';
 import { loadEn } from '@/lib/enload';
@@ -24,7 +25,7 @@ function fmtDay(t) {
 
 export default function DevPanel() {
   const app = useApp() || {};
-  const { graph, st, replace, reset } = app;
+  const { graph, phGraph, st, replace, reset } = app;
   const [on, setOn] = useState(false);
   const [open, setOpen] = useState(false);
   const [task, setTask] = useState(null);
@@ -34,6 +35,10 @@ export default function DevPanel() {
   useEffect(() => { loadEn().then(setEn); }, []);
   const [zh, setZh] = useState(null);
   useEffect(() => { loadZh().then(setZh); }, []);
+  const [phReal, setPhReal] = useState(undefined);
+  useEffect(() => { loadReal('ph').then(r => setPhReal(r || null)); }, []);
+  const PH = phGraph ? { graph: phGraph, real: phReal } : null;
+  const [phUnit, setPhUnit] = useState('');
   const [grade, setGrade] = useState(11);
   const [unit, setUnit] = useState('');
   const path = usePathname();
@@ -44,25 +49,25 @@ export default function DevPanel() {
     h(); window.addEventListener('ylgk-task', h);
     return () => window.removeEventListener('ylgk-task', h);
   }, []);
-  // 网址一步到位（自测用）：?dev=1&preset=g10&vocab=3500&en=read，语文 ?dev=1&preset=g10&zh=poem
+  // 网址一步到位（自测用）：?dev=1&preset=g10&vocab=3500&en=read，语文 ?dev=1&preset=g10&zh=poem，物理 ?dev=1&preset=g10&ph=lesson:phab05p03
   useEffect(() => {
-    if (!on || !graph || !en || !zh || !st) return;
+    if (!on || !graph || !en || !zh || !st || phGraph === undefined || phReal === undefined) return;
     const q = new URLSearchParams(location.search);
-    const pr = q.get('preset'), vb = q.get('vocab'), ek = q.get('en'), zk = q.get('zh');
-    if (!pr && !vb && !ek && !zk) return;
+    const pr = q.get('preset'), vb = q.get('vocab'), ek = q.get('en'), zk = q.get('zh'), pk = q.get('ph');
+    if (!pr && !vb && !ek && !zk && !pk) return;
     if (pr) { const { state, at } = makePreset(pr, graph); setDevOffset(at - Date.now()); replace(state); }
-    app.update(s => { if (vb) devSetVocab(s, +vb, nowMs()); if (ek) devForce(s, en.idx, ek); if (vb || ek) s.lastSubj = 'm'; if (zk) { devForceZh(s, zh, zk, nowMs()); s.lastSubj = 'en'; } });
-    location.replace(BASE + (ek || zk ? '/go' : '/'));
-  }, [on, graph, en, zh, !!st]); // eslint-disable-line
+    app.update(s => { if (vb) devSetVocab(s, +vb, nowMs()); if (ek) devForce(s, en.idx, ek); if (vb || ek) s.lastSubj = 'm'; if (zk) { devForceZh(s, zh, zk, nowMs()); s.lastSubj = 'en'; } if (pk && PH) { devForcePh(s, PH, pk, nowMs()); s.lastSubj = 'zh'; } });
+    location.replace(BASE + (ek || zk || pk ? '/go' : '/'));
+  }, [on, graph, en, zh, !!st, phGraph, phReal]); // eslint-disable-line
   const now = on ? nowMs() : 0;
   const shown = useMemo(() => {
     if (!on || !graph || !st || !st.placedAt) return null;
-    return task || pickAny(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc, real, en, zh });
-  }, [on, graph, st, task, now, real, en, zh]);
+    return task || pickAny(JSON.parse(JSON.stringify(st)), graph, now, { hasCalc: !!graph.calc, real, en, zh, ph: PH });
+  }, [on, graph, st, task, now, real, en, zh, phGraph, phReal]);
   if (!on || !graph || !st) return null;
   const enLines = t => {
     const e = st.en || {};
-    const out = [`英语：${enLabel(t)}（数学英语轮流，上一件是${st.lastSubj === 'en' ? '英语' : '数学'}）`];
+    const out = [`英语：${enLabel(t)}（各科轮流，上一件是${SUBJ_NAMES[st.lastSubj] || '数学'}）`];
     if (e.p) out.push(`估计词汇量 ${vocabSize(st)}，从第 ${e.start} 个词往后背；今天新词 ${e.day?.nw || 0}，背词 ${e.day?.sets || 0} 组`);
     if (t.kind === 'enlisten' && en) { const x = en.idx.items.find(i => i.id === t.id); if (x) out.push(`听力 ${x.s}，认识的词约 ${Math.round(coverage(e, x) * 100)}%（目标 93%~98%）`); }
     if (t.kind === 'enread' && en) { const x = en.idx.items.find(i => i.id === t.id); if (x) out.push(`${x.s}，认识的词约 ${Math.round(coverage(e, x) * 100)}%（目标 93%~98%）`); }
@@ -72,12 +77,20 @@ export default function DevPanel() {
   const zhLines = t => {
     const z = st.zh || { pz: {}, u: {}, w: {} };
     const known = Object.values(z.pz).filter(x => x.s === 'known').length;
-    return [`语文：${zhLabel(t, zh)}（三科轮流，上一件是${{ m: '数学', en: '英语', zh: '语文' }[st.lastSubj] || '数学'}）`,
+    return [`语文：${zhLabel(t, zh)}（各科轮流，上一件是${SUBJ_NAMES[st.lastSubj] || '数学'}）`,
       `学段：${STAGES[stageOf(st.grade)]}；会背 ${known} 篇，今天到期默写 ${dueUnits(z, now).length} 句；字词记录 ${Object.keys(z.w).length} 个义项`,
       `阅读：难度 ${z.rd ? z.rd.lv.toFixed(2) : '-'}，读过 ${z.rd ? Object.keys(z.rd.h).length : 0} 篇，累计 ${z.rd?.ch || 0} 字；书 ${z.rd ? Object.entries(z.rd.bk).map(([b, x]) => `${b}:${x.c - 1}${x.skip ? '跳过' : ''}`).join(' ') : '-'}`];
   };
-  const lines = shown ? (isEn(shown) ? enLines(shown) : isZh(shown) ? zhLines(shown) : explainTask(shown, st, graph, now)) : ['还没定级：先选年级（或用下面的预设学生）'];
+  const phLines = t => {
+    const out = [`物理：${phLabel(t, phGraph)}（各科轮流，上一件是${SUBJ_NAMES[st.lastSubj] || '数学'}）`];
+    if (t.kind === 'phtest') return [...out, '还没测过物理起点：最多 14 题；高中可以选“我不考物理”'];
+    const sub = JSON.parse(JSON.stringify(st.ph));
+    out.push(`按学段进度，现在每 ${lessonGap(sub, phGraph, now)} 天一节物理新课；不上新课的那天出难题或真题`);
+    return [...out, ...explainTask(t, sub, phGraph, now).filter(l => !l.startsWith('预测')), `物理估计 ${predictScore(sub, phGraph).mid}/100（只在这里显示，用来分档）`];
+  };
+  const lines = shown ? (isPh(shown) ? phLines(shown) : isEn(shown) ? enLines(shown) : isZh(shown) ? zhLines(shown) : explainTask(shown, st, graph, now)) : ['还没定级：先选年级（或用下面的预设学生）'];
   const zhGo = k => { app.update(s => { devForceZh(s, zh, k, nowMs()); s.lastSubj = 'en'; }); setOpen(false); location.href = BASE + '/go'; };
+  const phGo = k => { app.update(s => { devForcePh(s, PH, k, nowMs()); s.lastSubj = 'zh'; }); setOpen(false); location.href = BASE + '/go'; };
   const enSet = n => { app.update(s => { devSetVocab(s, n, nowMs()); s.lastSubj = 'm'; }); setOpen(false); if (path !== '/') router.push('/'); };
   const enGo = k => { app.update(s => { devForce(s, en.idx, k); s.lastSubj = 'm'; }); setOpen(false); location.href = BASE + '/go'; };
   const where = task ? '这一屏' : '点“继续”会出';
@@ -152,6 +165,26 @@ export default function DevPanel() {
               <div className="devrow">
                 {[['poem', '新背一篇'], ['check', '抽查旧篇'], ['recite', '默写复习'], ['words', '文言字词'], ['text', '现代文阅读'], ['book', '整本书下一章'], ['book:xtzg:1', '乡土中国'], ['book:hlm:1', '红楼梦'], ['wenyan', '文言文真题'], ['shige', '古诗真题'], ['moxie', '默写真题'], ['yymcq', '语言运用选择'], ['yyzg', '语言运用填写'], ['xdmcq', '论述类阅读'], ['wenxue', '文学类阅读'], ['shiyong', '实用类阅读']].map(([k, l]) => <button key={k} type="button" onClick={() => zhGo(k)}>{l}</button>)}
               </div>
+            </div>
+          )}
+
+          {PH && st.placedAt && (
+            <div className="devsec">
+              <div className="devt">物理</div>
+              <div className="devline mute">马上做</div>
+              <div className="devrow">
+                {[['test', '测起点'], ['lesson', '新课'], ['review', '复习'], ['redo', '错题重做'], ['challenge', '难题'], ['phase', '二轮专题'], ['drill', '真题'], ['paper', '整卷'], ['off', '不考物理']].map(([k, l]) => <button key={k} type="button" onClick={() => phGo(k)}>{l}</button>)}
+              </div>
+              <div className="devrow">
+                <select value={phUnit || phGraph.units[0].id} onChange={e => setPhUnit(e.target.value)}>
+                  {phGraph.units.map(u => <option key={u.id} value={u.id}>{u.title}</option>)}
+                </select>
+              </div>
+              {(phGraph.units.find(u => u.id === phUnit) || phGraph.units[0]).points.map(p => (
+                <button key={p.id} type="button" className="devitem small" onClick={() => go(`/learn/${p.id}`)}>
+                  <b>{p.kind === 'type' ? '题型 · ' : ''}{p.title}</b>
+                </button>
+              ))}
             </div>
           )}
 

@@ -12,6 +12,16 @@ export const EXPLORES = {
   solid: d(() => import('./Solid')), cubes: d(() => import('./Cubes')), polygon: d(() => import('./Polygon')), transform: d(() => import('./Transform')),
   graph: d(() => import('./Graph')), unitcircle: d(() => import('./UnitCircle')), conic: d(() => import('./Conic')), seq: d(() => import('./Seq')),
   triangle: d(() => import('./Triangle')), vectors: d(() => import('./Vectors')), coord: d(() => import('./Coord')), balance: d(() => import('./Balance')),
+  // 物理
+  motion: d(() => import('./ph/Motion')), forces: d(() => import('./ph/Forces')), incline: d(() => import('./ph/Incline')), board: d(() => import('./ph/Board')),
+  spring: d(() => import('./ph/Spring')), projectile: d(() => import('./ph/Projectile')), circular: d(() => import('./ph/Circular')), orbit: d(() => import('./ph/Orbit')),
+  energy: d(() => import('./ph/Energy')), collide: d(() => import('./ph/Collide')), wave: d(() => import('./ph/Wave')), sound: d(() => import('./ph/Sound')),
+  mirror: d(() => import('./ph/Mirror')), refract: d(() => import('./ph/Refract')), lens: d(() => import('./ph/Lens')), slit: d(() => import('./ph/Slit')),
+  field: d(() => import('./ph/Field')), deflect: d(() => import('./ph/Deflect')), capacitor: d(() => import('./ph/Capacitor')), circuit: d(() => import('./ph/Circuit')),
+  meter: d(() => import('./ph/Meter')), bfield: d(() => import('./ph/Bfield')), magnet: d(() => import('./ph/Magnet')), rod: d(() => import('./ph/Rod')),
+  flux: d(() => import('./ph/Flux')), ac: d(() => import('./ph/Ac')), transformer: d(() => import('./ph/Transformer')), gas: d(() => import('./ph/Gas')),
+  molecule: d(() => import('./ph/Molecule')), photo: d(() => import('./ph/Photo')), levels: d(() => import('./ph/Levels')), decay: d(() => import('./ph/Decay')),
+  heat: d(() => import('./ph/Heat')), buoy: d(() => import('./ph/Buoy')), pressure: d(() => import('./ph/Pressure')), lever: d(() => import('./ph/Lever')),
   dice: d(() => import('./Dice')), data: d(() => import('./Data')), bars: d(() => import('./Bars')),
 };
 

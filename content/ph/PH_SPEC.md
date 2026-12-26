@@ -78,7 +78,7 @@ id 用 `q1`…`q10`；`difficulty` 1 有 3 道、2 有 4 道、3 有 3 道；至
 | `deflect` | 带电粒子先加速再偏转 | `U1`(500) `U2`(50) `L`(10 cm) `d`(4 cm) |
 | `capacitor` | 平行板电容器，拖 d、S，接通或断开电源看 C、Q、U、E | `S`(1) `d`(2) `er`(1) `on`(true 接着电源) |
 | `circuit` | 电路图 + 电表示数，拖滑动变阻器 | `mode`("single" 定值电阻串滑动变阻器/"series"两电阻串联/"parallel"并联/"divider"分压) `E`(6) `r`(0 内阻) `R1`(10) `R2`(20 或变阻器最大值) `show`(可加 "power" "ui"：U-I 图) |
-| `meter` | 仪器读数，拖动看刻度怎么读 | `kind`("vernier10"/"vernier20"/"vernier50"/"micrometer"/"ammeter3"/"ammeter06"/"voltmeter3"/"voltmeter15"/"ohm"/"ruler"/"thermo") `value` |
+| `meter` | 仪器读数，拖动看刻度怎么读 | `type`("vernier10"/"vernier20"/"vernier50"/"micrometer"/"ammeter3"/"ammeter06"/"voltmeter3"/"voltmeter15"/"ohm"/"ruler"/"thermo") `value`（卡尺和螺旋测微器 mm，刻度尺 cm，电表 A/V，欧姆表 Ω，温度计 ℃） |
 | `bfield` | 带电粒子在匀强磁场中的圆弧 | `mode`("free"/"half"半无界，拖入射角/"strip"条形边界/"circle"圆形边界) `v`(1) `B`(1) `q`(1 或 -1) `w`(2 条形宽或圆半径) |
 | `magnet` | 磁感线：`mode`"bar"条形磁铁 "wire"直导线 "solenoid"螺线管，拖小磁针，切换电流方向 | `mode`("bar") `I`(1/-1) |
 | `rod` | 导轨上的导体棒：安培力、电流方向、v-t 图 | `B`(1) `L`(1) `R`(1) `m`(1) `v0`(4) `F`(0 恒力) |

@@ -1,9 +1,10 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { useApp, loadReal } from '@/lib/store';
+import { useApp, loadReal, PhScope } from '@/lib/store';
 import { finishTask, PHASE_NAMES } from '@/lib/engine.mjs';
-import { pickAny, finishAny } from '@/lib/plan.mjs';
+import { pickAny, finishAny, isPh } from '@/lib/plan.mjs';
+import PhTest from '@/components/PhTest';
 import { loadEn, loadEnEx } from '@/lib/enload';
 import { loadZh } from '@/lib/zhload';
 import ZhPoem from '@/components/zh/ZhPoem';
@@ -25,7 +26,7 @@ import { nowMs } from '@/lib/clock.mjs';
 
 // 一条线：系统决定下一件事，学生只管点“继续”
 export default function Go() {
-  const { graph, st, update } = useApp() || {};
+  const { graph, phGraph, st, update } = useApp() || {};
   const router = useRouter();
   // 任务只在做完上一件后挑一次：做题时记录会变，不能每次重画都换任务
   const [task, setTask] = useState(null);
@@ -40,11 +41,17 @@ export default function Go() {
   // 语文：篇目、字词、真题索引（载不到就不排语文）
   const [zh, setZh] = useState(undefined);
   useEffect(() => { loadZh().then(z => setZh(z || null)); }, []);
+  // 物理：知识图和真题表（载不到就不排物理）
+  const [phReal, setPhReal] = useState(undefined);
+  useEffect(() => { loadReal('ph').then(r => setPhReal(r || null)); }, []);
+  const ready = !!graph && phGraph !== undefined && real !== undefined && en !== undefined && zh !== undefined && phReal !== undefined;
+  const src = () => ({ hasCalc: !!graph.calc, real, en, zh, ph: phGraph ? { graph: phGraph, real: phReal } : null });
   const unplaced = !!st && !st.placedAt;
   useEffect(() => { if (unplaced) router.replace('/'); }, [unplaced]); // eslint-disable-line
   useEffect(() => {
-    if (graph && st && st.placedAt && !task && real !== undefined && en !== undefined && zh !== undefined) setTask(pickAny(st, graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh }));
-  }, [graph, st, task, real, en, zh]);
+    if (!ready || !st?.placedAt || task) return;
+    let t; update(s => { t = pickAny(s, graph, nowMs(), src()); }); setTask(t);
+  }, [ready, st, task]); // eslint-disable-line
   // 开发者面板要显示“现在这一屏是哪条规则排的”
   useEffect(() => {
     window.__ylgkTask = task; window.dispatchEvent(new Event('ylgk-task'));
@@ -54,12 +61,18 @@ export default function Go() {
   const cur = task;
   const done = () => {
     let nt;
-    update(s => { finishAny(s, cur); nt = pickAny(s, graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh }); });
+    update(s => { finishAny(s, cur); nt = pickAny(s, graph, nowMs(), src()); });
     setTask(nt); setN(x => x + 1);
     window.scrollTo(0, 0);
   };
-  const k = `${n}-${cur.kind}-${cur.pid || cur.mid || cur.id || cur.b || ''}-${cur.c ?? cur.n ?? ''}`;
-  switch (cur.kind) {
+  const ph = isPh(cur);
+  const k = `${n}-${cur.subj || ''}${cur.kind}-${cur.pid || cur.mid || cur.id || cur.b || ''}-${cur.c ?? cur.n ?? ''}`;
+  const view = screen();
+  return ph ? <PhScope>{view}</PhScope> : view;
+
+  function screen() { switch (cur.kind) {
+    case 'phtest':
+      return <PhTest key={k} onDone={done} />;
     case 'lesson':
       return <LessonLoader key={k} pid={cur.pid} onNext={done} />;
     case 'redo':
@@ -71,7 +84,7 @@ export default function Go() {
     case 'phase':
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
     case 'drill':
-      return <><div className="tag">{cur.why === 'redo' ? '错型重做' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={real} onDone={done} /></>;
+      return <><div className="tag">{cur.why === 'redo' ? '错型重做' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={ph ? phReal : real} onDone={done} /></>;
     case 'entest':
       return <EnTest key={k} W={en.W} onDone={done} />;
     case 'enwords':
@@ -98,7 +111,7 @@ export default function Go() {
     case 'calc':
       return <CalcDrill key={k} onDone={done} />;
     case 'paper':
-      return <Paper key={k} real={real} onDone={done} />;
+      return <Paper key={k} real={ph ? phReal : real} onDone={done} />;
     case 'daydone':
       return (
         <div className="center" key={k}>
@@ -118,5 +131,5 @@ export default function Go() {
           <BottomBar><button type="button" className="btn" onClick={() => router.push('/')}>好</button></BottomBar>
         </div>
       );
-  }
+  } }
 }

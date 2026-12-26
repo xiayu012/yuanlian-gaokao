@@ -93,7 +93,8 @@ export default function Chat() {
     const next = [...msgs, { r: 'u', t }];
     setMsgs(next); setText(''); setBusy(true);
     const c = getChatCtx();
-    const mastery = c.pid && st?.pts?.[c.pid] ? (st.pts[c.pid].s === 'mastered' ? 1 : st.pts[c.pid].pL ?? 0) : undefined;
+    const rec = c.pid && (st?.pts?.[c.pid] || st?.ph?.pts?.[c.pid]);
+    const mastery = rec ? (rec.s === 'mastered' ? 1 : rec.pL ?? 0) : undefined;
     const body = {
       d: uid(), msgs: next.filter(m => !m.off).slice(-12),
       ctx: { ...c, page: c.page || path, gradeName: GRADE_NAMES[st?.grade] || '', mastery },

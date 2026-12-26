@@ -9,9 +9,10 @@ import { recordMethod, bandOf } from '@/lib/engine.mjs';
 import { targetSec } from '@/lib/scoring.mjs';
 import { nowMs } from '@/lib/clock.mjs';
 import { baseKeys, itemKeys, completeGroups, sortKeys } from '@/lib/mathinput';
+import { physKeys } from '@/lib/phys.mjs';
 
 // 高中键盘：固定键 + 这道题答案用到的字母、三角函数（和别的高中题一样，不因题而透露答案形式）
-export const realKeys = q => sortKeys(completeGroups(q.type === 'fill' ? itemKeys(q, new Set(baseKeys('g12a'))) : new Set(baseKeys('g12a'))));
+export const realKeys = q => q.ph ? physKeys(q, 12) : sortKeys(completeGroups(q.type === 'fill' ? itemKeys(q, new Set(baseKeys('g12a'))) : new Set(baseKeys('g12a'))));
 
 const SEEN_MAX = 4000;
 export const realId = (slug, q) => `${slug}#${q}`;
@@ -21,7 +22,7 @@ export function pickRef(refs, { seen, exam, band, avoid }) {
   const maxD = band >= 3 ? 5 : band === 2 ? 4 : 3;
   const usable = refs.filter(r => !exam.has(r[0]) && realId(r[0], r[1]) !== avoid);
   if (!usable.length) return null;
-  const year = r => +String(r[0]).slice(0, 4) || 2000;
+  const year = r => r[3] > 1900 ? r[3] : +(String(r[0]).match(/\d{4}/) || [])[0] || 2000;
   const rank = r => (seen.has(realId(r[0], r[1])) ? 100 : 0) + ((r[4] || 3) > maxD ? 20 : 0) + (r[2] ? 0 : 5) + (2026 - year(r)) * 0.25 + Math.random() * 3;
   return usable.slice().sort((a, b) => rank(a) - rank(b))[0];
 }
@@ -45,7 +46,7 @@ export default function Drill({ mid, real, onDone }) {
       const q = paper.qs.find(x => x.q === r[1]);
       if (!q) { if (on) setFailed(true); return; }
       const names = (q.m || []).slice(0, 2).map(id => meth[id]?.name).filter(Boolean);
-      if (on) setItem({ ...q, id: realId(r[0], r[1]), src: `${paper.title} 第 ${q.q} 题`, mnames: names, keys: realKeys(q) });
+      if (on) setItem({ ...q, id: realId(r[0], r[1]), src: q.src || `${paper.title} 第 ${q.q} 题`, mnames: names, keys: realKeys(q) });
     })().catch(() => on && setFailed(true));
     return () => { on = false; };
   }, [mid]); // eslint-disable-line

@@ -1,7 +1,9 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Keypad, { revealAboveKeypad } from '../Keypad';
-import { itemKeys, sortKeys, valueHtml, completeGroups } from '@/lib/mathinput';
+import { itemKeys, sortKeys, valueHtml, completeGroups, slotCount, physHtml, itemBack } from '@/lib/mathinput';
+import { physKeys } from '@/lib/phys.mjs';
+import { buildStem, countBlanks } from '../blanks';
 import s from './widgets.module.css';
 import Rich from '../Rich';
 import { keyed, Submit, useMode, cx } from './common';
@@ -51,6 +53,54 @@ function PartFill({ p, keys, onDone }) {
     </div>
   );
 }
+// 物理大题的填空小问：空就在题干里（“速度 ____ m/s，时间 ____ s”），点哪个填哪个
+const slotSpan = (i, v, cls) => `<span class="slot ${cls}" data-slot="${i}" role="button" tabindex="0">${v ? physHtml(v) : ''}${/\bon\b/.test(cls) ? '<i class="caret"></i>' : ''}</span>`;
+function fillStem(p, vals, clsOf) {
+  const n = slotCount(p, countBlanks(p.stem)), st = buildStem(p.stem, n);
+  const one = i => slotSpan(i, vals[i], clsOf(i));
+  const group = () => Array.from({ length: n }, (_, i) => one(i)).join('<span class="sep">,</span>');
+  if (st.mode === 'each') return st.html.replace(/@@S(\d+)@@/g, (_, i) => one(+i));
+  if (st.mode === 'group') return st.html.replace('@@G@@', group());
+  return `${st.html}<div class="slots-row">${group()}</div>`;
+}
+function PartFillPh({ p, keys, quiet, onDone }) {
+  const n = slotCount(p, countBlanks(p.stem));
+  const [vals, setVals] = useState(() => Array(n).fill(''));
+  const [active, setActive] = useState(0);
+  const [open, setOpen] = useState(!quiet) // 题目带图时先不弹键盘，免得盖住图;
+  const box = useRef(null);
+  const full = vals.every(v => v.trim());
+  const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!vals[i].trim() && i !== active) return i; } return -1; };
+  const go = () => { if (full) { setOpen(false); onDone(vals.map(v => v.trim()).join(',')); return; } const e = vals[active].trim() ? nextEmpty() : active; setActive(e < 0 ? active : e); setOpen(true); };
+  const type = k => setVals(a => a.map((x, i) => (i === active ? (x + k).slice(0, 160) : x)));
+  const back = () => setVals(a => a.map((x, i) => (i === active ? itemBack(p, x) : x)));
+  useEffect(() => {
+    document.body.classList.toggle('kp-open', open);
+    if (open) setTimeout(() => revealAboveKeypad(box.current?.querySelector(`[data-slot="${active}"]`)), 260);
+    return () => document.body.classList.remove('kp-open');
+  }, [open, active]);
+  useEffect(() => {
+    const h = e => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'Enter') { e.preventDefault(); go(); }
+      else if (e.key === 'Backspace') { e.preventDefault(); back(); }
+      else if (e.key === 'Escape') setOpen(false);
+      else if ((e.key === 'Tab' || e.key === ',') && n > 1) { e.preventDefault(); setActive(a => (a + 1) % n); }
+      else if (/^[0-9a-zA-Z.\-+/^()*√π=]$/.test(e.key)) { e.preventDefault(); type(e.key); }
+    };
+    window.addEventListener('keydown', h);
+    return () => window.removeEventListener('keydown', h);
+  });
+  const html = fillStem(p, vals, i => (i === active ? 'on' : vals[i] ? '' : 'empty'));
+  const tap = e => { const t = e.target.closest?.('[data-slot]'); if (t) { setActive(+t.dataset.slot); setOpen(true); } };
+  return (
+    <div ref={box}>
+      <div className={cx(s.pstem, 'stem-ph')} onClick={tap} dangerouslySetInnerHTML={{ __html: html }} />
+      {!open && <div className={s.bar} style={{ marginTop: 10, justifyContent: 'flex-end' }}><Submit disabled={!full} onClick={go} /></div>}
+      <Keypad open={open} keys={keys} onKey={type} onBack={back} onOk={go} okLabel={n > 1 && nextEmpty() >= 0 ? '下一个' : '确定'} onClose={() => setOpen(false)} />
+    </div>
+  );
+}
 function PartChoice({ p, onDone }) {
   return (
     <div className={s.part}>
@@ -76,10 +126,11 @@ function PartSelf({ p, onDone }) {
     </div>
   );
 }
-function PartInput({ p, keys, onDone }) {
+function PartInput({ p, keys, quiet, onDone }) {
   if (p.type === 'self') return <PartSelf p={p} onDone={onDone} />;
   if (isWidgetType(p.type)) { const W = REG.widgets[p.type]; return W ? <W q={p} onSubmit={onDone} /> : null; }
   if (p.type === 'choice') return <PartChoice p={p} onDone={onDone} />;
+  if (p.ph) return <PartFillPh p={p} keys={keys} quiet={quiet} onDone={onDone} />;
   return <PartFill p={p} keys={keys} onDone={onDone} />;
 }
 // 已答小问的简要显示
@@ -94,6 +145,18 @@ function PartDone({ p, v, ok, solution }) {
       </div>
     </div>
   );
+  if (p.ph && (!p.type || p.type === 'fill')) {
+    const A = String(displayAnswer(p)).split(','), V = String(v ?? '').split(',');
+    return (
+      <div className={s.pdone}>
+        {!solution && <span className={cx(s.pmark, ok ? s.pmarkOk : s.pmarkBad)}>{ok ? '✓' : '✗'}</span>}
+        <div className={s.pbody}>
+          <div className="stem-ph" dangerouslySetInnerHTML={{ __html: fillStem(p, solution ? A : V, () => `done ${solution || ok ? 'ok' : 'no'}`) }} />
+          {!solution && !ok && <div className={s.pans}>正确答案：{A.map((a, i) => <span key={i}>{i > 0 && '，'}<span dangerouslySetInnerHTML={{ __html: physHtml(a) }} /></span>)}</div>}
+        </div>
+      </div>
+    );
+  }
   const widget = isWidgetType(p.type);
   const W = REG.widgets[p.type], Sol = REG.solutions[p.type];
   const right = p.type === 'choice' ? `${displayAnswer(p)}. ${p.choices[p.answer]}` : `$${displayAnswer(p)}$`;
@@ -121,6 +184,7 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
   const parts = q.parts || [];
   // 整道题所有填空小问答案用到的符号的并集（不暴露某一问的答案）
   const keys = useMemo(() => {
+    if (q.ph) return q.keys?.length ? q.keys : physKeys(q);
     const set = new Set(q.keys || []);
     for (const p of parts) if (!p.type || p.type === 'fill') itemKeys(p, set);
     return sortKeys(completeGroups(set));
@@ -140,9 +204,9 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
       {parts.slice(0, idx).map((p, i) => <PartDone key={i} p={p} v={vals[i]} ok={!solution && checkPart(p, vals[i])} solution={solution} />)}
       {idx < parts.length && !ro && (
         <div className={s.part} key={idx}>
-          {parts[idx].stem && <div className={s.pstem}><Rich text={parts[idx].stem} /></div>}
+          {parts[idx].stem && !(parts[idx].ph && (!parts[idx].type || parts[idx].type === 'fill')) && <div className={s.pstem}><Rich text={parts[idx].stem} /></div>}
           {parts[idx].svg && <div className={s.dsvg} dangerouslySetInnerHTML={{ __html: parts[idx].svg }} />}
-          <PartInput p={parts[idx]} keys={keys} onDone={commit} />
+          <PartInput p={parts[idx]} keys={keys} quiet={(idx === 0 && (!!q.svg || /!\[/.test(q.stem || ''))) || /!\[/.test(parts[idx].stem || '')} onDone={commit} />
         </div>
       )}
     </div>

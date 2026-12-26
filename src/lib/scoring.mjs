@@ -18,6 +18,7 @@ export function partScores(q) {
 export function pointsOf(q) {
   if (q.type === 'multi') return 6;
   if (q.type === 'steps') return stepsTotal(q);
+  if (q.ph) return 4;
   return 5;
 }
 // 多选新规则：选错一个 0 分；全对 6 分；部分选对：2 个正确项每个 3 分，3 个正确项每个 2 分
@@ -26,6 +27,7 @@ export function multiScore(q, picks) {
   const p = [...new Set((picks || []).map(Number))];
   if (!p.length || p.some(i => !ans.has(i))) return 0;
   if (p.length === ans.size) return 6;
+  if (q.ph) return 3; // 物理卷：选对但不全，一律 3 分
   const each = ans.size === 2 ? 3 : ans.size === 3 ? 2 : Math.floor(6 / Math.max(1, ans.size));
   return Math.min(6, each * p.length);
 }

@@ -5,7 +5,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { zoom as d3zoom, zoomIdentity } from 'd3-zoom';
 import { select } from 'd3-selection';
-import { useApp } from '@/lib/store';
+import { useApp, PhScope } from '@/lib/store';
+import { phOn } from '@/lib/ph.mjs';
+import { BottomBar } from '@/components/ui';
 import { nextLesson, known } from '@/lib/engine.mjs';
 import { Loading } from '@/components/ui';
 import EnMap from '@/components/en/EnMap';
@@ -14,12 +16,13 @@ import ZhMap from '@/components/zh/ZhMap';
 const STATE_NAME = { mastered: '已掌握', placed: '已掌握', learning: '在学', cur: '现在学', next: '接下来', ghost: '' };
 const short = t => (t.length > 7 ? t.slice(0, 6) + '…' : t);
 
-// 数学、英语、语文三张地图：学过英语/语文才出现切换
+// 四科的地图：学过英语/语文/物理才出现切换
 export default function MapPage() {
-  const { st } = useApp() || {};
+  const { st, phGraph } = useApp() || {};
   const [sub, setSub] = useState('m');
   const hasEn = !!st?.en?.p, hasZh = !!st?.zh && Object.keys(st.zh.pz || {}).length > 0;
-  const sw = hasEn || hasZh;
+  const hasPh = !!phGraph && !!st?.placedAt && (!!st?.ph?.off || !!st?.ph?.placedAt || phOn(st));
+  const sw = hasEn || hasZh || hasPh;
   return (
     <>
       {sw && (
@@ -27,14 +30,29 @@ export default function MapPage() {
           <button type="button" className={sub === 'm' ? 'on' : ''} onClick={() => setSub('m')}>数学</button>
           {hasEn && <button type="button" className={sub === 'en' ? 'on' : ''} onClick={() => setSub('en')}>英语</button>}
           {hasZh && <button type="button" className={sub === 'zh' ? 'on' : ''} onClick={() => setSub('zh')}>语文</button>}
+          {hasPh && <button type="button" className={sub === 'ph' ? 'on' : ''} onClick={() => setSub('ph')}>物理</button>}
         </div>
       )}
-      {sub === 'en' && hasEn ? <EnMap st={st} /> : sub === 'zh' && hasZh ? <ZhMap st={st} /> : <MathMap sw={sw} />}
+      {sub === 'en' && hasEn ? <EnMap st={st} /> : sub === 'zh' && hasZh ? <ZhMap st={st} /> : sub === 'ph' && hasPh ? <PhMap key="ph" /> : <MathMap key="m" sw={sw} />}
     </>
   );
 }
 
-function MathMap({ sw }) {
+// 物理地图：同样只画走到的那一片；“我不考物理”随时能关、能再打开
+function PhMap() {
+  const { st, update } = useApp();
+  const high = (st.ph?.grade || st.grade || 0) >= 10;
+  if (st.ph?.off) return (
+    <div className="center">
+      <div className="ask">现在不排物理</div>
+      <BottomBar><button type="button" className="btn" onClick={() => update(s => { delete s.ph.off; })}>开始学物理</button></BottomBar>
+    </div>
+  );
+  if (!st.ph?.placedAt) return <div className="center"><div className="ask">还没开始学物理</div><div className="line">点“继续”，学到物理时会先测一测起点</div></div>;
+  return <PhScope><MathMap sw foot={high ? <button type="button" onClick={() => update(s => { s.ph.off = 1; })}>我不考物理</button> : null} /></PhScope>;
+}
+
+function MathMap({ sw, foot = null }) {
   const { graph, st } = useApp() || {};
   const svgRef = useRef(null), gRef = useRef(null), zRef = useRef(null);
   const [k, setK] = useState(1);
@@ -128,6 +146,7 @@ function MathMap({ sw }) {
       {!sel && <div className="kmap-ctl">
         <button type="button" onClick={() => center(1)}>回到现在</button>
         <button type="button" onClick={() => center(null)}>看全图</button>
+        {foot}
       </div>}
       {sel && (
         <div className="kmap-card">

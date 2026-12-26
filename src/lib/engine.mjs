@@ -166,7 +166,7 @@ export function parkPoint(st, pid, now = nowMs(), days = 2) {
 // 分数段（不用学生自己选）：按预测分自动定，目标 ≈ 预测分 + 20
 export function bandOf(st, graph) {
   if (!st?.placedAt) return 1;
-  const m = predictScore(st, graph).mid;
+  const m = predictScore(st, graph).mid * 150 / (graph.max || 150); // 物理满分 100，折成 150 再分档
   return m < 80 ? 1 : m < 100 ? 2 : 3;
 }
 export const BAND_FOCUS = ['', '先拿稳选择、填空和大题第一问', '把解三角形、立体几何、概率统计大题拿满', '攻导数和圆锥曲线压轴题'];
@@ -190,12 +190,12 @@ export function unitStartIndex(graph, grade) {
   const i = graph.units.findIndex(u => u.grade >= grade);
   return i < 0 ? graph.units.length : i;
 }
-export function createPlacement(graph, gradeGuess) {
+export function createPlacement(graph, gradeGuess, maxQ = 30) {
   const n = graph.units.length;
   const g = Math.max(1, Math.min(12, gradeGuess || 1));
   let lo = unitStartIndex(graph, g - 2), hi = Math.min(n, unitStartIndex(graph, g + 1)); // 第一个没掌握的单元在 [lo, hi]
   if (g <= 1) lo = 0;
-  return { lo, hi, n, asked: 0, probe: null, tally: [0, 0], maxQ: 30, steps: [] };
+  return { lo, hi, n, asked: 0, probe: null, tally: [0, 0], maxQ, steps: [] };
 }
 // 返回下一个要测的单元下标；null 表示定级结束
 export function placementNext(pl) {
@@ -292,7 +292,7 @@ export function predictScore(st, graph) {
     byUnit.push({ id: u.id, title: u.title, weight: u.gaokao, mastery: m, score: s });
   }
   const sd = Math.sqrt(spread);
-  const low = Math.max(0, Math.round(mid - sd)), high = Math.min(150, Math.round(mid + sd));
+  const low = Math.max(0, Math.round(mid - sd)), high = Math.min(graph.max || 150, Math.round(mid + sd));
   return { mid: Math.round(mid), low, high, byUnit };
 }
 
@@ -440,17 +440,19 @@ export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = nu
 
 // 返回下一件事：{ kind: redo|review|calc|lesson|challenge|phase|drill|daydone, pid?, phase?, avoid?, mid? }
 // hasCalc：计算专项题库是否存在（没有就跳过）
-export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = null } = {}) {
+// lim：每天的上限（物理用，见 ph.mjs）；不给就是数学的安排
+export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = null, lim = {} } = {}) {
+  const { rv = REVIEWS_PER_DAY, rvFirst = REVIEW_BEFORE, rd = Infinity, rdFirst = REDO_BEFORE, lesson = true, challenge = true, drill = true, phase: phaseN = 8, paper = true, paperGap = [0, 0, 14, 7] } = lim;
   const day = dayState(st, now);
   const { byPoint } = indexGraph(graph);
   // 每天先做一点错题和复习，然后一定上一节新课，剩下的错题、复习放在新课后面：
   // 不然基础弱的学生错题和复习越积越多，天天做旧题、学不到新东西
-  const redo = dueRedos(st, now, graph);
+  const redo = (day.rd || 0) < rd ? dueRedos(st, now, graph) : [];
   const redoTask = () => ({ kind: 'redo', pid: redo[0], avoid: st.wrong[redo[0]].q });
-  const due = day.rv < REVIEWS_PER_DAY ? dueReviews(st, now, 60).filter(id => byPoint[id]) : [];
+  const due = day.rv < rv ? dueReviews(st, now, 60).filter(id => byPoint[id]) : [];
   const reviewTask = () => { const lastU = day.lastRv ? unitOf(day.lastRv) : null; const seq = interleave(due, graph); return { kind: 'review', pid: seq.find(id => unitOf(id) !== lastU) || seq[0] }; };
-  if (redo.length && (day.rd || 0) < REDO_BEFORE) return redoTask();
-  if (due.length && day.rv < REVIEW_BEFORE) return reviewTask();
+  if (redo.length && (day.rd || 0) < rdFirst) return redoTask();
+  if (due.length && day.rv < rvFirst) return reviewTask();
   const band = bandOf(st, graph);
   const next = nextLesson(st, graph, band);
   const hsNow = (st.grade || 0) >= 10 || (next ? next.unit.grade >= 10 : Object.keys(st.pts).some(id => byPoint[id]?.unit.grade >= 10));
@@ -458,12 +460,12 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
   // 高三：主线已到高中内容时，按一轮/二轮/三轮走；一轮里没学会的知识点直接上课
   const senior = (st.grade || 0) >= 12 && (!next || next.unit.grade >= 10);
   if (next && !senior) {
-    if (!day.les) return { kind: 'lesson', pid: next.id };
+    if (!day.les && lesson) return { kind: 'lesson', pid: next.id };
     if (redo.length) return redoTask();
     if (due.length) return reviewTask();
-    if (!day.ch) { const ch = challengePoint(st, graph, now); if (ch) return { kind: 'challenge', pid: ch }; }
+    if (!day.ch && challenge) { const ch = challengePoint(st, graph, now); if (ch) return { kind: 'challenge', pid: ch }; }
     // 高中学过的章节：每天一道真高考题（按方法挑），让学生知道学的东西在高考里长什么样
-    if (!day.dr && real) { const pm = pickMethod(st, graph, real, { now, band: Math.min(band, 2), avoidMids: new Set(day.drs || []) }); if (pm) return { kind: 'drill', mid: pm.mid, why: pm.why }; }
+    if (!day.dr && real && drill) { const pm = pickMethod(st, graph, real, { now, band: Math.min(band, 2), avoidMids: new Set(day.drs || []) }); if (pm) return { kind: 'drill', mid: pm.mid, why: pm.why }; }
     if (!day.done) return { kind: 'daydone' };
     return { kind: 'lesson', pid: next.id };
   }
@@ -472,9 +474,9 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
   if (redo.length) return redoTask();
   if (due.length) return reviewTask();
   // 整卷实战：三轮每周一套、二轮每两周一套（19 题 120 分钟）；做到一半离开，下次接着做
-  if (st.paperRun) return { kind: 'paper', phase };
-  if (phase >= 2 && !day.paper && !day.ph && (!st.paperAt || now - st.paperAt >= (phase === 3 ? 7 : 14) * DAY)) return { kind: 'paper', phase };
-  if (day.ph >= 8 && !day.done) return { kind: 'daydone', phase };
+  if (st.paperRun && paper) return { kind: 'paper', phase };
+  if (phase >= 2 && paper && !day.paper && !day.ph && (!st.paperAt || now - st.paperAt >= paperGap[phase] * DAY)) return { kind: 'paper', phase };
+  if (day.ph >= phaseN && !day.done) return { kind: 'daydone', phase };
   // 真题方法刷题：错型到期先重做；二轮以刷方法为主（三题里两题），一轮跟着当前章节，三轮补最弱的方法
   if (real) {
     const ph = st.phase || {};

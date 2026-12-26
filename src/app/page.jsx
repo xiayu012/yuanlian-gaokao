@@ -2,7 +2,7 @@
 import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useState } from 'react';
 import { useApp, loadReal } from '@/lib/store';
-import { pickAny, isEn, enLabel, isZh, zhLabel } from '@/lib/plan.mjs';
+import { pickAny, isEn, enLabel, isZh, zhLabel, isPh, phLabel } from '@/lib/plan.mjs';
 import { loadEn } from '@/lib/enload';
 import { loadZh } from '@/lib/zhload';
 import { taskLabel, buildTimetable } from '@/lib/engine.mjs';
@@ -11,7 +11,7 @@ import { Loading } from '@/components/ui';
 import { nowMs } from '@/lib/clock.mjs';
 
 export default function Home() {
-  const { graph, st, update } = useApp() || {};
+  const { graph, phGraph, st, update } = useApp() || {};
   const router = useRouter();
   if (!graph || !st) return <Loading />;
   if (!st.placedAt) {
@@ -26,20 +26,21 @@ export default function Home() {
       </div>
     );
   }
-  return <Today graph={graph} st={st} />;
+  return <Today graph={graph} phGraph={phGraph} st={st} />;
 }
 
-function Today({ graph, st }) {
+function Today({ graph, phGraph, st }) {
   const router = useRouter();
   const [real, setReal] = useState(null);
   const [en, setEn] = useState(null);
   const [zh, setZh] = useState(null);
-  useEffect(() => { loadReal().then(setReal); loadEn().then(setEn); loadZh().then(setZh); }, []);
+  const [phReal, setPhReal] = useState(null);
+  useEffect(() => { loadReal().then(setReal); loadEn().then(setEn); loadZh().then(setZh); loadReal('ph').then(setPhReal); }, []);
   const v = useMemo(() => {
-    const t = pickAny(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh });
+    const t = pickAny(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh, ph: phGraph ? { graph: phGraph, real: phReal } : null });
     const tt = buildTimetable(st, graph, 1);
-    return { label: isEn(t) ? enLabel(t) : isZh(t) ? zhLabel(t, zh) : taskLabel(t, graph), lead: tt.lead, kind: t.kind };
-  }, [graph, st, real, en, zh]);
+    return { label: isPh(t) ? phLabel(t, phGraph) : isEn(t) ? enLabel(t) : isZh(t) ? zhLabel(t, zh) : taskLabel(t, graph), lead: tt.lead, kind: t.kind };
+  }, [graph, phGraph, st, real, en, zh, phReal]);
   const line = [];
   if (v.kind === 'done') line.push('全部学完了');
   else if (v.label) line.push(v.kind === 'daydone' ? v.label : `接下来：${v.label}`);

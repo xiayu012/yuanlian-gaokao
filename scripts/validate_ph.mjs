@@ -9,6 +9,7 @@ import { PH_EXPLORE_PARAMS } from '../src/lib/phexplore.mjs';
 import { checkAnswer } from '../src/lib/check.mjs';
 import { validateWidget, isWidgetType } from '../src/lib/widgets.mjs';
 import { genFromTemplate } from '../src/lib/templates.mjs';
+import { fixTemplate, markPh } from '../src/lib/phbuild.mjs';
 import { normVar, varsOf, parse, normInput, numTol, evalNode } from '../src/lib/phys.mjs';
 const math = create(all, {});
 const root = path.dirname(path.dirname(new URL(import.meta.url).pathname));
@@ -27,7 +28,7 @@ let nq = 0, nver = 0, nsvg = 0, longest = 0, nch = 0;
 function svgOk(s, at) { if (s == null) return; nsvg++; if (!/^<svg[\s\S]*<\/svg>$/.test(String(s).trim()) || /<script|href=|<image/.test(s)) err(`${at}: svg 不合法`); if (!/viewBox=/.test(s)) err(`${at}: svg 缺 viewBox`); let d = 0; for (const m of s.matchAll(/<(\/?)([a-zA-Z]+)([^>]*?)(\/?)>/g)) { if (m[1]) d--; else if (!m[4]) d++; } if (d) err(`${at}: svg 标签不配对`); }
 export function checkQ(q, at, { part = false, stemAll = '' } = {}) {
   nq++;
-  q.ph = 1;
+  { const m = markPh(q, stemAll); q.ph = 1; if (m.sig) q.sig = m.sig; }
   const type = q.type || 'fill';
   if (!q.stem && type !== 'judge') err(`${at}: 缺 stem`);
   texOk(q.stem, at + '.stem'); texOk(q.explain, at + '.explain'); svgOk(q.svg, at);
@@ -65,7 +66,7 @@ export function checkQ(q, at, { part = false, stemAll = '' } = {}) {
       try {
         const v = [].concat(math.evaluate(`[${[].concat(q.verify).join(',')}]`).toArray()).map(Number);
         if (v.length !== A.length) err(`${at}: verify 个数`);
-        else A.forEach((a, i) => { const x = evalNode(parse(normInput(a)), {}); if (Math.abs(v[i] - x) > numTol(a, q) * 1.02 + 1e-9 && !(q.range && v[i] >= q.range[0] && v[i] <= q.range[1])) err(`${at}: verify=${v[i]} answer=${a}`); });
+        else A.forEach((a, i) => { const x = evalNode(parse(normInput(a)), {}); if (Math.abs(v[i] - x) > numTol(a, q) * 1.02 + 1e-9 * Math.abs(x) && !(q.range && v[i] >= q.range[0] && v[i] <= q.range[1])) err(`${at}: verify=${v[i]} answer=${a}`); });
       } catch (e) { err(`${at}: verify ${e.message}`); }
     } else if (kind === 'number' && !q.range && !/^[01234567]$/.test(String(q.answer))) warn(`${at}: 数值题没有 verify`);
   } else err(`${at}: type ${type}`);
@@ -78,7 +79,9 @@ function checkExplore(e, at) {
   for (const k of Object.keys(e)) if (k !== 'kind' && !P.includes(k)) err(`${at}: explore ${e.kind} 没有参数 ${k}`);
   if (e.kind === 'graph') { if (!e.fns?.length) err(`${at}: graph 要 fns`); for (const [n, s] of Object.entries(e.params || {})) if (!Array.isArray(s) || s.length !== 4) err(`${at}: graph 参数 ${n} 要 [min,max,step,init]`); }
 }
-function checkT(t, at) {
+function checkT(t0, at) {
+  const t = fixTemplate(t0);
+  for (const s of [t.stem, t.explain, ...(t.choices || [])]) for (const m of String(s || '').replace(/\$[^$]*\$/g, '').matchAll(/\{([a-zA-Z_]\w*)(:\w+)?\}/g)) if (!(m[1] in { ...(t.vars || {}), ...(t.let || {}) })) err(`${at}: 占位符 ${m[0]} 没有这个变量`);
   let ok = 0, fail = '';
   for (let i = 0; i < 200; i++) { try { const g = genFromTemplate(t); if (g) { ok++; if (i < 12) { const q = { ...g, ph: 1, sig: t.sig, tol: t.tol }; texOk(g.stem, at); texOk(g.explain, at + '.explain'); if (/\{[a-zA-Z_]\w*(:\w+)?\}/.test(g.stem.replace(/\$[^$]*\$/g, ''))) err(`${at}: 占位符没替换 ${g.stem.slice(0, 60)}`); if (g.type === 'fill') { if (!checkAnswer(q, String(g.answer))) err(`${at}: 判不对 ${g.answer}`); const x = Number(evalNode(parse(normInput(String(g.answer).split(',')[0])), {})); if (!isFinite(x)) err(`${at}: 答案不是数`); if (blanks(g.stem) !== String(g.answer).split(',').length) err(`${at}: 空的个数不对`); } } } } catch (e) { fail = e.message; } }
   if (ok < 100) err(`${at}: 200 次只生成 ${ok} 次 ${fail}`);

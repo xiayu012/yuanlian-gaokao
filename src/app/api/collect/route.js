@@ -35,9 +35,9 @@ function goodVideo(v, kws, pid) {
 }
 // 相关：标题里出现知识点名，或某个搜索短语的头一个词（“鸡兔同笼 假设法”里的“鸡兔同笼”）
 const norm = s => String(s || '').replace(/[～~—–\-至到]/g, '~').replace(/\s+/g, '');
-const heads = kws => kws.map(k => String(k).split(/\s+/)[0]).filter(k => k.length >= 2 && !/^(一|二|三|四|五|六|七|八|九)年级$|^高[一二三]$|^人教|^数学(广角)?$|^口算$|^小学|^初中|^高中/.test(k));
+const heads = kws => kws.map(k => String(k).split(/\s+/)[0]).filter(k => k.length >= 2 && !/^(一|二|三|四|五|六|七|八|九)年级$|^高[一二三]$|^人教|^数学(广角)?$|^物理$|^口算$|^小学|^初中|^高中/.test(k));
 // 只靠核心词对上时（“搭配”“路线图”“方阵”这类词别处也常用），标题里还得看得出是数学课
-const MATHY = /数学|年级|小学|初中|高中|高[一二三]|初[一二三]|奥数|人教|北师|苏教|口算|算术|计算|速算|讲解|精讲|例题|习题|真题|应用题|解题|题型|考点|知识点|课堂|课程|网课|公开课|优质课|动画|学霸|同步|预习|复习|期末|期中|中考|高考|向量|几何|函数|方程/;
+const MATHY = /数学|物理|实验|年级|小学|初中|高中|高[一二三]|初[一二三]|奥数|人教|北师|苏教|口算|算术|计算|速算|讲解|精讲|例题|习题|真题|应用题|解题|题型|考点|知识点|课堂|课程|网课|公开课|优质课|动画|学霸|同步|预习|复习|期末|期中|中考|高考|向量|几何|函数|方程/;
 function relevant(title, kws) {
   const t = norm(title);
   if (kws.some(k => k && t.includes(norm(k)))) return true;
@@ -59,7 +59,7 @@ async function baike(term) {
 }
 
 async function collectUnit(unit, dead = {}) {
-  const g = GRADE_Q[unit.grade];
+  const g = GRADE_Q[unit.grade], S = unit.id.startsWith('ph') ? '物理' : '数学';
   const items = []; const errors = [];
   const seen = new Set();
   const add = (pid, v, kws) => {
@@ -70,7 +70,7 @@ async function collectUnit(unit, dead = {}) {
   };
   for (const p of unit.points) {
     const kws = [...new Set([p.title.replace(/[（(].*?[)）]/g, ''), ...(p.kw || [])])].filter(k => k.length >= 2).slice(0, 6);
-    const qs = [`人教版 ${g} 数学 ${p.title}`, `${p.title} ${g}数学 讲解`, ...(p.kw || []).slice(0, 2)];
+    const qs = [`人教版 ${g} ${S} ${p.title}`, `${p.title} ${g}${S} 讲解`, ...(p.kw || []).slice(0, 2)];
     for (const q of qs) {
       try { (await biliSearch(q)).filter(v => goodVideo(v, kws, p.id)).slice(0, 6).forEach(v => add(p.id, v, kws)); }
       catch (e) { errors.push(String(e.message || e)); }
@@ -81,7 +81,7 @@ async function collectUnit(unit, dead = {}) {
       if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
     }
   }
-  try { (await biliSearch(`人教版 ${g} 数学 ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')], unit.points?.[0]?.id || unit.id + 'p01')).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
+  try { (await biliSearch(`人教版 ${g} ${S} ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')], unit.points?.[0]?.id || unit.id + 'p01')).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
   catch (e) { errors.push(String(e.message || e)); }
   // 默认排序：每个知识点内按口碑分数
   const by = {};
@@ -112,6 +112,8 @@ export async function GET(req) {
   if (!lock.length) return NextResponse.json({ busy: true });
   const t0 = Date.now();
   const graph = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/graph.json'), 'utf8'));
+  // 物理单元接在数学后面收
+  try { graph.units.push(...JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph/graph.json'), 'utf8')).units); } catch {}
   const only = url.searchParams.get('unit');
   const done = new Map((await q('SELECT unit, at FROM resources')).map(r => [r.unit, new Date(r.at).getTime()]));
   const stale = Date.now() - 30 * 864e5;

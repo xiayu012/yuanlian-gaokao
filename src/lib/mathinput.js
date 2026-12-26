@@ -2,6 +2,7 @@
 import katex from 'katex';
 import { genFromTemplate } from './templates.mjs';
 import { displayAnswer } from './check.mjs';
+import { physKeys, physTex, PHYS_BACK } from './phys.mjs';
 import { parseSet, setToIneq } from './widgets.mjs';
 
 export const ORDER = ['-', '.', '/', '√', '^', 'π', 'e', 'ln', 'sin', 'cos', 'tan', '+', '×', '(', ')', '[', ']', ',', '∞', '∪', '<', '>', '≤', '≥', '≠', '且', '或'];
@@ -56,6 +57,7 @@ export function completeGroups(s) {
 // 每个学段一套固定的键：同一学段所有题的键盘长得一样，键盘本身不透露答案里有没有分数、根号、π、负号……
 // 学段按人教版课程：小学低年级只用整数；三年级起有小数、分数；六年级下学负数；
 // 初一上学乘方和整式；初一下起有实数（根号）、不等式（解集写成 x>2、x<-1 或 x>3）、圆周率；高中再加区间、并集、e、ln。
+export const phGrade = pid => { const m = String(pid || '').match(/^ph([89abc])/); return m ? (/\d/.test(m[1]) ? +m[1] : m[1] === 'a' ? 10 : 11) : 0; };
 export function baseKeys(pid) {
   const m = String(pid || '').match(/^g(\d+)([ab])?/);
   if (!m) return [];
@@ -90,6 +92,9 @@ export function pointKeys(p) {
   return arr;
 }
 
+// 一道题的键盘：物理题按题目给出的字母，数学题按知识点
+export const keysFor = (p, q) => (q?.ph ? physKeys(q, phGrade(p?.id) || 10) : pointKeys(p));
+
 // 几个空：tuple 每个值一个空；set（解集、所有的值）只有题目里本来就画了几个空时才分开，
 // 否则只给一个空、用逗号隔开——空格的个数不能先告诉学生有几个解
 export function slotCount(item, blanks = null) {
@@ -122,4 +127,11 @@ export function valueHtml(v) {
   catch { return esc(v); }
 }
 // 标准答案（显示用）
-export function answerTex(item) { return toTex(displayAnswer(item)); }
+export function answerTex(item) { return item?.ph ? physTex(displayAnswer(item)) : toTex(displayAnswer(item)); }
+// 学生输入怎么画、退格删多少：物理题的字母带下标（v₀、E_k），×10ⁿ 整个算一格
+export function physHtml(v) {
+  try { const t = physTex(v); return katex.renderToString(/\\frac/.test(t) ? '\\displaystyle ' + t : t, { throwOnError: false, strict: false, output: 'html' }); }
+  catch { return esc(v); }
+}
+export const itemHtml = (item, v) => (item?.ph ? physHtml(v) : valueHtml(v));
+export const itemBack = (item, v) => v.replace(item?.ph ? PHYS_BACK : /(ln\(|sin\(|cos\(|tan\(|.)$/, '');

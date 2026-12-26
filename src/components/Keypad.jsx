@@ -1,9 +1,10 @@
 'use client';
 // 自定义数字键盘：点答题空格时从底部滑出，只带这个知识点需要的额外按键
 const LABEL = { '/': '分数', '^': 'xⁿ', '×': '×', '-': '−' };
-const INSERT = { '×': '*', ln: 'ln(', sin: 'sin(', cos: 'cos(', tan: 'tan(' };
+const INSERT = { '×': '*', '×10ⁿ': '*10^', ln: 'ln(', sin: 'sin(', cos: 'cos(', tan: 'tan(' };
 
 import { useEffect, useRef } from 'react';
+import { keyHtml } from '@/lib/phys.mjs';
 
 // 把答题框滚到键盘上方（键盘高度随按键行数变化，不能写死）
 export function revealAboveKeypad(el) {
@@ -33,7 +34,7 @@ export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel =
   }, [open, keys.length]);
   // 普通函数（不是组件），按键不会每次重新挂载，连点不会丢
   const K = (k, cls = '') => (
-    <button key={k} type="button" className={`key ${cls}`} onPointerDown={e => e.preventDefault()} onClick={() => press(k)}>{LABEL[k] || k}</button>
+    <button key={k} type="button" className={`key ${cls}`} onPointerDown={e => e.preventDefault()} onClick={() => press(k)}>{LABEL[k] || (k.includes('_{') ? <i className="kv" dangerouslySetInnerHTML={{ __html: keyHtml(k) }} /> : k === '×10ⁿ' ? <span className="k10">×10ⁿ</span> : k)}</button>
   );
   return (
     <div ref={ref} className={`kp ${open ? 'open' : ''}`} aria-hidden={!open}>

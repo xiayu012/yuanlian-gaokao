@@ -6,7 +6,7 @@ import { indexGraph, prereqsOf, known, unitOf, MASTERED_AT, parkPoint, testOut, 
 import Explore from '@/components/explore';
 import { WAY_NAMES } from '@/lib/explore.mjs';
 import { Question, makeItem } from '@/components/Practice';
-import { pointKeys } from '@/lib/mathinput';
+import { keysFor } from '@/lib/mathinput';
 import { asset } from '@/lib/base';
 import Rich from '@/components/Rich';
 import Practice from '@/components/Practice';
@@ -40,7 +40,7 @@ function splitLesson(md) {
   for (const x of raw) {
     if (ps.length && ((ps[ps.length - 1].match(/\$\$/g) || []).length % 2)) ps[ps.length - 1] += '\n\n' + x; else ps.push(x);
   }
-  const len = s => s.replace(/\$[^$]*\$/g, 'xx').length;
+  const len = s => s.replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/\$[^$]*\$/g, 'xx').length;
   const out = [];
   let cur = '', curLen = 0, headOnly = false;
   for (const x of ps) {
@@ -368,7 +368,7 @@ function WayView({ w, title, first, need, kicker }) {
 
 // 讲法后面的小检查：不计入掌握度，只看懂没懂
 function Check({ w, p, pid, onDone, label }) {
-  const item = useMemo(() => ({ type: 'fill', ...w.check, id: `chk-${w.id}`, pid, keys: pointKeys(p) }), [w, p, pid]);
+  const item = useMemo(() => ({ type: 'fill', ...w.check, id: `chk-${w.id}`, pid, keys: keysFor(p, w.check) }), [w, p, pid]);
   return <Question item={item} onAnswer={ok => logEvent({ k: 'chk', pid, w: w.id, ok: ok ? 1 : 0 })} onContinue={onDone} continueLabel={label} />;
 }
 

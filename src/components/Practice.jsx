@@ -1,6 +1,7 @@
 'use client';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Rich, { renderRich } from './Rich';
+import { countBlanks, buildStem } from './blanks';
 import Keypad, { revealAboveKeypad } from './Keypad';
 import { BottomBar, Loading } from './ui';
 import { WIDGETS, checkWidget } from '@/components/widgets';
@@ -9,7 +10,7 @@ import { pickItem, markSeen, recordAnswer, unitOf, indexGraph, bandOf, known } f
 import { pointsOf, multiScore, stepsScore, targetSec, fmtTime } from '@/lib/scoring.mjs';
 import { genFromTemplate } from '@/lib/templates.mjs';
 import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
-import { pointKeys, slotCount, valueHtml, answerTex } from '@/lib/mathinput';
+import { keysFor, slotCount, itemHtml, answerTex, itemBack } from '@/lib/mathinput';
 import { nowMs, isDev } from '@/lib/clock.mjs';
 import { setChatCtx } from '@/lib/chatctx';
 
@@ -19,13 +20,15 @@ export async function makeItem(st, pid, mode, opts = {}) {
   const ud = await loadUnit(unitId);
   const it = pickItem(st, ud, pid, { mode, ...opts });
   const p = ud.points.find(x => x.id === pid);
-  const keys = pointKeys(p);
   if (it.kind === 't') {
     const t = p.templates.find(x => x.id === it.id);
     const g = genFromTemplate(t);
-    return { ...g, type: g.type || 'fill', id: it.id, pid, gen: true, keys };
+    const o = { ...g, type: g.type || 'fill', id: it.id, pid, gen: true };
+    if (t.ph) { o.ph = 1; if (t.sig) o.sig = t.sig; if (t.tol != null) o.tol = t.tol; } // 物理题：带容差判分
+    return { ...o, keys: keysFor(p, o) };
   }
-  return { ...p.questions.find(q => q.id === it.id), pid, keys };
+  const q = p.questions.find(x => x.id === it.id);
+  return { ...q, pid, keys: keysFor(p, q) };
 }
 const guessOf = item => {
   if (item.type === 'choice') return 1 / item.choices.length;
@@ -35,26 +38,6 @@ const guessOf = item => {
 
 const L = i => String.fromCharCode(65 + i);
 const plain = s => String(s || '').replace(/\$[^$]*\$/g, 'xx').replace(/[*#>\s]/g, '');
-const HINT = /[（(][^（）()]*(逗号|隔开)[^（）()]*[）)]/g;
-const MATH_SPLIT = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/;
-
-// 题干里的 ____ 换成可点的空格：空格数 = 要填的值数时一一对应；只有一处 ____ 但要填几个值时，在那里放一组空格
-function countBlanks(stem) {
-  let blanks = 0;
-  String(stem || '').replace(HINT, '').split(MATH_SPLIT).forEach((s, i) => { if (i % 2 === 0) blanks += (s.match(/_{2,}/g) || []).length; });
-  return blanks;
-}
-function buildStem(stem, n) {
-  const segs = String(stem || '').replace(HINT, '').split(MATH_SPLIT);
-  const blanks = countBlanks(stem);
-  let mode = 'below';
-  if (blanks === n && n > 0) mode = 'each';
-  else if (blanks === 1 && n > 1) mode = 'group';
-  let k = 0;
-  const src = mode === 'below' ? segs.join('') : segs.map((s, i) => (i % 2 ? s : s.replace(/_{2,}/g, () => (mode === 'each' ? `@@S${k++}@@` : '@@G@@')))).join('');
-  return { html: renderRich(src), mode };
-}
-
 // 每道新题重新挂载，状态不会串到下一题
 const ids = new WeakMap(); let nid = 0;
 export function Question(props) {
@@ -169,8 +152,8 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!(slots[i] || '').trim() && i !== active) return i; } return -1; };
   const okLabel = n > 1 && nextEmpty() >= 0 ? '下一个' : '确定';
   const ok = () => { const e = nextEmpty(); if (n > 1 && e >= 0) setActive(e); else submit(); };
-  const type = s => setSlots(a => a.map((x, i) => (i === active ? (x + s).slice(0, 40) : x)));
-  const back = () => setSlots(a => a.map((x, i) => (i === active ? x.replace(/(ln\(|sin\(|cos\(|tan\(|.)$/, '') : x)));
+  const type = s => setSlots(a => a.map((x, i) => (i === active ? (x + s).slice(0, item.ph ? 160 : 40) : x)));
+  const back = () => setSlots(a => a.map((x, i) => (i === active ? itemBack(item, x) : x)));
 
   // 电脑上可以直接用键盘输入，回车提交；答完后回车继续
   useEffect(() => {
@@ -206,7 +189,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
     const v = slots[i] || '';
     const cls = ['slot', v ? '' : 'empty', !res && i === active ? 'on' : '', res ? `done ${res}` : ''].filter(Boolean).join(' ');
     const ph = !v && oneSet ? '<span class="ph">几个答案用逗号隔开</span>' : '';
-    return `<span class="${cls}" data-slot="${i}" role="button" tabindex="0">${v ? valueHtml(v) : ph}${!res && i === active ? '<i class="caret"></i>' : ''}</span>`;
+    return `<span class="${cls}" data-slot="${i}" role="button" tabindex="0">${v ? itemHtml(item, v) : ph}${!res && i === active ? '<i class="caret"></i>' : ''}</span>`;
   };
   const group = () => Array.from({ length: n }, (_, i) => slotHtml(i)).join('<span class="sep">,</span>');
   let html = stem.html;
@@ -302,12 +285,20 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
 }
 
 // 真题的老师拆解：这题考的套路、易错点、快法（做完才显示，做题时不提示是哪类题）
+const SRC = [
+  [/^ph-ob/, 'https://github.com/OpenBMB/OlympiadBench', '原题：OlympiadBench 开源题库（MIT），答案和拆解经本站核对改写'],
+  [/^ph-mm/, 'https://github.com/OpenMOSS/GAOKAO-MM', '原题：GAOKAO-MM 开源题库（Apache-2.0），解析为本站改写'],
+  [/^ph-gb/, 'https://github.com/OpenLMLab/GAOKAO-Bench', '原题：GAOKAO-Bench 开源题库（Apache-2.0），解析为本站改写'],
+  [/^ph-hn/, 'https://github.com/LightYourJourney/gaokao-physics-latex', '原题：湖南高考物理开源整理（CC BY 4.0），解析为本站改写'],
+  [/#/, 'https://github.com/DxAThing/Gaokao-Math-Problems-Compilation', '原题与解析：开源高考题库（CC BY-SA 4.0）'],
+];
 function Teacher({ item }) {
+  const src = String(item.id || '').includes('#') ? SRC.find(r => r[0].test(item.id))?.slice(1) : null;
   const rows = [['套路', (item.mnames || []).join('；')], ['思路', item.pat], ['易错', item.trap], ['快法', item.fast]].filter(r => r[1]);
   return (
     <div className="teach">
       {rows.map(([k, v]) => <div key={k} className="teach-r"><span className="teach-k">{k}</span><Rich inline text={v} /></div>)}
-      {String(item.id || '').includes('#') && <a className="teach-src" href="https://github.com/DxAThing/Gaokao-Math-Problems-Compilation" target="_blank" rel="noreferrer">原题与解析：开源高考题库（CC BY-SA 4.0）</a>}
+      {src && <a className="teach-src" href={src[0]} target="_blank" rel="noreferrer">{src[1]}</a>}
     </div>
   );
 }

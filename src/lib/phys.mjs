@@ -126,14 +126,14 @@ export function numTol(ans, item = {}) {
   const a = evalNum(ans), t = normInput(ans);
   if (item.tol != null) return Math.abs(a) * item.tol;
   if (item.sig) { const e = Math.floor(Math.log10(Math.abs(a) || 1)); return 0.55 * 10 ** (e - item.sig + 1); }
-  if (lit(t) && sigDigits(t) <= 3) return Math.abs(a) * 0.002 + 1e-12;
-  return Math.abs(a) * 0.01 + 1e-12;
+  if (lit(t) && sigDigits(t) <= 3) return Math.abs(a) * 0.002;
+  return Math.abs(a) * 0.01;
 }
 function numOk(ans, input, item) {
   const v = evalNum(input);
-  if (item.range) return v >= item.range[0] - 1e-9 && v <= item.range[1] + 1e-9;
+  if (item.range) { const e = 1e-9 * Math.max(Math.abs(item.range[0]), Math.abs(item.range[1])); return v >= item.range[0] - e && v <= item.range[1] + e; }
   const a = evalNum(ans);
-  return a === 0 ? Math.abs(v) < 1e-9 : Math.abs(v - a) <= numTol(ans, item);
+  return a === 0 ? Math.abs(v) < 1e-9 : Math.abs(v - a) <= numTol(ans, item) + 1e-9 * Math.abs(a);
 }
 function samples(vars, i) { const sc = {}; vars.forEach((v, j) => { const u = ((i * 0.618034 + j * 0.754878 + 0.37 + i * j * 0.13) % 1); sc[v] = ANGLE.test(v) ? 0.15 + 1.0 * u : 0.6 + 2.1 * u; }); return sc; }
 export function sameExpr(a, b, vars) {
@@ -207,7 +207,7 @@ export function physAnswer(item) {
 export function physKeys(item, grade = 10) {
   const vars = [...new Set([item, ...(item.parts || [])].flatMap(q => (q.vars || []).map(normVar)))];
   const hs = grade >= 10;
-  const base = hs ? ['-', '.', '/', '√', '^', '(', ')', '+', '×10ⁿ', 'π', 'sin', 'cos', 'tan'] : vars.length ? ['-', '.', '/', '^', '(', ')', '+', '×10ⁿ'] : ['-', '.', '/', '×10ⁿ'];
+  const base = hs ? ['-', '.', '/', '√', '^', '(', ')', '+', '×', '×10ⁿ', 'π', 'sin', 'cos', 'tan'] : vars.length ? ['-', '.', '/', '^', '(', ')', '+', '×', '×10ⁿ'] : ['-', '.', '/', '×10ⁿ'];
   return [...base, ...vars];
 }
 export const PHYS_BACK = /(\*10\^|ln\(|sin|cos|tan|[A-Za-zα-ωΔΦΩ]_\{[^{}]*\}'?|.)$/u;

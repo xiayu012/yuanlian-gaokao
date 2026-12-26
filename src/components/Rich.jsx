@@ -7,6 +7,8 @@ import { useMemo } from 'react';
 export function renderRich(src, inline = false) {
   const math = [], short = [];
   let s = String(src ?? '');
+  // 内容里直接画的图（物理例题）：整段先取出来，里面的引号、空行不能动
+  s = s.replace(/<svg[\s\S]*?<\/svg>/g, m => { math.push(`<span class="figure">${m}</span>`); short.push(true); return `@@M${math.length - 1}@@`; });
   s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { math.push(k(m, true)); short.push(false); return `@@M${math.length - 1}@@`; });
   s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); short.push(m.length <= 24); return `@@M${math.length - 1}@@`; });
   s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号

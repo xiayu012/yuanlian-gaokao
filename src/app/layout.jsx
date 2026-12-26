@@ -6,7 +6,7 @@ import DevPanel from '@/components/DevPanel';
 
 export const metadata = {
   title: '愿联高考',
-  description: '免费的数学自学工具，从小学一年级到高三。',
+  description: '免费的自学工具：数学、英语、语文、物理，从小学到高三。',
 };
 export const viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#ffffff' };
 

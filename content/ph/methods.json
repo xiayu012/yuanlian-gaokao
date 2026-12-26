@@ -1,0 +1,806 @@
+[
+{
+"id": "ph.kin.tape",
+"u": "phaa01",
+"b": 1,
+"name": "纸带、光电门、频闪照片求速度和加速度（逐差法）"
+},
+{
+"id": "ph.kin.concept",
+"u": "phaa01",
+"b": 1,
+"name": "位移、速度、加速度的矢量性与参考系判断"
+},
+{
+"id": "ph.kin.uniform",
+"u": "phaa02",
+"b": 1,
+"name": "匀变速直线运动基本公式选用"
+},
+{
+"id": "ph.kin.infer",
+"u": "phaa02",
+"b": 1,
+"name": "平均速度、中间时刻速度、相邻相等时间位移差推论"
+},
+{
+"id": "ph.kin.graph",
+"u": "phaa02",
+"b": 1,
+"name": "运动图像：斜率、面积、截距"
+},
+{
+"id": "ph.kin.multi",
+"u": "phaa02",
+"b": 1,
+"name": "多过程直线运动（加速—匀速—减速、刹车、反应时间）"
+},
+{
+"id": "ph.kin.chase",
+"u": "phaa02",
+"b": 2,
+"name": "追及相遇：速度相等是临界"
+},
+{
+"id": "ph.kin.free",
+"u": "phaa02",
+"b": 1,
+"name": "自由落体与竖直上抛"
+},
+{
+"id": "ph.st.hooke",
+"u": "phaa03",
+"b": 1,
+"name": "胡克定律与弹簧实验"
+},
+{
+"id": "ph.st.friction",
+"u": "phaa03",
+"b": 1,
+"name": "摩擦力的有无、方向与突变"
+},
+{
+"id": "ph.st.three",
+"u": "phaa03",
+"b": 1,
+"name": "共点力平衡：合成法、正交分解"
+},
+{
+"id": "ph.st.dynamic",
+"u": "phaa03",
+"b": 1,
+"name": "动态平衡：图解法、相似三角形"
+},
+{
+"id": "ph.st.whole",
+"u": "phaa03",
+"b": 1,
+"name": "整体法与隔离法求平衡"
+},
+{
+"id": "ph.st.extreme",
+"u": "phaa03",
+"b": 2,
+"name": "平衡中的临界与极值"
+},
+{
+"id": "ph.st.exp",
+"u": "phaa03",
+"b": 1,
+"name": "实验：力的平行四边形定则"
+},
+{
+"id": "ph.dyn.basic",
+"u": "phaa04",
+"b": 1,
+"name": "受力分析求加速度，两类动力学问题"
+},
+{
+"id": "ph.dyn.instant",
+"u": "phaa04",
+"b": 1,
+"name": "瞬时加速度：绳突变、弹簧不突变"
+},
+{
+"id": "ph.dyn.connect",
+"u": "phaa04",
+"b": 1,
+"name": "连接体：先整体后隔离"
+},
+{
+"id": "ph.dyn.belt",
+"u": "phaa04",
+"b": 2,
+"name": "传送带"
+},
+{
+"id": "ph.dyn.board",
+"u": "phaa04",
+"b": 2,
+"name": "板块模型：先判是否相对滑动"
+},
+{
+"id": "ph.dyn.graph",
+"u": "phaa04",
+"b": 2,
+"name": "a-F、a-t、F-t 图像求物理量"
+},
+{
+"id": "ph.dyn.weight",
+"u": "phaa04",
+"b": 1,
+"name": "超重与失重"
+},
+{
+"id": "ph.dyn.variable",
+"u": "phaa04",
+"b": 2,
+"name": "变力下的加速度变化与最大速度"
+},
+{
+"id": "ph.dyn.exp",
+"u": "phaa04",
+"b": 1,
+"name": "实验：探究加速度与力、质量的关系"
+},
+{
+"id": "ph.cur.compose",
+"u": "phab05",
+"b": 1,
+"name": "运动的合成与分解：小船过河、绳端速度"
+},
+{
+"id": "ph.cur.flat",
+"u": "phab05",
+"b": 1,
+"name": "平抛运动基本规律"
+},
+{
+"id": "ph.cur.slope",
+"u": "phab05",
+"b": 1,
+"name": "平抛与斜面、曲面结合"
+},
+{
+"id": "ph.cur.limit",
+"u": "phab05",
+"b": 2,
+"name": "平抛的临界与极值"
+},
+{
+"id": "ph.cur.oblique",
+"u": "phab05",
+"b": 2,
+"name": "斜抛运动"
+},
+{
+"id": "ph.cur.exp",
+"u": "phab05",
+"b": 1,
+"name": "实验：探究平抛运动"
+},
+{
+"id": "ph.cir.kin",
+"u": "phab06",
+"b": 1,
+"name": "线速度、角速度、周期与传动"
+},
+{
+"id": "ph.cir.level",
+"u": "phab06",
+"b": 1,
+"name": "水平面内匀速圆周：找向心力来源"
+},
+{
+"id": "ph.cir.critical",
+"u": "phab06",
+"b": 2,
+"name": "水平面内圆周运动的临界"
+},
+{
+"id": "ph.cir.vertical",
+"u": "phab06",
+"b": 1,
+"name": "竖直面内圆周：绳模型、杆模型"
+},
+{
+"id": "ph.cir.exp",
+"u": "phab06",
+"b": 1,
+"name": "实验：探究向心力大小"
+},
+{
+"id": "ph.gra.kepler",
+"u": "phab07",
+"b": 1,
+"name": "开普勒定律"
+},
+{
+"id": "ph.gra.mass",
+"u": "phab07",
+"b": 1,
+"name": "测天体质量、密度与重力加速度"
+},
+{
+"id": "ph.gra.compare",
+"u": "phab07",
+"b": 1,
+"name": "卫星 v、ω、T、a 比较"
+},
+{
+"id": "ph.gra.transfer",
+"u": "phab07",
+"b": 2,
+"name": "卫星变轨与能量"
+},
+{
+"id": "ph.gra.binary",
+"u": "phab07",
+"b": 3,
+"name": "双星、多星、追及相遇"
+},
+{
+"id": "ph.en.work",
+"u": "phab08",
+"b": 1,
+"name": "功与变力做功"
+},
+{
+"id": "ph.en.power",
+"u": "phab08",
+"b": 1,
+"name": "功率与机车启动"
+},
+{
+"id": "ph.en.ke",
+"u": "phab08",
+"b": 1,
+"name": "动能定理解单过程、多过程"
+},
+{
+"id": "ph.en.mech",
+"u": "phab08",
+"b": 1,
+"name": "单物体机械能守恒"
+},
+{
+"id": "ph.en.system",
+"u": "phab08",
+"b": 2,
+"name": "系统机械能守恒：绳、杆、弹簧连接"
+},
+{
+"id": "ph.en.relation",
+"u": "phab08",
+"b": 2,
+"name": "功能关系、摩擦生热 Q=fs相对"
+},
+{
+"id": "ph.en.graph",
+"u": "phab08",
+"b": 2,
+"name": "能量图像（E-x、E-h）斜率的意义"
+},
+{
+"id": "ph.en.exp",
+"u": "phab08",
+"b": 1,
+"name": "实验：验证机械能守恒、动能定理"
+},
+{
+"id": "ph.el.coulomb",
+"u": "phba09",
+"b": 1,
+"name": "库仑定律与带电体平衡"
+},
+{
+"id": "ph.el.super",
+"u": "phba09",
+"b": 1,
+"name": "电场叠加与对称"
+},
+{
+"id": "ph.el.static",
+"u": "phba09",
+"b": 1,
+"name": "静电感应、电荷守恒与元电荷"
+},
+{
+"id": "ph.el.line",
+"u": "phba10",
+"b": 1,
+"name": "电场线、等势面与轨迹判断"
+},
+{
+"id": "ph.el.energy",
+"u": "phba10",
+"b": 1,
+"name": "电势、电势能、电场力做功"
+},
+{
+"id": "ph.el.uniform",
+"u": "phba10",
+"b": 1,
+"name": "匀强电场 U=Ed 与等分法求电势"
+},
+{
+"id": "ph.el.graph",
+"u": "phba10",
+"b": 2,
+"name": "φ-x、E-x、Ep-x 图像"
+},
+{
+"id": "ph.el.cap",
+"u": "phba10",
+"b": 1,
+"name": "平行板电容器动态分析"
+},
+{
+"id": "ph.el.capexp",
+"u": "phba10",
+"b": 1,
+"name": "实验：观察电容器的充放电"
+},
+{
+"id": "ph.el.deflect",
+"u": "phba10",
+"b": 2,
+"name": "带电粒子加速与偏转"
+},
+{
+"id": "ph.el.straight",
+"u": "phba10",
+"b": 2,
+"name": "带电体在电场中的直线运动"
+},
+{
+"id": "ph.el.equiv",
+"u": "phba10",
+"b": 3,
+"name": "电场与重力场中的圆周运动、等效重力"
+},
+{
+"id": "ph.el.alter",
+"u": "phba10",
+"b": 3,
+"name": "带电粒子在交变电场中的运动"
+},
+{
+"id": "ph.cc.ohm",
+"u": "phba11",
+"b": 1,
+"name": "部分电路欧姆定律、电阻定律、串并联"
+},
+{
+"id": "ph.cc.read",
+"u": "phba11",
+"b": 1,
+"name": "游标卡尺、螺旋测微器、电表读数"
+},
+{
+"id": "ph.cc.va",
+"u": "phba11",
+"b": 1,
+"name": "伏安法测电阻：内外接、分压限流"
+},
+{
+"id": "ph.cc.meter",
+"u": "phba11",
+"b": 2,
+"name": "电表改装与电表内阻测量"
+},
+{
+"id": "ph.cc.rho",
+"u": "phba11",
+"b": 1,
+"name": "实验：测量金属丝电阻率"
+},
+{
+"id": "ph.cc.closed",
+"u": "phba12",
+"b": 1,
+"name": "闭合电路欧姆定律与动态分析"
+},
+{
+"id": "ph.cc.power",
+"u": "phba12",
+"b": 2,
+"name": "电源功率、效率与 U-I 图像"
+},
+{
+"id": "ph.cc.motor",
+"u": "phba12",
+"b": 1,
+"name": "非纯电阻电路"
+},
+{
+"id": "ph.cc.emf",
+"u": "phba12",
+"b": 1,
+"name": "实验：测电源电动势和内阻（含误差、图像）"
+},
+{
+"id": "ph.cc.multi",
+"u": "phba12",
+"b": 1,
+"name": "实验：多用电表（欧姆表原理）"
+},
+{
+"id": "ph.cc.new",
+"u": "phba12",
+"b": 3,
+"name": "电学创新实验：传感器、桥式、替代法"
+},
+{
+"id": "ph.mag.field",
+"u": "phba13",
+"b": 1,
+"name": "磁感线、安培定则、磁场叠加、磁通量"
+},
+{
+"id": "ph.mo.impulse",
+"u": "phca01",
+"b": 1,
+"name": "动量与动量定理求冲量、平均力"
+},
+{
+"id": "ph.mo.fluid",
+"u": "phca01",
+"b": 2,
+"name": "流体连续冲击"
+},
+{
+"id": "ph.mo.conserve",
+"u": "phca01",
+"b": 1,
+"name": "动量守恒条件与基本计算"
+},
+{
+"id": "ph.mo.elastic",
+"u": "phca01",
+"b": 1,
+"name": "弹性碰撞公式与能量"
+},
+{
+"id": "ph.mo.possible",
+"u": "phca01",
+"b": 2,
+"name": "碰撞的可能性与临界"
+},
+{
+"id": "ph.mo.bullet",
+"u": "phca01",
+"b": 2,
+"name": "子弹打木块、板块中的动量与能量"
+},
+{
+"id": "ph.mo.spring",
+"u": "phca01",
+"b": 2,
+"name": "弹簧连接体的动量与能量"
+},
+{
+"id": "ph.mo.multi",
+"u": "phca01",
+"b": 3,
+"name": "多次碰撞与递推"
+},
+{
+"id": "ph.mo.recoil",
+"u": "phca01",
+"b": 2,
+"name": "反冲、爆炸、人船模型"
+},
+{
+"id": "ph.mo.groove",
+"u": "phca01",
+"b": 2,
+"name": "滑块与曲面（槽）模型"
+},
+{
+"id": "ph.mo.combine",
+"u": "phca01",
+"b": 3,
+"name": "动量、能量、运动学多过程综合"
+},
+{
+"id": "ph.mo.exp",
+"u": "phca01",
+"b": 1,
+"name": "实验：验证动量守恒"
+},
+{
+"id": "ph.vib.shm",
+"u": "phca02",
+"b": 1,
+"name": "简谐运动：回复力、周期性、对称性、图像"
+},
+{
+"id": "ph.vib.pend",
+"u": "phca02",
+"b": 1,
+"name": "单摆与测 g 实验"
+},
+{
+"id": "ph.vib.force",
+"u": "phca02",
+"b": 1,
+"name": "受迫振动与共振"
+},
+{
+"id": "ph.wav.read",
+"u": "phca03",
+"b": 1,
+"name": "波形图：波长、周期、波速、质点振动方向"
+},
+{
+"id": "ph.wav.both",
+"u": "phca03",
+"b": 1,
+"name": "振动图像与波动图像结合"
+},
+{
+"id": "ph.wav.many",
+"u": "phca03",
+"b": 2,
+"name": "波的多解：双向、周期"
+},
+{
+"id": "ph.wav.inter",
+"u": "phca03",
+"b": 1,
+"name": "波的干涉、衍射、多普勒"
+},
+{
+"id": "ph.opt.refract",
+"u": "phca04",
+"b": 1,
+"name": "折射定律与几何光路"
+},
+{
+"id": "ph.opt.total",
+"u": "phca04",
+"b": 2,
+"name": "全反射与临界光线、光照面积、传播时间"
+},
+{
+"id": "ph.opt.color",
+"u": "phca04",
+"b": 1,
+"name": "不同色光的 n、v、λ、光子能量比较"
+},
+{
+"id": "ph.opt.wave",
+"u": "phca04",
+"b": 1,
+"name": "双缝干涉、薄膜干涉、衍射、偏振"
+},
+{
+"id": "ph.opt.exp",
+"u": "phca04",
+"b": 1,
+"name": "实验：测玻璃折射率、双缝干涉测波长"
+},
+{
+"id": "ph.mag.ampere",
+"u": "phcb01",
+"b": 1,
+"name": "安培力大小方向与平衡"
+},
+{
+"id": "ph.mag.lorentz",
+"u": "phcb01",
+"b": 1,
+"name": "洛伦兹力与匀强磁场圆周：r、T"
+},
+{
+"id": "ph.mag.bound",
+"u": "phcb01",
+"b": 2,
+"name": "有界磁场：找圆心、定半径、算时间"
+},
+{
+"id": "ph.mag.limit",
+"u": "phcb01",
+"b": 3,
+"name": "磁场临界、极值、磁聚焦、动态圆"
+},
+{
+"id": "ph.mag.combine",
+"u": "phcb01",
+"b": 2,
+"name": "电场、磁场组合场"
+},
+{
+"id": "ph.mag.super",
+"u": "phcb01",
+"b": 3,
+"name": "叠加场：速度选择器、霍尔效应、磁流体、配速法"
+},
+{
+"id": "ph.mag.device",
+"u": "phcb01",
+"b": 2,
+"name": "质谱仪、回旋加速器"
+},
+{
+"id": "ph.ind.lenz",
+"u": "phcb02",
+"b": 1,
+"name": "楞次定律、右手定则判方向"
+},
+{
+"id": "ph.ind.emf",
+"u": "phcb02",
+"b": 1,
+"name": "法拉第定律、动生感生电动势与电路"
+},
+{
+"id": "ph.ind.graph",
+"u": "phcb02",
+"b": 2,
+"name": "电磁感应图像"
+},
+{
+"id": "ph.ind.frame",
+"u": "phcb02",
+"b": 2,
+"name": "线框穿过磁场"
+},
+{
+"id": "ph.ind.rod",
+"u": "phcb02",
+"b": 2,
+"name": "单棒：收尾速度、动力学与能量"
+},
+{
+"id": "ph.ind.charge",
+"u": "phcb02",
+"b": 3,
+"name": "动量定理求电荷量、位移、时间"
+},
+{
+"id": "ph.ind.double",
+"u": "phcb02",
+"b": 3,
+"name": "双棒"
+},
+{
+"id": "ph.ind.eddy",
+"u": "phcb02",
+"b": 1,
+"name": "涡流、自感、电磁阻尼"
+},
+{
+"id": "ph.ac.value",
+"u": "phcb03",
+"b": 1,
+"name": "交变电流的产生、瞬时值、有效值"
+},
+{
+"id": "ph.ac.trans",
+"u": "phcb03",
+"b": 1,
+"name": "理想变压器与动态分析"
+},
+{
+"id": "ph.ac.line",
+"u": "phcb03",
+"b": 1,
+"name": "远距离输电"
+},
+{
+"id": "ph.ac.lc",
+"u": "phcb04",
+"b": 1,
+"name": "LC 振荡与电磁波谱"
+},
+{
+"id": "ph.cc.sensor",
+"u": "phcb05",
+"b": 1,
+"name": "传感器与控制电路"
+},
+{
+"id": "ph.th.mole",
+"u": "phcc01",
+"b": 1,
+"name": "分子动理论、油膜法、分子力与分子势能"
+},
+{
+"id": "ph.th.gaslaw",
+"u": "phcc02",
+"b": 1,
+"name": "气体实验定律与状态方程"
+},
+{
+"id": "ph.th.piston",
+"u": "phcc02",
+"b": 1,
+"name": "活塞、液柱：先求压强"
+},
+{
+"id": "ph.th.multi",
+"u": "phcc02",
+"b": 2,
+"name": "气体多过程与两部分气体关联"
+},
+{
+"id": "ph.th.vary",
+"u": "phcc02",
+"b": 2,
+"name": "变质量气体：充气、抽气、混合"
+},
+{
+"id": "ph.th.solid",
+"u": "phcc02",
+"b": 1,
+"name": "固体、液体、表面张力、浸润"
+},
+{
+"id": "ph.th.first",
+"u": "phcc03",
+"b": 1,
+"name": "热力学第一定律与气体图像"
+},
+{
+"id": "ph.th.second",
+"u": "phcc03",
+"b": 1,
+"name": "热力学第二定律与能量守恒"
+},
+{
+"id": "ph.atom.photo",
+"u": "phcc04",
+"b": 1,
+"name": "光电效应规律、方程与图像"
+},
+{
+"id": "ph.atom.level",
+"u": "phcc04",
+"b": 1,
+"name": "玻尔模型与能级跃迁"
+},
+{
+"id": "ph.atom.history",
+"u": "phcc04",
+"b": 1,
+"name": "原子结构、波粒二象性、物理学史"
+},
+{
+"id": "ph.atom.nuclear",
+"u": "phcc05",
+"b": 1,
+"name": "核反应方程、衰变、半衰期"
+},
+{
+"id": "ph.atom.energy",
+"u": "phcc05",
+"b": 1,
+"name": "结合能、质能方程与核能计算"
+},
+{
+"id": "ph.gen.unit",
+"u": "*",
+"b": 1,
+"name": "单位制、量纲、估算"
+},
+{
+"id": "ph.gen.extreme",
+"u": "*",
+"b": 2,
+"name": "函数与几何法求极值、临界"
+},
+{
+"id": "ph.gen.sym",
+"u": "*",
+"b": 2,
+"name": "对称、微元、类比、等效"
+},
+{
+"id": "ph.gen.info",
+"u": "*",
+"b": 2,
+"name": "新情境信息题：提取模型"
+}
+]

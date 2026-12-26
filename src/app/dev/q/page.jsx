@@ -4,13 +4,13 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Question } from '@/components/Practice';
 import { Loading } from '@/components/ui';
-import { useApp, loadUnit, loadReal, loadRealPaper } from '@/lib/store';
+import { useApp, loadUnit, loadReal, loadRealPaper, isPhId } from '@/lib/store';
 import { realKeys, realId } from '@/components/Drill';
 import { unitOf, indexGraph } from '@/lib/engine.mjs';
-import { pointKeys } from '@/lib/mathinput';
+import { keysFor } from '@/lib/mathinput';
 
 export default function DevQuestion() {
-  const { graph } = useApp() || {};
+  const { graph, phGraph } = useApp() || {};
   const router = useRouter();
   const [item, setItem] = useState(null);
   const [miss, setMiss] = useState(false);
@@ -19,10 +19,10 @@ export default function DevQuestion() {
     const pid = q.get('pid'), qid = q.get('qid'), slug = q.get('real');
     // 真高考题：/dev/q?real=<试卷>&q=<题号>
     if (slug) {
-      Promise.all([loadRealPaper(slug), loadReal()]).then(([P, R]) => {
+      Promise.all([loadRealPaper(slug), loadReal(isPhId(slug) ? 'ph' : '')]).then(([P, R]) => {
         const it = P.qs.find(x => String(x.q) === q.get('q')) || P.qs[0];
         const names = Object.fromEntries((R?.methods || []).map(m => [m.id, m.name]));
-        setItem({ ...it, id: realId(slug, it.q), real: 1, src: `${P.title} 第 ${it.q} 题`, mnames: (it.m || []).slice(0, 2).map(m => names[m]).filter(Boolean), keys: realKeys(it) });
+        setItem({ ...it, id: realId(slug, it.q), real: 1, src: it.src || `${P.title} 第 ${it.q} 题`, mnames: (it.m || []).slice(0, 2).map(m => names[m]).filter(Boolean), keys: realKeys(it) });
       }).catch(() => setMiss(true));
       return;
     }
@@ -31,12 +31,12 @@ export default function DevQuestion() {
       const p = ud.points.find(x => x.id === pid);
       const it = p && (p.questions.find(x => x.id === qid) || p.questions[0]);
       if (!it) { setMiss(true); return; }
-      setItem({ ...it, pid, keys: pointKeys(p) });
+      setItem({ ...it, pid, keys: keysFor(p, it) });
     }).catch(() => setMiss(true));
   }, []);
   if (miss) return <div className="center"><div className="ask">没有这道题</div></div>;
-  if (!item || !graph) return <Loading />;
-  const m = indexGraph(graph).byPoint[item.pid];
+  if (!item || !graph || (isPhId(item.pid) && !phGraph)) return <Loading />;
+  const m = indexGraph(isPhId(item.pid) ? phGraph : graph).byPoint[item.pid];
   const hs = item.real ? true : !!m && m.unit.grade >= 10;
   return (
     <Question item={item} onAnswer={() => {}} meta={{ hs, label: item.src || m?.title || '', pts: item.pts }}
