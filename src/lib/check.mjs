@@ -1,6 +1,7 @@
 // 判题：学生输入和标准答案按数值/代数等价比对（3/6 = 1/2 = 0.5，2√2 = √8，x+1 = 1+x）。
 import { create, all } from 'mathjs';
 const math = create(all, {});
+import { checkPhys, physAnswer } from './phys.mjs';
 import { parseSet, setsEqual, looksLikeIneq, ineqSetEqual, setToIneq } from './widgets.mjs';
 
 export function normalize(s) {
@@ -39,6 +40,7 @@ export function checkAnswer(item, input) {
       const a = [...(input || [])].map(Number).sort((x, y) => x - y), b = [...(item.answer || [])].map(Number).sort((x, y) => x - y);
       return a.length === b.length && a.every((v, i) => v === b[i]);
     }
+    if (item.ph) return checkPhys(item, input); // 物理题：带容差的数、含物理量字母的式子
     const kind = item.answerKind || 'number';
     // 答案不唯一：用条件代入检验（accept 是 mathjs 布尔式，变量 v；多空时 v1、v2…）
     if (item.accept) {
@@ -88,6 +90,7 @@ export function checkAnswer(item, input) {
 export function displayAnswer(item) {
   if (item.type === 'choice') return String.fromCharCode(65 + item.answer);
   if (item.type === 'multi') return [...(item.answer || [])].sort((x, y) => x - y).map(i => String.fromCharCode(65 + i)).join('');
+  if (item.ph) return physAnswer(item);
   if (item.accept && item.answerExample) return String(item.answerExample);
   if (item.answerKind === 'interval' && item.ineqVar) return setToIneq(parseSet(String(item.answer)), item.ineqVar);
   if (item.answerKind === 'interval') return String(item.answer).replace(/inf/g, '∞');

@@ -1,0 +1,1851 @@
+[
+ {
+  "id": "ph8a01",
+  "grade": 8,
+  "term": "上",
+  "title": "机械运动",
+  "hours": 5,
+  "prereq": [],
+  "gaokao": 0.0,
+  "seq": 0,
+  "points": [
+   {
+    "id": "ph8a01p01",
+    "title": "长度和时间的测量"
+   },
+   {
+    "id": "ph8a01p02",
+    "title": "运动的描述：参照物"
+   },
+   {
+    "id": "ph8a01p03",
+    "title": "速度：比较运动的快慢"
+   },
+   {
+    "id": "ph8a01p04",
+    "title": "平均速度的测量"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8a02",
+  "grade": 8,
+  "term": "上",
+  "title": "声现象",
+  "hours": 4,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.0,
+  "seq": 1,
+  "points": [
+   {
+    "id": "ph8a02p01",
+    "title": "声音的产生与传播"
+   },
+   {
+    "id": "ph8a02p02",
+    "title": "声音的特性：音调、响度、音色"
+   },
+   {
+    "id": "ph8a02p03",
+    "title": "声的利用与噪声控制"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8a03",
+  "grade": 8,
+  "term": "上",
+  "title": "物态变化",
+  "hours": 6,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.0,
+  "seq": 2,
+  "points": [
+   {
+    "id": "ph8a03p01",
+    "title": "温度与温度计"
+   },
+   {
+    "id": "ph8a03p02",
+    "title": "熔化和凝固"
+   },
+   {
+    "id": "ph8a03p03",
+    "title": "汽化和液化"
+   },
+   {
+    "id": "ph8a03p04",
+    "title": "升华和凝华"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8a04",
+  "grade": 8,
+  "term": "上",
+  "title": "光现象",
+  "hours": 6,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.0,
+  "seq": 3,
+  "points": [
+   {
+    "id": "ph8a04p01",
+    "title": "光的直线传播"
+   },
+   {
+    "id": "ph8a04p02",
+    "title": "光的反射"
+   },
+   {
+    "id": "ph8a04p03",
+    "title": "平面镜成像"
+   },
+   {
+    "id": "ph8a04p04",
+    "title": "光的折射与色散"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8a05",
+  "grade": 8,
+  "term": "上",
+  "title": "透镜及其应用",
+  "hours": 6,
+  "prereq": [
+   "ph8a04"
+  ],
+  "gaokao": 0.0,
+  "seq": 4,
+  "points": [
+   {
+    "id": "ph8a05p01",
+    "title": "凸透镜和凹透镜"
+   },
+   {
+    "id": "ph8a05p02",
+    "title": "凸透镜成像的规律"
+   },
+   {
+    "id": "ph8a05p03",
+    "title": "照相机、投影仪、放大镜"
+   },
+   {
+    "id": "ph8a05p04",
+    "title": "眼睛和眼镜"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8a06",
+  "grade": 8,
+  "term": "上",
+  "title": "质量与密度",
+  "hours": 5,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.0,
+  "seq": 5,
+  "points": [
+   {
+    "id": "ph8a06p01",
+    "title": "质量及天平的使用"
+   },
+   {
+    "id": "ph8a06p02",
+    "title": "密度"
+   },
+   {
+    "id": "ph8a06p03",
+    "title": "测量物质的密度"
+   },
+   {
+    "id": "ph8a06p04",
+    "title": "密度的应用"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b07",
+  "grade": 8,
+  "term": "下",
+  "title": "力",
+  "hours": 5,
+  "prereq": [
+   "ph8a06"
+  ],
+  "gaokao": 0.0,
+  "seq": 6,
+  "points": [
+   {
+    "id": "ph8b07p01",
+    "title": "力：作用效果与示意图"
+   },
+   {
+    "id": "ph8b07p02",
+    "title": "弹力与弹簧测力计"
+   },
+   {
+    "id": "ph8b07p03",
+    "title": "重力"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b08",
+  "grade": 8,
+  "term": "下",
+  "title": "运动和力",
+  "hours": 5,
+  "prereq": [
+   "ph8b07"
+  ],
+  "gaokao": 0.0,
+  "seq": 7,
+  "points": [
+   {
+    "id": "ph8b08p01",
+    "title": "牛顿第一定律与惯性"
+   },
+   {
+    "id": "ph8b08p02",
+    "title": "二力平衡"
+   },
+   {
+    "id": "ph8b08p03",
+    "title": "摩擦力"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b09",
+  "grade": 8,
+  "term": "下",
+  "title": "压强",
+  "hours": 7,
+  "prereq": [
+   "ph8b08"
+  ],
+  "gaokao": 0.0,
+  "seq": 8,
+  "points": [
+   {
+    "id": "ph8b09p01",
+    "title": "压强"
+   },
+   {
+    "id": "ph8b09p02",
+    "title": "液体的压强"
+   },
+   {
+    "id": "ph8b09p03",
+    "title": "大气压强"
+   },
+   {
+    "id": "ph8b09p04",
+    "title": "流体压强与流速"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b10",
+  "grade": 8,
+  "term": "下",
+  "title": "浮力",
+  "hours": 6,
+  "prereq": [
+   "ph8b09"
+  ],
+  "gaokao": 0.0,
+  "seq": 9,
+  "points": [
+   {
+    "id": "ph8b10p01",
+    "title": "浮力及其测量"
+   },
+   {
+    "id": "ph8b10p02",
+    "title": "阿基米德原理"
+   },
+   {
+    "id": "ph8b10p03",
+    "title": "物体的浮沉条件及应用"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b11",
+  "grade": 8,
+  "term": "下",
+  "title": "功和机械能",
+  "hours": 5,
+  "prereq": [
+   "ph8b08"
+  ],
+  "gaokao": 0.0,
+  "seq": 10,
+  "points": [
+   {
+    "id": "ph8b11p01",
+    "title": "功"
+   },
+   {
+    "id": "ph8b11p02",
+    "title": "功率"
+   },
+   {
+    "id": "ph8b11p03",
+    "title": "动能和势能"
+   },
+   {
+    "id": "ph8b11p04",
+    "title": "机械能及其转化"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph8b12",
+  "grade": 8,
+  "term": "下",
+  "title": "简单机械",
+  "hours": 6,
+  "prereq": [
+   "ph8b11"
+  ],
+  "gaokao": 0.0,
+  "seq": 11,
+  "points": [
+   {
+    "id": "ph8b12p01",
+    "title": "杠杆"
+   },
+   {
+    "id": "ph8b12p02",
+    "title": "滑轮"
+   },
+   {
+    "id": "ph8b12p03",
+    "title": "机械效率"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a13",
+  "grade": 9,
+  "term": "上",
+  "title": "内能",
+  "hours": 5,
+  "prereq": [
+   "ph8a03",
+   "ph8b11"
+  ],
+  "gaokao": 0.0,
+  "seq": 12,
+  "points": [
+   {
+    "id": "ph9a13p01",
+    "title": "分子热运动"
+   },
+   {
+    "id": "ph9a13p02",
+    "title": "内能"
+   },
+   {
+    "id": "ph9a13p03",
+    "title": "比热容"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a14",
+  "grade": 9,
+  "term": "上",
+  "title": "内能的利用",
+  "hours": 4,
+  "prereq": [
+   "ph9a13"
+  ],
+  "gaokao": 0.0,
+  "seq": 13,
+  "points": [
+   {
+    "id": "ph9a14p01",
+    "title": "热机"
+   },
+   {
+    "id": "ph9a14p02",
+    "title": "热机的效率与热值"
+   },
+   {
+    "id": "ph9a14p03",
+    "title": "能量的转化和守恒"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a15",
+  "grade": 9,
+  "term": "上",
+  "title": "电流和电路",
+  "hours": 6,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.0,
+  "seq": 14,
+  "points": [
+   {
+    "id": "ph9a15p01",
+    "title": "两种电荷"
+   },
+   {
+    "id": "ph9a15p02",
+    "title": "电流和电路"
+   },
+   {
+    "id": "ph9a15p03",
+    "title": "串联和并联"
+   },
+   {
+    "id": "ph9a15p04",
+    "title": "电流的测量与规律"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a16",
+  "grade": 9,
+  "term": "上",
+  "title": "电压 电阻",
+  "hours": 5,
+  "prereq": [
+   "ph9a15"
+  ],
+  "gaokao": 0.0,
+  "seq": 15,
+  "points": [
+   {
+    "id": "ph9a16p01",
+    "title": "电压"
+   },
+   {
+    "id": "ph9a16p02",
+    "title": "串、并联电路的电压规律"
+   },
+   {
+    "id": "ph9a16p03",
+    "title": "电阻"
+   },
+   {
+    "id": "ph9a16p04",
+    "title": "变阻器"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a17",
+  "grade": 9,
+  "term": "上",
+  "title": "欧姆定律",
+  "hours": 7,
+  "prereq": [
+   "ph9a16"
+  ],
+  "gaokao": 0.0,
+  "seq": 16,
+  "points": [
+   {
+    "id": "ph9a17p01",
+    "title": "电流与电压和电阻的关系"
+   },
+   {
+    "id": "ph9a17p02",
+    "title": "欧姆定律"
+   },
+   {
+    "id": "ph9a17p03",
+    "title": "电阻的测量"
+   },
+   {
+    "id": "ph9a17p04",
+    "title": "欧姆定律在串、并联电路中的应用"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a18",
+  "grade": 9,
+  "term": "上",
+  "title": "电功率",
+  "hours": 7,
+  "prereq": [
+   "ph9a17"
+  ],
+  "gaokao": 0.0,
+  "seq": 17,
+  "points": [
+   {
+    "id": "ph9a18p01",
+    "title": "电能 电功"
+   },
+   {
+    "id": "ph9a18p02",
+    "title": "电功率"
+   },
+   {
+    "id": "ph9a18p03",
+    "title": "测量小灯泡的电功率"
+   },
+   {
+    "id": "ph9a18p04",
+    "title": "焦耳定律"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9a19",
+  "grade": 9,
+  "term": "上",
+  "title": "生活用电",
+  "hours": 3,
+  "prereq": [
+   "ph9a18"
+  ],
+  "gaokao": 0.0,
+  "seq": 18,
+  "points": [
+   {
+    "id": "ph9a19p01",
+    "title": "家庭电路"
+   },
+   {
+    "id": "ph9a19p02",
+    "title": "家庭电路中电流过大的原因"
+   },
+   {
+    "id": "ph9a19p03",
+    "title": "安全用电"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9b20",
+  "grade": 9,
+  "term": "下",
+  "title": "电与磁",
+  "hours": 7,
+  "prereq": [
+   "ph9a15"
+  ],
+  "gaokao": 0.0,
+  "seq": 19,
+  "points": [
+   {
+    "id": "ph9b20p01",
+    "title": "磁现象 磁场"
+   },
+   {
+    "id": "ph9b20p02",
+    "title": "电生磁"
+   },
+   {
+    "id": "ph9b20p03",
+    "title": "电磁铁 电磁继电器"
+   },
+   {
+    "id": "ph9b20p04",
+    "title": "电动机"
+   },
+   {
+    "id": "ph9b20p05",
+    "title": "磁生电"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9b21",
+  "grade": 9,
+  "term": "下",
+  "title": "信息的传递",
+  "hours": 2,
+  "prereq": [
+   "ph9b20"
+  ],
+  "gaokao": 0.0,
+  "seq": 20,
+  "points": [
+   {
+    "id": "ph9b21p01",
+    "title": "电话与电磁波"
+   },
+   {
+    "id": "ph9b21p02",
+    "title": "广播、电视、移动通信与网络"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "ph9b22",
+  "grade": 9,
+  "term": "下",
+  "title": "能源与可持续发展",
+  "hours": 2,
+  "prereq": [
+   "ph9a14"
+  ],
+  "gaokao": 0.0,
+  "seq": 21,
+  "points": [
+   {
+    "id": "ph9b22p01",
+    "title": "能源与核能"
+   },
+   {
+    "id": "ph9b22p02",
+    "title": "太阳能与可持续发展"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phaa01",
+  "grade": 10,
+  "term": "上",
+  "title": "运动的描述",
+  "hours": 5,
+  "prereq": [
+   "ph8a01"
+  ],
+  "gaokao": 0.8,
+  "seq": 22,
+  "points": [
+   {
+    "id": "phaa01p01",
+    "title": "质点 参考系"
+   },
+   {
+    "id": "phaa01p02",
+    "title": "时间 位移"
+   },
+   {
+    "id": "phaa01p03",
+    "title": "位置变化快慢的描述：速度"
+   },
+   {
+    "id": "phaa01p04",
+    "title": "速度变化快慢的描述：加速度"
+   }
+  ],
+  "types": [
+   {
+    "id": "phaa01t01",
+    "title": "纸带与光电门：求速度和加速度",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phaa02",
+  "grade": 10,
+  "term": "上",
+  "title": "匀变速直线运动的研究",
+  "hours": 8,
+  "prereq": [
+   "phaa01"
+  ],
+  "gaokao": 3.9,
+  "seq": 23,
+  "points": [
+   {
+    "id": "phaa02p01",
+    "title": "匀变速直线运动的速度与时间的关系"
+   },
+   {
+    "id": "phaa02p02",
+    "title": "匀变速直线运动的位移与时间的关系"
+   },
+   {
+    "id": "phaa02p03",
+    "title": "速度与位移的关系及推论"
+   },
+   {
+    "id": "phaa02p04",
+    "title": "自由落体与竖直上抛"
+   }
+  ],
+  "types": [
+   {
+    "id": "phaa02t01",
+    "title": "运动图像：看斜率和面积",
+    "band": 1
+   },
+   {
+    "id": "phaa02t02",
+    "title": "多过程运动与刹车问题",
+    "band": 1
+   },
+   {
+    "id": "phaa02t03",
+    "title": "追及相遇",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phaa03",
+  "grade": 10,
+  "term": "上",
+  "title": "相互作用——力",
+  "hours": 9,
+  "prereq": [
+   "phaa02",
+   "ph8b07"
+  ],
+  "gaokao": 3.1,
+  "seq": 24,
+  "points": [
+   {
+    "id": "phaa03p01",
+    "title": "重力与弹力 胡克定律"
+   },
+   {
+    "id": "phaa03p02",
+    "title": "摩擦力"
+   },
+   {
+    "id": "phaa03p03",
+    "title": "牛顿第三定律与受力分析"
+   },
+   {
+    "id": "phaa03p04",
+    "title": "力的合成和分解"
+   },
+   {
+    "id": "phaa03p05",
+    "title": "共点力的平衡"
+   }
+  ],
+  "types": [
+   {
+    "id": "phaa03t01",
+    "title": "动态平衡：图解法与相似三角形",
+    "band": 1
+   },
+   {
+    "id": "phaa03t02",
+    "title": "整体法与隔离法求平衡",
+    "band": 1
+   },
+   {
+    "id": "phaa03t03",
+    "title": "平衡中的临界与极值",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phaa04",
+  "grade": 10,
+  "term": "上",
+  "title": "运动和力的关系",
+  "hours": 10,
+  "prereq": [
+   "phaa03"
+  ],
+  "gaokao": 7.0,
+  "seq": 25,
+  "points": [
+   {
+    "id": "phaa04p01",
+    "title": "牛顿第一定律"
+   },
+   {
+    "id": "phaa04p02",
+    "title": "实验：加速度与力、质量的关系"
+   },
+   {
+    "id": "phaa04p03",
+    "title": "牛顿第二定律"
+   },
+   {
+    "id": "phaa04p04",
+    "title": "牛顿运动定律的应用"
+   },
+   {
+    "id": "phaa04p05",
+    "title": "超重和失重"
+   }
+  ],
+  "types": [
+   {
+    "id": "phaa04t01",
+    "title": "瞬时加速度：绳和弹簧",
+    "band": 1
+   },
+   {
+    "id": "phaa04t02",
+    "title": "连接体问题",
+    "band": 1
+   },
+   {
+    "id": "phaa04t03",
+    "title": "传送带",
+    "band": 2
+   },
+   {
+    "id": "phaa04t04",
+    "title": "板块模型",
+    "band": 2
+   },
+   {
+    "id": "phaa04t05",
+    "title": "牛顿第二定律图像问题",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phab05",
+  "grade": 10,
+  "term": "下",
+  "title": "抛体运动",
+  "hours": 7,
+  "prereq": [
+   "phaa04"
+  ],
+  "gaokao": 3.9,
+  "seq": 26,
+  "points": [
+   {
+    "id": "phab05p01",
+    "title": "曲线运动"
+   },
+   {
+    "id": "phab05p02",
+    "title": "运动的合成与分解"
+   },
+   {
+    "id": "phab05p03",
+    "title": "平抛运动的规律"
+   },
+   {
+    "id": "phab05p04",
+    "title": "实验：探究平抛运动的特点"
+   },
+   {
+    "id": "phab05p05",
+    "title": "斜抛运动"
+   }
+  ],
+  "types": [
+   {
+    "id": "phab05t01",
+    "title": "平抛与斜面、曲面结合",
+    "band": 1
+   },
+   {
+    "id": "phab05t02",
+    "title": "平抛的临界与极值",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phab06",
+  "grade": 10,
+  "term": "下",
+  "title": "圆周运动",
+  "hours": 6,
+  "prereq": [
+   "phab05"
+  ],
+  "gaokao": 3.1,
+  "seq": 27,
+  "points": [
+   {
+    "id": "phab06p01",
+    "title": "圆周运动的描述"
+   },
+   {
+    "id": "phab06p02",
+    "title": "向心力"
+   },
+   {
+    "id": "phab06p03",
+    "title": "向心加速度"
+   },
+   {
+    "id": "phab06p04",
+    "title": "生活中的圆周运动"
+   }
+  ],
+  "types": [
+   {
+    "id": "phab06t01",
+    "title": "水平面内圆周运动的临界",
+    "band": 2
+   },
+   {
+    "id": "phab06t02",
+    "title": "竖直面内圆周运动：绳和杆模型",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phab07",
+  "grade": 10,
+  "term": "下",
+  "title": "万有引力与宇宙航行",
+  "hours": 7,
+  "prereq": [
+   "phab06"
+  ],
+  "gaokao": 3.9,
+  "seq": 28,
+  "points": [
+   {
+    "id": "phab07p01",
+    "title": "行星的运动：开普勒定律"
+   },
+   {
+    "id": "phab07p02",
+    "title": "万有引力定律"
+   },
+   {
+    "id": "phab07p03",
+    "title": "万有引力理论的成就：测质量"
+   },
+   {
+    "id": "phab07p04",
+    "title": "宇宙航行"
+   }
+  ],
+  "types": [
+   {
+    "id": "phab07t01",
+    "title": "卫星各量比较",
+    "band": 1
+   },
+   {
+    "id": "phab07t02",
+    "title": "卫星变轨与能量",
+    "band": 2
+   },
+   {
+    "id": "phab07t03",
+    "title": "双星与多星",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phab08",
+  "grade": 10,
+  "term": "下",
+  "title": "机械能守恒定律",
+  "hours": 10,
+  "prereq": [
+   "phab07"
+  ],
+  "gaokao": 7.8,
+  "seq": 29,
+  "points": [
+   {
+    "id": "phab08p01",
+    "title": "功"
+   },
+   {
+    "id": "phab08p02",
+    "title": "功率"
+   },
+   {
+    "id": "phab08p03",
+    "title": "重力势能与弹性势能"
+   },
+   {
+    "id": "phab08p04",
+    "title": "动能和动能定理"
+   },
+   {
+    "id": "phab08p05",
+    "title": "机械能守恒定律"
+   },
+   {
+    "id": "phab08p06",
+    "title": "实验：验证机械能守恒定律"
+   }
+  ],
+  "types": [
+   {
+    "id": "phab08t01",
+    "title": "机车启动",
+    "band": 1
+   },
+   {
+    "id": "phab08t02",
+    "title": "动能定理解多过程",
+    "band": 1
+   },
+   {
+    "id": "phab08t03",
+    "title": "系统机械能守恒：绳、杆、弹簧连接",
+    "band": 2
+   },
+   {
+    "id": "phab08t04",
+    "title": "功能关系与摩擦生热",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phba09",
+  "grade": 11,
+  "term": "上",
+  "title": "静电场及其应用",
+  "hours": 7,
+  "prereq": [
+   "phaa04",
+   "ph9a15"
+  ],
+  "gaokao": 3.9,
+  "seq": 30,
+  "points": [
+   {
+    "id": "phba09p01",
+    "title": "电荷"
+   },
+   {
+    "id": "phba09p02",
+    "title": "库仑定律"
+   },
+   {
+    "id": "phba09p03",
+    "title": "电场 电场强度"
+   },
+   {
+    "id": "phba09p04",
+    "title": "静电的防止与利用"
+   }
+  ],
+  "types": [
+   {
+    "id": "phba09t01",
+    "title": "电场叠加与对称",
+    "band": 1
+   },
+   {
+    "id": "phba09t02",
+    "title": "带电体的平衡",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phba10",
+  "grade": 11,
+  "term": "上",
+  "title": "静电场中的能量",
+  "hours": 9,
+  "prereq": [
+   "phba09",
+   "phab08"
+  ],
+  "gaokao": 5.4,
+  "seq": 31,
+  "points": [
+   {
+    "id": "phba10p01",
+    "title": "电势能和电势"
+   },
+   {
+    "id": "phba10p02",
+    "title": "电势差"
+   },
+   {
+    "id": "phba10p03",
+    "title": "电势差与电场强度的关系"
+   },
+   {
+    "id": "phba10p04",
+    "title": "电容器的电容"
+   },
+   {
+    "id": "phba10p05",
+    "title": "带电粒子在电场中的运动"
+   }
+  ],
+  "types": [
+   {
+    "id": "phba10t01",
+    "title": "电场线、等势面与轨迹判断",
+    "band": 1
+   },
+   {
+    "id": "phba10t02",
+    "title": "电场中的图像问题",
+    "band": 2
+   },
+   {
+    "id": "phba10t03",
+    "title": "带电粒子的偏转",
+    "band": 2
+   },
+   {
+    "id": "phba10t04",
+    "title": "等效重力场与电场中的能量",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phba11",
+  "grade": 11,
+  "term": "上",
+  "title": "电路及其应用",
+  "hours": 9,
+  "prereq": [
+   "ph9a18"
+  ],
+  "gaokao": 3.1,
+  "seq": 32,
+  "points": [
+   {
+    "id": "phba11p01",
+    "title": "电源和电流"
+   },
+   {
+    "id": "phba11p02",
+    "title": "导体的电阻"
+   },
+   {
+    "id": "phba11p03",
+    "title": "实验：游标卡尺、螺旋测微器和电表读数"
+   },
+   {
+    "id": "phba11p04",
+    "title": "串联电路和并联电路"
+   },
+   {
+    "id": "phba11p05",
+    "title": "实验：测量金属丝的电阻率"
+   }
+  ],
+  "types": [
+   {
+    "id": "phba11t01",
+    "title": "伏安法：内外接与分压限流",
+    "band": 1
+   },
+   {
+    "id": "phba11t02",
+    "title": "电表改装与内阻测量",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phba12",
+  "grade": 11,
+  "term": "上",
+  "title": "电能 能量守恒定律",
+  "hours": 8,
+  "prereq": [
+   "phba11"
+  ],
+  "gaokao": 3.9,
+  "seq": 33,
+  "points": [
+   {
+    "id": "phba12p01",
+    "title": "电路中的能量转化"
+   },
+   {
+    "id": "phba12p02",
+    "title": "闭合电路的欧姆定律"
+   },
+   {
+    "id": "phba12p03",
+    "title": "实验：电池电动势和内阻的测量"
+   },
+   {
+    "id": "phba12p04",
+    "title": "多用电表"
+   },
+   {
+    "id": "phba12p05",
+    "title": "能源与可持续发展"
+   }
+  ],
+  "types": [
+   {
+    "id": "phba12t01",
+    "title": "电路动态分析与故障",
+    "band": 1
+   },
+   {
+    "id": "phba12t02",
+    "title": "电源的 U-I 图像与功率",
+    "band": 2
+   },
+   {
+    "id": "phba12t03",
+    "title": "电学创新实验",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phba13",
+  "grade": 11,
+  "term": "上",
+  "title": "电磁感应与电磁波初步",
+  "hours": 4,
+  "prereq": [
+   "phba12",
+   "ph9b20"
+  ],
+  "gaokao": 0.8,
+  "seq": 34,
+  "points": [
+   {
+    "id": "phba13p01",
+    "title": "磁场 磁感线"
+   },
+   {
+    "id": "phba13p02",
+    "title": "磁感应强度 磁通量"
+   },
+   {
+    "id": "phba13p03",
+    "title": "电磁感应现象及应用"
+   },
+   {
+    "id": "phba13p04",
+    "title": "电磁波与能量量子化"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phca01",
+  "grade": 11,
+  "term": "上",
+  "title": "动量守恒定律",
+  "hours": 9,
+  "prereq": [
+   "phab08"
+  ],
+  "gaokao": 7.8,
+  "seq": 35,
+  "points": [
+   {
+    "id": "phca01p01",
+    "title": "动量"
+   },
+   {
+    "id": "phca01p02",
+    "title": "动量定理"
+   },
+   {
+    "id": "phca01p03",
+    "title": "动量守恒定律"
+   },
+   {
+    "id": "phca01p04",
+    "title": "实验：验证动量守恒定律"
+   },
+   {
+    "id": "phca01p05",
+    "title": "弹性碰撞和非弹性碰撞"
+   },
+   {
+    "id": "phca01p06",
+    "title": "反冲现象 火箭"
+   }
+  ],
+  "types": [
+   {
+    "id": "phca01t01",
+    "title": "流体与连续作用的冲力",
+    "band": 2
+   },
+   {
+    "id": "phca01t02",
+    "title": "碰撞的可能性与临界",
+    "band": 2
+   },
+   {
+    "id": "phca01t03",
+    "title": "子弹打木块与滑块木板",
+    "band": 2
+   },
+   {
+    "id": "phca01t04",
+    "title": "弹簧连接的碰撞",
+    "band": 2
+   },
+   {
+    "id": "phca01t05",
+    "title": "力学三大观点综合",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phca02",
+  "grade": 11,
+  "term": "上",
+  "title": "机械振动",
+  "hours": 6,
+  "prereq": [
+   "phab06"
+  ],
+  "gaokao": 1.6,
+  "seq": 36,
+  "points": [
+   {
+    "id": "phca02p01",
+    "title": "简谐运动"
+   },
+   {
+    "id": "phca02p02",
+    "title": "简谐运动的描述"
+   },
+   {
+    "id": "phca02p03",
+    "title": "简谐运动的回复力和能量"
+   },
+   {
+    "id": "phca02p04",
+    "title": "单摆"
+   },
+   {
+    "id": "phca02p05",
+    "title": "实验：用单摆测量重力加速度"
+   },
+   {
+    "id": "phca02p06",
+    "title": "受迫振动 共振"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phca03",
+  "grade": 11,
+  "term": "上",
+  "title": "机械波",
+  "hours": 6,
+  "prereq": [
+   "phca02"
+  ],
+  "gaokao": 3.1,
+  "seq": 37,
+  "points": [
+   {
+    "id": "phca03p01",
+    "title": "波的形成和描述"
+   },
+   {
+    "id": "phca03p02",
+    "title": "波的反射、折射和衍射"
+   },
+   {
+    "id": "phca03p03",
+    "title": "波的干涉"
+   },
+   {
+    "id": "phca03p04",
+    "title": "多普勒效应"
+   }
+  ],
+  "types": [
+   {
+    "id": "phca03t01",
+    "title": "振动图像与波动图像结合",
+    "band": 1
+   },
+   {
+    "id": "phca03t02",
+    "title": "波的多解问题",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phca04",
+  "grade": 11,
+  "term": "上",
+  "title": "光",
+  "hours": 8,
+  "prereq": [
+   "phca03",
+   "ph8a05"
+  ],
+  "gaokao": 5.4,
+  "seq": 38,
+  "points": [
+   {
+    "id": "phca04p01",
+    "title": "光的折射"
+   },
+   {
+    "id": "phca04p02",
+    "title": "实验：测量玻璃的折射率"
+   },
+   {
+    "id": "phca04p03",
+    "title": "全反射"
+   },
+   {
+    "id": "phca04p04",
+    "title": "光的干涉"
+   },
+   {
+    "id": "phca04p05",
+    "title": "实验：用双缝干涉测量光的波长"
+   },
+   {
+    "id": "phca04p06",
+    "title": "光的衍射 偏振 激光"
+   }
+  ],
+  "types": [
+   {
+    "id": "phca04t01",
+    "title": "折射与全反射的几何光路",
+    "band": 2
+   },
+   {
+    "id": "phca04t02",
+    "title": "不同色光的比较",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phcb01",
+  "grade": 11,
+  "term": "下",
+  "title": "安培力与洛伦兹力",
+  "hours": 9,
+  "prereq": [
+   "phba13",
+   "phba10"
+  ],
+  "gaokao": 7.8,
+  "seq": 39,
+  "points": [
+   {
+    "id": "phcb01p01",
+    "title": "磁场对通电导线的作用力"
+   },
+   {
+    "id": "phcb01p02",
+    "title": "磁场对运动电荷的作用力"
+   },
+   {
+    "id": "phcb01p03",
+    "title": "带电粒子在匀强磁场中的运动"
+   },
+   {
+    "id": "phcb01p04",
+    "title": "质谱仪与回旋加速器"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcb01t01",
+    "title": "安培力作用下的平衡与运动",
+    "band": 1
+   },
+   {
+    "id": "phcb01t02",
+    "title": "有界磁场：找圆心、求半径、定时间",
+    "band": 2
+   },
+   {
+    "id": "phcb01t03",
+    "title": "磁场中的临界与极值",
+    "band": 3
+   },
+   {
+    "id": "phcb01t04",
+    "title": "组合场",
+    "band": 2
+   },
+   {
+    "id": "phcb01t05",
+    "title": "叠加场与现代仪器",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phcb02",
+  "grade": 11,
+  "term": "下",
+  "title": "电磁感应",
+  "hours": 9,
+  "prereq": [
+   "phcb01"
+  ],
+  "gaokao": 7.8,
+  "seq": 40,
+  "points": [
+   {
+    "id": "phcb02p01",
+    "title": "楞次定律"
+   },
+   {
+    "id": "phcb02p02",
+    "title": "法拉第电磁感应定律"
+   },
+   {
+    "id": "phcb02p03",
+    "title": "涡流、电磁阻尼和电磁驱动"
+   },
+   {
+    "id": "phcb02p04",
+    "title": "互感和自感"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcb02t01",
+    "title": "电磁感应图像问题",
+    "band": 2
+   },
+   {
+    "id": "phcb02t02",
+    "title": "线框穿过磁场",
+    "band": 2
+   },
+   {
+    "id": "phcb02t03",
+    "title": "单棒：动力学与能量",
+    "band": 2
+   },
+   {
+    "id": "phcb02t04",
+    "title": "电磁感应与动量：电荷量法",
+    "band": 3
+   },
+   {
+    "id": "phcb02t05",
+    "title": "双棒",
+    "band": 3
+   }
+  ]
+ },
+ {
+  "id": "phcb03",
+  "grade": 11,
+  "term": "下",
+  "title": "交变电流",
+  "hours": 6,
+  "prereq": [
+   "phcb02"
+  ],
+  "gaokao": 3.1,
+  "seq": 41,
+  "points": [
+   {
+    "id": "phcb03p01",
+    "title": "交变电流"
+   },
+   {
+    "id": "phcb03p02",
+    "title": "交变电流的描述"
+   },
+   {
+    "id": "phcb03p03",
+    "title": "变压器"
+   },
+   {
+    "id": "phcb03p04",
+    "title": "电能的输送"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcb03t01",
+    "title": "变压器动态分析",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phcb04",
+  "grade": 11,
+  "term": "下",
+  "title": "电磁振荡与电磁波",
+  "hours": 3,
+  "prereq": [
+   "phcb03"
+  ],
+  "gaokao": 0.8,
+  "seq": 42,
+  "points": [
+   {
+    "id": "phcb04p01",
+    "title": "电磁振荡"
+   },
+   {
+    "id": "phcb04p02",
+    "title": "电磁场与电磁波"
+   },
+   {
+    "id": "phcb04p03",
+    "title": "无线电波的发射和接收 电磁波谱"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phcb05",
+  "grade": 11,
+  "term": "下",
+  "title": "传感器",
+  "hours": 3,
+  "prereq": [
+   "phba12"
+  ],
+  "gaokao": 0.8,
+  "seq": 43,
+  "points": [
+   {
+    "id": "phcb05p01",
+    "title": "认识传感器与常见敏感元件"
+   },
+   {
+    "id": "phcb05p02",
+    "title": "实验：利用传感器制作简单的自动控制装置"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phcc01",
+  "grade": 11,
+  "term": "下",
+  "title": "分子动理论",
+  "hours": 5,
+  "prereq": [
+   "ph9a13"
+  ],
+  "gaokao": 0.8,
+  "seq": 44,
+  "points": [
+   {
+    "id": "phcc01p01",
+    "title": "分子动理论的基本内容"
+   },
+   {
+    "id": "phcc01p02",
+    "title": "实验：用油膜法估测油酸分子的大小"
+   },
+   {
+    "id": "phcc01p03",
+    "title": "分子运动速率分布规律"
+   },
+   {
+    "id": "phcc01p04",
+    "title": "分子动能和分子势能"
+   }
+  ],
+  "types": []
+ },
+ {
+  "id": "phcc02",
+  "grade": 11,
+  "term": "下",
+  "title": "气体、固体和液体",
+  "hours": 7,
+  "prereq": [
+   "phcc01"
+  ],
+  "gaokao": 3.9,
+  "seq": 45,
+  "points": [
+   {
+    "id": "phcc02p01",
+    "title": "温度和温标"
+   },
+   {
+    "id": "phcc02p02",
+    "title": "气体的等温变化"
+   },
+   {
+    "id": "phcc02p03",
+    "title": "气体的等压变化和等容变化"
+   },
+   {
+    "id": "phcc02p04",
+    "title": "固体"
+   },
+   {
+    "id": "phcc02p05",
+    "title": "液体"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcc02t01",
+    "title": "液柱与活塞：求压强再列方程",
+    "band": 1
+   },
+   {
+    "id": "phcc02t02",
+    "title": "变质量气体：充气、抽气、漏气",
+    "band": 2
+   },
+   {
+    "id": "phcc02t03",
+    "title": "两部分气体关联",
+    "band": 2
+   }
+  ]
+ },
+ {
+  "id": "phcc03",
+  "grade": 11,
+  "term": "下",
+  "title": "热力学定律",
+  "hours": 4,
+  "prereq": [
+   "phcc02"
+  ],
+  "gaokao": 2.3,
+  "seq": 46,
+  "points": [
+   {
+    "id": "phcc03p01",
+    "title": "功、热和内能的改变"
+   },
+   {
+    "id": "phcc03p02",
+    "title": "热力学第一定律"
+   },
+   {
+    "id": "phcc03p03",
+    "title": "能量守恒与热力学第二定律"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcc03t01",
+    "title": "气体图像与热力学第一定律",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phcc04",
+  "grade": 11,
+  "term": "下",
+  "title": "原子结构和波粒二象性",
+  "hours": 7,
+  "prereq": [
+   "phba13"
+  ],
+  "gaokao": 3.1,
+  "seq": 47,
+  "points": [
+   {
+    "id": "phcc04p01",
+    "title": "普朗克黑体辐射理论"
+   },
+   {
+    "id": "phcc04p02",
+    "title": "光电效应"
+   },
+   {
+    "id": "phcc04p03",
+    "title": "原子的核式结构模型"
+   },
+   {
+    "id": "phcc04p04",
+    "title": "氢原子光谱和玻尔的原子模型"
+   },
+   {
+    "id": "phcc04p05",
+    "title": "粒子的波动性"
+   }
+  ],
+  "types": [
+   {
+    "id": "phcc04t01",
+    "title": "光电效应图像",
+    "band": 1
+   },
+   {
+    "id": "phcc04t02",
+    "title": "氢原子能级跃迁",
+    "band": 1
+   }
+  ]
+ },
+ {
+  "id": "phcc05",
+  "grade": 11,
+  "term": "下",
+  "title": "原子核",
+  "hours": 5,
+  "prereq": [
+   "phcc04"
+  ],
+  "gaokao": 1.6,
+  "seq": 48,
+  "points": [
+   {
+    "id": "phcc05p01",
+    "title": "原子核的组成"
+   },
+   {
+    "id": "phcc05p02",
+    "title": "放射性元素的衰变"
+   },
+   {
+    "id": "phcc05p03",
+    "title": "核力与结合能"
+   },
+   {
+    "id": "phcc05p04",
+    "title": "核裂变与核聚变"
+   }
+  ],
+  "types": []
+ }
+]
