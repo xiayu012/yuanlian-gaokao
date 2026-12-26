@@ -82,7 +82,7 @@ export function devPhState(graph, grade, now = nowMs()) {
   indexGraph(graph).order.forEach((p, i) => { if (p.kind === 'type' && p.band > 1) return; const k = 2 + (i * 7) % 3; s.pts[p.id] = { s: 'mastered', pL: 0.78 + (i * 13 % 20) / 100, n: 5, ok: 4, run: 2, last: now - 9 * DAY, masteredAt: now - (5 + i % 60) * DAY, rv: { k, due: now + (1 + (i * 11) % INTERVALS[k]) * DAY } }; });
   return s;
 }
-// k：test | next | lesson[:知识点] | review[:知识点] | redo | challenge | phase | drill[:方法] | paper | off
+// k：test | next | lesson[:知识点] | review[:知识点] | redo | challenge | phase | drill[:方法] | paper | paperend | off
 export function devForcePh(st, PH, k, now = nowMs()) {
   const [kind, arg] = [k.split(':')[0], k.split(':').slice(1).join(':')];
   if (kind === 'test') { st.ph = newState(now); return; }
@@ -94,5 +94,11 @@ export function devForcePh(st, PH, k, now = nowMs()) {
   const pid = byPoint[arg] ? arg : kind === 'lesson' ? nextLesson(sub, PH.graph)?.id : (learnt[learnt.length - 1] || order[0]).id;
   if (kind === 'drill') sub.force = { kind, mid: arg || PH.real?.methods.find(m => m.n1 > 3)?.id, why: 'new' };
   else if (kind === 'paper') { delete sub.paperRun; sub.force = { kind, phase: 3 }; }
+  else if (kind === 'paperend') { // 直接看整卷的出分页（模拟作答）
+    const P = [4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6, 9, 13, 15, 13], got = [4, 4, 0, 4, 4, 4, 5, 3, 0, 5, 4, 6, 9, 5, 0];
+    sub.paperRun = { t0: now - 73 * 60000, real: 'ph-hn2021', title: '2021 年湖南卷', qs: P.map((pts, i) => ({ real: 'ph-hn2021', q: i + 1, t: i < 6 ? 'choice' : i < 10 ? 'multi' : 'steps', pts, d: 3 })),
+      ans: got.map((pts, i) => ({ ok: pts === P[i] ? 1 : 0, pts, ms: (i < 10 ? 2.9 : 8) * 60000, skip: 0, at: now })) };
+    sub.force = { kind: 'paper', phase: 3 };
+  }
   else sub.force = { kind, pid, ...(kind === 'phase' ? { phase: 2 } : {}) };
 }
