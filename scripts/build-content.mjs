@@ -1,4 +1,5 @@
 // Bundle content/ into public/content/ for the app: graph.json (index) + u/<unit>.json (full) + r/<unit>.json (resources).
+import { parseRules } from '../src/lib/vidpick.mjs';
 import { mapLayout } from './map-layout.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -97,4 +98,6 @@ if (fs.existsSync(calcF)) { try { JSON.parse(fs.readFileSync(calcF, 'utf8')); fs
 // 知识图谱的节点位置和连线（地图页只画学生自己走到的那一片）
 graph.map = mapLayout(graph.units);
 fs.writeFileSync(path.join(out, 'graph.json'), JSON.stringify(graph));
+// 收视频用的挑选规则（每个知识点标题里要有什么、不能有什么）
+fs.writeFileSync(path.join(out, 'videos.json'), JSON.stringify(parseRules(fs.readFileSync(path.join(root, 'content/videos.txt'), 'utf8'))));
 console.log(`content: ${graph.units.length} units, ${np} points, ${nq} questions`);

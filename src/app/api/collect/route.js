@@ -3,15 +3,15 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { waitUntil } from '@vercel/functions';
 import { q, hasDB, kvGet } from '@/lib/db.server';
-import { session, sign, UA, lessonLike } from '@/lib/bili.server';
+import { session, sign, UA, lessonLike, checkVideo } from '@/lib/bili.server';
 import { videoFits } from '@/lib/vtitle.mjs';
-import { misfit, lessony } from '@/lib/vidpick.mjs';
+import { misfit, lessony, secondBest } from '@/lib/vidpick.mjs';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
 
-// 资源收集（维护用，需密钥）：在 B 站搜每个知识点的讲解视频，按口碑信号过滤、给默认排序；
-// 再找百度百科词条作为图文资源。只存链接，不存内容。结果存进独立库的 resources 表。
+// 资源收集（维护用，需密钥）：在 B 站搜每个知识点的讲解视频，按各点规则和口碑信号挑、给默认排序。
+// 只存链接，不存内容。结果存进独立库的 resources 表。
 const GRADE_Q = ['', '一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级', '高一', '高二', '高三'];
 const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, ' ').trim();
 const dur = s => String(s || '0').split(':').reduce((a, b) => a * 60 + (+b || 0), 0);
@@ -26,38 +26,7 @@ async function biliSearch(keyword) {
     danmaku: +v.video_review || 0, duration: dur(v.duration), pubdate: v.pubdate, tag: v.tag || '',
   }));
 }
-// 口碑过滤：播放量、收藏率、时长合理、标题和知识点相关
-function goodVideo(v, kws, pid) {
-  if (pid && !videoFits(v.title, pid)) return false;
-  if (v.duration < 120 || v.duration > 3 * 3600 || lessonLike(v.title, v.duration)) return false;
-  if (!relevant(v.title, kws)) return false;
-  const favRate = v.plays ? v.favs / v.plays : 0;
-  return v.plays >= 20000 || (v.plays >= 5000 && favRate >= 0.02);
-}
-// 相关：标题里出现知识点名，或某个搜索短语的头一个词（“鸡兔同笼 假设法”里的“鸡兔同笼”）
 const norm = s => String(s || '').replace(/[～~—–\-至到]/g, '~').replace(/\s+/g, '');
-const heads = kws => kws.map(k => String(k).split(/\s+/)[0]).filter(k => k.length >= 2 && !/^(一|二|三|四|五|六|七|八|九)年级$|^高[一二三]$|^人教|^数学(广角)?$|^物理$|^口算$|^小学|^初中|^高中/.test(k));
-// 只靠核心词对上时（“搭配”“路线图”“方阵”这类词别处也常用），标题里还得看得出是数学课
-const MATHY = /数学|物理|实验|年级|小学|初中|高中|高[一二三]|初[一二三]|奥数|人教|北师|苏教|口算|算术|计算|速算|讲解|精讲|例题|习题|真题|应用题|解题|题型|考点|知识点|课堂|课程|网课|公开课|优质课|动画|学霸|同步|预习|复习|期末|期中|中考|高考|向量|几何|函数|方程/;
-function relevant(title, kws) {
-  const t = norm(title);
-  if (kws.some(k => k && t.includes(norm(k)))) return true;
-  return MATHY.test(title) && heads(kws).some(h => t.includes(norm(h)));
-}
-const vscore = (v, kws) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) + (v.title.includes('人教') ? 0.5 : 0) + kws.filter(k => v.title.includes(k)).length * 0.3;
-
-async function baike(term) {
-  try {
-    const u = 'https://baike.baidu.com/item/' + encodeURIComponent(term);
-    const r = await fetch(u, { headers: { 'user-agent': UA, 'accept-language': 'zh-CN,zh;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(8000) });
-    if (r.status !== 200 || !/baike\.baidu\.com\/item\//.test(r.url)) return null;
-    const html = await r.text();
-    // 真词条页才收：要有正文/摘要，不能是“百科尚未收录”或搜索页
-    if (/尚未收录|百科尚未收录|search\/none/.test(html)) return null;
-    if (!/lemma|J-lemma-content|lemmaSummary|lemmaWgt|<meta name="description"/i.test(html)) return null;
-    return u;
-  } catch { return null; }
-}
 
 // 物理：按每个知识点自己的规则挑（标题必须讲的就是它），同一个视频可以给几个知识点用；播放量先严后宽
 async function collectPh(unit, rules, dead = {}, gap = 450, had = []) {
@@ -100,36 +69,56 @@ async function collectPh(unit, rules, dead = {}, gap = 450, had = []) {
   return { items, errors: errors.slice(0, 5) };
 }
 
-async function collectUnit(unit, dead = {}) {
-  const g = GRADE_Q[unit.grade], S = unit.id.startsWith('ph') ? '物理' : '数学';
-  const items = []; const errors = [];
-  const seen = new Set();
-  const add = (pid, v, kws) => {
-    if (seen.has(v.bvid) || dead[v.bvid]) return; seen.add(v.bvid);
-    items.push({ id: 'bv:' + v.bvid, pid, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
-      embed: `https://player.bilibili.com/player.html?isOutside=true&bvid=${v.bvid}&p=1&autoplay=0&danmaku=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
-      signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, score: vscore(v, kws) });
+// 数学：同样按每个知识点自己的规则挑，并且收的时候就问一遍能不能放；每个点凑够 need 个
+const mathStage = g => (g <= 6 ? '小学数学' : g <= 9 ? '初中数学' : '高中数学');
+async function collectMath(unit, rules, dead = {}, { gap = 350, need = 4, had = [], until = Infinity } = {}) {
+  const items = [], errors = [], cache = new Map(), bad = {}, playable = new Map();
+  const S = mathStage(unit.grade), G = unit.grade <= 9 ? GRADE_Q[unit.grade] + '数学' : S;
+  const wait = () => new Promise(x => setTimeout(x, gap));
+  const search = async q => {
+    if (cache.has(q)) return cache.get(q);
+    let r = [];
+    try { r = await biliSearch(q); } catch (e) { errors.push(String(e.message || e)); }
+    cache.set(q, r); await wait();
+    return r;
   };
+  const plays = async bv => {
+    if (dead[bv]) return false;
+    if (playable.has(bv)) return playable.get(bv);
+    let ok = null;
+    try { const c = await checkVideo(bv); ok = c.ok; if (!ok) bad[bv] = c.why; } catch (e) { errors.push('check ' + String(e.message || e)); }
+    playable.set(bv, ok); await wait();
+    return ok;
+  };
+  const okay = v => v.duration >= 120 && v.duration <= 2 * 3600 && !lessonLike(v.title, v.duration) && v.plays >= 200;
+  let next = null;
   for (const p of unit.points) {
-    const kws = [...new Set([p.title.replace(/[（(].*?[)）]/g, ''), ...(p.kw || [])])].filter(k => k.length >= 2).slice(0, 6);
-    const qs = [`人教版 ${g} ${S} ${p.title}`, `${p.title} ${g}${S} 讲解`, ...(p.kw || []).slice(0, 2)];
-    for (const q of qs) {
-      try { (await biliSearch(q)).filter(v => goodVideo(v, kws, p.id)).slice(0, 6).forEach(v => add(p.id, v, kws)); }
-      catch (e) { errors.push(String(e.message || e)); }
-      await new Promise(r => setTimeout(r, 700));
+    if (Date.now() > until) { next = p.id; break; }
+    const rule = rules[p.id], got = new Map(), seen = new Set();
+    // 已经挑好、还能放的留着；原来只挂在单元上的，讲的是这个点就归到这个点
+    const kept = had.filter(i => (i.pid === p.id || !i.pid) && i.id?.startsWith('bv:') && !dead[i.id.slice(3)] && !misfit(i.title, p.id, rule) && !seen.has(i.id) && seen.add(i.id));
+    const mine = [];
+    for (const i of kept.sort((a, b) => (a.pid ? 0 : 1) - (b.pid ? 0 : 1) || (a.rank ?? 99) - (b.rank ?? 99))) if ((i.pid || mine.length < need) && (await plays(i.id.slice(3))) !== false) mine.push({ ...i, pid: p.id });
+    if (mine.length < need) {
+      const t = p.title.replace(/[（(].*?[)）]/g, '').replace(/[：:$]/g, ' ');
+      const qs = [...new Set([...(rule?.q || []), `${t} ${G}`, ...(p.kw || []).map(k => (/年级|数学|高考|奥数/.test(k) ? k : `${k} ${G}`))])].slice(0, 5);
+      const enough = () => [...got.values()].filter(x => x.v.plays >= 3000 && !secondBest(x.v.title)).length >= need * 2;
+      for (const q of qs) {
+        (await search(q)).forEach((v, i) => { if (okay(v) && !seen.has('bv:' + v.bvid) && !misfit(v.title, p.id, rule)) { const o = got.get(v.bvid); if (!o || o.pos > i) got.set(v.bvid, { v, pos: i }); } });
+        if (enough()) break;
+      }
+      const score = ({ v, pos }) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) - pos * 0.05 + (lessony(v.title) ? 0 : -1.2) + (norm(v.title).includes(norm(t)) ? 1 : 0)
+        - secondBest(v.title) - (v.plays < 3000 ? 0.8 : 0) - (v.duration > 3000 ? 0.5 : 0) + (v.title.includes('人教') ? 0.3 : 0);
+      for (const { v } of [...got.values()].sort((a, b) => score(b) - score(a)).slice(0, need * 3)) {
+        if (mine.length >= need) break;
+        if (await plays(v.bvid)) mine.push({ id: 'bv:' + v.bvid, pid: p.id, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
+          embed: `https://player.bilibili.com/player.html?isOutside=true&bvid=${v.bvid}&p=1&autoplay=0&danmaku=0&high_quality=1`, source: '哔哩哔哩', author: v.author,
+          signals: { plays: v.plays, favs: v.favs, likes: v.likes, danmaku: v.danmaku, duration: v.duration, pubdate: v.pubdate }, fresh: true });
+      }
     }
-    for (const term of kws.filter(k => !/\s/.test(k)).slice(0, 3)) {
-      const u = await baike(term);
-      if (u && !seen.has(u)) { seen.add(u); items.push({ id: 'bk:' + term, pid: p.id, type: 'text', title: `${term}（百度百科）`, url: u, embed: null, source: '百度百科', author: '', signals: {}, score: 4 }); }
-    }
+    mine.forEach((i, k) => items.push({ ...i, rank: k + 1 }));
   }
-  try { (await biliSearch(`人教版 ${g} ${S} ${unit.title}`)).filter(v => goodVideo(v, [unit.title.replace(/[（(].*?[)）]/g, '')], unit.points?.[0]?.id || unit.id + 'p01')).slice(0, 5).forEach(v => add(null, v, [unit.title])); }
-  catch (e) { errors.push(String(e.message || e)); }
-  // 默认排序：每个知识点内按口碑分数
-  const by = {};
-  for (const it of items) (by[it.pid || '_'] = by[it.pid || '_'] || []).push(it);
-  for (const arr of Object.values(by)) arr.sort((a, b) => b.score - a.score).forEach((it, i) => { it.rank = i + 1; delete it.score; });
-  return { items, errors: errors.slice(0, 5) };
+  return { items, errors: errors.slice(0, 5), bad, next };
 }
 
 async function authorized(req, url) {
@@ -153,6 +142,28 @@ export async function GET(req) {
   if (tryPts && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
     const read = async f => JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph', f), 'utf8'));
     const want = new Set(tryPts.split(',')), rules = await read('videos.json'), out = [];
+    // 数学：正在用的清单从正式网站的公开接口读；只报要拿掉的（-）和要补的（+）
+    const top = async f => JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content', f), 'utf8'));
+    const mrules = await top('videos.json'), until = Date.now() + (+url.searchParams.get('s') || 150) * 1e3, need = +url.searchParams.get('need') || 4, dry = url.searchParams.get('audit') === '1';
+    for (const u of (await top('graph.json')).units) {
+      const points = want.has('math') || want.has(u.id) || u.id.startsWith(tryPts + 'u') ? u.points : u.points.filter(p => want.has(p.id));
+      if (!points.length) continue;
+      if (Date.now() > until) { out.push('!next ' + u.id); break; }
+      const had = (await (await fetch(`https://willinglink.com/gaokao/api/res/${u.id}?v=${Date.now()}`)).json()).items?.filter(i => i.type === 'video') || [];
+      const nm = v => v.id.slice(3), all = pid => u.points.filter(p => !misfit(pid.title, p.id, mrules[p.id])).map(p => p.id);
+      for (const i of had) { const w = i.pid ? misfit(i.title, i.pid, mrules[i.pid]) : all(i).length ? null : 'unit'; if (w) out.push(`-|${i.pid || u.id + '*'}|${nm(i)}|${w}|${i.title}`); }
+      if (dry) continue;
+      const { items, errors, bad, next } = await collectMath({ ...u, points }, mrules, {}, { gap: 200, need, had, until });
+      for (const [b, w] of Object.entries(bad)) if (had.some(i => nm(i) === b)) out.push(`x|${b}|${w}`);
+      for (const p of points) {
+        const m = items.filter(i => i.pid === p.id), f = m.filter(i => i.fresh);
+        if (next && p.id >= next) break;
+        out.push(`=${p.id} ${m.length - f.length}+${f.length}`);
+        for (const i of m) if (i.fresh) out.push([nm(i), i.title, i.author, i.signals.plays, i.signals.duration].join('|'));
+      }
+      out.push(...errors.map(e => '!' + e));
+      if (next) { out.push('!next ' + next); break; }
+    }
     for (const u of (await read('graph.json')).units) {
       const points = u.points.filter(p => want.has(p.id));
       if (!points.length) continue;
@@ -171,6 +182,8 @@ export async function GET(req) {
   try { graph.units.push(...JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph/graph.json'), 'utf8')).units); } catch {}
   let rules = {}; // 物理每个知识点的挑选规则
   try { rules = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph/videos.json'), 'utf8')); } catch {}
+  let mrules = {}; // 数学每个知识点的挑选规则
+  try { mrules = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/videos.json'), 'utf8')); } catch {}
   const only = url.searchParams.get('unit');
   const done = new Map((await q('SELECT unit, at FROM resources')).map(r => [r.unit, new Date(r.at).getTime()]));
   const stale = Date.now() - 30 * 864e5;
@@ -182,7 +195,10 @@ export async function GET(req) {
   const dead = (await kvGet('vcheck:state'))?.dead || {}; // 体检判过放不了/不是讲课的，不再收回来
   for (const unit of pending) {
     if (Date.now() - t0 > 180e3) break;
-    const { items, errors } = unit.id.startsWith('ph') ? await collectPh(unit, rules, dead, 450, (await q('SELECT data FROM resources WHERE unit = $1', [unit.id]))[0]?.data?.items || []) : await collectUnit(unit, dead);
+    const had = (await q('SELECT data FROM resources WHERE unit = $1', [unit.id]))[0]?.data?.items || [];
+    const { items, errors } = unit.id.startsWith('ph') ? await collectPh(unit, rules, dead, 450, had) : await collectMath(unit, mrules, dead, { had });
+    items.forEach(i => delete i.fresh);
+    if (!unit.id.startsWith('ph')) items.push(...had.filter(i => i.type !== 'video'));
     const videos = items.filter(i => i.type === 'video').length;
     // 什么都没收到就别把原来有的冲掉
     if (!items.length && done.has(unit.id)) { out.push({ unit: unit.id, items: 0, videos: 0, errors: errors.length, kept: true }); continue; }
