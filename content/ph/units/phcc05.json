@@ -836,10 +836,10 @@
      "id": "q9",
      "type": "fill",
      "difficulty": 3,
-     "stem": "已知氘核、氦 3 核、氦 4 核的比结合能分别为 $1.11\\ \\mathrm{MeV}$、$2.57\\ \\mathrm{MeV}$、$7.07\\ \\mathrm{MeV}$。核反应 ${}^{2}_{1}\\mathrm{H}+{}^{3}_{2}\\mathrm{He}\\to {}^{4}_{2}\\mathrm{He}+{}^{1}_{1}\\mathrm{H}$ 放出的能量为 ____ MeV（结果保留三位有效数字）",
-     "answer": "18.4",
+     "stem": "已知氘核、氦 3 核、氦 4 核的比结合能分别为 $1.11\\ \\mathrm{MeV}$、$2.57\\ \\mathrm{MeV}$、$7.07\\ \\mathrm{MeV}$。核反应 ${}^{2}_{1}\\mathrm{H}+{}^{3}_{2}\\mathrm{He}\\to {}^{4}_{2}\\mathrm{He}+{}^{1}_{1}\\mathrm{H}$ 放出的能量为 ____ MeV（结果保留两位小数）",
+     "answer": "18.35",
      "verify": "4*7.07-2*1.11-3*2.57",
-     "explain": "放出的能量等于生成物结合能之和减反应物结合能之和，自由质子的结合能为 0。$\\Delta E=4\\times7.07\\ \\mathrm{MeV}-2\\times1.11\\ \\mathrm{MeV}-3\\times2.57\\ \\mathrm{MeV}=18.35\\ \\mathrm{MeV}\\approx18.4\\ \\mathrm{MeV}$。",
+     "explain": "放出的能量等于生成物结合能之和减反应物结合能之和，自由质子的结合能为 0。$\\Delta E=4\\times7.07\\ \\mathrm{MeV}-2\\times1.11\\ \\mathrm{MeV}-3\\times2.57\\ \\mathrm{MeV}=18.35\\ \\mathrm{MeV}$。",
      "tol": 0.004
     },
     {

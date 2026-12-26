@@ -1242,8 +1242,8 @@
        "stem": "(3) 每个脉冲包含的光子数约为 ____ $\\times10^{17}$ 个（结果保留 2 位有效数字）",
        "answer": "2.7",
        "verify": "0.1/(6.63*3/5.3*10^-19)/10^17",
-       "sig": 2,
-       "explain": "$N=\\dfrac{E}{\\varepsilon}=\\dfrac{0.10}{3.75\\times10^{-19}}\\approx2.7\\times10^{17}$ 个。"
+       "explain": "$N=\\dfrac{E}{\\varepsilon}=\\dfrac{0.10}{3.75\\times10^{-19}}\\approx2.7\\times10^{17}$ 个。",
+       "tol": 0.04
       }
      ],
      "difficulty": 3,

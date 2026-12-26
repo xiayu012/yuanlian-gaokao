@@ -526,7 +526,7 @@
      "id": "q8",
      "type": "fill",
      "difficulty": 3,
-     "stem": "某同学测得一种金属的遏止电压 $U_c$ 与入射光频率 $\\nu$ 的关系如图所示。取 $e=1.6\\times10^{-19}\\ \\mathrm{C}$，由图求得普朗克常量 $h=$ ____ $\\times10^{-34}\\ \\mathrm{J\\cdot s}$，该金属的逸出功为 ____ eV（结果均保留两位有效数字）",
+     "stem": "某同学测得一种金属的遏止电压 $U_c$ 与入射光频率 $\\nu$ 的关系如图所示（横轴起点不是零）。取 $e=1.6\\times10^{-19}\\ \\mathrm{C}$，由图求得普朗克常量 $h=$ ____ $\\times10^{-34}\\ \\mathrm{J\\cdot s}$，该金属的逸出功为 ____ eV（结果均保留两位有效数字）",
      "answer": "6.6,2.3",
      "verify": "2.05/(5.0*10^14)*1.6*10^-19*10^34, 2.05/(5.0*10^14)*5.5*10^14",
      "explain": "由 $U_c=\\dfrac{h}{e}\\nu-\\dfrac{W_0}{e}$，斜率 $\\dfrac{h}{e}=\\dfrac{2.05}{(10.5-5.5)\\times10^{14}}\\ \\mathrm{V\\cdot s}=4.1\\times10^{-15}\\ \\mathrm{V\\cdot s}$，所以 $h\\approx6.6\\times10^{-34}\\ \\mathrm{J\\cdot s}$。横轴截距是截止频率 $5.5\\times10^{14}\\ \\mathrm{Hz}$，$W_0=h\\nu_c=4.1\\times10^{-15}\\times5.5\\times10^{14}\\ \\mathrm{eV}\\approx2.3\\ \\mathrm{eV}$。",
@@ -1797,12 +1797,12 @@
       },
       {
        "type": "fill",
-       "stem": "(3) 改用波长为 $300\\ \\mathrm{nm}$ 的光照射，遏止电压为 ____ V（结果保留三位有效数字）",
+       "stem": "(3) 改用波长为 $300\\ \\mathrm{nm}$ 的光照射，遏止电压为 ____ V（结果保留两位小数）",
        "answer": "1.83",
        "verify": "1.42+(1.42-0.60)/(2.0*10^14)*(3.0*10^8/(300*10^-9)-9.0*10^14)",
        "explain": "$\\nu=\\dfrac c\\lambda=1.0\\times10^{15}\\ \\mathrm{Hz}$，$U_c=1.42\\ \\mathrm{V}+4.1\\times10^{-15}\\times1.0\\times10^{14}\\ \\mathrm{V}=1.83\\ \\mathrm{V}$。",
-       "sig": 3,
-       "score": 3
+       "score": 3,
+       "tol": 0.02
       }
      ],
      "explain": "关键是把 $eU_c=h\\nu-W_0$ 改写成 $U_c$ 关于 $\\nu$ 的一次函数。斜率乘以 $e$ 得 $h$，$U_c=0$ 处是截止频率。",
