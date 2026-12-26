@@ -2,6 +2,7 @@
 import katex from 'katex';
 import { marked } from 'marked';
 import { useMemo } from 'react';
+import { mdFix } from '@/lib/plainmath.mjs';
 
 // Markdown + KaTeX（数学公式在本站渲染，不依赖国外 CDN）
 export function renderRich(src, inline = false) {
@@ -12,6 +13,7 @@ export function renderRich(src, inline = false) {
   s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, m) => { math.push(k(m, true)); short.push(false); return `@@M${math.length - 1}@@`; });
   s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(k(m, false)); short.push(m.length <= 24); return `@@M${math.length - 1}@@`; });
   s = s.replace(/"([^"\n]*)"/g, '“$1”'); // 中文里的直引号换成弯引号
+  s = mdFix(s);
   let html = inline ? marked.parseInline(s) : marked.parse(s, { breaks: true });
   html = html.replace(/(<img[^>]*>)(?:\s*<br\s*\/?>)+/g, '$1'); // 图自己占一行，后面的换行会多出一行空白
   // 公式后面紧跟的中文标点和公式粘在一起，避免逗号句号被挤到下一行行首

@@ -358,7 +358,7 @@ function WayView({ pid, w, title, first, need, kicker }) {
   return (
     <div className="read">
       <div className="kicker">{kicker || WAY_NAMES[w.kind] || '讲解'}</div>
-      <h1 className="pt">{w.title || title}</h1>
+      <h1 className="pt">{w.title ? <Rich inline text={w.title} /> : title}</h1>
       {first && need && <div className="need">先学 <Link href={`/learn/${need.id}`}>{need.title}</Link></div>}
       {/* 物理的“动手看”先给图再给话：打开就能拖，不用翻过一段字 */}
       {w.explore && isPhId(pid) && <Explore e={w.explore} />}

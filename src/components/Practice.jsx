@@ -14,6 +14,7 @@ import { checkAnswer, displayAnswer } from '@/lib/check.mjs';
 import { keysFor, slotCount, itemHtml, answerTex, itemBack } from '@/lib/mathinput';
 import { nowMs, isDev } from '@/lib/clock.mjs';
 import { setChatCtx } from '@/lib/chatctx';
+import { scripts } from '@/lib/plainmath.mjs';
 
 // 出一道题（题库题或模板现生成的新题）
 export async function makeItem(st, pid, mode, opts = {}) {
@@ -308,7 +309,7 @@ function Teacher({ item }) {
   const rows = [['套路', (item.mnames || []).join('；')], ['思路', item.pat], ['易错', item.trap], ['快法', item.fast]].filter(r => r[1]);
   return (
     <div className="teach">
-      {rows.map(([k, v]) => <div key={k} className="teach-r"><span className="teach-k">{k}</span><Rich inline text={v} /></div>)}
+      {rows.map(([k, v]) => <div key={k} className="teach-r"><span className="teach-k">{k}</span><Rich inline text={scripts(v)} /></div>)}
       {src && <a className="teach-src" href={src[0]} target="_blank" rel="noreferrer">{src[1]}</a>}
     </div>
   );

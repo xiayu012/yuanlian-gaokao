@@ -9,6 +9,7 @@ import { marked } from 'marked';
 import { useApp, uid } from '@/lib/store';
 import { getChatCtx } from '@/lib/chatctx';
 import { asset } from '@/lib/base';
+import { mdFix } from '@/lib/plainmath.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import './chat.css';
 
@@ -25,7 +26,7 @@ export function renderSafe(src) {
   s = s.replace(/\$([^$\n]+?)\$/g, (_, m) => { math.push(tex(m, false)); return `@@M${math.length - 1}@@`; });
   s = s.replace(/\\\((.+?)\\\)/g, (_, m) => { math.push(tex(m, false)); return `@@M${math.length - 1}@@`; });
   s = esc(s).replace(/!?\[([^\]]*)\]\(([^)]*)\)/g, '$1');
-  let html = marked.parse(s, { breaks: true });
+  let html = marked.parse(mdFix(s), { breaks: true });
   html = html.replace(/<\/?(a|img|iframe|script|table|thead|tbody|tr|td|th)\b[^>]*>/gi, '');
   return html.replace(/@@M(\d+)@@/g, (_, i) => math[+i]);
 }
