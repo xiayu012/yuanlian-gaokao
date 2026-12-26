@@ -1,0 +1,1570 @@
+{
+ "unit": "phaa01",
+ "points": [
+  {
+   "id": "phaa01p01",
+   "title": "质点 参考系",
+   "prereq": [],
+   "keywords": [
+    "质点 参考系",
+    "质点 理想化模型",
+    "参考系 相对运动"
+   ],
+   "lesson": "描述运动要先回答两个问题：把物体看成什么？相对谁在动？这就是**质点**和**参考系**。\n\n**质点**：忽略大小和形状、只保留质量的点。它是理想化模型，现实里没有。能不能看成质点，不看物体大小，只看它的大小、形状对**所研究的问题**有没有影响。地球很大，研究公转时可以看成质点；乒乓球很小，研究旋转时就不行。\n\n**参考系**：描述运动时，被选作标准、假定不动的物体。选不同的参考系，同一物体的运动情况可以不同，所以说“运动”必须先说相对谁。参考系可以任意选，研究地面上的运动，通常选地面。\n\n在同一条直线上，规定一个正方向，以乙为参考系看甲，甲的速度是 $v_{甲}-v_{乙}$（都是相对地面的速度，单位 $\\mathrm{m/s}$，带正负号）。\n\n**例** 甲车以 $20\\ \\mathrm{m/s}$ 向东行驶，乙车以 $15\\ \\mathrm{m/s}$ 向西行驶。以乙车为参考系，甲车怎样运动？\n\n解：取向东为正，$v_{甲}=20\\ \\mathrm{m/s}$，$v_{乙}=-15\\ \\mathrm{m/s}$。\n$v=v_{甲}-v_{乙}=20-(-15)=35\\ \\mathrm{m/s}$。\n结果为正，所以在乙车上看，甲车以 $35\\ \\mathrm{m/s}$ 向东运动。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：两辆车之间谁在动",
+     "body": "图中有两辆同向行驶的车，一辆 $2\\ \\mathrm{m/s}$，一辆 $5\\ \\mathrm{m/s}$。拖动时间，你会看到两辆车都在离开路边的出发点，这是以地面为参考系的结果。现在换一个看法：眼睛只盯住慢车，把它当作不动，会看到快车每过 $1\\ \\mathrm{s}$ 就向前多拉开 $3\\ \\mathrm{m}$。因为慢车自己每秒也前进了 $2\\ \\mathrm{m}$，快车相对它每秒只多走 $5-2=3\\ \\mathrm{m}$。反过来盯住快车，慢车就在以 $3\\ \\mathrm{m/s}$ 向后退。运动没有变，变的只是我们选的标准。结论：说物体怎样运动，必须先说清以谁为参考系。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 2,
+      "a": 0,
+      "T": 6,
+      "show": [
+       "v",
+       "x"
+      ],
+      "b": {
+       "x0": 0,
+       "v0": 5,
+       "a": 0
+      }
+     },
+     "check": {
+      "type": "judge",
+      "stem": "以快车为参考系，慢车是向后运动的。",
+      "answer": true,
+      "explain": "慢车相对快车的速度是 $2-5=-3\\ \\mathrm{m/s}$，负号表示向后。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：小的就能当质点吗",
+     "body": "题目：判断下面两种情况能否看成质点。①研究一枚硬币在桌面上怎样翻转；②研究一列 $400\\ \\mathrm{m}$ 长的高铁从北京到上海要多久。\n\n有同学这样答：“硬币很小，可以；高铁有 $400\\ \\mathrm{m}$ 长，太大了，不可以。”\n\n错在把“能不能看成质点”当成了比大小。研究翻转，要看硬币各部分怎样转，如果缩成一个点，就谈不上翻转了，所以不可以。京沪线有一千三百多千米，$400\\ \\mathrm{m}$ 对行驶时间几乎没有影响，所以可以。\n\n避免的办法：先圈出题目“研究什么”，再问一句“把它缩成一个点，这个问题还能不能研究、结果差得多不多”。涉及转动、姿态、动作、穿过窄缝，一般都不能看成质点。",
+     "check": {
+      "type": "choice",
+      "stem": "下列情况中，可以把飞机看成质点的是",
+      "choices": [
+       "调整机翼襟翼的角度",
+       "在雷达屏上标出飞机的位置",
+       "观察飞机降落时的俯仰姿态",
+       "计算飞机滑进机库的间隙"
+      ],
+      "answer": 1,
+      "explain": "标位置时飞机的大小、形状没有影响；另外三项都离不开飞机的形状和尺寸。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：空中加油为什么不撞",
+     "body": "空中加油时，加油机和受油机对地的速度都在每小时几百千米以上，受油机的探头却能稳稳地插进加油机软管末端的锥套里。地面上的人看，两架飞机都在飞驰；坐在受油机里看，加油机几乎一动不动，只是在前方慢慢靠近或远离。飞行员真正要控制的是**相对对方的速度**：对接前，这个相对速度只有每秒几米甚至更小。\n\n飞船和空间站交会对接也是这样。它们绕地球飞行的速度约 $7.7\\ \\mathrm{km/s}$，对接时的相对速度却只有每秒几分米。\n\n所以选参考系不只是换个说法，而是为了让问题变简单：两个物体都在动时，把其中一个当作不动，往往一眼就能看出它们怎样接近、怎样分开。后面学追及问题时会反复用到。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "在下列研究中，可以把研究对象看成质点的是",
+     "choices": [
+      "分析花样滑冰选手的旋转动作",
+      "计算列车从北京到上海的时间",
+      "判断乒乓球是上旋还是下旋",
+      "研究跨栏选手过栏时的姿势"
+     ],
+     "answer": 1,
+     "explain": "列车长度远小于两地间的距离，对时间几乎没有影响，可以看成质点。旋转、姿势都与物体的形状和各部分的运动有关，不能看成质点。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "质点是理想化模型，实际并不存在",
+      "体积很小的物体一定能看成质点",
+      "同一物体在不同问题中，有时能看成质点，有时不能",
+      "质点就是几何中的点，没有质量"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "能否看成质点取决于大小和形状对所研究的问题有没有影响，与物体本身的大小无关。质点保留了物体的质量，和几何点不同。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "夜空中我们说“月亮在云中穿行”，这时选的参考系是",
+     "choices": [
+      "月亮",
+      "云",
+      "地面",
+      "观察者"
+     ],
+     "answer": 1,
+     "explain": "说月亮在穿行，是把云当作不动的标准，月亮相对云的位置在变化，所以参考系是云。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）加油机给受油机空中加油时，两机以相同的速度沿同一直线水平飞行。下列说法正确的有",
+     "choices": [
+      "以地面为参考系，两机都在运动",
+      "以加油机为参考系，受油机是静止的",
+      "以加油机为参考系，地面是静止的",
+      "以受油机为参考系，地面在向后运动"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "两机对地速度相同，彼此的相对位置不变，所以相对静止。以任一架飞机为参考系，地面都以同样大小的速度向后运动，不是静止的。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，甲、乙、丙三车在平直公路上行驶，图中标出了各车对地的速度。以乙车为参考系，甲车的速度大小为 ____ m/s，丙车的速度大小为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "10,40",
+     "verify": [
+      "abs(20-30)",
+      "abs(-10-30)"
+     ],
+     "explain": "取向东为正，$v_{甲}-v_{乙}=20-30=-10\\ \\mathrm{m/s}$，$v_{丙}-v_{乙}=-10-30=-40\\ \\mathrm{m/s}$。负号表示在乙车上看，甲、丙都向西运动。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"20\" width=\"44\" height=\"18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"62\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><line x1=\"88\" y1=\"29\" x2=\"133\" y2=\"29\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"136.0,29.0 128.0,25.4 128.0,32.6\" fill=\"#1d2320\"/><text x=\"150\" y=\"34\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">20 m/s</text><rect x=\"40\" y=\"80\" width=\"44\" height=\"18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"62\" y=\"94\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"88\" y1=\"89\" x2=\"157\" y2=\"89\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160.0,89.0 152.0,85.4 152.0,92.6\" fill=\"#1d2320\"/><text x=\"174\" y=\"94\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">30 m/s</text><rect x=\"220\" y=\"140\" width=\"44\" height=\"18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"242\" y=\"154\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><line x1=\"216\" y1=\"149\" x2=\"195\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"192.0,149.0 200.0,152.6 200.0,145.4\" fill=\"#1d2320\"/><text x=\"130\" y=\"154\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">10 m/s</text><line x1=\"10\" y1=\"60\" x2=\"310\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"10\" y1=\"120\" x2=\"310\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"290\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">向右为东</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "把每种说法和它所选的参考系连起来。",
+     "left": [
+      "旭日从东方升起",
+      "坐在行驶的列车里，看到邻座乘客是静止的",
+      "飞行员看到大地迎面而来",
+      "乘竹筏漂流的人看到两岸青山在走"
+     ],
+     "right": [
+      "竹筏",
+      "列车",
+      "地面",
+      "飞机"
+     ],
+     "answer": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "explain": "看“相对谁在动或静止”：太阳相对地面升起，乘客相对列车静止，大地相对飞机运动，青山相对竹筏运动。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "关于参考系和质点，判断下列说法是否正确。",
+     "statements": [
+      "在匀速上升的电梯里，以电梯厢为参考系，乘客是静止的",
+      "地球同步卫星相对地面静止，所以它相对太阳也静止",
+      "研究车轮怎样转动时，不能把车轮看成质点",
+      "参考系只能选地面或相对地面静止的物体"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "同步卫星相对地面静止，但随地球一起绕太阳运动，相对太阳是运动的。参考系可以任意选取，不一定要相对地面静止。研究转动时要看各部分的运动，不能看成质点。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，房顶烟囱冒出的烟被风吹向右边，甲、乙两车上小旗的飘动方向也画在图中。由此可以确定",
+     "choices": [
+      "甲车一定静止",
+      "甲车一定向右运动",
+      "乙车一定向右运动",
+      "乙车一定向左运动"
+     ],
+     "answer": 2,
+     "explain": "烟向右，说明风对地向右吹。乙车的旗向左飘，说明乙车向右运动，而且比风还快。甲车的旗向右飘，甲车可能静止，可能向左运动，也可能以小于风速的速度向右运动，不能确定。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"170\" x2=\"312\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"18\" y=\"110\" width=\"34\" height=\"60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"28\" y=\"92\" width=\"9\" height=\"18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M33 90 q8 -14 22 -10 q14 4 24 -6 q12 -8 26 -4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"76\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">烟</text><rect x=\"120\" y=\"140\" width=\"60\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"134\" cy=\"164\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"166\" cy=\"164\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"140\" x2=\"150\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M150 100 L176 107 L150 114 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲车</text><rect x=\"224\" y=\"140\" width=\"60\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"238\" cy=\"164\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"270\" cy=\"164\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"254\" y1=\"140\" x2=\"254\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M254 100 L228 107 L254 114 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"254\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙车</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一条船在河中逆流而上，经过一座桥时，救生圈掉入水中，随水漂流。$10\\ \\mathrm{min}$ 后船员才发现，立即掉头追赶（掉头时间不计），在桥下游 $1200\\ \\mathrm{m}$ 处追上。船相对水的速度大小始终不变，则水流的速度大小为 ____ m/s。",
+     "answer": "1",
+     "verify": "1200/(2*10*60)",
+     "explain": "以水为参考系，救生圈静止，船离开它用了 $10\\ \\mathrm{min}$，以同样的速率返回也要用 $10\\ \\mathrm{min}$。所以救生圈共漂流 $20\\ \\mathrm{min}=1200\\ \\mathrm{s}$，水速 $v=\\dfrac{1200}{1200}=1\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "京沪高铁全长 $1318\\ \\mathrm{km}$，一列高铁列车长约 $400\\ \\mathrm{m}$，途中要通过一座长 $1600\\ \\mathrm{m}$ 的大桥。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 列车长度占京沪高铁全长的百分比约为 ____ %（结果保留 2 位有效数字）",
+       "answer": "0.030",
+       "verify": "0.4/1318*100",
+       "sig": 2,
+       "explain": "$\\dfrac{0.4}{1318}\\times100\\%\\approx0.030\\%$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 列车长度占大桥长度的百分比为 ____ %",
+       "answer": "25",
+       "verify": "400/1600*100",
+       "explain": "$\\dfrac{400}{1600}\\times100\\%=25\\%$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 计算列车走完全程的时间和通过大桥的时间，这两种情况下能否把列车看成质点",
+       "choices": [
+        "两种情况都能，因为是同一列车",
+        "两种情况都不能，因为列车太长",
+        "算全程时间时能，算过桥时间时不能",
+        "算过桥时间时能，算全程时间时不能"
+       ],
+       "answer": 2,
+       "explain": "车长对全程时间的影响约万分之三，可以忽略；过桥时列车要多走一个车长，车长占桥长的 25%，不能忽略。"
+      }
+     ],
+     "explain": "同一列车，在一个问题里可以看成质点，在另一个问题里不可以，关键是它的长度对结果的影响能不能忽略。算过桥时间时，列车走过的路程应是桥长加车长，即 $2000\\ \\mathrm{m}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "甲、乙两车在平直公路上同向行驶，对地速度分别为 {a:d} m/s 和 {b:d} m/s。以甲车为参考系，乙车的速度大小为 ____ m/s",
+     "vars": {
+      "a": [
+       8,
+       18
+      ],
+      "b": [
+       20,
+       33
+      ]
+     },
+     "let": {
+      "v": "b-a"
+     },
+     "answer": "v",
+     "difficulty": 1,
+     "explain": "以甲车前进方向为正，乙车相对甲车的速度为 ${b:d}-{a:d}={v:d}$ m/s，方向向前。"
+    },
+    {
+     "id": "t2",
+     "stem": "两列火车在平行的轨道上相向行驶，速度分别为 {a:d} m/s 和 {b:d} m/s。甲车乘客测得乙车从他窗前经过用了 {t:d} s，则乙车的长度为 ____ m",
+     "vars": {
+      "a": [
+       20,
+       40
+      ],
+      "b": [
+       20,
+       40
+      ],
+      "t": {
+       "choose": [
+        2,
+        2.5,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "u": "a+b",
+      "l": "(a+b)*t"
+     },
+     "answer": "l",
+     "difficulty": 2,
+     "explain": "以甲车为参考系，乙车的速度大小为 ${a:d}+{b:d}={u:d}$ m/s，所以车长 ${u:d}\\times {t:d}={l:d}$ m。"
+    },
+    {
+     "id": "t3",
+     "stem": "木筏顺水漂流，小艇从木筏旁出发逆流而上，{t:d} min 后立即掉头，相对水的速度大小不变，追上木筏时木筏已漂了 {s:d} m。水流速度大小为 ____ m/s",
+     "vars": {
+      "t": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "v": {
+       "choose": [
+        0.5,
+        0.8,
+        1,
+        1.2,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "s": "v*2*t*60",
+      "k": "2*t"
+     },
+     "answer": "v",
+     "difficulty": 3,
+     "explain": "以水为参考系，木筏静止，小艇去和回所用时间相等，共 {k:d} min。水速 $v=\\dfrac{{s:d}}{{k:d}\\times60}={v:d}$ m/s。"
+    }
+   ]
+  },
+  {
+   "id": "phaa01p02",
+   "title": "时间 位移",
+   "prereq": [
+    "phaa01p01"
+   ],
+   "keywords": [
+    "时刻 时间间隔",
+    "位移 路程 矢量",
+    "打点计时器"
+   ],
+   "lesson": "物体的位置怎样变，变了多久，是描述运动的两件基本事。\n\n**时刻**对应时间轴上的一个点，如“第 3 s 末”；**时间间隔**对应一段线，如“第 3 s 内”，指 2 s 末到 3 s 末这 1 s。\n\n**位移**是由初位置指向末位置的有向线段，表示位置的变化，只看起点和终点；**路程**是运动轨迹的长度，和走法有关。位移有大小、有方向，是**矢量**；路程只有大小，是**标量**。位移的大小不会超过路程，只有单方向的直线运动，两者才相等。\n\n直线运动中建立坐标轴，物体从 $x_1$ 到 $x_2$，位移 $\\Delta x=x_2-x_1$，单位 $\\mathrm{m}$。$\\Delta x>0$ 表示沿正方向，$\\Delta x<0$ 表示沿负方向。正负只表示方向，比较位移大小要看绝对值。\n\n实验室常用**打点计时器**记录时间和位移：电源频率 $50\\ \\mathrm{Hz}$ 时，每隔 $0.02\\ \\mathrm{s}$ 打一个点。\n\n**例** 小球从离地 $3\\ \\mathrm{m}$ 处落下，着地后弹起，在离地 $1\\ \\mathrm{m}$ 处被接住。求它的路程和位移。\n\n解：路程 $s=3+1=4\\ \\mathrm{m}$。\n取向上为正，地面为原点，$x_1=3\\ \\mathrm{m}$，$x_2=1\\ \\mathrm{m}$，$\\Delta x=1-3=-2\\ \\mathrm{m}$。\n位移大小为 $2\\ \\mathrm{m}$，方向竖直向下。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：走出去又回来",
+     "body": "小车先向右走，再掉头往回走。拖动时间，盯住下面的位置图线：开始时位置坐标越来越大，到 $4\\ \\mathrm{s}$ 时最大，是 $8\\ \\mathrm{m}$，之后又变小，到 $8\\ \\mathrm{s}$ 时回到 0。你会看到，小车一直在走，走过的路程越积越多，最后是 $16\\ \\mathrm{m}$；而位移只看此刻和出发点差多少，先变大、再变小，最后等于 0。因为位移由起点和终点决定，中间绕了多少路它不管。再拖到 $6\\ \\mathrm{s}$ 停下，读出位置，想一想这时的路程和位移各是多少。结论：有往返时，路程大于位移的大小；只有一直朝一个方向走，两者才相等。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 4,
+      "a": -1,
+      "T": 8,
+      "show": [
+       "v",
+       "x"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "小车向右走了 8 m，又向左走了 2 m，它的位移大小为 ____ m",
+      "answer": "6",
+      "verify": "8-2",
+      "explain": "位移只看起点和终点：$8-2=6\\ \\mathrm{m}$，方向向右；路程是 $10\\ \\mathrm{m}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：负的位移就小吗",
+     "body": "题目：质点沿 $x$ 轴运动，第 $1\\ \\mathrm{s}$ 内的位移是 $-5\\ \\mathrm{m}$，第 $2\\ \\mathrm{s}$ 内的位移是 $3\\ \\mathrm{m}$。哪一段的位移大？\n\n错误解法：“因为 $-5<3$，所以第 $2\\ \\mathrm{s}$ 内的位移大。”\n\n错在把数学里比较正负数的办法搬到了矢量上。位移的正负号只表示方向：$-5\\ \\mathrm{m}$ 是沿负方向走了 $5\\ \\mathrm{m}$，$3\\ \\mathrm{m}$ 是沿正方向走了 $3\\ \\mathrm{m}$。比较大小要比绝对值，$5>3$，所以第 $1\\ \\mathrm{s}$ 内的位移大。\n\n温度、海拔不一样，它们是标量，正负号表示高低，−5 ℃ 确实低于 3 ℃。\n\n避免的办法：看到负号先问“这个量有没有方向”。有方向，负号说的就是方向；没有方向，负号才说大小。",
+     "check": {
+      "type": "judge",
+      "stem": "位移 $-8\\ \\mathrm{m}$ 比位移 $6\\ \\mathrm{m}$ 大。",
+      "answer": true,
+      "explain": "位移是矢量，负号表示方向，比较大小看绝对值，$8>6$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "四步算对位移和路程",
+     "body": "**第 1 步，定轴。** 选原点和正方向。例如以起跑线为原点，向东为正。\n\n**第 2 步，写坐标。** 按先后写出每个关键位置：出发 $x_0=0$，折返点 $x_1=30\\ \\mathrm{m}$，终点 $x_2=-10\\ \\mathrm{m}$。\n\n**第 3 步，算位移。** 末减初：$\\Delta x=x_2-x_0=-10\\ \\mathrm{m}$，即向西 $10\\ \\mathrm{m}$。\n\n**第 4 步，算路程。** 把每一段的长度相加：$30+40=70\\ \\mathrm{m}$。折返一次就要分一段，每段取绝对值。\n\n如果路线不在一条直线上，第 3 步改成连接起点和终点：向东走 $3\\ \\mathrm{m}$、再向北走 $4\\ \\mathrm{m}$，位移大小是斜边 $5\\ \\mathrm{m}$，路程是 $7\\ \\mathrm{m}$。写位移时别忘了写方向。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列说法中，表示时刻的是",
+     "choices": [
+      "一节课 40 min",
+      "物体在第 5 s 内的运动",
+      "物体运动到第 3 s 末",
+      "最后 2 s 内通过 6 m"
+     ],
+     "answer": 2,
+     "explain": "“第 3 s 末”在时间轴上是一个点，是时刻；其余三项都对应一段，是时间间隔。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "运动员沿标准 $400\\ \\mathrm{m}$ 跑道的最内侧跑道跑了 2 圈，回到起点。他的路程为 ____ m，位移大小为 ____ m。",
+     "answerKind": "tuple",
+     "answer": "800,0",
+     "verify": [
+      "400*2",
+      "0"
+     ],
+     "explain": "路程是轨迹的长度，$400\\times2=800\\ \\mathrm{m}$。起点和终点重合，位移为 0。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "位移的大小有可能大于路程",
+      "在单方向的直线运动中，位移的大小等于路程",
+      "位移为零，物体一定没有运动",
+      "位移是矢量，路程是标量"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "两点之间线段最短，位移的大小不会超过路程。物体运动一圈回到起点，位移为零，但它运动过。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，仓库里的搬运机器人从 $A$ 点出发，先向东走 $9\\ \\mathrm{m}$，再向北走 $12\\ \\mathrm{m}$，最后向西走 $4\\ \\mathrm{m}$ 到达 $B$ 点。机器人的路程为 ____ m，位移大小为 ____ m。",
+     "answerKind": "tuple",
+     "answer": "25,13",
+     "verify": [
+      "9+12+4",
+      "sqrt((9-4)^2+12^2)"
+     ],
+     "explain": "路程 $9+12+4=25\\ \\mathrm{m}$。$B$ 在 $A$ 的东边 $5\\ \\mathrm{m}$、北边 $12\\ \\mathrm{m}$，位移大小 $\\sqrt{5^2+12^2}=13\\ \\mathrm{m}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"250\" y1=\"176\" x2=\"250\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"250.0,146.0 246.4,154.0 253.6,154.0\" fill=\"#1d2320\"/><text x=\"250\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">北</text><line x1=\"250\" y1=\"176\" x2=\"281\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"284.0,176.0 276.0,172.4 276.0,179.6\" fill=\"#1d2320\"/><text x=\"296\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">东</text><circle cx=\"40\" cy=\"180\" r=\"3\" fill=\"#1d2320\"/><text x=\"28\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><line x1=\"40\" y1=\"180\" x2=\"163\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"166.0,180.0 158.0,176.4 158.0,183.6\" fill=\"#1d2320\"/><text x=\"103\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">9 m</text><line x1=\"166\" y1=\"180\" x2=\"166\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"166.0,12.0 162.4,20.0 169.6,20.0\" fill=\"#1d2320\"/><text x=\"178\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">12 m</text><line x1=\"166\" y1=\"12\" x2=\"113\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"110.0,12.0 118.0,15.6 118.0,8.4\" fill=\"#1d2320\"/><text x=\"136\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">4 m</text><circle cx=\"110\" cy=\"12\" r=\"3\" fill=\"#1d2320\"/><text x=\"98\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "质点沿 $x$ 轴运动，在 $t=0$、$1\\ \\mathrm{s}$、$2\\ \\mathrm{s}$、$3\\ \\mathrm{s}$、$4\\ \\mathrm{s}$ 时的坐标依次为 $5\\ \\mathrm{m}$、$-2\\ \\mathrm{m}$、$-4\\ \\mathrm{m}$、$1\\ \\mathrm{m}$、$7\\ \\mathrm{m}$。下列各段时间中，质点位移的大小最大的是",
+     "choices": [
+      "第 1 s 内",
+      "第 2 s 内",
+      "第 3 s 内",
+      "第 4 s 内"
+     ],
+     "answer": 0,
+     "explain": "四段位移依次为 $-7\\ \\mathrm{m}$、$-2\\ \\mathrm{m}$、$5\\ \\mathrm{m}$、$6\\ \\mathrm{m}$。正负号只表示方向，绝对值最大的是第 $1\\ \\mathrm{s}$ 内的 $7\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用打点计时器记录小车的运动，把操作步骤按正确顺序排列。",
+     "steps": [
+      "把打点计时器固定在长木板一端，连接电源",
+      "将纸带穿过限位孔，连在小车后面，让小车靠近计时器",
+      "接通电源，等打点稳定",
+      "释放小车，让纸带随车运动",
+      "关闭电源，取下纸带并标上记号"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "必须先通电、后放车：小车运动时间短，先放车会使纸带上只留下很少的点，开头的运动也记录不到。小车靠近计时器释放，可以充分利用纸带。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "打点计时器所用电源的频率为 $50\\ \\mathrm{Hz}$。在一条纸带上连续数出 21 个点，从第 1 个点到第 21 个点经过的时间为 ____ s",
+     "answer": "0.4",
+     "verify": "(21-1)*0.02",
+     "explain": "21 个点之间有 20 个间隔，每个间隔 $0.02\\ \\mathrm{s}$，共 $0.4\\ \\mathrm{s}$。数时间要数间隔，不是数点。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，质点沿半径为 $R$ 的圆周从 $A$ 点出发，逆时针经 $B$、$C$ 运动到 $D$ 点。$A$、$B$、$C$、$D$ 四点把圆周四等分，图中上方为北、右方为东。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "stem": "(1) 用 $R$ 表示，质点的路程为 ____",
+       "vars": [
+        "R"
+       ],
+       "answer": "3*π*R/2",
+       "explain": "走了四分之三圆周：$\\dfrac34\\times2\\pi R=\\dfrac{3\\pi R}{2}$。"
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "stem": "(2) 用 $R$ 表示，质点的位移大小为 ____",
+       "vars": [
+        "R"
+       ],
+       "answer": "sqrt(2)*R",
+       "explain": "位移大小是弦 $AD$ 的长，$\\sqrt{R^2+R^2}=\\sqrt2R$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 质点的位移方向为",
+       "choices": [
+        "东北",
+        "西北",
+        "东南",
+        "西南"
+       ],
+       "answer": 3,
+       "explain": "由 $A$ 指向 $D$：向左又向下，即西南方向。"
+      }
+     ],
+     "explain": "路程看轨迹，是四分之三个圆周；位移看首末两点，是从 $A$ 指向 $D$ 的有向线段，大小为弦长，方向指向西南。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"150\" cy=\"102\" r=\"78\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"102\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"162\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"150\" y1=\"102\" x2=\"228\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"192\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><circle cx=\"228\" cy=\"102\" r=\"3.5\" fill=\"#1d2320\"/><text x=\"242\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"150\" cy=\"24\" r=\"3\" fill=\"#1d2320\"/><text x=\"150\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"72\" cy=\"102\" r=\"3\" fill=\"#1d2320\"/><text x=\"58\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"150\" cy=\"180\" r=\"3.5\" fill=\"#1d2320\"/><text x=\"150\" y=\"197\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><line x1=\"222\" y1=\"62\" x2=\"207.874\" y2=\"44.3426\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"206.0,42.0 208.2,50.5 213.8,46.0\" fill=\"#1d2320\"/><line x1=\"284\" y1=\"60\" x2=\"284\" y2=\"33\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"284.0,30.0 280.4,38.0 287.6,38.0\" fill=\"#1d2320\"/><text x=\"284\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">北</text><line x1=\"284\" y1=\"60\" x2=\"303\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"306.0,60.0 298.0,56.4 298.0,63.6\" fill=\"#1d2320\"/><text x=\"304\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">东</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "质点沿 $x$ 轴运动的位置—时间图像如图所示。取 $x$ 轴正方向为正，在 $0\\sim8\\ \\mathrm{s}$ 内，质点的位移为 ____ m，路程为 ____ m。",
+     "answerKind": "tuple",
+     "answer": "-20,60",
+     "verify": [
+      "-20-0",
+      "20+abs(-20-20)"
+     ],
+     "explain": "位移等于末坐标减初坐标：$-20-0=-20\\ \\mathrm{m}$。质点先走 $20\\ \\mathrm{m}$，停 $2\\ \\mathrm{s}$，再反向走 $40\\ \\mathrm{m}$，路程为 $60\\ \\mathrm{m}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"104.0\" y1=\"42.0\" x2=\"104.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"160.0\" y1=\"42.0\" x2=\"160.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"216.0\" y1=\"42.0\" x2=\"216.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"42.0\" x2=\"272.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"186.0\" x2=\"272.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"150.0\" x2=\"272.0\" y2=\"150.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"78.0\" x2=\"272.0\" y2=\"78.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"42.0\" x2=\"272.0\" y2=\"42.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114\" x2=\"297\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,114.0 292.0,110.4 292.0,117.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">x/m</text><text x=\"298\" y=\"106.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"104.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"160.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"207.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"281.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"190.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−20</text><text x=\"42\" y=\"154.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−10</text><text x=\"42\" y=\"82.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">10</text><text x=\"42\" y=\"46.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><text x=\"42\" y=\"118.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,114.0 104.0,42.0 160.0,42.0 272.0,186.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）排球从离地 $2.0\\ \\mathrm{m}$ 高处竖直下落，与地面碰撞后弹起，上升到离地 $1.2\\ \\mathrm{m}$ 处时被接住。以地面为坐标原点，竖直向上为正方向，从开始下落到被接住的过程中，下列说法正确的有",
+     "choices": [
+      "球的位移为 −0.8 m",
+      "球的路程为 3.2 m",
+      "球的位移大小为 3.2 m",
+      "改取向下为正方向后，位移的实际方向随之改变"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "位移 $1.2-2.0=-0.8\\ \\mathrm{m}$，路程 $2.0+1.2=3.2\\ \\mathrm{m}$。改变正方向，位移的正负号会变，但它的实际方向（竖直向下）不变。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "小船先向东行驶 {a:d} m，再向北行驶 {b:d} m。它的位移大小为 ____ m",
+     "vars": {
+      "p": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "k": {
+       "choose": [
+        10,
+        20,
+        30,
+        50
+       ]
+      }
+     },
+     "let": {
+      "a": "k*(p==1 ? 3 : p==2 ? 6 : 5)",
+      "b": "k*(p==1 ? 4 : p==2 ? 8 : 12)",
+      "c": "k*(p==1 ? 5 : p==2 ? 10 : 13)"
+     },
+     "answer": "c",
+     "difficulty": 1,
+     "explain": "两段路互相垂直，位移大小等于斜边：$\\sqrt{{a:d}^2+{b:d}^2}={c:d}$ m。"
+    },
+    {
+     "id": "t2",
+     "stem": "物体沿 $x$ 轴运动，从 $x_1={a:d}$ m 处先到 $x_2={b:d}$ m 处，再到 $x_3={c:d}$ m 处。取 $x$ 轴正方向为正，全过程的位移为 ____ m，路程为 ____ m",
+     "vars": {
+      "a": [
+       -3,
+       6
+      ],
+      "b": [
+       8,
+       15
+      ],
+      "c": [
+       -12,
+       -4
+      ]
+     },
+     "let": {
+      "d": "c-a",
+      "s": "(b-a)+(b-c)"
+     },
+     "answer": "[d,s]",
+     "answerKind": "tuple",
+     "difficulty": 2,
+     "explain": "位移等于末坐标减初坐标，为 ${d:d}$ m。路程是两段长度之和，为 ${s:d}$ m。"
+    },
+    {
+     "id": "t3",
+     "stem": "打点计时器所用电源的频率为 50 Hz。纸带上每隔 {k:d} 个点取一个计数点（相邻两计数点间还有 {k:d} 个点没有标出），从第 1 个计数点到第 {n:d} 个计数点经过的时间为 ____ s",
+     "vars": {
+      "k": {
+       "choose": [
+        1,
+        3,
+        4,
+        9
+       ]
+      },
+      "n": [
+       3,
+       8
+      ]
+     },
+     "let": {
+      "T": "(k+1)*0.02",
+      "t": "(n-1)*(k+1)*0.02",
+      "m": "n-1"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "相邻计数点的时间间隔为 {T:d} s，第 1 个到第 {n:d} 个之间有 {m:d} 个间隔，所以 $t={m:d}\\times{T:d}={t:d}$ s。"
+    }
+   ]
+  },
+  {
+   "id": "phaa01p03",
+   "title": "位置变化快慢的描述：速度",
+   "prereq": [
+    "phaa01p02"
+   ],
+   "keywords": [
+    "平均速度 瞬时速度",
+    "速度 光电门 纸带",
+    "平均速率"
+   ],
+   "lesson": "位移除以时间，得到**速度**，它描述位置变化的快慢和方向。\n\n$$v=\\dfrac{\\Delta x}{\\Delta t}$$\n\n$\\Delta x$ 是位移（$\\mathrm{m}$），$\\Delta t$ 是这段位移所用的时间（$\\mathrm{s}$），$v$ 的单位是 $\\mathrm{m/s}$，$1\\ \\mathrm{m/s}=3.6\\ \\mathrm{km/h}$。速度是矢量，方向就是物体运动的方向。\n\n用一段时间算出来的是**平均速度**，只能粗略描述这一段。把 $\\Delta t$ 取得非常小，$\\dfrac{\\Delta x}{\\Delta t}$ 就越来越接近某一时刻的速度，叫**瞬时速度**，它的大小叫速率。汽车仪表盘显示的是速率。\n\n注意区分：平均速度＝位移÷时间，平均速率＝路程÷时间。绕操场跑一圈，平均速度为 0，平均速率不为 0。\n\n实验里用“短时间的平均速度”代替瞬时速度：宽 $d$ 的遮光条经过光电门用时 $\\Delta t$，就取 $v=\\dfrac{d}{\\Delta t}$。在 $x-t$ 图像中，图线的斜率表示速度。\n\n**例** 某人沿直线先以 $2\\ \\mathrm{m/s}$ 走了 $60\\ \\mathrm{m}$，再以 $6\\ \\mathrm{m/s}$ 跑了 $60\\ \\mathrm{m}$，求全程的平均速度。\n\n解：$t_1=\\dfrac{60}{2}=30\\ \\mathrm{s}$，$t_2=\\dfrac{60}{6}=10\\ \\mathrm{s}$。\n$\\bar v=\\dfrac{60+60}{30+10}=3\\ \\mathrm{m/s}$。\n它不等于 $\\dfrac{2+6}{2}=4\\ \\mathrm{m/s}$，因为慢的那段用时更长。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：位置图线的陡和缓",
+     "body": "小车从 $1\\ \\mathrm{m/s}$ 开始越跑越快。拖动时间，看下面的位置图线：它不是直线，而是越来越陡。在开头 $1\\ \\mathrm{s}$ 里小车只前进一小段，在最后 $1\\ \\mathrm{s}$ 里前进的距离大得多，因为同样的时间里位移变大了，也就是速度变大了。你会看到，图线陡的地方速度大，缓的地方速度小。再把时间停在某一刻，只看它前后很短的一小段，图线几乎是直的，这一小段的斜率就是此刻的瞬时速度；如果取很长一段，算出来的只是平均速度。结论：位置图线的斜率表示速度，时间取得越短，平均速度越接近瞬时速度。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 1,
+      "a": 1,
+      "T": 6,
+      "show": [
+       "v",
+       "x"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "位置—时间图像中，某段图线是平行于时间轴的直线，说明物体在这段时间内",
+      "choices": [
+       "静止不动",
+       "匀速运动",
+       "越来越快",
+       "越来越慢"
+      ],
+      "answer": 0,
+      "explain": "位置坐标不随时间变化，斜率为 0，速度为 0。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：把两个速度加起来除以 2",
+     "body": "题目：汽车从甲地到乙地的平均速率是 $40\\ \\mathrm{km/h}$，原路返回时平均速率是 $60\\ \\mathrm{km/h}$。求往返全程的平均速率。\n\n错误解法：$\\dfrac{40+60}{2}=50\\ \\mathrm{km/h}$。\n\n错在凭感觉取了平均。去时慢，花的时间多，$40\\ \\mathrm{km/h}$ 占的份量应该更大。老老实实用定义：设单程长 $s$，总路程 $2s$，总时间 $\\dfrac{s}{40}+\\dfrac{s}{60}=\\dfrac{s}{24}$，平均速率 $=\\dfrac{2s}{s/24}=48\\ \\mathrm{km/h}$。\n\n再问一句：全程的平均速度呢？回到出发点，位移为 0，平均速度是 0，不是 $48\\ \\mathrm{km/h}$。\n\n避免的办法：只认定义。平均速度用位移除以总时间，平均速率用路程除以总时间，不要对几个速度直接取平均。",
+     "check": {
+      "type": "fill",
+      "stem": "物体沿直线运动，前一半路程的速度为 $3\\ \\mathrm{m/s}$，后一半路程的速度为 $6\\ \\mathrm{m/s}$，全程的平均速度为 ____ m/s",
+      "answer": "4",
+      "verify": "2*3*6/(3+6)",
+      "explain": "设半程为 $s$，$\\bar v=\\dfrac{2s}{s/3+s/6}=4\\ \\mathrm{m/s}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "从纸带上读出一个点的速度",
+     "body": "纸带上每打一个点就记下一个时刻，点的间距就是这段时间的位移。求某点 $B$ 的瞬时速度，按下面几步：\n\n**第 1 步，定时间间隔。** 电源频率 $50\\ \\mathrm{Hz}$，每 5 个点取一个计数点，则 $T=5\\times0.02=0.1\\ \\mathrm{s}$。\n\n**第 2 步，找左右邻居。** 取 $B$ 前后相邻的计数点 $A$、$C$，量出 $AC$ 的长度，例如 $7.20\\ \\mathrm{cm}$。\n\n**第 3 步，用小段平均速度代替。** $v_B\\approx\\dfrac{AC}{2T}=\\dfrac{0.0720}{2\\times0.1}=0.36\\ \\mathrm{m/s}$。\n\n**第 4 步，检查单位和范围。** 厘米要化成米；结果应当在 $AB$ 段和 $BC$ 段的平均速度之间。\n\n为什么取左右对称的一段？因为速度在变，$B$ 前面稍慢、后面稍快，两边正好相互抵消，比只用一侧更接近真实值。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列各速度中，指瞬时速度的是",
+     "choices": [
+      "高铁在两站之间的速度为 280 km/h",
+      "子弹离开枪口时的速度为 800 m/s",
+      "某同学跑完 100 m 的速度为 7 m/s",
+      "台风中心向西移动，一天的速度为 20 km/h"
+     ],
+     "answer": 1,
+     "explain": "“离开枪口时”对应一个时刻，是瞬时速度。其余三项都对应一段位移或一段时间，是平均速度。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "某段公路限速 $108\\ \\mathrm{km/h}$，合 ____ m/s",
+     "answer": "30",
+     "verify": "108/3.6",
+     "explain": "$1\\ \\mathrm{m/s}=3.6\\ \\mathrm{km/h}$，$\\dfrac{108}{3.6}=30\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把物理量和它的含义连起来。",
+     "left": [
+      "平均速度",
+      "平均速率",
+      "瞬时速度",
+      "速率"
+     ],
+     "right": [
+      "瞬时速度的大小",
+      "路程与所用时间的比",
+      "某一时刻的速度",
+      "位移与所用时间的比"
+     ],
+     "answer": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "explain": "平均速度用位移算，平均速率用路程算；速率是瞬时速度的大小。平均速率一般不等于平均速度的大小。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "某人沿湖边弯曲的绿道骑行，从 $M$ 点到 $N$ 点的路程为 $4.8\\ \\mathrm{km}$，用时 $20\\ \\mathrm{min}$，$M$、$N$ 间的直线距离为 $1.2\\ \\mathrm{km}$。他的平均速率为 ____ m/s，平均速度大小为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "4,1",
+     "verify": [
+      "4800/(20*60)",
+      "1200/(20*60)"
+     ],
+     "explain": "时间 $t=1200\\ \\mathrm{s}$。平均速率 $\\dfrac{4800}{1200}=4\\ \\mathrm{m/s}$，平均速度大小 $\\dfrac{1200}{1200}=1\\ \\mathrm{m/s}$。前者用路程，后者用位移。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，气垫导轨上滑块的遮光条宽度 $d=4.0\\ \\mathrm{mm}$，通过光电门的遮光时间为 $8.0\\ \\mathrm{ms}$。滑块经过光电门时的速度大小约为 ____ m/s（结果保留 2 位有效数字）",
+     "answer": "0.50",
+     "verify": "(4*10^(-3))/(8*10^(-3))",
+     "sig": 2,
+     "explain": "遮光时间很短，用这段时间的平均速度代替瞬时速度：$v=\\dfrac{d}{\\Delta t}=\\dfrac{4.0\\times10^{-3}}{8.0\\times10^{-3}}=0.50\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"150\" width=\"300\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气垫导轨</text><rect x=\"60\" y=\"122\" width=\"70\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"95\" y=\"141\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">滑块</text><rect x=\"90\" y=\"100\" width=\"8\" height=\"22\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"94\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">遮光条</text><line x1=\"134\" y1=\"136\" x2=\"161\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"164.0,136.0 156.0,132.4 156.0,139.6\" fill=\"#1d2320\"/><text x=\"150\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">v</text><path d=\"M206 150 L206 78 L238 78 L238 150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"206\" cy=\"110\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"238\" cy=\"110\" r=\"3\" fill=\"#1d2320\"/><line x1=\"209\" y1=\"110\" x2=\"235\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"222\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "一辆遥控小车沿直线运动，它的位置—时间图像如图所示。下列说法正确的是",
+     "choices": [
+      "2 s～5 s 内小车匀速前进",
+      "0～2 s 内的速度比 5 s～9 s 内的速度小",
+      "5 s～9 s 内小车的速度方向与 0～2 s 内相反",
+      "0～9 s 内小车的平均速度约为 1.8 m/s"
+     ],
+     "answer": 2,
+     "explain": "$0\\sim2\\ \\mathrm{s}$ 斜率为 $4\\ \\mathrm{m/s}$；$2\\sim5\\ \\mathrm{s}$ 位置不变，小车静止；$5\\sim9\\ \\mathrm{s}$ 斜率为 $-2\\ \\mathrm{m/s}$，反向运动。$9\\ \\mathrm{s}$ 末回到出发点，位移为 0，平均速度为 0。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"97.8\" y1=\"42.0\" x2=\"97.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"172.4\" y1=\"42.0\" x2=\"172.4\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"42.0\" x2=\"272.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"120.0\" x2=\"272.0\" y2=\"120.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"68.0\" x2=\"272.0\" y2=\"68.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">x/m</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"97.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"172.4\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"272.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><text x=\"42\" y=\"124.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"72.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,172.0 97.8,68.0 172.4,68.0 272.0,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "汽车沿平直公路行驶，前一半路程的平均速度为 $60\\ \\mathrm{km/h}$，后一半路程的平均速度为 $90\\ \\mathrm{km/h}$，则全程的平均速度为 ____ km/h",
+     "answer": "72",
+     "verify": "2*60*90/(60+90)",
+     "explain": "设半程为 $s$，总时间 $\\dfrac{s}{60}+\\dfrac{s}{90}=\\dfrac{s}{36}$，$\\bar v=\\dfrac{2s}{s/36}=72\\ \\mathrm{km/h}$，不是 $75\\ \\mathrm{km/h}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "小车拖动纸带做直线运动，打出的纸带的一部分如图所示，$A$、$B$、$C$、$D$ 为依次打下的计数点，相邻计数点间还有 4 个点没有画出，电源频率为 $50\\ \\mathrm{Hz}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 打 $B$ 点时小车的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.36",
+       "verify": "(0.0320+0.0400)/(2*0.1)",
+       "sig": 2,
+       "explain": "$T=0.1\\ \\mathrm{s}$，$v_B=\\dfrac{AC}{2T}=\\dfrac{0.0720}{0.2}=0.36\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 打 $C$ 点时小车的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.44",
+       "verify": "(0.0400+0.0480)/(2*0.1)",
+       "sig": 2,
+       "explain": "$v_C=\\dfrac{BD}{2T}=\\dfrac{0.0880}{0.2}=0.44\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 由纸带可以判断，小车在这段时间内",
+       "choices": [
+        "速度越来越大",
+        "速度越来越小",
+        "速度保持不变",
+        "先变大后变小"
+       ],
+       "answer": 0,
+       "explain": "相等时间内的位移越来越大，说明速度越来越大。"
+      }
+     ],
+     "explain": "相邻计数点间有 5 个打点间隔，$T=5\\times0.02=0.1\\ \\mathrm{s}$。求某点的速度，取以它为中间时刻的一小段，用平均速度代替瞬时速度，计算时把厘米化成米。",
+     "svg": "<svg viewBox=\"0 0 430 118\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"24\" width=\"414\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"28.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"127.7\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"127.7\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"252.4\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"252.4\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"402\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"402.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><line x1=\"28\" y1=\"62\" x2=\"28\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"127.733\" y1=\"62\" x2=\"127.733\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"78\" x2=\"127.733\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"77.9\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3.20</text><line x1=\"127.733\" y1=\"62\" x2=\"127.733\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"252.4\" y1=\"62\" x2=\"252.4\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"127.733\" y1=\"78\" x2=\"252.4\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"190.1\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4.00</text><line x1=\"252.4\" y1=\"62\" x2=\"252.4\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"402\" y1=\"62\" x2=\"402\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"252.4\" y1=\"78\" x2=\"402\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"327.2\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4.80</text><text x=\"422\" y=\"112\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">单位：cm</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）某高速公路“区间测速”路段长 $20\\ \\mathrm{km}$，限速 $100\\ \\mathrm{km/h}$。一辆小汽车经过起点时速度为 $98\\ \\mathrm{km/h}$，经过终点时速度为 $96\\ \\mathrm{km/h}$，通过该路段用时 $10\\ \\mathrm{min}$。下列说法正确的有",
+     "choices": [
+      "98 km/h 和 96 km/h 都是瞬时速度",
+      "该车在此路段的平均速率为 120 km/h",
+      "该车在两端都未超速，所以没有违章",
+      "该车在途中某些时刻的速度一定超过 100 km/h"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "平均速率 $\\dfrac{20}{1/6}=120\\ \\mathrm{km/h}$，超过限速。平均值为 $120\\ \\mathrm{km/h}$，途中必有时刻的速度不小于 $120\\ \\mathrm{km/h}$，只在两端减速不能避免违章。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "路边固定的超声波测速仪正对沿直线驶来的汽车，先后发出两个超声波脉冲，两次发出的时间相隔 $0.90\\ \\mathrm{s}$。第一个脉冲发出后经 $0.50\\ \\mathrm{s}$ 收到回波，第二个脉冲发出后经 $0.40\\ \\mathrm{s}$ 收到回波。声速取 $340\\ \\mathrm{m/s}$，汽车匀速行驶。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 第一个脉冲遇到汽车时，汽车离测速仪 ____ m",
+       "answer": "85",
+       "verify": "340*0.5/2",
+       "explain": "声波往返时间相等，单程用 $0.25\\ \\mathrm{s}$，$340\\times0.25=85\\ \\mathrm{m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 两个脉冲先后遇到汽车，这两个时刻相隔 ____ s",
+       "answer": "0.85",
+       "verify": "0.9-0.25+0.2",
+       "explain": "以第一个脉冲发出为零时刻，两次相遇在 $0.25\\ \\mathrm{s}$ 和 $0.90+0.20=1.10\\ \\mathrm{s}$，相隔 $0.85\\ \\mathrm{s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 汽车的速度大小为 ____ m/s",
+       "answer": "20",
+       "verify": "(340*0.25-340*0.2)/(0.9-0.25+0.2)",
+       "explain": "第二次相遇时汽车离测速仪 $340\\times0.20=68\\ \\mathrm{m}$，$v=\\dfrac{85-68}{0.85}=20\\ \\mathrm{m/s}$。"
+      }
+     ],
+     "explain": "每个脉冲只告诉我们“它碰到车的那一刻车在哪里”。两次碰车之间汽车前进了 $17\\ \\mathrm{m}$，用时 $0.85\\ \\mathrm{s}$，注意这个时间既不是两次发射的间隔，也不是两次接收的间隔。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一列动车以 {k:d} km/h 的速度匀速行驶 {t:d} s，通过的路程为 ____ m",
+     "vars": {
+      "v": {
+       "choose": [
+        20,
+        25,
+        40,
+        50,
+        60,
+        70
+       ]
+      },
+      "t": {
+       "choose": [
+        5,
+        8,
+        10,
+        12,
+        20
+       ]
+      }
+     },
+     "let": {
+      "k": "v*3.6",
+      "s": "v*t"
+     },
+     "answer": "s",
+     "difficulty": 1,
+     "explain": "先换算单位：{k:d} km/h = {v:d} m/s，再算路程 $s={v:d}\\times{t:d}={s:d}$ m。"
+    },
+    {
+     "id": "t2",
+     "stem": "物体沿直线运动，前一半路程的速度为 {a:d} m/s，全程的平均速度为 {v:d} m/s，则后一半路程的速度为 ____ m/s",
+     "vars": {
+      "p": {
+       "choose": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "k": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "a": "k*(p==1 ? 3 : p==2 ? 6 : p==3 ? 4 : p==4 ? 10 : 2)",
+      "b": "k*(p==1 ? 6 : p==2 ? 3 : p==3 ? 12 : p==4 ? 15 : 3)",
+      "v": "2*a*b/(a+b)"
+     },
+     "answer": "b",
+     "difficulty": 3,
+     "explain": "设半程为 $s$，$\\dfrac{2s}{{v:d}}=\\dfrac{s}{{a:d}}+\\dfrac{s}{v_2}$，解得 $v_2={b:d}$ m/s。"
+    },
+    {
+     "id": "t3",
+     "stem": "滑块上的遮光条宽 {d:d} mm，通过光电门用时 {t:d} ms。滑块经过光电门时的速度约为 ____ m/s",
+     "vars": {
+      "d": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10
+       ]
+      },
+      "t": {
+       "choose": [
+        4,
+        5,
+        8,
+        10,
+        20
+       ]
+      }
+     },
+     "let": {
+      "v": "d/t"
+     },
+     "answer": "v",
+     "difficulty": 2,
+     "explain": "毫米和毫秒的 $10^{-3}$ 正好约去：$v=\\dfrac{{d:d}}{{t:d}}={v:d}$ m/s。"
+    }
+   ]
+  },
+  {
+   "id": "phaa01p04",
+   "title": "速度变化快慢的描述：加速度",
+   "prereq": [
+    "phaa01p03"
+   ],
+   "keywords": [
+    "加速度 定义",
+    "加速度 速度变化率",
+    "加速度方向 加速减速"
+   ],
+   "lesson": "速度可以变，变得有快有慢。**加速度**描述速度变化的快慢和方向：\n\n$$a=\\dfrac{\\Delta v}{\\Delta t}=\\dfrac{v-v_0}{\\Delta t}$$\n\n$\\Delta v$ 是速度的变化量（$\\mathrm{m/s}$），$\\Delta t$ 是变化所用的时间（$\\mathrm{s}$），$a$ 的单位是 $\\mathrm{m/s^2}$。$a=3\\ \\mathrm{m/s^2}$ 的意思是：每过 $1\\ \\mathrm{s}$，速度改变 $3\\ \\mathrm{m/s}$。\n\n加速度是矢量，方向与 $\\Delta v$ 的方向相同，不一定与 $v$ 相同。直线运动中：$a$ 与 $v$ 同向，物体加速；$a$ 与 $v$ 反向，物体减速。加速还是减速，只看两者方向的关系，不看 $a$ 的正负，也不看 $a$ 是变大还是变小。\n\n三个量要分清：$v$ 是快慢，$\\Delta v$ 是变了多少，$a$ 是变得多快。高空匀速飞行的客机速度很大，加速度是 0；子弹刚被击发时速度接近 0，加速度却很大。\n\n在 $v-t$ 图像中，图线的斜率表示加速度。\n\n**例** 足球以 $10\\ \\mathrm{m/s}$ 的速度水平飞来，运动员用脚将它以 $20\\ \\mathrm{m/s}$ 反向踢出，触球时间 $0.1\\ \\mathrm{s}$。求这段时间内足球的平均加速度。\n\n解：取踢出的方向为正，$v_0=-10\\ \\mathrm{m/s}$，$v=20\\ \\mathrm{m/s}$。\n$a=\\dfrac{v-v_0}{\\Delta t}=\\dfrac{20-(-10)}{0.1}=300\\ \\mathrm{m/s^2}$，方向与踢出方向相同。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：速度减到零以后",
+     "body": "小车以 $6\\ \\mathrm{m/s}$ 向右出发，加速度是 $-2\\ \\mathrm{m/s^2}$，始终指向左边。拖动时间，看速度图线：每过 $1\\ \\mathrm{s}$ 速度就减少 $2\\ \\mathrm{m/s}$，到 $3\\ \\mathrm{s}$ 时速度正好为 0。继续拖，你会看到小车没有停住，而是掉头向左，并且越来越快。前 $3\\ \\mathrm{s}$ 加速度与速度反向，所以减速；$3\\ \\mathrm{s}$ 以后速度变成负的，和加速度同向，所以加速。整个过程图线是一条直线，斜率没有变，因为加速度一直没变。$3\\ \\mathrm{s}$ 那一刻速度为 0，加速度仍是 $-2\\ \\mathrm{m/s^2}$。结论：加速还是减速，看加速度和速度的方向是否相同，不看加速度的正负。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 6,
+      "a": -2,
+      "T": 6,
+      "show": [
+       "v"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "物体的速度为 $-4\\ \\mathrm{m/s}$，加速度为 $-1\\ \\mathrm{m/s^2}$，此刻物体正在",
+      "choices": [
+       "减速",
+       "加速",
+       "匀速",
+       "静止"
+      ],
+      "answer": 1,
+      "explain": "速度和加速度都沿负方向，方向相同，所以加速。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：反弹时速度变了多少",
+     "body": "题目：小球以 $6\\ \\mathrm{m/s}$ 垂直撞墙，以 $4\\ \\mathrm{m/s}$ 反向弹回，碰撞时间 $0.05\\ \\mathrm{s}$，求碰撞中平均加速度的大小。\n\n错误解法：$a=\\dfrac{6-4}{0.05}=40\\ \\mathrm{m/s^2}$。\n\n错在只把速度的大小相减，忘了速度有方向。从向右 $6\\ \\mathrm{m/s}$ 变成向左 $4\\ \\mathrm{m/s}$，要先减到 0，再反向增加到 $4\\ \\mathrm{m/s}$，一共变化了 $10\\ \\mathrm{m/s}$。\n\n正确解法：取向右为正，$v_0=6\\ \\mathrm{m/s}$，$v=-4\\ \\mathrm{m/s}$，$a=\\dfrac{-4-6}{0.05}=-200\\ \\mathrm{m/s^2}$，大小为 $200\\ \\mathrm{m/s^2}$，方向向左，背离墙面。\n\n避免的办法：动笔第一行就写“取……为正方向”，每个速度带上正负号再代入。看到“反弹、返回、反向”这类词，$\\Delta v$ 的大小是两个速率相加。",
+     "check": {
+      "type": "fill",
+      "stem": "网球以 $15\\ \\mathrm{m/s}$ 飞来，被球拍以 $25\\ \\mathrm{m/s}$ 反向击回，速度变化量的大小为 ____ m/s",
+      "answer": "40",
+      "verify": "15+25",
+      "explain": "取击回方向为正，$\\Delta v=25-(-15)=40\\ \\mathrm{m/s}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：百公里加速和弹射",
+     "body": "买车时常看“百公里加速时间”：从静止加速到 $100\\ \\mathrm{km/h}$（约 $27.8\\ \\mathrm{m/s}$）要几秒。$10\\ \\mathrm{s}$ 的家用车，平均加速度约 $2.8\\ \\mathrm{m/s^2}$；$4\\ \\mathrm{s}$ 的性能车约 $7\\ \\mathrm{m/s^2}$。末速度一样，时间越短，加速度越大。\n\n高铁列车能跑到 $350\\ \\mathrm{km/h}$，启动时的加速度却只有零点几 $\\mathrm{m/s^2}$，所以乘客放在小桌上的水杯很稳。航母上的弹射器能在两三秒内让舰载机从静止加速到 $70\\ \\mathrm{m/s}$ 左右，加速度约为 $30\\ \\mathrm{m/s^2}$，飞行员会被紧紧压在座椅上。\n\n比较这几个例子：高铁的速度最大，加速度反而最小。人坐在车里感觉到的“推背”，来自加速度，不是速度。匀速飞行的客机里，你几乎感觉不到它在动。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于加速度，下列说法正确的是",
+     "choices": [
+      "加速度是速度增加的量",
+      "加速度描述速度变化的快慢",
+      "速度越大，加速度一定越大",
+      "加速度方向总与速度方向相同"
+     ],
+     "answer": 1,
+     "explain": "加速度等于速度的变化量与所用时间之比，描述速度变化的快慢。它的方向与速度变化量的方向相同，与速度的大小、方向没有必然联系。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一辆电动汽车沿直线行驶，在 $5.0\\ \\mathrm{s}$ 内速度由静止增大到 $108\\ \\mathrm{km/h}$，它的平均加速度大小为 ____ m/s²",
+     "answer": "6",
+     "verify": "108/3.6/5",
+     "explain": "$108\\ \\mathrm{km/h}=30\\ \\mathrm{m/s}$，$a=\\dfrac{30-0}{5.0}=6\\ \\mathrm{m/s^2}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "物体的速度为零，加速度一定为零",
+      "速度变化量越大，加速度一定越大",
+      "加速度的方向与速度变化量的方向相同",
+      "加速度在减小，物体的速度可能在增大"
+     ],
+     "answer": [
+      false,
+      false,
+      true,
+      true
+     ],
+     "explain": "汽车刚启动时速度为零，加速度不为零。加速度还与时间有关，变化量大但用时长，加速度可以很小。只要加速度与速度同向，即使加速度在减小，速度仍在增大。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "网球以 $20\\ \\mathrm{m/s}$ 的速度垂直撞向练习墙，以 $15\\ \\mathrm{m/s}$ 的速度反向弹回，与墙接触的时间为 $0.050\\ \\mathrm{s}$。取撞墙前的速度方向为正方向，这段时间内网球的平均加速度为 ____ m/s²",
+     "answer": "-700",
+     "verify": "(-15-20)/0.05",
+     "explain": "$v_0=20\\ \\mathrm{m/s}$，$v=-15\\ \\mathrm{m/s}$，$a=\\dfrac{-15-20}{0.050}=-700\\ \\mathrm{m/s^2}$。负号表示加速度方向背离墙面。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "物体做直线运动，加速度方向始终与速度方向相同，加速度的大小逐渐减小到零。在此过程中，物体的速度",
+     "choices": [
+      "逐渐减小，最后为零",
+      "先增大，后减小",
+      "逐渐增大，最后达到最大值",
+      "保持不变，直到加速度为零"
+     ],
+     "answer": 2,
+     "explain": "加速度与速度同向，速度一直增大；加速度减小，只说明速度增大得越来越慢。加速度减到零时速度不再增大，达到最大值。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）质点做直线运动的 $v-t$ 图像如图所示。下列说法正确的有",
+     "choices": [
+      "0～2 s 内加速度大小为 3 m/s²",
+      "2 s～5 s 内质点静止",
+      "第 6.5 s 末质点的加速度为零",
+      "5 s～7 s 内加速度的方向没有改变"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "$0\\sim2\\ \\mathrm{s}$ 斜率为 $\\dfrac{6}{2}=3\\ \\mathrm{m/s^2}$；$2\\sim5\\ \\mathrm{s}$ 速度保持 $6\\ \\mathrm{m/s}$，是匀速运动。$5\\sim7\\ \\mathrm{s}$ 斜率恒为 $-4\\ \\mathrm{m/s^2}$，$6.5\\ \\mathrm{s}$ 末速度为零，但加速度仍为 $-4\\ \\mathrm{m/s^2}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"104.0\" y1=\"42.0\" x2=\"104.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"188.0\" y1=\"42.0\" x2=\"188.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"244.0\" y1=\"42.0\" x2=\"244.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"162.0\" x2=\"272.0\" y2=\"162.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"66.0\" x2=\"272.0\" y2=\"66.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"138\" x2=\"297\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,138.0 292.0,134.4 292.0,141.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"130.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"104.0\" y=\"154.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"188.0\" y=\"154.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"254.0\" y=\"154.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"42\" y=\"166.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−2</text><text x=\"42\" y=\"70.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"142.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,138.0 104.0,66.0 188.0,66.0 244.0,162.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "算出下列各运动平均加速度的大小，从小到大排列。",
+     "steps": [
+      "高铁列车启动，100 s 内速度由 0 增大到 50 m/s",
+      "汽车紧急制动，4 s 内速度由 24 m/s 减小到 0",
+      "短跑运动员起跑，0.5 s 内速度由 0 增大到 5 m/s",
+      "步枪子弹击发，2 ms 内速度由 0 增大到 800 m/s"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "大小依次为 $0.5\\ \\mathrm{m/s^2}$、$6\\ \\mathrm{m/s^2}$、$10\\ \\mathrm{m/s^2}$、$4\\times10^{5}\\ \\mathrm{m/s^2}$。加速度由速度变化量和时间共同决定，跑得最快的高铁加速度反而最小。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，滑块从倾斜导轨上由静止释放，先后通过光电门 1 和光电门 2。滑块上遮光条的宽度为 $1.0\\ \\mathrm{cm}$，通过两个光电门的遮光时间分别为 $20\\ \\mathrm{ms}$ 和 $5.0\\ \\mathrm{ms}$，从开始遮住光电门 1 到开始遮住光电门 2 用时 $1.0\\ \\mathrm{s}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 滑块通过光电门 1 时的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.50",
+       "verify": "0.01/0.02",
+       "sig": 2,
+       "explain": "$v_1=\\dfrac{1.0\\times10^{-2}}{20\\times10^{-3}}=0.50\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 滑块通过光电门 2 时的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "2.0",
+       "verify": "0.01/0.005",
+       "sig": 2,
+       "explain": "$v_2=\\dfrac{1.0\\times10^{-2}}{5.0\\times10^{-3}}=2.0\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 滑块的加速度大小为 ____ m/s²（结果保留 2 位有效数字）",
+       "answer": "1.5",
+       "verify": "(0.01/0.005-0.01/0.02)/1",
+       "sig": 2,
+       "explain": "$a=\\dfrac{v_2-v_1}{\\Delta t}=\\dfrac{2.0-0.50}{1.0}=1.5\\ \\mathrm{m/s^2}$。"
+      }
+     ],
+     "explain": "遮光条很窄，遮光时间内的平均速度可以代替瞬时速度；再用加速度的定义式求加速度。计算时毫米、毫秒都要化成国际单位。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 176 L300 176 L300 62 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><g transform=\"translate(300,62) rotate(-22.15) scale(-1,1)\"><rect x=\"36\" y=\"-24\" width=\"48\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"57\" y=\"-40\" width=\"6\" height=\"16\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M112 0 V-50 H124 V0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M222 0 V-50 H234 V0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></g><text x=\"136\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 1</text><text x=\"40\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 2</text><text x=\"230\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">滑块</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "质点沿直线运动，$t=0$ 时速度为 $-2\\ \\mathrm{m/s}$，它的加速度随时间变化的图像如图所示。$2\\ \\mathrm{s}$ 末质点的速度为 ____ m/s，$4\\ \\mathrm{s}$ 末质点的速度为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "4,2",
+     "verify": [
+      "-2+3*2",
+      "-2+3*2-1*2"
+     ],
+     "explain": "$\\Delta v=a\\Delta t$，即 $a-t$ 图线与时间轴围成的面积。$0\\sim2\\ \\mathrm{s}$ 增加 $6\\ \\mathrm{m/s}$，速度变为 $4\\ \\mathrm{m/s}$；$2\\sim4\\ \\mathrm{s}$ 减少 $2\\ \\mathrm{m/s}$，速度变为 $2\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"48\" y1=\"138\" x2=\"297\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,138.0 292.0,134.4 292.0,141.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a/(m·s⁻²)</text><text x=\"298\" y=\"130.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"128.6\" y=\"154.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"236.2\" y=\"154.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"166.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−1</text><text x=\"42\" y=\"70.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">3</text><text x=\"42\" y=\"142.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,66.0 137.6,66.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"137.6,162.0 227.2,162.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"137.6,66.0 137.6,162.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"227.2,138.0 227.2,162.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）物体在一条直线上运动，加速度保持不变。某时刻速度大小为 $4\\ \\mathrm{m/s}$，$1\\ \\mathrm{s}$ 后速度大小变为 $10\\ \\mathrm{m/s}$。物体加速度的大小可能为",
+     "choices": [
+      "4 m/s²",
+      "6 m/s²",
+      "10 m/s²",
+      "14 m/s²"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "题目只给出速度的大小。两次速度同向时，$a=\\dfrac{10-4}{1}=6\\ \\mathrm{m/s^2}$；反向时，$a=\\dfrac{-10-4}{1}=-14\\ \\mathrm{m/s^2}$，大小为 $14\\ \\mathrm{m/s^2}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "汽车沿直线行驶，在 {t:d} s 内速度由 {u:d} m/s 均匀变化到 {v:d} m/s。取初速度方向为正方向，汽车的加速度为 ____ m/s²",
+     "vars": {
+      "u": [
+       4,
+       30
+      ],
+      "a": {
+       "choose": [
+        -5,
+        -4,
+        -2.5,
+        -2,
+        1.5,
+        2,
+        3
+       ]
+      },
+      "t": {
+       "choose": [
+        2,
+        4,
+        6
+       ]
+      }
+     },
+     "let": {
+      "v": "u+a*t"
+     },
+     "where": "v>=0",
+     "answer": "a",
+     "difficulty": 1,
+     "explain": "$a=\\dfrac{{v:d}-{u:d}}{{t:d}}={a:d}$ m/s²。结果为正表示加速度与初速度同向，为负表示反向。"
+    },
+    {
+     "id": "t2",
+     "stem": "小球以 {u:d} m/s 的速度垂直撞向挡板，以 {v:d} m/s 的速度反向弹回，接触时间为 {t:d} s。碰撞过程中小球平均加速度的大小为 ____ m/s²",
+     "vars": {
+      "u": [
+       6,
+       15
+      ],
+      "v": [
+       3,
+       10
+      ],
+      "t": {
+       "choose": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+       ]
+      }
+     },
+     "let": {
+      "d": "u+v",
+      "a": "(u+v)/t"
+     },
+     "where": "u>v",
+     "answer": "a",
+     "difficulty": 2,
+     "explain": "速度反向，变化量的大小为 ${u:d}+{v:d}={d:d}$ m/s，$a=\\dfrac{{d:d}}{{t:d}}={a:d}$ m/s²，方向与弹回方向相同。"
+    },
+    {
+     "id": "t3",
+     "stem": "列车进站时的加速度大小恒为 {a:d} m/s²，速度由 {k:d} km/h 减小到零，需要的时间为 ____ s",
+     "vars": {
+      "a": {
+       "choose": [
+        0.4,
+        0.5,
+        0.8,
+        1
+       ]
+      },
+      "v": {
+       "choose": [
+        20,
+        30,
+        40,
+        50,
+        60
+       ]
+      }
+     },
+     "let": {
+      "k": "v*3.6",
+      "t": "v/a"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "{k:d} km/h = {v:d} m/s，$t=\\dfrac{0-v_0}{-a}=\\dfrac{{v:d}}{{a:d}}={t:d}$ s。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phaa01t01",
+   "title": "纸带与光电门：求速度和加速度",
+   "band": 1,
+   "prereq": [
+    "phaa01p03",
+    "phaa01p04"
+   ],
+   "keywords": [
+    "打点计时器 纸带 求加速度",
+    "逐差法",
+    "光电门 测速度 加速度"
+   ],
+   "method": {
+    "name": "先用小段平均速度得到瞬时速度，再用速度变化量除以时间得到加速度",
+    "steps": [
+     "定时间：看清相邻计数点间有几个点没画出，$T=(n+1)\\times0.02\\ \\mathrm{s}$（频率 $50\\ \\mathrm{Hz}$）；用光电门时，读遮光时间。",
+     "统一单位：$\\mathrm{cm}$、$\\mathrm{mm}$ 化成 $\\mathrm{m}$，$\\mathrm{ms}$ 化成 $\\mathrm{s}$。",
+     "求速度：纸带取左右相邻的两段，$v_n=\\dfrac{x_n+x_{n+1}}{2T}$；光电门取 $v=\\dfrac{d}{\\Delta t}$。",
+     "求加速度：$a=\\dfrac{v_2-v_1}{t}$，$t$ 是两个速度所对应时刻的间隔。",
+     "六段纸带用逐差法：前三段、后三段各看成一段，两段平均速度之差除以 $3T$，得 $a=\\dfrac{(x_4+x_5+x_6)-(x_1+x_2+x_3)}{9T^2}$。",
+     "看有效数字：题目要求保留几位就写几位，末尾的 0 不能丢。"
+    ]
+   },
+   "norm": "写出原理式再代数，例如“$v_B=\\dfrac{x_{AC}}{2T}$”。距离直接从图上读，化成米后代入；结果按题目要求的位数写，$0.40$ 不能写成 $0.4$。",
+   "examples": [
+    {
+     "stem": "小车拖着纸带做匀加速直线运动，得到的纸带如图所示，相邻计数点间还有 4 个点未画出，电源频率为 $50\\ \\mathrm{Hz}$。求打 $C$ 点时小车的速度和小车的加速度（结果均保留 2 位有效数字）。",
+     "svg": "<svg viewBox=\"0 0 460 118\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"24\" width=\"444\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"28.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><circle cx=\"62.5\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"62.5\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"110\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"110.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"170.9\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"170.9\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"244.8\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"244.8\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><circle cx=\"331.9\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"331.9\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><circle cx=\"432\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"432.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text><line x1=\"28\" y1=\"62\" x2=\"28\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62.4598\" y1=\"62\" x2=\"62.4598\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"78\" x2=\"62.4598\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"45.2\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2.10</text><line x1=\"62.4598\" y1=\"62\" x2=\"62.4598\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110.047\" y1=\"62\" x2=\"110.047\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62.4598\" y1=\"78\" x2=\"110.047\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"86.3\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2.90</text><line x1=\"110.047\" y1=\"62\" x2=\"110.047\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170.926\" y1=\"62\" x2=\"170.926\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110.047\" y1=\"78\" x2=\"170.926\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"140.5\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3.71</text><line x1=\"170.926\" y1=\"62\" x2=\"170.926\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244.768\" y1=\"62\" x2=\"244.768\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170.926\" y1=\"78\" x2=\"244.768\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"207.8\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4.50</text><line x1=\"244.768\" y1=\"62\" x2=\"244.768\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"331.903\" y1=\"62\" x2=\"331.903\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244.768\" y1=\"78\" x2=\"331.903\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"288.3\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5.31</text><line x1=\"331.903\" y1=\"62\" x2=\"331.903\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"432\" y1=\"62\" x2=\"432\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"331.903\" y1=\"78\" x2=\"432\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"382.0\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6.10</text><text x=\"452\" y=\"112\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">单位：cm</text></svg>",
+     "steps": [
+      "定时间：相邻计数点间有 5 个打点间隔，$T=5\\times0.02=0.1\\ \\mathrm{s}$。",
+      "求 $C$ 点速度：$C$ 是 $BD$ 段的中间时刻，$v_C=\\dfrac{x_{BC}+x_{CD}}{2T}=\\dfrac{(3.71+4.50)\\times10^{-2}}{2\\times0.1}=0.41\\ \\mathrm{m/s}$。",
+      "求加速度，为了用上全部数据，把纸带分成前三段 $OC$ 和后三段 $CF$，各用时 $3T$。",
+      "$OC$ 段的平均速度 $\\dfrac{x_{OC}}{3T}$，$CF$ 段的平均速度 $\\dfrac{x_{CF}}{3T}$，分别对应两段的中间时刻，这两个时刻相隔 $3T$。",
+      "$a=\\dfrac{x_{CF}-x_{OC}}{(3T)^2}=\\dfrac{(15.91-8.71)\\times10^{-2}}{0.3^2}=0.80\\ \\mathrm{m/s^2}$。",
+      "答：打 $C$ 点时速度约为 $0.41\\ \\mathrm{m/s}$，加速度约为 $0.80\\ \\mathrm{m/s^2}$。如果只用相邻两段，长度测量的误差会被放大。"
+     ]
+    },
+    {
+     "stem": "如图，气垫导轨上的滑块在恒定拉力作用下向右加速，滑块上遮光条宽 $d=5.0\\ \\mathrm{mm}$，先后通过光电门 1、2 的遮光时间为 $10.0\\ \\mathrm{ms}$ 和 $4.0\\ \\mathrm{ms}$，从遮光条开始遮住光电门 1 到开始遮住光电门 2 用时 $1.5\\ \\mathrm{s}$。求滑块的加速度大小。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"140\" width=\"292\" height=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气垫导轨</text><rect x=\"30\" y=\"112\" width=\"52\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">滑块</text><rect x=\"52\" y=\"92\" width=\"6\" height=\"20\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"126\" x2=\"109\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"112.0,126.0 104.0,122.4 104.0,129.6\" fill=\"#1d2320\"/><path d=\"M132 140 V74 H150 V140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M250 140 V74 H268 V140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"141\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 1</text><text x=\"259\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 2</text><text x=\"56\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">遮光条</text></svg>",
+     "steps": [
+      "遮光时间极短，用平均速度代替瞬时速度。",
+      "$v_1=\\dfrac{d}{\\Delta t_1}=\\dfrac{5.0\\times10^{-3}}{10.0\\times10^{-3}}=0.50\\ \\mathrm{m/s}$。",
+      "$v_2=\\dfrac{d}{\\Delta t_2}=\\dfrac{5.0\\times10^{-3}}{4.0\\times10^{-3}}=1.25\\ \\mathrm{m/s}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：由 $a=\\dfrac{v_2-v_1}{t}$，滑块的加速度大小为 ____ m/s²（结果保留 2 位有效数字）",
+      "answer": "0.50",
+      "verify": "(0.005/0.004-0.005/0.01)/1.5",
+      "sig": 2,
+      "explain": "$a=\\dfrac{1.25-0.50}{1.5}=0.50\\ \\mathrm{m/s^2}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "小车由静止释放后加速运动，拖着纸带通过打点计时器，打出的一段纸带如图所示。下列判断正确的是",
+     "choices": [
+      "左端与小车相连，左端的点先打出",
+      "左端与小车相连，右端的点先打出",
+      "右端与小车相连，右端的点先打出",
+      "右端与小车相连，左端的点先打出"
+     ],
+     "answer": 0,
+     "explain": "小车加速，相等时间内的位移越来越大，所以间距小的左端是先打出的。纸带上离小车近的部分先经过打点计时器，所以左端与小车相连。",
+     "svg": "<svg viewBox=\"0 0 430 80\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"14\" width=\"414\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"61.2444\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"115.267\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"190.067\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"285.644\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"402\" cy=\"31\" r=\"3\" fill=\"#1d2320\"/><text x=\"28\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">左端</text><text x=\"402\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">右端</text></svg>"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）用宽度为 $d$ 的遮光条和光电门测滑块的速度，遮光时间为 $\\Delta t$，取 $v=\\dfrac{d}{\\Delta t}$。下列说法正确的有",
+     "choices": [
+      "遮光条越窄，测得的值越接近瞬时速度",
+      "若 d 的测量值偏大，则测得的速度偏大",
+      "滑块经过光电门时越快，遮光时间越长",
+      "对加速的滑块，测得的值等于刚开始遮光时的速度"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$\\dfrac{d}{\\Delta t}$ 是遮光时间内的平均速度，遮光条越窄，时间越短，越接近瞬时速度。滑块越快，遮光时间越短；对加速的滑块，这个平均值大于刚开始遮光时的速度。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "用频闪相机拍摄小球沿直线的运动，每隔 $0.10\\ \\mathrm{s}$ 闪光一次，小球的五个位置和刻度尺如图所示。小球经过位置 3 时的速度大小约为",
+     "choices": [
+      "0.60 m/s",
+      "0.70 m/s",
+      "0.80 m/s",
+      "1.4 m/s"
+     ],
+     "answer": 1,
+     "explain": "位置 2、4 的坐标为 $4\\ \\mathrm{cm}$ 和 $18\\ \\mathrm{cm}$，位置 3 是这段运动的中间时刻，$v_3=\\dfrac{0.18-0.04}{2\\times0.10}=0.70\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 160\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"36\" cy=\"60\" r=\"7\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"70.4\" cy=\"60\" r=\"7\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"60\" r=\"7\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190.8\" cy=\"60\" r=\"7\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"276.8\" cy=\"60\" r=\"7\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"36.0\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"70.4\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"122.0\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"190.79999999999998\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"276.79999999999995\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><rect x=\"30\" y=\"96\" width=\"256\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"96\" x2=\"36\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"44.6\" y1=\"96\" x2=\"44.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"53.2\" y1=\"96\" x2=\"53.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"61.8\" y1=\"96\" x2=\"61.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70.4\" y1=\"96\" x2=\"70.4\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"79\" y1=\"96\" x2=\"79\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"87.6\" y1=\"96\" x2=\"87.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"96.2\" y1=\"96\" x2=\"96.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"104.8\" y1=\"96\" x2=\"104.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"113.4\" y1=\"96\" x2=\"113.4\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"96\" x2=\"122\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"130.6\" y1=\"96\" x2=\"130.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"139.2\" y1=\"96\" x2=\"139.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"147.8\" y1=\"96\" x2=\"147.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"156.4\" y1=\"96\" x2=\"156.4\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"165\" y1=\"96\" x2=\"165\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"173.6\" y1=\"96\" x2=\"173.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182.2\" y1=\"96\" x2=\"182.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190.8\" y1=\"96\" x2=\"190.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"199.4\" y1=\"96\" x2=\"199.4\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"96\" x2=\"208\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"216.6\" y1=\"96\" x2=\"216.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"225.2\" y1=\"96\" x2=\"225.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"233.8\" y1=\"96\" x2=\"233.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242.4\" y1=\"96\" x2=\"242.4\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"251\" y1=\"96\" x2=\"251\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"259.6\" y1=\"96\" x2=\"259.6\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268.2\" y1=\"96\" x2=\"268.2\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"276.8\" y1=\"96\" x2=\"276.8\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"36.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"79.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"122.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"165.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><text x=\"208.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><text x=\"251.0\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">25</text><line x1=\"36\" y1=\"68\" x2=\"36\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"70.4\" y1=\"68\" x2=\"70.4\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"122\" y1=\"68\" x2=\"122\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"190.8\" y1=\"68\" x2=\"190.8\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"276.8\" y1=\"68\" x2=\"276.8\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"290\" y=\"152\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">单位：cm</text></svg>"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "研究小车的匀变速直线运动时，打出的一条纸带如图所示，图中标出了各计数点到 $A$ 点的距离，相邻计数点间还有 4 个点未画出，电源频率按 $50\\ \\mathrm{Hz}$ 计算。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 打 $B$ 点时小车的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.33",
+       "verify": "0.0660/(2*0.1)",
+       "sig": 2,
+       "explain": "$v_B=\\dfrac{x_{AC}}{2T}=\\dfrac{6.60\\times10^{-2}}{0.2}=0.33\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 打 $D$ 点时小车的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.45",
+       "verify": "(0.1560-0.0660)/(2*0.1)",
+       "sig": 2,
+       "explain": "$v_D=\\dfrac{x_{AE}-x_{AC}}{2T}=\\dfrac{9.00\\times10^{-2}}{0.2}=0.45\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 小车的加速度大小为 ____ m/s²（结果保留 2 位有效数字）",
+       "answer": "0.60",
+       "verify": "((0.1560-0.0660)/0.2-0.0660/0.2)/0.2",
+       "sig": 2,
+       "explain": "$B$、$D$ 相隔 $2T$，$a=\\dfrac{v_D-v_B}{2T}=\\dfrac{0.45-0.33}{0.2}=0.60\\ \\mathrm{m/s^2}$。",
+       "score": 4
+      },
+      {
+       "type": "choice",
+       "stem": "(4) 若实验时电源的实际频率略低于 $50\\ \\mathrm{Hz}$，而计算时仍按 $50\\ \\mathrm{Hz}$ 处理，则加速度的测量值与真实值相比",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不变",
+        "无法确定"
+       ],
+       "answer": 0,
+       "explain": "实际频率低，真实的打点间隔比 $0.02\\ \\mathrm{s}$ 长。计算时用的 $T$ 偏小，$a$ 与 $T^2$ 成反比，所以测量值偏大。",
+       "score": 2
+      }
+     ],
+     "explain": "图上标的是到 $A$ 点的距离，求某一段的长度要先相减。速度用以该点为中间时刻的一段来求，加速度用两个速度之差除以它们之间的时间。",
+     "svg": "<svg viewBox=\"0 0 430 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"24\" width=\"414\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"28\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"28.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"99.9\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"99.9\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"186.2\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"186.2\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"286.9\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"286.9\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><circle cx=\"402\" cy=\"41\" r=\"3\" fill=\"#1d2320\"/><text x=\"402.0\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><line x1=\"99.9231\" y1=\"62\" x2=\"99.9231\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"78\" x2=\"99.9231\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"64.0\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3.00</text><line x1=\"186.231\" y1=\"62\" x2=\"186.231\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"98\" x2=\"186.231\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"107.1\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6.60</text><line x1=\"286.923\" y1=\"62\" x2=\"286.923\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"118\" x2=\"286.923\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"157.5\" y=\"114\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10.80</text><line x1=\"402\" y1=\"62\" x2=\"402\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"138\" x2=\"402\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"215.0\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15.60</text><line x1=\"28\" y1=\"62\" x2=\"28\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"422\" y=\"158\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">单位：cm</text></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "如图，气垫导轨上的滑块受恒定拉力向右做匀加速直线运动。遮光条宽度为 $d$，通过光电门 1、2 的遮光时间分别为 $t_1$、$t_2$，从开始遮住光电门 1 到开始遮住光电门 2 的时间为 $t$。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "stem": "(1) 用已知量表示，滑块通过光电门 1 时的速度大小 $v_1=$ ____",
+       "vars": [
+        "d",
+        "t_1",
+        "t_2",
+        "t"
+       ],
+       "answer": "d/t_1",
+       "explain": "遮光时间很短，$v_1=\\dfrac{d}{t_1}$。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "stem": "(2) 用已知量表示，滑块的加速度大小 $a=$ ____",
+       "vars": [
+        "d",
+        "t_1",
+        "t_2",
+        "t"
+       ],
+       "answer": "(d/t_2-d/t_1)/t",
+       "explain": "$a=\\dfrac{v_2-v_1}{t}=\\dfrac{1}{t}\\left(\\dfrac{d}{t_2}-\\dfrac{d}{t_1}\\right)$。",
+       "score": 4
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若误把“遮光条离开光电门 1 到开始遮住光电门 2”的时间当作 $t$，则加速度的测量值",
+       "choices": [
+        "偏小",
+        "不变",
+        "偏大",
+        "可能偏大也可能偏小"
+       ],
+       "answer": 2,
+       "explain": "这样记录的时间少了一段 $t_1$，分母偏小，加速度的测量值偏大。",
+       "score": 2
+      }
+     ],
+     "explain": "光电门直接给出的是遮光时间，速度和加速度都由定义式推出。分析误差时，先看是哪个量测错了，再看它在分子还是分母。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"140\" width=\"292\" height=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气垫导轨</text><rect x=\"30\" y=\"112\" width=\"52\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"131\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">滑块</text><rect x=\"52\" y=\"92\" width=\"6\" height=\"20\" fill=\"#9aa39c\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"86\" y1=\"126\" x2=\"109\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"112.0,126.0 104.0,122.4 104.0,129.6\" fill=\"#1d2320\"/><path d=\"M132 140 V74 H150 V140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M250 140 V74 H268 V140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"141\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 1</text><text x=\"259\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">光电门 2</text><text x=\"56\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">遮光条</text></svg>"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "某同学用打点计时器研究小车的匀加速直线运动。他从纸带上某个点 $O$ 开始计时，测出 $0\\sim t$ 时间内小车的位移 $x$，算出平均速度 $\\bar v=\\dfrac{x}{t}$，作出 $\\bar v-t$ 图像如图所示，图线是一条直线。已知匀变速直线运动中，一段时间内的平均速度等于这段时间中间时刻的瞬时速度。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 打 $O$ 点时小车的速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.40",
+       "verify": "0.40",
+       "sig": 2,
+       "explain": "$t$ 趋近于 0 时，平均速度趋近于 $O$ 点的瞬时速度，即图线的纵截距 $0.40\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 小车的加速度大小为 ____ m/s²（结果保留 2 位有效数字）",
+       "answer": "1.0",
+       "verify": "2*(0.65-0.40)/0.5",
+       "sig": 2,
+       "explain": "$\\bar v$ 等于 $\\dfrac t2$ 时刻的速度，$\\bar v=v_0+\\dfrac{a}{2}t$，图线斜率 $k=\\dfrac{0.65-0.40}{0.5}=0.50\\ \\mathrm{m/s^2}$，所以 $a=2k=1.0\\ \\mathrm{m/s^2}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $t=0.5\\ \\mathrm{s}$ 时小车的瞬时速度大小为 ____ m/s（结果保留 2 位有效数字）",
+       "answer": "0.90",
+       "verify": "0.40+1.0*0.5",
+       "sig": 2,
+       "explain": "$v=v_0+at=0.40+1.0\\times0.5=0.90\\ \\mathrm{m/s}$，不是图线上的 $0.65\\ \\mathrm{m/s}$。",
+       "score": 4
+      }
+     ],
+     "explain": "这张图的纵轴是平均速度，不是瞬时速度，斜率是加速度的一半。读图题先写出两个坐标量的关系式，再说斜率和截距各代表什么。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"85.3\" y1=\"42.0\" x2=\"85.3\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"122.7\" y1=\"42.0\" x2=\"122.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"160.0\" y1=\"42.0\" x2=\"160.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"197.3\" y1=\"42.0\" x2=\"197.3\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"234.7\" y1=\"42.0\" x2=\"234.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172.0\" x2=\"272.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"139.5\" x2=\"272.0\" y2=\"139.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"107.0\" x2=\"272.0\" y2=\"107.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"74.5\" x2=\"272.0\" y2=\"74.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">平均速度/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"85.3\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"122.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"160.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><text x=\"197.3\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"234.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.5</text><text x=\"42\" y=\"176.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><text x=\"42\" y=\"144.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"42\" y=\"111.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><text x=\"42\" y=\"79.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\"></text><polyline points=\"48.0,139.5 253.3,50.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"85.3\" cy=\"123.2\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"122.7\" cy=\"107\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"90.7\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"197.3\" cy=\"74.5\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"234.7\" cy=\"58.2\" r=\"2.6\" fill=\"#1d2320\"/></svg>"
+    }
+   ]
+  }
+ ]
+}

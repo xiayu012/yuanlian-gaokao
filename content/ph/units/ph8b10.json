@@ -1,0 +1,875 @@
+{
+ "unit": "ph8b10",
+ "points": [
+  {
+   "id": "ph8b10p01",
+   "title": "浮力及其测量",
+   "prereq": [],
+   "keywords": [
+    "浮力 产生原因 压力差",
+    "称重法测浮力",
+    "探究浮力大小的影响因素"
+   ],
+   "lesson": "把空瓶子按进水里，手会感到水在往上顶；从水里搬石头，觉得它比在岸上轻。浸在液体或气体中的物体，都受到**竖直向上**的力，叫**浮力**。沉在水底的物体同样受浮力。\n\n**浮力从哪来**：物体下表面比上表面深，液体压强大，向上的压力就大于向下的压力，这个压力差就是浮力：\n\n$$F_{浮}=F_{向上}-F_{向下}$$\n\n如果物体底部紧贴容器底、没有液体进入（如插入河床的桥墩），就没有浮力。\n\n**怎样测（称重法）**：先用弹簧测力计测出物体的重力 $G$，再把它浸在液体中静止，读出示数 $F$，则\n\n$$F_{浮}=G-F$$\n\n因为在液体中静止时，浮力和拉力一起与重力平衡。\n\n**与什么有关**：实验表明，物体浸在液体中的体积越大、液体的密度越大，浮力越大；**浸没以后，浮力与深度无关**。\n\n**例** 金属块在空气中称重 $5.4\\ \\mathrm{N}$，一半浸入水中时测力计示数为 $4.4\\ \\mathrm{N}$。它此时受到的浮力多大？全部浸没时示数是多少？\n\n**解** 一半浸入时 $F_{浮}=G-F=5.4-4.4=1.0\\ \\mathrm{N}$。全部浸没时，浸在水中的体积变为 2 倍，浮力也变为 $2.0\\ \\mathrm{N}$，示数 $F=G-F_{浮}=5.4-2.0=3.4\\ \\mathrm{N}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：什么时候浮力变大",
+     "body": "图中的物块放在液体里，向上的箭头是浮力，向下的箭头是重力。先把液体密度调大，你会看到浮力箭头变长。再改变物体的密度，看重力箭头和物块位置怎样变：只要物块始终全部浸没，浮力就不变，变的只是重力。因为浮力是液体给的，由液体密度和物体浸在液体中的体积决定，和物体自己有多重没有直接关系。结论：同一个物块全部浸没时，液体密度越大，浮力越大；换成更重的材料，浮力并不会增大。",
+     "explore": {
+      "kind": "buoy",
+      "rho": 2.7,
+      "liq": 1.0,
+      "V": 100
+     },
+     "check": {
+      "type": "choice",
+      "stem": "体积相同的铁球和铝球都浸没在水中，它们受到的浮力",
+      "choices": [
+       "铁球大",
+       "铝球大",
+       "一样大",
+       "无法比较"
+      ],
+      "answer": 2,
+      "explain": "液体相同，浸在水中的体积相同，浮力就相同，与球的材料、重力无关。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：沉得越深，浮力越大？",
+     "body": "题目：石块浸没在水中，从水下 $0.5\\ \\mathrm{m}$ 沉到水下 $2\\ \\mathrm{m}$，浮力怎样变？\n\n有同学写：“越深压强越大，所以浮力越大。”\n\n前半句对，后半句错。深度增大时，下表面受到的压力变大了，可是**上表面**受到的压力也变大了同样多，两者的差不变，浮力就不变。\n\n什么情况下浮力会随下降而增大？物体**还没有全部浸入**的时候。这时下降使浸入体积变大，浮力才变大。\n\n避免的办法：先问“浸没了没有”。没浸没，看浸入体积；浸没了，浮力就只看液体密度和物体体积，深度不用管。",
+     "check": {
+      "type": "choice",
+      "stem": "把系着线的小铁球慢慢放入水中，从刚接触水面到浸没后继续下降（不触底），浮力的变化是",
+      "choices": [
+       "一直变大",
+       "先变大后不变",
+       "先不变后变大",
+       "始终不变"
+      ],
+      "answer": 1,
+      "explain": "浸没前浸入体积增大，浮力增大；浸没后浸入体积不变，浮力不变。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步用称重法求浮力",
+     "body": "**第一步，称重力。**物体挂在测力计下，静止时示数就是 $G$。例如 $G=3\\ \\mathrm{N}$。\n\n**第二步，称“水中的重”。**让物体浸在水中，不碰底、不碰壁，静止时示数为 $F$。例如 $F=1.8\\ \\mathrm{N}$。\n\n**第三步，相减。**$F_{浮}=G-F=3-1.8=1.2\\ \\mathrm{N}$。\n\n想一想为什么能相减：物体在水中静止，向上的有浮力和拉力，向下的有重力，$F_{浮}+F=G$。\n\n三个检查点：①$F$ 一定小于 $G$，如果算出负数，说明两个示数用反了；②看清是“浸没”还是“部分浸入”，两种情况浮力不同；③物体能漂在水面时，测力计示数为零，此时 $F_{浮}=G$，不用再测第二次。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "如图，用弹簧测力计先后测出金属块在空气中和浸没在水中时的示数。金属块在水中受到的浮力是 ____ N",
+     "answer": "1.6",
+     "verify": "4.4-2.8",
+     "explain": "测力计分度值是 0.2 N。左图示数等于重力 4.4 N，右图示数是 2.8 N。在水中示数变小，是因为浮力向上托了一部分，$F_{浮}=G-F=4.4-2.8=1.6$ N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 244\"><circle cx=\"84\" cy=\"12\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"62\" y=\"18\" width=\"44\" height=\"118\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"96\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"84\" y1=\"34\" x2=\"75\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"84\" y1=\"37.7\" x2=\"79\" y2=\"37.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"41.4\" x2=\"79\" y2=\"41.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"45\" x2=\"79\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"48.7\" x2=\"79\" y2=\"48.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"52.4\" x2=\"75\" y2=\"52.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"55.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"84\" y1=\"56.1\" x2=\"79\" y2=\"56.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"59.8\" x2=\"79\" y2=\"59.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"63.4\" x2=\"79\" y2=\"63.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"67.1\" x2=\"79\" y2=\"67.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"70.8\" x2=\"75\" y2=\"70.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"74.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"84\" y1=\"74.5\" x2=\"79\" y2=\"74.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"78.2\" x2=\"79\" y2=\"78.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"81.8\" x2=\"79\" y2=\"81.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"85.5\" x2=\"79\" y2=\"85.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"89.2\" x2=\"75\" y2=\"89.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"92.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"84\" y1=\"92.9\" x2=\"79\" y2=\"92.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"96.6\" x2=\"79\" y2=\"96.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"100.2\" x2=\"79\" y2=\"100.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"103.9\" x2=\"79\" y2=\"103.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"107.6\" x2=\"75\" y2=\"107.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"111.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"84\" y1=\"111.3\" x2=\"79\" y2=\"111.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"115\" x2=\"79\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"118.6\" x2=\"79\" y2=\"118.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"122.3\" x2=\"79\" y2=\"122.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"126\" x2=\"75\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"73\" y=\"129.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"85\" y1=\"115\" x2=\"100\" y2=\"115\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"85,115 91,112 91,118\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"84\" y1=\"136\" x2=\"84\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M84 146 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"232\" cy=\"12\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"210\" y=\"18\" width=\"44\" height=\"118\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"244\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"232\" y1=\"34\" x2=\"223\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"232\" y1=\"37.7\" x2=\"227\" y2=\"37.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"41.4\" x2=\"227\" y2=\"41.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"45\" x2=\"227\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"48.7\" x2=\"227\" y2=\"48.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"52.4\" x2=\"223\" y2=\"52.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"55.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"232\" y1=\"56.1\" x2=\"227\" y2=\"56.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"59.8\" x2=\"227\" y2=\"59.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"63.4\" x2=\"227\" y2=\"63.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"67.1\" x2=\"227\" y2=\"67.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"70.8\" x2=\"223\" y2=\"70.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"74.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"232\" y1=\"74.5\" x2=\"227\" y2=\"74.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"78.2\" x2=\"227\" y2=\"78.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"81.8\" x2=\"227\" y2=\"81.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"85.5\" x2=\"227\" y2=\"85.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"89.2\" x2=\"223\" y2=\"89.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"92.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"232\" y1=\"92.9\" x2=\"227\" y2=\"92.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"96.6\" x2=\"227\" y2=\"96.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"100.2\" x2=\"227\" y2=\"100.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"103.9\" x2=\"227\" y2=\"103.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"107.6\" x2=\"223\" y2=\"107.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"111.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"232\" y1=\"111.3\" x2=\"227\" y2=\"111.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"115\" x2=\"227\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"118.6\" x2=\"227\" y2=\"118.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"122.3\" x2=\"227\" y2=\"122.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"232\" y1=\"126\" x2=\"223\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"221\" y=\"129.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"233\" y1=\"85.5\" x2=\"248\" y2=\"85.5\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"233,85.5 239,82.5 239,88.5\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"232\" y1=\"136\" x2=\"232\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M232 146 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"153\" x2=\"84\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"170\" width=\"28\" height=\"26\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"84\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">在空气中</text><rect x=\"192\" y=\"174\" width=\"80\" height=\"42\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"192\" y1=\"174\" x2=\"272\" y2=\"174\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"188,160 192,164 192,216 272,216 272,164 276,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"232\" y1=\"153\" x2=\"232\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"218\" y=\"182\" width=\"28\" height=\"26\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"232\" y=\"236\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">浸没在水中</text></svg>"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "一块石头沉在池底静止不动。关于它受到的力，下列说法正确的是",
+     "choices": [
+      "石头沉底了，不受浮力",
+      "石头受到竖直向下的浮力",
+      "石头受到竖直向上的浮力",
+      "浮力的方向与池底的坡度有关"
+     ],
+     "answer": 2,
+     "explain": "浸在液体中的物体都受到竖直向上的浮力，下沉的物体也不例外。石头沉在底部，是因为浮力小于重力，池底的支持力补上了差额。把石头从水里搬起来感觉比较轻，就说明有浮力。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "浮力的方向总是竖直向上",
+      "只有液体能产生浮力，气体不能",
+      "浮力是液体对物体上、下表面的压力差产生的",
+      "把木块往水里按，手会感到水有向上的力"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "液体和气体都能对浸在其中的物体产生浮力，氢气球上升就是空气的浮力造成的。物体下表面比上表面深，受到的压强大，向上的压力大于向下的压力，差值就是浮力。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，正方体浸没在水中，上表面受到水向下的压力是 $3\\ \\mathrm{N}$，下表面受到水向上的压力是 $8\\ \\mathrm{N}$。它受到的浮力是 ____ N",
+     "answer": "5",
+     "verify": "8-3",
+     "explain": "四个侧面受到的压力两两平衡。浮力等于上、下表面受到的压力差：$F_{浮}=8-3=5$ N，方向竖直向上。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 16 320 162\"><rect x=\"60\" y=\"40\" width=\"200\" height=\"130\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"60\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><polyline points=\"60,24 60,170 260,170 260,24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"135\" y=\"70\" width=\"50\" height=\"50\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"43\" x2=\"160\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"160,69 156,60 164,60\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"160,121 164,130 156,130\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"174\" y=\"61\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">3 N</text><text x=\"174\" y=\"146\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">8 N</text><text x=\"240\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">水</text><text x=\"160\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">正方体</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "下列物体中，**没有**受到浮力的是",
+     "choices": [
+      "在水中下沉的铁球",
+      "插入河床淤泥中的桥墩",
+      "空中飞行的热气球",
+      "水面上漂着的树叶"
+     ],
+     "answer": 1,
+     "explain": "浮力来自上、下表面的压力差。桥墩底部插进河床，下表面没有与水接触，水对它没有向上的压力，所以不受水的浮力。下沉、漂浮、在空气中的物体都受到浮力。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用弹簧测力计测量一个小石块浸没在水中时受到的浮力。选出正确的步骤并按顺序排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "把弹簧测力计竖直放置并调零",
+      "用细线把石块挂在测力计下，静止时读出重力 $G$",
+      "把石块慢慢浸没在水中，不碰容器底和侧壁",
+      "静止时读出测力计的示数 $F$",
+      "算出浮力 $F_{浮}=G-F$",
+      "让石块沉到容器底部后再读数"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "石块在水中静止时受三个力：向上的浮力和拉力，向下的重力，所以 $F_{浮}=G-F$。如果石块碰到容器底，还会受到支持力，算出的浮力就偏大了。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "潜水艇全部潜入水中后继续下潜，尚未碰到海底，海水密度可看成不变。下潜过程中它受到的海水的压强和浮力",
+     "choices": [
+      "压强增大，浮力增大",
+      "压强不变，浮力增大",
+      "压强不变，浮力不变",
+      "压强增大，浮力不变"
+     ],
+     "answer": 3,
+     "explain": "深度增大，海水压强增大。浸没以后，潜水艇排开海水的体积不再变化，海水密度也不变，所以浮力不变。压强看深度，浮力看排开液体的多少，不能混淆。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用弹簧测力计吊着一个长方体，使它从下表面刚接触水面开始，缓慢竖直下降，始终不碰容器底。测力计示数 $F$ 与下表面浸入深度 $h$ 的关系如图。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 长方体重 ____ N",
+       "answer": "9",
+       "verify": "9",
+       "explain": "$h=0$ 时还没浸入水中，示数就是重力 9 N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 长方体浸没时受到的浮力是 ____ N",
+       "answer": "4",
+       "verify": "9-5",
+       "explain": "示数最后保持 5 N，$F_{浮}=9-5=4$ N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 长方体的高度是 ____ cm",
+       "answer": "4",
+       "verify": "4",
+       "explain": "$h=4$ cm 时示数不再变化，说明刚好全部浸没，物体高 4 cm。"
+      }
+     ],
+     "explain": "$h=0$ 时示数等于重力 9 N。浸入越多，排开的水越多，浮力越大，示数越小；完全浸没后，浮力不再随深度变化，示数保持 5 N 不变。转折点对应刚好浸没，因此物体的高度是 4 cm，最大浮力是 4 N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"101\" y1=\"160\" x2=\"101\" y2=\"44\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"101\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"156\" y1=\"160\" x2=\"156\" y2=\"44\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"156\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"211\" y1=\"160\" x2=\"211\" y2=\"44\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"211\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"266\" y1=\"160\" x2=\"266\" y2=\"44\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"266\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"46\" y1=\"148.4\" x2=\"266\" y2=\"148.4\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"152.4\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"46\" y1=\"125.2\" x2=\"266\" y2=\"125.2\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"129.2\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"46\" y1=\"102\" x2=\"266\" y2=\"102\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"106\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"46\" y1=\"78.8\" x2=\"266\" y2=\"78.8\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"82.8\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">7</text><line x1=\"46\" y1=\"55.6\" x2=\"266\" y2=\"55.6\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"59.6\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">9</text><line x1=\"46\" y1=\"160\" x2=\"273\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"282,160 273,164 273,156\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"46\" y1=\"160\" x2=\"46\" y2=\"37\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"46,28 50,37 42,37\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"40\" y=\"173\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"284\" y=\"188\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">h/cm</text><text x=\"54\" y=\"36\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><polyline points=\"46,55.6 156,102 266,102\" fill=\"none\" stroke=\"#0a7a5a\" stroke-width=\"2.4\"/><circle cx=\"156\" cy=\"102\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "探究浮力大小与哪些因素有关。把重 $4.0\\ \\mathrm{N}$ 的同一金属块挂在测力计下，进行了四次实验，数据如下表。\n\n| 次数 | 液体 | 浸入情况 | 测力计示数/N |\n|---|---|---|---|\n| ① | 水 | 一半浸入 | 3.2 |\n| ② | 水 | 浸没，较浅 | 2.4 |\n| ③ | 水 | 浸没，较深 | 2.4 |\n| ④ | 盐水 | 浸没 | 2.2 |",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 第②次实验中，金属块受到的浮力是 ____ N",
+       "answer": "1.6",
+       "verify": "4.0-2.4",
+       "explain": "$F_{浮}=G-F=4.0-2.4=1.6$ N。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 比较②、③两次，可知物体浸没后，浮力大小与什么无关？",
+       "choices": [
+        "液体密度",
+        "浸没的深度",
+        "物体的体积"
+       ],
+       "answer": 1,
+       "explain": "深度不同而示数相同，浮力与浸没深度无关。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要说明浮力与液体密度有关，应比较",
+       "choices": [
+        "①和②",
+        "①和④",
+        "②和③",
+        "②和④"
+       ],
+       "answer": 3,
+       "explain": "②和④都浸没，排开液体的体积相同，只有液体不同。"
+      }
+     ],
+     "explain": "四次浮力依次是 0.8 N、1.6 N、1.6 N、1.8 N。①②说明浸入体积越大浮力越大；②③说明浸没后与深度无关；②④说明液体密度越大浮力越大。①和④有两个量不同，不能比较。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，台秤上放着装有水的烧杯，台秤示数为 $10.0\\ \\mathrm{N}$。用细线吊着石块浸没在水中，石块不接触烧杯底，水没有溢出，示数变为 $11.5\\ \\mathrm{N}$。石块受到的浮力是 ____ N",
+     "answer": "1.5",
+     "verify": "11.5-10.0",
+     "explain": "水对石块有向上的浮力，力的作用是相互的，石块对水就有大小相等、向下的力，台秤示数因此增大。增大的部分等于浮力，$11.5-10.0=1.5$ N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 182\"><rect x=\"36\" y=\"150\" width=\"100\" height=\"22\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"86\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10.0 N</text><rect x=\"46\" y=\"142\" width=\"80\" height=\"8\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"58\" y=\"100\" width=\"56\" height=\"42\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"58\" y1=\"100\" x2=\"114\" y2=\"100\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"54,72 58,76 58,142 114,142 114,76 118,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"184\" y=\"150\" width=\"100\" height=\"22\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"234\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">11.5 N</text><rect x=\"194\" y=\"142\" width=\"80\" height=\"8\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"206\" y=\"94\" width=\"56\" height=\"48\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"206\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"202,72 206,76 206,142 262,142 262,76 266,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"234\" y1=\"30\" x2=\"234\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"234\" cy=\"110\" r=\"10\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"30\" x2=\"248\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"86\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">放石块前</text><text x=\"234\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">吊着石块浸没</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "金属块在空气中称，弹簧测力计示数是 {G:d} N；浸没在水中时示数是 {F:d} N。金属块受到的浮力是 ____ N",
+     "vars": {
+      "a": [
+       20,
+       49
+      ],
+      "b": [
+       4,
+       18
+      ]
+     },
+     "let": {
+      "G": "a/10",
+      "F": "(a-b)/10",
+      "B": "b/10"
+     },
+     "where": "a>=2.6*b and a<=9*b",
+     "answer": "B",
+     "difficulty": 1,
+     "explain": "$F_{浮}=G-F$＝{G:d}−{F:d}＝{B:d} N。示数减小的部分，就是浮力向上托的部分。"
+    },
+    {
+     "id": "t2",
+     "stem": "一个重 {G:d} N 的石块，一半体积浸入水中时，弹簧测力计示数是 {F:d} N。石块全部浸没在水中（不碰底）时，示数是 ____ N",
+     "vars": {
+      "a": [
+       30,
+       60
+      ],
+      "b": [
+       4,
+       11
+      ]
+     },
+     "let": {
+      "G": "a/10",
+      "F": "(a-b)/10",
+      "B": "b/10",
+      "R": "(a-2*b)/10"
+     },
+     "where": "a>=4.4*b and a<=8*b",
+     "answer": "R",
+     "difficulty": 3,
+     "explain": "一半浸入时浮力是 {G:d}−{F:d}＝{B:d} N。全部浸没时排开的水变为 2 倍，浮力也变为 2 倍，示数＝{G:d}−2×{B:d}＝{R:d} N。"
+    },
+    {
+     "id": "t3",
+     "stem": "长方体浸没在水中，下表面受到水向上的压力是 {a:d} N，受到的浮力是 {b:d} N，它的上表面受到水向下的压力是 ____ N",
+     "vars": {
+      "a": [
+       8,
+       40
+      ],
+      "b": [
+       2,
+       30
+      ]
+     },
+     "where": "b<a",
+     "answer": "a-b",
+     "difficulty": 2,
+     "explain": "浮力等于上下表面的压力差：$F_{浮}=F_{向上}-F_{向下}$，所以 $F_{向下}$＝{a:d}−{b:d} N。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b10p02",
+   "title": "阿基米德原理",
+   "prereq": [
+    "ph8b10p01"
+   ],
+   "keywords": [
+    "阿基米德原理 实验 溢水杯",
+    "浮力计算 F浮=ρgV排",
+    "称重法测密度"
+   ],
+   "lesson": "浮力有多大？传说阿基米德跨进浴盆，看见水溢出来，想到了答案：物体浸入多少，就要“挤走”多少液体，浮力就和挤走的液体有关。\n\n**阿基米德原理**：浸在液体中的物体受到向上的浮力，浮力的大小等于它排开的液体所受的重力。\n\n$$F_{浮}=G_{排}=\\rho_{液}gV_{排}$$\n\n$\\rho_{液}$ 是**液体**的密度，单位 $\\mathrm{kg/m^3}$；$V_{排}$ 是物体**排开液体的体积**，单位 $\\mathrm{m^3}$。物体浸没时 $V_{排}=V_{物}$；只有一部分浸入时，$V_{排}$ 等于浸入那部分的体积，小于 $V_{物}$。\n\n从公式可以看出，浮力只由液体密度和排开液体的体积决定，与物体的重力、密度、形状以及浸没后的深度都无关。这条原理对气体也适用，把 $\\rho_{液}$ 换成气体的密度就行。\n\n单位换算：$1\\ \\mathrm{cm^3}=10^{-6}\\ \\mathrm{m^3}$。排开 $100\\ \\mathrm{cm^3}$ 的水，浮力约 $1\\ \\mathrm{N}$，可用来检查结果。\n\n**例** 一块体积为 $400\\ \\mathrm{cm^3}$ 的石头，有四分之三浸在水中，求它受到的浮力。（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n**解** $V_{排}=\\dfrac{3}{4}\\times400=300\\ \\mathrm{cm^3}=3\\times10^{-4}\\ \\mathrm{m^3}$。$F_{浮}=\\rho_{水}gV_{排}=1.0\\times10^3\\times10\\times3\\times10^{-4}=3\\ \\mathrm{N}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：浮力等于被挤走的液体的重",
+     "body": "图中物块体积是 $200\\ \\mathrm{cm^3}$，密度比水大，全部浸没。先看水中的浮力：排开 $200\\ \\mathrm{cm^3}$ 水，这些水重约 $2\\ \\mathrm{N}$，浮力正好约 $2\\ \\mathrm{N}$。再拖动液体密度，调到 $0.8$，浮力变成约 $1.6\\ \\mathrm{N}$，因为排开的还是 $200\\ \\mathrm{cm^3}$，但这些液体轻了。最后把物体密度调到比液体小，物块浮起来一部分，你会看到浮力随浸入体积的减小而减小。结论：浮力等于排开的液体所受的重力，只看液体密度和排开的体积。",
+     "explore": {
+      "kind": "buoy",
+      "rho": 2.0,
+      "liq": 1.0,
+      "V": 200
+     },
+     "check": {
+      "type": "fill",
+      "stem": "一个体积为 $300\\ \\mathrm{cm^3}$ 的石块浸没在水中，受到的浮力是 ____ N（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+      "answer": "3",
+      "verify": "1.0*10^3*10*300*10^-6",
+      "explain": "$F_{浮}=\\rho gV_{排}=1.0\\times10^3\\times10\\times3\\times10^{-4}=3$ N。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：公式里代了谁的密度",
+     "body": "题目：体积 $100\\ \\mathrm{cm^3}$ 的铁块浸没在水中，求浮力。（铁的密度为 $7.9\\times10^3\\ \\mathrm{kg/m^3}$，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n有同学写：“$F_{浮}=\\rho gV=7.9\\times10^3\\times10\\times10^{-4}=7.9\\ \\mathrm{N}$。”\n\n$7.9\\ \\mathrm{N}$ 是什么？那是铁块自己的**重力**。如果浮力真有这么大，铁块就会悬在水里，不会下沉。\n\n浮力是水给的，要代**水**的密度：$F_{浮}=1.0\\times10^3\\times10\\times10^{-4}=1\\ \\mathrm{N}$。\n\n避免的办法：写公式时把下标写全，$\\rho_{液}$、$V_{排}$。代数之前问两句：是谁在往上托？它被挤走了多少体积？",
+     "check": {
+      "type": "fill",
+      "stem": "一个体积为 $500\\ \\mathrm{cm^3}$ 的物体，有一半浸在水中，受到的浮力是 ____ N（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+      "answer": "2.5",
+      "verify": "1.0*10^3*10*250*10^-6",
+      "explain": "$V_{排}=250\\ \\mathrm{cm^3}=2.5\\times10^{-4}\\ \\mathrm{m^3}$，$F_{浮}=\\rho_{水}gV_{排}=2.5$ N。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "由压力差推出阿基米德原理",
+     "body": "设一个长方体浸没在密度为 $\\rho$ 的液体中，底面积为 $S$，高为 $a$，上表面在液面下 $h$ 处。\n\n上表面受到向下的压力：$F_1=p_1S=\\rho ghS$。\n\n下表面深度是 $h+a$，受到向上的压力：$F_2=p_2S=\\rho g(h+a)S$。\n\n四个侧面的压力两两平衡。浮力等于压力差：\n\n$$F_{浮}=F_2-F_1=\\rho gaS$$\n\n而 $aS$ 正是长方体的体积，也就是排开液体的体积 $V_{排}$，所以 $F_{浮}=\\rho gV_{排}$，等于排开的液体受到的重力。\n\n看最后的式子：$h$ 被消去了，这就说明浸没以后浮力与深度无关；式中只有液体的密度，没有物体的密度。形状不规则的物体，实验也证明同样成立。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一个物体浸在水中，排开了 $0.6\\ \\mathrm{kg}$ 的水，$g$ 取 $10\\ \\mathrm{N/kg}$。它受到的浮力是 ____ N",
+     "answer": "6",
+     "verify": "0.6*10",
+     "explain": "由阿基米德原理，浮力等于排开的水受到的重力，$F_{浮}=G_{排}=m_{排}g=0.6\\times10=6$ N。不需要知道物体的重力。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "体积相同的实心铜球和铝球都浸没在水中。它们受到的浮力",
+     "choices": [
+      "铜球大，因为铜的密度大",
+      "一样大，因为排开水的体积相同",
+      "铝球大，因为铝球比较轻",
+      "无法比较，因为不知道深度"
+     ],
+     "answer": 1,
+     "explain": "$F_{浮}=\\rho_{液}gV_{排}$，液体相同，浸没时排开水的体积等于球的体积，也相同，所以浮力相等。浮力与球自身的密度、重力和浸没深度都无关。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "浸在液体中的物体，受到的浮力等于它排开的液体所受的重力",
+      "公式 $F_{浮}=\\rho gV_{排}$ 中的 $\\rho$ 是物体的密度",
+      "物体浸没时，$V_{排}$ 等于物体的体积",
+      "阿基米德原理也适用于气体"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "公式里的密度是**液体**的密度，不是物体的密度。物体浸没时排开液体的体积等于物体体积，部分浸入时只等于浸入部分的体积。气体对物体的浮力同样等于排开的气体所受的重力。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一个体积为 $250\\ \\mathrm{cm^3}$ 的金属块浸没在水中，它受到的浮力是 ____ N（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+     "answer": "2.5",
+     "verify": "1.0*10^3*10*250*10^-6",
+     "explain": "浸没时 $V_{排}=V=250\\ \\mathrm{cm^3}=2.5\\times10^{-4}\\ \\mathrm{m^3}$。$F_{浮}=\\rho_{水}gV_{排}=1.0\\times10^3\\times10\\times2.5\\times10^{-4}=2.5$ N。记住：每排开 $100\\ \\mathrm{cm^3}$ 水，浮力约 1 N。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，体积相等的甲、乙、丙三个球在水中静止，甲有一半露出水面，乙悬在水中，丙沉在底部（与底部不紧密贴合）。它们受到的浮力的关系是",
+     "choices": [
+      "$F_甲>F_乙>F_丙$",
+      "$F_甲<F_乙<F_丙$",
+      "$F_甲=F_乙=F_丙$",
+      "$F_甲<F_乙=F_丙$"
+     ],
+     "answer": 3,
+     "explain": "同在水中，只比排开水的体积。乙、丙都浸没，$V_{排}$ 等于球的体积，浮力相等；甲只有一半浸入，$V_{排}$ 最小，浮力最小。沉底和悬浮的深度不同，但不影响浮力。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 16 320 164\"><rect x=\"40\" y=\"50\" width=\"240\" height=\"120\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"40\" y1=\"50\" x2=\"280\" y2=\"50\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><polyline points=\"40,26 40,170 280,170 280,26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"50\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"104\" r=\"20\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"230\" cy=\"149\" r=\"20\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"160\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"230\" y=\"154\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一只气象气球充气后体积为 $20\\ \\mathrm{m^3}$，地面附近空气的密度取 $1.3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。它在地面附近受到空气的浮力是 ____ N",
+     "answer": "260",
+     "verify": "1.3*10*20",
+     "explain": "阿基米德原理也适用于气体：$F_{浮}=\\rho_{空气}gV_{排}=1.3\\times10\\times20=260$ N。气球全部处在空气中，排开空气的体积就是气球的体积。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）把一块橡皮泥放进装满水的杯中，它沉到杯底，溢出一些水。取出橡皮泥，把杯子重新装满水，再将它捏成小船放在水面上，小船漂浮。下列说法正确的有",
+     "choices": [
+      "橡皮泥漂浮时受到的浮力比沉底时大",
+      "橡皮泥漂浮时排开的水比沉底时多",
+      "橡皮泥捏成小船后重力变小了",
+      "两次受到的浮力都等于橡皮泥的重力"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "橡皮泥重力始终不变。沉底时浮力小于重力，漂浮时浮力等于重力，所以漂浮时浮力大。由 $F_{浮}=G_{排}$，浮力大说明排开的水多，第二次溢出的水更多。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "验证阿基米德原理的实验如图。甲测空桶的重力，乙测石块的重力，丙把石块浸没在装满水的溢水杯中，并用空桶接住溢出的水，丁测桶和溢出的水的总重力。四次示数依次为 $0.6\\ \\mathrm{N}$、$3.2\\ \\mathrm{N}$、$1.8\\ \\mathrm{N}$、$2.0\\ \\mathrm{N}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 石块受到的浮力是 ____ N",
+       "answer": "1.4",
+       "verify": "3.2-1.8",
+       "explain": "$F_{浮}=G-F=3.2-1.8=1.4$ N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 石块排开的水受到的重力是 ____ N",
+       "answer": "1.4",
+       "verify": "2.0-0.6",
+       "explain": "丁减甲：$2.0-0.6=1.4$ N。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 如果实验前溢水杯没有装满水，测得的排开水的重力会",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不变"
+       ],
+       "answer": 1,
+       "explain": "一部分被排开的水只是使杯中水面升高，没有溢出，收集到的水就少了。"
+      }
+     ],
+     "explain": "浮力由乙、丙两次示数相减，排开水的重力由丁、甲两次示数相减，两者都是 1.4 N，验证了 $F_{浮}=G_{排}$。溢水杯必须装满，否则溢出的水少于排开的水，会误以为浮力大于排开水的重力。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><circle cx=\"38\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"18\" y=\"16\" width=\"40\" height=\"100\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"50\" y=\"27\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"38\" y1=\"32\" x2=\"29\" y2=\"32\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"35.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"38\" y1=\"35\" x2=\"33\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"37.9\" x2=\"33\" y2=\"37.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"40.9\" x2=\"33\" y2=\"40.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"43.8\" x2=\"33\" y2=\"43.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"46.8\" x2=\"29\" y2=\"46.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"50.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"38\" y1=\"49.8\" x2=\"33\" y2=\"49.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"52.7\" x2=\"33\" y2=\"52.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"55.7\" x2=\"33\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"58.6\" x2=\"33\" y2=\"58.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"61.6\" x2=\"29\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"65.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"38\" y1=\"64.6\" x2=\"33\" y2=\"64.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"67.5\" x2=\"33\" y2=\"67.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"70.5\" x2=\"33\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"73.4\" x2=\"33\" y2=\"73.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"76.4\" x2=\"29\" y2=\"76.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"79.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"38\" y1=\"79.4\" x2=\"33\" y2=\"79.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"82.3\" x2=\"33\" y2=\"82.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"85.3\" x2=\"33\" y2=\"85.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"88.2\" x2=\"33\" y2=\"88.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"91.2\" x2=\"29\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"94.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"38\" y1=\"94.2\" x2=\"33\" y2=\"94.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"97.1\" x2=\"33\" y2=\"97.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"100.1\" x2=\"33\" y2=\"100.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"103\" x2=\"33\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"38\" y1=\"106\" x2=\"29\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"27\" y=\"109.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"39\" y1=\"40.9\" x2=\"54\" y2=\"40.9\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"39,40.9 45,37.9 45,43.9\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"38\" y1=\"116\" x2=\"38\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M38 126 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"25,146 51,146 48,172 28,172\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"25,146 38,134 51,146\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"38\" y=\"203\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><circle cx=\"114\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"94\" y=\"16\" width=\"40\" height=\"100\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"126\" y=\"27\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"114\" y1=\"32\" x2=\"105\" y2=\"32\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"35.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"114\" y1=\"35\" x2=\"109\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"37.9\" x2=\"109\" y2=\"37.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"40.9\" x2=\"109\" y2=\"40.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"43.8\" x2=\"109\" y2=\"43.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"46.8\" x2=\"105\" y2=\"46.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"50.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"114\" y1=\"49.8\" x2=\"109\" y2=\"49.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"52.7\" x2=\"109\" y2=\"52.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"55.7\" x2=\"109\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"58.6\" x2=\"109\" y2=\"58.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"61.6\" x2=\"105\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"65.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"114\" y1=\"64.6\" x2=\"109\" y2=\"64.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"67.5\" x2=\"109\" y2=\"67.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"70.5\" x2=\"109\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"73.4\" x2=\"109\" y2=\"73.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"76.4\" x2=\"105\" y2=\"76.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"79.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"114\" y1=\"79.4\" x2=\"109\" y2=\"79.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"82.3\" x2=\"109\" y2=\"82.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"85.3\" x2=\"109\" y2=\"85.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"88.2\" x2=\"109\" y2=\"88.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"91.2\" x2=\"105\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"94.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"114\" y1=\"94.2\" x2=\"109\" y2=\"94.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"97.1\" x2=\"109\" y2=\"97.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"100.1\" x2=\"109\" y2=\"100.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"103\" x2=\"109\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"106\" x2=\"105\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"103\" y=\"109.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"115\" y1=\"79.4\" x2=\"130\" y2=\"79.4\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"115,79.4 121,76.4 121,82.4\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"114\" y1=\"116\" x2=\"114\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M114 126 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"114\" y1=\"134\" x2=\"114\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"114\" cy=\"156\" r=\"10\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"114\" y=\"203\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><circle cx=\"192\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"172\" y=\"16\" width=\"40\" height=\"100\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"204\" y=\"27\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"192\" y1=\"32\" x2=\"183\" y2=\"32\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"35.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"192\" y1=\"35\" x2=\"187\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"37.9\" x2=\"187\" y2=\"37.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"40.9\" x2=\"187\" y2=\"40.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"43.8\" x2=\"187\" y2=\"43.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"46.8\" x2=\"183\" y2=\"46.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"50.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"192\" y1=\"49.8\" x2=\"187\" y2=\"49.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"52.7\" x2=\"187\" y2=\"52.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"55.7\" x2=\"187\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"58.6\" x2=\"187\" y2=\"58.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"61.6\" x2=\"183\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"65.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"192\" y1=\"64.6\" x2=\"187\" y2=\"64.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"67.5\" x2=\"187\" y2=\"67.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"70.5\" x2=\"187\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"73.4\" x2=\"187\" y2=\"73.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"76.4\" x2=\"183\" y2=\"76.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"79.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"192\" y1=\"79.4\" x2=\"187\" y2=\"79.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"82.3\" x2=\"187\" y2=\"82.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"85.3\" x2=\"187\" y2=\"85.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"88.2\" x2=\"187\" y2=\"88.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"91.2\" x2=\"183\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"94.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"192\" y1=\"94.2\" x2=\"187\" y2=\"94.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"97.1\" x2=\"187\" y2=\"97.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"100.1\" x2=\"187\" y2=\"100.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"103\" x2=\"187\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"192\" y1=\"106\" x2=\"183\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"181\" y=\"109.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"193\" y1=\"58.6\" x2=\"208\" y2=\"58.6\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"193,58.6 199,55.6 199,61.6\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"192\" y1=\"116\" x2=\"192\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M192 126 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"148\" width=\"48\" height=\"38\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"168\" y1=\"148\" x2=\"216\" y2=\"148\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"164,136 168,140 168,186 216,186 216,140 220,136\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"192\" y1=\"134\" x2=\"192\" y2=\"154\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"192\" cy=\"164\" r=\"10\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"216\" y1=\"147\" x2=\"226\" y2=\"152\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"192\" y=\"203\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><circle cx=\"278\" cy=\"10\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"258\" y=\"16\" width=\"40\" height=\"100\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"290\" y=\"27\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"278\" y1=\"32\" x2=\"269\" y2=\"32\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"35.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"278\" y1=\"35\" x2=\"273\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"37.9\" x2=\"273\" y2=\"37.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"40.9\" x2=\"273\" y2=\"40.9\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"43.8\" x2=\"273\" y2=\"43.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"46.8\" x2=\"269\" y2=\"46.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"50.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"278\" y1=\"49.8\" x2=\"273\" y2=\"49.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"52.7\" x2=\"273\" y2=\"52.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"55.7\" x2=\"273\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"58.6\" x2=\"273\" y2=\"58.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"61.6\" x2=\"269\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"65.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"278\" y1=\"64.6\" x2=\"273\" y2=\"64.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"67.5\" x2=\"273\" y2=\"67.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"70.5\" x2=\"273\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"73.4\" x2=\"273\" y2=\"73.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"76.4\" x2=\"269\" y2=\"76.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"79.9\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"278\" y1=\"79.4\" x2=\"273\" y2=\"79.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"82.3\" x2=\"273\" y2=\"82.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"85.3\" x2=\"273\" y2=\"85.3\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"88.2\" x2=\"273\" y2=\"88.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"91.2\" x2=\"269\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"94.7\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"278\" y1=\"94.2\" x2=\"273\" y2=\"94.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"97.1\" x2=\"273\" y2=\"97.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"100.1\" x2=\"273\" y2=\"100.1\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"103\" x2=\"273\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"278\" y1=\"106\" x2=\"269\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"267\" y=\"109.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"279\" y1=\"61.6\" x2=\"294\" y2=\"61.6\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"279,61.6 285,58.6 285,64.6\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"278\" y1=\"116\" x2=\"278\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M278 126 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"265,146 291,146 288,172 268,172\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"266,154 290,154 288,171 268,171\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"265,146 278,134 291,146\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"278\" y=\"203\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丁</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一个实心金属块在空气中称重 $5.4\\ \\mathrm{N}$，浸没在水中时弹簧测力计的示数是 $3.4\\ \\mathrm{N}$。这种金属的密度是 ____ kg/m³（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+     "answer": "2700",
+     "verify": "5.4/(5.4-3.4)*1.0*10^3",
+     "explain": "$F_{浮}=5.4-3.4=2$ N，$V=V_{排}=\\dfrac{F_{浮}}{\\rho_{水}g}=2\\times10^{-4}\\ \\mathrm{m^3}$。质量 $m=G/g=0.54$ kg，$\\rho=\\dfrac{0.54}{2\\times10^{-4}}=2.7\\times10^3\\ \\mathrm{kg/m^3}$，即 2700 kg/m³，和铝的密度一样。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一个金属球重 $8\\ \\mathrm{N}$，浸没在水中时测力计示数为 $6\\ \\mathrm{N}$，浸没在另一种液体中时示数为 $6.4\\ \\mathrm{N}$。水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，这种液体的密度是 ____ kg/m³",
+     "answer": "800",
+     "verify": "(8-6.4)/(8-6)*10^3",
+     "explain": "在水中浮力 $8-6=2$ N，在液体中浮力 $8-6.4=1.6$ N。两次都浸没，$V_{排}$ 相同，浮力与液体密度成正比：$\\rho=\\dfrac{1.6}{2}\\times1.0\\times10^3=0.8\\times10^3$，即 800 kg/m³。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "体积为 {V:d} cm³ 的物体浸没在水中，水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$，它受到的浮力是 ____ N",
+     "vars": {
+      "k": [
+       2,
+       60
+      ]
+     },
+     "let": {
+      "V": "k*50",
+      "F": "k/2"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "浸没时排开水的体积等于物体体积。先把 {V:d} cm³ 换成 m³，再用 $F_{浮}=\\rho_{水}gV_{排}$，得 {F:d} N。每排开 100 cm³ 水，浮力约 1 N。"
+    },
+    {
+     "id": "t2",
+     "stem": "物体浸没在水中时受到的浮力是 {F:d} N，水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$，它的体积是 ____ cm³",
+     "vars": {
+      "k": [
+       2,
+       50
+      ]
+     },
+     "let": {
+      "F": "k/5",
+      "V": "k*20"
+     },
+     "answer": "V",
+     "difficulty": 2,
+     "explain": "$V_{排}=\\dfrac{F_{浮}}{\\rho_{水}g}$，{F:d}÷10000 得到以 m³ 为单位的体积，再乘 1000000 换成 cm³，是 {V:d} cm³。浸没时它就是物体的体积。"
+    },
+    {
+     "id": "t3",
+     "stem": "一个实心物体在空气中重 {G:d} N，浸没在水中时弹簧测力计示数为 {F:d} N。它的密度是水的 ____ 倍",
+     "vars": {
+      "b": [
+       1,
+       4
+      ],
+      "r": {
+       "choose": [
+        2,
+        2.5,
+        3,
+        4,
+        5,
+        8
+       ]
+      }
+     },
+     "let": {
+      "G": "b*r",
+      "F": "b*r-b"
+     },
+     "answer": "r",
+     "difficulty": 3,
+     "explain": "浮力＝{G:d}−{F:d}＝{b:d} N，等于同体积水的重力。物体与同体积的水相比，重力之比就是密度之比：{G:d}÷{b:d}＝{r:d}。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b10p03",
+   "title": "物体的浮沉条件及应用",
+   "prereq": [
+    "ph8b10p01",
+    "ph8b10p02"
+   ],
+   "keywords": [
+    "物体的浮沉条件",
+    "漂浮 悬浮 计算",
+    "轮船 潜水艇 密度计 浮力应用"
+   ],
+   "lesson": "铁钉沉底，万吨巨轮却浮在水面，决定浮沉的是**浮力和重力谁大**。\n\n物体浸没在液体中松手后：\n\n- $F_{浮}>G$：上浮，最后**漂浮**在液面，静止时 $F_{浮}=G$；\n- $F_{浮}=G$：**悬浮**，可停在液体内任何深度；\n- $F_{浮}<G$：下沉，直到沉底。\n\n对**实心**物体，浸没时 $V_{排}=V_{物}$，所以只比密度就行：$\\rho_{物}<\\rho_{液}$ 上浮，$\\rho_{物}=\\rho_{液}$ 悬浮，$\\rho_{物}>\\rho_{液}$ 下沉。\n\n**应用**：轮船用空心的办法增大排开水的体积，从而增大浮力，排水量是满载时排开水的质量；潜水艇靠水舱充水、排水改变自身重力；气球里充密度比空气小的气体；密度计漂在液体中，浸入越少，液体密度越大。\n\n解题先看状态：漂浮、悬浮都用 $F_{浮}=G$；浸没时用 $F_{浮}=\\rho_{液}gV_{物}$。\n\n**例** 一个物体重 $5\\ \\mathrm{N}$，体积是 $600\\ \\mathrm{cm^3}$，放入足够深的水中，静止时浮力多大？（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n**解** 先假设浸没：$F_{浮}=1.0\\times10^3\\times10\\times6\\times10^{-4}=6\\ \\mathrm{N}$，大于重力 $5\\ \\mathrm{N}$，物体会上浮，最后漂浮。静止时 $F_{浮}=G=5\\ \\mathrm{N}$，不是 $6\\ \\mathrm{N}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：密度一过线，浮沉就变",
+     "body": "图中物块的密度是 $0.6\\ \\mathrm{g/cm^3}$，液体是水，物块漂浮。慢慢拖大物体的密度，你会看到它越沉越低，浸入的部分占全部体积的比例，正好等于物体密度与液体密度之比；密度等于 $1.0$ 时刚好全部浸没，可以悬浮；再大一点就沉底。再保持物体密度不变，把液体密度调大，它又会浮起来，就像鸡蛋在盐水里上浮。因为漂浮时浮力始终等于重力。结论：实心物体的浮沉，由物体密度和液体密度的大小关系决定。",
+     "explore": {
+      "kind": "buoy",
+      "rho": 0.6,
+      "liq": 1.0,
+      "V": 100
+     },
+     "check": {
+      "type": "choice",
+      "stem": "鸡蛋沉在清水底部，往水中不断加盐并搅拌，鸡蛋慢慢浮起来，这是因为",
+      "choices": [
+       "鸡蛋的重力变小",
+       "盐水的密度变大",
+       "鸡蛋的体积变大",
+       "盐水的深度变大"
+      ],
+      "answer": 1,
+      "explain": "加盐使液体密度增大，鸡蛋受到的浮力增大，大于重力时就上浮。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：拿来就用浸没的公式",
+     "body": "题目：重 $2\\ \\mathrm{N}$、体积 $300\\ \\mathrm{cm^3}$ 的木块放入水中，静止时浮力多大？（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n有同学写：“$F_{浮}=\\rho gV=1.0\\times10^3\\times10\\times3\\times10^{-4}=3\\ \\mathrm{N}$。”\n\n如果静止时浮力是 $3\\ \\mathrm{N}$、重力是 $2\\ \\mathrm{N}$，两个力不平衡，木块怎么能静止呢？\n\n错在默认木块全部浸没。$3\\ \\mathrm{N}$ 是把它按进水里时的浮力，松手后它会上浮，露出一部分，直到浮力减小到等于重力，所以静止时浮力是 $2\\ \\mathrm{N}$。\n\n避免的办法：先判断状态。算出浸没时的浮力和 $G$ 比：比 $G$ 大，最后漂浮，浮力取 $G$；比 $G$ 小，沉底，浮力就取浸没时的值。",
+     "check": {
+      "type": "fill",
+      "stem": "重 $4\\ \\mathrm{N}$、体积为 $500\\ \\mathrm{cm^3}$ 的物体放入足够深的水中，静止时受到的浮力是 ____ N（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+      "answer": "4",
+      "verify": "4",
+      "explain": "浸没时浮力为 5 N，大于重力 4 N，物体最终漂浮，浮力等于重力 4 N。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "跟着做一道：木块漂浮三连问",
+     "body": "一个边长 $10\\ \\mathrm{cm}$ 的正方体木块，密度是 $0.7\\times10^3\\ \\mathrm{kg/m^3}$，放在水中静止。（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n**问一：浮力多大？**木块密度小于水，漂浮，$F_{浮}=G=\\rho_{木}gV=0.7\\times10^3\\times10\\times10^{-3}=7\\ \\mathrm{N}$。\n\n**问二：浸入水中多深？**$V_{排}=\\dfrac{F_{浮}}{\\rho_{水}g}=7\\times10^{-4}\\ \\mathrm{m^3}=700\\ \\mathrm{cm^3}$，底面积是 $100\\ \\mathrm{cm^2}$，浸入深度是 $7\\ \\mathrm{cm}$。\n\n**留给你：**在木块上放一个重物，使木块刚好全部浸入水中、重物不入水，重物有多重？提示：木块浸没时浮力是 $10\\ \\mathrm{N}$，要托起木块和重物两者的重力。（答案：$3\\ \\mathrm{N}$）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "冰的密度是 $0.9\\times10^3\\ \\mathrm{kg/m^3}$，酒精的密度是 $0.8\\times10^3\\ \\mathrm{kg/m^3}$。把一小块冰放入足够多的酒精中，松手后冰块（未熔化时）会",
+     "choices": [
+      "漂在液面上",
+      "悬浮在酒精中",
+      "沉到底部",
+      "先上浮再下沉"
+     ],
+     "answer": 2,
+     "explain": "实心物体的密度大于液体的密度就下沉。冰的密度大于酒精的密度，浸没时浮力小于重力，所以沉底。冰在水中能浮起来，是因为它的密度比水小。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一个重 $3\\ \\mathrm{N}$ 的木块静止漂浮在水面上，它受到的浮力是 ____ N",
+     "answer": "3",
+     "verify": "3",
+     "explain": "漂浮时木块静止，只受重力和浮力，二力平衡，浮力等于重力，是 3 N。漂浮问题都从 $F_{浮}=G$ 开始想。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "物体浸没时，浮力大于重力就会上浮",
+      "漂浮在水面的物体，浮力大于重力",
+      "钢铁制成的轮船能浮在水面，是因为做成空心，能排开更多的水",
+      "悬浮的物体可以静止在液体中的任何深度"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "上浮过程中浮力大于重力，浮到水面静止后变成漂浮，浮力等于重力。钢铁密度比水大，做成空心的船体，排开水的体积增大，浮力增大到与重力平衡。悬浮时浮力等于重力，可停在液体内任何深度。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，同一个木块先后放入甲、乙两种液体中，静止时都漂浮，在乙中露出的体积较大。比较木块受到的浮力和液体的密度，正确的是",
+     "choices": [
+      "浮力相等，甲液体密度大",
+      "浮力相等，乙液体密度大",
+      "在乙中浮力大，乙密度大",
+      "在甲中浮力大，乙密度大"
+     ],
+     "answer": 1,
+     "explain": "两次都漂浮，浮力都等于木块的重力，所以浮力相等。由 $F_{浮}=\\rho_{液}gV_{排}$，浮力相同时，排开液体体积小的那种液体密度大。木块在乙中浸入得少，乙的密度大。密度计就是这个原理。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 40 320 152\"><rect x=\"42\" y=\"86\" width=\"96\" height=\"74\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"42\" y1=\"86\" x2=\"138\" y2=\"86\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"38,56 42,60 42,160 138,160 138,60 142,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"69\" y=\"76\" width=\"42\" height=\"42\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲液体</text><rect x=\"182\" y=\"86\" width=\"96\" height=\"74\" fill=\"#e8dcc0\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"182\" y1=\"86\" x2=\"278\" y2=\"86\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"178,56 182,60 182,160 278,160 278,60 282,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"209\" y=\"64\" width=\"42\" height=\"42\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"230\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙液体</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "一个实心物体**浸没**在液体中松手，把浮力和重力、密度的关系与接着发生的情况连起来。",
+     "left": [
+      "浮力大于重力",
+      "浮力小于重力",
+      "物体密度等于液体密度",
+      "上浮后最终静止时"
+     ],
+     "right": [
+      "悬浮",
+      "漂浮，浮力等于重力",
+      "下沉",
+      "上浮"
+     ],
+     "answer": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "explain": "浸没时比较浮力和重力：大于则上浮，小于则下沉，相等则悬浮。实心物体浸没时 $V_{排}=V_{物}$，比较两个力就等于比较密度，密度相等就悬浮。上浮的物体最终漂浮在液面，浮力等于重力。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一艘货轮满载时的排水量是 $5000\\ \\mathrm{t}$，$g$ 取 $10\\ \\mathrm{N/kg}$。它满载时受到的浮力是 ____ N",
+     "answer": "5*10^7",
+     "verify": "5000*1000*10",
+     "explain": "排水量是轮船满载时排开水的质量。由阿基米德原理 $F_{浮}=G_{排}=m_{排}g=5000\\times10^3\\times10=5\\times10^7$ N。漂浮时浮力等于船和货物的总重力。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一个实心木块漂浮在水面上，有 $\\dfrac{2}{5}$ 的体积露出水面。水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，木块的密度是 ____ kg/m³",
+     "answer": "600",
+     "verify": "(1-2/5)*10^3",
+     "explain": "漂浮时 $F_{浮}=G$，即 $\\rho_{水}gV_{排}=\\rho_{木}gV$。$V_{排}=\\dfrac{3}{5}V$，所以 $\\rho_{木}=\\dfrac{3}{5}\\rho_{水}=600$ kg/m³。注意用浸入的部分，不是露出的部分。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "一个重 $6\\ \\mathrm{N}$、体积为 $800\\ \\mathrm{cm^3}$ 的长方体塑料块放入水中，静止时如图甲；再用竖直向下的力 $F$ 把它压到刚好浸没并静止，如图乙（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 图甲中塑料块受到的浮力是 ____ N",
+       "answer": "6",
+       "verify": "6",
+       "explain": "漂浮时浮力等于重力，为 6 N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 图甲中塑料块浸入水中的体积是 ____ cm³",
+       "answer": "600",
+       "verify": "6/(1.0*10^3*10)*10^6",
+       "explain": "$V_{排}=\\dfrac{6}{1.0\\times10^3\\times10}=6\\times10^{-4}\\ \\mathrm{m^3}$，即 600 cm³。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 图乙中压力 $F$ 的大小是 ____ N",
+       "answer": "2",
+       "verify": "1.0*10^3*10*800*10^-6-6",
+       "explain": "浸没时浮力是 8 N，$F=F_{浮}-G=8-6=2$ N。"
+      }
+     ],
+     "explain": "图甲漂浮，用平衡求浮力，再由阿基米德原理求 $V_{排}$。图乙浸没，$V_{排}=800\\ \\mathrm{cm^3}$，先用原理求浮力 8 N，再用平衡：向上的浮力等于向下的重力与压力之和，$F=8-6=2$ N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 28 320 170\"><rect x=\"20\" y=\"79\" width=\"120\" height=\"87\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"20\" y1=\"79\" x2=\"140\" y2=\"79\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"16,46 20,50 20,166 140,166 140,50 144,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"50\" y=\"64\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"180\" y=\"71.5\" width=\"120\" height=\"94.5\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"180\" y1=\"71.5\" x2=\"300\" y2=\"71.5\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"176,46 180,50 180,166 300,166 300,50 304,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"210\" y=\"71.5\" width=\"60\" height=\"60\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"34\" x2=\"240\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"240,71 236,62 244,62\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"258\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text><text x=\"240\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"80\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">静止漂浮</text><text x=\"240\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">用力压至刚好浸没</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）关于浮力的应用，下列说法正确的有",
+     "choices": [
+      "潜水艇靠改变自身的重力来实现上浮和下潜",
+      "潜水艇在水下悬浮时，浮力大于重力",
+      "热气球升空，是靠加热使球内空气密度变小",
+      "同一支密度计在不同液体中漂浮，受到的浮力不同"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "潜水艇向水舱充水或排水来改变重力，浸没时体积不变，浮力不变；悬浮时浮力等于重力。热气球内空气受热膨胀、密度变小，总重力小于浮力就上升。密度计总是漂浮，浮力都等于自身重力。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "一艘轮船从长江驶入大海，船上的人和货物不变，海水密度比江水大。进入大海后",
+     "choices": [
+      "浮力变大，船身上浮一些",
+      "浮力变小，船身下沉一些",
+      "浮力不变，船身下沉一些",
+      "浮力不变，船身上浮一些"
+     ],
+     "answer": 3,
+     "explain": "轮船始终漂浮，浮力等于总重力，重力没变，浮力就不变。由 $V_{排}=\\dfrac{F_{浮}}{\\rho_{液}g}$，液体密度变大，排开海水的体积变小，所以船身上浮一些。先用平衡定浮力，再用公式看体积。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个实心物体漂浮在水面上，浸入水中的体积占总体积的 {p:d}%，水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，物体的密度是 ____ kg/m³",
+     "vars": {
+      "k": [
+       4,
+       19
+      ]
+     },
+     "let": {
+      "p": "k*5",
+      "r": "k*50"
+     },
+     "answer": "r",
+     "difficulty": 2,
+     "explain": "漂浮时浮力等于重力，$\\rho_{水}V_{排}=\\rho_{物}V$，所以物体密度是水的 {p:d}%，即 {r:d} kg/m³。"
+    },
+    {
+     "id": "t2",
+     "stem": "一个重 {G:d} N、体积为 {V:d} cm³ 的物体放入足够深的水中，水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。物体静止时受到的浮力是 ____ N",
+     "vars": {
+      "G": [
+       2,
+       12
+      ],
+      "v": [
+       2,
+       12
+      ]
+     },
+     "let": {
+      "V": "v*100",
+      "B": "min(G,v)"
+     },
+     "where": "G!=v",
+     "answer": "B",
+     "difficulty": 3,
+     "explain": "先算浸没时的浮力：排开 {V:d} cm³ 水，浮力是 {v:d} N，与重力 {G:d} N 比较。浮力大就上浮至漂浮，浮力等于重力；浮力小就沉底，浮力等于浸没时的值。所以静止时是 {B:d} N。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "一艘潜水艇浸没在水中悬浮，总重 {G:d} N。向水舱中充入 {a:d} N 的水后，它将",
+     "vars": {
+      "k": [
+       10,
+       60
+      ],
+      "j": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "G": "k*1000000",
+      "a": "j*100000"
+     },
+     "choices": [
+      "下沉，浮力不变",
+      "下沉，浮力变小",
+      "上浮，浮力变大",
+      "仍悬浮，浮力变大"
+     ],
+     "answer": "0",
+     "difficulty": 2,
+     "explain": "潜水艇浸没时，排开水的体积不变，浮力不变。充水后重力增大 {a:d} N，大于浮力，所以下沉。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

@@ -1,0 +1,1904 @@
+{
+ "unit": "phab07",
+ "points": [
+  {
+   "id": "phab07p01",
+   "title": "行星的运动：开普勒定律",
+   "prereq": [],
+   "keywords": [
+    "开普勒三定律",
+    "开普勒第三定律 应用",
+    "行星的运动"
+   ],
+   "lesson": "行星怎样绕太阳运动？开普勒整理第谷多年的观测数据，得出三条定律。它们只描述“怎么动”，是牛顿后来找到万有引力的依据。\n\n- **第一定律**：行星沿椭圆轨道绕太阳运动，太阳在椭圆的一个焦点上。\n- **第二定律**：同一颗行星与太阳的连线，在相等时间内扫过相等的面积。所以离太阳近时快，离太阳远时慢。近日点和远日点的速度满足 $v_1r_1=v_2r_2$。\n- **第三定律**：$\\dfrac{a^3}{T^2}=k$。$a$ 是半长轴，$T$ 是公转周期。$k$ 只由中心天体的质量决定，与行星无关。绕同一个中心天体的才能用同一个 $k$。\n\n多数行星的轨道很接近圆，计算时常当作匀速圆周运动，此时 $a$ 就是轨道半径 $r$。三条定律对卫星绕行星、飞船绕月球同样成立。\n\n**例** 某小行星绕太阳运动，轨道半长轴是地球轨道半径的 $4$ 倍，求它的公转周期。\n解：小行星和地球都绕太阳运动，$k$ 相同：$\\dfrac{(4r)^3}{T^2}=\\dfrac{r^3}{T_0^2}$，得 $T=\\sqrt{4^3}\\,T_0=8T_0$。$T_0=1$ 年，所以周期是 $8$ 年。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：为什么近处走得快",
+     "body": "图中以卫星绕地球为例，行星绕太阳的规律完全一样。拖动“时间”，让卫星沿椭圆走一圈，看速度 $v$ 的读数。你会看到：近地点最快，越远越慢，回来时又变快。两块彩色扇形用时相同，近处的又短又宽，远处的又长又窄，面积却相等。因为连线短的时候，要扫出同样的面积，就得走过更长的弧。再拖动“r远”，把椭圆拉长，周期 $T$ 随之变长。结论：同一颗星，离中心天体越近越快，连线扫过面积的快慢始终不变。",
+     "explore": {
+      "kind": "orbit",
+      "mode": "ellipse",
+      "r1": 1,
+      "r2": 3
+     },
+     "check": {
+      "type": "choice",
+      "stem": "地球在每年一月初经过近日点。与七月初相比，地球一月初公转的速度",
+      "choices": [
+       "较大",
+       "较小",
+       "相等",
+       "无法比较"
+      ],
+      "answer": 0,
+      "explain": "同一颗行星，离太阳越近，公转速度越大。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：把高度当成半长轴",
+     "body": "题目：探测器先在贴近月面的圆轨道上运行，周期为 $T_0$。后来进入椭圆轨道，近月点贴近月面，远月点离月面的高度是 $6R$（$R$ 为月球半径）。求椭圆轨道的周期。\n\n有同学这样写：“远月点是 $6R$，所以 $a=6R$，$T=\\sqrt{6^3}\\,T_0$。”错在哪里？\n第一，$6R$ 是离月面的高度，不是到月心的距离；第二，半长轴是长轴的一半，不是远月点的距离。\n正确做法：近月点到月心 $R$，远月点到月心 $7R$，长轴 $8R$，所以 $a=4R$，$T=\\sqrt{4^3}\\,T_0=8T_0$。\n避免办法：先画图，标出“到中心天体球心”的最近和最远距离，相加再除以 $2$。",
+     "check": {
+      "type": "fill",
+      "stem": "卫星的近地点到地心距离为 $2R$，远地点到地心距离为 $6R$，半长轴是 $R$ 的 ____ 倍",
+      "answer": "4",
+      "verify": "(2+6)/2",
+      "explain": "$a=\\dfrac{2R+6R}{2}=4R$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "哈雷彗星：为什么一生多半只见一次",
+     "body": "哈雷彗星大约每 $76$ 年回到太阳附近一次。由第三定律，它的半长轴约是地球轨道半径的 $\\sqrt[3]{76^2}\\approx18$ 倍，也就是约 $18\\ \\mathrm{AU}$（$1\\ \\mathrm{AU}$ 是日地平均距离）。\n\n它的近日点离太阳只有约 $0.6\\ \\mathrm{AU}$，比地球还近；远日点则约 $35\\ \\mathrm{AU}$，越过了海王星的轨道。由 $v_1r_1=v_2r_2$，它在近日点的速度约是远日点的 $60$ 倍。\n\n于是它在太阳附近只停留几个月，其余几十年都在远处慢慢地走。1986 年它来过一次，2023 年底刚过远日点，下次回到近日点要等到 2061 年。一条第二定律，就解释了“难得一见”。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "如图，行星沿椭圆轨道绕太阳逆时针运动，$A$ 为近日点，$B$ 为远日点。行星从 $A$ 经 $C$ 运动到 $B$ 的过程中，速度大小",
+     "difficulty": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><ellipse cx=\"160\" cy=\"100\" rx=\"115\" ry=\"78\"/><circle cx=\"75.496\" cy=\"100\" r=\"5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"79.496\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">太阳</text><circle cx=\"45\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"31\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><circle cx=\"275\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"289\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><circle cx=\"160\" cy=\"178\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">C</text><circle cx=\"160\" cy=\"22\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">D</text><line x1=\"83.05\" y1=\"157.97\" x2=\"95.693\" y2=\"164.66\"/><polygon points=\"95.693,164.66 91.382,159.15 88.709,164.19\" fill=\"#1d2320\" stroke=\"none\"/></svg>",
+     "choices": [
+      "一直减小",
+      "一直增大",
+      "先减小后增大",
+      "保持不变"
+     ],
+     "answer": 0,
+     "explain": "由开普勒第二定律，行星离太阳越远速度越小。从近日点到远日点，距离一直增大，所以速度一直减小。"
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "difficulty": 1,
+     "statements": [
+      "所有行星绕太阳运动的轨道都是椭圆，太阳在椭圆的中心",
+      "同一颗行星与太阳的连线在相等时间内扫过相等的面积",
+      "$\\dfrac{a^3}{T^2}=k$ 中的 $k$ 与行星的质量无关",
+      "开普勒三定律只适用于行星，不适用于人造卫星"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "太阳在椭圆的一个焦点上，不在中心。$k$ 只由中心天体决定。卫星绕行星运动时三条定律同样成立，只是 $k$ 的值换成该行星对应的值。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "一颗小行星绕太阳运动，轨道半长轴是地球公转轨道半径的 $9$ 倍，它的公转周期是 ____ 年",
+     "difficulty": 1,
+     "answer": "27",
+     "verify": "sqrt(9^3)",
+     "explain": "两者都绕太阳运动，$\\dfrac{a^3}{T^2}$ 相等，$T=\\sqrt{9^3}\\times1$ 年 $=27$ 年。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "月球绕地球公转的周期约为 $27$ 天，地球同步卫星的周期约为 $1$ 天，两者的轨道都看成圆。月球的轨道半径约是同步卫星轨道半径的 ____ 倍",
+     "difficulty": 2,
+     "answer": "9",
+     "verify": "(27^2)^(1/3)",
+     "explain": "月球和同步卫星都绕地球运动，$\\dfrac{r_1^3}{r_2^3}=\\dfrac{T_1^2}{T_2^2}=27^2$，所以 $\\dfrac{r_1}{r_2}=\\sqrt[3]{27^2}=9$。"
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）如图，行星沿椭圆轨道绕太阳逆时针运动，周期为 $T_0$。$A$、$B$ 是长轴的端点，$C$、$D$ 是短轴的端点。只考虑太阳的引力，行星",
+     "difficulty": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><ellipse cx=\"160\" cy=\"100\" rx=\"115\" ry=\"78\"/><circle cx=\"75.496\" cy=\"100\" r=\"5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"79.496\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">太阳</text><circle cx=\"45\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"31\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><circle cx=\"275\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"289\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><circle cx=\"160\" cy=\"178\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">C</text><circle cx=\"160\" cy=\"22\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">D</text><line x1=\"83.05\" y1=\"157.97\" x2=\"95.693\" y2=\"164.66\"/><polygon points=\"95.693,164.66 91.382,159.15 88.709,164.19\" fill=\"#1d2320\" stroke=\"none\"/></svg>",
+     "choices": [
+      "从 $A$ 到 $C$ 所用的时间小于 $\\dfrac{T_0}{4}$",
+      "从 $A$ 经 $C$ 到 $B$ 所用的时间等于 $\\dfrac{T_0}{2}$",
+      "从 $C$ 到 $B$ 的过程中速度逐渐增大",
+      "从 $C$ 经 $B$ 到 $D$ 所用的时间大于 $\\dfrac{T_0}{2}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "椭圆关于长轴对称，所以 $A\\to C\\to B$ 恰为 $\\dfrac{T_0}{2}$。前一半 $A\\to C$ 离太阳近、速度大，用时小于 $\\dfrac{T_0}{4}$；$C\\to B$ 用时就大于 $\\dfrac{T_0}{4}$，$C\\to B\\to D$ 大于 $\\dfrac{T_0}{2}$。从 $C$ 到 $B$ 远离太阳，速度减小。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "某小天体绕太阳沿椭圆轨道运动，近日点到太阳的距离为 $1\\ \\mathrm{AU}$，远日点到太阳的距离为 $3\\ \\mathrm{AU}$，经过近日点时速度约为 $36\\ \\mathrm{km/s}$。它经过远日点时速度约为 ____ $\\mathrm{km/s}$，轨道半长轴为 ____ $\\mathrm{AU}$",
+     "difficulty": 2,
+     "answer": "12,2",
+     "answerKind": "tuple",
+     "verify": "36*1/3,(1+3)/2",
+     "explain": "近日点和远日点的速度都与连线垂直，由面积相等得 $v_1r_1=v_2r_2$，$v_2=\\dfrac{36\\times1}{3}=12\\ \\mathrm{km/s}$。半长轴 $a=\\dfrac{1+3}{2}=2\\ \\mathrm{AU}$。"
+    },
+    {
+     "id": "q7",
+     "type": "match",
+     "stem": "把每个结论和它的依据连起来。",
+     "difficulty": 2,
+     "left": [
+      "行星在近日点比在远日点运动得快",
+      "木星的公转周期比地球长",
+      "太阳不在地球轨道的正中心",
+      "木卫一和月球的 $\\dfrac{a^3}{T^2}$ 不相等"
+     ],
+     "right": [
+      "开普勒第一定律",
+      "开普勒第二定律",
+      "开普勒第三定律",
+      "$k$ 由中心天体决定"
+     ],
+     "answer": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "explain": "快慢变化看面积（第二定律），周期长短看半长轴（第三定律），太阳的位置看焦点（第一定律）。木卫一绕木星、月球绕地球，中心天体不同，$k$ 就不同。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "探测器先在贴近月球表面的圆轨道上运行，周期约为 $1.8\\ \\mathrm{h}$。之后变轨进入椭圆轨道，近月点仍贴近月面，远月点离月面的高度等于月球半径的 $6$ 倍。探测器在椭圆轨道上从近月点运动到远月点，用时约 ____ $\\mathrm{h}$",
+     "difficulty": 3,
+     "answer": "7.2",
+     "verify": "1.8*((1+7)/2)^1.5/2",
+     "explain": "远月点到月心 $7R$，半长轴 $a=\\dfrac{R+7R}{2}=4R$。由第三定律 $T=\\sqrt{4^3}\\times1.8=14.4\\ \\mathrm{h}$。从近月点到远月点是半个周期，用时 $7.2\\ \\mathrm{h}$。"
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "如图，卫星 $a$、$b$ 绕地球做匀速圆周运动，轨道半径之比为 $1:4$。在相同的时间内，$a$、$b$ 各自与地心的连线扫过的面积之比为",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"100\" r=\"9\" fill=\"#1d2320\"/><text x=\"160\" y=\"139\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">地球</text><circle cx=\"160\" cy=\"100\" r=\"23\" stroke-dasharray=\"4 3\"/><circle cx=\"183\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"192\" y=\"97\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">a</text><circle cx=\"160\" cy=\"100\" r=\"92\" stroke-dasharray=\"4 3\"/><circle cx=\"230.37\" cy=\"40.732\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"244\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text></svg>",
+     "choices": [
+      "$1:1$",
+      "$1:4$",
+      "$1:2$",
+      "$2:1$"
+     ],
+     "answer": 2,
+     "explain": "面积相等只对同一颗卫星成立。单位时间扫过的面积为 $\\dfrac{\\pi r^2}{T}$，由第三定律 $T\\propto r^{3/2}$，所以它正比于 $\\sqrt r$，比值为 $\\sqrt1:\\sqrt4=1:2$。"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "某小行星绕太阳近似做匀速圆周运动，轨道半径为 $4\\ \\mathrm{AU}$，与地球在同一平面内、沿同一方向公转。地球的公转周期为 $1$ 年。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 小行星的公转周期为 ____ 年",
+       "answer": "8",
+       "verify": "sqrt(4^3)",
+       "explain": "$\\dfrac{T}{1}=\\sqrt{4^3}=8$，周期为 $8$ 年。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 地球与小行星公转的角速度之比，前者是后者的 ____ 倍",
+       "answer": "8",
+       "verify": "8/1",
+       "explain": "$\\omega=\\dfrac{2\\pi}{T}$，角速度与周期成反比。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 小行星、地球和太阳某时刻在一条直线上，且地球位于中间。到下一次出现这种情况，至少要经过 ____ 年（结果保留 3 位有效数字）",
+       "sig": 3,
+       "answer": "1.14",
+       "verify": "1/(1-1/8)",
+       "explain": "地球要比小行星多转一圈：$\\left(\\dfrac{2\\pi}{1}-\\dfrac{2\\pi}{8}\\right)t=2\\pi$，$t=\\dfrac{8}{7}\\approx1.14$ 年。"
+      }
+     ],
+     "explain": "先用第三定律由轨道半径求周期，再把“再次相距最近”翻译成“快的比慢的多转一圈”。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一颗小行星的轨道半长轴是地球公转轨道半径的 {aa:d} 倍，它绕太阳公转的周期是 ____ 年",
+     "vars": {
+      "s": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      }
+     },
+     "let": {
+      "aa": "s^2",
+      "TT": "s^3"
+     },
+     "answer": "TT",
+     "difficulty": 1,
+     "explain": "$\\dfrac{a^3}{T^2}$ 相等，$T=\\sqrt{ {aa:d}^3}={TT:d}$ 年。"
+    },
+    {
+     "id": "t2",
+     "stem": "某系外行星系统中，行星甲、乙绕同一颗恒星做圆周运动，乙的公转周期是甲的 {TT:d} 倍。乙的轨道半径是甲的 ____ 倍",
+     "vars": {
+      "s": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "aa": "s^2",
+      "TT": "s^3"
+     },
+     "answer": "aa",
+     "difficulty": 2,
+     "explain": "绕同一恒星，$\\dfrac{r^3}{T^2}$ 相等，$\\dfrac{r_2}{r_1}=\\sqrt[3]{ {TT:d}^2}={aa:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "探测器在贴近月面的圆轨道上运行的周期为 $T_0$。变轨后沿椭圆轨道运行，近月点贴近月面，远月点离月面的高度是月球半径的 {hh:d} 倍。椭圆轨道的周期是 $T_0$ 的 ____ 倍",
+     "vars": {
+      "s": {
+       "choose": [
+        2,
+        3,
+        4
+       ]
+      }
+     },
+     "let": {
+      "aa": "s^2",
+      "hh": "2*s^2-2",
+      "dd": "2*s^2-1",
+      "TT": "s^3"
+     },
+     "answer": "TT",
+     "difficulty": 3,
+     "explain": "远月点到月心的距离是 ${dd:d}R$，半长轴 $a=\\dfrac{R+{dd:d}R}{2}={aa:d}R$，周期之比为 $\\sqrt{ {aa:d}^3}={TT:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phab07p02",
+   "title": "万有引力定律",
+   "prereq": [
+    "phab07p01"
+   ],
+   "keywords": [
+    "万有引力定律",
+    "万有引力与重力的关系",
+    "月地检验"
+   ],
+   "lesson": "任何两个物体都互相吸引。引力大小与两物体质量的乘积成正比，与距离的二次方成反比：\n$$F=G\\dfrac{m_1m_2}{r^2}$$\n$G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$，叫引力常量，由卡文迪什用扭秤测出。公式适用于质点；质量均匀的球体也能用，此时 $r$ 是**两球心的距离**，不是表面间的距离。\n\n**重力从哪里来**：地面物体随地球自转需要一点向心力，引力除去这一部分才是重力。这部分很小（赤道上约 $0.3\\%$），所以不计自转时可认为 $mg=G\\dfrac{Mm}{R^2}$。离地面高 $h$ 处，$g'=\\dfrac{GM}{(R+h)^2}$，越高越小。\n\n牛顿用月球检验过这条规律：地月距离约为地球半径的 $60$ 倍，月球的向心加速度恰好约是地面 $g$ 的 $\\dfrac{1}{60^2}$。可见“天上”和“地上”是同一种力。\n\n**例** 航天员质量 $60\\ \\mathrm{kg}$，在离地 $400\\ \\mathrm{km}$ 的空间站里受地球的引力多大？（$R=6400\\ \\mathrm{km}$，$g=9.8\\ \\mathrm{m/s^2}$）\n解：地面处 $F_0=mg=588\\ \\mathrm N$。引力与到地心距离的二次方成反比：$F=588\\times\\left(\\dfrac{6400}{6800}\\right)^2\\approx521\\ \\mathrm N$。引力还有地面的近九成，航天员“飘起来”并不是因为没有引力。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：平方反比有多陡",
+     "body": "横轴是到地心的距离，以地球半径 $R$ 为单位；纵轴是引力，以地面处的引力为单位；$m$ 是物体质量的倍数。拖动曲线上的点向右移，你会看到：距离从 $1$ 变到 $2$，引力从 $1$ 直接降到 $\\dfrac14$；从 $2$ 变到 $4$，再降到 $\\dfrac1{16}$。曲线先陡后缓，但永远不到零。因为引力与 $r^2$ 成反比，$r$ 变成几倍，引力就变成几的平方分之一。再拖动 $m$，整条曲线按比例变高。结论：算引力先认准“到球心的距离变成几倍”。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "m/x^2"
+       }
+      ],
+      "params": {
+       "m": [
+        1,
+        4,
+        1,
+        1
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       4
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "物体在地面时受地球引力为 $F$。把它移到离地面高度等于地球半径处，引力是 $F$ 的 ____ 倍",
+      "answer": "0.25",
+      "verify": "1/2^2",
+      "explain": "到地心的距离从 $R$ 变为 $2R$，引力变为 $\\dfrac{1}{2^2}=\\dfrac14$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：把高度 h 当成 r",
+     "body": "题目：火箭升到离地面高 $h=3R$ 处，那里的重力加速度是地面的几分之几？\n\n错误解法：“高度是 $3R$，所以 $g'=\\dfrac{g}{3^2}=\\dfrac g9$。”\n问题出在 $r$ 上。万有引力公式里的 $r$ 是两球心的距离。地面上的物体到地心已经有 $R$，升高 $3R$ 后到地心是 $R+3R=4R$，所以 $g'=\\dfrac{g}{4^2}=\\dfrac{g}{16}$。\n反过来也一样：若测得某处 $g'=\\dfrac{g}{9}$，说明到地心 $3R$，离地高度是 $2R$，不是 $3R$。\n习惯：先写 $r=R+h$，再代公式；求高度时，算出 $r$ 后别忘了减 $R$。",
+     "check": {
+      "type": "fill",
+      "stem": "某高度处的重力加速度是地面的 $\\dfrac{1}{25}$，该处离地面的高度是地球半径的 ____ 倍",
+      "answer": "4",
+      "verify": "sqrt(25)-1",
+      "explain": "$r=5R$，$h=r-R=4R$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：平方反比是怎么来的",
+     "body": "把行星的运动看成匀速圆周运动，太阳的引力提供向心力：$F=m\\dfrac{4\\pi^2}{T^2}r$。\n\n周期 $T$ 不便直接比较，用开普勒第三定律 $\\dfrac{r^3}{T^2}=k$ 换掉它：$T^2=\\dfrac{r^3}{k}$，代入得\n$$F=4\\pi^2k\\cdot\\dfrac{m}{r^2}$$\n所以太阳对行星的引力正比于行星质量 $m$，反比于 $r^2$。\n\n再由牛顿第三定律，行星也以同样大的力吸引太阳，两者地位相同，引力也应正比于太阳质量 $M$，于是 $F=G\\dfrac{Mm}{r^2}$。对比两式得 $k=\\dfrac{GM}{4\\pi^2}$。这就说明了为什么 $k$ 只与中心天体有关。\n\n最后一步是大胆的推广：苹果落地与行星公转是同一种力。月—地检验支持了它。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "difficulty": 1,
+     "statements": [
+      "引力常量 $G$ 的数值由卡文迪什用实验测出",
+      "地球吸引苹果的力大于苹果吸引地球的力",
+      "两个质量均匀的球体之间的引力，公式中的 $r$ 取两球心的距离",
+      "在轨道上运行的航天员不受地球的引力"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "两物体间的引力是一对作用力与反作用力，大小相等。航天员仍受引力，正是引力提供了绕地球转动的向心力。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "两个质点间的引力大小为 $F$。使其中一个质点的质量变为原来的 $3$ 倍，同时使两者距离变为原来的 $2$ 倍，引力变为 $F$ 的 ____ 倍",
+     "difficulty": 1,
+     "answer": "0.75",
+     "verify": "3/2^2",
+     "explain": "由 $F=G\\dfrac{m_1m_2}{r^2}$，$\\dfrac{F'}{F}=\\dfrac{3}{2^2}=0.75$。"
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "关于万有引力定律 $F=G\\dfrac{m_1m_2}{r^2}$，下列说法正确的是",
+     "difficulty": 1,
+     "choices": [
+      "两人靠近到 $r\\to0$ 时，相互的引力趋于无穷大",
+      "只有质量很大的天体之间才存在万有引力",
+      "$G$ 在数值上等于相距 $1\\ \\mathrm m$ 的两个 $1\\ \\mathrm{kg}$ 质点间的引力",
+      "两物体间放一块厚钢板，它们之间的引力就会消失"
+     ],
+     "answer": 2,
+     "explain": "$r\\to0$ 时物体不能再看成质点，公式不适用。任何物体之间都有引力，隔着别的物体也不会消失。令 $m_1=m_2=1\\ \\mathrm{kg}$、$r=1\\ \\mathrm m$，$F$ 的数值就等于 $G$。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "探空火箭上升到离地面高度为地球半径 $\\dfrac14$ 的位置。地面处重力加速度取 $10\\ \\mathrm{m/s^2}$，不计地球自转，该处的重力加速度为 ____ $\\mathrm{m/s^2}$",
+     "difficulty": 2,
+     "answer": "6.4",
+     "verify": "10/(1+1/4)^2",
+     "explain": "到地心的距离 $r=\\dfrac54R$，$g'=g\\left(\\dfrac{R}{r}\\right)^2=10\\times\\dfrac{16}{25}=6.4\\ \\mathrm{m/s^2}$。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "牛顿提出，使月球绕地球运动的力与使苹果落地的力遵循同样的规律。已知地月距离约为地球半径的 $60$ 倍。要检验这个想法，需要验证",
+     "difficulty": 2,
+     "choices": [
+      "月球的质量约为苹果质量的 $60^2$ 倍",
+      "月球受到的引力约为苹果所受引力的 $\\dfrac{1}{60^2}$",
+      "月球表面的重力加速度约为地面的 $\\dfrac{1}{60^2}$",
+      "月球公转的向心加速度约为苹果下落加速度的 $\\dfrac{1}{60^2}$"
+     ],
+     "answer": 3,
+     "explain": "加速度 $a=\\dfrac{GM}{r^2}$ 与物体自身的质量无关，只与到地心的距离有关。月球到地心的距离是苹果的 $60$ 倍，向心加速度就应是 $g$ 的 $\\dfrac{1}{60^2}$。引力本身还与质量有关，不能直接比较。"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）如图，地球看成质量均匀的球体，绕过南北极的轴自转。质量相同的物体分别静止在北极 $P$、赤道 $Q$ 和北纬 $45^\\circ$ 的 $M$ 处。下列说法正确的是",
+     "difficulty": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"100\" r=\"70\"/><line x1=\"150\" y1=\"14\" x2=\"150\" y2=\"186\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"100\" x2=\"240\" y2=\"100\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"30\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"164\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><circle cx=\"220\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"232\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Q</text><circle cx=\"150\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"140\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><circle cx=\"199.5\" cy=\"50.503\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"211.49\" y=\"46.51\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">M</text><line x1=\"150\" y1=\"100\" x2=\"199.5\" y2=\"50.5\" stroke-dasharray=\"4 3\"/><path d=\"M132 176 a18 6 0 0 0 36 0\"/><line x1=\"166.5\" y1=\"178\" x2=\"168.5\" y2=\"174.5\"/><polygon points=\"168.5,174.5 162.85,178.63 167.81,181.47\" fill=\"#1d2320\" stroke=\"none\"/></svg>",
+     "choices": [
+      "三处的物体受到地球的引力大小相等",
+      "三处的物体受到的重力大小相等",
+      "$P$ 处的重力等于引力，$Q$ 处的重力小于引力",
+      "$M$ 处物体所受的重力方向指向地心 $O$"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "三处到地心的距离相同，引力大小相等。引力的一个分力提供随地球自转的向心力，另一个分力才是重力。极点不需要向心力，重力等于引力；赤道处重力最小；$M$ 处重力的方向略微偏离地心。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "地球质量为 $M$，半径为 $R$，自转角速度为 $ω$，引力常量为 $G$。质量为 $m$ 的物体静止在赤道的水平地面上，它对地面的压力大小为 ____（用题中字母表示）",
+     "difficulty": 2,
+     "answerKind": "expr",
+     "vars": [
+      "G",
+      "M",
+      "m",
+      "R",
+      "ω"
+     ],
+     "answer": "G*M*m/R^2-m*ω^2*R",
+     "explain": "物体随地球自转做匀速圆周运动，引力与支持力的合力提供向心力：$G\\dfrac{Mm}{R^2}-F_N=m\\omega^2R$，所以 $F_N=G\\dfrac{Mm}{R^2}-m\\omega^2R$。压力与支持力大小相等。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "质量为 $9\\ \\mathrm{kg}$ 的仪器放在火箭内的水平台面上，火箭以 $5\\ \\mathrm{m/s^2}$ 的加速度竖直向上加速。升到某一高度时，台面对仪器的支持力为 $85\\ \\mathrm N$。地面处重力加速度取 $10\\ \\mathrm{m/s^2}$，不计地球自转，此时火箭离地面的高度是地球半径的 ____ 倍",
+     "difficulty": 3,
+     "answer": "0.5",
+     "verify": "sqrt(9*10/(85-9*5))-1",
+     "explain": "由牛顿第二定律 $F_N-mg'=ma$，得 $mg'=85-45=40\\ \\mathrm N$。地面处 $mg=90\\ \\mathrm N$，$\\left(\\dfrac{R}{r}\\right)^2=\\dfrac{40}{90}$，$r=1.5R$，高度 $h=0.5R$。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "如图，质量为 $M$、半径为 $R$ 的均匀球体，在左侧挖去一个直径为 $R$ 的小球（虚线），小球与大球表面内切，且过球心 $O$。右侧质量为 $m$ 的质点在两球心连线的延长线上，到 $O$ 的距离为 $2R$。剩余部分对质点的引力为 $G\\dfrac{Mm}{R^2}$ 的 ____ 倍",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 260 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"100\" r=\"60\"/><circle cx=\"60\" cy=\"100\" r=\"30\" stroke-dasharray=\"4 3\"/><circle cx=\"90\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"98\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><line x1=\"20\" y1=\"100\" x2=\"230\" y2=\"100\" stroke-dasharray=\"4 3\"/><circle cx=\"210\" cy=\"100\" r=\"4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"210\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"185\" stroke-dasharray=\"4 3\"/><line x1=\"210\" y1=\"108\" x2=\"210\" y2=\"185\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"178\" x2=\"92\" y2=\"178\"/><polygon points=\"92,178 98.392,180.85 98.392,175.15\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"150\" y1=\"178\" x2=\"208\" y2=\"178\"/><polygon points=\"208,178 201.61,175.15 201.61,180.85\" fill=\"#1d2320\" stroke=\"none\"/><rect x=\"136\" y=\"168\" width=\"28\" height=\"18\" fill=\"#fff\" stroke=\"none\"/><text x=\"150\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2R</text></svg>",
+     "answer": "0.23",
+     "verify": "1/4-(1/8)/2.5^2",
+     "explain": "用“补”的办法：完整球的引力减去被挖小球的引力。小球半径 $\\dfrac R2$，质量 $\\dfrac M8$，球心到质点的距离 $2R+\\dfrac R2=2.5R$。$F=G\\dfrac{Mm}{4R^2}-G\\dfrac{\\frac M8m}{(2.5R)^2}=(0.25-0.02)G\\dfrac{Mm}{R^2}$。"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "已知质量均匀的球壳对壳内物体的引力为零。把地球看成半径为 $R$、质量均匀的球体，不计自转，地面处重力加速度为 $g$。设想沿半径方向有一条细隧道，物体到地心的距离用 $r$ 表示。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 物体在隧道内（$r<R$）时，重力加速度为 ____（用 $g$、$R$、$r$ 表示）",
+       "answerKind": "expr",
+       "vars": [
+        "g",
+        "R",
+        "r"
+       ],
+       "answer": "g*r/R",
+       "explain": "只有半径为 $r$ 的内层球体有引力，质量 $M'=M\\dfrac{r^3}{R^3}$，$g'=\\dfrac{GM'}{r^2}=\\dfrac{GM}{R^3}r=\\dfrac{g}{R}r$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 物体在地面以上（$r>R$）时，重力加速度为 ____（用 $g$、$R$、$r$ 表示）",
+       "answerKind": "expr",
+       "vars": [
+        "g",
+        "R",
+        "r"
+       ],
+       "answer": "g*R^2/r^2",
+       "explain": "$g'=\\dfrac{GM}{r^2}$，又 $GM=gR^2$，所以 $g'=\\dfrac{gR^2}{r^2}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 从地心到很远处，重力加速度随 $r$ 的变化情况是",
+       "choices": [
+        "一直减小",
+        "先增大后减小，地面处最大",
+        "先减小后增大，地面处最小",
+        "地球内部不变，外部减小"
+       ],
+       "answer": 1,
+       "explain": "内部与 $r$ 成正比，外部与 $r^2$ 成反比，两段在地面处相接，所以地面处最大。"
+      }
+     ],
+     "explain": "地球内部只算半径 $r$ 以内的那部分质量，外部把质量集中在球心。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "两质点间的引力为 $F$。若一个质点的质量变为原来的 {k1:d} 倍，两者距离变为原来的 {k2:d} 倍，引力变为 $F$ 的 ____ 倍",
+     "vars": {
+      "k1": [
+       2,
+       9
+      ],
+      "k2": {
+       "choose": [
+        0.5,
+        2,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "ans": "k1/k2^2"
+     },
+     "answer": "ans",
+     "difficulty": 1,
+     "explain": "$\\dfrac{F'}{F}=\\dfrac{ {k1:d}}{ {k2:d}^2}={ans:d}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "一颗卫星所在高度的重力加速度是地面的 $\\dfrac{1}{ {k2:d}}$，不计地球自转，它离地面的高度是地球半径的 ____ 倍",
+     "vars": {
+      "k1": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "k2": "k1^2",
+      "hh": "k1-1"
+     },
+     "answer": "hh",
+     "difficulty": 2,
+     "explain": "$g\\propto\\dfrac{1}{r^2}$，所以 $r={k1:d}R$，$h=r-R={hh:d}R$。"
+    },
+    {
+     "id": "t3",
+     "stem": "某行星的质量是地球的 {pp:d} 倍，半径是地球的 {qq:d} 倍。一台探测车在地面重 {WW:d} $\\mathrm{N}$，不计自转，它在该行星表面重 ____ $\\mathrm{N}$",
+     "vars": {
+      "pp": {
+       "choose": [
+        0.1,
+        0.5,
+        2,
+        4,
+        6
+       ]
+      },
+      "qq": {
+       "choose": [
+        0.5,
+        2
+       ]
+      },
+      "WW": {
+       "choose": [
+        800,
+        1200,
+        1600,
+        2000,
+        2400
+       ]
+      }
+     },
+     "let": {
+      "ans": "WW*pp/qq^2"
+     },
+     "where": "pp/qq^2<=4",
+     "answer": "ans",
+     "difficulty": 2,
+     "explain": "$mg=G\\dfrac{Mm}{R^2}$，重力变为地面的 $\\dfrac{ {pp:d}}{ {qq:d}^2}$ 倍，即 ${ans:d}\\ \\mathrm{N}$。"
+    }
+   ]
+  },
+  {
+   "id": "phab07p03",
+   "title": "万有引力理论的成就：测质量",
+   "prereq": [
+    "phab07p01",
+    "phab07p02"
+   ],
+   "keywords": [
+    "计算天体质量和密度",
+    "万有引力理论的成就",
+    "黄金代换"
+   ],
+   "lesson": "天体不能放上天平，但它的引力会“写”在别的物体的运动里。测中心天体的质量有两条路。\n\n**一、看地面上的重力**。不计自转时 $mg=G\\dfrac{Mm}{R^2}$，得 $M=\\dfrac{gR^2}{G}$。需要知道 $g$ 和星球半径 $R$。变形 $GM=gR^2$ 很常用，叫黄金代换。\n\n**二、看绕着它转的天体**。引力提供向心力：$G\\dfrac{Mm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$，得 $M=\\dfrac{4\\pi^2r^3}{GT^2}$。$r$ 是轨道半径，$T$ 是周期。环绕天体的质量 $m$ 被约去，所以只能求**中心天体**的质量。\n\n**密度**：$\\rho=\\dfrac{M}{\\frac43\\pi R^3}=\\dfrac{3\\pi r^3}{GT^2R^3}$。卫星贴近表面飞行时 $r=R$，$\\rho=\\dfrac{3\\pi}{GT^2}$，只要测一个周期。\n\n这套理论还能预言未知天体：海王星就是先从天王星轨道的偏差中算出来，再用望远镜找到的。\n\n**例** 月球绕地球公转的周期是 $27.3$ 天，轨道半径为 $3.8\\times10^8\\ \\mathrm m$，估算地球的质量。（$G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$）\n解：$T=27.3\\times86400\\ \\mathrm s\\approx2.36\\times10^6\\ \\mathrm s$。由 $G\\dfrac{Mm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$ 得\n$M=\\dfrac{4\\pi^2r^3}{GT^2}=\\dfrac{4\\times3.14^2\\times(3.8\\times10^8)^3}{6.67\\times10^{-11}\\times(2.36\\times10^6)^2}\\ \\mathrm{kg}\\approx5.8\\times10^{24}\\ \\mathrm{kg}$，与公认值 $6.0\\times10^{24}\\ \\mathrm{kg}$ 接近。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：换一颗卫星，算出的质量变不变",
+     "body": "甲的轨道固定，拖动卫星乙改变轨道半径，读出每个位置的 $r$ 和 $T$。你会看到：半径越大，周期越长，速度越小。乙的 $r$ 是甲的 $2$ 倍时，$T$ 约是甲的 $2.83$ 倍，恰好是 $\\sqrt{2^3}$。任取两个位置，算一算 $\\dfrac{r^3}{T^2}$，结果总是一样。因为引力提供向心力，$\\dfrac{r^3}{T^2}=\\dfrac{GM}{4\\pi^2}$，右边只有中心天体的质量 $M$。换一颗轻的或重的卫星，周期也不变，它自己的质量已经约掉了。结论：测出任意一颗卫星的 $r$ 和 $T$，就能称出中心天体，却称不出卫星自己。",
+     "explore": {
+      "kind": "orbit",
+      "mode": "circle",
+      "r1": 2
+     },
+     "check": {
+      "type": "choice",
+      "stem": "已知引力常量 $G$，测出火卫一绕火星做圆周运动的轨道半径和周期，可以算出",
+      "choices": [
+       "火卫一的质量",
+       "火星的质量",
+       "太阳的质量",
+       "火星的半径"
+      ],
+      "answer": 1,
+      "explain": "引力提供向心力，环绕天体的质量约去，只能求出中心天体的质量。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：r 和 R 混用",
+     "body": "题目：探测器在离月面高 $h$ 的圆轨道上运行，周期为 $T$，月球半径为 $R$，求月球的平均密度。\n\n错误解法：“$M=\\dfrac{4\\pi^2R^3}{GT^2}$，除以体积 $\\dfrac43\\pi R^3$，得 $\\rho=\\dfrac{3\\pi}{GT^2}$。”\n错在把轨道半径写成了 $R$。环绕公式里的是**轨道半径** $r=R+h$，体积公式里的才是**星球半径** $R$，两者只有贴近表面飞行时才相等。\n正确：$M=\\dfrac{4\\pi^2(R+h)^3}{GT^2}$，$\\rho=\\dfrac{3\\pi(R+h)^3}{GT^2R^3}$。\n习惯：一上来就写清 $r=R+h$。写完后检查：$h=0$ 时应当退回到 $\\dfrac{3\\pi}{GT^2}$。",
+     "check": {
+      "type": "fill",
+      "stem": "卫星离行星表面的高度等于行星半径，周期为 $T$。行星的平均密度是 $\\dfrac{3\\pi}{GT^2}$ 的 ____ 倍",
+      "answer": "8",
+      "verify": "2^3",
+      "explain": "$r=2R$，$\\rho=\\dfrac{3\\pi r^3}{GT^2R^3}=8\\cdot\\dfrac{3\\pi}{GT^2}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "在月面上丢一把锤子，称出月球",
+     "body": "宇航员在月面让锤子从 $1.6\\ \\mathrm m$ 高处由静止落下，测得用时 $1.4\\ \\mathrm s$。月球半径为 $1.74\\times10^6\\ \\mathrm m$，求月球的质量。\n\n第一步，求月面重力加速度。月面没有空气，锤子做匀加速运动：$h=\\dfrac12g't^2$，$g'=\\dfrac{2\\times1.6}{1.4^2}\\ \\mathrm{m/s^2}\\approx1.63\\ \\mathrm{m/s^2}$。\n第二步，用重力等于引力：$mg'=G\\dfrac{Mm}{R^2}$，$M=\\dfrac{g'R^2}{G}=\\dfrac{1.63\\times(1.74\\times10^6)^2}{6.67\\times10^{-11}}\\ \\mathrm{kg}\\approx7.4\\times10^{22}\\ \\mathrm{kg}$。\n\n最后一步留给你：月球体积约 $2.2\\times10^{19}\\ \\mathrm{m^3}$，平均密度是多少？",
+     "check": {
+      "type": "fill",
+      "stem": "月球的平均密度约为 ____ $\\mathrm{kg/m^3}$（结果保留 2 位有效数字）",
+      "sig": 2,
+      "answer": "3.4*10^3",
+      "verify": "7.4e22/2.2e19",
+      "explain": "$\\rho=\\dfrac MV=\\dfrac{7.4\\times10^{22}}{2.2\\times10^{19}}\\ \\mathrm{kg/m^3}\\approx3.4\\times10^3\\ \\mathrm{kg/m^3}$，比地球的平均密度 $5.5\\times10^3\\ \\mathrm{kg/m^3}$ 小。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "已知引力常量 $G$，再知道下列哪一组数据，就能算出地球的质量",
+     "difficulty": 1,
+     "choices": [
+      "地球绕太阳公转的周期和轨道半径",
+      "月球绕地球公转的周期和月球的质量",
+      "近地卫星的质量和它的运行周期",
+      "月球绕地球公转的线速度和轨道半径"
+     ],
+     "answer": 3,
+     "explain": "由 $G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$ 得 $M=\\dfrac{v^2r}{G}$。第一项求出的是太阳的质量；中间两项缺少轨道半径，而环绕天体的质量会约去，没有用处。"
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "difficulty": 1,
+     "statements": [
+      "知道地球表面的重力加速度、地球半径和引力常量，就能求出地球质量",
+      "知道地球公转的周期、轨道半径和引力常量，就能求出地球质量",
+      "海王星是先由理论计算预言位置，再用望远镜观测到的"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "第一句用 $M=\\dfrac{gR^2}{G}$。第二句中地球是环绕天体，质量会约去，求出的是太阳的质量。海王星的发现是万有引力理论的重要成就。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "地球绕太阳公转的轨道半径约为 $1.5\\times10^{11}\\ \\mathrm m$，周期约为 $3.16\\times10^7\\ \\mathrm s$，引力常量 $G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$。太阳的质量约为 ____ $\\mathrm{kg}$（结果保留 2 位有效数字）",
+     "difficulty": 1,
+     "sig": 2,
+     "answer": "2.0*10^30",
+     "verify": "4*pi^2*(1.5e11)^3/(6.67e-11*(3.16e7)^2)",
+     "explain": "$G\\dfrac{Mm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$，$M=\\dfrac{4\\pi^2r^3}{GT^2}\\approx2.0\\times10^{30}\\ \\mathrm{kg}$。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "一艘飞船贴近某行星表面做匀速圆周运动，测得周期为 $T$。引力常量为 $G$，该行星的平均密度为 ____（用 $G$、$T$ 表示，可含 $\\pi$）",
+     "difficulty": 2,
+     "answerKind": "expr",
+     "vars": [
+      "G",
+      "T"
+     ],
+     "answer": "3*pi/(G*T^2)",
+     "explain": "$r=R$，$M=\\dfrac{4\\pi^2R^3}{GT^2}$，体积 $V=\\dfrac43\\pi R^3$，相除得 $\\rho=\\dfrac{3\\pi}{GT^2}$，半径恰好约去。"
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）探测器在离月面高 $h$ 的圆轨道上绕月球运行，周期为 $T$。已知月球半径 $R$ 和引力常量 $G$，不计月球自转，由此可以求出",
+     "difficulty": 2,
+     "choices": [
+      "月球的质量",
+      "探测器受到的引力",
+      "月球表面的重力加速度",
+      "月球的平均密度"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "$r=R+h$，$M=\\dfrac{4\\pi^2(R+h)^3}{GT^2}$，再由 $g'=\\dfrac{GM}{R^2}$ 和 $\\rho=\\dfrac{M}{\\frac43\\pi R^3}$ 求出后两项。探测器的质量未知，求不出它受到的引力。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "天文学家发现一颗行星绕某红矮星近似做匀速圆周运动，轨道半径约为日地距离的 $0.1$ 倍，周期约为 $0.05$ 年。该红矮星的质量约为太阳质量的 ____ 倍",
+     "difficulty": 2,
+     "answer": "0.4",
+     "verify": "0.1^3/0.05^2",
+     "explain": "$M=\\dfrac{4\\pi^2r^3}{GT^2}\\propto\\dfrac{r^3}{T^2}$。与地球绕太阳相比，$\\dfrac{M}{M_日}=\\dfrac{0.1^3}{0.05^2}=0.4$。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "火星表面的重力加速度约为 $3.7\\ \\mathrm{m/s^2}$，半径约为 $3.4\\times10^6\\ \\mathrm m$，$G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$。不计自转，火星的质量约为 ____ $\\mathrm{kg}$（结果保留 2 位有效数字）",
+     "difficulty": 2,
+     "sig": 2,
+     "answer": "6.4*10^23",
+     "verify": "3.7*(3.4e6)^2/6.67e-11",
+     "explain": "$mg=G\\dfrac{Mm}{R^2}$，$M=\\dfrac{gR^2}{G}=\\dfrac{3.7\\times(3.4\\times10^6)^2}{6.67\\times10^{-11}}\\ \\mathrm{kg}\\approx6.4\\times10^{23}\\ \\mathrm{kg}$，约为地球质量的 $\\dfrac19$。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图，在某星球表面高 $h$ 处，以水平速度 $v_0$ 抛出一个小球，测得小球落地点与抛出点的水平距离为 $x$。星球半径为 $R$，引力常量为 $G$，不计空气阻力和星球自转。",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"160\"/><line x1=\"40\" y1=\"160\" x2=\"300\" y2=\"160\"/><circle cx=\"60\" cy=\"40\" r=\"4\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"60\" y1=\"40\" x2=\"120\" y2=\"40\"/><polygon points=\"120,40 113.61,37.146 113.61,42.854\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"126\" y=\"36\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"60,40 65,40.075 70,40.3 75,40.675 80,41.2 85,41.875 90,42.7 95,43.675 100,44.8 105,46.075 110,47.5 115,49.075 120,50.8 125,52.675 130,54.7 135,56.875 140,59.2 145,61.675 150,64.3 155,67.075 160,70 165,73.075 170,76.3 175,79.675 180,83.2 185,86.875 190,90.7 195,94.675 200,98.8 205,103.08 210,107.5 215,112.08 220,116.8 225,121.67 230,126.7 235,131.88 240,137.2 245,142.68 250,148.3 255,154.07 260,160\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"160\" x2=\"60\" y2=\"186\" stroke-dasharray=\"4 3\"/><line x1=\"260\" y1=\"160\" x2=\"260\" y2=\"186\" stroke-dasharray=\"4 3\"/><line x1=\"145\" y1=\"178\" x2=\"62\" y2=\"178\"/><polygon points=\"62,178 68.392,180.85 68.392,175.15\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"175\" y1=\"178\" x2=\"258\" y2=\"178\"/><polygon points=\"258,178 251.61,175.15 251.61,180.85\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">x</text><line x1=\"28\" y1=\"40\" x2=\"56\" y2=\"40\" stroke-dasharray=\"4 3\"/><line x1=\"36\" y1=\"90\" x2=\"36\" y2=\"42\"/><polygon points=\"36,42 33.146,48.392 38.854,48.392\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"36\" y1=\"112\" x2=\"36\" y2=\"158\"/><polygon points=\"36,158 38.854,151.61 33.146,151.61\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"36\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">h</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 该星球表面的重力加速度为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "h",
+        "v_0",
+        "x",
+        "R",
+        "G"
+       ],
+       "answer": "2*h*v_0^2/x^2",
+       "explain": "水平方向 $x=v_0t$，竖直方向 $h=\\dfrac12gt^2$，消去 $t$ 得 $g=\\dfrac{2hv_0^2}{x^2}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 该星球的质量为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "h",
+        "v_0",
+        "x",
+        "R",
+        "G"
+       ],
+       "answer": "2*h*v_0^2*R^2/(G*x^2)",
+       "explain": "$mg=G\\dfrac{Mm}{R^2}$，$M=\\dfrac{gR^2}{G}=\\dfrac{2hv_0^2R^2}{Gx^2}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 该星球的平均密度为 ____（可含 $\\pi$）",
+       "answerKind": "expr",
+       "vars": [
+        "h",
+        "v_0",
+        "x",
+        "R",
+        "G"
+       ],
+       "answer": "3*h*v_0^2/(2*pi*G*R*x^2)",
+       "explain": "$\\rho=\\dfrac{M}{\\frac43\\pi R^3}=\\dfrac{3g}{4\\pi GR}=\\dfrac{3hv_0^2}{2\\pi GRx^2}$。"
+      }
+     ],
+     "explain": "星球表面的抛体运动给出 $g$，再由重力等于引力求 $M$ 和密度。"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "（多选）两颗行星 $P$、$Q$ 各有多颗卫星做匀速圆周运动。以卫星周期的二次方 $T^2$ 为横轴、轨道半径的三次方 $r^3$ 为纵轴，得到如图所示的两条直线，图中 $b$、$c$ 为已知量，引力常量为 $G$。下列说法正确的是",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"165\" x2=\"290\" y2=\"165\"/><polygon points=\"290,165 283.61,162.15 283.61,167.85\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"18\"/><polygon points=\"50,18 47.146,24.392 52.854,24.392\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"292\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">T<tspan dy=\"-6\" font-size=\"10\">2</tspan></text><text x=\"30\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">r<tspan dy=\"-6\" font-size=\"10\">3</tspan></text><line x1=\"50\" y1=\"165\" x2=\"150\" y2=\"45\"/><line x1=\"50\" y1=\"165\" x2=\"250\" y2=\"45\"/><line x1=\"50\" y1=\"45\" x2=\"250\" y2=\"45\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"165\" stroke-dasharray=\"4 3\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"165\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"58\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">P</text><text x=\"222\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Q</text><text x=\"150\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">c</text><text x=\"250\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2c</text><text x=\"38\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"34\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text></svg>",
+     "choices": [
+      "$P$ 的质量为 $\\dfrac{4\\pi^2b}{Gc}$",
+      "$P$、$Q$ 的质量之比为 $1:2$",
+      "若两行星半径相同，$P$ 的平均密度是 $Q$ 的 $2$ 倍",
+      "两行星卫星的轨道半径相同时，$P$ 的卫星线速度较小"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$r^3=\\dfrac{GM}{4\\pi^2}T^2$，斜率 $k=\\dfrac{GM}{4\\pi^2}$。$P$ 的斜率是 $\\dfrac bc$，$Q$ 的斜率是 $\\dfrac{b}{2c}$，所以质量之比为 $2:1$，$M_P=\\dfrac{4\\pi^2b}{Gc}$。半径相同，密度之比等于质量之比。$v=\\sqrt{\\dfrac{GM}{r}}$，$P$ 的卫星更快。"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "某星球可看成质量均匀的球体，半径为 $R$，引力常量为 $G$。由于自转，它两极处的重力加速度为 $g_0$，赤道处的重力加速度为 $g$。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 该星球的质量为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "g_0",
+        "g",
+        "R",
+        "G"
+       ],
+       "answer": "g_0*R^2/G",
+       "explain": "两极处的物体不需要向心力，$mg_0=G\\dfrac{Mm}{R^2}$，$M=\\dfrac{g_0R^2}{G}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 该星球的自转周期为 ____（可含 $\\pi$）",
+       "answerKind": "expr",
+       "vars": [
+        "g_0",
+        "g",
+        "R",
+        "G"
+       ],
+       "answer": "2*pi*sqrt(R/(g_0-g))",
+       "explain": "赤道处 $G\\dfrac{Mm}{R^2}-mg=m\\dfrac{4\\pi^2}{T^2}R$，即 $g_0-g=\\dfrac{4\\pi^2}{T^2}R$，$T=2\\pi\\sqrt{\\dfrac{R}{g_0-g}}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若自转加快到赤道上的物体刚好对地面没有压力，此时的自转周期为 ____（用 $g_0$、$R$ 表示，可含 $\\pi$）",
+       "answerKind": "expr",
+       "vars": [
+        "g_0",
+        "g",
+        "R",
+        "G"
+       ],
+       "answer": "2*pi*sqrt(R/g_0)",
+       "explain": "此时引力全部提供向心力：$mg_0=m\\dfrac{4\\pi^2}{T_1^2}R$，$T_1=2\\pi\\sqrt{\\dfrac{R}{g_0}}$，正好等于贴近表面的卫星的周期。"
+      }
+     ],
+     "explain": "两极处重力等于引力；赤道处引力分成重力和向心力两部分，且三者在同一直线上，可以直接相减。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某行星绕一颗恒星做圆周运动，轨道半径是日地距离的 {aa:d} 倍，公转周期是 {TT:d} 年。该恒星的质量是太阳的 ____ 倍",
+     "vars": {
+      "aa": {
+       "choose": [
+        0.2,
+        0.5,
+        1,
+        2,
+        4
+       ]
+      },
+      "TT": {
+       "choose": [
+        0.1,
+        0.2,
+        0.5,
+        1,
+        2,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "MM": "aa^3/TT^2"
+     },
+     "where": "MM>=0.1 and MM<=20 and MM!=1",
+     "answer": "MM",
+     "difficulty": 2,
+     "explain": "$M\\propto\\dfrac{r^3}{T^2}$，$\\dfrac{M}{M_日}=\\dfrac{ {aa:d}^3}{ {TT:d}^2}={MM:d}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "探测器在某行星表面让小球从 {hh:d} $\\mathrm{m}$ 高处由静止落下，$ {tt:d}\\ \\mathrm{s}$ 后着地，不计大气阻力和自转。该行星的半径是地球的 {qq:d} 倍，地球表面 $g$ 取 $10\\ \\mathrm{m/s^2}$。该行星的质量是地球的 ____ 倍",
+     "vars": {
+      "hh": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "tt": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "qq": {
+       "choose": [
+        0.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "gg": "2*hh/tt^2",
+      "MM": "gg/10*qq^2"
+     },
+     "where": "gg<=16",
+     "answer": "MM",
+     "difficulty": 3,
+     "explain": "$g'=\\dfrac{2h}{t^2}={gg:d}\\ \\mathrm{m/s^2}$。由 $M=\\dfrac{gR^2}{G}$，质量之比为 $\\dfrac{ {gg:d}}{10}\\times {qq:d}^2={MM:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "贴近行星甲表面飞行的卫星，周期是贴近行星乙表面飞行的卫星的 {k1:d} 倍。甲的平均密度是乙的 ____ 倍",
+     "vars": {
+      "k1": {
+       "choose": [
+        0.5,
+        2,
+        3,
+        4,
+        5,
+        0.2
+       ]
+      }
+     },
+     "let": {
+      "dd": "1/k1^2"
+     },
+     "answer": "dd",
+     "difficulty": 2,
+     "explain": "贴近表面时 $\\rho=\\dfrac{3\\pi}{GT^2}$，密度与周期的二次方成反比，比值为 $\\dfrac{1}{ {k1:d}^2}={dd:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phab07p04",
+   "title": "宇宙航行",
+   "prereq": [
+    "phab07p02",
+    "phab07p03"
+   ],
+   "keywords": [
+    "第一宇宙速度",
+    "同步卫星",
+    "人造卫星 线速度 周期"
+   ],
+   "lesson": "把物体水平抛得足够快，它就一直“绕着地球落”，成了卫星。卫星只受引力，引力提供向心力：\n$$G\\dfrac{Mm}{r^2}=ma=m\\dfrac{v^2}{r}=m\\omega^2r=m\\dfrac{4\\pi^2}{T^2}r$$\n得 $v=\\sqrt{\\dfrac{GM}{r}}$，$T=2\\pi\\sqrt{\\dfrac{r^3}{GM}}$，$a=\\dfrac{GM}{r^2}$。轨道越高，$v$、$\\omega$、$a$ 越小，$T$ 越长，都与卫星质量无关。\n\n**第一宇宙速度**：贴近地面做圆周运动的速度，$v_1=\\sqrt{\\dfrac{GM}{R}}=\\sqrt{gR}\\approx7.9\\ \\mathrm{km/s}$。它是最大的环绕速度，又是最小的发射速度。第二宇宙速度 $11.2\\ \\mathrm{km/s}$，达到它能挣脱地球引力；第三宇宙速度 $16.7\\ \\mathrm{km/s}$，能飞出太阳系。\n\n**静止卫星**：周期与地球自转相同（$24\\ \\mathrm h$），相对地面不动。它只能在赤道正上方，高度约 $3.6\\times10^4\\ \\mathrm{km}$，速度约 $3.1\\ \\mathrm{km/s}$。\n\n**例** 月球表面重力加速度约 $1.6\\ \\mathrm{m/s^2}$，半径约 $1.74\\times10^6\\ \\mathrm m$，求月球的第一宇宙速度。\n解：贴近月面时重力提供向心力：$mg_月=m\\dfrac{v^2}{R}$，$v=\\sqrt{g_月R}=\\sqrt{1.6\\times1.74\\times10^6}\\ \\mathrm{m/s}\\approx1.7\\times10^3\\ \\mathrm{m/s}$，即 $1.7\\ \\mathrm{km/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：飞得高的为什么反而慢",
+     "body": "卫星甲贴近地面飞行。拖动卫星乙，让它的轨道半径从 $1$ 倍地球半径逐渐变大。你会看到：$v$、$\\omega$、$a$ 一起变小，只有周期 $T$ 变长。因为引力随 $r^2$ 减小，它能“拉弯”的速度也跟着变小，由 $G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$ 得 $v=\\sqrt{\\dfrac{GM}{r}}$。拖到 $1$ 倍半径处，速度最大，约 $7.9\\ \\mathrm{km/s}$；拖到约 $6.6$ 倍处，周期正好 $24\\ \\mathrm h$，那就是同步卫星的位置。结论：一个 $r$ 对应唯一的一组 $v$、$\\omega$、$T$、$a$，越高越慢。",
+     "explore": {
+      "kind": "orbit",
+      "mode": "circle",
+      "r1": 1
+     },
+     "check": {
+      "type": "fill",
+      "stem": "卫星甲、乙绕地球做匀速圆周运动，轨道半径之比为 $1:4$，甲的线速度是乙的 ____ 倍",
+      "answer": "2",
+      "verify": "sqrt(4/1)",
+      "explain": "$v=\\sqrt{\\dfrac{GM}{r}}$，$\\dfrac{v_1}{v_2}=\\sqrt{\\dfrac{r_2}{r_1}}=2$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：把赤道上的物体当成卫星",
+     "body": "问题：赤道上静止的物体和同步卫星，谁的向心加速度大？\n\n错误解法：“由 $a=\\dfrac{GM}{r^2}$，物体离地心近，$a$ 大，约为 $9.8\\ \\mathrm{m/s^2}$。”\n错在地面上的物体不是卫星。它除了受引力，还受地面的支持力，引力大部分用来“压”地面，只有很小一部分提供向心力，$a=\\dfrac{GM}{r^2}$ 对它不成立。\n正确比较：两者都随地球转，$\\omega$ 相同，用 $a=\\omega^2r$。同步卫星的 $r$ 约是物体的 $6.6$ 倍，所以同步卫星的向心加速度大，也约为 $6.6$ 倍。\n判断口诀：与地球“同转”的两个比 $\\omega$；同是“只受引力”的两个用 $v=\\sqrt{\\dfrac{GM}{r}}$。",
+     "check": {
+      "type": "choice",
+      "stem": "地球赤道上静止的物体随地球自转的线速度，与静止卫星的线速度相比",
+      "choices": [
+       "两者相等",
+       "物体的较大",
+       "物体的较小",
+       "由物体质量决定"
+      ],
+      "answer": 2,
+      "explain": "两者角速度相同，$v=\\omega r$，物体的转动半径小，线速度小：约 $0.46\\ \\mathrm{km/s}$，而静止卫星约 $3.1\\ \\mathrm{km/s}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "在空间站里过一天",
+     "body": "中国空间站离地约 $400\\ \\mathrm{km}$，速度约 $7.7\\ \\mathrm{km/s}$，大约 $92$ 分钟绕地球一圈。航天员一天能看到十五六次日出。\n\n舱里的水滴会悬在空中。这不是因为没有引力：那里的引力加速度仍有约 $8.7\\ \\mathrm{m/s^2}$。舱和舱里的一切都以同样的加速度绕地心转，引力全部用来提供向心力，彼此之间不再挤压，这叫完全失重。所以在舱里天平、弹簧测力计称重都失灵，要用别的办法测质量，例如测物体在已知力作用下的加速度。\n\n货运飞船送来几吨物资，空间站变重了，轨道会不会降低？不会。$v=\\sqrt{\\dfrac{GM}{r}}$ 里没有卫星的质量，变重后受到的引力和需要的向心力同比例增大。真正让它慢慢降低的是极稀薄的大气阻力，所以要定期点火抬升轨道。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "关于地球的第一宇宙速度 $7.9\\ \\mathrm{km/s}$，下列说法正确的是",
+     "difficulty": 1,
+     "choices": [
+      "它是卫星绕地球做圆周运动的最小速度",
+      "它是发射地球卫星的最小发射速度",
+      "它是同步卫星在轨道上运行的速度",
+      "卫星质量越大，它的数值就越大"
+     ],
+     "answer": 1,
+     "explain": "由 $v=\\sqrt{\\dfrac{GM}{r}}$，$r=R$ 时速度最大，所以 $7.9\\ \\mathrm{km/s}$ 是最大的环绕速度。轨道越高，发射时需要的速度越大，所以它又是最小的发射速度。它与卫星质量无关。"
+    },
+    {
+     "id": "q2",
+     "type": "match",
+     "stem": "把速度和它的含义连起来。",
+     "difficulty": 1,
+     "left": [
+      "$7.9\\ \\mathrm{km/s}$",
+      "$11.2\\ \\mathrm{km/s}$",
+      "$16.7\\ \\mathrm{km/s}$",
+      "$3.1\\ \\mathrm{km/s}$"
+     ],
+     "right": [
+      "从地面发射，能飞出太阳系的最小速度",
+      "地球静止卫星的运行速度",
+      "贴近地面做圆周运动的速度",
+      "从地面发射，能挣脱地球引力的最小速度"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "三个宇宙速度依次对应：绕地球、离开地球、离开太阳系。静止卫星轨道很高，运行速度只有约 $3.1\\ \\mathrm{km/s}$。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "火星表面的重力加速度约为 $3.7\\ \\mathrm{m/s^2}$，半径约为 $3.4\\times10^6\\ \\mathrm m$。火星的第一宇宙速度约为 ____ $\\mathrm{km/s}$（结果保留 2 位有效数字）",
+     "difficulty": 1,
+     "sig": 2,
+     "answer": "3.5",
+     "verify": "sqrt(3.7*3.4e6)/1000",
+     "explain": "$mg=m\\dfrac{v^2}{R}$，$v=\\sqrt{gR}=\\sqrt{3.7\\times3.4\\times10^6}\\ \\mathrm{m/s}\\approx3.5\\times10^3\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q4",
+     "type": "multi",
+     "stem": "（多选）关于地球静止轨道卫星，下列说法正确的是",
+     "difficulty": 2,
+     "choices": [
+      "它只能位于赤道的正上方",
+      "它的线速度小于第一宇宙速度",
+      "质量不同的静止卫星，轨道半径不同",
+      "它可以定点在北京的正上方"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "静止卫星的轨道圆心是地心，又要与地面相对静止，只能在赤道平面内。周期一定，由 $r=\\sqrt[3]{\\dfrac{GMT^2}{4\\pi^2}}$，轨道半径唯一，与质量无关。它的 $r>R$，线速度小于 $7.9\\ \\mathrm{km/s}$。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "空间站绕地球做匀速圆周运动，航天员松手后，水杯悬浮在舱内。原因是",
+     "difficulty": 2,
+     "choices": [
+      "水杯所受的地球引力为零",
+      "水杯受到的引力与离心力平衡",
+      "水杯所受的引力全部用来提供向心力",
+      "舱内气体对水杯的浮力等于重力"
+     ],
+     "answer": 2,
+     "explain": "水杯和空间站以同样的加速度绕地心运动，引力恰好全部充当向心力，不需要舱壁或手再提供支持力，处于完全失重状态。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "空间站离地面的高度为 $400\\ \\mathrm{km}$，地球半径取 $6400\\ \\mathrm{km}$，地面处重力加速度取 $9.8\\ \\mathrm{m/s^2}$。空间站绕地球一圈约需 ____ $\\mathrm{min}$（结果保留 2 位有效数字）",
+     "difficulty": 2,
+     "sig": 2,
+     "answer": "93",
+     "verify": "2*pi*sqrt((6.8e6)^3/(9.8*(6.4e6)^2))/60",
+     "explain": "$G\\dfrac{Mm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$，又 $GM=gR^2$，得 $T=2\\pi\\sqrt{\\dfrac{r^3}{gR^2}}\\approx5.6\\times10^3\\ \\mathrm s\\approx93\\ \\mathrm{min}$。"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "如图，$a$ 是静止在赤道上随地球自转的物体，$b$ 是贴近地面运行的卫星，$c$ 是地球静止卫星。它们的向心加速度大小关系是",
+     "difficulty": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"100\" r=\"36\"/><text x=\"143\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">地球</text><circle cx=\"186\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"178\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">a</text><circle cx=\"150\" cy=\"100\" r=\"43\" stroke-dasharray=\"4 3\"/><circle cx=\"165.58\" cy=\"59.922\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"176\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text><circle cx=\"150\" cy=\"100\" r=\"90\" stroke-dasharray=\"4 3\"/><circle cx=\"224.28\" cy=\"49.182\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"236\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">c</text></svg>",
+     "choices": [
+      "$a_a>a_b>a_c$",
+      "$a_a=a_b>a_c$",
+      "$a_c>a_b>a_a$",
+      "$a_b>a_c>a_a$"
+     ],
+     "answer": 3,
+     "explain": "$b$、$c$ 都是卫星，$a=\\dfrac{GM}{r^2}$，所以 $a_b>a_c$。$a$、$c$ 角速度相同，$a=\\omega^2r$，所以 $a_c>a_a$。合起来 $a_b>a_c>a_a$。$a$ 不是卫星，不能和 $b$ 直接套用同一公式。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "如图，卫星在地球赤道平面内做匀速圆周运动，轨道半径是地球半径的 $2$ 倍，周期为 $4\\ \\mathrm h$。太阳光可看成平行光，且与赤道平面平行。卫星每绕地球一圈，处在地球阴影中的时间约为 ____ $\\mathrm{min}$",
+     "difficulty": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"100\" r=\"32\"/><text x=\"150\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">地球</text><circle cx=\"150\" cy=\"100\" r=\"64\" stroke-dasharray=\"4 3\"/><line x1=\"14\" y1=\"50\" x2=\"62\" y2=\"50\"/><polygon points=\"62,50 55.608,47.146 55.608,52.854\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"14\" y1=\"100\" x2=\"62\" y2=\"100\"/><polygon points=\"62,100 55.608,97.146 55.608,102.85\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"14\" y1=\"150\" x2=\"62\" y2=\"150\"/><polygon points=\"62,150 55.608,147.15 55.608,152.85\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"36\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">太阳光</text><line x1=\"150\" y1=\"68\" x2=\"300\" y2=\"68\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"132\" x2=\"300\" y2=\"132\" stroke-dasharray=\"4 3\"/><circle cx=\"205.42\" cy=\"68\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"205.42\" cy=\"132\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"212\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><text x=\"212\" y=\"147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Q</text><line x1=\"86.64\" y1=\"109\" x2=\"86\" y2=\"99\"/><polygon points=\"86,99 83.56,105.56 89.257,105.2\" fill=\"#1d2320\" stroke=\"none\"/></svg>",
+     "answer": "40",
+     "verify": "4*60*2*asin(1/2)/(2*pi)",
+     "explain": "阴影是地球后方宽为 $2R$ 的带。设阴影边界与轨道的交点为 $P$、$Q$，$\\sin\\alpha=\\dfrac{R}{2R}=\\dfrac12$，$\\alpha=30^\\circ$，弧 $PQ$ 对应的圆心角为 $60^\\circ$。时间为 $\\dfrac{60^\\circ}{360^\\circ}\\times240\\ \\mathrm{min}=40\\ \\mathrm{min}$。"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "地球半径为 $R$，地面处重力加速度为 $g$（不计自转对 $g$ 的影响），自转周期为 $T$。某同步卫星绕地球做匀速圆周运动。",
+     "difficulty": 3,
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 地球的第一宇宙速度为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "g",
+        "R",
+        "T"
+       ],
+       "answer": "sqrt(g*R)",
+       "explain": "贴近地面时 $mg=m\\dfrac{v_1^2}{R}$，$v_1=\\sqrt{gR}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 同步卫星离地面的高度为 ____（可含 $\\pi$，立方根写成 $\\frac13$ 次方）",
+       "answerKind": "expr",
+       "vars": [
+        "g",
+        "R",
+        "T"
+       ],
+       "answer": "(g*R^2*T^2/(4*pi^2))^(1/3)-R",
+       "explain": "$G\\dfrac{Mm}{(R+h)^2}=m\\dfrac{4\\pi^2}{T^2}(R+h)$，$GM=gR^2$，得 $h=\\sqrt[3]{\\dfrac{gR^2T^2}{4\\pi^2}}-R$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 设想地球自转变慢，仍要让卫星与地球自转同步，则同步卫星的",
+       "choices": [
+        "高度增大，线速度减小",
+        "高度增大，线速度增大",
+        "高度减小，线速度增大",
+        "高度减小，线速度减小"
+       ],
+       "answer": 0,
+       "explain": "$T$ 变大，由 $h=\\sqrt[3]{\\dfrac{gR^2T^2}{4\\pi^2}}-R$ 知高度增大；$v=\\sqrt{\\dfrac{GM}{r}}$，$r$ 增大，线速度减小。"
+      }
+     ],
+     "explain": "抓住“引力提供向心力”和 $GM=gR^2$ 两式，就能用地面上的量表示轨道量。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "某卫星在赤道平面内绕地球做匀速圆周运动，绕行方向与地球自转方向相同，周期为 $3\\ \\mathrm h$。地球自转周期取 $24\\ \\mathrm h$。该卫星连续两次经过赤道上同一观测站正上方的时间间隔为 ____ $\\mathrm h$（结果保留 3 位有效数字）",
+     "difficulty": 3,
+     "sig": 3,
+     "answer": "3.43",
+     "verify": "1/(1/3-1/24)",
+     "explain": "观测站也在随地球转动，卫星要比它多转一圈：$\\left(\\dfrac{2\\pi}{3}-\\dfrac{2\\pi}{24}\\right)t=2\\pi$，$t=\\dfrac{24}{7}\\ \\mathrm h\\approx3.43\\ \\mathrm h$，比卫星的周期略长。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某行星的质量是地球的 {pp:d} 倍，半径是地球的 {qq:d} 倍。该行星的第一宇宙速度是地球的 ____ 倍",
+     "vars": {
+      "s": {
+       "choose": [
+        0.5,
+        2,
+        3
+       ]
+      },
+      "qq": {
+       "choose": [
+        0.5,
+        2,
+        4
+       ]
+      }
+     },
+     "let": {
+      "pp": "s^2*qq"
+     },
+     "where": "pp!=1",
+     "answer": "s",
+     "difficulty": 2,
+     "explain": "$v_1=\\sqrt{\\dfrac{GM}{R}}$，比值为 $\\sqrt{\\dfrac{ {pp:d}}{ {qq:d}}}={s:d}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "贴近地面运行的卫星周期约为 $84\\ \\mathrm{min}$。另一颗卫星的轨道半径是地球半径的 {nn:d} 倍，它的周期约为 ____ $\\mathrm{h}$",
+     "vars": {
+      "s": {
+       "choose": [
+        1.5,
+        2,
+        2.5,
+        3
+       ]
+      }
+     },
+     "let": {
+      "nn": "s^2",
+      "TT": "84*s^3/60"
+     },
+     "answer": "TT",
+     "tol": 0.01,
+     "difficulty": 2,
+     "explain": "$T=2\\pi\\sqrt{\\dfrac{r^3}{GM}}$，周期是贴地卫星的 $\\sqrt{ {nn:d}^3}$ 倍，$84\\ \\mathrm{min}=1.4\\ \\mathrm h$，所以 $T={TT:d}\\ \\mathrm h$。"
+    },
+    {
+     "id": "t3",
+     "stem": "卫星在赤道平面内绕地球运行，方向与地球自转相同，周期为 $ {T1:d}\\ \\mathrm{h}$，地球自转周期取 $24\\ \\mathrm{h}$。它连续两次经过赤道上同一地点正上方的时间间隔为 ____ $\\mathrm{h}$（可写成分数）",
+     "vars": {
+      "T1": {
+       "choose": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+       ]
+      }
+     },
+     "let": {
+      "ans": "24*T1/(24-T1)"
+     },
+     "answer": "ans",
+     "difficulty": 3,
+     "explain": "卫星比地面多转一圈：$\\left(\\dfrac{1}{ {T1:d}}-\\dfrac{1}{24}\\right)t=1$，$t={ans:d}\\ \\mathrm h$。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phab07t01",
+   "title": "卫星各量比较",
+   "band": 1,
+   "prereq": [
+    "phab07p04"
+   ],
+   "keywords": [
+    "卫星 线速度 角速度 周期 比较",
+    "同步卫星 近地卫星 赤道物体"
+   ],
+   "method": {
+    "name": "先分清是不是卫星，再用同一个中心天体比轨道半径",
+    "steps": [
+     "认对象：只受引力、绕中心天体做圆周运动的才是卫星；地面上随星球自转的物体不是。",
+     "同是卫星：由 $G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}=m\\omega^2r=m\\dfrac{4\\pi^2}{T^2}r=ma$，写出要比较的量与 $r$ 的关系。",
+     "得 $v\\propto\\dfrac{1}{\\sqrt r}$、$\\omega\\propto\\dfrac{1}{\\sqrt{r^3}}$、$T\\propto\\sqrt{r^3}$、$a\\propto\\dfrac{1}{r^2}$，代入半径之比。",
+     "赤道物体与同步卫星：角速度相同，用 $v=\\omega r$、$a=\\omega^2r$ 比较。",
+     "中心天体不同时，把 $M$ 留在式子里一起比，不能只看 $r$。"
+    ]
+   },
+   "norm": "先写“万有引力提供向心力”，再列原始方程 $G\\dfrac{Mm}{r^2}=\\cdots$，由方程推出比例关系；不要只写“高轨低速”。轨道半径 $r=R+h$ 要写清楚。",
+   "examples": [
+    {
+     "stem": "空间站离地高度约 $400\\ \\mathrm{km}$，地球静止卫星离地高度约 $3.6\\times10^4\\ \\mathrm{km}$，地球半径约 $6400\\ \\mathrm{km}$。比较两者的线速度、角速度、周期和向心加速度，并求线速度之比。",
+     "steps": [
+      "两者都是绕地球运动的卫星，引力提供向心力：$G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}=m\\omega^2r=m\\dfrac{4\\pi^2}{T^2}r=ma$。",
+      "解得 $v=\\sqrt{\\dfrac{GM}{r}}$，$\\omega=\\sqrt{\\dfrac{GM}{r^3}}$，$T=2\\pi\\sqrt{\\dfrac{r^3}{GM}}$，$a=\\dfrac{GM}{r^2}$。",
+      "空间站 $r_1=6800\\ \\mathrm{km}$，静止卫星 $r_2=42400\\ \\mathrm{km}$，$r_1<r_2$，所以空间站的 $v$、$\\omega$、$a$ 都较大，$T$ 较小。",
+      "线速度之比 $\\dfrac{v_1}{v_2}=\\sqrt{\\dfrac{r_2}{r_1}}=\\sqrt{\\dfrac{42400}{6800}}\\approx2.5$。验算：$\\dfrac{7.7}{3.1}\\approx2.5$，与实际相符。"
+     ]
+    },
+    {
+     "stem": "$a$ 是赤道上随地球自转的物体，$b$ 是贴近地面运行的卫星，$c$ 是地球静止卫星，$c$ 的轨道半径是地球半径的 $6.6$ 倍。求 $b$ 与 $a$ 的向心加速度之比。",
+     "steps": [
+      "$a$ 不是卫星，不能和 $b$ 直接比，用 $c$ 作桥梁。",
+      "$b$、$c$ 都是卫星：$a=\\dfrac{GM}{r^2}$，所以 $\\dfrac{a_b}{a_c}=\\left(\\dfrac{6.6R}{R}\\right)^2=6.6^2$。",
+      "$c$、$a$ 角速度相同：$a=\\omega^2r$，所以 $\\dfrac{a_c}{a_a}=\\dfrac{6.6R}{R}=6.6$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：两式相乘，$b$ 与 $a$ 的向心加速度之比约为 ____（结果保留 2 位有效数字）",
+      "sig": 2,
+      "answer": "2.9*10^2",
+      "verify": "6.6^3",
+      "explain": "$\\dfrac{a_b}{a_a}=6.6^2\\times6.6=6.6^3\\approx2.9\\times10^2$。验算：近地卫星约 $9.8\\ \\mathrm{m/s^2}$，赤道物体约 $0.034\\ \\mathrm{m/s^2}$，比值约 $290$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "两颗质量不同的卫星甲、乙绕地球做匀速圆周运动，轨道半径之比为 $1:4$。下列比值正确的是",
+     "choices": [
+      "线速度之比为 $4:1$",
+      "周期之比为 $1:16$",
+      "角速度之比为 $8:1$",
+      "向心加速度之比为 $4:1$"
+     ],
+     "answer": 2,
+     "explain": "$v\\propto r^{-1/2}$，比值 $2:1$；$T\\propto r^{3/2}$，比值 $1:8$；$\\omega\\propto r^{-3/2}$，比值 $8:1$；$a\\propto r^{-2}$，比值 $16:1$。都与卫星质量无关。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）北斗系统中，中圆轨道卫星离地高度约 $2.15\\times10^4\\ \\mathrm{km}$，静止轨道卫星离地高度约 $3.6\\times10^4\\ \\mathrm{km}$，都看成匀速圆周运动。与静止轨道卫星相比，中圆轨道卫星",
+     "choices": [
+      "线速度较大",
+      "周期大于 $24\\ \\mathrm h$",
+      "向心加速度较大",
+      "受到的地球引力一定较大"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "中圆轨道半径较小，所以 $v$、$a$ 较大，周期小于 $24\\ \\mathrm h$。引力 $F=G\\dfrac{Mm}{r^2}$ 还与卫星质量有关，题目没有给质量，不能断定。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）行星 $A$、$B$ 的多颗卫星都做匀速圆周运动。画出卫星线速度的二次方 $v^2$ 与轨道半径的倒数 $\\dfrac1r$ 的关系，得到如图所示的两条过原点的线段，右端点分别对应贴近行星表面运行的卫星。下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"165\" x2=\"295\" y2=\"165\"/><polygon points=\"295,165 288.61,162.15 288.61,167.85\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"18\"/><polygon points=\"50,18 47.146,24.392 52.854,24.392\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"292\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1/r</text><text x=\"28\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">v</text><text x=\"36\" y=\"18\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><line x1=\"50\" y1=\"165\" x2=\"210\" y2=\"45\"/><line x1=\"50\" y1=\"165\" x2=\"210\" y2=\"105\"/><line x1=\"210\" y1=\"45\" x2=\"210\" y2=\"165\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"45\" x2=\"210\" y2=\"45\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"105\" x2=\"210\" y2=\"105\" stroke-dasharray=\"4 3\"/><circle cx=\"210\" cy=\"45\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"210\" cy=\"105\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"222\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"222\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><text x=\"210\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1/R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"44\" y=\"50\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">2b</text><text x=\"44\" y=\"110\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">b</text><text x=\"40\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0</text></svg>",
+     "choices": [
+      "$A$、$B$ 的半径之比为 $1:2$",
+      "$A$、$B$ 的质量之比为 $2:1$",
+      "$A$、$B$ 的第一宇宙速度之比为 $\\sqrt2:1$",
+      "$A$、$B$ 的平均密度之比为 $1:1$"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "由 $v^2=GM\\cdot\\dfrac1r$，斜率为 $GM$，质量之比 $2:1$。两端点横坐标相同，所以半径相等，都是 $R_0$，密度之比等于质量之比 $2:1$。端点的 $v^2$ 之比为 $2:1$，第一宇宙速度之比为 $\\sqrt2:1$。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "木卫一、木卫三绕木星的运动都看成匀速圆周运动。木卫一的轨道半径为 $4.2\\times10^8\\ \\mathrm m$，周期为 $42\\ \\mathrm h$；木卫三的周期是木卫一的 $4$ 倍。引力常量 $G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 木星的质量约为 ____ $\\mathrm{kg}$（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "1.9*10^27",
+       "verify": "4*pi^2*(4.2e8)^3/(6.67e-11*(42*3600)^2)",
+       "explain": "$G\\dfrac{Mm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$，$T=42\\times3600\\ \\mathrm s\\approx1.5\\times10^5\\ \\mathrm s$，$M=\\dfrac{4\\pi^2r^3}{GT^2}\\approx1.9\\times10^{27}\\ \\mathrm{kg}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 木卫三的轨道半径是木卫一的 ____ 倍（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "2.5",
+       "verify": "4^(2/3)",
+       "explain": "$\\dfrac{r_3}{r_1}=\\sqrt[3]{\\left(\\dfrac{T_3}{T_1}\\right)^2}=\\sqrt[3]{16}\\approx2.5$。",
+       "score": 4
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 与木卫一相比，木卫三的线速度和向心加速度",
+       "choices": [
+        "线速度较大，加速度较大",
+        "线速度较大，加速度较小",
+        "线速度较小，加速度较大",
+        "线速度较小，加速度较小"
+       ],
+       "answer": 3,
+       "explain": "木卫三轨道半径较大，由 $v=\\sqrt{\\dfrac{GM}{r}}$、$a=\\dfrac{GM}{r^2}$ 知两者都较小。",
+       "score": 2
+      }
+     ],
+     "explain": "绕同一中心天体，先列引力提供向心力的方程，再用比例关系。"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "multi",
+     "stem": "（多选）如图，一颗卫星绕地球做匀速圆周运动，周期为 $T$，在卫星上观察地球的张角为 $\\theta$（两条视线与地球相切）。地球半径为 $R$，引力常量为 $G$。下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"215\" cy=\"100\" r=\"42\"/><circle cx=\"215\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"219\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><circle cx=\"105.8\" cy=\"100\" r=\"4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"99.8\" y=\"90\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">卫星</text><line x1=\"105.8\" y1=\"100\" x2=\"231.41\" y2=\"152.34\"/><line x1=\"105.8\" y1=\"100\" x2=\"231.41\" y2=\"47.662\"/><line x1=\"105.8\" y1=\"100\" x2=\"215\" y2=\"100\" stroke-dasharray=\"4 3\"/><path d=\"M133.49 88.462 A30 30 0 0 1 133.49 111.54\"/><text x=\"146.8\" y=\"97\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">θ</text><line x1=\"215\" y1=\"100\" x2=\"249.66\" y2=\"123.71\"/><text x=\"239\" y=\"108\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">R</text></svg>",
+     "choices": [
+      "卫星的线速度为 $\\dfrac{2\\pi R}{T\\sin\\frac\\theta2}$",
+      "地球表面的重力加速度为 $\\dfrac{4\\pi^2R}{T^2\\sin^2\\frac\\theta2}$",
+      "地球的平均密度为 $\\dfrac{3\\pi}{GT^2\\sin^3\\frac\\theta2}$",
+      "卫星的轨道越高，张角 $\\theta$ 越大"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "视线与地球相切，$\\sin\\dfrac\\theta2=\\dfrac Rr$，$r=\\dfrac{R}{\\sin\\frac\\theta2}$，$v=\\dfrac{2\\pi r}{T}$，第一项对。$M=\\dfrac{4\\pi^2r^3}{GT^2}$，$g=\\dfrac{GM}{R^2}=\\dfrac{4\\pi^2R}{T^2\\sin^3\\frac\\theta2}$，第二项错。$\\rho=\\dfrac{M}{\\frac43\\pi R^3}=\\dfrac{3\\pi}{GT^2\\sin^3\\frac\\theta2}$，第三项对。$r$ 越大 $\\theta$ 越小，第四项错。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图，卫星 $A$、$B$ 在同一平面内绕地球做匀速圆周运动，绕行方向相同，轨道半径之比为 $1:4$，$A$ 的周期为 $T$。图示时刻两卫星与地心在一条直线上，且在地球同侧，相距最近。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"100\" r=\"9\" fill=\"#1d2320\"/><text x=\"150\" y=\"139\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">地球</text><circle cx=\"150\" cy=\"100\" r=\"23\" stroke-dasharray=\"4 3\"/><circle cx=\"173\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"184\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><circle cx=\"150\" cy=\"100\" r=\"92\" stroke-dasharray=\"4 3\"/><circle cx=\"242\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"253\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><line x1=\"241.4\" y1=\"92\" x2=\"240.8\" y2=\"84\"/><polygon points=\"240.8,84 238.43,90.587 244.12,90.16\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"172.3\" y1=\"94\" x2=\"169\" y2=\"87\"/><polygon points=\"169,87 169.1,91.999 172.79,90.26\" fill=\"#1d2320\" stroke=\"none\"/></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $B$ 的周期为 ____（用 $T$ 表示）",
+       "answerKind": "expr",
+       "vars": [
+        "T"
+       ],
+       "answer": "8*T",
+       "explain": "$\\dfrac{r_A^3}{T^2}=\\dfrac{r_B^3}{T_B^2}$，$T_B=\\sqrt{4^3}\\,T=8T$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 从图示时刻起，至少经过 ____ 时间两卫星再次相距最近（用 $T$ 表示）",
+       "answerKind": "expr",
+       "vars": [
+        "T"
+       ],
+       "answer": "8*T/7",
+       "explain": "$A$ 比 $B$ 多转一圈：$\\left(\\dfrac{2\\pi}{T}-\\dfrac{2\\pi}{8T}\\right)t=2\\pi$，$t=\\dfrac{8T}{7}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 从图示时刻起，至少经过 ____ 时间两卫星第一次相距最远（用 $T$ 表示）",
+       "answerKind": "expr",
+       "vars": [
+        "T"
+       ],
+       "answer": "4*T/7",
+       "explain": "$A$ 比 $B$ 多转半圈：$\\left(\\dfrac{2\\pi}{T}-\\dfrac{2\\pi}{8T}\\right)t'=\\pi$，$t'=\\dfrac{4T}{7}$。",
+       "score": 4
+      }
+     ],
+     "explain": "相距最近、最远的条件写成“角度差等于 $2\\pi$ 或 $\\pi$ 的整数倍”。"
+    }
+   ]
+  },
+  {
+   "id": "phab07t02",
+   "title": "卫星变轨与能量",
+   "band": 2,
+   "prereq": [
+    "phab07p01",
+    "phab07p04",
+    "phab07t01"
+   ],
+   "keywords": [
+    "卫星变轨 问题",
+    "椭圆轨道 变轨 速度比较",
+    "卫星 机械能"
+   ],
+   "method": {
+    "name": "同一点比需要的向心力，不同点比轨道，周期看半长轴",
+    "steps": [
+     "画出各条轨道，标出相切点，写清中心天体。",
+     "在相切点比速度：做离心运动（$G\\dfrac{Mm}{r^2}<m\\dfrac{v^2}{r}$）要加速，做近心运动要减速。所以同一点上，外侧轨道的速度大。",
+     "比加速度：只受引力时 $a=\\dfrac{GM}{r^2}$，同一点的加速度相同，与轨道形状无关。",
+     "同一椭圆上：近处快、远处慢，$v_1r_1=v_2r_2$（只用于近、远端点）；发动机关闭时机械能守恒。",
+     "比周期：$\\dfrac{a^3}{T^2}$ 相同，半长轴大的周期长。",
+     "比机械能：同一卫星，轨道的半长轴越大，机械能越大；加速变轨机械能增加，减速变轨机械能减少。"
+    ]
+   },
+   "norm": "说明“加速”还是“减速”时，要写出引力与所需向心力 $m\\dfrac{v^2}{r}$ 的大小关系。椭圆轨道上除端点外不能用 $v=\\sqrt{\\dfrac{GM}{r}}$。",
+   "examples": [
+    {
+     "stem": "如图，卫星先在圆轨道 $1$ 上运行，在 $P$ 点变轨进入椭圆轨道 $2$，再在 $Q$ 点变轨进入圆轨道 $3$。比较卫星在轨道 $1$、$3$ 上的速度 $v_1$、$v_3$ 和在轨道 $2$ 上经过 $P$、$Q$ 时的速度 $v_{2P}$、$v_{2Q}$，并比较三条轨道的周期。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"165\" cy=\"100\" r=\"8\" fill=\"#1d2320\"/><circle cx=\"165\" cy=\"100\" r=\"28\"/><circle cx=\"165\" cy=\"100\" r=\"88\"/><ellipse cx=\"135\" cy=\"100\" rx=\"58\" ry=\"49.639\" stroke-dasharray=\"4 3\"/><circle cx=\"193\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"204\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><circle cx=\"77\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"66\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Q</text><text x=\"165\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1</text><text x=\"116\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><text x=\"238\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3</text></svg>",
+     "steps": [
+      "$P$ 点：从轨道 $1$ 进入轨道 $2$ 要做离心运动，需要点火加速，所以 $v_{2P}>v_1$。",
+      "两圆轨道：$G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$，$v=\\sqrt{\\dfrac{GM}{r}}$，$r_1<r_3$，所以 $v_1>v_3$。",
+      "$Q$ 点：从轨道 $2$ 进入轨道 $3$ 又要做离心运动，再次加速，所以 $v_3>v_{2Q}$。",
+      "综合得 $v_{2P}>v_1>v_3>v_{2Q}$。",
+      "三条轨道的半长轴依次增大，由 $\\dfrac{a^3}{T^2}=k$，$T_1<T_2<T_3$。"
+     ]
+    },
+    {
+     "stem": "探测器在半径为 $3R$ 的圆轨道上绕月球运行（$R$ 为月球半径），在某点减速后进入椭圆轨道，近月点恰好贴近月面。已知贴近月面的圆轨道周期为 $T_0=1.8\\ \\mathrm h$，求探测器从减速点运动到近月点的时间。",
+     "steps": [
+      "减速点是椭圆的远月点，到月心的距离为 $3R$；近月点到月心的距离为 $R$。",
+      "椭圆的半长轴 $a=\\dfrac{3R+R}{2}=2R$。",
+      "由开普勒第三定律 $\\dfrac{(2R)^3}{T^2}=\\dfrac{R^3}{T_0^2}$，得 $T=2\\sqrt2\\,T_0$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：从远月点到近月点历时半个周期，约为 ____ $\\mathrm h$（结果保留 2 位有效数字）",
+      "sig": 2,
+      "answer": "2.5",
+      "verify": "2*sqrt(2)*1.8/2",
+      "explain": "$t=\\dfrac T2=\\sqrt2\\,T_0\\approx1.41\\times1.8\\ \\mathrm h\\approx2.5\\ \\mathrm h$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "如图，卫星由圆轨道 $1$ 经椭圆轨道 $2$ 转移到圆轨道 $3$，$P$、$Q$ 是相切点。下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"165\" cy=\"100\" r=\"8\" fill=\"#1d2320\"/><circle cx=\"165\" cy=\"100\" r=\"28\"/><circle cx=\"165\" cy=\"100\" r=\"88\"/><ellipse cx=\"135\" cy=\"100\" rx=\"58\" ry=\"49.639\" stroke-dasharray=\"4 3\"/><circle cx=\"193\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"204\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><circle cx=\"77\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"66\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Q</text><text x=\"165\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1</text><text x=\"116\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><text x=\"238\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3</text></svg>",
+     "choices": [
+      "卫星从轨道 $2$ 进入轨道 $3$，需要在 $Q$ 点减速",
+      "卫星在轨道 $2$ 上经过 $P$ 点的速度大于在轨道 $3$ 上的速度",
+      "卫星在轨道 $1$ 上经过 $P$ 点的加速度小于在轨道 $2$ 上经过 $P$ 点的加速度",
+      "卫星在轨道 $2$ 上运行的周期大于在轨道 $3$ 上运行的周期"
+     ],
+     "answer": 1,
+     "explain": "$P$ 点加速后 $v_{2P}>v_1$，又 $v_1>v_3$，所以 $v_{2P}>v_3$。$Q$ 点要做离心运动，需加速。同一点 $a=\\dfrac{GM}{r^2}$ 相同。轨道 $2$ 的半长轴小于轨道 $3$ 的半径，周期较小。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "货运飞船与空间站在同一圆轨道上，飞船在后方。要追上空间站并对接，飞船可行的做法是",
+     "choices": [
+      "直接沿轨道切线方向加速追上去",
+      "先加速升到较高轨道，再减速回到原轨道",
+      "先减速降到较低轨道，再加速回到原轨道",
+      "保持发动机关闭，在原轨道上等待"
+     ],
+     "answer": 2,
+     "explain": "同一轨道上直接加速会做离心运动，升到更高的轨道，反而变慢。先减速进入低轨道，周期变短，角速度变大，能追近空间站；再加速回到原轨道对接。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "低轨道卫星受稀薄大气阻力作用，轨道半径缓慢减小，每一圈仍可看成匀速圆周运动。在此过程中，卫星的",
+     "choices": [
+      "动能减小，机械能减小",
+      "动能增大，机械能减小",
+      "动能增大，机械能不变",
+      "动能减小，机械能不变"
+     ],
+     "answer": 1,
+     "explain": "$E_k=\\dfrac12mv^2=\\dfrac{GMm}{2r}$，$r$ 减小，动能增大。阻力做负功，机械能减小。引力做的正功一部分用来增加动能，另一部分克服阻力做功，所以引力势能减少得更多。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）如图（图中大黑点表示月球），探测器到达月球附近后，在 $P$ 点第一次制动进入椭圆轨道 Ⅰ，以后经过 $P$ 点时再制动，依次进入椭圆轨道 Ⅱ 和圆轨道 Ⅲ。下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"100\" r=\"9\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"90\" cy=\"100\" r=\"26\"/><ellipse cx=\"114\" cy=\"100\" rx=\"50\" ry=\"43.863\"/><ellipse cx=\"174\" cy=\"100\" rx=\"110\" ry=\"71.021\"/><circle cx=\"64\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"52\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><text x=\"250\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Ⅰ</text><text x=\"150\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">Ⅱ</text><text x=\"112\" y=\"83\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">Ⅲ</text></svg>",
+     "choices": [
+      "探测器在轨道 Ⅰ 上的机械能最小",
+      "探测器在轨道 Ⅲ 上运行的周期最短",
+      "探测器在轨道 Ⅰ 上经过 $P$ 点时的速度大于在轨道 Ⅲ 上的速度",
+      "探测器在三条轨道上经过 $P$ 点时的加速度依次增大"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "每次在 $P$ 点减速，速度依次变小，机械能依次减少，轨道 Ⅰ 上最大。轨道 Ⅲ 的半长轴最小，周期最短。$P$ 点到月心的距离不变，加速度 $\\dfrac{GM}{r^2}$ 相同。"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "质量为 $m$ 的卫星绕质量为 $M$ 的地球运动。以无穷远处引力势能为零，卫星到地心距离为 $r$ 时，引力势能 $E_p=-\\dfrac{GMm}{r}$。引力常量为 $G$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 卫星在半径为 $r$ 的圆轨道上运行时，动能为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "m",
+        "r"
+       ],
+       "answer": "G*M*m/(2*r)",
+       "explain": "$G\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$，$E_k=\\dfrac12mv^2=\\dfrac{GMm}{2r}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 卫星在该轨道上的机械能为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "m",
+        "r"
+       ],
+       "answer": "-G*M*m/(2*r)",
+       "explain": "$E=E_k+E_p=\\dfrac{GMm}{2r}-\\dfrac{GMm}{r}=-\\dfrac{GMm}{2r}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 通过变轨使圆轨道半径由 $r$ 变为 $2r$，不计卫星质量变化，发动机至少要对卫星做功 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "m",
+        "r"
+       ],
+       "answer": "G*M*m/(4*r)",
+       "explain": "$W=E_2-E_1=-\\dfrac{GMm}{4r}-\\left(-\\dfrac{GMm}{2r}\\right)=\\dfrac{GMm}{4r}$。半径变大后动能减小，但势能增加得更多。",
+       "score": 4
+      }
+     ],
+     "explain": "圆轨道的动能、势能、机械能都只由轨道半径决定，发动机做的功等于机械能的增加量。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图，卫星沿椭圆轨道绕地球运行，近地点 $A$ 到地心的距离为 $r_0$，远地点 $B$ 到地心的距离为 $3r_0$。地球质量为 $M$，引力常量为 $G$。以无穷远处引力势能为零，质量为 $m$ 的卫星在距地心 $r$ 处的引力势能为 $-\\dfrac{GMm}{r}$。",
+     "svg": "<svg viewBox=\"0 0 300 190\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"100\" r=\"8\" fill=\"#1d2320\" stroke=\"none\"/><ellipse cx=\"146\" cy=\"100\" rx=\"72\" ry=\"62.354\"/><circle cx=\"74\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"62\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><circle cx=\"218\" cy=\"100\" r=\"3.2\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"230\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><line x1=\"74\" y1=\"100\" x2=\"218\" y2=\"100\" stroke-dasharray=\"4 3\"/><text x=\"92\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">r<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"167.6\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3r<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"112\" y=\"124\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">地球</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 卫星在椭圆轨道上运行的周期为 ____（可含 $\\pi$）",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "r_0"
+       ],
+       "answer": "2*pi*sqrt(8*r_0^3/(G*M))",
+       "explain": "半长轴 $a=\\dfrac{r_0+3r_0}{2}=2r_0$。半径为 $a$ 的圆轨道周期 $T=2\\pi\\sqrt{\\dfrac{a^3}{GM}}$，由开普勒第三定律，椭圆轨道周期与它相同，$T=2\\pi\\sqrt{\\dfrac{8r_0^3}{GM}}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 卫星经过远地点 $B$ 时的速度大小为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "r_0"
+       ],
+       "answer": "sqrt(G*M/(6*r_0))",
+       "explain": "面积定律：$v_Ar_0=v_B\\cdot3r_0$，$v_A=3v_B$。机械能守恒：$\\dfrac12mv_A^2-\\dfrac{GMm}{r_0}=\\dfrac12mv_B^2-\\dfrac{GMm}{3r_0}$。联立得 $4v_B^2=\\dfrac{2GM}{3r_0}$，$v_B=\\sqrt{\\dfrac{GM}{6r_0}}$。",
+       "score": 6
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 要在 $B$ 点变轨进入半径为 $3r_0$ 的圆轨道，卫星的速度应增加 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "M",
+        "r_0"
+       ],
+       "answer": "sqrt(G*M/(3*r_0))-sqrt(G*M/(6*r_0))",
+       "explain": "圆轨道的速度 $v_3=\\sqrt{\\dfrac{GM}{3r_0}}$，所以 $\\Delta v=\\sqrt{\\dfrac{GM}{3r_0}}-\\sqrt{\\dfrac{GM}{6r_0}}$，大于零，需要加速。",
+       "score": 4
+      }
+     ],
+     "explain": "椭圆轨道端点的速度由“面积定律＋机械能守恒”两式联立求出，不能套圆轨道公式。"
+    }
+   ]
+  },
+  {
+   "id": "phab07t03",
+   "title": "双星与多星",
+   "band": 3,
+   "prereq": [
+    "phab07p03",
+    "phab07t01"
+   ],
+   "keywords": [
+    "双星模型 万有引力",
+    "三星 四星 模型"
+   ],
+   "method": {
+    "name": "找共同圆心，用同一角速度，每颗星各列一个向心力方程",
+    "steps": [
+     "画出各星的位置，标出共同的圆心 $O$ 和每颗星的转动半径。注意：引力公式里用两星距离 $L$，向心力公式里用转动半径 $r$，两者不同。",
+     "写相同量：角速度、周期相同；双星的向心力大小相同（互为相互作用力）。",
+     "双星：$G\\dfrac{m_1m_2}{L^2}=m_1\\omega^2r_1=m_2\\omega^2r_2$，且 $r_1+r_2=L$。",
+     "由此得 $m_1r_1=m_2r_2$（质量大的离圆心近），$m_1+m_2=\\dfrac{\\omega^2L^3}{G}=\\dfrac{4\\pi^2L^3}{GT^2}$。",
+     "多星：对其中一颗星求其他各星引力的矢量和，令它指向圆心、提供向心力。",
+     "检验：合力方向是否指向圆心，单位和特殊情形是否合理。"
+    ]
+   },
+   "norm": "两颗星分别列方程，写明“$L=r_1+r_2$”。不能把 $L$ 当成转动半径，也不能把其中一颗当作静止的中心天体。",
+   "examples": [
+    {
+     "stem": "两颗恒星组成双星，绕连线上某点做匀速圆周运动，质量分别为 $m_1$、$m_2$，相距 $L$，引力常量为 $G$。求它们的转动半径和周期。",
+     "steps": [
+      "两星始终与圆心共线，角速度 $\\omega$ 相同，相互的引力提供各自的向心力。",
+      "对 $m_1$：$G\\dfrac{m_1m_2}{L^2}=m_1\\omega^2r_1$；对 $m_2$：$G\\dfrac{m_1m_2}{L^2}=m_2\\omega^2r_2$。",
+      "两式比较得 $m_1r_1=m_2r_2$，又 $r_1+r_2=L$，所以 $r_1=\\dfrac{m_2}{m_1+m_2}L$，$r_2=\\dfrac{m_1}{m_1+m_2}L$。",
+      "把 $r_1$ 代入第一式：$\\dfrac{Gm_2}{L^2}=\\omega^2\\dfrac{m_2L}{m_1+m_2}$，$\\omega^2=\\dfrac{G(m_1+m_2)}{L^3}$。",
+      "周期 $T=\\dfrac{2\\pi}{\\omega}=2\\pi\\sqrt{\\dfrac{L^3}{G(m_1+m_2)}}$。验算：$m_2\\ll m_1$ 时退回到行星绕恒星的公式。"
+     ]
+    },
+    {
+     "stem": "如图，三颗质量都为 $m$ 的星排成一条直线，相邻两星相距 $L$，外侧两颗绕中间一颗做匀速圆周运动。引力常量为 $G$，求运动周期。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"100\" r=\"85\" stroke-dasharray=\"4 3\"/><line x1=\"75\" y1=\"100\" x2=\"245\" y2=\"100\" stroke-dasharray=\"4 3\"/><circle cx=\"75\" cy=\"100\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"245\" cy=\"100\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"117\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><text x=\"203\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><text x=\"62\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text><text x=\"160\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text><text x=\"259\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text></svg>",
+     "steps": [
+      "取外侧一颗星。它受中间星的引力 $F_1=G\\dfrac{m^2}{L^2}$，受另一侧星的引力 $F_2=G\\dfrac{m^2}{(2L)^2}$，方向都指向圆心。",
+      "合力 $F=F_1+F_2=\\dfrac{5Gm^2}{4L^2}$，提供向心力，转动半径为 $L$。",
+      "$\\dfrac{5Gm^2}{4L^2}=m\\dfrac{4\\pi^2}{T^2}L$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：解出周期 $T=$ ____（可含 $\\pi$）",
+      "answerKind": "expr",
+      "vars": [
+       "G",
+       "m",
+       "L"
+      ],
+      "answer": "4*pi*sqrt(L^3/(5*G*m))",
+      "explain": "$T^2=\\dfrac{16\\pi^2L^3}{5Gm}$，$T=4\\pi\\sqrt{\\dfrac{L^3}{5Gm}}$。中间的星受力平衡，静止不动。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "如图，恒星 $A$、$B$ 组成双星，绕 $O$ 点做匀速圆周运动，$A$ 的质量是 $B$ 的 $3$ 倍。下列关于 $A$、$B$ 的比值正确的是",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"100\" r=\"30\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"100\" r=\"90\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"100\" x2=\"250\" y2=\"100\" stroke-dasharray=\"4 3\"/><circle cx=\"130\" cy=\"100\" r=\"7\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"250\" cy=\"100\" r=\"4.5\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><text x=\"116\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"264\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text></svg>",
+     "choices": [
+      "角速度之比为 $1:3$",
+      "动能之比为 $1:3$",
+      "线速度之比为 $3:1$",
+      "向心力之比为 $3:1$"
+     ],
+     "answer": 1,
+     "explain": "两星角速度相同，向心力大小相同，由 $m_A\\omega^2r_A=m_B\\omega^2r_B$ 得 $r_A:r_B=1:3$，线速度之比 $1:3$。动能之比为 $\\dfrac{3\\times1^2}{1\\times3^2}=\\dfrac13$。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "双星系统演化过程中，两星的总质量变为原来的 $2$ 倍，两星距离变为原来的 $2$ 倍，仍做匀速圆周运动。周期变为原来的",
+     "choices": [
+      "$1$ 倍",
+      "$\\sqrt2$ 倍",
+      "$2$ 倍",
+      "$4$ 倍"
+     ],
+     "answer": 2,
+     "explain": "$T=2\\pi\\sqrt{\\dfrac{L^3}{G(m_1+m_2)}}$，$\\dfrac{T_2}{T_1}=\\sqrt{\\dfrac{2^3}{2}}=2$。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）观测到一对双星 $A$、$B$ 绕连线上一点做匀速圆周运动，测得运动周期 $T$、两星间距 $L$ 和两星线速度大小之比 $v_A:v_B=k$。已知引力常量 $G$，由此可以求出",
+     "choices": [
+      "两星各自的质量",
+      "两星各自的平均密度",
+      "两星各自的向心加速度",
+      "两星各自的自转周期"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "角速度相同，$r_A:r_B=v_A:v_B=k$，又 $r_A+r_B=L$，可求出 $r_A$、$r_B$，再由 $a=\\dfrac{4\\pi^2}{T^2}r$ 求加速度。总质量 $\\dfrac{4\\pi^2L^3}{GT^2}$ 与质量之比 $m_A:m_B=1:k$ 联立得各自质量。不知道星的半径，求不出密度；自转周期与公转无必然联系。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "恒星 $A$、$B$ 组成双星，相距 $1.5\\times10^{11}\\ \\mathrm m$，运动周期为 $1.6\\times10^7\\ \\mathrm s$，$A$、$B$ 到共同圆心的距离之比为 $1:3$。$G=6.67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 两星的总质量约为 ____ $\\mathrm{kg}$（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "7.8*10^30",
+       "verify": "4*pi^2*(1.5e11)^3/(6.67e-11*(1.6e7)^2)",
+       "explain": "$G\\dfrac{m_Am_B}{L^2}=m_A\\dfrac{4\\pi^2}{T^2}r_A=m_B\\dfrac{4\\pi^2}{T^2}r_B$，两式消去后相加得 $m_A+m_B=\\dfrac{4\\pi^2L^3}{GT^2}\\approx7.8\\times10^{30}\\ \\mathrm{kg}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $A$ 的质量约为 ____ $\\mathrm{kg}$（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "5.9*10^30",
+       "verify": "3/4*4*pi^2*(1.5e11)^3/(6.67e-11*(1.6e7)^2)",
+       "explain": "$m_Ar_A=m_Br_B$，$m_A:m_B=3:1$，$m_A=\\dfrac34(m_A+m_B)\\approx5.9\\times10^{30}\\ \\mathrm{kg}$，约为太阳质量的 $3$ 倍。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $A$ 的线速度约为 ____ $\\mathrm{km/s}$（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "15",
+       "verify": "2*pi*1.5e11/4/1.6e7/1000",
+       "explain": "$r_A=\\dfrac L4=3.75\\times10^{10}\\ \\mathrm m$，$v_A=\\dfrac{2\\pi r_A}{T}\\approx1.5\\times10^4\\ \\mathrm{m/s}=15\\ \\mathrm{km/s}$。",
+       "score": 3
+      }
+     ],
+     "explain": "由总质量公式和质量之比，就能把两颗星分别“称”出来。"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "如图，可见星 $A$ 与看不见的暗星 $B$ 组成双星，绕 $O$ 点做匀速圆周运动。观测得到 $A$ 的线速度大小为 $v$、周期为 $T$。设 $A$、$B$ 的质量分别为 $m_1$、$m_2$，引力常量为 $G$，则它们满足",
+     "svg": "<svg viewBox=\"0 0 300 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"140\" cy=\"100\" r=\"75\" stroke-dasharray=\"4 3\"/><circle cx=\"140\" cy=\"100\" r=\"42\" stroke-dasharray=\"4 3\"/><line x1=\"65\" y1=\"100\" x2=\"182\" y2=\"100\" stroke-dasharray=\"4 3\"/><circle cx=\"65\" cy=\"100\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"140\" cy=\"100\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"140\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><circle cx=\"182\" cy=\"100\" r=\"6\" fill=\"#fff\"/><text x=\"199\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><text x=\"50\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><line x1=\"65\" y1=\"100\" x2=\"65\" y2=\"150\"/><polygon points=\"65,150 67.854,143.61 62.146,143.61\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"54\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">v</text></svg>",
+     "choices": [
+      "$\\dfrac{m_2^3}{(m_1+m_2)^2}=\\dfrac{v^3T}{\\pi G}$",
+      "$\\dfrac{m_2^2}{m_1+m_2}=\\dfrac{v^3T}{2\\pi G}$",
+      "$\\dfrac{m_1^3}{(m_1+m_2)^2}=\\dfrac{v^3T}{2\\pi G}$",
+      "$\\dfrac{m_2^3}{(m_1+m_2)^2}=\\dfrac{v^3T}{2\\pi G}$"
+     ],
+     "answer": 3,
+     "explain": "$A$ 的转动半径 $r_1=\\dfrac{vT}{2\\pi}$。由 $m_1r_1=m_2r_2$，两星距离 $L=r_1+r_2=\\dfrac{m_1+m_2}{m_2}r_1$。对 $A$：$G\\dfrac{m_1m_2}{L^2}=m_1\\dfrac{v^2}{r_1}$，代入得 $\\dfrac{Gm_2^3}{(m_1+m_2)^2}=v^2r_1=\\dfrac{v^3T}{2\\pi}$。天文学家就用这个式子估计黑洞的质量。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图，三颗质量都为 $m$ 的星位于边长为 $L$ 的等边三角形的三个顶点，绕三角形的中心 $O$ 做匀速圆周运动。引力常量为 $G$，不计其他天体的影响。",
+     "svg": "<svg viewBox=\"0 0 320 215\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"112\" r=\"75.056\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"36.944\" x2=\"95\" y2=\"149.53\"/><line x1=\"95\" y1=\"149.53\" x2=\"225\" y2=\"149.53\"/><line x1=\"225\" y1=\"149.53\" x2=\"160\" y2=\"36.944\"/><circle cx=\"160\" cy=\"36.944\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"95\" cy=\"149.53\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"225\" cy=\"149.53\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"160\" cy=\"112\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"172\" y=\"117\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">O</text><text x=\"160\" y=\"169.53\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><text x=\"176\" y=\"32.944\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text><text x=\"80\" y=\"157.53\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text><text x=\"241\" y=\"157.53\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">m</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 每颗星受到的合力大小为 ____",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "m",
+        "L"
+       ],
+       "answer": "sqrt(3)*G*m^2/L^2",
+       "explain": "另两颗星的引力各为 $G\\dfrac{m^2}{L^2}$，夹角 $60^\\circ$，合力 $F=2G\\dfrac{m^2}{L^2}\\cos30^\\circ=\\dfrac{\\sqrt3Gm^2}{L^2}$，指向 $O$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 三颗星运动的周期为 ____（可含 $\\pi$）",
+       "answerKind": "expr",
+       "vars": [
+        "G",
+        "m",
+        "L"
+       ],
+       "answer": "2*pi*sqrt(L^3/(3*G*m))",
+       "explain": "转动半径 $r=\\dfrac{L}{2\\cos30^\\circ}=\\dfrac{L}{\\sqrt3}$。$\\dfrac{\\sqrt3Gm^2}{L^2}=m\\dfrac{4\\pi^2}{T^2}\\cdot\\dfrac{L}{\\sqrt3}$，得 $T=2\\pi\\sqrt{\\dfrac{L^3}{3Gm}}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若三颗同样的星改为排成一条直线，外侧两颗绕中间一颗运动，周期与上面相同，则相邻两星的距离是 $L$ 的 ____ 倍（结果保留 2 位有效数字）",
+       "sig": 2,
+       "answer": "0.75",
+       "verify": "(5/12)^(1/3)",
+       "explain": "设相邻距离为 $d$：$G\\dfrac{m^2}{d^2}+G\\dfrac{m^2}{(2d)^2}=m\\dfrac{4\\pi^2}{T^2}d$，得 $\\dfrac{4\\pi^2}{T^2}=\\dfrac{5Gm}{4d^3}$。又由上问 $\\dfrac{4\\pi^2}{T^2}=\\dfrac{3Gm}{L^3}$，所以 $\\dfrac dL=\\sqrt[3]{\\dfrac{5}{12}}\\approx0.75$。",
+       "score": 5
+      }
+     ],
+     "explain": "先求合力（矢量和），再找转动半径，两者都不是简单的 $L$。"
+    }
+   ]
+  }
+ ]
+}

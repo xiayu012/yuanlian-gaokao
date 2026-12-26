@@ -1,0 +1,1361 @@
+{
+ "unit": "ph8a03",
+ "points": [
+  {
+   "id": "ph8a03p01",
+   "title": "温度与温度计",
+   "prereq": [],
+   "keywords": [
+    "温度计的使用",
+    "摄氏温度 体温计"
+   ],
+   "lesson": "“冷”“热”是人的感觉，靠不住：一只手先放热水、一只手先放冷水，再同时放进温水，两只手的感觉不一样。物体的冷热程度用**温度**表示，要用温度计测量。\n\n常用液体温度计利用液体**热胀冷缩**的规律工作：玻璃泡里的液体受热膨胀，细管中的液柱变长。\n\n摄氏温度这样规定：标准大气压下，冰水混合物的温度定为 $0\\ ^\\circ\\mathrm{C}$，沸水的温度定为 $100\\ ^\\circ\\mathrm{C}$，中间分成 100 等份，每份 $1\\ ^\\circ\\mathrm{C}$。$-5\\ ^\\circ\\mathrm{C}$ 读作“负 5 摄氏度”或“零下 5 摄氏度”。\n\n使用前先估计温度，看清量程和分度值。测量时，玻璃泡全部浸入液体，不碰容器底和壁；等示数稳定再读；读数时玻璃泡留在液体中，视线与液柱的液面相平。\n\n体温计量程为 $35\\sim42\\ ^\\circ\\mathrm{C}$，分度值为 $0.1\\ ^\\circ\\mathrm{C}$。玻璃泡上方有一段很细的缩口，离开人体后液柱不会自动退回，可以取出来读，再用之前要甩一甩。\n\n**例** 某地中午气温为 $3\\ ^\\circ\\mathrm{C}$，夜里降到 $-9\\ ^\\circ\\mathrm{C}$，气温降低了多少？\n\n解：从 $3\\ ^\\circ\\mathrm{C}$ 降到 $0\\ ^\\circ\\mathrm{C}$ 是 $3\\ ^\\circ\\mathrm{C}$，再降到 $-9\\ ^\\circ\\mathrm{C}$ 又是 $9\\ ^\\circ\\mathrm{C}$，共降低 $3\\ ^\\circ\\mathrm{C}-(-9\\ ^\\circ\\mathrm{C})=12\\ ^\\circ\\mathrm{C}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：刻度不准的温度计还能用吗",
+     "body": "图中横轴 $x$ 是真实温度，纵轴 $y$ 是这支温度计的示数，单位都是 $^\\circ\\mathrm{C}$。橙色线是准确的温度计，示数和真实温度处处相等。$l$ 是它放在冰水混合物中的示数，$h$ 是放在沸水中的示数。拖动 $l$ 和 $h$，你会看到蓝线的两端移动，中间仍是直线，因为管子粗细均匀，液柱随温度均匀变长。所以只要知道两端对应的示数，中间任何一个示数都能按比例换算成真实温度：示数每变化 $\\dfrac{h-l}{100}$ 个刻度，真实温度变化 $1\\ ^\\circ\\mathrm{C}$。两线相交的地方，示数恰好是准的。结论：刻度均匀但不准的温度计，可以用两个固定点来校正。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "(h-l)/100*x+l"
+       },
+       {
+        "f": "x"
+       }
+      ],
+      "params": {
+       "l": [
+        -5,
+        10,
+        1,
+        4
+       ],
+       "h": [
+        85,
+        105,
+        1,
+        94
+       ]
+      },
+      "x": [
+       0,
+       100
+      ],
+      "y": [
+       -10,
+       110
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "一支刻度均匀的温度计，在冰水混合物中示数为 $4\\ ^\\circ\\mathrm{C}$，在标准大气压下的沸水中示数为 $94\\ ^\\circ\\mathrm{C}$。当它的示数为 $49\\ ^\\circ\\mathrm{C}$ 时，真实温度为 ____ ℃",
+      "answer": "50",
+      "verify": "(49-4)/(94-4)*100",
+      "explain": "示数从 4 到 94 共 90 格，对应 $100\\ ^\\circ\\mathrm{C}$。$49-4=45$ 格，正好一半，对应 $50\\ ^\\circ\\mathrm{C}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：把温度计拿出来看得更清楚",
+     "body": "一位同学测热水温度：把温度计插到杯底，几秒钟后取出来，举到眼前读数。\n\n他错了三处。\n\n玻璃泡碰到杯底：量的是杯底和水之间的某个温度，不是水温。应当悬在水中，全部浸没。\n\n没等稳定就读：液体吸热膨胀需要时间，液柱还在上升，读出的值偏低。\n\n取出来读：离开热水后，玻璃泡很快被空气冷却，液柱下降，读数偏低。应当留在水里读。\n\n为什么体温计可以取出来？因为它有缩口，水银柱离开人体后在缩口处断开，退不回去。普通温度计没有这个结构。\n\n避免的办法：记住“泡全浸、不碰壁、等稳定、留在里面平着看”。",
+     "check": {
+      "type": "choice",
+      "stem": "用普通温度计测热水的温度，把温度计从热水中取出后再读数，读出的温度比水的实际温度",
+      "choices": [
+       "相同",
+       "偏低",
+       "偏高",
+       "忽高忽低"
+      ],
+      "answer": 1,
+      "explain": "普通温度计没有缩口，离开热水后玻璃泡放热降温，液柱下降，读数偏低。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步读对温度计",
+     "body": "第一步，看清零刻度线在哪里。液面在 0 的上方，是零上温度；在 0 的下方，是零下温度。\n\n第二步，算分度值。找相邻两个有数字的刻线，用数值之差除以中间的格数。例如 $0$ 和 $10$ 之间有 10 小格，每格就是 $1\\ ^\\circ\\mathrm{C}$；如果是 5 小格，每格就是 $2\\ ^\\circ\\mathrm{C}$。\n\n第三步，从 0 向液面方向数。零上往上数，零下往下数。例如液面在 0 下方第 7 格，分度值 $1\\ ^\\circ\\mathrm{C}$，读作 $-7\\ ^\\circ\\mathrm{C}$。最常见的错误，是在零下部分还从下往上数，把 $-7$ 读成 $-13$。\n\n体温计分度值是 $0.1\\ ^\\circ\\mathrm{C}$，在 $37$ 和 $38$ 之间有 10 小格，液柱停在 $37$ 上方第 4 格，读作 $37.4\\ ^\\circ\\mathrm{C}$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把物体或环境和它的温度连起来",
+     "left": [
+      "健康成年人的腋下体温",
+      "人感觉舒适的室温",
+      "家用冰箱的冷冻室",
+      "标准大气压下的冰水混合物"
+     ],
+     "right": [
+      "约 $37\\ ^\\circ\\mathrm{C}$",
+      "约 $24\\ ^\\circ\\mathrm{C}$",
+      "$0\\ ^\\circ\\mathrm{C}$",
+      "约 $-18\\ ^\\circ\\mathrm{C}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3,
+      2
+     ],
+     "explain": "记住几个常见温度，就能估测其他温度：体温约 $37\\ ^\\circ\\mathrm{C}$，舒适室温约 $24\\ ^\\circ\\mathrm{C}$，冷冻室约 $-18\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "如图所示，温度计的示数为 ____ ℃",
+     "answer": "-8",
+     "verify": "-8",
+     "explain": "相邻两条长刻线相差 $10\\ ^\\circ\\mathrm{C}$，中间有 10 小格，分度值为 $1\\ ^\\circ\\mathrm{C}$。液面在 $0$ 的下方第 8 格，所以是 $-8\\ ^\\circ\\mathrm{C}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 224\"><rect x=\"116\" y=\"8\" width=\"86\" height=\"188\" fill=\"#fbfaf5\" stroke=\"#1d2320\" stroke-width=\"1.2\" rx=\"10\"/><rect x=\"146\" y=\"12\" width=\"8\" height=\"184\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\" rx=\"4\"/><rect x=\"147.4\" y=\"134\" width=\"5.2\" height=\"72\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><circle cx=\"150\" cy=\"208\" r=\"11\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"155\" y1=\"182\" x2=\"171\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"175\" y=\"186\" font-size=\"11\" text-anchor=\"start\" fill=\"#1d2320\">−20</text><line x1=\"155\" y1=\"178\" x2=\"162\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"174\" x2=\"162\" y2=\"174\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"170\" x2=\"162\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"166\" x2=\"162\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"162\" x2=\"166\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"158\" x2=\"162\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"154\" x2=\"162\" y2=\"154\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"150\" x2=\"162\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"146\" x2=\"162\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"142\" x2=\"171\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"175\" y=\"146\" font-size=\"11\" text-anchor=\"start\" fill=\"#1d2320\">−10</text><line x1=\"155\" y1=\"138\" x2=\"162\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"134\" x2=\"162\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"130\" x2=\"162\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"126\" x2=\"162\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"122\" x2=\"166\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"118\" x2=\"162\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"114\" x2=\"162\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"110\" x2=\"162\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"106\" x2=\"162\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"102\" x2=\"171\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"175\" y=\"106\" font-size=\"11\" text-anchor=\"start\" fill=\"#1d2320\">0</text><line x1=\"155\" y1=\"98\" x2=\"162\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"94\" x2=\"162\" y2=\"94\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"90\" x2=\"162\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"86\" x2=\"162\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"82\" x2=\"166\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"78\" x2=\"162\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"74\" x2=\"162\" y2=\"74\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"70\" x2=\"162\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"66\" x2=\"162\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"62\" x2=\"171\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"175\" y=\"66\" font-size=\"11\" text-anchor=\"start\" fill=\"#1d2320\">10</text><line x1=\"155\" y1=\"58\" x2=\"162\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"54\" x2=\"162\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"50\" x2=\"162\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"46\" x2=\"162\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"42\" x2=\"166\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"38\" x2=\"162\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"34\" x2=\"162\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"30\" x2=\"162\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"26\" x2=\"162\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"155\" y1=\"22\" x2=\"171\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"175\" y=\"26\" font-size=\"11\" text-anchor=\"start\" fill=\"#1d2320\">20</text><text x=\"130\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">℃</text></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法",
+     "statements": [
+      "常用的液体温度计是利用液体热胀冷缩的规律工作的",
+      "用温度计测水温时，玻璃泡应当紧贴容器底部",
+      "水银体温计可以离开人体后再读数"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "玻璃泡碰到容器底，测得的就不是水的温度。体温计有缩口，离开人体后水银柱不会自动退回，所以可以取出来读。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用温度计测量烧杯中热水的温度，四种放置方法如图所示，其中正确的是",
+     "choices": [
+      "甲",
+      "乙",
+      "丙",
+      "丁"
+     ],
+     "answer": 2,
+     "explain": "玻璃泡要全部浸入被测液体，不能碰到容器底或容器壁。甲碰到杯底，乙碰到杯壁，丁的玻璃泡没有全部浸入，只有丙正确。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 188\"><rect x=\"15\" y=\"96\" width=\"56\" height=\"58\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"14,70 14,154 72,154 72,70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"14\" y1=\"96\" x2=\"72\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"46,30 46,147.5 40,147.5 40,30 46,30\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"43\" y1=\"147.5\" x2=\"43\" y2=\"88.8\" stroke=\"#c0392b\" stroke-width=\"1.6\"/><circle cx=\"43\" cy=\"147.5\" r=\"5.5\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"43\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"93\" y=\"96\" width=\"56\" height=\"58\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"92,70 92,154 150,154 150,70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"92\" y1=\"96\" x2=\"150\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"130.9,30.9 100.9,126.9 95.1,125.1 125.1,29.1 130.9,30.9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"98\" y1=\"126\" x2=\"113\" y2=\"78\" stroke=\"#c0392b\" stroke-width=\"1.6\"/><circle cx=\"98\" cy=\"126\" r=\"5.5\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"121\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><rect x=\"171\" y=\"96\" width=\"56\" height=\"58\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"170,70 170,154 228,154 228,70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"96\" x2=\"228\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"202,16 202,124 196,124 196,16 202,16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"199\" y1=\"124\" x2=\"199\" y2=\"70\" stroke=\"#c0392b\" stroke-width=\"1.6\"/><circle cx=\"199\" cy=\"124\" r=\"5.5\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"199\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><rect x=\"249\" y=\"96\" width=\"56\" height=\"58\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"248,70 248,154 306,154 306,70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"248\" y1=\"96\" x2=\"306\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"280,16 280,97 274,97 274,16 280,16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"277\" y1=\"97\" x2=\"277\" y2=\"56.5\" stroke=\"#c0392b\" stroke-width=\"1.6\"/><circle cx=\"277\" cy=\"97\" r=\"5.5\" fill=\"#c0392b\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"277\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丁</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用温度计测一杯热水的温度，请选出需要的步骤并排好顺序",
+     "steps": [
+      "视线与液柱的液面相平，读出示数",
+      "估计热水的温度，选用量程合适的温度计",
+      "把玻璃泡全部浸入水中，不碰杯底和杯壁",
+      "等待温度计的示数稳定",
+      "把温度计从水中取出，再读出示数"
+     ],
+     "answer": [
+      1,
+      2,
+      3,
+      0
+     ],
+     "explain": "先估测、选温度计，再正确放置，稳定之后读数。读数时温度计要留在水里，取出来读会使示数偏低。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "两支酒精温度计的分度值和刻度范围相同，都准确。甲的玻璃泡容积比乙大，管子也比乙粗。把它们从室内拿到同样热的水中，稳定后",
+     "choices": [
+      "无法比较两者的示数",
+      "两支温度计的示数相同",
+      "甲的示数比乙的示数大",
+      "甲的示数比乙的示数小"
+     ],
+     "answer": 1,
+     "explain": "两支温度计都准确，测的又是同一温度，示数一定相同。玻璃泡和管子的粗细只影响液柱变化的长度，不影响所测的温度。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一支水银体温计上次使用后的示数是 $38.5\\ ^\\circ\\mathrm{C}$，没有甩就直接使用。先给体温为 $36.8\\ ^\\circ\\mathrm{C}$ 的甲测量，再给体温为 $39.2\\ ^\\circ\\mathrm{C}$ 的乙测量。两次的示数依次为 ____ ℃、____ ℃",
+     "answerKind": "tuple",
+     "answer": "38.5,39.2",
+     "verify": [
+      "max(38.5,36.8)",
+      "max(38.5,36.8,39.2)"
+     ],
+     "explain": "缩口使水银柱不能自动下降，但能上升。甲的体温低于 $38.5\\ ^\\circ\\mathrm{C}$，示数仍为 $38.5\\ ^\\circ\\mathrm{C}$；乙的体温更高，水银柱继续上升到 $39.2\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一支刻度均匀但不准确的温度计，放在标准大气压下的冰水混合物中，示数为 $5\\ ^\\circ\\mathrm{C}$；放在标准大气压下的沸水中，示数为 $95\\ ^\\circ\\mathrm{C}$。用它测某杯水，示数为 $32\\ ^\\circ\\mathrm{C}$，这杯水的实际温度为 ____ ℃",
+     "answer": "30",
+     "verify": "(32-5)/(95-5)*100",
+     "explain": "示数从 5 到 95 共 90 格，对应实际的 $100\\ ^\\circ\\mathrm{C}$，每格代表 $\\dfrac{100}{90}\\ ^\\circ\\mathrm{C}$。示数 32 比 5 多 27 格，实际温度为 $27\\times\\dfrac{100}{90}\\ ^\\circ\\mathrm{C}=30\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图是一个自制的气体温度计：玻璃泡内封有空气，细管插在有颜色的水中。大气压保持不变。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 这个温度计的工作原理是",
+       "choices": [
+        "水的蒸发吸热",
+        "气体的热胀冷缩",
+        "玻璃的热胀冷缩",
+        "水的热胀冷缩"
+       ],
+       "answer": 1,
+       "explain": "玻璃泡里的空气受热膨胀、遇冷收缩，推动管中的液面移动，气体的变化比液体和玻璃明显得多。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 用手捂住玻璃泡，管中的液面会",
+       "choices": [
+        "先升后降",
+        "下降",
+        "不动",
+        "上升"
+       ],
+       "answer": 1,
+       "explain": "手的温度高，玻璃泡内空气受热膨胀，把管中的水向下压，液面下降。所以这种温度计上面的刻度小、下面的刻度大。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 室温为 $20\\ ^\\circ\\mathrm{C}$ 时，管中液面比盆中液面高 $12\\ \\mathrm{cm}$；$30\\ ^\\circ\\mathrm{C}$ 时高 $7\\ \\mathrm{cm}$。若液面高度随温度均匀变化，液面高 $9\\ \\mathrm{cm}$ 时温度为 ____ ℃",
+       "answer": "26",
+       "verify": "20+(12-9)/(12-7)*10",
+       "explain": "温度升高 $10\\ ^\\circ\\mathrm{C}$，液面下降 $5\\ \\mathrm{cm}$，每下降 $1\\ \\mathrm{cm}$ 对应升高 $2\\ ^\\circ\\mathrm{C}$。从 $12\\ \\mathrm{cm}$ 降到 $9\\ \\mathrm{cm}$，下降 $3\\ \\mathrm{cm}$，升高 $6\\ ^\\circ\\mathrm{C}$，温度为 $26\\ ^\\circ\\mathrm{C}$。"
+      }
+     ],
+     "explain": "先判断是哪种物质在热胀冷缩，再判断它推动液面往哪边走，最后按比例算温度。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\"><circle cx=\"150\" cy=\"44\" r=\"30\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"146\" y=\"72\" width=\"8\" height=\"96\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"147\" y=\"71\" width=\"6\" height=\"4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><rect x=\"147\" y=\"112\" width=\"6\" height=\"56\" fill=\"#c98a8a\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><line x1=\"146\" y1=\"112\" x2=\"154\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"108\" y=\"150\" width=\"84\" height=\"40\" fill=\"#e3c9c9\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"108,136 108,190 192,190 192,136\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"108\" y1=\"150\" x2=\"146\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"154\" y1=\"150\" x2=\"192\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"72\" x2=\"146\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"154\" y1=\"72\" x2=\"154\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><text x=\"206\" y=\"48\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">玻璃泡（内有空气）</text><line x1=\"180\" y1=\"44\" x2=\"203\" y2=\"44\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"206\" y=\"116\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">管中液面</text><line x1=\"156\" y1=\"112\" x2=\"203\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"206\" y=\"172\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">有颜色的水</text><line x1=\"180\" y1=\"168\" x2=\"203\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"0.9\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）某地冬季一天的气温变化如图所示。下列说法正确的是",
+     "choices": [
+      "20 时的气温比 8 时的气温低",
+      "从 6 时到 14 时，气温一直在升高",
+      "这一天的最高气温与最低气温相差 $14\\ ^\\circ\\mathrm{C}$",
+      "$10$ 时气温为 $0\\ ^\\circ\\mathrm{C}$，表示空气没有温度"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "最高 $8\\ ^\\circ\\mathrm{C}$，最低 $-6\\ ^\\circ\\mathrm{C}$，相差 $14\\ ^\\circ\\mathrm{C}$。6 时到 14 时图线一直上升。$0\\ ^\\circ\\mathrm{C}$ 是一个确定的温度，不是没有温度。20 时约 $0\\ ^\\circ\\mathrm{C}$，8 时约 $-3\\ ^\\circ\\mathrm{C}$，20 时更高。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 226\"><text x=\"44\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"65.2\" y1=\"192\" x2=\"65.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"65.2\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"86.3\" y1=\"192\" x2=\"86.3\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"86.3\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"107.5\" y1=\"192\" x2=\"107.5\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"107.5\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"128.7\" y1=\"192\" x2=\"128.7\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"128.7\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"149.8\" y1=\"192\" x2=\"149.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"149.8\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"171\" y1=\"192\" x2=\"171\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"171\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><line x1=\"192.2\" y1=\"192\" x2=\"192.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"192.2\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">14</text><line x1=\"213.3\" y1=\"192\" x2=\"213.3\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"213.3\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">16</text><line x1=\"234.5\" y1=\"192\" x2=\"234.5\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"234.5\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">18</text><line x1=\"255.7\" y1=\"192\" x2=\"255.7\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"255.7\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><line x1=\"276.8\" y1=\"192\" x2=\"276.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"276.8\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">22</text><line x1=\"298\" y1=\"192\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"298\" y=\"208\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">24</text><text x=\"38\" y=\"196\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">−8</text><line x1=\"44\" y1=\"173.3\" x2=\"298\" y2=\"173.3\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"177.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">−6</text><line x1=\"44\" y1=\"154.7\" x2=\"298\" y2=\"154.7\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"158.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">−4</text><line x1=\"44\" y1=\"136\" x2=\"298\" y2=\"136\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"140\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">−2</text><line x1=\"44\" y1=\"117.3\" x2=\"298\" y2=\"117.3\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"121.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"44\" y1=\"98.7\" x2=\"298\" y2=\"98.7\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"102.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"44\" y1=\"80\" x2=\"298\" y2=\"80\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"84\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"44\" y1=\"61.3\" x2=\"298\" y2=\"61.3\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"65.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">6</text><line x1=\"44\" y1=\"42.7\" x2=\"298\" y2=\"42.7\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"46.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">8</text><line x1=\"44\" y1=\"24\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">10</text><line x1=\"44\" y1=\"192\" x2=\"308.4\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"314,192 306.6,188.9 306.6,195.1\" fill=\"#1d2320\"/><line x1=\"44\" y1=\"192\" x2=\"44\" y2=\"13.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"44,8 40.9,15.4 47.1,15.4\" fill=\"#1d2320\"/><text x=\"314\" y=\"223\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">时刻/h</text><text x=\"51\" y=\"16\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">气温/℃</text><polyline points=\"44,136 107.5,173.3 149.8,117.3 192.2,42.7 234.5,98.7 298,154.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><circle cx=\"44\" cy=\"136\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"107.5\" cy=\"173.3\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"149.8\" cy=\"117.3\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"192.2\" cy=\"42.7\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"234.5\" cy=\"98.7\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"298\" cy=\"154.7\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某地一天的最高气温为 {a:d} ℃，最低气温为零下 {b:d} ℃，这一天的最高气温比最低气温高 ____ ℃",
+     "vars": {
+      "a": [
+       1,
+       12
+      ],
+      "b": [
+       2,
+       15
+      ]
+     },
+     "answer": "a+b",
+     "difficulty": 1,
+     "explain": "零下 {b:d} 度记作 $-{b:d}\\ ^\\circ\\mathrm{C}$，温差为 ${a:d}\\ ^\\circ\\mathrm{C}-(-{b:d}\\ ^\\circ\\mathrm{C})$，即两个数相加。"
+    },
+    {
+     "id": "t2",
+     "stem": "一支刻度均匀但不准确的温度计，在标准大气压下的冰水混合物中示数为 {l:d} ℃，在标准大气压下的沸水中示数为 {h:d} ℃。用它测某液体，示数为 {r:d} ℃，液体的实际温度为 ____ ℃",
+     "vars": {
+      "l": {
+       "choose": [
+        2,
+        4,
+        5,
+        6
+       ]
+      },
+      "h": {
+       "choose": [
+        92,
+        94,
+        95,
+        96,
+        102
+       ]
+      },
+      "T": {
+       "choose": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+       ]
+      }
+     },
+     "let": {
+      "r": "l+T*(h-l)/100",
+      "n": "h-l",
+      "m": "r-l"
+     },
+     "where": "mod(r*10,1)==0",
+     "answer": "(r-l)*100/(h-l)",
+     "difficulty": 3,
+     "explain": "示数从 {l:d} 到 {h:d} 共 {n:d} 格，对应 $100\\ ^\\circ\\mathrm{C}$。现在比 {l:d} 多 {m:d} 格，实际温度为 $\\dfrac{ {m:d} }{ {n:d} }\\times100\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "一支水银体温计的示数停在 {p:d} ℃，没有甩就去测体温为 {q:d} ℃ 的人，稳定后示数仍为 {p:d} ℃",
+     "vars": {
+      "p": {
+       "choose": [
+        37.5,
+        38,
+        38.4
+       ]
+      },
+      "q": {
+       "choose": [
+        36.5,
+        36.9,
+        38.8,
+        39.3
+       ]
+      }
+     },
+     "truth": "p>=q",
+     "difficulty": 2,
+     "explain": "水银柱能上升，不能自动下降。体温低于 ${p:d}\\ ^\\circ\\mathrm{C}$ 时示数不变，高于它时示数会升到体温。"
+    }
+   ]
+  },
+  {
+   "id": "ph8a03p02",
+   "title": "熔化和凝固",
+   "prereq": [
+    "ph8a03p01"
+   ],
+   "keywords": [
+    "熔化和凝固 晶体 非晶体",
+    "海波熔化实验",
+    "熔点 熔化图像"
+   ],
+   "lesson": "物质从固态变成液态叫**熔化**，从液态变成固态叫**凝固**。熔化要吸热，凝固要放热，两者方向相反。\n\n固体分两类。冰、海波、各种金属有固定的熔化温度，叫**晶体**，这个温度叫**熔点**；蜡、松香、玻璃、沥青没有固定的熔化温度，叫**非晶体**，加热时先变软、再变稀，温度一直上升。\n\n晶体熔化的特点是：**持续吸热，温度不变**。这段时间里物质处于固液共存状态，吸收的热量用来把固态变成液态，不用来升温。所以晶体熔化要同时满足两个条件：温度达到熔点，并且能继续吸热。\n\n晶体凝固时也有确定的温度，叫凝固点。同一种晶体的凝固点和熔点相同，例如水的凝固点和冰的熔点都是 $0\\ ^\\circ\\mathrm{C}$。\n\n**例** 海波的熔点是 $48\\ ^\\circ\\mathrm{C}$。加热海波，第 $4\\ \\mathrm{min}$ 温度升到 $48\\ ^\\circ\\mathrm{C}$，第 $10\\ \\mathrm{min}$ 温度又开始上升。第 $7\\ \\mathrm{min}$ 时它处于什么状态？熔化用了多长时间？\n\n解：$4\\sim10\\ \\mathrm{min}$ 温度保持 $48\\ ^\\circ\\mathrm{C}$，是熔化过程，用时 $10\\ \\mathrm{min}-4\\ \\mathrm{min}=6\\ \\mathrm{min}$。第 $7\\ \\mathrm{min}$ 在这个过程当中，海波处于固液共存状态。这时停止加热，海波不能继续吸热，熔化也就停止。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：热量明明在加，温度为什么不动",
+     "body": "图中同时画出加热时的温度变化曲线和物质内部微粒的排列。拖动时间，你会看到固态时温度上升，微粒在原位附近振动得越来越厉害；到了熔点，曲线变成水平的一段，微粒的整齐排列一点点被拆散，固态越来越少，液态越来越多；全部熔化后，曲线才重新上升。因为在水平的这一段，吸收的热量都用来破坏原来的排列，没有用来升温。注意水平段的左端是刚开始熔化，右端是刚好熔化完，中间处处是固液共存。结论：晶体熔化时吸热，但温度保持在熔点不变。",
+     "explore": {
+      "kind": "heat",
+      "mode": "melt"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "晶体在熔化过程中，下列说法正确的是",
+      "choices": [
+       "不吸收热量，温度不变",
+       "吸收热量，温度不变",
+       "放出热量，温度降低",
+       "吸收热量，温度升高"
+      ],
+      "answer": 1,
+      "explain": "晶体熔化必须持续吸热，但温度保持在熔点不变，直到全部熔化成液态。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：到了 0 ℃，冰就一定会化吗",
+     "body": "题目：把 $0\\ ^\\circ\\mathrm{C}$ 的冰放进 $0\\ ^\\circ\\mathrm{C}$ 的房间，冰会熔化吗？\n\n有人答：会，因为冰的熔点是 $0\\ ^\\circ\\mathrm{C}$，已经达到熔点了。\n\n错在只看了一个条件。晶体熔化要两个条件同时满足：达到熔点，还要能继续吸热。冰和房间的温度相同，没有温度差，热量不会自己从房间传给冰，冰吸不到热，所以不会熔化。同样的道理，$0\\ ^\\circ\\mathrm{C}$ 的水放在这个房间里放不出热，也不会凝固。\n\n避免的办法：每次都问两句话。第一句，温度到熔点了吗？第二句，周围比它热吗，热量传得过来吗？两句都是“是”，才会熔化。",
+     "check": {
+      "type": "judge",
+      "stem": "把 $0\\ ^\\circ\\mathrm{C}$ 的冰水混合物放在 $0\\ ^\\circ\\mathrm{C}$ 的环境中，冰会逐渐变少",
+      "answer": false,
+      "explain": "冰水混合物和环境温度相同，冰不能从环境吸热，所以不会熔化，冰的多少不变。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "四步读懂熔化图像",
+     "body": "第一步，看横轴、纵轴：横轴是时间，纵轴是温度，单位是什么。\n\n第二步，找水平段。有水平段的是晶体，水平段对应的温度就是熔点；没有水平段、一路上升的是非晶体。\n\n第三步，分三段说状态。水平段以前是固态，水平段是固液共存，水平段以后是液态。水平段的两个端点要小心：左端点是固态刚要熔化，右端点已经全部是液态。\n\n第四步，算时间。熔化用时等于右端点的时刻减去左端点的时刻，不是从零开始算。\n\n小例子：某图线在 $3\\sim8\\ \\mathrm{min}$ 保持 $80\\ ^\\circ\\mathrm{C}$，说明它是晶体，熔点 $80\\ ^\\circ\\mathrm{C}$，熔化用了 $5\\ \\mathrm{min}$，第 $2\\ \\mathrm{min}$ 时是固态。\n\n凝固图像反过来读：水平段以前是液态，以后是固态。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列过程中，发生凝固的是",
+     "choices": [
+      "铁水倒入模具，冷却成铸件",
+      "洒在地面的水，过一会儿干了",
+      "冰块放在饮料中，逐渐变小",
+      "冬天的早晨，窗玻璃上有水雾"
+     ],
+     "answer": 0,
+     "explain": "铁水从液态变成固态，是凝固。冰块变小是熔化，水干了是汽化，窗玻璃上的水雾是水蒸气液化形成的。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法",
+     "statements": [
+      "晶体熔化时要吸收热量，温度保持不变",
+      "所有的固体都有固定的熔点",
+      "同一种晶体的凝固点和它的熔点相同"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "晶体有固定的熔点，熔化时吸热而温度不变；蜡、玻璃、沥青等非晶体没有固定的熔点，熔化时温度一直上升。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "某种晶体的熔化图像如图所示，它的熔化过程持续了 ____ min",
+     "answer": "7",
+     "verify": "12-5",
+     "explain": "温度保持 $80\\ ^\\circ\\mathrm{C}$ 不变的水平段就是熔化过程，从第 $5\\ \\mathrm{min}$ 到第 $12\\ \\mathrm{min}$，持续 $7\\ \\mathrm{min}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><text x=\"44\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"75.8\" y1=\"176\" x2=\"75.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"75.8\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"107.5\" y1=\"176\" x2=\"107.5\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"107.5\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"139.2\" y1=\"176\" x2=\"139.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"139.2\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"171\" y1=\"176\" x2=\"171\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"171\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"202.8\" y1=\"176\" x2=\"202.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"202.8\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"234.5\" y1=\"176\" x2=\"234.5\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"234.5\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><line x1=\"266.2\" y1=\"176\" x2=\"266.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"266.2\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">14</text><line x1=\"298\" y1=\"176\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"298\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">16</text><text x=\"38\" y=\"180\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">50</text><line x1=\"44\" y1=\"145.6\" x2=\"298\" y2=\"145.6\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"149.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">60</text><line x1=\"44\" y1=\"115.2\" x2=\"298\" y2=\"115.2\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"119.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">70</text><line x1=\"44\" y1=\"84.8\" x2=\"298\" y2=\"84.8\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"88.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">80</text><line x1=\"44\" y1=\"54.4\" x2=\"298\" y2=\"54.4\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"58.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">90</text><line x1=\"44\" y1=\"24\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">100</text><line x1=\"44\" y1=\"176\" x2=\"308.4\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"314,176 306.6,172.9 306.6,179.1\" fill=\"#1d2320\"/><line x1=\"44\" y1=\"176\" x2=\"44\" y2=\"13.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"44,8 40.9,15.4 47.1,15.4\" fill=\"#1d2320\"/><text x=\"314\" y=\"207\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/min</text><text x=\"51\" y=\"16\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">温度/℃</text><polyline points=\"44,145.6 123.4,84.8 234.5,84.8 298,48.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/></svg>"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "甲、乙两种物质从液态冷却为固态，温度随时间变化的图像如图所示，甲为实线，乙为虚线。下列说法正确的是",
+     "choices": [
+      "甲在第 2 min 时已经是固态",
+      "乙是晶体，凝固点是 $42\\ ^\\circ\\mathrm{C}$",
+      "甲在水平的一段不放出热量",
+      "甲是晶体，凝固点是 $48\\ ^\\circ\\mathrm{C}$"
+     ],
+     "answer": 3,
+     "explain": "甲的图线在 $48\\ ^\\circ\\mathrm{C}$ 有一段水平，说明有固定的凝固点，是晶体；乙的温度一直下降，是非晶体。凝固过程持续放热。第 $2\\ \\mathrm{min}$ 时甲的温度高于凝固点，还是液态。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><text x=\"44\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"80.3\" y1=\"176\" x2=\"80.3\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"80.3\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"116.6\" y1=\"176\" x2=\"116.6\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"116.6\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"152.9\" y1=\"176\" x2=\"152.9\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"152.9\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"189.1\" y1=\"176\" x2=\"189.1\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"189.1\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"225.4\" y1=\"176\" x2=\"225.4\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"225.4\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"261.7\" y1=\"176\" x2=\"261.7\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"261.7\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><line x1=\"298\" y1=\"176\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"298\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">14</text><text x=\"38\" y=\"180\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">30</text><line x1=\"44\" y1=\"138\" x2=\"298\" y2=\"138\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"142\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">40</text><line x1=\"44\" y1=\"100\" x2=\"298\" y2=\"100\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">50</text><line x1=\"44\" y1=\"62\" x2=\"298\" y2=\"62\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">60</text><line x1=\"44\" y1=\"24\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">70</text><line x1=\"44\" y1=\"176\" x2=\"308.4\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"314,176 306.6,172.9 306.6,179.1\" fill=\"#1d2320\"/><line x1=\"44\" y1=\"176\" x2=\"44\" y2=\"13.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"44,8 40.9,15.4 47.1,15.4\" fill=\"#1d2320\"/><text x=\"314\" y=\"207\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/min</text><text x=\"51\" y=\"16\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">温度/℃</text><polyline points=\"44,46.8 116.6,107.6 225.4,107.6 298,153.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><polyline points=\"44,46.8 50.4,52.1 56.7,57.1 63,61.9 69.4,66.5 75.8,70.9 82.1,75.1 88.5,79 94.8,82.8 101.2,86.5 107.5,89.9 113.9,93.2 120.2,96.3 126.5,99.3 132.9,102.2 139.2,104.9 145.6,107.5 151.9,110 158.3,112.3 164.7,114.6 171,116.7 177.3,118.8 183.7,120.7 190.1,122.6 196.4,124.3 202.8,126 209.1,127.6 215.4,129.2 221.8,130.6 228.2,132 234.5,133.4 240.8,134.7 247.2,135.9 253.6,137 259.9,138.1 266.2,139.2 272.6,140.2 278.9,141.1 285.3,142 291.6,142.9 298,143.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\" stroke-dasharray=\"4 3\"/><text x=\"189.1\" y=\"100.8\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">甲</text><text x=\"207.3\" y=\"144.8\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "把装有碎冰的试管插入盛有碎冰的大烧杯中，用酒精灯缓慢加热烧杯底部。当烧杯中的冰熔化了一半时，试管中的冰",
+     "choices": [
+      "已经全部熔化成水",
+      "达到熔点，也熔化一半",
+      "达到熔点，但不熔化",
+      "没有达到熔点，不熔化"
+     ],
+     "answer": 2,
+     "explain": "烧杯里是冰水混合物，温度保持 $0\\ ^\\circ\\mathrm{C}$。试管中的冰也升到 $0\\ ^\\circ\\mathrm{C}$，达到熔点，但和周围没有温度差，不能继续吸热，所以不熔化。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用水浴法研究海波的熔化，把组装器材的步骤按自下而上的合理顺序排好",
+     "steps": [
+      "把装有海波的试管浸入水中并固定",
+      "根据灯焰的高度固定铁圈，放上石棉网",
+      "把温度计的玻璃泡插入海波中并固定",
+      "在铁架台底座上放好酒精灯",
+      "把盛有水的烧杯放在石棉网上"
+     ],
+     "answer": [
+      3,
+      1,
+      4,
+      0,
+      2
+     ],
+     "explain": "要用酒精灯的外焰加热，先放酒精灯才能确定铁圈的高度；再放烧杯、试管，最后调整温度计。按自下而上组装，不用返工。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列做法或现象，可以用熔化吸热或凝固放热来解释的是",
+     "choices": [
+      "雪后天晴，化雪时感觉更冷",
+      "夏天扇扇子，身上感觉凉快",
+      "运输鲜鱼时，在箱中铺上碎冰",
+      "寒冷的冬夜，在菜窖里放几桶水"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "碎冰熔化时吸热，使鱼保持低温；菜窖里的水凝固时放热，使窖内温度不会太低；化雪是熔化，要从空气中吸热。扇扇子加快汗液蒸发，是汽化吸热。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用水浴法加热海波，每隔 1 min 记录一次温度，数据如图中表格所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 由表中数据可知，海波的熔点为 ____ ℃",
+       "answer": "48",
+       "verify": "48",
+       "explain": "加热时温度在 $48\\ ^\\circ\\mathrm{C}$ 保持了一段时间，这就是海波熔化时的温度，即熔点。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 第 5 min 时，海波处于",
+       "choices": [
+        "气态",
+        "固液共存状态",
+        "液态",
+        "固态"
+       ],
+       "answer": 1,
+       "explain": "第 $5\\ \\mathrm{min}$ 前后温度都是 $48\\ ^\\circ\\mathrm{C}$，海波正在熔化，既有固态也有液态。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 把试管放在水中加热，而不用酒精灯直接加热试管，主要目的是",
+       "choices": [
+        "使海波更快地熔化",
+        "防止海波受热蒸发",
+        "使海波受热均匀",
+        "使海波的熔点升高"
+       ],
+       "answer": 2,
+       "explain": "水包围着试管，使海波各部分的温度基本相同，升温也比较慢，便于观察和记录。熔点由物质本身决定，不会因此升高。"
+      }
+     ],
+     "explain": "在数据里找连续几次不变的温度，那就是熔点；温度不变的时间段，对应固液共存状态。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 326 76\"><line x1=\"6\" y1=\"8\" x2=\"320\" y2=\"8\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"6\" y1=\"38\" x2=\"320\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"6\" y1=\"68\" x2=\"320\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"6\" y1=\"8\" x2=\"6\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"68\" y1=\"8\" x2=\"68\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"96\" y1=\"8\" x2=\"96\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"8\" x2=\"124\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"152\" y1=\"8\" x2=\"152\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"180\" y1=\"8\" x2=\"180\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"8\" x2=\"208\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"236\" y1=\"8\" x2=\"236\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"264\" y1=\"8\" x2=\"264\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"8\" x2=\"292\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"320\" y1=\"8\" x2=\"320\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"37\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">时间/min</text><text x=\"82\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"110\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"138\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"166\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"194\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"222\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"250\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"278\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"306\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"37\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">温度/℃</text><text x=\"82\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">40</text><text x=\"110\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">43</text><text x=\"138\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">46</text><text x=\"166\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">48</text><text x=\"194\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">48</text><text x=\"222\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">48</text><text x=\"250\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">48</text><text x=\"278\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">50</text><text x=\"306\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">53</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "标准大气压下几种金属的熔点为：锡 $232\\ ^\\circ\\mathrm{C}$，铅 $328\\ ^\\circ\\mathrm{C}$，铝 $660\\ ^\\circ\\mathrm{C}$，铜 $1083\\ ^\\circ\\mathrm{C}$。下列说法正确的是",
+     "choices": [
+      "锡在 $300\\ ^\\circ\\mathrm{C}$ 时处于固态",
+      "铝在 $600\\ ^\\circ\\mathrm{C}$ 时处于液态",
+      "可以用铜制的容器来熔化铝",
+      "铅块放入刚熔化的锡液中会熔化"
+     ],
+     "answer": 2,
+     "explain": "铜的熔点高于铝，铝在 $660\\ ^\\circ\\mathrm{C}$ 熔化时铜仍是固态。$600\\ ^\\circ\\mathrm{C}$ 低于铝的熔点，铝是固态；$300\\ ^\\circ\\mathrm{C}$ 高于锡的熔点，锡是液态；刚熔化的锡液为 $232\\ ^\\circ\\mathrm{C}$，达不到铅的熔点。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "把一块 $-10\\ ^\\circ\\mathrm{C}$ 的冰投入盛有 $0\\ ^\\circ\\mathrm{C}$ 水的保温杯中，盖好盖子，不与外界交换热量。过一段时间后，杯中",
+     "choices": [
+      "冰会全部熔化成水",
+      "冰的质量会变大",
+      "冰的质量保持不变",
+      "冰的质量会变小"
+     ],
+     "answer": 1,
+     "explain": "冰的温度比水低，要从水中吸热。$0\\ ^\\circ\\mathrm{C}$ 的水已在凝固点，放热就会有一部分凝固成冰，附在冰块上，所以冰的质量变大。冰升温到 $0\\ ^\\circ\\mathrm{C}$ 后不再吸热，也不会熔化。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "给某种晶体均匀加热，第 {a:d} min 开始熔化，第 {b:d} min 恰好全部熔化，熔化过程持续了 ____ min",
+     "vars": {
+      "a": [
+       2,
+       6
+      ],
+      "d": [
+       3,
+       9
+      ]
+     },
+     "let": {
+      "b": "a+d"
+     },
+     "answer": "b-a",
+     "difficulty": 1,
+     "explain": "熔化用时等于结束时刻减去开始时刻：${b:d}\\ \\mathrm{min}-{a:d}\\ \\mathrm{min}={d:d}\\ \\mathrm{min}$，不能从开始加热算起。"
+    },
+    {
+     "id": "t2",
+     "stem": "某晶体的熔点为 {M:d} ℃，从 {A:d} ℃ 开始均匀加热，固态时温度每分钟升高 {k:d} ℃，经过 ____ min 开始熔化",
+     "vars": {
+      "M": {
+       "choose": [
+        48,
+        80
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        4,
+        5
+       ]
+      },
+      "n": [
+       3,
+       8
+      ]
+     },
+     "let": {
+      "A": "M-k*n"
+     },
+     "answer": "(M-A)/k",
+     "difficulty": 2,
+     "explain": "温度要从 ${A:d}\\ ^\\circ\\mathrm{C}$ 升到熔点 ${M:d}\\ ^\\circ\\mathrm{C}$，用温度差除以每分钟升高的温度：$({M:d}-{A:d})\\div{k:d}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "海波的熔点是 48 ℃。温度为 {T:d} ℃ 的海波一定处于固态",
+     "vars": {
+      "T": {
+       "choose": [
+        36,
+        40,
+        45,
+        48,
+        50,
+        55
+       ]
+      }
+     },
+     "truth": "T<48",
+     "difficulty": 2,
+     "explain": "低于熔点时是固态，高于熔点时是液态；恰好等于 $48\\ ^\\circ\\mathrm{C}$ 时，可能是固态、液态或固液共存。题中温度为 ${T:d}\\ ^\\circ\\mathrm{C}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph8a03p03",
+   "title": "汽化和液化",
+   "prereq": [
+    "ph8a03p01",
+    "ph8a03p02"
+   ],
+   "keywords": [
+    "汽化和液化",
+    "水的沸腾实验",
+    "蒸发 影响因素"
+   ],
+   "lesson": "物质从液态变成气态叫**汽化**，要吸热；从气态变成液态叫**液化**，要放热。\n\n汽化有两种方式。\n\n**蒸发**：在任何温度下都能发生，只在液体表面进行，比较缓慢。液体温度越高、表面积越大、表面上方空气流动越快，蒸发越快。蒸发要吸热，所以有致冷作用，手上擦了酒精会感到凉。\n\n**沸腾**：在一定温度下，液体内部和表面同时发生的剧烈汽化。沸腾时的温度叫**沸点**。水沸腾时持续吸热，温度却不变。沸点随气压改变，气压越低沸点越低，标准大气压下水的沸点是 $100\\ ^\\circ\\mathrm{C}$。\n\n液化也有两条途径：**降低温度**和**压缩体积**。露珠、雾、壶嘴前的“白气”、冷饮瓶外壁的水珠，都是空气中的水蒸气遇冷液化成的小水滴。液化放热，所以被 $100\\ ^\\circ\\mathrm{C}$ 的水蒸气烫伤，往往比被同温度的水烫伤更严重。\n\n**例** 从冰箱里取出一瓶饮料，过一会儿瓶子外壁出现水珠，用纸擦掉后又会出现。水珠从哪里来？\n\n解：瓶子是密封的，水不会渗出来。空气中含有水蒸气，碰到温度低的瓶壁，放热液化成小水滴，附在外壁上。擦掉后只要瓶子仍比空气冷，水蒸气就会继续液化。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：水烧开之后，热量去了哪里",
+     "body": "图中画出了给水加热时的温度变化和水内部微粒的情形。拖动时间，你会看到沸腾之前温度一直上升，微粒运动得越来越快；到了沸点，曲线变成水平的一段，大量微粒离开液体变成气体，水中出现大量气泡。因为这时吸收的热量都用来把液态的水变成气态的水蒸气，没有用来升温。火再旺，也只是让水变成水蒸气更快，水的温度不会更高。所以煮面时水开了以后把火调小，温度并不会下降，还能省燃料。结论：水沸腾时要持续吸热，但温度保持在沸点不变。",
+     "explore": {
+      "kind": "heat",
+      "mode": "boil"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用燃气灶炖汤，汤沸腾后把火调小，仍保持沸腾。汤的温度",
+      "choices": [
+       "升高",
+       "降低",
+       "不变",
+       "先降低后升高"
+      ],
+      "answer": 2,
+      "explain": "气压不变，沸点就不变。只要仍在沸腾，汤的温度就保持在沸点；调小火只是减少汽化的水量，节省燃气。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：“白气”是水蒸气吗",
+     "body": "有人写：“水烧开时，壶嘴冒出的白气是水蒸气，这是汽化现象。”\n\n两处都错了。水蒸气是无色透明的气体，看不见。仔细看壶嘴：紧贴壶嘴的一小段几乎什么也看不到，那里才是水蒸气；再往外一点出现白色，是水蒸气遇到冷空气液化成的无数小水滴。所以“白气”是液态，它的形成是液化。\n\n再走一段，“白气”消失了，这是小水滴又蒸发成水蒸气，才是汽化。\n\n避免的办法：凡是能看见的“白气”“雾”，都是小水滴。冬天呼出的白气，水蒸气来自口中的热气；打开冰箱门看到的白气，水蒸气来自外面温暖的空气。答题要讲清：哪里来的水蒸气，遇到什么冷的东西，液化成小水滴。",
+     "check": {
+      "type": "choice",
+      "stem": "夏天，剥开雪糕的包装纸，会看到雪糕周围冒“白气”。这些“白气”是",
+      "choices": [
+       "空气中的灰尘附着在冷空气里",
+       "雪糕熔化后再汽化成的水蒸气",
+       "雪糕中的空气受热膨胀冒出来",
+       "空气中的水蒸气液化成的小水滴"
+      ],
+      "answer": 3,
+      "explain": "雪糕周围的空气温度低，空气中的水蒸气遇冷液化成小水滴，看上去就是“白气”。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "电冰箱怎样把热“搬”出去",
+     "body": "电冰箱里有一种很容易汽化、也容易液化的物质，叫制冷剂，它在密闭的管子里循环。\n\n液态制冷剂流进冷冻室的管子，在那里迅速汽化。汽化要吸热，热量就从冷冻室里的食物和空气中来，冷冻室因此变冷。\n\n变成气体的制冷剂被压缩机压缩，送到冰箱外侧的冷凝器里，在那里液化。液化要放热，热量散到房间里，所以冰箱工作时，摸它的侧面或背面会觉得热。\n\n液化后的制冷剂再流回冷冻室，重复这个过程。它没有被消耗，只是一趟趟把热从里面搬到外面。\n\n明白了这一点，就能回答一个常见的问题：关紧门窗，打开冰箱门，能让房间凉快吗？不能，热只是从房间的一处搬到另一处，压缩机工作还会多产生一些热。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把现象和发生的物态变化连起来",
+     "left": [
+      "湿衣服晾在阳台上变干",
+      "草叶上出现露珠",
+      "冰棍在室温下慢慢化成水",
+      "寒冬湖面结了一层冰"
+     ],
+     "right": [
+      "液化",
+      "凝固",
+      "汽化",
+      "熔化"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "先看变化前后的状态：水变成水蒸气是汽化，水蒸气变成小水珠是液化，冰变成水是熔化，水变成冰是凝固。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "冬天，人们从寒冷的室外走进温暖的室内，眼镜片上会蒙上一层“雾”。这层“雾”是",
+     "choices": [
+      "室内的水蒸气遇冷液化成的",
+      "室内的灰尘附在镜片上形成的",
+      "镜片上的冰受热熔化成的",
+      "室外的水蒸气遇冷液化成的"
+     ],
+     "answer": 0,
+     "explain": "镜片在室外变得很冷，进屋后，室内温暖空气中的水蒸气碰到冷镜片，液化成小水滴附在表面。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法",
+     "statements": [
+      "蒸发在任何温度下都能发生",
+      "水沸腾后继续加热，水的温度会继续升高",
+      "气体液化时要放出热量"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "蒸发不受温度限制，只是温度越高越快。沸腾时吸收的热量用于汽化，温度不变。液化是汽化的逆过程，要放热。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "在某地做“观察水的沸腾”实验，得到温度随时间变化的图像如图所示。下列说法正确的是",
+     "choices": [
+      "水从第 $3\\ \\mathrm{min}$ 开始沸腾",
+      "当地的气压低于标准大气压",
+      "水沸腾后不再吸收热量",
+      "继续加热，水温能达到 $100\\ ^\\circ\\mathrm{C}$"
+     ],
+     "answer": 1,
+     "explain": "图线从第 $5\\ \\mathrm{min}$ 起保持 $98\\ ^\\circ\\mathrm{C}$，沸点为 $98\\ ^\\circ\\mathrm{C}$，低于 $100\\ ^\\circ\\mathrm{C}$，说明当地气压低于标准大气压。沸腾时仍要吸热，但温度保持不变。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><text x=\"44\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"69.4\" y1=\"176\" x2=\"69.4\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"69.4\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"94.8\" y1=\"176\" x2=\"94.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"94.8\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"120.2\" y1=\"176\" x2=\"120.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"120.2\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"145.6\" y1=\"176\" x2=\"145.6\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"145.6\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"171\" y1=\"176\" x2=\"171\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"171\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"196.4\" y1=\"176\" x2=\"196.4\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"196.4\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"221.8\" y1=\"176\" x2=\"221.8\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"221.8\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><line x1=\"247.2\" y1=\"176\" x2=\"247.2\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"247.2\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"272.6\" y1=\"176\" x2=\"272.6\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"272.6\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><line x1=\"298\" y1=\"176\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"298\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"38\" y=\"180\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">86</text><line x1=\"44\" y1=\"138\" x2=\"298\" y2=\"138\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"142\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">90</text><line x1=\"44\" y1=\"100\" x2=\"298\" y2=\"100\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">94</text><line x1=\"44\" y1=\"62\" x2=\"298\" y2=\"62\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"66\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">98</text><line x1=\"44\" y1=\"24\" x2=\"298\" y2=\"24\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"38\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">102</text><line x1=\"44\" y1=\"176\" x2=\"308.4\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"314,176 306.6,172.9 306.6,179.1\" fill=\"#1d2320\"/><line x1=\"44\" y1=\"176\" x2=\"44\" y2=\"13.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"44,8 40.9,15.4 47.1,15.4\" fill=\"#1d2320\"/><text x=\"314\" y=\"207\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/min</text><text x=\"51\" y=\"16\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">温度/℃</text><polyline points=\"44,157 69.4,138 94.8,119 120.2,100 145.6,81 171,62 196.4,62 221.8,62 247.2,62 272.6,62 298,62\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><circle cx=\"44\" cy=\"157\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"69.4\" cy=\"138\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"94.8\" cy=\"119\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"120.2\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"145.6\" cy=\"81\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"171\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196.4\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"221.8\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"247.2\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"272.6\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"298\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "观察烧杯中的水从加热到沸腾的过程，看到水中的气泡有如图所示的甲、乙两种情形。下列判断正确的是",
+     "choices": [
+      "甲、乙都是水沸腾时会出现的情形",
+      "乙是沸腾时的情形，气泡上升时变小",
+      "甲是沸腾时的情形，气泡上升时变大",
+      "甲是沸腾前的情形，气泡上升时变大"
+     ],
+     "answer": 2,
+     "explain": "沸腾时整杯水温度相同，上升的气泡中不断有水汽化进去，气泡越来越大，是甲。沸腾前上层水温较低，气泡中的水蒸气遇冷液化，气泡越来越小，是乙。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\"><rect x=\"41\" y=\"58\" width=\"90\" height=\"102\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"40,30 40,160 132,160 132,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"40\" y1=\"58\" x2=\"132\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"58\" cy=\"146\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"58\" cy=\"122\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"58\" cy=\"98\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"58\" cy=\"74\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"86\" cy=\"143\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"86\" cy=\"119\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"86\" cy=\"95\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"86\" cy=\"71\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"146\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"122\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"98\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"114\" cy=\"74\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"86\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"191\" y=\"58\" width=\"90\" height=\"102\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><polyline points=\"190,30 190,160 282,160 282,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"190\" y1=\"58\" x2=\"282\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"208\" cy=\"146\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"208\" cy=\"122\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"208\" cy=\"98\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"208\" cy=\"74\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"236\" cy=\"143\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"236\" cy=\"119\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"236\" cy=\"95\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"236\" cy=\"71\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"264\" cy=\"146\" r=\"10.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"264\" cy=\"122\" r=\"7.5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"264\" cy=\"98\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"264\" cy=\"74\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"236\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "做“探究水沸腾时温度变化的特点”实验，把步骤按合理顺序排好",
+     "steps": [
+      "按自下而上的顺序组装好器材",
+      "根据记录的数据画出温度随时间变化的图像",
+      "点燃酒精灯，给烧杯中的水加热",
+      "水沸腾后，再继续记录几分钟的温度",
+      "水温升到 $90\\ ^\\circ\\mathrm{C}$ 左右，开始每隔 $1\\ \\mathrm{min}$ 记录一次温度"
+     ],
+     "answer": [
+      0,
+      2,
+      4,
+      3,
+      1
+     ],
+     "explain": "先组装、再加热；接近沸腾时开始记录，沸腾后还要继续记录，才能看出沸腾时温度不变；最后用数据作图、得出结论。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列措施中，能使水蒸发变快的是",
+     "choices": [
+      "把湿衣服完全展开晾晒",
+      "用扫帚把地面的积水扫开",
+      "把蔬菜装入保鲜袋并扎紧袋口",
+      "用电吹风的热风吹湿头发"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "展开衣服、扫开积水增大了表面积；热风既提高温度，又加快空气流动。保鲜袋阻止空气流动，使蔬菜中水分的蒸发变慢。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "在四块相同的玻璃板上各滴一滴相同的水，分别作如图所示的处理：①不作处理；②把水摊开；③用电吹风吹冷风；④用酒精灯在下方加热。比较水全部蒸发所用的时间。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 要研究蒸发快慢与液体表面积的关系，应当比较",
+       "choices": [
+        "②和③",
+        "①和③",
+        "①和②",
+        "①和④"
+       ],
+       "answer": 2,
+       "explain": "只有①和②的温度、空气流动情况相同，表面积不同。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 比较①和③，发现③中的水先蒸发完。由此可知，其他条件相同时",
+       "choices": [
+        "液体温度越高，蒸发越快",
+        "空气流动越快，蒸发越快",
+        "液体表面积越大，蒸发越快",
+        "液体的质量越大，蒸发越慢"
+       ],
+       "answer": 1,
+       "explain": "①和③只有水面上方空气流动的快慢不同，吹的是冷风，水没有被加热。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 有人比较②和④，发现④中的水先蒸发完，就说“温度越高，蒸发越快”。这个比较的问题是",
+       "choices": [
+        "两者的水的表面积不同",
+        "两者的水的温度不同",
+        "两者的玻璃板不相同",
+        "两者的水的质量不同"
+       ],
+       "answer": 0,
+       "explain": "②把水摊开了，表面积比④大。温度和表面积同时不同，就不能确定是哪个因素造成的，应当比较①和④。"
+      }
+     ],
+     "explain": "蒸发快慢受温度、表面积、空气流动三个因素影响，研究其中一个，就要让另外两个相同。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 182\"><rect x=\"6\" y=\"96\" width=\"68\" height=\"7\" fill=\"#e6eef0\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><path d=\"M27.0 96Q40 76 53.0 96z\" fill=\"#a9c6d2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"40\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">①</text><text x=\"40\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">一滴水</text><rect x=\"84\" y=\"96\" width=\"68\" height=\"7\" fill=\"#e6eef0\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><path d=\"M89.0 96Q118 88 147.0 96z\" fill=\"#a9c6d2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"118\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">②</text><text x=\"118\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">水摊开</text><rect x=\"162\" y=\"96\" width=\"68\" height=\"7\" fill=\"#e6eef0\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><path d=\"M183.0 96Q196 76 209.0 96z\" fill=\"#a9c6d2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"196\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">③</text><line x1=\"164\" y1=\"60\" x2=\"187.8\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"192,60 186.5,57.7 186.5,62.3\" fill=\"#1d2320\"/><line x1=\"164\" y1=\"69\" x2=\"187.8\" y2=\"69\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"192,69 186.5,66.7 186.5,71.3\" fill=\"#1d2320\"/><line x1=\"164\" y1=\"78\" x2=\"187.8\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"192,78 186.5,75.7 186.5,80.3\" fill=\"#1d2320\"/><text x=\"196\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">吹冷风</text><rect x=\"240\" y=\"96\" width=\"68\" height=\"7\" fill=\"#e6eef0\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><path d=\"M261.0 96Q274 76 287.0 96z\" fill=\"#a9c6d2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"274\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">④</text><path d=\"M274 110C262 126 267 134 274 134C281 134 286 126 274 110z\" fill=\"#e8dcc0\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"268\" y=\"134\" width=\"12\" height=\"5\" fill=\"#cfd6cf\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><rect x=\"260\" y=\"139\" width=\"28\" height=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"274\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">加热</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "把一只盛有水的小烧杯放在盛有水的大烧杯中，小烧杯底不接触大烧杯底，加热大烧杯，使其中的水一直沸腾。小烧杯中的水",
+     "choices": [
+      "不能达到沸点，不会沸腾",
+      "温度会超过大烧杯里的水",
+      "能达到沸点，但不会沸腾",
+      "能达到沸点，并且会沸腾"
+     ],
+     "answer": 2,
+     "explain": "大烧杯中的水沸腾时温度保持在沸点，小烧杯中的水从它吸热，最终也升到沸点。此时内外温度相同，小烧杯中的水不能继续吸热，所以不会沸腾。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "水的沸点随海拔升高而降低，海拔每升高 $1000\\ \\mathrm{m}$，沸点约降低 $3.3\\ ^\\circ\\mathrm{C}$；海拔为 $0$ 处沸点按 $100\\ ^\\circ\\mathrm{C}$ 计算。登山队在某营地测得水的沸点为 $86.8\\ ^\\circ\\mathrm{C}$，该营地的海拔约为 ____ m",
+     "answer": "4000",
+     "verify": "(100-86.8)/3.3*1000",
+     "explain": "沸点降低了 $100\\ ^\\circ\\mathrm{C}-86.8\\ ^\\circ\\mathrm{C}=13.2\\ ^\\circ\\mathrm{C}$，$13.2\\div3.3=4$，所以海拔约为 $4\\times1000\\ \\mathrm{m}=4000\\ \\mathrm{m}$。沸点低，用普通锅煮饭不易熟，要用高压锅提高锅内气压。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "用酒精灯给水加热，水的初温为 {A:d} ℃，温度每分钟升高 {k:d} ℃，当地水的沸点为 {b:d} ℃。经过 ____ min 水开始沸腾",
+     "vars": {
+      "b": {
+       "choose": [
+        96,
+        98,
+        99,
+        100
+       ]
+      },
+      "k": {
+       "choose": [
+        4,
+        5,
+        6
+       ]
+      },
+      "n": [
+       5,
+       14
+      ]
+     },
+     "let": {
+      "A": "b-k*n"
+     },
+     "answer": "(b-A)/k",
+     "difficulty": 1,
+     "explain": "水温要升高 ${b:d}\\ ^\\circ\\mathrm{C}-{A:d}\\ ^\\circ\\mathrm{C}$，除以每分钟升高的 ${k:d}\\ ^\\circ\\mathrm{C}$，得 ${n:d}\\ \\mathrm{min}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "海拔每升高 1000 m，水的沸点约降低 3.3 ℃；海拔为 0 处沸点按 100 ℃ 计算。海拔 {h:d} m 的地方，水的沸点约为 ____ ℃",
+     "vars": {
+      "h": {
+       "choose": [
+        1000,
+        2000,
+        3000,
+        4000,
+        5000
+       ]
+      }
+     },
+     "answer": "100-3.3*h/1000",
+     "difficulty": 2,
+     "explain": "${h:d}\\ \\mathrm{m}$ 是 $1000\\ \\mathrm{m}$ 的若干倍，每一倍沸点降低 $3.3\\ ^\\circ\\mathrm{C}$，用 $100\\ ^\\circ\\mathrm{C}$ 减去总的降低量。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "当地水的沸点是 {b:d} ℃。把水加热到 {T:d} ℃ 并继续加热，此时水正在沸腾",
+     "vars": {
+      "b": {
+       "choose": [
+        96,
+        98,
+        100
+       ]
+      },
+      "d": {
+       "choose": [
+        0,
+        0,
+        2,
+        4
+       ]
+      }
+     },
+     "let": {
+      "T": "b-d"
+     },
+     "truth": "d==0",
+     "difficulty": 1,
+     "explain": "沸腾的条件是温度达到沸点，并且继续吸热。沸点为 ${b:d}\\ ^\\circ\\mathrm{C}$，水温为 ${T:d}\\ ^\\circ\\mathrm{C}$，比较两者即可。"
+    }
+   ]
+  },
+  {
+   "id": "ph8a03p04",
+   "title": "升华和凝华",
+   "prereq": [
+    "ph8a03p02",
+    "ph8a03p03"
+   ],
+   "keywords": [
+    "升华和凝华",
+    "霜 雾凇 干冰",
+    "物态变化 吸热放热"
+   ],
+   "lesson": "有些物质可以不经过液态，直接在固态和气态之间变化。从固态直接变成气态叫**升华**，要吸热；从气态直接变成固态叫**凝华**，要放热。\n\n升华的例子：衣柜里的樟脑丸越放越小；严冬里冻硬的湿衣服，没有化成水也慢慢干了；干冰，也就是固态二氧化碳，在常温下直接变成气体，不留液体，同时大量吸热，常用来给食品保冷、制造舞台烟雾。\n\n凝华的例子：霜、雾凇、冬天窗玻璃内侧的冰花，都是空气中的水蒸气遇到很冷的物体，直接变成的小冰晶。用久的白炽灯泡壁发黑，是钨丝先升华成气态的钨，再在较冷的灯泡壁上凝华。\n\n三种状态之间共有六种变化，从固到液、从液到气、从固到气都吸热，反过来都放热。\n\n**例** 舞台上喷撒干冰，会出现白色的“烟雾”。“烟雾”是二氧化碳气体吗？\n\n解：不是，二氧化碳气体无色，看不见。干冰升华时从周围大量吸热，使空气温度急剧降低，空气中的水蒸气遇冷液化成小水滴（有的凝华成小冰晶），飘在空中，就成了看得见的“烟雾”。所以这里先后有两个过程：干冰升华，水蒸气液化。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "看一看：三种状态之间的六条路",
+     "body": "图中三个圆圈是物质的三种状态，箭头表示变化的方向。先看下面两条横着的箭头：从固态直接指向气态的是升华，从气态直接指向固态的是凝华，它们都绕开了液态。再看标着“吸热”的三条箭头：固态到液态，液态到气态，固态到气态，吸热是因为微粒要挣脱彼此的束缚，需要能量。沿相反方向走，三条都放热。遇到一个现象，就先在图上找到起点和终点，再看箭头是否经过液态。例如霜的起点是空气中的水蒸气，终点是冰晶，中间没有水，走的是下面从右向左的那条。结论：名称由起点和终点决定，吸热还是放热由方向决定。",
+     "explore": {
+      "kind": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><line x1=\"73.5\" y1=\"126.2\" x2=\"129.7\" y2=\"60.2\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"133.4,56 126.2,59.6 131,63.6\" fill=\"#1d2320\"/><line x1=\"142.5\" y1=\"63.8\" x2=\"86.3\" y2=\"129.8\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"82.6,134 89.8,130.4 85,126.4\" fill=\"#1d2320\"/><line x1=\"186.6\" y1=\"56\" x2=\"242.9\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"246.5,126.2 244.1,118.6 239.4,122.6\" fill=\"#1d2320\"/><line x1=\"237.4\" y1=\"134\" x2=\"181.1\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"177.5,63.8 179.9,71.4 184.6,67.4\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"150\" x2=\"224.4\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"230,150 222.6,146.9 222.6,153.1\" fill=\"#1d2320\"/><line x1=\"230\" y1=\"162\" x2=\"95.6\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"90,162 97.4,165.1 97.4,158.9\" fill=\"#1d2320\"/><circle cx=\"56\" cy=\"156\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">固态</text><circle cx=\"160\" cy=\"34\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"39\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">液态</text><circle cx=\"264\" cy=\"156\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"264\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">气态</text><text x=\"90\" y=\"86\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">熔化（吸热）</text><text x=\"116\" y=\"120\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">凝固</text><text x=\"230\" y=\"86\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">汽化（吸热）</text><text x=\"204\" y=\"120\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">液化</text><text x=\"160\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">升华（吸热）</text><text x=\"160\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">凝华（放热）</text></svg>"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "冬天，窗玻璃上出现冰花。这种物态变化的名称和吸放热情况是",
+      "choices": [
+       "升华，吸热",
+       "凝华，放热",
+       "凝华，吸热",
+       "凝固，放热"
+      ],
+      "answer": 1,
+      "explain": "室内的水蒸气遇到很冷的玻璃，直接变成小冰晶，从气态到固态是凝华，凝华放热。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：霜是露水冻成的吗",
+     "body": "有人说：“夜里先结露，露水冻住就成了霜，所以霜是凝固形成的。”\n\n错在给霜硬加了一个液态的阶段。深秋的晴夜，地面和草叶的温度降到 $0\\ ^\\circ\\mathrm{C}$ 以下，空气中的水蒸气碰到它们，直接变成小冰晶，这才是霜，属于凝华。露是在物体温度高于 $0\\ ^\\circ\\mathrm{C}$ 时，水蒸气液化成的小水珠。\n\n霜和露的来源相同，都是水蒸气；差别在于物体表面有多冷。\n\n两者从外形也能分开：露水冻成的冰是光滑的圆珠，霜是疏松的白色细晶。\n\n避免的办法：问自己“中间真的出现过水吗”。同样，冰冻的衣服变干，中间没有滴水，是升华；如果先化成水再干，才是熔化加蒸发。",
+     "check": {
+      "type": "judge",
+      "stem": "霜的形成是凝华，露的形成是液化，两个过程都要放热",
+      "answer": true,
+      "explain": "霜由水蒸气直接变成小冰晶，露由水蒸气变成小水珠，都是从气态变来的，凝华和液化都要放热。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步判断物态变化",
+     "body": "第一步，写起点。变化前是什么物质、什么状态？樟脑丸：固态；空气中的水：气态，看不见；雾：液态，是小水滴。\n\n第二步，写终点。变化后是什么状态？霜、雪、冰花、雾凇是固态；露、雾、“白气”是液态；“消失”“变干”“变小”，往往是变成了气态。\n\n第三步，连起来取名，再定吸热或放热。固变液、液变气、固变气吸热，反过来放热。\n\n拿一个连续的例子练：白炽灯泡用久了发黑。钨丝温度很高，固态的钨直接变成气态，是升华；气态的钨遇到较冷的玻璃壁，直接变成固态，附在上面，是凝华。\n\n注意：一个现象可能含有两个过程，要按先后分别写出，不要只写最后看到的那个。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把现象和发生的物态变化连起来",
+     "left": [
+      "深秋清晨，瓦片上出现霜",
+      "衣柜里的樟脑丸越来越小",
+      "夏天清晨，草叶上出现露珠",
+      "寒潮过后，水塘结了冰"
+     ],
+     "right": [
+      "升华",
+      "凝固",
+      "凝华",
+      "液化"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "霜由水蒸气直接变成冰晶，是凝华；樟脑丸由固态直接变成气态，是升华；露是水蒸气液化成的水珠；水结冰是凝固。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列现象中，属于升华的是",
+     "choices": [
+      "春天河面上的冰逐渐消融",
+      "洒在地面上的水很快变干",
+      "严冬里冻硬的湿衣服慢慢变干",
+      "清晨的浓雾在日出后散去"
+     ],
+     "answer": 2,
+     "explain": "冻硬的衣服里，冰没有化成水，直接变成水蒸气，是升华。冰消融是熔化，水变干和雾散去都是汽化。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法",
+     "statements": [
+      "物质升华时要从周围吸收热量",
+      "霜是露水遇冷凝固形成的",
+      "干冰是固态的二氧化碳，不是普通的冰"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "升华吸热，所以干冰能用来致冷；霜由空气中的水蒸气直接凝华形成，中间没有出现水；干冰的成分是二氧化碳。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，把装有少量固态碘的密封玻璃管放入 $90\\ ^\\circ\\mathrm{C}$ 的热水中，管内出现紫色气体。碘的熔点是 $113.7\\ ^\\circ\\mathrm{C}$。用热水加热而不用酒精灯直接加热，是为了",
+     "choices": [
+      "使碘蒸气更快地变成固态",
+      "使碘的熔点变得更低一些",
+      "防止玻璃管内的气体液化",
+      "保证碘不会先熔化成液态"
+     ],
+     "answer": 3,
+     "explain": "酒精灯火焰的温度远高于 $113.7\\ ^\\circ\\mathrm{C}$，直接加热时碘可能先熔化再汽化。热水只有 $90\\ ^\\circ\\mathrm{C}$，达不到碘的熔点，这时出现的碘蒸气是由固态直接变来的，才能说明升华。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 192\"><polyline points=\"80,60 80,176 220,176 220,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><rect x=\"81\" y=\"92\" width=\"138\" height=\"83\" fill=\"#dfeaee\" stroke=\"#1d2320\" stroke-width=\"0.01\"/><line x1=\"80\" y1=\"92\" x2=\"220\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M136 24V146A14 14 0 0 0 164 146V24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><rect x=\"140\" y=\"18\" width=\"20\" height=\"14\" fill=\"#cfd6cf\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"144\" cy=\"153\" r=\"2.6\" fill=\"#4a3a5a\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><circle cx=\"150\" cy=\"156\" r=\"2.6\" fill=\"#4a3a5a\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><circle cx=\"156\" cy=\"153\" r=\"2.6\" fill=\"#4a3a5a\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><circle cx=\"150\" cy=\"150\" r=\"2.6\" fill=\"#4a3a5a\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><circle cx=\"145\" cy=\"148\" r=\"2.6\" fill=\"#4a3a5a\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><text x=\"236\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">热水</text><line x1=\"200\" y1=\"104\" x2=\"233\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"236\" y=\"156\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">固态碘</text><line x1=\"158\" y1=\"152\" x2=\"233\" y2=\"152\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"180\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">密封的玻璃管</text><line x1=\"162\" y1=\"26\" x2=\"177\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"0.9\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "白炽灯泡用久了，灯丝变细，灯泡内壁发黑。这一过程中，钨先后发生的物态变化是",
+     "choices": [
+      "先熔化，后凝固",
+      "先汽化，后液化",
+      "先升华，后凝华",
+      "先凝华，后升华"
+     ],
+     "answer": 2,
+     "explain": "灯丝温度很高，固态的钨直接变成气态，是升华；气态的钨遇到温度较低的玻璃壁，直接变成固态附着在上面，是凝华。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列物态变化中，需要吸收热量的是",
+     "choices": [
+      "初春，屋檐下的冰柱化成水滴",
+      "冬天清晨，树枝上形成雾凇",
+      "运输疫苗的箱子里，干冰逐渐变少",
+      "清晨，花瓣上形成晶莹的露珠"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "干冰变少是升华，冰柱化成水是熔化，都吸热。雾凇是水蒸气凝华形成的，露珠是水蒸气液化形成的，都放热。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "飞机在云层中播撒干冰可以实施人工降雨，把其中的过程按先后顺序排好",
+     "steps": [
+      "小冰晶逐渐变大而下降，在下落过程中熔化",
+      "干冰进入冷云层，很快升华成气体",
+      "干冰升华时吸热，使周围的气温急剧下降",
+      "云中的水蒸气遇冷，凝华成许多小冰晶",
+      "熔化成的水滴落到地面，形成降雨"
+     ],
+     "answer": [
+      1,
+      2,
+      3,
+      0,
+      4
+     ],
+     "explain": "干冰的作用是升华吸热。气温下降后水蒸气凝华成冰晶，冰晶变大下落，遇到温暖的气流熔化成雨滴。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "同一种物质的固、液、气三种状态分别用甲、乙、丙表示，它们之间的变化如图所示，箭头旁标出了该变化是吸热还是放热。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 甲表示的状态是",
+       "choices": [
+        "固态",
+        "无法确定",
+        "气态",
+        "液态"
+       ],
+       "answer": 0,
+       "explain": "甲变成乙吸热，甲变成丙也吸热，说明甲向另外两种状态变化时都吸热，只有固态符合。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 由甲直接变成丙，这种物态变化叫",
+       "choices": [
+        "汽化",
+        "熔化",
+        "升华",
+        "凝华"
+       ],
+       "answer": 2,
+       "explain": "乙变成丙吸热，所以乙是液态，丙是气态。固态直接变成气态叫升华。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 下列现象中，发生的变化是“由丙变成乙”的是",
+       "choices": [
+        "浴室的镜子上出现水雾",
+        "衣柜里的樟脑丸变小",
+        "冬天的田野里出现白霜",
+        "雨后的地面逐渐变干"
+       ],
+       "answer": 0,
+       "explain": "由丙变成乙，是气态变成液态，即液化。镜子上的水雾是水蒸气液化成的小水滴；霜是凝华，樟脑丸变小是升华，地面变干是汽化。"
+      }
+     ],
+     "explain": "固态变成另外两种状态都吸热，气态变成另外两种状态都放热，用这一点先定出甲和丙。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 206\"><line x1=\"78.1\" y1=\"130.1\" x2=\"134.3\" y2=\"64.1\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"137.9,59.9 130.8,63.5 135.5,67.5\" fill=\"#1d2320\"/><line x1=\"182.1\" y1=\"59.9\" x2=\"238.3\" y2=\"125.9\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"241.9,130.1 239.5,122.5 234.8,126.5\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"156\" x2=\"224.4\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.7\"/><polygon points=\"230,156 222.6,152.9 222.6,159.1\" fill=\"#1d2320\"/><circle cx=\"56\" cy=\"156\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><circle cx=\"160\" cy=\"34\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"39\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><circle cx=\"264\" cy=\"156\" r=\"26\" fill=\"#eef2ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"264\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><text x=\"96\" y=\"92\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">吸热</text><text x=\"224\" y=\"92\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">吸热</text><text x=\"160\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">吸热</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）自然界中水的变化形成了多种天气现象。下列说法正确的是",
+     "choices": [
+      "雾是水蒸气液化形成的，液化要放热",
+      "霜和窗玻璃上的冰花，形成时都没有经过液态",
+      "雪花是空中的雨滴在下落途中凝固形成的",
+      "露是水蒸气凝华形成的，凝华要放热"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "雾和露都是水蒸气液化形成的小水滴；霜、冰花、雪花都是水蒸气直接凝华成的冰晶。雨滴冻结成的是冰粒，不是雪花。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某冷链箱在运输途中，从外界传入的热量共为 $2.28\\times10^6\\ \\mathrm{J}$，箱内用干冰升华吸热来抵消。$1\\ \\mathrm{kg}$ 干冰升华吸收 $5.7\\times10^5\\ \\mathrm{J}$ 的热量，$1\\ \\mathrm{kg}$ 冰熔化吸收 $3.3\\times10^5\\ \\mathrm{J}$ 的热量，其他吸热不计。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 途中至少有 ____ kg 干冰升华",
+       "answer": "4",
+       "verify": "2.28*10^6/(5.7*10^5)",
+       "explain": "$m=\\dfrac{2.28\\times10^6\\ \\mathrm{J}}{5.7\\times10^5\\ \\mathrm{J/kg}}=4\\ \\mathrm{kg}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 如果改用冰，至少要有 ____ kg 冰熔化（结果保留 2 位有效数字）",
+       "answer": "6.9",
+       "verify": "2.28*10^6/(3.3*10^5)",
+       "explain": "$m=\\dfrac{2.28\\times10^6\\ \\mathrm{J}}{3.3\\times10^5\\ \\mathrm{J/kg}}\\approx6.9\\ \\mathrm{kg}$，比干冰多。",
+       "sig": 2
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 与冰相比，用干冰保冷的另一个好处是",
+       "choices": [
+        "干冰变成的气体比空气更热",
+        "干冰升华放热，不会冻坏货物",
+        "干冰会先变成液体再变成气体",
+        "干冰变成气体，不会弄湿货物"
+       ],
+       "answer": 3,
+       "explain": "干冰直接升华成二氧化碳气体，不留下液体。升华是吸热过程。使用时箱体要留出气孔，避免气体积聚使压强过大。"
+      }
+     ],
+     "explain": "升华吸热越多，抵消同样热量所需的质量越小。计算时用总热量除以每千克吸收的热量。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某冷藏箱每小时从外界传入 {q:d} kJ 的热量，用干冰升华来吸收。1 kg 干冰升华约吸收 570 kJ 热量，要保冷 {t:d} h，至少需要 ____ kg 干冰",
+     "vars": {
+      "q": {
+       "choose": [
+        57,
+        95,
+        114,
+        190,
+        285
+       ]
+      },
+      "t": {
+       "choose": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+       ]
+      }
+     },
+     "where": "mod(q*t*10,570)==0",
+     "answer": "q*t/570",
+     "difficulty": 2,
+     "explain": "共传入热量 ${q:d}\\ \\mathrm{kJ/h}\\times{t:d}\\ \\mathrm{h}$，再除以每千克干冰升华吸收的 $570\\ \\mathrm{kJ}$。"
+    },
+    {
+     "id": "t2",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "冬天寒冷的早晨，常能看到{w}。它的形成过程属于",
+     "vars": {
+      "w": {
+       "choose": [
+        "草地上的白霜",
+        "树枝上的雾凇",
+        "窗玻璃上的冰花"
+       ]
+      }
+     },
+     "choices": [
+      "凝华，放热",
+      "凝固，放热",
+      "凝华，吸热",
+      "液化，放热"
+     ],
+     "difficulty": 1,
+     "explain": "它是空气中的水蒸气遇到很冷的物体，直接变成的小冰晶，从气态到固态是凝华，凝华放热。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "生活中有这样的现象：{w}。其中发生的物态变化是",
+     "vars": {
+      "w": {
+       "choose": [
+        "衣柜里的樟脑丸越放越小",
+        "严冬里冻硬的湿衣服没有滴水就变干了",
+        "放在室温下的干冰逐渐变少",
+        "用久的白炽灯，钨丝变细"
+       ]
+      }
+     },
+     "choices": [
+      "升华，吸热",
+      "升华，放热",
+      "熔化，吸热",
+      "汽化，吸热"
+     ],
+     "difficulty": 1,
+     "explain": "固态的物质没有经过液态，直接变成气态，是升华，升华要吸热。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

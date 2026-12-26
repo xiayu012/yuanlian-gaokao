@@ -1,0 +1,1402 @@
+{
+ "unit": "ph9a17",
+ "points": [
+  {
+   "id": "ph9a17p01",
+   "title": "电流与电压和电阻的关系",
+   "prereq": [],
+   "keywords": [
+    "电流与电压的关系 实验",
+    "电流与电阻的关系 实验",
+    "控制变量 滑动变阻器"
+   ],
+   "lesson": "电压推动电流，电阻阻碍电流，那么电流到底是多少？要同时研究两个因素，就用**控制变量法**，分两步做实验。\n\n**电流与电压**：电阻 $R$ 不变，移动变阻器的滑片，改变 $R$ 两端的电压，读出对应的电流。结论：**电阻一定时，通过导体的电流与它两端的电压成正比**。$I$-$U$ 图象是过原点的直线。\n\n**电流与电阻**：换用不同的定值电阻，保持电阻两端的**电压不变**。结论：**电压一定时，通过导体的电流与导体的电阻成反比**。\n\n第二个实验最容易出错的是：把 5 Ω 换成 10 Ω 后，电阻分到的电压会变大，要移动滑片，使变阻器接入的电阻**也变大**，把电压表示数调回原来的值，再读电流。\n\n滑动变阻器的作用：保护电路；前一个实验里用来改变电阻两端的电压，后一个实验里用来保持电压不变。\n\n说结论时不能颠倒：是“电流随电压、电阻变化”，不能说“电压与电流成正比”；前提“电阻一定”“电压一定”也不能丢。\n\n**例** 某电阻两端电压为 $2\\ \\mathrm{V}$ 时，电流是 $0.16\\ \\mathrm{A}$。电压升到 $5\\ \\mathrm{V}$ 时电流多大？\n解：电阻不变，电流与电压成正比。电压变为 $5\\div2=2.5$ 倍，电流也变为 2.5 倍，$I=0.16\\ \\mathrm{A}\\times2.5=0.4\\ \\mathrm{A}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电压和电流一起变",
+     "body": "定值电阻 $R_1$ 和滑动变阻器串联。下面的图中，横轴是电流，纵轴是电压，标着 $U_1$ 的斜线属于 $R_1$。拖动滑片，你会看到斜线上的点在移动，却始终不离开这条过原点的直线：电压变成 2 倍，电流也变成 2 倍；电压减半，电流也减半。直线说明两者之比不变，因为这个电阻的大小没有变，变阻器只是帮我们改变它两端的电压。结论：电阻一定时，电流与电压成正比。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20,
+      "show": [
+       "ui"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "一个电阻两端的电压是 1.5 V 时，电流是 0.3 A。电压变为 3 V 时，电流是 ____ A",
+      "answer": "0.6",
+      "verify": "0.3*3/1.5",
+      "explain": "电阻不变，电流与电压成正比。电压变为 2 倍，电流也变为 2 倍，为 $0.6\\ \\mathrm{A}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "换了电阻，直接读电流行不行",
+     "body": "题目：研究电流与电阻的关系，把 5 Ω 的电阻换成 10 Ω 后，接下来做什么？\n有同学答：“直接读出电流表的示数，记录下来。”先找找哪里不对。\n这个实验要求电阻两端的电压**不变**。换成 10 Ω 后，它在串联电路里分到的电压变大，电压表示数不再是原来的值。这时读电流，电压和电阻两个因素同时变了，得不出结论。\n正确做法：眼睛看着**电压表**，移动滑片，使变阻器接入的电阻变大，让它多分担一些电压，直到电压表示数回到原来的值，再读电流表。\n怎样避免：口诀“换大调大，换小调小”，调的时候只看电压表。",
+     "check": {
+      "type": "choice",
+      "stem": "保持电阻两端电压不变，把 20 Ω 换成 10 Ω 后，变阻器接入的电阻应",
+      "choices": [
+       "调大",
+       "调小",
+       "保持不变",
+       "调为零"
+      ],
+      "answer": 1,
+      "explain": "换成较小的电阻，它分到的电压变小。要使电压回到原值，变阻器接入的电阻也要调小，即“换小调小”。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "从数据到结论的四步",
+     "body": "**第一步 看谁不变**：表中电阻一列都是 10 Ω，说明研究的是电流与电压的关系。\n**第二步 算比值或乘积**：电压 1 V、2 V、3 V，电流 0.1 A、0.2 A、0.3 A，每组 $U\\div I$ 都等于 10，比值不变，是正比。\n**第三步 换一张表再看**：电压都是 2 V，电阻 5 Ω、10 Ω、20 Ω，电流 0.4 A、0.2 A、0.1 A，每组 $I\\times R$ 都等于 2，乘积不变，是反比。\n**第四步 写完整的话**：先写前提，再写电流在前：“电阻一定时，通过导体的电流与导体两端的电压成正比。”\n作图也一样：$I$-$U$ 图是过原点的直线，$I$-$R$ 图是一条越来越平的曲线。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一个定值电阻两端的电压为 $2\\ \\mathrm{V}$ 时，通过它的电流为 $0.2\\ \\mathrm{A}$。当电压变为 $5\\ \\mathrm{V}$ 时，通过它的电流为 ____ A",
+     "answer": "0.5",
+     "verify": "0.2*5/2",
+     "explain": "电阻一定时，电流与电压成正比。电压变为 $2.5$ 倍，电流为 $0.2\\times2.5=0.5\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "保持电阻两端的电压不变，把 $10\\ \\Omega$ 的电阻换成 $40\\ \\Omega$ 的，通过电阻的电流变为原来的",
+     "choices": [
+      "4 倍",
+      "2 倍",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{4}$"
+     ],
+     "answer": 3,
+     "explain": "电压一定时，电流与电阻成反比。电阻变为 4 倍，电流变为原来的 $\\dfrac{1}{4}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列结论的说法是否正确。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "结论要写明前提，并且是电流随电压、电阻变化。电压是原因，不能说电压与电流成正比；电阻由导体自身决定，不随电流改变。",
+     "statements": [
+      "电阻一定时，电流与导体两端的电压成正比",
+      "电阻一定时，导体两端的电压与电流成正比",
+      "电压一定时，电流与导体的电阻成反比",
+      "电压一定时，导体的电阻与电流成反比"
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图是电阻 a、b 的 $I$-$U$ 图象。下列判断正确的是",
+     "choices": [
+      "两端电压相同时，通过 a 的电流较小",
+      "通过的电流相同时，a 两端的电压较大",
+      "a 的电阻比 b 的电阻小",
+      "b 的电阻随着电压的增大而增大"
+     ],
+     "answer": 2,
+     "explain": "取相同的电压（如 $3\\ \\mathrm{V}$），a 的电流是 $0.6\\ \\mathrm{A}$，b 的电流是 $0.3\\ \\mathrm{A}$。电压相同，电流大的电阻小，所以 a 的电阻较小。两条图线都是过原点的直线，电阻都不变。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"85\" y1=\"165\" x2=\"85\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"85\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"120\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"155\" y1=\"165\" x2=\"155\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"155\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"190\" y1=\"165\" x2=\"190\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"190\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"225\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"260\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"50\" y1=\"144.2\" x2=\"260\" y2=\"144.2\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"148.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><line x1=\"50\" y1=\"123.3\" x2=\"260\" y2=\"123.3\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"127.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><line x1=\"50\" y1=\"102.5\" x2=\"260\" y2=\"102.5\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"106.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><line x1=\"50\" y1=\"81.7\" x2=\"260\" y2=\"81.7\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"85.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><line x1=\"50\" y1=\"60.8\" x2=\"260\" y2=\"60.8\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"64.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><line x1=\"50\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"44\" y=\"178\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"50,165 270,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"276,165 268,161.6 268,168.4\" fill=\"#1d2320\"/><polyline points=\"50,165 50,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,24 46.6,32 53.4,32\" fill=\"#1d2320\"/><text x=\"280\" y=\"159\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">U/V</text><text x=\"58\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"50,165 155,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"50,165 260,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"167\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"245.5\" y=\"70.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用如图电路研究电流与电阻的关系，$R$ 为 $5\\ \\Omega$ 时电压表示数为 $1.5\\ \\mathrm{V}$。断开开关，把 $R$ 换成 $10\\ \\Omega$，再闭合开关后，应当",
+     "choices": [
+      "移动滑片，使变阻器接入的电阻变大，直到电压表示数为 1.5 V",
+      "移动滑片，使变阻器接入的电阻变小，直到电压表示数为 1.5 V",
+      "保持滑片不动，直接读出电流表的示数",
+      "移动滑片，使变阻器接入的电阻变大，直到电流表示数不变"
+     ],
+     "answer": 0,
+     "explain": "换成较大的电阻后，它两端的电压变大。要保持电压为 $1.5\\ \\mathrm{V}$，应增大变阻器接入的电阻，让变阻器多分担一些电压，调节时看电压表。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,45 70,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,34 70,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"76.6,39 76.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"83.4,34 83.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,39 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"90,45 133.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"136\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"137.5,43.5 161,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"166.2,45 192,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"38\" width=\"52\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"244,45 252,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,18 218,32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"218,38 221.4,30 214.6,30\" fill=\"#1d2320\"/><polyline points=\"218,18 270,18 270,45 290,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"208\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"218\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R′</text><polyline points=\"30,45 30,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,45 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,115 69,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"91,115 175,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"175\" y=\"108\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><polyline points=\"215,115 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,115 150,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,115 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,165 184,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"206,165 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "研究电流与电阻的关系，把正确的操作排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "断开开关，接入 5 Ω 的电阻，滑片移到阻值最大处",
+      "闭合开关，移动滑片使电压表示数为 2 V，读出电流",
+      "断开开关，把 5 Ω 的电阻换成 10 Ω",
+      "闭合开关，移动滑片使电压表示数回到 2 V，读出电流",
+      "闭合开关，移动滑片使电流表示数不变，读出电压"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "要控制电阻两端的电压不变。每换一次电阻，都要先断开开关，换好后移动滑片，使电压表示数回到 $2\\ \\mathrm{V}$，再读电流。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）研究电流与电压关系时，对同一个电阻测得数据：$1.0\\ \\mathrm{V}$、$0.12\\ \\mathrm{A}$；$1.5\\ \\mathrm{V}$、$0.18\\ \\mathrm{A}$；$2.0\\ \\mathrm{V}$、$0.24\\ \\mathrm{A}$；$2.5\\ \\mathrm{V}$、$0.36\\ \\mathrm{A}$。下列分析正确的是",
+     "choices": [
+      "前三组数据中，电流与电压成正比",
+      "第四组数据很可能读错或记错了",
+      "电压越大，这个电阻的阻值越小",
+      "第四组的电流应当约为 $0.27\\ \\mathrm{A}$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "前三组的 $U\\div I$ 都约为 $8.3$，电流与电压成正比。按这个规律，$2.5\\ \\mathrm{V}$ 时电流应为 $0.12\\times2.5=0.30\\ \\mathrm{A}$，第四组偏离明显，应当重新测量，而不是认为电阻变了。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "保持电阻两端的电压不变，得到电流随电阻变化的图象如图。电阻为 $15\\ \\Omega$ 时电流为 ____ A；用电流与电阻的反比关系推算，电阻为 $12\\ \\Omega$ 时电流为 ____ A；要使电流为 $0.15\\ \\mathrm{A}$，电阻应为 ____ Ω",
+     "answerKind": "tuple",
+     "answer": "0.2,0.25,20",
+     "verify": [
+      "0.2",
+      "0.3*10/12",
+      "0.3*10/0.15"
+     ],
+     "explain": "从图象读出 $15\\ \\Omega$ 对应 $0.2\\ \\mathrm{A}$。电压不变时，电流与电阻的乘积不变，$0.3\\times10=3$。$12\\ \\Omega$ 时电流为 $3\\div12=0.25\\ \\mathrm{A}$；电流为 $0.15\\ \\mathrm{A}$ 时电阻为 $3\\div0.15=20\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"86.7\" y1=\"165\" x2=\"86.7\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"86.7\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"123.3\" y1=\"165\" x2=\"123.3\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"123.3\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"160\" y1=\"165\" x2=\"160\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"160\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><line x1=\"196.7\" y1=\"165\" x2=\"196.7\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"196.7\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><line x1=\"233.3\" y1=\"165\" x2=\"233.3\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"233.3\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">25</text><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"270\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">30</text><line x1=\"50\" y1=\"144.2\" x2=\"270\" y2=\"144.2\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"148.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><line x1=\"50\" y1=\"123.3\" x2=\"270\" y2=\"123.3\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"127.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><line x1=\"50\" y1=\"102.5\" x2=\"270\" y2=\"102.5\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"106.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><line x1=\"50\" y1=\"81.7\" x2=\"270\" y2=\"81.7\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"85.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><line x1=\"50\" y1=\"60.8\" x2=\"270\" y2=\"60.8\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"64.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><line x1=\"50\" y1=\"40\" x2=\"270\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"44\" y=\"178\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"50,165 280,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"286,165 278,161.6 278,168.4\" fill=\"#1d2320\"/><polyline points=\"50,165 50,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,24 46.6,32 53.4,32\" fill=\"#1d2320\"/><text x=\"290\" y=\"159\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">R/Ω</text><text x=\"58\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"86.7,40 90.3,51.4 94,60.8 97.7,68.8 101.3,75.7 105,81.7 108.7,86.9 112.3,91.5 116,95.6 119.7,99.2 123.3,102.5 127,105.5 130.7,108.2 134.3,110.7 138,112.9 141.7,115 145.3,116.9 149,118.7 152.7,120.4 156.3,121.9 160,123.3 163.7,124.7 167.3,125.9 171,127.1 174.7,128.2 178.3,129.3 182,130.3 185.7,131.2 189.3,132.1 193,132.9 196.7,133.8 200.3,134.5 204,135.2 207.7,135.9 211.3,136.6 215,137.2 218.7,137.8 222.3,138.4 226,139 229.7,139.5 233.3,140 237,140.5 240.7,141 244.3,141.4 248,141.9 251.7,142.3 255.3,142.7 259,143.1 262.7,143.4 266.3,143.8 270,144.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"86.7\" cy=\"40\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"123.3\" cy=\"102.5\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"123.3\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"270\" cy=\"144.2\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用如图电路研究电流与电压的关系，$R$ 是定值电阻。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验中滑动变阻器除了保护电路，还用来",
+       "choices": [
+        "改变 $R$ 两端的电压",
+        "改变电源的电压",
+        "改变 $R$ 的大小",
+        "使电流保持不变"
+       ],
+       "answer": 0,
+       "explain": "研究电流与电压的关系，要保持 $R$ 不变，改变它两端的电压。移动滑片，变阻器分担的电压改变，$R$ 两端的电压也随之改变。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 有人用小灯泡代替 $R$，得到的 $I$-$U$ 图象是弯的。原因是",
+       "choices": [
+        "小灯泡没有电阻",
+        "灯丝的电阻随温度升高而变大",
+        "电压表量程选得太小",
+        "电流表与小灯泡串联了"
+       ],
+       "answer": 1,
+       "explain": "电压升高，灯丝温度升高，电阻变大，不满足“电阻一定”这个前提，所以图象不是直线。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 用定值电阻 $R$ 测得电压为 $1.2\\ \\mathrm{V}$ 时电流为 $0.24\\ \\mathrm{A}$，电压为 $2.8\\ \\mathrm{V}$ 时电流应为 ____ A",
+       "answer": "0.56",
+       "verify": "0.24*2.8/1.2",
+       "explain": "电阻一定，电流与电压成正比，$0.24\\times\\dfrac{2.8}{1.2}=0.56\\ \\mathrm{A}$。"
+      }
+     ],
+     "explain": "研究电流与电压的关系时，前提是电阻不变。变阻器用来改变定值电阻两端的电压。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,45 70,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,34 70,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"76.6,39 76.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"83.4,34 83.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,39 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"90,45 133.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"136\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"137.5,43.5 161,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"166.2,45 192,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"38\" width=\"52\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"244,45 252,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,18 218,32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"218,38 221.4,30 214.6,30\" fill=\"#1d2320\"/><polyline points=\"218,18 270,18 270,45 290,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"208\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"218\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R′</text><polyline points=\"30,45 30,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,45 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,115 69,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"91,115 175,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"175\" y=\"108\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><polyline points=\"215,115 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,115 150,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,115 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,165 184,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"206,165 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "用图示电路研究电流与电阻的关系时，把 $5\\ \\Omega$ 换成 $20\\ \\Omega$ 后，滑片已移到阻值最大处，电压表示数仍大于要求的 $2\\ \\mathrm{V}$。下列办法可行的是",
+     "choices": [
+      "换用最大阻值更大的变阻器",
+      "换用电压更高的电源",
+      "换用更大量程的电压表",
+      "把 $20\\ \\Omega$ 换成 $30\\ \\Omega$ 的电阻"
+     ],
+     "answer": 0,
+     "explain": "变阻器接入的电阻已经最大，分担的电压仍不够，说明它的最大阻值太小，应换用最大阻值更大的变阻器。提高电源电压或换更大的定值电阻，都会使电压表示数更大。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,45 70,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,34 70,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"76.6,39 76.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"83.4,34 83.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,39 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"90,45 133.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"136\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"137.5,43.5 161,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"166.2,45 192,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"38\" width=\"52\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"244,45 252,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,18 218,32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"218,38 221.4,30 214.6,30\" fill=\"#1d2320\"/><polyline points=\"218,18 270,18 270,45 290,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"208\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"218\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R′</text><polyline points=\"30,45 30,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,45 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,115 69,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"91,115 175,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"175\" y=\"108\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><polyline points=\"215,115 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,115 150,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,115 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,165 184,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"206,165 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "一个定值电阻两端的电压是 {u:d} V 时，通过它的电流是 {i:d} A。电压变为 {v:d} V 时，电流是 ____ A",
+     "vars": {
+      "u": {
+       "choose": [
+        1,
+        2,
+        4
+       ]
+      },
+      "k": [
+       2,
+       5
+      ],
+      "i": {
+       "choose": [
+        0.08,
+        0.1,
+        0.12,
+        0.15,
+        0.2
+       ]
+      }
+     },
+     "let": {
+      "v": "u*k",
+      "j": "i*k"
+     },
+     "answer": "j",
+     "difficulty": 1,
+     "explain": "电阻一定时电流与电压成正比，电压变为 {k:d} 倍，电流也变为 {k:d} 倍：${i:d}\\times{k:d}={j:d}$ A。",
+     "id": "t1"
+    },
+    {
+     "stem": "保持电压不变，接入 {r:d} Ω 的电阻时电流是 {i:d} A。换上另一只电阻后，电流变为 {j:d} A，这只电阻是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "j": {
+       "choose": [
+        0.05,
+        0.06,
+        0.08,
+        0.1,
+        0.12
+       ]
+      }
+     },
+     "let": {
+      "i": "j*k",
+      "s": "r*k"
+     },
+     "answer": "s",
+     "difficulty": 2,
+     "explain": "电压一定时电流与电阻成反比。电流变为原来的 $\\dfrac{1}{ {k:d} }$，电阻就是原来的 {k:d} 倍：${r:d}\\times{k:d}={s:d}\\ \\Omega$。",
+     "id": "t2"
+    },
+    {
+     "stem": "通过某电阻的电流是 {i:d} A。把它换成阻值为原来 {b:d} 倍的电阻，同时把电阻两端的电压变为原来的 {a:d} 倍，电流变为 ____ A",
+     "vars": {
+      "i": {
+       "choose": [
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6
+       ]
+      },
+      "a": [
+       2,
+       6
+      ],
+      "b": {
+       "choose": [
+        2,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "j": "i*a/b"
+     },
+     "where": "a!=b",
+     "answer": "j",
+     "difficulty": 3,
+     "explain": "电压变为 {a:d} 倍使电流变为 {a:d} 倍，电阻变为 {b:d} 倍使电流变为 $\\dfrac{1}{ {b:d} }$，所以电流为 ${i:d}\\times{a:d}\\div{b:d}={j:d}$ A。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a17p02",
+   "title": "欧姆定律",
+   "prereq": [
+    "ph9a17p01"
+   ],
+   "keywords": [
+    "欧姆定律 公式 计算",
+    "R=U/I 的理解",
+    "I-U 图像 求电阻"
+   ],
+   "lesson": "实验得出电流与电压成正比、与电阻成反比。19 世纪 20 年代，德国物理学家欧姆把两条规律合成一条：\n\n**导体中的电流，跟导体两端的电压成正比，跟导体的电阻成反比**，这就是欧姆定律：$I=\\dfrac{U}{R}$。$U$ 的单位用伏（V），$R$ 用欧（Ω），$I$ 就是安（A）。知道两个量，就能求第三个：$U=IR$，$R=\\dfrac{U}{I}$。\n\n使用时注意三点\n- **同一导体**：$I$、$U$、$R$ 必须是同一段导体的，不能拿甲的电压除以乙的电阻。\n- **同一时刻**：电路变化后，要用变化后的数据。\n- **统一单位**：mA 先化成 A，kΩ 先化成 Ω。\n\n$R=\\dfrac{U}{I}$ 只是**计算**电阻的式子，不表示电阻由电压和电流决定。对同一个定值电阻，$U$ 变几倍，$I$ 也变几倍，比值不变。\n\n**例** 一只指示灯工作时的电阻是 $600\\ \\Omega$，通过它的电流是 $20\\ \\mathrm{mA}$，它两端的电压是多少？如果加上 $6\\ \\mathrm{V}$ 的电压，而电阻不变，电流是多少？\n解：先化单位，$I=20\\ \\mathrm{mA}=0.02\\ \\mathrm{A}$，$U=IR=0.02\\ \\mathrm{A}\\times600\\ \\Omega=12\\ \\mathrm{V}$。电压为 $6\\ \\mathrm{V}$ 时，$I'=\\dfrac{U'}{R}=\\dfrac{6\\ \\mathrm{V}}{600\\ \\Omega}=0.01\\ \\mathrm{A}=10\\ \\mathrm{mA}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电阻决定直线的陡缓",
+     "body": "图中横轴 $x$ 是导体两端的电压（伏），纵轴是电流（安），参数 $r$ 是导体的电阻（欧）。固定 $r$ 不动，沿着直线看：电压加倍，电流也加倍，两者的比总等于 $r$。再把 $r$ 拖大，直线变平，同样 6 V 的电压，电流变小；把 $r$ 拖小，直线变陡，电流变大。因为 $I=\\dfrac{U}{R}$，电阻大就是对电流的阻碍强。所以在 $I$-$U$ 图上，直线越靠近横轴，电阻越大。结论：电压和电阻一起决定电流。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x/r"
+       }
+      ],
+      "params": {
+       "r": [
+        5,
+        40,
+        1,
+        10
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       1.2
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "把 15 Ω 的电阻接在 6 V 的电压上，电流是 ____ A",
+      "answer": "0.4",
+      "verify": "6/15",
+      "explain": "$I=\\dfrac{U}{R}=\\dfrac{6}{15}=0.4\\ \\mathrm{A}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "由 R=U/I，能说电阻与电压成正比吗",
+     "body": "题目：一个电阻两端加 6 V 电压时，电流是 0.3 A。把电压减为 0，它的电阻是多少？\n有同学答：“由 $R=\\dfrac{U}{I}$，$U=0$，所以 $R=0$。”先找找哪里不对。\n电压为 0 时，电流也是 0，$\\dfrac{0}{0}$ 没有意义，不能这样算。电阻是导体自己的性质，$R=\\dfrac{6}{0.3}=20\\ \\Omega$，不加电压时仍是 20 Ω。\n对这只电阻，电压变成 12 V，电流就变成 0.6 A，比值还是 20 Ω：是电压和电流**一起变**，保证比值不变。\n怎样避免：$I=\\dfrac{U}{R}$ 表示谁决定谁，$R=\\dfrac{U}{I}$ 只是用测得的数据算电阻。公式能变形，因果关系不能倒过来。",
+     "check": {
+      "type": "choice",
+      "stem": "一个 $20\\ \\Omega$ 的电阻两端电压从 $4\\ \\mathrm{V}$ 升到 $8\\ \\mathrm{V}$（温度不变），则",
+      "choices": [
+       "电阻变为 40 Ω，电流不变",
+       "电阻不变，电流变为 2 倍",
+       "电阻变为 10 Ω，电流变大",
+       "电阻不变，电流也不变"
+      ],
+      "answer": 1,
+      "explain": "电阻由导体自身决定，仍为 $20\\ \\Omega$；由 $I=\\dfrac{U}{R}$，电压变为 2 倍，电流变为 2 倍。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "用欧姆定律解题四步",
+     "body": "**第一步 定对象**：要算哪一段导体，就圈出这一段，写上它的 $U$、$I$、$R$，已知的填数，未知的打问号。\n**第二步 化单位**：250 mA 写成 0.25 A，1.2 kΩ 写成 1200 Ω。\n**第三步 选式子**：求电流用 $I=\\dfrac{U}{R}$，求电压用 $U=IR$，求电阻用 $R=\\dfrac{U}{I}$。\n**第四步 代数带单位**：例如电阻 24 Ω，电流 250 mA，$U=IR=0.25\\ \\mathrm{A}\\times24\\ \\Omega=6\\ \\mathrm{V}$。\n算完看数量级：小灯泡的电流是零点几安，如果算出 250 A，一定是忘了把毫安化成安。电压变化后再求电流，要用新的电压重新代一次，不能用旧数据。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一只电铃的电阻是 $40\\ \\Omega$，正常工作时两端的电压是 $8\\ \\mathrm{V}$，通过它的电流是 ____ A",
+     "answer": "0.2",
+     "verify": "8/40",
+     "explain": "由欧姆定律 $I=\\dfrac{U}{R}=\\dfrac{8}{40}=0.2\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一只 LED 灯珠工作时通过的电流是 $15\\ \\mathrm{mA}$，与它串联的保护电阻是 $200\\ \\Omega$。保护电阻两端的电压是 ____ V",
+     "answer": "3",
+     "verify": "0.015*200",
+     "explain": "串联电路电流相等，通过保护电阻的电流也是 $15\\ \\mathrm{mA}=0.015\\ \\mathrm{A}$，$U=IR=0.015\\times200=3\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于公式 $R=\\dfrac{U}{I}$，下列理解正确的是",
+     "choices": [
+      "电阻与电压成正比",
+      "电阻与电流成反比",
+      "同一电阻的 $U$ 与 $I$ 之比不变",
+      "电压为零时，电阻为零"
+     ],
+     "answer": 2,
+     "explain": "电阻是导体本身的性质，由材料、长度、横截面积和温度决定。对同一电阻，电压和电流同倍数变化，比值不变，所以可以用这个式子计算电阻。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图是某电阻的 $I$-$U$ 图象，它的电阻为 ____ Ω；当它两端的电压为 $4.5\\ \\mathrm{V}$ 时，通过它的电流为 ____ A",
+     "answerKind": "tuple",
+     "answer": "15,0.3",
+     "verify": [
+      "3/0.2",
+      "4.5/(3/0.2)"
+     ],
+     "explain": "图线过点 $(3\\ \\mathrm{V},0.2\\ \\mathrm{A})$，$R=\\dfrac{3}{0.2}=15\\ \\Omega$。电阻不变，$I=\\dfrac{4.5}{15}=0.3\\ \\mathrm{A}$。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"85\" y1=\"165\" x2=\"85\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"85\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"120\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"155\" y1=\"165\" x2=\"155\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"155\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"190\" y1=\"165\" x2=\"190\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"190\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"225\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"260\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"50\" y1=\"144.2\" x2=\"260\" y2=\"144.2\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"148.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><line x1=\"50\" y1=\"123.3\" x2=\"260\" y2=\"123.3\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"127.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><line x1=\"50\" y1=\"102.5\" x2=\"260\" y2=\"102.5\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"106.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><line x1=\"50\" y1=\"81.7\" x2=\"260\" y2=\"81.7\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"85.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><line x1=\"50\" y1=\"60.8\" x2=\"260\" y2=\"60.8\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"64.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><line x1=\"50\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"44\" y=\"178\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"50,165 270,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"276,165 268,161.6 268,168.4\" fill=\"#1d2320\"/><polyline points=\"50,165 50,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,24 46.6,32 53.4,32\" fill=\"#1d2320\"/><text x=\"280\" y=\"159\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">U/V</text><text x=\"58\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"50,165 260,81.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"123.3\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断关于欧姆定律的说法。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "由 $I=U/R$，电压相同，电阻小的电流大。计算时三个量必须属于同一导体、同一时刻。电流相同时 $U=IR$，电阻大的两端电压大。通过导体的电流为零时，它的电阻不变。",
+     "statements": [
+      "两端电压相同时，电阻越小的导体，通过的电流越大",
+      "用一只灯的电压除以另一只灯的电阻，可以得到电流",
+      "通过两个电阻的电流相同时，电阻大的两端电压大",
+      "通过导体的电流为零时，导体的电阻也为零"
+     ]
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "人体的电阻并不固定，皮肤潮湿时会明显变小。假设某人在皮肤潮湿时，双手之间的电阻只有 $800\\ \\Omega$，如果两手间加上 $220\\ \\mathrm{V}$ 的电压，通过人体的电流为 ____ A，已远超过约 $0.03\\ \\mathrm{A}$ 的危险值；要使电流不超过 $0.03\\ \\mathrm{A}$，两手间的电压不能超过 ____ V",
+     "answerKind": "tuple",
+     "answer": "0.275,24",
+     "verify": [
+      "220/800",
+      "0.03*800"
+     ],
+     "explain": "$I=\\dfrac{U}{R}=\\dfrac{220}{800}=0.275\\ \\mathrm{A}$。电流为 $0.03\\ \\mathrm{A}$ 时，$U=IR=0.03\\times800=24\\ \\mathrm{V}$。所以湿手绝不能碰开关和插头。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "U",
+      "I",
+      "a"
+     ],
+     "stem": "一个定值电阻两端的电压为 $U$ 时，通过它的电流为 $I$。当它两端的电压增大 $a$ 后，通过它的电流为 ____（用 $U$、$I$、$a$ 表示）",
+     "answer": "I*(U+a)/U",
+     "explain": "电阻 $R=\\dfrac{U}{I}$ 不变，新的电压是 $U+a$，电流为 $\\dfrac{U+a}{R}=\\dfrac{I(U+a)}{U}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "某定值电阻两端的电压从 $6\\ \\mathrm{V}$ 增大到 $9\\ \\mathrm{V}$，通过它的电流增大了 $0.15\\ \\mathrm{A}$。这个电阻的阻值为 ____ Ω，电压为 $9\\ \\mathrm{V}$ 时通过它的电流为 ____ A",
+     "answerKind": "tuple",
+     "answer": "20,0.45",
+     "verify": [
+      "(9-6)/0.15",
+      "9/((9-6)/0.15)"
+     ],
+     "explain": "设电阻为 $R$，$\\dfrac{9}{R}-\\dfrac{6}{R}=0.15$，得 $R=\\dfrac{3}{0.15}=20\\ \\Omega$。电压为 $9\\ \\mathrm{V}$ 时，$I=\\dfrac{9}{20}=0.45\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）如图是定值电阻 $R$ 和小灯泡 $L$ 的 $I$-$U$ 图象。下列说法正确的是",
+     "choices": [
+      "$R$ 的阻值为 $10\\ \\Omega$",
+      "$L$ 的电阻随电压升高而变小",
+      "两端电压都为 $2\\ \\mathrm{V}$ 时，$L$ 的电阻比 $R$ 小",
+      "$R$、$L$ 并联在 $2\\ \\mathrm{V}$ 的电源上，干路电流为 $0.4\\ \\mathrm{A}$"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$R$ 的图线过 $(4\\ \\mathrm{V},0.4\\ \\mathrm{A})$，$R=10\\ \\Omega$。电压 $2\\ \\mathrm{V}$ 时，$L$ 的电流是 $0.3\\ \\mathrm{A}$，电阻约 $6.7\\ \\Omega$，比 $R$ 小；$4\\ \\mathrm{V}$ 时 $L$ 的电阻为 $10\\ \\Omega$，说明它随电压升高而变大。并联在 $2\\ \\mathrm{V}$ 电源上，干路电流为 $0.2+0.3=0.5\\ \\mathrm{A}$。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"85\" y1=\"165\" x2=\"85\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"85\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"120\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"155\" y1=\"165\" x2=\"155\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"155\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"190\" y1=\"165\" x2=\"190\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"190\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"225\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"260\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"50\" y1=\"144.2\" x2=\"260\" y2=\"144.2\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"148.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><line x1=\"50\" y1=\"123.3\" x2=\"260\" y2=\"123.3\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"127.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><line x1=\"50\" y1=\"102.5\" x2=\"260\" y2=\"102.5\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"106.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><line x1=\"50\" y1=\"81.7\" x2=\"260\" y2=\"81.7\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"85.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><line x1=\"50\" y1=\"60.8\" x2=\"260\" y2=\"60.8\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"64.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><line x1=\"50\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"44\" y=\"178\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"50,165 270,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"276,165 268,161.6 268,168.4\" fill=\"#1d2320\"/><polyline points=\"50,165 50,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,24 46.6,32 53.4,32\" fill=\"#1d2320\"/><text x=\"280\" y=\"159\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">U/V</text><text x=\"58\" y=\"30\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"50,165 260,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"50,165 51.9,162.7 54.5,159.4 57.7,155.6 61,151.6 64.4,147.6 67.5,144.2 70.4,141.1 73.3,138.2 76.2,135.4 79.2,132.7 82.1,130 85,127.5 87.9,125 90.8,122.7 93.8,120.4 96.7,118.2 99.6,116.1 102.5,114 105.2,111.9 107.7,110 110.2,108.2 112.9,106.3 116.1,104.4 120,102.5 124.8,100.4 130.4,98.3 136.4,96.1 142.7,93.9 149,91.9 155,90 160.8,88.3 166.7,86.8 172.5,85.4 178.3,84.1 184.2,82.9 190,81.7 195.8,80.5 201.7,79.4 207.5,78.3 213.3,77.3 219.2,76.3 225,75.4 231.2,74.6 238,73.7 244.7,72.9 250.9,72.3 256.2,71.7 260,71.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"81.7\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"120\" cy=\"102.5\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"120\" cy=\"123.3\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"214.5\" y=\"54.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><text x=\"239\" y=\"91.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某同学用热敏电阻 $R_t$ 制作测温仪。图甲是 $R_t$ 的阻值随温度变化的图象，图乙是测温电路，电源电压恒为 $6\\ \\mathrm{V}$，电流表量程为 0～0.6 A。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 温度为 $40\\ ^\\circ\\mathrm{C}$ 时，电流表的示数为 ____ A",
+       "answer": "0.2",
+       "verify": "6/30",
+       "explain": "由图甲，$40\\ ^\\circ\\mathrm{C}$ 时 $R_t=30\\ \\Omega$，$I=\\dfrac{U}{R_t}=\\dfrac{6}{30}=0.2\\ \\mathrm{A}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 电流表示数为 $0.3\\ \\mathrm{A}$ 时，温度为 ____ ℃",
+       "answer": "60",
+       "verify": "(50-6/0.3)/0.5",
+       "explain": "$R_t=\\dfrac{U}{I}=\\dfrac{6}{0.3}=20\\ \\Omega$，由图甲查得温度为 $60\\ ^\\circ\\mathrm{C}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 不损坏电流表时，能测的最高温度为 ____ ℃",
+       "answer": "80",
+       "verify": "(50-6/0.6)/0.5",
+       "explain": "电流最大为 $0.6\\ \\mathrm{A}$，此时 $R_t=\\dfrac{6}{0.6}=10\\ \\Omega$，由图甲查得温度为 $80\\ ^\\circ\\mathrm{C}$。温度再高，电阻更小，电流会超过量程。"
+      }
+     ],
+     "explain": "电压不变时，电阻和电流一一对应；图象又把电阻和温度对应起来，所以能把电流表的刻度改成温度。",
+     "svg": "<svg viewBox=\"0 0 350 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"83.5\" y1=\"130\" x2=\"83.5\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"83.5\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><line x1=\"121\" y1=\"130\" x2=\"121\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"121\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">40</text><line x1=\"158.5\" y1=\"130\" x2=\"158.5\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"158.5\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">60</text><line x1=\"196\" y1=\"130\" x2=\"196\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"196\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">80</text><line x1=\"46\" y1=\"111\" x2=\"196\" y2=\"111\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"40\" y=\"115\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">10</text><line x1=\"46\" y1=\"92\" x2=\"196\" y2=\"92\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"40\" y=\"96\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"46\" y1=\"73\" x2=\"196\" y2=\"73\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"40\" y=\"77\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">30</text><line x1=\"46\" y1=\"54\" x2=\"196\" y2=\"54\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"40\" y=\"58\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">40</text><line x1=\"46\" y1=\"35\" x2=\"196\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"40\" y=\"39\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">50</text><text x=\"40\" y=\"143\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"46,130 206,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"212,130 204,126.6 204,133.4\" fill=\"#1d2320\"/><polyline points=\"46,130 46,25\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"46,19 42.6,27 49.4,27\" fill=\"#1d2320\"/><text x=\"216\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">t/℃</text><text x=\"54\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">R/Ω</text><polyline points=\"46,35 196,111\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"120\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">图甲</text><polyline points=\"242,40 269.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"272\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"273.5,38.5 297,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"286\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"302.2,40 330,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"242,40 242,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"330,40 330,74\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"330\" cy=\"85\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"330\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"330,96 330,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"242,130 249,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"249\" y=\"123\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"269\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">t</tspan></text><polyline points=\"289,130 300,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"320,119 320,141\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"313.4,124 313.4,136\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"306.6,119 306.6,141\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"300,124 300,136\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"320,130 330,130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"286\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">图乙</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "一个 {r:d} Ω 的电阻两端加 {u:d} V 的电压，通过它的电流是 ____ A",
+     "vars": {
+      "r": {
+       "choose": [
+        5,
+        8,
+        10,
+        15,
+        20,
+        25,
+        40,
+        50
+       ]
+      },
+      "u": {
+       "choose": [
+        1.5,
+        2,
+        3,
+        4,
+        4.5,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "let": {
+      "i": "u/r"
+     },
+     "where": "i<=1 and mod(i*1000,1)==0",
+     "answer": "i",
+     "difficulty": 1,
+     "explain": "$I=\\dfrac{U}{R}=\\dfrac{ {u:d} }{ {r:d} }={i:d}$ A。",
+     "id": "t1"
+    },
+    {
+     "stem": "某指示灯正常工作时的电流是 {m:d} mA，电阻是 {k:d} kΩ，它两端的电压是 ____ V",
+     "vars": {
+      "m": [
+       2,
+       20
+      ],
+      "k": {
+       "choose": [
+        0.2,
+        0.3,
+        0.5,
+        0.6,
+        1,
+        1.2,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "u": "m*k"
+     },
+     "where": "u<=24",
+     "answer": "u",
+     "difficulty": 2,
+     "explain": "先化单位：${m:d}$ mA $={m:d}\\times10^{-3}$ A，${k:d}\\ \\mathrm{k\\Omega}={k:d}\\times10^{3}\\ \\Omega$，$U=IR={m:d}\\times{k:d}={u:d}$ V。",
+     "id": "t2"
+    },
+    {
+     "stem": "一个定值电阻两端的电压增大 {d:d} V 时，通过它的电流增大 {i:d} A。这个电阻是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        40
+       ]
+      },
+      "i": {
+       "choose": [
+        0.04,
+        0.05,
+        0.1,
+        0.12,
+        0.15,
+        0.2
+       ]
+      }
+     },
+     "let": {
+      "d": "r*i"
+     },
+     "where": "d<=6",
+     "answer": "r",
+     "difficulty": 3,
+     "explain": "电阻不变，$\\Delta U=\\Delta I\\cdot R$，所以 $R=\\dfrac{ {d:d} }{ {i:d} }={r:d}\\ \\Omega$。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a17p03",
+   "title": "电阻的测量",
+   "prereq": [
+    "ph9a17p02"
+   ],
+   "keywords": [
+    "伏安法测电阻 实验",
+    "测小灯泡电阻",
+    "只用电压表 测电阻 特殊方法"
+   ],
+   "lesson": "一只电阻的标志磨掉了，怎样知道它的阻值？由 $R=\\dfrac{U}{I}$，用电压表测它两端的电压，用电流表测通过它的电流，就能算出来。这种方法叫**伏安法**。\n\n**电路**：待测电阻 $R_x$、电流表、滑动变阻器、开关和电源串联，电压表并联在 $R_x$ 两端。变阻器的作用是保护电路，并改变 $R_x$ 的电压和电流，以便**多测几组**。\n\n**步骤**：断开开关连电路，滑片放在阻值最大处；闭合开关，移动滑片，读出三组 $U$、$I$；分别算出电阻，再处理数据。\n\n**数据处理要分清对象**\n- 定值电阻：各组结果差别来自误差，取**平均值**。\n- 小灯泡：灯丝温度越高电阻越大，各组电阻本来就不同，**不能取平均值**。\n\n**找故障**：闭合开关后，电流表无示数、电压表示数接近电源电压，多半是 $R_x$ 断路；电流表有示数、电压表为零，多半是 $R_x$ 短路。\n\n**例** 测某电阻得到三组数据：$1.0\\ \\mathrm{V}$、$0.10\\ \\mathrm{A}$；$2.0\\ \\mathrm{V}$、$0.21\\ \\mathrm{A}$；$2.5\\ \\mathrm{V}$、$0.24\\ \\mathrm{A}$。求它的阻值，保留一位小数。\n解：由 $R=\\dfrac{U}{I}$，三次分别为 $10.0\\ \\Omega$、$9.5\\ \\Omega$、$10.4\\ \\Omega$。定值电阻取平均值：$\\dfrac{10.0+9.5+10.4}{3}\\ \\Omega\\approx10.0\\ \\Omega$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：测出一条直线",
+     "body": "把 $R_1$ 当成待测电阻，和滑动变阻器串联，读电流表和 $R_1$ 两端的电压表。拖动滑片，每停一次，就得到一组电压和电流。你会看到图中代表 $R_1$ 的点总在一条过原点的斜线上，任取一点用电压除以电流，结果都是 10 Ω。因为电阻没有变，变阻器只是让它在不同的电压下工作，测的次数越多，读数时的偶然偏差越容易互相抵消。结论：用 $R=\\dfrac{U}{I}$ 测电阻，变阻器帮我们取得多组数据。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20,
+      "show": [
+       "ui"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "某次测量，电压表示数为 2.7 V，电流表示数为 0.3 A，待测电阻为 ____ Ω",
+      "answer": "9",
+      "verify": "2.7/0.3",
+      "explain": "$R=\\dfrac{U}{I}=\\dfrac{2.7}{0.3}=9\\ \\Omega$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "小灯泡的电阻能取平均值吗",
+     "body": "题目：测小灯泡电阻得到三组结果：1.0 V 时 5.0 Ω，2.0 V 时 7.7 Ω，2.5 V 时 8.3 Ω。灯泡的电阻是多少？\n有同学答：“取平均值，$(5.0+7.7+8.3)\\div3=7.0\\ \\Omega$。”先找找哪里不对。\n取平均值是为了减小**误差**，前提是被测的量本身不变。灯丝发光时温度很高，电压越大温度越高，电阻也越大。三个数不同，是电阻真的变了，不是量错了。平均出来的 7.0 Ω 不对应任何一种工作状态。\n正确说法：灯泡在 2.5 V 电压下工作时，电阻是 8.3 Ω；并说明灯丝电阻随温度升高而增大。\n怎样避免：取平均值之前先问一句，“这个量在几次测量里应该相同吗？”",
+     "check": {
+      "type": "choice",
+      "stem": "测定值电阻时多次测量的目的是",
+      "choices": [
+       "取平均值，减小误差",
+       "研究电阻随温度的变化",
+       "使电阻逐渐变大",
+       "保护电压表"
+      ],
+      "answer": 0,
+      "explain": "定值电阻的阻值不变，多次测量取平均值可以减小误差。测小灯泡时多次测量，是为了看电阻怎样随温度变化。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "少了一只电表怎么办",
+     "body": "**例** 只有一只电压表、一个阻值为 20 Ω 的定值电阻 R₀、电源、开关和导线，怎样测未知电阻 Rₓ？\n思路：缺电流表，就让 R₀ 来“当电流表”。把 R₀ 和 Rₓ **串联**，电流相等。先用电压表测 R₀ 两端的电压，再测 Rₓ 两端的电压。\n设测得 $U_0=2.0\\ \\mathrm{V}$，$U_x=1.5\\ \\mathrm{V}$。电流 $I=\\dfrac{U_0}{R_0}=\\dfrac{2.0}{20}=0.1\\ \\mathrm{A}$，所以 $R_x=\\dfrac{U_x}{I}=\\dfrac{1.5}{0.1}=15\\ \\Omega$。写成式子是 $R_x=\\dfrac{U_x}{U_0}R_0$。\n如果只有电流表，就让 R₀ 和 Rₓ **并联**，两端电压相等，先测 R₀ 支路的电流，得到电压。最后一步留给你：电流 $I_0=0.3\\ \\mathrm{A}$，$I_x=0.2\\ \\mathrm{A}$，R₀ 是 20 Ω，Rₓ 是多少？（答案：30 Ω）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "用伏安法测电阻，依据的原理是",
+     "choices": [
+      "$I=I_1+I_2$",
+      "$U=U_1+U_2$",
+      "$R=\\dfrac{U}{I}$",
+      "$R=R_1+R_2$"
+     ],
+     "answer": 2,
+     "explain": "用电压表测出待测电阻两端的电压，用电流表测出通过它的电流，由欧姆定律的变形式 $R=\\dfrac{U}{I}$ 算出电阻。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "用伏安法测一只电阻，电压表的示数为 $2.6\\ \\mathrm{V}$，电流表的示数为 $0.2\\ \\mathrm{A}$，这只电阻的阻值为 ____ Ω",
+     "answer": "13",
+     "verify": "2.6/0.2",
+     "explain": "$R=\\dfrac{U}{I}=\\dfrac{2.6}{0.2}=13\\ \\Omega$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "order",
+     "stem": "用伏安法测定值电阻，把正确的操作排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "断开开关，按电路图连接实物",
+      "把变阻器的滑片移到阻值最大处",
+      "闭合开关，移动滑片，记录三组电压和电流",
+      "断开开关，算出三次电阻并取平均值",
+      "把电流表并联在电阻两端读数"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "连接时断开开关，闭合前滑片放在阻值最大处，防止电流过大；移动滑片取得多组数据；定值电阻取平均值减小误差。电流表不能并联在电阻两端。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "测电阻时两只电表的指针位置如图，电压表用 0～3 V 量程，电流表用 0～0.6 A 量程。电压为 ____ V，电流为 ____ A，待测电阻为 ____ Ω",
+     "answerKind": "tuple",
+     "answer": "2.4,0.3,8",
+     "verify": [
+      "2+4*0.1",
+      "0.2+5*0.02",
+      "2.4/0.3"
+     ],
+     "explain": "电压表每小格 $0.1\\ \\mathrm{V}$，示数 $2+4\\times0.1=2.4\\ \\mathrm{V}$；电流表每小格 $0.02\\ \\mathrm{A}$，指针在正中间，示数 $0.2+5\\times0.02=0.3\\ \\mathrm{A}$。$R=\\dfrac{2.4}{0.3}=8\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 175\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32.5 85.1 A62 62 0 0 1 127.5 85.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"32.5,85.1 39.4,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"34.9,82.5 37.8,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"37.5,79.9 40.2,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"40.1,77.5 42.7,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"43,75.3 45.4,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"45.9,73.2 49.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"49,71.3 51,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"52.2,69.6 54,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"55.4,68.1 57,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"58.8,66.7 60.2,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"62.2,65.6 64.8,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"65.7,64.7 66.6,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"69.2,63.9 69.9,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"72.8,63.4 73.3,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"76.4,63.1 76.6,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"80,63 80,69.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"83.6,63.1 83.4,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"87.2,63.4 86.7,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"90.8,63.9 90.1,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"94.3,64.7 93.4,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"97.8,65.6 95.2,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"101.2,66.7 99.8,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"104.6,68.1 103,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"107.8,69.6 106,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"111,71.3 109,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"114.1,73.2 110.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"117,75.3 114.6,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"119.9,77.5 117.3,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"122.5,79.9 119.8,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"125.1,82.5 122.2,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"127.5,85.1 120.6,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"25.6\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"44.8\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"59.6\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"66.8\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"100.4\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"93.2\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"134.4\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><text x=\"115.2\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><polyline points=\"80,125 110,73\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"80\" cy=\"125\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"80\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><text x=\"80\" y=\"161\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">接“-”和“3”</text><rect x=\"10\" y=\"36\" width=\"140\" height=\"134\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"6\"/><path d=\"M190.5 85.1 A62 62 0 0 1 285.5 85.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"190.5,85.1 197.4,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"192.9,82.5 195.8,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"195.5,79.9 198.2,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"198.1,77.5 200.7,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"201,75.3 203.4,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"203.9,73.2 207.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"207,71.3 209,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"210.2,69.6 212,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"213.4,68.1 215,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"216.8,66.7 218.2,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"220.2,65.6 222.8,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"223.7,64.7 224.6,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"227.2,63.9 227.9,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"230.8,63.4 231.3,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"234.4,63.1 234.6,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"238,63 238,69.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"241.6,63.1 241.4,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"245.2,63.4 244.7,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"248.8,63.9 248.1,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"252.3,64.7 251.4,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"255.8,65.6 253.2,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"259.2,66.7 257.8,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"262.6,68.1 261,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"265.8,69.6 264,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"269,71.3 267,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"272.1,73.2 268.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"275,75.3 272.6,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"277.9,77.5 275.3,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"280.5,79.9 277.8,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"283.1,82.5 280.2,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"285.5,85.1 278.6,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"183.6\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"202.8\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"217.6\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"224.8\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"258.4\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"251.2\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"292.4\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"273.2\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><polyline points=\"238,125 238,65\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"238\" cy=\"125\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"238\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"238\" y=\"161\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">接“-”和“0.6”</text><rect x=\"168\" y=\"36\" width=\"140\" height=\"134\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"6\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，甲、乙是电流表和电压表，用来测 $R$ 的阻值。正确的接法是",
+     "choices": [
+      "甲是电流表，乙是电压表",
+      "甲是电压表，乙是电流表",
+      "甲、乙互换位置也不影响测量",
+      "甲、乙应改为都与 $R$ 串联"
+     ],
+     "answer": 0,
+     "explain": "甲与 $R$ 串联，测通过 $R$ 的电流，是电流表；乙并联在 $R$ 两端，测它的电压，是电压表。如果互换，乙处的电流表会把 $R$ 短接。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,45 70,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,34 70,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"76.6,39 76.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"83.4,34 83.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,39 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"90,45 133.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"136\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"137.5,43.5 161,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"166.2,45 192,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"38\" width=\"52\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"244,45 252,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,18 218,32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"218,38 221.4,30 214.6,30\" fill=\"#1d2320\"/><polyline points=\"218,18 270,18 270,45 290,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"208\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"218\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R′</text><polyline points=\"30,45 30,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,45 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,115 69,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><polyline points=\"91,115 175,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"175\" y=\"108\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><polyline points=\"215,115 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,115 150,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,115 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,165 184,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><polyline points=\"206,165 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）用如图电路测小灯泡的电阻。闭合开关后灯不亮，电流表几乎无示数，电压表示数接近电源电压。已知只有一处故障，下列说法正确的是",
+     "choices": [
+      "可能是小灯泡的灯丝断了",
+      "可能是滑动变阻器断路",
+      "可能是灯泡与灯座接触不良",
+      "可能是小灯泡短路"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "电流表无示数说明电路断开；电压表仍接近电源电压，说明电压表两端以外的部分是通的，断开处在小灯泡这一段，灯丝断了或灯座接触不良都有可能。变阻器断路时电压表没有示数；灯泡短路时电流表有示数。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,45 70,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,34 70,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"76.6,39 76.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"83.4,34 83.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,39 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"90,45 133.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"136\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"137.5,43.5 161,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"166.2,45 192,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"192\" y=\"38\" width=\"52\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"244,45 252,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,18 218,32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"218,38 221.4,30 214.6,30\" fill=\"#1d2320\"/><polyline points=\"218,18 270,18 270,45 290,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"208\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"218\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R′</text><polyline points=\"30,45 30,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,45 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,115 69,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"91,115 184,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"115\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"187.2,107.2 202.8,122.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"187.2,122.8 202.8,107.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"97\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text><polyline points=\"206,115 290,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,115 150,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,115 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,165 184,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"206,165 240,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"115\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断关于测电阻实验的说法。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "定值电阻多次测量取平均值减小误差；灯丝电阻随温度变化，不能取平均值。闭合开关前滑片应在阻值最大处。变阻器与待测电阻串联，能改变它的电压和电流，得到多组数据。",
+     "statements": [
+      "测定值电阻时，多次测量取平均值是为了减小误差",
+      "测小灯泡电阻时，应把几次结果的平均值作为灯泡的电阻",
+      "滑动变阻器能改变待测电阻两端的电压",
+      "闭合开关前，滑片应放在阻值最小处"
+     ]
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "测某定值电阻得到三组数据：$1.2\\ \\mathrm{V}$、$0.12\\ \\mathrm{A}$；$1.9\\ \\mathrm{V}$、$0.20\\ \\mathrm{A}$；$2.6\\ \\mathrm{V}$、$0.25\\ \\mathrm{A}$。根据这三组数据，这个电阻的阻值为 ____ Ω（结果保留两位有效数字）",
+     "answer": "10",
+     "sig": 2,
+     "verify": "(1.2/0.12+1.9/0.20+2.6/0.25)/3",
+     "explain": "三次结果分别为 $10.0\\ \\Omega$、$9.5\\ \\Omega$、$10.4\\ \\Omega$，平均值为 $\\dfrac{10.0+9.5+10.4}{3}\\approx10\\ \\Omega$。应先分别算出每次的电阻，再取平均值。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "只有一只电压表，没有电流表。用如图电路测未知电阻 $R_x$，$R_0$ 是阻值已知的定值电阻，电源电压保持不变。闭合开关 S，把电压表先后接在 A、B 间和 B、C 间，示数分别为 $U_1$ 和 $U_2$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 能这样测，是因为 $R_0$ 和 $R_x$",
+       "choices": [
+        "两端的电压相等",
+        "通过的电流相等",
+        "电阻之和不变",
+        "都与电压表串联"
+       ],
+       "answer": 1,
+       "explain": "$R_0$ 与 $R_x$ 串联，电流处处相等，用 $R_0$ 的电压和阻值就能算出电流。"
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "R_0",
+        "U_1",
+        "U_2"
+       ],
+       "stem": "(2) 未知电阻 $R_x=$ ____（用 $R_0$、$U_1$、$U_2$ 表示）",
+       "answer": "U_2*R_0/U_1",
+       "explain": "电流 $I=\\dfrac{U_1}{R_0}$，所以 $R_x=\\dfrac{U_2}{I}=\\dfrac{U_2R_0}{U_1}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若 $R_0=10\\ \\Omega$，$U_1=1.6\\ \\mathrm{V}$，$U_2=2.8\\ \\mathrm{V}$，则 $R_x=$ ____ Ω",
+       "answer": "17.5",
+       "verify": "2.8*10/1.6",
+       "explain": "$R_x=\\dfrac{2.8\\times10}{1.6}=17.5\\ \\Omega$。"
+      }
+     ],
+     "explain": "缺电流表时，让已知电阻与待测电阻串联，用已知电阻两端的电压求出电流。",
+     "svg": "<svg viewBox=\"0 0 320 145\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,105 85,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"85\" y=\"98\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"125,105 195,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"195\" y=\"98\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">x</tspan></text><polyline points=\"235,105 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"260\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"60\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"160\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"260\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "只有一只电流表，没有电压表。用如图电路测未知电阻 $R_x$，$R_0=10\\ \\Omega$，电源电压不变。只闭合 S 时，电流表示数为 $0.30\\ \\mathrm{A}$；S 和 $S_1$ 都闭合时，示数为 $0.50\\ \\mathrm{A}$。电源电压为 ____ V，$R_x$ 的阻值为 ____ Ω",
+     "answerKind": "tuple",
+     "answer": "3,15",
+     "verify": [
+      "0.30*10",
+      "0.30*10/(0.50-0.30)"
+     ],
+     "explain": "只闭合 S 时只有 $R_0$ 工作，电源电压 $U=0.30\\times10=3\\ \\mathrm{V}$。都闭合时两电阻并联，通过 $R_0$ 的电流仍为 $0.30\\ \\mathrm{A}$，通过 $R_x$ 的电流为 $0.20\\ \\mathrm{A}$，$R_x=\\dfrac{3}{0.20}=15\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 175\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 90,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,29 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"96.6,34 96.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"103.4,29 103.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"110,34 110,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"110,40 153.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"184\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"157.5,38.5 181,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"186.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,95 140,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"88\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"180,95 280,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,155 93.8,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"155\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"155\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.5,153.5 121,143\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"137\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"126.2,155 185,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"185\" y=\"148\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"205\" y=\"141\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">x</tspan></text><polyline points=\"225,155 280,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "用伏安法测电阻，某次测量电压表示数为 {u:d} V，电流表示数为 {i:d} A，待测电阻是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        5,
+        7.5,
+        8,
+        10,
+        12,
+        12.5,
+        15,
+        20
+       ]
+      },
+      "i": {
+       "choose": [
+        0.12,
+        0.16,
+        0.2,
+        0.24,
+        0.3
+       ]
+      }
+     },
+     "let": {
+      "u": "r*i"
+     },
+     "where": "u<=3",
+     "answer": "r",
+     "difficulty": 1,
+     "explain": "$R=\\dfrac{U}{I}=\\dfrac{ {u:d} }{ {i:d} }={r:d}\\ \\Omega$。",
+     "id": "t1"
+    },
+    {
+     "stem": "没有电流表时，把 {r:d} Ω 的定值电阻 $R_0$ 与未知电阻 $R_x$ 串联接入电路，电压表测得 $R_0$ 两端的电压为 {a:d} V，$R_x$ 两端的电压为 {b:d} V。$R_x$ 的阻值是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        5,
+        10,
+        20,
+        30
+       ]
+      },
+      "a": {
+       "choose": [
+        1,
+        1.2,
+        1.5,
+        2,
+        2.4
+       ]
+      },
+      "k": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        2.5
+       ]
+      }
+     },
+     "let": {
+      "b": "a*k",
+      "x": "r*k"
+     },
+     "answer": "x",
+     "difficulty": 2,
+     "explain": "串联电路电流相等，$I=\\dfrac{ {a:d} }{ {r:d} }$ A，$R_x=\\dfrac{ {b:d} }{I}={b:d}\\div{a:d}\\times{r:d}={x:d}\\ \\Omega$。",
+     "id": "t2"
+    },
+    {
+     "stem": "没有电压表时，把 {r:d} Ω 的定值电阻 $R_0$ 与未知电阻 $R_x$ 并联接入电路，测得通过 $R_0$ 的电流为 {a:d} A，干路电流为 {s:d} A。$R_x$ 的阻值是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        10,
+        15,
+        20,
+        30
+       ]
+      },
+      "b": {
+       "choose": [
+        0.1,
+        0.12,
+        0.15,
+        0.2
+       ]
+      },
+      "k": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "a": "b*k",
+      "s": "a+b",
+      "x": "r*k"
+     },
+     "answer": "x",
+     "difficulty": 3,
+     "explain": "并联时电压相等，$U={a:d}\\times{r:d}$ V。通过 $R_x$ 的电流是 ${s:d}-{a:d}={b:d}$ A，$R_x=\\dfrac{ {a:d}\\times{r:d} }{ {b:d} }={x:d}\\ \\Omega$。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a17p04",
+   "title": "欧姆定律在串、并联电路中的应用",
+   "prereq": [
+    "ph9a17p02"
+   ],
+   "keywords": [
+    "串联电阻 分压",
+    "并联电阻 分流",
+    "动态电路分析 滑动变阻器"
+   ],
+   "lesson": "实际电路里很少只有一个电阻。把欧姆定律和串、并联的电流、电压规律合在一起，就能算出每一部分的情况。\n\n**串联**：电流相等，电压相加。由 $U=U_1+U_2$ 得 $IR=IR_1+IR_2$，所以 $R=R_1+R_2$。串联相当于把导体变长，总电阻比任何一个都大。电压按电阻分配：$\\dfrac{U_1}{U_2}=\\dfrac{R_1}{R_2}$，电阻大的分得多。\n\n**并联**：电压相等，电流相加。由 $I=I_1+I_2$ 得 $\\dfrac{1}{R}=\\dfrac{1}{R_1}+\\dfrac{1}{R_2}$。并联相当于把导体变粗，总电阻比任何一个都小。电阻小的支路电流大：$\\dfrac{I_1}{I_2}=\\dfrac{R_2}{R_1}$。\n\n**解题顺序**：先判断连接方式，再找“两个已知量”的那个电阻作突破口，然后用电流或电压规律过渡到其他部分。\n\n**例** 小灯泡正常工作时两端电压是 $2.5\\ \\mathrm{V}$，电流是 $0.3\\ \\mathrm{A}$。手边只有 $4\\ \\mathrm{V}$ 的电源，要让灯正常工作，应串联多大的电阻？\n解：灯正常工作时 $U_L=2.5\\ \\mathrm{V}$，串联电阻分担的电压 $U_R=U-U_L=4\\ \\mathrm{V}-2.5\\ \\mathrm{V}=1.5\\ \\mathrm{V}$。串联电路电流相等，$I=0.3\\ \\mathrm{A}$，所以 $R=\\dfrac{U_R}{I}=\\dfrac{1.5\\ \\mathrm{V}}{0.3\\ \\mathrm{A}}=5\\ \\Omega$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：谁的电阻大，谁分的电压多",
+     "body": "两个电阻串联在 6 V 的电源上，$R_1=10\\ \\Omega$。开始时 $R_2$ 也是 10 Ω，两边各分到 3 V；再把 $R_2$ 拖到最大 30 Ω，你会看到 $R_2$ 两端变成 4.5 V，$R_1$ 两端变成 1.5 V，电压之比正好是电阻之比 3 : 1。电流也变小了，因为总电阻从 20 Ω 变成 40 Ω，电流从 0.3 A 降到 0.15 A。电源电压始终没变，变的只是怎样分。结论：串联电路中，电压按电阻的大小成正比分配。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "series",
+      "E": 6,
+      "R1": 10,
+      "R2": 10
+     },
+     "check": {
+      "type": "fill",
+      "stem": "10 Ω 和 40 Ω 的电阻串联在 6 V 的电源上，40 Ω 电阻两端的电压是 ____ V",
+      "answer": "4.8",
+      "verify": "6*40/50",
+      "explain": "电流 $I=\\dfrac{6}{10+40}=0.12\\ \\mathrm{A}$，电压 $U=0.12\\times40=4.8\\ \\mathrm{V}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "电源电压不能随便除以一个电阻",
+     "body": "题目：$R_1=10\\ \\Omega$ 和 $R_2=20\\ \\Omega$ 串联在 6 V 的电源上，求通过 $R_1$ 的电流。\n有同学写：$I_1=\\dfrac{U}{R_1}=\\dfrac{6}{10}=0.6\\ \\mathrm{A}$。先找找哪里不对。\n6 V 是两个电阻**一起**的电压，10 Ω 只是其中**一个**的电阻，两个量不属于同一段导体。要么用总电压除以总电阻：$I=\\dfrac{6}{10+20}=0.2\\ \\mathrm{A}$；要么先求出 $R_1$ 自己分到的电压 2 V，再除以 10 Ω，结果也是 0.2 A。\n怎样避免：写式子时给每个量加上角标，$U_1$、$I_1$、$R_1$ 必须角标相同才能放进同一个式子。只有并联时，各支路的电压才等于电源电压。",
+     "check": {
+      "type": "fill",
+      "stem": "$R_1=5\\ \\Omega$、$R_2=15\\ \\Omega$ 串联在 4 V 的电源上，通过 $R_1$ 的电流是 ____ A",
+      "answer": "0.2",
+      "verify": "4/(5+15)",
+      "explain": "总电压要除以总电阻，$I=\\dfrac{4}{5+15}=0.2\\ \\mathrm{A}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "滑片一动，怎样判断电表变化",
+     "body": "以“定值电阻 $R_1$ 与变阻器 $R_2$ 串联，$R_2$ 接入的电阻变大”为例。\n**第一步 看局部电阻**：$R_2$ 变大。\n**第二步 看总电阻和总电流**：总电阻 $R=R_1+R_2$ 变大，电源电压不变，由 $I=\\dfrac{U}{R}$ 得电流变小。\n**第三步 看定值电阻**：$R_1$ 不变，电流变小，$U_1=IR_1$ 变小。\n**第四步 用减法看变阻器**：$U_2=U-U_1$，$U_1$ 变小，所以 $U_2$ 变大。不要用 $U_2=IR_2$ 判断，因为 $I$ 变小、$R_2$ 变大，看不出结果。\n如果是并联，先记住各支路电压等于电源电压，不变；没动的支路电流不变，动了的支路自己算，干路跟着它变。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "$R_1=8\\ \\Omega$ 和 $R_2=12\\ \\Omega$ 串联后接在 $6\\ \\mathrm{V}$ 的电源上，电路的总电阻为 ____ Ω，电流为 ____ A",
+     "answerKind": "tuple",
+     "answer": "20,0.3",
+     "verify": [
+      "8+12",
+      "6/(8+12)"
+     ],
+     "explain": "串联总电阻 $R=R_1+R_2=20\\ \\Omega$，电流 $I=\\dfrac{U}{R}=\\dfrac{6}{20}=0.3\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "把两只 $20\\ \\Omega$ 的电阻并联，总电阻是",
+     "choices": [
+      "$40\\ \\Omega$",
+      "$20\\ \\Omega$",
+      "$10\\ \\Omega$",
+      "$5\\ \\Omega$"
+     ],
+     "answer": 2,
+     "explain": "$\\dfrac{1}{R}=\\dfrac{1}{20}+\\dfrac{1}{20}=\\dfrac{1}{10}$，$R=10\\ \\Omega$。并联相当于增大横截面积，总电阻比每一只都小。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断关于电阻串、并联的说法。",
+     "answer": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "explain": "串联相当于增加长度，总电阻变大；并联相当于增大横截面积，总电阻变小。串联时电压按电阻正比分配，电阻大的分得多。并联时电压相等，电阻小的支路电流大。",
+     "statements": [
+      "两个电阻串联，总电阻大于其中任何一个",
+      "两个电阻并联，总电阻小于其中任何一个",
+      "串联电路中，电阻大的用电器两端电压小",
+      "并联电路中，电阻大的支路电流也大"
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，电源电压为 $9\\ \\mathrm{V}$，$R_1=10\\ \\Omega$。闭合开关后，电压表示数为 $4\\ \\mathrm{V}$。电流表示数为 ____ A，$R_2$ 的阻值为 ____ Ω",
+     "answerKind": "tuple",
+     "answer": "0.4,12.5",
+     "verify": [
+      "4/10",
+      "(9-4)/(4/10)"
+     ],
+     "explain": "电压表测 $R_1$ 两端，$I=\\dfrac{U_1}{R_1}=\\dfrac{4}{10}=0.4\\ \\mathrm{A}$。$R_2$ 两端的电压为 $9-4=5\\ \\mathrm{V}$，$R_2=\\dfrac{5}{0.4}=12.5\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 175\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 80,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,29 80,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"86.6,34 86.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"93.4,29 93.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"100,40 143.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"147.5,38.5 171,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"176.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,105 85,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"85\" y=\"98\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"125,105 195,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"195\" y=\"98\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"235,105 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"68,105 68,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"142,105 142,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"68,155 94,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"155\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"116,155 142,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"68\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"142\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，电源电压为 $6\\ \\mathrm{V}$，$R_1=10\\ \\Omega$。闭合开关后电流表的示数为 $1\\ \\mathrm{A}$。$R_2$ 的阻值为 ____ Ω",
+     "answer": "15",
+     "verify": "6/(1-6/10)",
+     "explain": "两电阻并联，电压都是 $6\\ \\mathrm{V}$。$I_1=\\dfrac{6}{10}=0.6\\ \\mathrm{A}$，$I_2=I-I_1=0.4\\ \\mathrm{A}$，$R_2=\\dfrac{6}{0.4}=15\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 170\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 80,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,29 80,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"86.6,34 86.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"93.4,29 93.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"100,40 143.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"147.5,38.5 171,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"176.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"40,95 140,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"88\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"180,95 280,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,150 140,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"143\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"180,150 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，电源电压不变，$R_1$ 是定值电阻。闭合开关后，滑片 P 向右移动，则",
+     "choices": [
+      "A 变小，$V_1$ 变小，$V_2$ 变大",
+      "A 变小，$V_1$ 变大，$V_2$ 变小",
+      "A 变大，$V_1$ 变大，$V_2$ 变小",
+      "A 变小，$V_1$ 变小，$V_2$ 变小"
+     ],
+     "answer": 0,
+     "explain": "变阻器接入的是左端到 P 的一段，P 右移，电阻变大，总电阻变大，电流变小。$U_1=IR_1$ 变小，$U_2=U-U_1$ 变大。",
+     "svg": "<svg viewBox=\"0 0 320 188\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,40 80,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,29 80,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"86.6,34 86.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"93.4,29 93.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"100,40 143.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"147.5,38.5 171,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"176.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 290,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,40 30,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,40 290,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,110 70,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"103\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"110,110 180,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"180\" y=\"103\" width=\"64\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"212,80 212,97\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"212,103 215.4,95 208.6,95\" fill=\"#1d2320\"/><polyline points=\"212,80 268,80 268,110 290,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"206\" y=\"133\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"55,110 55,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,110 125,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"55,165 79,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"101,165 125,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"55\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"125\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"160,110 160,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"278,110 278,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"160,165 208,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"219\" cy=\"165\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"219\" y=\"170\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"230,165 278,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"278\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，电源电压不变，$R_1$ 是定值电阻，闭合开关后把滑片 P 向右移动。下列说法正确的是",
+     "choices": [
+      "$A_1$ 的示数不变",
+      "A 的示数变小",
+      "$R_2$ 两端的电压变大",
+      "电路的总电阻变小"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "两支路并联，电压都等于电源电压，不变。$R_1$ 不变，$A_1$ 的示数不变。变阻器接入的是左端到 P 的一段，P 右移电阻变大，这条支路电流变小，干路电流变小，总电阻变大。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 80,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,29 80,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"86.6,34 86.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"93.4,29 93.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"100,40 143.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"147.5,38.5 171,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"176.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"40,95 89,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"95\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"111,95 170,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"170\" y=\"88\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"190\" y=\"81\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"210,95 280,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,165 130,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"130\" y=\"158\" width=\"64\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"162,132 162,152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"162,158 165.4,150 158.6,150\" fill=\"#1d2320\"/><polyline points=\"162,132 215,132 215,165 280,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"162\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">2</tspan></text></svg>"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "图甲是压敏电阻 $R_F$ 的阻值随压力变化的图象，图乙是用它制成的测力电路，电源电压恒为 $6\\ \\mathrm{V}$，$R_0=10\\ \\Omega$，电流表量程为 0～0.6 A。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 压力为 $400\\ \\mathrm{N}$ 时，$R_F$ 的阻值为 ____ Ω",
+       "answer": "30",
+       "verify": "50-400*0.05",
+       "explain": "由图甲，$400\\ \\mathrm{N}$ 对应 $30\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 压力为 $400\\ \\mathrm{N}$ 时，电流表示数为 ____ A",
+       "answer": "0.15",
+       "verify": "6/(10+30)",
+       "explain": "$R_0$ 与 $R_F$ 串联，$I=\\dfrac{U}{R_0+R_F}=\\dfrac{6}{10+30}=0.15\\ \\mathrm{A}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 电流表示数为 $0.2\\ \\mathrm{A}$ 时，压力为 ____ N",
+       "answer": "600",
+       "verify": "(50-(6/0.2-10))/0.05",
+       "explain": "总电阻 $R=\\dfrac{6}{0.2}=30\\ \\Omega$，$R_F=30-10=20\\ \\Omega$，由图甲查得压力为 $600\\ \\mathrm{N}$。"
+      }
+     ],
+     "explain": "压力决定 $R_F$，$R_F$ 决定电流。反过来用电流求总电阻，减去 $R_0$ 得 $R_F$，再查图得压力。",
+     "svg": "<svg viewBox=\"0 0 356 190\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"72\" y1=\"135\" x2=\"72\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"72\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">200</text><line x1=\"100\" y1=\"135\" x2=\"100\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"100\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">400</text><line x1=\"128\" y1=\"135\" x2=\"128\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"128\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">600</text><line x1=\"156\" y1=\"135\" x2=\"156\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"156\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">800</text><line x1=\"44\" y1=\"115\" x2=\"184\" y2=\"115\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"38\" y=\"119\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">10</text><line x1=\"44\" y1=\"95\" x2=\"184\" y2=\"95\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"38\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"44\" y1=\"75\" x2=\"184\" y2=\"75\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"38\" y=\"79\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">30</text><line x1=\"44\" y1=\"55\" x2=\"184\" y2=\"55\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"38\" y=\"59\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">40</text><line x1=\"44\" y1=\"35\" x2=\"184\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"38\" y=\"39\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">50</text><text x=\"38\" y=\"148\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"44,135 194,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"200,135 192,131.6 192,138.4\" fill=\"#1d2320\"/><polyline points=\"44,135 44,25\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"44,19 40.6,27 47.4,27\" fill=\"#1d2320\"/><text x=\"204\" y=\"129\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">F/N</text><text x=\"52\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">R/Ω</text><polyline points=\"44,35 156,115\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"110\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">图甲</text><polyline points=\"232,40 248,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"248,29 248,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"254.6,34 254.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"261.4,29 261.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"268,34 268,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"268,40 289.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"292\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"320\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"293.5,38.5 317,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"306\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"322.2,40 338,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"232,40 232,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"338,40 338,77\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"338\" cy=\"88\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"338\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"338,99 338,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"232,135 240,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"240\" y=\"128\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"260\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"280,135 289,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"289\" y=\"128\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"309\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">F</tspan></text><polyline points=\"329,135 338,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"285\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">图乙</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "$R_1=8\\ \\Omega$ 的定值电阻与最大阻值为 $30\\ \\Omega$ 的滑动变阻器 $R_2$ 串联，接在电压恒为 $6\\ \\mathrm{V}$ 的电源上。电流表串联在电路中，量程为 0～0.6 A；电压表并联在 $R_2$ 两端，量程为 0～3 V。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 要不超过电流表的量程，$R_2$ 接入的电阻至少为 ____ Ω",
+       "answer": "2",
+       "verify": "6/0.6-8",
+       "explain": "电流最大为 $0.6\\ \\mathrm{A}$，总电阻至少为 $\\dfrac{6}{0.6}=10\\ \\Omega$，$R_2$ 至少为 $10-8=2\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 要不超过电压表的量程，$R_2$ 接入的电阻最多为 ____ Ω",
+       "answer": "8",
+       "verify": "3/((6-3)/8)",
+       "explain": "电压表示数最大为 $3\\ \\mathrm{V}$，此时 $R_1$ 两端为 $3\\ \\mathrm{V}$，电流为 $\\dfrac{3}{8}\\ \\mathrm{A}$，$R_2=3\\div\\dfrac{3}{8}=8\\ \\Omega$。$R_2$ 再大，分到的电压就超过 $3\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 两只电表都不超量程时，电流表的最小示数为 ____ A",
+       "answer": "0.375",
+       "verify": "6/(8+8)",
+       "explain": "$R_2$ 的范围是 $2\\ \\Omega$ 到 $8\\ \\Omega$，取最大值 $8\\ \\Omega$ 时电流最小，$I=\\dfrac{6}{8+8}=0.375\\ \\mathrm{A}$。"
+      }
+     ],
+     "explain": "电流表限制变阻器不能太小，电压表并联在变阻器两端，限制它不能太大，两个条件合起来就是允许的范围。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "定值电阻 $R_1$ 与滑动变阻器 $R_2$ 串联，接在电压不变的电源上。$R_2$ 接入 $5\\ \\Omega$ 时电流为 $0.6\\ \\mathrm{A}$，接入 $20\\ \\Omega$ 时电流为 $0.3\\ \\mathrm{A}$。$R_1$ 的阻值为 ____ Ω，电源电压为 ____ V",
+     "answerKind": "tuple",
+     "answer": "10,9",
+     "verify": [
+      "(0.3*20-0.6*5)/(0.6-0.3)",
+      "0.6*(10+5)"
+     ],
+     "explain": "电源电压不变，$0.6(R_1+5)=0.3(R_1+20)$，解得 $R_1=10\\ \\Omega$，$U=0.6\\times(10+5)=9\\ \\mathrm{V}$。"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "{a:d} Ω 和 {b:d} Ω 的两个电阻串联，接在 {u:d} V 的电源上，电路中的电流是 ____ A",
+     "vars": {
+      "a": {
+       "choose": [
+        5,
+        8,
+        10,
+        12,
+        15,
+        20
+       ]
+      },
+      "b": {
+       "choose": [
+        5,
+        7,
+        10,
+        12,
+        15,
+        20,
+        25
+       ]
+      },
+      "u": {
+       "choose": [
+        3,
+        4.5,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "let": {
+      "r": "a+b",
+      "i": "u/r"
+     },
+     "where": "mod(i*1000,1)==0 and i<=1",
+     "answer": "i",
+     "difficulty": 1,
+     "explain": "总电阻 $R={a:d}+{b:d}={r:d}\\ \\Omega$，$I=\\dfrac{ {u:d} }{ {r:d} }={i:d}$ A。",
+     "id": "t1"
+    },
+    {
+     "stem": "{a:d} Ω 和 {b:d} Ω 的两个电阻并联，接在 {u:d} V 的电源上，干路电流是 ____ A",
+     "vars": {
+      "a": {
+       "choose": [
+        5,
+        10,
+        15,
+        20,
+        30
+       ]
+      },
+      "b": {
+       "choose": [
+        10,
+        12,
+        15,
+        20,
+        30,
+        60
+       ]
+      },
+      "u": {
+       "choose": [
+        3,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "let": {
+      "p": "u/a",
+      "q": "u/b",
+      "i": "p+q"
+     },
+     "where": "mod(p*100,1)==0 and mod(q*100,1)==0",
+     "answer": "i",
+     "difficulty": 2,
+     "explain": "并联时电压相等，$I_1=\\dfrac{ {u:d} }{ {a:d} }={p:d}$ A，$I_2=\\dfrac{ {u:d} }{ {b:d} }={q:d}$ A，干路电流 $I={p:d}+{q:d}={i:d}$ A。",
+     "id": "t2"
+    },
+    {
+     "stem": "一只小灯泡正常工作时两端的电压是 {a:d} V，电流是 {i:d} A。把它接到 {u:d} V 的电源上仍要正常工作，应串联一个 ____ Ω 的电阻",
+     "vars": {
+      "a": {
+       "choose": [
+        1.5,
+        2,
+        2.5,
+        3,
+        3.8
+       ]
+      },
+      "i": {
+       "choose": [
+        0.1,
+        0.2,
+        0.25,
+        0.3,
+        0.4
+       ]
+      },
+      "r": {
+       "choose": [
+        5,
+        8,
+        10,
+        12,
+        15,
+        20
+       ]
+      }
+     },
+     "let": {
+      "c": "i*r",
+      "u": "a+c"
+     },
+     "where": "u<=12",
+     "answer": "r",
+     "difficulty": 3,
+     "explain": "电阻要分担的电压是 ${u:d}-{a:d}={c:d}$ V，串联电流相等，$R=\\dfrac{ {c:d} }{ {i:d} }={r:d}\\ \\Omega$。",
+     "id": "t3"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

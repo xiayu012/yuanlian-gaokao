@@ -1,0 +1,2106 @@
+{
+ "unit": "phba11",
+ "points": [
+  {
+   "id": "phba11p01",
+   "title": "电源和电流",
+   "prereq": [],
+   "keywords": [
+    "电源和电流",
+    "电流的微观表达式 nqSv",
+    "电流的定义 I=q/t"
+   ],
+   "lesson": "电路里要有持续的电流，靠的是电源不停地“搬运”电荷，让导体两端一直保持电势差。\n\n**电源的作用**：电路接通后，正极的电势本来会很快降下来。电源内部有非静电力，把正电荷从负极搬回正极（对金属就是把电子从正极搬回负极），维持两极间的电势差。导线里于是建立起不随时间变化的**恒定电场**，自由电荷定向移动，形成恒定电流。\n\n**电流的大小**：$I=\\dfrac{q}{t}$。$q$ 是时间 $t$ 内通过导体**某一横截面**的电荷量，单位库仑；$1\\ \\mathrm{A}=1\\ \\mathrm{C/s}$。规定正电荷定向移动的方向为电流方向，所以金属中电流方向和电子移动方向相反。电流有方向，但按代数加法相加，是标量。\n\n**微观式**：$I=nqSv$。$n$ 是单位体积内的自由电荷数，$q$ 是每个自由电荷的电荷量，$S$ 是横截面积，$v$ 是定向移动的平均速率。\n\n**例** 铜导线横截面积 $S=1.0\\ \\mathrm{mm^2}$，电流 $1.0\\ \\mathrm{A}$，铜的 $n=8.5\\times10^{28}\\ \\mathrm{m^{-3}}$，$e=1.6\\times10^{-19}\\ \\mathrm{C}$，求电子定向移动的速率。\n\n解：由 $I=neSv$ 得 $v=\\dfrac{I}{neS}=\\dfrac{1.0}{8.5\\times10^{28}\\times1.6\\times10^{-19}\\times1.0\\times10^{-6}}\\ \\mathrm{m/s}\\approx7.4\\times10^{-5}\\ \\mathrm{m/s}$。\n\n一秒还走不到 0.1 mm。开关一合灯就亮，是因为电场以接近光速建立，导线各处的电子几乎同时开始定向移动，不是电子从开关跑到了灯。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：谁在决定电流",
+     "body": "拖动滑动变阻器的滑片，看电流表。电路接入的电阻变大，电流表示数变小；滑片停住，示数就稳定不动。示数稳定，说明每一秒通过截面的电荷量都一样，这就是恒定电流。再想一想：滑片不动的时候，电路里串联的各处，电流有没有大小之分？没有。因为电荷不会在导线中间越积越多，每秒流进某一段多少，就流出多少。结论：电流描述的是单位时间内通过横截面的电荷量，串联电路各处相等，它不会在经过用电器时被“用掉”。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "小灯泡与电池串联，正常发光。灯泡前、后两处导线中的电流相比",
+      "choices": [
+       "灯泡前的大",
+       "灯泡后的大",
+       "两处一样大",
+       "无法比较"
+      ],
+      "answer": 2,
+      "explain": "稳定时电荷不在灯泡处堆积，每秒流入多少就流出多少，两处电流相等。被消耗的是电能，不是电荷。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：正负离子的电荷量能抵消吗",
+     "body": "食盐水导电，$2\\ \\mathrm{s}$ 内有 $1.0\\times10^{19}$ 个 $\\mathrm{Na^+}$ 向右、$1.0\\times10^{19}$ 个 $\\mathrm{Cl^-}$ 向左通过同一截面。有人这样算：正负电荷量之和为零，所以 $I=0$。先想想错在哪。\n\n错在没有看移动方向。负电荷向左移动，效果等于等量正电荷向右移动，两种离子对电流的贡献同向，应该相加：$q=2\\times1.0\\times10^{19}\\times1.6\\times10^{-19}\\ \\mathrm{C}=3.2\\ \\mathrm{C}$，$I=1.6\\ \\mathrm{A}$。\n\n避免的办法：先把每种电荷的移动方向换算成电流方向。方向相同就把电荷量的绝对值相加，方向相反才相减。",
+     "check": {
+      "type": "fill",
+      "stem": "电解液中，$5\\ \\mathrm{s}$ 内有 $2\\ \\mathrm{C}$ 的正离子向右、$2\\ \\mathrm{C}$ 的负离子向左通过同一截面，电流为 ____ A",
+      "answer": "0.8",
+      "verify": "(2+2)/5",
+      "explain": "两种离子形成的电流方向都向右，$I=\\dfrac{2+2}{5}\\ \\mathrm{A}=0.8\\ \\mathrm{A}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：I = nqSv 从哪来",
+     "body": "取一段粗细均匀的导体，横截面积为 $S$，自由电荷以平均速率 $v$ 定向移动。盯住一个横截面，看时间 $t$ 内有哪些电荷能穿过它。\n\n离截面不超过 $vt$ 的自由电荷都来得及通过，它们占据的体积是 $S\\cdot vt$，个数 $N=nSvt$，总电荷量 $Q=Nq=nqSvt$。代入 $I=\\dfrac{Q}{t}$，得 $I=nqSv$。\n\n这个式子告诉我们两件事。同种材料（$n$ 相同）串联时 $I$ 相等，细的地方 $S$ 小，电子定向移动得更快。换一种看法，长 $L$ 的导体里共有 $nSL$ 个自由电荷，它们全部通过右端面要用时间 $L/v$，算出的电流完全一样。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "手机充电时电流保持 $2\\ \\mathrm{A}$，充电 $30\\ \\mathrm{min}$，通过充电线横截面的电荷量为 ____ C",
+     "answer": "3600",
+     "verify": "2*30*60",
+     "explain": "$q=It=2\\times30\\times60\\ \\mathrm{C}=3600\\ \\mathrm{C}$。时间要换成秒。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "电流有方向，所以电流是矢量",
+      "金属导体中，电流方向与自由电子定向移动的方向相反",
+      "导体中只要有自由电荷在运动，就一定有电流"
+     ],
+     "answer": [
+      false,
+      true,
+      false
+     ],
+     "explain": "电流相加遵循代数运算，是标量。规定正电荷定向移动方向为电流方向，电子带负电，方向相反。自由电荷总在做无规则热运动，只有定向移动才形成电流。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于电源在电路中的作用，下列说法正确的是",
+     "choices": [
+      "给电路提供自由电荷",
+      "维持导体两端的电势差",
+      "使自由电荷的数目增多",
+      "让电场以光速传播"
+     ],
+     "answer": 1,
+     "explain": "自由电荷本来就存在于导体中，电源并不生产电荷。电源通过非静电力搬运电荷，使两极间保持一定的电势差，从而维持持续的电流。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，硫酸铜溶液中插入两极板并接上电源。$10\\ \\mathrm{s}$ 内，有 $1.0\\times10^{19}$ 个 $\\mathrm{Cu^{2+}}$ 和 $1.0\\times10^{19}$ 个 $\\mathrm{SO_4^{2-}}$ 分别沿相反方向通过截面 M。$e=1.6\\times10^{-19}\\ \\mathrm{C}$，则溶液中的电流为 ____ A",
+     "svg": "<svg viewBox=\"0 0 320 180\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"95\" y1=\"16\" x2=\"95\" y2=\"30\"/><line x1=\"95\" y1=\"16\" x2=\"145\" y2=\"16\"/><line x1=\"175\" y1=\"16\" x2=\"225\" y2=\"16\"/><line x1=\"225\" y1=\"16\" x2=\"225\" y2=\"30\"/></g><polyline points=\"70,60 70,160 250,160 250,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"78\" x2=\"250\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"4\"/><line x1=\"225\" y1=\"30\" x2=\"225\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"4\"/><text x=\"160\" y=\"21\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电源</text><text x=\"80\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1d2320\">+</text><text x=\"240\" y=\"40\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1d2320\">-</text><circle cx=\"140\" cy=\"105\" r=\"10\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"140\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">+</text><line x1=\"152\" y1=\"105\" x2=\"185\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"185,105 179.5,102.6 179.5,107.4\" fill=\"#1d2320\"/><circle cx=\"180\" cy=\"133\" r=\"10\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"180\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">-</text><line x1=\"168\" y1=\"133\" x2=\"135\" y2=\"133\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"135,133 140.5,135.4 140.5,130.6\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"84\" x2=\"160\" y2=\"154\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"166\" y=\"96\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">M</text></svg>",
+     "answer": "0.64",
+     "verify": "2*1*10^19*2*1.6*10^-19/10",
+     "explain": "每个离子带 $2e$ 的电荷量，正、负离子反向移动，形成的电流同向，电荷量绝对值相加：$q=2\\times1.0\\times10^{19}\\times2e=6.4\\ \\mathrm{C}$，$I=\\dfrac{q}{t}=0.64\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，一根铜棒由粗细不同的两段组成，甲段横截面积为 $S$，乙段横截面积为 $2S$，棒中通有恒定电流。甲、乙两段中的电流 $I$ 与自由电子定向移动速率 $v$ 的关系是",
+     "svg": "<svg viewBox=\"0 0 320 130\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><polyline points=\"20,45 160,45 160,25 300,25\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"20,85 160,85 160,105 300,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"45\" x2=\"20\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"25\" x2=\"300\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"40\" x2=\"85\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"235\" y1=\"20\" x2=\"235\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"85\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"235\" y=\"15\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"108\" y1=\"65\" x2=\"142\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"142,65 136.5,62.6 136.5,67.4\" fill=\"#1d2320\"/><text x=\"125\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">I</text></svg>",
+     "choices": [
+      "$I_{甲}=I_{乙}$，$v_{甲}=v_{乙}$",
+      "$I_{甲}=I_{乙}$，$v_{甲}=2v_{乙}$",
+      "$I_{甲}=2I_{乙}$，$v_{甲}=v_{乙}$",
+      "$I_{乙}=2I_{甲}$，$v_{甲}=v_{乙}$"
+     ],
+     "answer": 1,
+     "explain": "两段串联，电流相等。同种材料 $n$ 相同，由 $I=neSv$ 知 $v$ 与 $S$ 成反比，甲段面积是乙段的一半，速率是乙段的 2 倍。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）合上开关，几十米外的路灯几乎同时亮起。对此解释正确的有",
+     "choices": [
+      "电子从开关处很快跑到了路灯",
+      "电场在电路中以接近光速的速度建立",
+      "各处的自由电子几乎同时开始定向移动",
+      "电子热运动速率很小，可以忽略"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "金属中电子定向移动的速率只有约 $10^{-4}\\ \\mathrm{m/s}$，不可能很快跑到灯处；电场的建立速度接近光速，各处电子几乎同时开始定向移动。电子热运动的速率约为 $10^5\\ \\mathrm{m/s}$，并不小，只是杂乱无章，不形成电流。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "同步辐射光源的储存环周长为 $L$，环内电子都以速率 $v$ 运动，形成的等效电流为 $I$，电子电荷量大小为 $e$。用 $I$、$L$、$e$、$v$ 表示环内的电子总数 $N=$ ____",
+     "answerKind": "expr",
+     "vars": [
+      "I",
+      "L",
+      "e",
+      "v"
+     ],
+     "answer": "I*L/(e*v)",
+     "explain": "一个周期 $T=\\dfrac{L}{v}$ 内，环中 $N$ 个电子全部通过某一截面一次，$I=\\dfrac{Ne}{T}=\\dfrac{Nev}{L}$，解得 $N=\\dfrac{IL}{ev}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "某传感器记录下一段导线中的电流随时间变化的图像如图所示。$0\\sim10\\ \\mathrm{s}$ 内通过导线横截面的电荷量为 ____ C",
+     "svg": "<svg viewBox=\"0 0 320 210\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"94\" y1=\"176\" x2=\"94\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"176\" x2=\"142\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"190\" y1=\"176\" x2=\"190\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"238\" y1=\"176\" x2=\"238\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"286\" y1=\"176\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"286\" y2=\"176\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"150.7\" x2=\"286\" y2=\"150.7\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"125.3\" x2=\"286\" y2=\"125.3\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"100\" x2=\"286\" y2=\"100\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"74.7\" x2=\"286\" y2=\"74.7\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"49.3\" x2=\"286\" y2=\"49.3\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"24\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"302\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"302,176 296.5,173.6 296.5,178.4\" fill=\"#1d2320\"/><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"46,10 43.6,15.5 48.4,15.5\" fill=\"#1d2320\"/><text x=\"46\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"142\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"190\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"238\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"286\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"41\" y=\"129.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><text x=\"41\" y=\"78.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"41\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"317\" y=\"170\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"54\" y=\"13\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"46,24 142,24 286,176\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+     "answer": "4.2",
+     "verify": "0.6*4+0.6*6/2",
+     "explain": "$I$-$t$ 图线与时间轴围成的面积表示电荷量。$0\\sim4\\ \\mathrm{s}$ 是矩形：$2.4\\ \\mathrm{C}$；$4\\sim10\\ \\mathrm{s}$ 是三角形：$\\dfrac12\\times0.6\\times6\\ \\mathrm{C}=1.8\\ \\mathrm{C}$，共 $4.2\\ \\mathrm{C}$。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某型号充电宝标注“$10000\\ \\mathrm{mA\\cdot h}$”，表示它充满后最多能放出的电荷量。不考虑损耗，$e=1.6\\times10^{-19}\\ \\mathrm{C}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 充满后能放出的电荷量为 ____ C",
+       "answer": "36000",
+       "verify": "10000*0.001*3600",
+       "explain": "$10000\\ \\mathrm{mA\\cdot h}=10\\ \\mathrm{A}\\times3600\\ \\mathrm{s}=3.6\\times10^4\\ \\mathrm{C}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若以 $2.5\\ \\mathrm{A}$ 的恒定电流放电，可以持续 ____ h",
+       "answer": "4",
+       "verify": "10/2.5",
+       "explain": "$t=\\dfrac{q}{I}=\\dfrac{10\\ \\mathrm{A\\cdot h}}{2.5\\ \\mathrm{A}}=4\\ \\mathrm{h}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 以 $2.5\\ \\mathrm{A}$ 放电时，每秒通过导线横截面的电子数约为 ____ 个（结果保留 2 位有效数字）",
+       "answer": "1.6*10^19",
+       "verify": "2.5/(1.6*10^-19)",
+       "explain": "$N=\\dfrac{It}{e}=\\dfrac{2.5\\times1}{1.6\\times10^{-19}}\\approx1.6\\times10^{19}$。",
+       "sig": 2
+      }
+     ],
+     "explain": "“毫安时”是电流与时间的乘积，是电荷量的单位。先统一单位，再用 $q=It$、$N=q/e$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，电子源持续发出电子，形成稳定的细电子束。电子进入加速区前速率为 $v_1$，离开后速率为 $v_2=4v_1$。加速前、后电子束单位长度内的电子数之比 $n_1:n_2$ 为",
+     "svg": "<svg viewBox=\"0 0 320 120\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><text x=\"28\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">电子源</text><line x1=\"50\" y1=\"60\" x2=\"92\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"92,60 86.5,57.6 86.5,62.4\" fill=\"#1d2320\"/><rect x=\"100\" y=\"30\" width=\"120\" height=\"60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">加速区</text><line x1=\"228\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"300,60 294.5,57.6 294.5,62.4\" fill=\"#1d2320\"/><circle cx=\"56\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"66\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"76\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"236\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"262\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"288\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"70\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><text x=\"262\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text></svg>",
+     "choices": [
+      "1:4",
+      "1:1",
+      "2:1",
+      "4:1"
+     ],
+     "answer": 3,
+     "explain": "稳定的电子束各处电流相等（电子不会在途中堆积）。单位长度内有 $n$ 个电子时，$I=nev$，所以 $n$ 与 $v$ 成反比，$n_1:n_2=v_2:v_1=4:1$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一段导体中，{tt:d} s 内通过横截面的电荷量为 {qq:d} C，电流为 ____ A",
+     "vars": {
+      "tt": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10,
+        20
+       ]
+      },
+      "ii": {
+       "choose": [
+        0.2,
+        0.3,
+        0.5,
+        0.8,
+        1.2,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "qq": "ii*tt"
+     },
+     "answer": "ii",
+     "difficulty": 1,
+     "explain": "$I=\\dfrac{q}{t}=\\dfrac{{qq:d}}{{tt:d}}\\ \\mathrm{A}={ii:d}\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "导线中的恒定电流为 {ii:d} A，$e=1.6\\times10^{-19}\\ \\mathrm{C}$，{tt:d} s 内通过横截面的电子数为 ____ $\\times10^{18}$ 个",
+     "vars": {
+      "ii": {
+       "choose": [
+        0.16,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.6
+       ]
+      },
+      "tt": [
+       2,
+       10
+      ]
+     },
+     "let": {
+      "nn": "ii*tt/0.16"
+     },
+     "answer": "nn",
+     "difficulty": 2,
+     "explain": "$N=\\dfrac{It}{e}=\\dfrac{{ii:d}\\times{tt:d}}{1.6\\times10^{-19}}={nn:d}\\times10^{18}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "两段铜导线串联在电路中，横截面积之比为 {aa:d}:{bb:d}，其中自由电子定向移动的速率之比为",
+     "vars": {
+      "aa": [
+       1,
+       5
+      ],
+      "bb": [
+       1,
+       6
+      ]
+     },
+     "where": "aa!=bb",
+     "difficulty": 2,
+     "explain": "串联电流相等，$I=neSv$，$v$ 与 $S$ 成反比，所以速率之比为 {bb:d}:{aa:d}。",
+     "type": "choice",
+     "choices": [
+      "{bb:d}:{aa:d}",
+      "{aa:d}:{bb:d}",
+      "1:1"
+     ],
+     "mathChoices": false
+    }
+   ]
+  },
+  {
+   "id": "phba11p02",
+   "title": "导体的电阻",
+   "prereq": [
+    "phba11p01"
+   ],
+   "keywords": [
+    "导体的电阻 电阻率",
+    "电阻定律 R=ρl/S",
+    "伏安特性曲线"
+   ],
+   "lesson": "同样的电压，加在不同导体上电流不同。电阻描述导体对电流的阻碍，它由导体自己决定。\n\n**定义**：$R=\\dfrac{U}{I}$，单位欧姆。这是测量电阻的方法，不能说“$R$ 与 $U$ 成正比、与 $I$ 成反比”。\n\n**电阻定律**：$R=\\rho\\dfrac{l}{S}$。$l$ 是**沿电流方向**的长度，$S$ 是垂直于电流方向的横截面积，$\\rho$ 是材料的**电阻率**，单位 $\\Omega\\cdot\\mathrm{m}$。适用于粗细均匀的金属导体和浓度均匀的电解液。\n\n**电阻率**由材料和温度决定，与形状大小无关。金属的电阻率随温度升高而增大（铂可做电阻温度计）；锰铜、镍铜合金几乎不随温度变化（做标准电阻）；半导体的电阻率一般随温度升高而减小（做热敏电阻）；有些材料降到某一温度时电阻变为零，叫超导。\n\n**伏安特性曲线**：纵轴 $I$、横轴 $U$。过原点的直线是线性元件；小灯泡是曲线，因为灯丝温度升高、电阻变大。某一状态的电阻等于该点的 $\\dfrac{U}{I}$，**不是**切线斜率的倒数。\n\n**例** 一根电阻为 $R_0$ 的均匀金属丝，均匀拉长到原来的 2 倍，电阻变为多少？\n\n解：拉伸时体积 $V=lS$ 不变，$l$ 变为 2 倍，$S$ 就变为 $\\dfrac12$。由 $R=\\rho\\dfrac{l}{S}$，电阻变为 $\\dfrac{2}{1/2}=4$ 倍，即 $4R_0$。\n\n若改成对折并在一起，$l$ 变为一半、$S$ 变为 2 倍，电阻变为 $\\dfrac{R_0}{4}$。凡是形变，先找体积不变，再同时看 $l$ 和 $S$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电阻变没变，看 I-U 图线",
+     "body": "图中横轴是电压（V），纵轴是电流（A），直线是电阻为 $k$ 的导体的伏安特性曲线。先固定 $k$，沿直线从左往右看：电压大一倍，电流也大一倍，比值始终等于 $k$。再拖动 $k$，你会看到 $k$ 越大直线越平，同样的电压只能产生更小的电流。因为 $I=\\dfrac{U}{R}$，直线的斜率是 $\\dfrac1R$。加在两端的电压只决定工作点落在直线上的哪个位置，改不了直线本身。换成小灯泡就不同了，电流变大后灯丝温度升高、电阻变大，图线会逐渐弯向横轴。结论：$R=\\dfrac UI$ 是用来量电阻的，决定电阻的是材料、长度、横截面积和温度。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "x/k"
+       }
+      ],
+      "params": {
+       "k": [
+        2,
+        20,
+        1,
+        10
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       1
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "某定值电阻两端电压由 $2\\ \\mathrm{V}$ 增大到 $4\\ \\mathrm{V}$，不计温度影响，它的电阻",
+      "choices": [
+       "变为 2 倍",
+       "变为一半",
+       "不变",
+       "变为 4 倍"
+      ],
+      "answer": 2,
+      "explain": "定值电阻的阻值由材料、长度、横截面积和温度决定，电压变大时电流按同样倍数变大，比值不变。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：拉长 3 倍，电阻是 3 倍吗",
+     "body": "一根电阻丝阻值 $2\\ \\Omega$，均匀拉长到原长的 3 倍。有人写：$R$ 与 $l$ 成正比，所以 $R'=6\\ \\Omega$。先找找漏了什么。\n\n漏了横截面积。金属丝被拉长时材料没有增加，体积 $lS$ 不变，长度变成 3 倍，面积就只剩 $\\dfrac13$。两个因素叠加：$R'=3\\times3\\times2\\ \\Omega=18\\ \\Omega$。\n\n避免的办法：题目说“拉长”“压扁”，先写 $l_1S_1=l_2S_2$；题目说“剪去一段”“接上一段”，才是只变长度。给的是直径时还要记住 $S\\propto d^2$。",
+     "check": {
+      "type": "fill",
+      "stem": "一根 $4\\ \\Omega$ 的均匀电阻丝剪成等长两段，再把两段并在一起使用，总电阻为 ____ Ω",
+      "answer": "1",
+      "verify": "4/2/2",
+      "explain": "长度变为一半，横截面积变为 2 倍，电阻变为 $\\dfrac14$，即 $1\\ \\Omega$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "例题：灯丝的冷与热",
+     "body": "标有“$220\\ \\mathrm{V}\\ \\ 40\\ \\mathrm{W}$”的白炽灯正常发光时，灯丝温度约两千多摄氏度，电阻 $R=\\dfrac{U^2}{P}=\\dfrac{220^2}{40}\\ \\Omega=1210\\ \\Omega$。不通电时用欧姆表测，只有大约 $100\\ \\Omega$。\n\n两个数都没有错。灯丝是钨，电阻率随温度升高明显增大，发光时的热态电阻是冷态的十多倍。\n\n由此可以推出一个现象：刚合上开关的瞬间，灯丝还是冷的，电流约为 $\\dfrac{220}{100}\\ \\mathrm{A}=2.2\\ \\mathrm{A}$，而正常工作电流只有 $\\dfrac{40}{220}\\ \\mathrm{A}\\approx0.18\\ \\mathrm{A}$。冲击电流大，所以白炽灯常在开灯的瞬间烧断。\n\n留一步给你：若冷态电阻恰为 $110\\ \\Omega$，热态电阻是冷态的多少倍？（$1210\\div110=11$ 倍）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一卷铜导线长 $100\\ \\mathrm{m}$，横截面积为 $2.5\\ \\mathrm{mm^2}$，铜的电阻率取 $1.7\\times10^{-8}\\ \\Omega\\cdot\\mathrm{m}$，这卷导线的电阻为 ____ Ω",
+     "answer": "0.68",
+     "verify": "1.7*10^-8*100/(2.5*10^-6)",
+     "explain": "$R=\\rho\\dfrac{l}{S}=1.7\\times10^{-8}\\times\\dfrac{100}{2.5\\times10^{-6}}\\ \\Omega=0.68\\ \\Omega$。注意 $1\\ \\mathrm{mm^2}=10^{-6}\\ \\mathrm{m^2}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于 $R=\\dfrac{U}{I}$ 和 $R=\\rho\\dfrac{l}{S}$，下列说法正确的是",
+     "choices": [
+      "导体两端电压为零时，电阻也为零",
+      "导体的电阻与通过它的电流成反比",
+      "导线越长，材料的电阻率越大",
+      "比值 $\\dfrac{U}{I}$ 可以用来测量电阻"
+     ],
+     "answer": 3,
+     "explain": "$R=\\dfrac{U}{I}$ 是定义式，提供测量方法，电阻不由电压、电流决定；$R=\\rho\\dfrac{l}{S}$ 是决定式，其中 $\\rho$ 只与材料和温度有关，与长度无关。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把材料的电阻特性与它的用途连起来。",
+     "left": [
+      "电阻率很小",
+      "电阻率几乎不随温度变化",
+      "电阻率随温度升高明显而均匀地增大",
+      "电阻率随温度升高明显减小"
+     ],
+     "right": [
+      "制作测温用的热敏电阻（半导体）",
+      "制作输电导线",
+      "制作金属电阻温度计",
+      "制作标准电阻"
+     ],
+     "answer": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "explain": "导线要减少损耗，用铜、铝；标准电阻要阻值稳定，用锰铜等合金；铂的电阻随温度均匀增大，做电阻温度计；半导体材料温度升高时电阻明显减小，做热敏电阻。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "小灯泡的 $I$-$U$ 图线如图中实线所示，虚线是过 P 点的切线。灯泡工作在 P 点时的电阻约为",
+     "svg": "<svg viewBox=\"0 0 320 210\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"86\" y1=\"176\" x2=\"86\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"126\" y1=\"176\" x2=\"126\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"166\" y1=\"176\" x2=\"166\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"206\" y1=\"176\" x2=\"206\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"246\" y1=\"176\" x2=\"246\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"286\" y1=\"176\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"286\" y2=\"176\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"145.6\" x2=\"286\" y2=\"145.6\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"115.2\" x2=\"286\" y2=\"115.2\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"84.8\" x2=\"286\" y2=\"84.8\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"54.4\" x2=\"286\" y2=\"54.4\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"24\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"302\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"302,176 296.5,173.6 296.5,178.4\" fill=\"#1d2320\"/><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"46,10 43.6,15.5 48.4,15.5\" fill=\"#1d2320\"/><text x=\"46\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"86\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"126\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"166\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"206\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"246\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"286\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"41\" y=\"149.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><text x=\"41\" y=\"119.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><text x=\"41\" y=\"88.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><text x=\"41\" y=\"58.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"41\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><text x=\"317\" y=\"170\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">U/V</text><text x=\"54\" y=\"13\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"46,176 49.7,157.4 53.5,149.7 57.2,143.8 60.9,138.9 64.7,134.5 68.4,130.5 72.1,126.9 75.9,123.5 79.6,120.3 83.3,117.3 87.1,114.4 90.8,111.7 94.5,109 98.3,106.5 102,104.1 105.7,101.7 109.5,99.4 113.2,97.2 116.9,95 120.7,92.9 124.4,90.9 128.1,88.9 131.9,86.9 135.6,85 139.3,83.1 143.1,81.3 146.8,79.5 150.5,77.7 154.3,76 158,74.3 161.7,72.6 165.5,70.9 169.2,69.3 172.9,67.7 176.7,66.1 180.4,64.6 184.1,63 187.9,61.5 191.6,60 195.3,58.5 199.1,57.1 202.8,55.6 206.5,54.2 210.3,52.8 214,51.4 217.7,50 221.5,48.7 225.2,47.3 228.9,46 232.7,44.7 236.4,43.4 240.1,42.1 243.9,40.8 247.6,39.5 251.3,38.2 255.1,37 258.8,35.8 262.5,34.5 266.3,33.3 270,32.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"54.4\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"204\" y=\"45.4\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">P</text><line x1=\"206\" y1=\"54.4\" x2=\"206\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"206\" y1=\"54.4\" x2=\"46\" y2=\"54.4\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"94\" y1=\"97\" x2=\"286\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg>",
+     "choices": [
+      "$5\\ \\Omega$",
+      "$10\\ \\Omega$",
+      "$20\\ \\Omega$",
+      "$0.1\\ \\Omega$"
+     ],
+     "answer": 1,
+     "explain": "某一状态的电阻等于该点电压与电流之比：$R=\\dfrac{4\\ \\mathrm{V}}{0.4\\ \\mathrm{A}}=10\\ \\Omega$。切线斜率的倒数是 $20\\ \\Omega$，它不是灯泡的电阻。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一根阻值为 $0.5\\ \\Omega$ 的镍铬合金丝，经拉丝机均匀拉细，直径变为原来的一半，体积不变，电阻变为 ____ Ω",
+     "answer": "8",
+     "verify": "0.5*4*4",
+     "explain": "直径减半，横截面积变为 $\\dfrac14$；体积不变，长度变为 4 倍。由 $R=\\rho\\dfrac{l}{S}$，电阻变为 16 倍，即 $8\\ \\Omega$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，长方体金属块的棱长之比 $a:b:c=4:2:1$。分别沿 $a$、$b$、$c$ 方向通电时，电阻记为 $R_a$、$R_b$、$R_c$，则",
+     "svg": "<svg viewBox=\"0 0 320 170\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><rect x=\"70\" y=\"60\" width=\"150\" height=\"50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,60 116,28 266,28 220,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"266,28 266,78 220,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"145\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"253\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><text x=\"58\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text></svg>",
+     "choices": [
+      "$R_a:R_b=4:1$",
+      "$R_b:R_c=2:1$",
+      "加相同电压时，沿 $c$ 方向的电流最大",
+      "$R_a:R_c=16:1$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "沿哪个方向通电，那条棱就是长度，另两条棱的乘积是面积。$R_a:R_b:R_c=\\dfrac{4}{2\\times1}:\\dfrac{2}{4\\times1}:\\dfrac{1}{4\\times2}=16:4:1$。$R_c$ 最小，同样电压下电流最大。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "在细橡胶管中灌满食盐水，两端塞上铜塞形成盐水柱，接在电压恒定的电源上。把盐水柱均匀拉长到原长的 $1.5$ 倍，盐水体积不变、电阻率不变，电流变为原来的 ____ 倍",
+     "answer": "4/9",
+     "verify": "1/1.5^2",
+     "explain": "长度变为 1.5 倍，横截面积变为 $\\dfrac{1}{1.5}$，电阻变为 $1.5^2=2.25$ 倍。电压不变，电流变为 $\\dfrac{1}{2.25}=\\dfrac49$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，$R_1$、$R_2$ 是材料相同、厚度相同、表面都为正方形的薄膜电阻，$R_1$ 的边长是 $R_2$ 的 2 倍，电流方向如箭头所示。则 $R_1:R_2$ 为",
+     "svg": "<svg viewBox=\"0 0 320 170\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><rect x=\"48\" y=\"110\" width=\"80\" height=\"8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"48,110 81.6,86 161.6,86 128,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"161.6,86 161.6,94 128,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"102\" x2=\"44\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"44,102 38.5,99.6 38.5,104.4\" fill=\"#1d2320\"/><line x1=\"163.6\" y1=\"102\" x2=\"191.6\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"191.6,102 186.1,99.6 186.1,104.4\" fill=\"#1d2320\"/><text x=\"88\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><rect x=\"226\" y=\"110\" width=\"40\" height=\"8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"226,110 242.8,98 282.8,98 266,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"282.8,98 282.8,106 266,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"194\" y1=\"108\" x2=\"222\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"222,108 216.5,105.6 216.5,110.4\" fill=\"#1d2320\"/><line x1=\"284.8\" y1=\"108\" x2=\"312.8\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"312.8,108 307.3,105.6 307.3,110.4\" fill=\"#1d2320\"/><text x=\"246\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text></svg>",
+     "choices": [
+      "4:1",
+      "2:1",
+      "1:1",
+      "1:2"
+     ],
+     "answer": 2,
+     "explain": "设边长为 $L$、厚度为 $d$，电流沿一条边流过，长度为 $L$，横截面积为 $Ld$，$R=\\rho\\dfrac{L}{Ld}=\\dfrac{\\rho}{d}$，与边长无关，所以两电阻相等。这正是芯片上的电阻能做得很小的原因。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，A、B 两地相距 $10\\ \\mathrm{km}$，用两根相同的平行导线连接，每根导线每千米的电阻为 $5\\ \\Omega$。距 A 端 $x$ 处两线间绝缘破损，漏电处相当于接入了电阻 $R$。B 端断开时，在 A 端测得两线间的电阻为 $60\\ \\Omega$；A 端断开时，在 B 端测得两线间的电阻为 $80\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 130\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"33\" y1=\"40\" x2=\"287\" y2=\"40\"/><line x1=\"33\" y1=\"90\" x2=\"287\" y2=\"90\"/><line x1=\"130\" y1=\"40\" x2=\"130\" y2=\"52\"/><line x1=\"130\" y1=\"78\" x2=\"130\" y2=\"90\"/></g><circle cx=\"30\" cy=\"40\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"90\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"290\" cy=\"40\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"290\" cy=\"90\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"130\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"130\" cy=\"90\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"125\" y=\"52\" width=\"10\" height=\"26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"141\" y=\"70\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text><text x=\"14\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"306\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"70\" y1=\"110\" x2=\"32\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"32,110 37.5,112.4 37.5,107.6\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"110\" x2=\"128\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"128,110 122.5,107.6 122.5,112.4\" fill=\"#1d2320\"/><text x=\"80\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 漏电处的电阻 $R=$ ____ Ω",
+       "answer": "20",
+       "verify": "(60+80-2*5*10)/2",
+       "explain": "A 端测得 $2\\times5x+R=60$，B 端测得 $2\\times5(10-x)+R=80$，相加得 $100+2R=140$，$R=20\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 漏电处到 A 端的距离 $x=$ ____ km",
+       "answer": "4",
+       "verify": "(60-20)/(2*5)",
+       "explain": "$10x=60-20$，$x=4\\ \\mathrm{km}$。"
+      }
+     ],
+     "explain": "电流经一根导线去、另一根导线回，导线长度要乘 2。两次测量各列一个方程，联立就能同时求出漏电电阻和位置。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "一根均匀铜丝两端加恒定电压 $U$，电流为 $I$，自由电子定向移动的速率为 $v$。把它均匀拉长到原长的 2 倍，仍加电压 $U$，不计温度影响，则电流和电子定向移动速率变为",
+     "choices": [
+      "$\\dfrac I4$，$\\dfrac v2$",
+      "$\\dfrac I4$，$\\dfrac v4$",
+      "$\\dfrac I2$，$v$",
+      "$\\dfrac I2$，$\\dfrac v2$"
+     ],
+     "answer": 0,
+     "explain": "拉长到 2 倍，$S$ 减半，电阻变为 4 倍，电流变为 $\\dfrac I4$。由 $v=\\dfrac{I}{neS}$，$I$ 变为 $\\dfrac14$、$S$ 变为 $\\dfrac12$，$v$ 变为 $\\dfrac v2$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一段导线长 {ll:d} m，横截面积为 {ss:d} $\\mathrm{mm^2}$，电阻率为 {aa:d}$\\times10^{-8}\\ \\Omega\\cdot\\mathrm{m}$，电阻为 ____ Ω",
+     "vars": {
+      "ll": {
+       "choose": [
+        50,
+        100,
+        200,
+        500
+       ]
+      },
+      "ss": {
+       "choose": [
+        1,
+        2,
+        2.5,
+        4,
+        5
+       ]
+      },
+      "aa": {
+       "choose": [
+        2,
+        3,
+        5,
+        10
+       ]
+      }
+     },
+     "let": {
+      "rr": "aa*ll/ss/100"
+     },
+     "answer": "rr",
+     "difficulty": 1,
+     "explain": "$R=\\rho\\dfrac{l}{S}={rr:d}\\ \\Omega$，面积要化成 $\\mathrm{m^2}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "一根 {rr:d} Ω 的均匀金属丝，均匀拉长后电阻变为 {r2:d} Ω，体积不变，长度变为原来的 ____ 倍",
+     "vars": {
+      "rr": [
+       1,
+       9
+      ],
+      "kk": {
+       "choose": [
+        1.5,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "r2": "rr*kk*kk"
+     },
+     "answer": "kk",
+     "difficulty": 2,
+     "explain": "体积不变时电阻与长度的平方成正比，$\\dfrac{{r2:d}}{{rr:d}}=k^2$，$k={kk:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "甲、乙两根同种材料的导线，长度之比为 {aa:d}:{bb:d}，直径之比为 1:{dd:d}，则甲、乙电阻之比 $\\dfrac{R_1}{R_2}$ = ____",
+     "vars": {
+      "aa": [
+       1,
+       5
+      ],
+      "bb": {
+       "choose": [
+        1,
+        2,
+        4,
+        5
+       ]
+      },
+      "dd": {
+       "choose": [
+        2,
+        3
+       ]
+      }
+     },
+     "let": {
+      "kk": "aa/bb*dd*dd"
+     },
+     "answer": "kk",
+     "difficulty": 3,
+     "explain": "$S\\propto d^2$，面积之比为 $1:{dd:d}^2$，$\\dfrac{R_1}{R_2}=\\dfrac{l_1}{l_2}\\cdot\\dfrac{S_2}{S_1}={kk:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phba11p03",
+   "title": "实验：游标卡尺、螺旋测微器和电表读数",
+   "prereq": [],
+   "keywords": [
+    "游标卡尺 读数",
+    "螺旋测微器 读数",
+    "电流表 电压表 读数规则"
+   ],
+   "lesson": "测电阻率要量细丝直径，做电学实验要读表。读数的规则只有一条主线：**先看最小分度，再决定要不要估读、读到哪一位**。\n\n**游标卡尺**：读数 = 主尺整毫米数 + 对齐的游标格数 × 精度。10、20、50 分度的精度依次是 $0.1\\ \\mathrm{mm}$、$0.05\\ \\mathrm{mm}$、$0.02\\ \\mathrm{mm}$。主尺看**游标零刻线**左边最近的刻线，不看游标框的边缘。游标卡尺不估读，末位不补零。\n\n**螺旋测微器**：可动刻度转一圈前进 $0.5\\ \\mathrm{mm}$，共 50 小格，每格 $0.01\\ \\mathrm{mm}$。读数 = 固定刻度（半毫米线露出要加 $0.5$）+ 可动刻度格数（**估读到 0.1 格**）× $0.01\\ \\mathrm{mm}$。以毫米为单位，小数点后必有三位。\n\n**电表**：最小分度是 $0.1$、$1$ 这类时，估读到下一位；最小分度是 $0.02$、$0.5$ 这类时，在本位估读。\n- $0\\sim3\\ \\mathrm{V}$：每格 $0.1\\ \\mathrm{V}$，读到 $0.01\\ \\mathrm{V}$；$0\\sim15\\ \\mathrm{V}$：每格 $0.5\\ \\mathrm{V}$，读到 $0.1\\ \\mathrm{V}$。\n- $0\\sim0.6\\ \\mathrm{A}$：每格 $0.02\\ \\mathrm{A}$，读到 $0.01\\ \\mathrm{A}$；$0\\sim3\\ \\mathrm{A}$：每格 $0.1\\ \\mathrm{A}$，读到 $0.01\\ \\mathrm{A}$。\n\n**例** 螺旋测微器的固定刻度露出 $2\\ \\mathrm{mm}$ 线，且下方半毫米线也已露出，可动刻度第 $17.6$ 格对准中线，读数是多少？\n\n解：固定部分 $2.5\\ \\mathrm{mm}$，可动部分 $17.6\\times0.01\\ \\mathrm{mm}=0.176\\ \\mathrm{mm}$，读数为 $2.5\\ \\mathrm{mm}+0.176\\ \\mathrm{mm}=2.676\\ \\mathrm{mm}$。\n\n如果漏看半毫米线，就会读成 $2.176\\ \\mathrm{mm}$，这是最常见的丢分处。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：游标怎样把一毫米分细",
+     "body": "拖动游标，看哪一条游标刻线和主尺刻线对得最齐。你会看到游标零刻线每向右多移 $0.1\\ \\mathrm{mm}$，对齐的刻线就往后换一条。因为 10 分度游标的 10 格总长只有 $9\\ \\mathrm{mm}$，每格比主尺的一毫米短 $0.1\\ \\mathrm{mm}$，第 $k$ 条线对齐，说明零刻线超出整毫米线 $k\\times0.1\\ \\mathrm{mm}$。再试试把零刻线正好对到整毫米处，这时第 0 条和第 10 条线同时对齐，读数末位仍要写 0。结论：整毫米看零刻线，不足一毫米的部分看哪条线对齐。",
+     "explore": {
+      "kind": "meter"
+     },
+     "check": {
+      "type": "fill",
+      "stem": "10 分度游标卡尺，零刻线在主尺 $14\\ \\mathrm{mm}$ 和 $15\\ \\mathrm{mm}$ 之间，第 7 条游标刻线与主尺对齐，读数为 ____ mm",
+      "answer": "14.7",
+      "verify": "14+7*0.1",
+      "explain": "$14\\ \\mathrm{mm}+7\\times0.1\\ \\mathrm{mm}=14.7\\ \\mathrm{mm}$，游标卡尺不估读。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：四个读数，四种丢分",
+     "body": "下面四个读数各错在哪，先自己找。\n\n① 20 分度卡尺读成 $10.8\\ \\mathrm{mm}$。它的精度是 $0.05\\ \\mathrm{mm}$，毫米读数应写到小数点后两位，如 $10.80\\ \\mathrm{mm}$。\n\n② 50 分度卡尺读成 $31.25\\ \\mathrm{mm}$。末位只能是 $0.02$ 的整数倍，不可能是奇数。\n\n③ 螺旋测微器正好在 $5\\ \\mathrm{mm}$，写成 $5\\ \\mathrm{mm}$。应写 $5.000\\ \\mathrm{mm}$，估读位的零不能丢。\n\n④ $0\\sim15\\ \\mathrm{V}$ 量程读成 $8.25\\ \\mathrm{V}$。每格 $0.5\\ \\mathrm{V}$，只读到 $0.1\\ \\mathrm{V}$。\n\n避免的办法：写完读数，先检查末位能不能由这把仪器读出来，再检查单位。",
+     "check": {
+      "type": "choice",
+      "stem": "用 50 分度游标卡尺测量，下列记录中可能正确的是",
+      "choices": [
+       "$8.4\\ \\mathrm{mm}$",
+       "$8.46\\ \\mathrm{mm}$",
+       "$8.45\\ \\mathrm{mm}$",
+       "$8.462\\ \\mathrm{mm}$"
+      ],
+      "answer": 1,
+      "explain": "精度 $0.02\\ \\mathrm{mm}$，毫米读数有两位小数，且末位为偶数，只有 $8.46\\ \\mathrm{mm}$ 符合。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "按步读：电表三步走",
+     "body": "第一步，看接线柱定量程。例：红导线接在“0.6”接线柱上，就只看 $0\\sim0.6\\ \\mathrm{A}$ 那一排数字。\n\n第二步，算一小格是多少。例：$0\\sim0.6\\ \\mathrm{A}$ 共 30 小格，每格 $0.02\\ \\mathrm{A}$；$0\\sim15\\ \\mathrm{V}$ 共 30 小格，每格 $0.5\\ \\mathrm{V}$。\n\n第三步，定末位再写数。最小分度是 1 的（$0.1\\ \\mathrm{V}$、$0.1\\ \\mathrm{A}$），估读十分之几格，写到下一位；最小分度是 2 或 5 的（$0.02\\ \\mathrm{A}$、$0.5\\ \\mathrm{V}$），估读到半格或五分之几格，写在本位。例：$0\\sim3\\ \\mathrm{V}$ 量程指针正对第 12 格，写 $1.20\\ \\mathrm{V}$，不写 $1.2\\ \\mathrm{V}$；$0\\sim0.6\\ \\mathrm{A}$ 量程指针在第 9、10 格中间，写 $0.19\\ \\mathrm{A}$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "用 10 分度的游标卡尺测量一金属管的外径，示数如图所示，读数为 ____ mm",
+     "svg": "<svg viewBox=\"0 0 340 120\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"4\" y1=\"62\" x2=\"336\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"4\" y1=\"14\" x2=\"336\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"15\" y1=\"62\" x2=\"15\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"28\" y1=\"62\" x2=\"28\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"41\" y1=\"62\" x2=\"41\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"54\" y1=\"62\" x2=\"54\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"67\" y1=\"62\" x2=\"67\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"80\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"93\" y1=\"62\" x2=\"93\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"106\" y1=\"62\" x2=\"106\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"119\" y1=\"62\" x2=\"119\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"132\" y1=\"62\" x2=\"132\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"145\" y1=\"62\" x2=\"145\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"158\" y1=\"62\" x2=\"158\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"171\" y1=\"62\" x2=\"171\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"184\" y1=\"62\" x2=\"184\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"197\" y1=\"62\" x2=\"197\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"210\" y1=\"62\" x2=\"210\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"210\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"223\" y1=\"62\" x2=\"223\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"236\" y1=\"62\" x2=\"236\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"249\" y1=\"62\" x2=\"249\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"262\" y1=\"62\" x2=\"262\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"275\" y1=\"62\" x2=\"275\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"288\" y1=\"62\" x2=\"288\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"301\" y1=\"62\" x2=\"301\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"314\" y1=\"62\" x2=\"314\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"327\" y1=\"62\" x2=\"327\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"334\" y=\"30\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">cm</text><line x1=\"124.2\" y1=\"62\" x2=\"124.2\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"124.2\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"135.9\" y1=\"62\" x2=\"135.9\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"147.6\" y1=\"62\" x2=\"147.6\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"159.3\" y1=\"62\" x2=\"159.3\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"171\" y1=\"62\" x2=\"171\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"182.7\" y1=\"62\" x2=\"182.7\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"182.7\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"194.4\" y1=\"62\" x2=\"194.4\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"206.1\" y1=\"62\" x2=\"206.1\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"217.8\" y1=\"62\" x2=\"217.8\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"229.5\" y1=\"62\" x2=\"229.5\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"241.2\" y1=\"62\" x2=\"241.2\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"241.2\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><polyline points=\"115.2,62 115.2,102 250.2,102 250.2,62\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/></svg>",
+     "answer": "23.4",
+     "explain": "零刻线左边主尺为 $23\\ \\mathrm{mm}$，第 4 条游标刻线与主尺刻线对齐，读数 $23\\ \\mathrm{mm}+4\\times0.1\\ \\mathrm{mm}=23.4\\ \\mathrm{mm}$。",
+     "range": [
+      23.36,
+      23.44
+     ]
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把测量仪器与它的精度（或最小分度）连起来。",
+     "left": [
+      "10 分度游标卡尺",
+      "20 分度游标卡尺",
+      "50 分度游标卡尺",
+      "螺旋测微器"
+     ],
+     "right": [
+      "$0.02\\ \\mathrm{mm}$",
+      "$0.01\\ \\mathrm{mm}$",
+      "$0.1\\ \\mathrm{mm}$",
+      "$0.05\\ \\mathrm{mm}$"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "$n$ 分度游标的精度是 $\\dfrac{1\\ \\mathrm{mm}}{n}$。螺旋测微器转一圈 50 格前进 $0.5\\ \\mathrm{mm}$，每格 $0.01\\ \\mathrm{mm}$，还要估读一位。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "双量程电流表的指针位置如图所示。若接 $0\\sim0.6\\ \\mathrm{A}$ 量程，读数为 ____ A；若接 $0\\sim3\\ \\mathrm{A}$ 量程，读数为 ____ A",
+     "svg": "<svg viewBox=\"0 0 300 170\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><polyline points=\"59.6,80.2 63,76.3 66.6,72.6 70.3,69 74.2,65.6 78.2,62.4 82.3,59.3 86.6,56.5 91,53.8 95.5,51.3 100.1,49.1 104.8,47 109.6,45.1 114.5,43.5 119.5,42 124.5,40.8 129.5,39.8 134.6,39 139.7,38.4 144.9,38.1 150,38 155.1,38.1 160.3,38.4 165.4,39 170.5,39.8 175.5,40.8 180.5,42 185.5,43.5 190.4,45.1 195.2,47 199.9,49.1 204.5,51.3 209,53.8 213.4,56.5 217.7,59.3 221.8,62.4 225.8,65.6 229.7,69 233.4,72.6 237,76.3 240.4,80.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"59.6\" y1=\"80.2\" x2=\"48.1\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"64.2\" y1=\"75\" x2=\"59.1\" y2=\"70.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"69\" y1=\"70.2\" x2=\"64.2\" y2=\"65.1\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"74.2\" y1=\"65.6\" x2=\"69.7\" y2=\"60.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"79.5\" y1=\"61.3\" x2=\"75.4\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"85.2\" y1=\"57.4\" x2=\"79.1\" y2=\"48.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"91\" y1=\"53.8\" x2=\"87.5\" y2=\"47.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"97\" y1=\"50.6\" x2=\"93.9\" y2=\"44.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"103.3\" y1=\"47.7\" x2=\"100.5\" y2=\"41.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"109.6\" y1=\"45.1\" x2=\"107.2\" y2=\"38.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"43\" x2=\"111.9\" y2=\"28.6\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"122.8\" y1=\"41.2\" x2=\"121.2\" y2=\"34.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"129.5\" y1=\"39.8\" x2=\"128.3\" y2=\"32.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"136.3\" y1=\"38.8\" x2=\"135.5\" y2=\"31.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"143.1\" y1=\"38.2\" x2=\"142.7\" y2=\"31.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"38\" x2=\"150\" y2=\"27\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"156.9\" y1=\"38.2\" x2=\"157.3\" y2=\"31.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"163.7\" y1=\"38.8\" x2=\"164.5\" y2=\"31.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"170.5\" y1=\"39.8\" x2=\"171.7\" y2=\"32.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"177.2\" y1=\"41.2\" x2=\"178.8\" y2=\"34.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"183.8\" y1=\"43\" x2=\"188.1\" y2=\"28.6\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"190.4\" y1=\"45.1\" x2=\"192.8\" y2=\"38.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"196.7\" y1=\"47.7\" x2=\"199.5\" y2=\"41.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"203\" y1=\"50.6\" x2=\"206.1\" y2=\"44.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"209\" y1=\"53.8\" x2=\"212.5\" y2=\"47.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"214.8\" y1=\"57.4\" x2=\"220.9\" y2=\"48.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"220.5\" y1=\"61.3\" x2=\"224.6\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"225.8\" y1=\"65.6\" x2=\"230.3\" y2=\"60.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"231\" y1=\"70.2\" x2=\"235.8\" y2=\"65.1\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"235.8\" y1=\"75\" x2=\"240.9\" y2=\"70.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"240.4\" y1=\"80.2\" x2=\"251.9\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"41.2\" y=\"68.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"109.3\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"190.7\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"258.8\" y=\"68.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"70.3\" y=\"93.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"120.2\" y=\"60.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"179.8\" y=\"60.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"229.7\" y=\"93.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><line x1=\"150\" y1=\"156\" x2=\"164.2\" y2=\"34.8\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"150\" cy=\"156\" r=\"4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text><text x=\"116\" y=\"142\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">A</text></svg>",
+     "answerKind": "tuple",
+     "answer": "0.34,1.7",
+     "verify": "17*0.02, 17*0.1",
+     "explain": "指针正对第 17 小格。$0\\sim0.6\\ \\mathrm{A}$ 每格 $0.02\\ \\mathrm{A}$，读 $0.34\\ \\mathrm{A}$；$0\\sim3\\ \\mathrm{A}$ 每格 $0.1\\ \\mathrm{A}$，读 $1.70\\ \\mathrm{A}$，书写时末位的零要保留。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "用 20 分度的游标卡尺测量小球直径，示数如图所示，读数为 ____ mm",
+     "svg": "<svg viewBox=\"0 0 340 120\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"4\" y1=\"62\" x2=\"336\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"4\" y1=\"14\" x2=\"336\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"15\" y1=\"62\" x2=\"15\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"26.1\" y1=\"62\" x2=\"26.1\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"37.3\" y1=\"62\" x2=\"37.3\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"48.4\" y1=\"62\" x2=\"48.4\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"59.5\" y1=\"62\" x2=\"59.5\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"70.7\" y1=\"62\" x2=\"70.7\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"70.7\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"81.8\" y1=\"62\" x2=\"81.8\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"92.9\" y1=\"62\" x2=\"92.9\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"104\" y1=\"62\" x2=\"104\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"115.2\" y1=\"62\" x2=\"115.2\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"126.3\" y1=\"62\" x2=\"126.3\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"137.4\" y1=\"62\" x2=\"137.4\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"148.6\" y1=\"62\" x2=\"148.6\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"159.7\" y1=\"62\" x2=\"159.7\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"170.8\" y1=\"62\" x2=\"170.8\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"182\" y1=\"62\" x2=\"182\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"182\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"193.1\" y1=\"62\" x2=\"193.1\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"204.2\" y1=\"62\" x2=\"204.2\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"215.4\" y1=\"62\" x2=\"215.4\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"226.5\" y1=\"62\" x2=\"226.5\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"237.6\" y1=\"62\" x2=\"237.6\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"248.8\" y1=\"62\" x2=\"248.8\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"259.9\" y1=\"62\" x2=\"259.9\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"271\" y1=\"62\" x2=\"271\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"282.1\" y1=\"62\" x2=\"282.1\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"293.3\" y1=\"62\" x2=\"293.3\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"293.3\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"304.4\" y1=\"62\" x2=\"304.4\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"315.5\" y1=\"62\" x2=\"315.5\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"326.7\" y1=\"62\" x2=\"326.7\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"334\" y=\"30\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">cm</text><line x1=\"80.1\" y1=\"62\" x2=\"80.1\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"80.1\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"90.7\" y1=\"62\" x2=\"90.7\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"101.3\" y1=\"62\" x2=\"101.3\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"111.8\" y1=\"62\" x2=\"111.8\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"122.4\" y1=\"62\" x2=\"122.4\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"133\" y1=\"62\" x2=\"133\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"133\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"143.6\" y1=\"62\" x2=\"143.6\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"154.1\" y1=\"62\" x2=\"154.1\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"164.7\" y1=\"62\" x2=\"164.7\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"175.3\" y1=\"62\" x2=\"175.3\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"185.9\" y1=\"62\" x2=\"185.9\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"185.9\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"196.4\" y1=\"62\" x2=\"196.4\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"207\" y1=\"62\" x2=\"207\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"217.6\" y1=\"62\" x2=\"217.6\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"228.2\" y1=\"62\" x2=\"228.2\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"238.7\" y1=\"62\" x2=\"238.7\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"238.7\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><line x1=\"249.3\" y1=\"62\" x2=\"249.3\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"259.9\" y1=\"62\" x2=\"259.9\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"270.5\" y1=\"62\" x2=\"270.5\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"281\" y1=\"62\" x2=\"281\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"291.6\" y1=\"62\" x2=\"291.6\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"291.6\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><polyline points=\"71.1,62 71.1,102 300.6,102 300.6,62\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/></svg>",
+     "answer": "10.85",
+     "explain": "零刻线过了主尺 $10\\ \\mathrm{mm}$ 线，第 17 条游标刻线对齐，读数 $10\\ \\mathrm{mm}+17\\times0.05\\ \\mathrm{mm}=10.85\\ \\mathrm{mm}$。",
+     "range": [
+      10.84,
+      10.86
+     ]
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "用螺旋测微器测量一圆柱形铅笔芯的直径，示数如图所示，读数为 ____ mm",
+     "svg": "<svg viewBox=\"0 0 320 150\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"8\" y1=\"75\" x2=\"71.2\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"41\" x2=\"71.2\" y2=\"41\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"109\" x2=\"71.2\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"75\" x2=\"30\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"30\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"41\" y1=\"75\" x2=\"41\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"75\" x2=\"52\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"63\" y1=\"75\" x2=\"63\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"71.2,29 71.2,121\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"71.2\" y1=\"29\" x2=\"93.2\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"71.2\" y1=\"121\" x2=\"93.2\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"93.2\" y1=\"19\" x2=\"161.2\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"93.2\" y1=\"131\" x2=\"161.2\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"71.2\" y1=\"117.4\" x2=\"82.2\" y2=\"117.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"109.4\" x2=\"82.2\" y2=\"109.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"101.4\" x2=\"82.2\" y2=\"101.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"93.4\" x2=\"91.2\" y2=\"93.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"96.2\" y=\"97.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">35</text><line x1=\"71.2\" y1=\"85.4\" x2=\"82.2\" y2=\"85.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"77.4\" x2=\"82.2\" y2=\"77.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"69.4\" x2=\"82.2\" y2=\"69.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"61.4\" x2=\"82.2\" y2=\"61.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"53.4\" x2=\"91.2\" y2=\"53.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"96.2\" y=\"57.4\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">40</text><line x1=\"71.2\" y1=\"45.4\" x2=\"82.2\" y2=\"45.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"71.2\" y1=\"37.4\" x2=\"82.2\" y2=\"37.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"133.2\" y=\"79\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">mm</text></svg>",
+     "answer": "1.873",
+     "explain": "固定刻度露出 $1\\ \\mathrm{mm}$ 线和其后的半毫米线，为 $1.5\\ \\mathrm{mm}$；可动刻度约在 $37.3$ 格，读数为 $1.5\\ \\mathrm{mm}+37.3\\times0.01\\ \\mathrm{mm}=1.873\\ \\mathrm{mm}$。",
+     "range": [
+      1.871,
+      1.875
+     ]
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断下列关于读数和操作的说法是否正确。",
+     "statements": [
+      "50 分度游标卡尺的读数需要估读到下一位",
+      "测量内径应使用游标卡尺的内测量爪",
+      "螺旋测微器的测微螺杆快接触物体时，应改为转动微调旋钮",
+      "$0\\sim0.6\\ \\mathrm{A}$ 量程的电流表读数应写到 $0.001\\ \\mathrm{A}$"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "游标卡尺不估读。内测量爪测内径，外测量爪测外径。改用微调旋钮可避免压力过大损坏螺杆、压扁被测物。$0\\sim0.6\\ \\mathrm{A}$ 量程最小分度 $0.02\\ \\mathrm{A}$，读到 $0.01\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "电压表接 $0\\sim3\\ \\mathrm{V}$ 量程，指针位置如图所示，读数为 ____ V",
+     "svg": "<svg viewBox=\"0 0 300 170\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><polyline points=\"59.6,80.2 63,76.3 66.6,72.6 70.3,69 74.2,65.6 78.2,62.4 82.3,59.3 86.6,56.5 91,53.8 95.5,51.3 100.1,49.1 104.8,47 109.6,45.1 114.5,43.5 119.5,42 124.5,40.8 129.5,39.8 134.6,39 139.7,38.4 144.9,38.1 150,38 155.1,38.1 160.3,38.4 165.4,39 170.5,39.8 175.5,40.8 180.5,42 185.5,43.5 190.4,45.1 195.2,47 199.9,49.1 204.5,51.3 209,53.8 213.4,56.5 217.7,59.3 221.8,62.4 225.8,65.6 229.7,69 233.4,72.6 237,76.3 240.4,80.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"59.6\" y1=\"80.2\" x2=\"48.1\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"64.2\" y1=\"75\" x2=\"59.1\" y2=\"70.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"69\" y1=\"70.2\" x2=\"64.2\" y2=\"65.1\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"74.2\" y1=\"65.6\" x2=\"69.7\" y2=\"60.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"79.5\" y1=\"61.3\" x2=\"75.4\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"85.2\" y1=\"57.4\" x2=\"79.1\" y2=\"48.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"91\" y1=\"53.8\" x2=\"87.5\" y2=\"47.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"97\" y1=\"50.6\" x2=\"93.9\" y2=\"44.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"103.3\" y1=\"47.7\" x2=\"100.5\" y2=\"41.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"109.6\" y1=\"45.1\" x2=\"107.2\" y2=\"38.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"43\" x2=\"111.9\" y2=\"28.6\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"122.8\" y1=\"41.2\" x2=\"121.2\" y2=\"34.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"129.5\" y1=\"39.8\" x2=\"128.3\" y2=\"32.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"136.3\" y1=\"38.8\" x2=\"135.5\" y2=\"31.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"143.1\" y1=\"38.2\" x2=\"142.7\" y2=\"31.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"150\" y1=\"38\" x2=\"150\" y2=\"27\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"156.9\" y1=\"38.2\" x2=\"157.3\" y2=\"31.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"163.7\" y1=\"38.8\" x2=\"164.5\" y2=\"31.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"170.5\" y1=\"39.8\" x2=\"171.7\" y2=\"32.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"177.2\" y1=\"41.2\" x2=\"178.8\" y2=\"34.4\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"183.8\" y1=\"43\" x2=\"188.1\" y2=\"28.6\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"190.4\" y1=\"45.1\" x2=\"192.8\" y2=\"38.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"196.7\" y1=\"47.7\" x2=\"199.5\" y2=\"41.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"203\" y1=\"50.6\" x2=\"206.1\" y2=\"44.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"209\" y1=\"53.8\" x2=\"212.5\" y2=\"47.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"214.8\" y1=\"57.4\" x2=\"220.9\" y2=\"48.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"220.5\" y1=\"61.3\" x2=\"224.6\" y2=\"55.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"225.8\" y1=\"65.6\" x2=\"230.3\" y2=\"60.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"231\" y1=\"70.2\" x2=\"235.8\" y2=\"65.1\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"235.8\" y1=\"75\" x2=\"240.9\" y2=\"70.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"240.4\" y1=\"80.2\" x2=\"251.9\" y2=\"70.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"41.2\" y=\"68.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"109.3\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"190.7\" y=\"24\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"258.8\" y=\"68.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><text x=\"70.3\" y=\"93.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"120.2\" y=\"60.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"179.8\" y=\"60.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"229.7\" y=\"93.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"150\" y1=\"156\" x2=\"138.7\" y2=\"34.5\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"150\" cy=\"156\" r=\"4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text><text x=\"184\" y=\"142\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">V</text></svg>",
+     "answer": "1.34",
+     "explain": "$0\\sim3\\ \\mathrm{V}$ 每小格 $0.1\\ \\mathrm{V}$，应估读到 $0.01\\ \\mathrm{V}$。指针在第 13、14 格之间，约过 $0.4$ 格，读数约 $1.34\\ \\mathrm{V}$。",
+     "range": [
+      1.31,
+      1.37
+     ]
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某同学用 50 分度的游标卡尺测量两个工件的长度。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 测甲工件时，零刻线在主尺 $31\\ \\mathrm{mm}$ 与 $32\\ \\mathrm{mm}$ 之间，游标第 12 条刻线与主尺对齐，读数为 ____ mm",
+       "answer": "31.24",
+       "verify": "31+12*0.02",
+       "explain": "$31\\ \\mathrm{mm}+12\\times0.02\\ \\mathrm{mm}=31.24\\ \\mathrm{mm}$。",
+       "range": [
+        31.235,
+        31.245
+       ]
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 乙工件长 $47.36\\ \\mathrm{mm}$，此时游标上第 ____ 条刻线（零刻线为第 0 条）与主尺刻线对齐",
+       "answer": "18",
+       "verify": "0.36/0.02",
+       "explain": "$0.36\\ \\mathrm{mm}\\div0.02\\ \\mathrm{mm}=18$，第 18 条刻线对齐。"
+      }
+     ],
+     "explain": "读数由两部分组成：整毫米由零刻线定，不足一毫米的部分等于对齐格数乘精度，倒过来也能求出对齐的是哪一条线。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某螺旋测微器使用前两测量面合拢时，示数为 $0.015\\ \\mathrm{mm}$（零误差）。用它测量金属丝直径，示数如图所示。",
+     "svg": "<svg viewBox=\"0 0 320 150\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"8\" y1=\"75\" x2=\"47.9\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"41\" x2=\"47.9\" y2=\"41\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"109\" x2=\"47.9\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"75\" x2=\"30\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"30\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"41\" y1=\"75\" x2=\"41\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"47.9,29 47.9,121\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"47.9\" y1=\"29\" x2=\"69.9\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"47.9\" y1=\"121\" x2=\"69.9\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"69.9\" y1=\"19\" x2=\"137.9\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"69.9\" y1=\"131\" x2=\"137.9\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"47.9\" y1=\"119\" x2=\"58.9\" y2=\"119\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"111\" x2=\"58.9\" y2=\"111\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"103\" x2=\"58.9\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"95\" x2=\"58.9\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"87\" x2=\"67.9\" y2=\"87\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"72.9\" y=\"91\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">30</text><line x1=\"47.9\" y1=\"79\" x2=\"58.9\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"71\" x2=\"58.9\" y2=\"71\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"63\" x2=\"58.9\" y2=\"63\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"55\" x2=\"58.9\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"47.9\" y1=\"47\" x2=\"67.9\" y2=\"47\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"72.9\" y=\"51\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">35</text><line x1=\"47.9\" y1=\"39\" x2=\"58.9\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"109.9\" y=\"79\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">mm</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 图中示数为 ____ mm",
+       "answer": "0.815",
+       "explain": "半毫米线已露出，固定部分 $0.5\\ \\mathrm{mm}$，可动部分约 $31.5$ 格，示数为 $0.815\\ \\mathrm{mm}$。",
+       "range": [
+        0.813,
+        0.817
+       ]
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 金属丝直径的真实值约为 ____ mm",
+       "answer": "0.8",
+       "verify": "0.815-0.015",
+       "explain": "什么都没夹时已多出 $0.015\\ \\mathrm{mm}$，每次示数都偏大这么多，应减去：$0.815\\ \\mathrm{mm}-0.015\\ \\mathrm{mm}=0.800\\ \\mathrm{mm}$。",
+       "range": [
+        0.798,
+        0.802
+       ]
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若不修正零误差就计算电阻率，结果会",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不受影响",
+        "有时大有时小"
+       ],
+       "answer": 0,
+       "explain": "$\\rho=\\dfrac{\\pi d^2R}{4l}$，$d$ 偏大，$\\rho$ 偏大。"
+      }
+     ],
+     "explain": "零误差属于系统误差，多次测量取平均消不掉，只能从示数里减去合拢时的读数。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一种“长游标”卡尺，把主尺上 $19\\ \\mathrm{mm}$ 等分成 10 格作为游标，便于看清对齐的刻线。它的精度为 ____ mm；若零刻线在主尺 $12\\ \\mathrm{mm}$ 与 $13\\ \\mathrm{mm}$ 之间，游标第 6 条刻线与主尺某刻线对齐，读数为 ____ mm",
+     "answerKind": "tuple",
+     "answer": "0.1,12.6",
+     "verify": "2-19/10, 12+6*(2-19/10)",
+     "explain": "每格长 $1.9\\ \\mathrm{mm}$，比主尺两格 $2\\ \\mathrm{mm}$ 短 $0.1\\ \\mathrm{mm}$，精度就是 $0.1\\ \\mathrm{mm}$。第 6 条线对齐，零刻线超出整毫米线 $6\\times0.1\\ \\mathrm{mm}$，读数 $12.6\\ \\mathrm{mm}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "用 {nn:d} 分度的游标卡尺测量，零刻线左侧最近的主尺刻线为 {zz:d} mm，游标第 {kk:d} 条刻线与主尺对齐，读数为 ____ mm",
+     "vars": {
+      "nn": {
+       "choose": [
+        10,
+        20
+       ]
+      },
+      "zz": [
+       3,
+       60
+      ],
+      "kk": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "pp": "1/nn",
+      "rr": "zz+kk/nn"
+     },
+     "answer": "rr",
+     "difficulty": 1,
+     "explain": "精度为 $\\dfrac{1}{{nn:d}}\\ \\mathrm{mm}={pp:d}\\ \\mathrm{mm}$，读数为 ${zz:d}\\ \\mathrm{mm}+{kk:d}\\times{pp:d}\\ \\mathrm{mm}={rr:d}\\ \\mathrm{mm}$。",
+     "sig": 5
+    },
+    {
+     "id": "t2",
+     "stem": "螺旋测微器固定刻度露出 {zz:d} mm 刻线，其后的半毫米线也已露出，可动刻度第 {kk:d} 格对准中线，读数为 ____ mm",
+     "vars": {
+      "zz": [
+       0,
+       8
+      ],
+      "kk": {
+       "choose": [
+        5.2,
+        12.6,
+        18.4,
+        23.5,
+        31.8,
+        36.3,
+        42.7,
+        47.1
+       ]
+      }
+     },
+     "let": {
+      "rr": "zz+0.5+kk/100"
+     },
+     "answer": "rr",
+     "difficulty": 2,
+     "explain": "固定部分为 {zz:d}.5 mm，可动部分为 ${kk:d}\\times0.01\\ \\mathrm{mm}$，读数约 {rr:d} mm。",
+     "tol": 0.0003
+    },
+    {
+     "id": "t3",
+     "stem": "双量程电流表（$0\\sim0.6\\ \\mathrm{A}$、$0\\sim3\\ \\mathrm{A}$，共 30 小格）实际接的是 $0\\sim0.6\\ \\mathrm{A}$ 量程，某同学误按 $0\\sim3\\ \\mathrm{A}$ 读成 {aa:d} A，正确读数为 ____ A",
+     "vars": {
+      "kk": [
+       5,
+       28
+      ]
+     },
+     "let": {
+      "aa": "kk/10",
+      "bb": "kk/50"
+     },
+     "answer": "bb",
+     "difficulty": 2,
+     "explain": "指针在第 {kk:d} 格，$0\\sim0.6\\ \\mathrm{A}$ 每格 $0.02\\ \\mathrm{A}$，读数 ${kk:d}\\times0.02\\ \\mathrm{A}={bb:d}\\ \\mathrm{A}$，正好是误读值的 $\\dfrac15$。"
+    }
+   ]
+  },
+  {
+   "id": "phba11p04",
+   "title": "串联电路和并联电路",
+   "prereq": [
+    "phba11p02"
+   ],
+   "keywords": [
+    "串联电路和并联电路 高中",
+    "电压表和电流表的改装",
+    "滑动变阻器分压接法"
+   ],
+   "lesson": "复杂电路拆到底，只有串联和并联两种连接。会化简电路，后面的闭合电路、电表改装才能动手。\n\n**串联**：电流处处相等，$U=U_1+U_2$，$R=R_1+R_2$。电压按电阻正比分配：$\\dfrac{U_1}{U_2}=\\dfrac{R_1}{R_2}$。\n\n**并联**：各支路电压相等，$I=I_1+I_2$，$\\dfrac1R=\\dfrac1{R_1}+\\dfrac1{R_2}$，两个电阻时 $R=\\dfrac{R_1R_2}{R_1+R_2}$。电流按电阻反比分配：$\\dfrac{I_1}{I_2}=\\dfrac{R_2}{R_1}$。并联总电阻比最小的支路电阻还小；任何一个电阻变大，总电阻都变大。\n\n**电表改装**：小量程电流表（表头）有内阻 $R_g$、满偏电流 $I_g$、满偏电压 $U_g=I_gR_g$。\n- 改成量程 $U$ 的电压表：**串联**分压电阻，$R=\\dfrac{U}{I_g}-R_g$。\n- 改成量程 $I$ 的电流表：**并联**分流电阻，$R=\\dfrac{I_gR_g}{I-I_g}$。\n\n电表也是电阻。电压表内阻大但不是无穷大，电流表内阻小但不是零，接入后会改变原电路。\n\n**例** 表头 $I_g=2\\ \\mathrm{mA}$，$R_g=150\\ \\Omega$，要改成 $0\\sim3\\ \\mathrm{V}$ 的电压表，怎样接电阻？阻值多大？\n\n解：表头满偏时自己只分到 $U_g=2\\times10^{-3}\\times150\\ \\mathrm{V}=0.3\\ \\mathrm{V}$，其余 $2.7\\ \\mathrm{V}$ 由串联电阻承担，电流仍为 $2\\ \\mathrm{mA}$，所以 $R=\\dfrac{2.7}{2\\times10^{-3}}\\ \\Omega=1350\\ \\Omega$。\n\n验算：总电阻 $1500\\ \\Omega$，$3\\ \\mathrm{V}$ 时电流恰为 $2\\ \\mathrm{mA}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：多并一条支路，总电阻变小",
+     "body": "拖动 $R_2$，看两条支路的电流和干路电流。你会看到 $R_2$ 变大时它自己的电流变小，另一条支路的电流不变，干路电流跟着变小。因为电源没有内阻时，两条支路两端都是电源电压，互不影响，总电流等于两支路之和。再把 $R_2$ 调得很大，干路电流就接近只有 $R_1$ 时的数值；不管怎么调，干路电流总比单独接 $R_1$ 时大。结论：并联相当于增大了横截面积，总电阻一定小于任何一条支路；支路电阻变大，总电阻也变大。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "parallel",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "$R_1=10\\ \\Omega$ 与 $R_2$ 并联，$R_2$ 从 $20\\ \\Omega$ 增大到 $40\\ \\Omega$，总电阻",
+      "choices": [
+       "变大，但仍小于 10 Ω",
+       "变小",
+       "变大，超过 10 Ω",
+       "不变"
+      ],
+      "answer": 0,
+      "explain": "由 $\\dfrac{20}{3}\\ \\Omega\\approx6.7\\ \\Omega$ 增大到 $8\\ \\Omega$，始终小于较小的那个电阻 $10\\ \\Omega$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：量出来的电压加不齐",
+     "body": "$R_1=R_2=3\\ \\mathrm{k\\Omega}$ 串联后接在 $6\\ \\mathrm{V}$ 恒压电源上。用内阻 $3\\ \\mathrm{k\\Omega}$ 的电压表先后测两个电阻，每次都读到 $2\\ \\mathrm{V}$。有人说：$2+2\\ne6$，串联分压规律不成立，或者电压表坏了。先想想哪里不对。\n\n电压表并上去后，被测部分变成 $3\\ \\mathrm{k\\Omega}$ 与 $3\\ \\mathrm{k\\Omega}$ 并联，只剩 $1.5\\ \\mathrm{k\\Omega}$，它分到的电压是 $6\\times\\dfrac{1.5}{1.5+3}\\ \\mathrm{V}=2\\ \\mathrm{V}$。读数是真的，只是电路已经不是原来那个。\n\n避免的办法：题目给出了电压表内阻，或电阻是千欧级，就把电压表画成一个电阻，重新化简。",
+     "check": {
+      "type": "fill",
+      "stem": "上面的电路，换用内阻 $6\\ \\mathrm{k\\Omega}$ 的电压表测 $R_1$，示数为 ____ V",
+      "answer": "2.4",
+      "verify": "6*2/(2+3)",
+      "explain": "并联部分 $\\dfrac{3\\times6}{3+6}\\ \\mathrm{k\\Omega}=2\\ \\mathrm{k\\Omega}$，示数 $6\\times\\dfrac{2}{2+3}\\ \\mathrm{V}=2.4\\ \\mathrm{V}$，比 $2\\ \\mathrm{V}$ 更接近真实值 $3\\ \\mathrm{V}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "按步化简：看不清的电路怎么画",
+     "body": "第一步，标等势点。用理想导线（或理想电流表）连着的点写同一个字母，隔着电阻的点换一个字母。例：三个电阻首尾相连，A 点又用导线直接连到第二、三个电阻之间，那一点也写 A。\n\n第二步，按字母排队。把电势最高的点放左边，最低的点放右边。\n\n第三步，把每个电阻放回它两端的字母之间。上例依次是 A—B、B—A、A—D，前两个并联，再与第三个串联。\n\n第四步，处理电表和电容器。理想电压表和稳定时的电容器看成断开，理想电流表看成导线。例：$2\\ \\Omega$ 与 $2\\ \\Omega$ 并联得 $1\\ \\Omega$，再串 $3\\ \\Omega$，总电阻 $4\\ \\Omega$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "$4\\ \\Omega$ 与 $12\\ \\Omega$ 的两个电阻并联，总电阻为 ____ Ω",
+     "answer": "3",
+     "verify": "4*12/(4+12)",
+     "explain": "$R=\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{4\\times12}{16}\\ \\Omega=3\\ \\Omega$，比较小的 $4\\ \\Omega$ 还小。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "串联电路中，电阻大的分到的电压大",
+      "并联电路中，电阻大的支路电流大",
+      "并联电路中任一支路的电阻增大，总电阻一定增大",
+      "并联的支路越多，总电阻越大"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "串联电流相同，$U=IR$，电压与电阻成正比；并联电压相同，$I=\\dfrac UR$，电流与电阻成反比。$\\dfrac1R$ 等于各支路倒数之和，某一支路电阻增大，$\\dfrac1R$ 减小，$R$ 增大；再多并一条支路，$\\dfrac1R$ 增大，$R$ 减小。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "$R_1=2\\ \\Omega$、$R_2=4\\ \\Omega$ 串联后接在 $12\\ \\mathrm{V}$ 的恒压电源上，$R_1$ 两端的电压为",
+     "choices": [
+      "$8\\ \\mathrm{V}$",
+      "$6\\ \\mathrm{V}$",
+      "$4\\ \\mathrm{V}$",
+      "$2\\ \\mathrm{V}$"
+     ],
+     "answer": 2,
+     "explain": "电压按电阻正比分配，$U_1=12\\times\\dfrac{2}{2+4}\\ \\mathrm{V}=4\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，$R_1=4\\ \\Omega$、$R_2=6\\ \\Omega$、$R_3=12\\ \\Omega$，电源电压恒为 $U=12\\ \\mathrm{V}$，通过 $R_2$ 的电流为 ____ A",
+     "svg": "<svg viewBox=\"0 0 320 190\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"86\" y2=\"40\"/><line x1=\"124\" y1=\"40\" x2=\"290\" y2=\"40\"/><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"96.5\"/><line x1=\"40\" y1=\"103.5\" x2=\"40\" y2=\"160\"/><line x1=\"40\" y1=\"160\" x2=\"290\" y2=\"160\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"81\"/><line x1=\"290\" y1=\"119\" x2=\"290\" y2=\"160\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"81\"/><line x1=\"180\" y1=\"119\" x2=\"180\" y2=\"160\"/></g><rect x=\"86\" y=\"33.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"27.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><rect x=\"173.5\" y=\"81\" width=\"13\" height=\"38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"192.5\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><rect x=\"283.5\" y=\"81\" width=\"13\" height=\"38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"277.5\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">3</tspan></text><circle cx=\"180\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"180\" cy=\"160\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"28\" y1=\"96.5\" x2=\"52\" y2=\"96.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"103.5\" x2=\"46\" y2=\"103.5\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><text x=\"23\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">U</text></svg>",
+     "answer": "1",
+     "verify": "12/(4+6*12/(6+12))*12/(6+12)",
+     "explain": "$R_2$、$R_3$ 并联得 $4\\ \\Omega$，总电阻 $8\\ \\Omega$，干路电流 $1.5\\ \\mathrm{A}$。并联部分电压 $1.5\\times4\\ \\mathrm{V}=6\\ \\mathrm{V}$，$I_2=\\dfrac{6}{6}\\ \\mathrm{A}=1\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "表头满偏电流 $I_g=1\\ \\mathrm{mA}$，内阻 $R_g=500\\ \\Omega$。要改装成量程 $0\\sim3\\ \\mathrm{V}$ 的电压表，应串联的电阻为 ____ Ω",
+     "answer": "2500",
+     "verify": "3/0.001-500",
+     "explain": "满偏时总电阻 $\\dfrac{U}{I_g}=\\dfrac{3}{1\\times10^{-3}}\\ \\Omega=3000\\ \\Omega$，减去表头内阻，串联 $2500\\ \\Omega$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "表头满偏电流 $I_g=6\\ \\mathrm{mA}$，内阻 $R_g=99\\ \\Omega$。要改装成量程 $0\\sim0.6\\ \\mathrm{A}$ 的电流表，应并联的电阻为 ____ Ω",
+     "answer": "1",
+     "verify": "0.006*99/(0.6-0.006)",
+     "explain": "分流电阻承担 $0.6\\ \\mathrm{A}-0.006\\ \\mathrm{A}=0.594\\ \\mathrm{A}$，两端电压等于 $I_gR_g=0.594\\ \\mathrm{V}$，$R=\\dfrac{0.594}{0.594}\\ \\Omega=1\\ \\Omega$。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，总电阻 $10\\ \\Omega$ 的滑动变阻器两端 A、B 接 $6\\ \\mathrm{V}$ 恒压电源，从滑片 P 和 B 端引出作为输出端。下列说法正确的有",
+     "svg": "<svg viewBox=\"0 0 320 190\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"43\" y1=\"30\" x2=\"130\" y2=\"30\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"60\"/><line x1=\"130\" y1=\"130\" x2=\"130\" y2=\"160\"/><line x1=\"43\" y1=\"160\" x2=\"130\" y2=\"160\"/><line x1=\"150\" y1=\"95\" x2=\"230\" y2=\"95\"/><line x1=\"230\" y1=\"60\" x2=\"230\" y2=\"95\"/><line x1=\"230\" y1=\"60\" x2=\"277\" y2=\"60\"/><line x1=\"130\" y1=\"160\" x2=\"277\" y2=\"160\"/></g><circle cx=\"40\" cy=\"30\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"160\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"40\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">U=6 V</text><rect x=\"122.5\" y=\"60\" width=\"15\" height=\"70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"116\" y=\"56\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"116\" y=\"142\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">B</text><line x1=\"165\" y1=\"95\" x2=\"138\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"138,95 143.5,97.4 143.5,92.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"88\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><circle cx=\"130\" cy=\"160\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"60\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"280\" cy=\"160\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"280\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">输出端</text></svg>",
+     "choices": [
+      "P 在正中间且输出端空载时，输出电压为 $3\\ \\mathrm{V}$",
+      "P 在正中间，输出端接 $10\\ \\Omega$ 电阻后，输出电压仍为 $3\\ \\mathrm{V}$",
+      "P 向 A 端滑动，输出电压增大",
+      "P 在正中间，负载电阻越大，输出电压越接近 $3\\ \\mathrm{V}$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "空载时按长度分压，得 $3\\ \\mathrm{V}$。接 $10\\ \\Omega$ 后，下半段 $5\\ \\Omega$ 与它并联为 $\\dfrac{10}{3}\\ \\Omega$，输出 $6\\times\\dfrac{10/3}{10/3+5}\\ \\mathrm{V}=2.4\\ \\mathrm{V}$。负载越大，并联后越接近 $5\\ \\Omega$，越接近空载值。P 向 A 滑，下段电阻变大、上段变小，输出增大。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，$R_1=3\\ \\mathrm{k\\Omega}$、$R_2=6\\ \\mathrm{k\\Omega}$ 串联接在 $9\\ \\mathrm{V}$ 恒压电源上，用内阻为 $6\\ \\mathrm{k\\Omega}$ 的电压表测 $R_2$ 的电压，示数为",
+     "svg": "<svg viewBox=\"0 0 320 190\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"96.5\"/><line x1=\"40\" y1=\"103.5\" x2=\"40\" y2=\"160\"/><line x1=\"40\" y1=\"40\" x2=\"101\" y2=\"40\"/><line x1=\"139\" y1=\"40\" x2=\"280\" y2=\"40\"/><line x1=\"40\" y1=\"160\" x2=\"280\" y2=\"160\"/><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"81\"/><line x1=\"280\" y1=\"119\" x2=\"280\" y2=\"160\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"88\"/><line x1=\"205\" y1=\"112\" x2=\"205\" y2=\"160\"/></g><line x1=\"28\" y1=\"96.5\" x2=\"52\" y2=\"96.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"103.5\" x2=\"46\" y2=\"103.5\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><text x=\"57\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">9 V</text><rect x=\"101\" y=\"33.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"27.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><rect x=\"273.5\" y=\"81\" width=\"13\" height=\"38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"267.5\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><circle cx=\"205\" cy=\"100\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"205\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><circle cx=\"205\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"205\" cy=\"160\" r=\"2.6\" fill=\"#1d2320\"/></svg>",
+     "choices": [
+      "$6.0\\ \\mathrm{V}$",
+      "$4.5\\ \\mathrm{V}$",
+      "$3.0\\ \\mathrm{V}$",
+      "$7.2\\ \\mathrm{V}$"
+     ],
+     "answer": 1,
+     "explain": "电压表与 $R_2$ 并联，等效电阻 $3\\ \\mathrm{k\\Omega}$，与 $R_1$ 相等，各分一半，示数 $4.5\\ \\mathrm{V}$。不接电压表时 $R_2$ 上是 $6\\ \\mathrm{V}$，电压表的接入使测量值偏小。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，表头 G 的满偏电流 $I_g=1\\ \\mathrm{mA}$，内阻 $R_g=90\\ \\Omega$，与 $R_1$、$R_2$ 组成双量程电流表。使用“公共端”和“$10\\ \\mathrm{mA}$”时量程为 $10\\ \\mathrm{mA}$，使用“公共端”和“$100\\ \\mathrm{mA}$”时量程为 $100\\ \\mathrm{mA}$。",
+     "svg": "<svg viewBox=\"0 0 320 180\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"110\"/><line x1=\"60\" y1=\"110\" x2=\"91\" y2=\"110\"/><line x1=\"129\" y1=\"110\" x2=\"191\" y2=\"110\"/><line x1=\"229\" y1=\"110\" x2=\"260\" y2=\"110\"/><line x1=\"260\" y1=\"50\" x2=\"260\" y2=\"110\"/><line x1=\"160\" y1=\"110\" x2=\"160\" y2=\"150\"/><line x1=\"260\" y1=\"110\" x2=\"260\" y2=\"150\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"150\"/><line x1=\"40\" y1=\"50\" x2=\"148\" y2=\"50\"/><line x1=\"172\" y1=\"50\" x2=\"260\" y2=\"50\"/></g><circle cx=\"160\" cy=\"50\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><circle cx=\"60\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"260\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"91\" y=\"103.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"97.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><rect x=\"191\" y=\"103.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"97.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><circle cx=\"160\" cy=\"110\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"153\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"196\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">100 mA</text><circle cx=\"260\" cy=\"110\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"260\" cy=\"153\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"290\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">10 mA</text><circle cx=\"40\" cy=\"153\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"68\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">公共端</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $R_1+R_2=$ ____ Ω",
+       "answer": "10",
+       "verify": "0.001*90/(0.010-0.001)",
+       "explain": "$10\\ \\mathrm{mA}$ 量程时 $R_1$、$R_2$ 串联后与 G 并联：$1\\times90=9(R_1+R_2)$，得 $10\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $R_1=$ ____ Ω",
+       "answer": "1",
+       "verify": "(90+10)/100",
+       "explain": "$100\\ \\mathrm{mA}$ 量程时 $R_2$ 与 G 串联，再与 $R_1$ 并联：$1\\times(90+R_2)=99R_1$，把 $R_2=10-R_1$ 代入，$100=100R_1$，$R_1=1\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $R_2=$ ____ Ω",
+       "answer": "9",
+       "verify": "10-1",
+       "explain": "$R_2=10\\ \\Omega-1\\ \\Omega=9\\ \\Omega$。"
+      }
+     ],
+     "explain": "改装题先判断满偏时电流怎样分流：表头所在支路永远是 $I_g$，其余都从另一支路走，再用两支路电压相等列式。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "$R_1$、$R_2$ 串联接在 $8.4\\ \\mathrm{V}$ 恒压电源上。用同一只非理想电压表分别测两电阻的电压，$R_1$ 两端示数为 $4.0\\ \\mathrm{V}$，$R_2$ 两端示数为 $2.0\\ \\mathrm{V}$。撤去电压表后，$R_1$ 两端的实际电压为 ____ V",
+     "answer": "5.6",
+     "verify": "8.4*4/(4+2)",
+     "explain": "设电压表内阻为 $R_V$。测 $R_1$ 时示数 $\\dfrac{UR_1R_V}{R_1R_V+R_1R_2+R_2R_V}$，测 $R_2$ 时把分子换成 $UR_2R_V$，分母不变，所以两示数之比就等于 $R_1:R_2=2:1$。实际电压 $U_1=8.4\\times\\dfrac23\\ \\mathrm{V}=5.6\\ \\mathrm{V}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "{aa:d} Ω 与 {bb:d} Ω 的电阻并联，总电阻为 ____ Ω",
+     "vars": {
+      "mm": [
+       1,
+       3
+      ],
+      "nn": [
+       1,
+       4
+      ],
+      "gg": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "aa": "gg*mm*(mm+nn)",
+      "bb": "gg*nn*(mm+nn)",
+      "rr": "gg*mm*nn"
+     },
+     "answer": "rr",
+     "difficulty": 1,
+     "explain": "$R=\\dfrac{R_1R_2}{R_1+R_2}={rr:d}\\ \\Omega$。"
+    },
+    {
+     "id": "t2",
+     "stem": "表头满偏电流为 {ii:d} mA，内阻为 {gg:d} Ω，改装成量程 {uu:d} V 的电压表，需串联 ____ Ω 的电阻",
+     "vars": {
+      "ii": {
+       "choose": [
+        0.5,
+        1,
+        2,
+        3,
+        5
+       ]
+      },
+      "gg": {
+       "choose": [
+        50,
+        100,
+        200,
+        300
+       ]
+      },
+      "uu": {
+       "choose": [
+        3,
+        6,
+        15
+       ]
+      }
+     },
+     "let": {
+      "tt": "uu*1000/ii",
+      "rr": "tt-gg"
+     },
+     "answer": "rr",
+     "difficulty": 2,
+     "explain": "满偏时总电阻为 $\\dfrac{U}{I_g}={tt:d}\\ \\Omega$，减去表头内阻 {gg:d} Ω，得 {rr:d} Ω。",
+     "tol": 0.002
+    },
+    {
+     "id": "t3",
+     "stem": "总电阻为 {rr:d} Ω 的滑动变阻器接成分压电路，输入电压 {uu:d} V，滑片在正中间，输出端接一个 {ll:d} Ω 的负载，负载两端的电压为 ____ V",
+     "vars": {
+      "hh": {
+       "choose": [
+        10,
+        20,
+        30
+       ]
+      },
+      "mm": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      },
+      "uu": {
+       "choose": [
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "let": {
+      "rr": "2*hh",
+      "ll": "hh*mm",
+      "pp": "hh*ll/(hh+ll)",
+      "vv": "uu*pp/(pp+hh)"
+     },
+     "answer": "vv",
+     "difficulty": 3,
+     "explain": "下半段 {hh:d} Ω 与负载 {ll:d} Ω 并联得 {pp:d} Ω，再与上半段 {hh:d} Ω 串联分压，得 {vv:d} V，比空载时的一半电压小。"
+    }
+   ]
+  },
+  {
+   "id": "phba11p05",
+   "title": "实验：测量金属丝的电阻率",
+   "prereq": [
+    "phba11p02",
+    "phba11p03",
+    "phba11p04"
+   ],
+   "keywords": [
+    "测量金属丝的电阻率 实验",
+    "伏安法测电阻率",
+    "电阻率 实验误差分析"
+   ],
+   "lesson": "电阻率不能直接读出，要靠电阻定律倒推：量出 $R$、$l$、$d$，由 $R=\\rho\\dfrac{l}{S}$、$S=\\dfrac{\\pi d^2}{4}$ 得\n\n$$\\rho=\\dfrac{\\pi d^2R}{4l}=\\dfrac{\\pi d^2U}{4Il}$$\n\n**三个量怎么测**\n- 直径 $d$：螺旋测微器，在不同位置、不同方向测几次取平均。$d$ 是平方关系，它的误差影响最大，所以用最精密的仪器。\n- 长度 $l$：毫米刻度尺，量**接入电路的有效长度**（两接线点之间），并且要拉直。\n- 电阻 $R$：伏安法。金属丝电阻只有几欧，远小于电压表内阻，用电流表**外接法**；移动滑片测多组 $U$、$I$，画 $U$-$I$ 图线，用斜率求 $R$。\n\n**操作要点**：先量尺寸再连电路；闭合开关前滑动变阻器调到使电路最安全的位置；电流不宜大、通电时间不宜长，防止金属丝发热使电阻率变大。\n\n**误差**：外接法中电压表分流，电流表示数偏大，$R$ 和 $\\rho$ 的测量值偏小。\n\n**例** 金属丝接入长度 $l=0.500\\ \\mathrm{m}$，直径 $d=0.400\\ \\mathrm{mm}$，$U$-$I$ 图线斜率为 $4.0\\ \\Omega$，求电阻率。\n\n解：$S=\\dfrac{\\pi d^2}{4}=\\dfrac{3.14\\times(4.00\\times10^{-4})^2}{4}\\ \\mathrm{m^2}\\approx1.26\\times10^{-7}\\ \\mathrm{m^2}$，$\\rho=\\dfrac{RS}{l}=\\dfrac{4.0\\times1.26\\times10^{-7}}{0.500}\\ \\Omega\\cdot\\mathrm{m}\\approx1.0\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$，与镍铬合金的数值相符。\n\n算完和常见金属的 $10^{-8}\\sim10^{-6}\\ \\Omega\\cdot\\mathrm{m}$ 比一比，单位换错一眼就能看出来。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：斜率就是电阻率的影子",
+     "body": "图中横轴是接入长度（单位 m），纵轴是测得的 $\\dfrac UI$（单位 Ω）。拖动 $k$，看直线变陡变缓；拖动 $b$，看直线整体上下平移。你会看到 $b$ 变化时斜率不变。因为 $\\dfrac UI=\\dfrac{\\rho}{S}l+b$，斜率 $k=\\dfrac{\\rho}{S}$ 只由材料和粗细决定，$b$ 则是接触电阻、电流表内阻这类固定的多余电阻。只测一个长度时，多余电阻会混进 $\\rho$ 里；改变长度画图线，它就被留在截距上。结论：$\\rho=kS$，用斜率求电阻率能消除固定附加电阻的影响。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "k*x+b"
+       }
+      ],
+      "params": {
+       "k": [
+        2,
+        12,
+        1,
+        8
+       ],
+       "b": [
+        0,
+        2,
+        0.5,
+        0.5
+       ]
+      },
+      "x": [
+       0,
+       0.6
+      ],
+      "y": [
+       0,
+       8
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用 $\\dfrac UI$-$l$ 图线求电阻率，若电流表内阻始终计入测得的电阻中，它会使图线",
+      "choices": [
+       "斜率变大",
+       "斜率变小",
+       "截距不为零",
+       "变成曲线"
+      ],
+      "answer": 2,
+      "explain": "电流表内阻是与长度无关的固定值，只让每个点升高同样的量，图线上移，斜率不变。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：算出的电阻率大了一百万倍",
+     "body": "某同学测得 $R=5.0\\ \\Omega$、$l=50.0\\ \\mathrm{cm}$、$d=0.40\\ \\mathrm{mm}$，直接写 $\\rho=\\dfrac{\\pi\\times0.40^2\\times5.0}{4\\times0.500}$，得 $1.26\\ \\Omega\\cdot\\mathrm{m}$。先别往下看，找错。\n\n错在直径没有化成米。$d^2$ 里毫米要平方，$1\\ \\mathrm{mm^2}=10^{-6}\\ \\mathrm{m^2}$，结果差 $10^6$ 倍，应为 $1.3\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。\n\n另一种常见错误是把直径当半径，写成 $S=\\pi d^2$，结果大 4 倍。\n\n避免的办法：先单独算出 $S$，写清单位 $\\mathrm{m^2}$（细丝约 $10^{-7}\\ \\mathrm{m^2}$），再代入；最后和金属电阻率的数量级对照。",
+     "check": {
+      "type": "fill",
+      "stem": "直径为 $0.20\\ \\mathrm{mm}$ 的金属丝，横截面积为 ____ $\\mathrm{m^2}$（结果保留 2 位有效数字）",
+      "answer": "3.1*10^-8",
+      "verify": "pi*(0.2*10^-3)^2/4",
+      "explain": "$S=\\dfrac{\\pi d^2}{4}=\\dfrac{3.14\\times(2.0\\times10^{-4})^2}{4}\\ \\mathrm{m^2}\\approx3.1\\times10^{-8}\\ \\mathrm{m^2}$。",
+      "sig": 2
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：为什么四根探针",
+     "body": "测几欧以下的小电阻，接线本身就会捣乱：导线和夹子的接触电阻可能有零点几欧，和待测值差不多大。工程上测导电薄膜、铅笔芯、焊缝，常用“四探针”。\n\n外侧两根探针通电流，内侧两根探针只接电压表。电压表内阻很大，流过内侧探针的电流几乎为零，接触电阻上没有电压，电压表读到的就是样品上两探针之间那一段的真实电压。外侧探针的接触电阻只影响总电流，而总电流由电流表直接量出。\n\n于是 $R=\\dfrac UI$ 不含接触电阻，$l$ 取**内侧**两探针的距离。再改变内侧间距，画 $U$-$l$ 图线，斜率 $k=\\dfrac{I\\rho}{S}$，就有 $\\rho=\\dfrac{kS}{I}$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "“测量金属丝的电阻率”实验中，测量金属丝直径和接入电路的长度，合适的仪器分别是",
+     "choices": [
+      "毫米刻度尺、螺旋测微器",
+      "螺旋测微器、毫米刻度尺",
+      "游标卡尺、螺旋测微器",
+      "毫米刻度尺、毫米刻度尺"
+     ],
+     "answer": 1,
+     "explain": "直径不到 $1\\ \\mathrm{mm}$，且在公式中平方，要用螺旋测微器；长度约几十厘米，用毫米刻度尺，相对误差已足够小。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "order",
+     "stem": "把测量金属丝电阻率的主要步骤按合理顺序排列。",
+     "steps": [
+      "用螺旋测微器在金属丝不同位置测直径，取平均值",
+      "用刻度尺测出金属丝接入电路的有效长度",
+      "断开开关，按电路图连接电路，并把滑动变阻器调到最安全的位置",
+      "闭合开关，移动滑片，读取多组电压、电流",
+      "作 U-I 图线求电阻，再计算电阻率"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "先测直径，再把金属丝固定好量有效长度，然后连电路、通电测量，最后处理数据。连接电路时开关必须断开。",
+     "alternatives": [
+      [
+       1,
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "金属丝接入电路的长度为 $l$，直径为 $d$，两端电压为 $U$，电流为 $I$。用 $U$、$I$、$l$、$d$ 和 π 表示电阻率 $\\rho=$ ____",
+     "answerKind": "expr",
+     "vars": [
+      "U",
+      "I",
+      "l",
+      "d"
+     ],
+     "answer": "π*d^2*U/(4*I*l)",
+     "explain": "$R=\\dfrac UI$，$S=\\dfrac{\\pi d^2}{4}$，代入 $\\rho=\\dfrac{RS}{l}$，得 $\\rho=\\dfrac{\\pi d^2U}{4Il}$。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "金属丝电阻约 $5\\ \\Omega$，电压表内阻约 $3\\ \\mathrm{k\\Omega}$，电流表内阻约 $0.2\\ \\Omega$，用如图所示的电路测量。关于该接法，下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 190\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"150\"/><line x1=\"40\" y1=\"40\" x2=\"88\" y2=\"40\"/><line x1=\"112\" y1=\"40\" x2=\"181\" y2=\"40\"/><line x1=\"219\" y1=\"40\" x2=\"280\" y2=\"40\"/><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"150\"/><line x1=\"40\" y1=\"150\" x2=\"52\" y2=\"150\"/><line x1=\"78\" y1=\"150\" x2=\"116.5\" y2=\"150\"/><line x1=\"123.5\" y1=\"150\" x2=\"198\" y2=\"150\"/><line x1=\"242\" y1=\"150\" x2=\"280\" y2=\"150\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"90\"/><line x1=\"150\" y1=\"90\" x2=\"188\" y2=\"90\"/><line x1=\"212\" y1=\"90\" x2=\"250\" y2=\"90\"/><line x1=\"250\" y1=\"40\" x2=\"250\" y2=\"90\"/></g><rect x=\"181\" y=\"33.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"27.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">x</tspan></text><circle cx=\"100\" cy=\"40\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"200\" cy=\"90\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><circle cx=\"150\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"250\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"198\" y=\"143.5\" width=\"44\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"220\" y=\"173.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><line x1=\"200\" y1=\"166\" x2=\"238\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"238,134 232.2,135.7 235.4,139.4\" fill=\"#1d2320\"/><line x1=\"116.5\" y1=\"138\" x2=\"116.5\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"123.5\" y1=\"144\" x2=\"123.5\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><circle cx=\"52\" cy=\"150\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"78\" cy=\"150\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"54\" y1=\"149\" x2=\"76\" y2=\"139\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "choices": [
+      "应改为内接法，以避免电压表分流",
+      "接法合适，电阻测量值略偏大",
+      "接法合适，电阻测量值略偏小",
+      "接法合适，没有系统误差"
+     ],
+     "answer": 2,
+     "explain": "$\\dfrac{R_V}{R_x}=600$，$\\dfrac{R_x}{R_A}=25$，电压表分流的影响更小，应外接，图中正是外接。电流表示数包含了电压表的电流，$I$ 偏大，$\\dfrac UI$ 略偏小。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "用螺旋测微器测金属丝直径，示数如图所示，读数为 ____ mm",
+     "svg": "<svg viewBox=\"0 0 320 150\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"8\" y1=\"75\" x2=\"38.7\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"41\" x2=\"38.7\" y2=\"41\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"109\" x2=\"38.7\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"75\" x2=\"30\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"30\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><polyline points=\"38.7,29 38.7,121\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38.7\" y1=\"29\" x2=\"60.7\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38.7\" y1=\"121\" x2=\"60.7\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60.7\" y1=\"19\" x2=\"128.7\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60.7\" y1=\"131\" x2=\"128.7\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38.7\" y1=\"111.8\" x2=\"58.7\" y2=\"111.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"63.7\" y=\"115.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">35</text><line x1=\"38.7\" y1=\"103.8\" x2=\"49.7\" y2=\"103.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"95.8\" x2=\"49.7\" y2=\"95.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"87.8\" x2=\"49.7\" y2=\"87.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"79.8\" x2=\"49.7\" y2=\"79.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"71.8\" x2=\"58.7\" y2=\"71.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"63.7\" y=\"75.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">40</text><line x1=\"38.7\" y1=\"63.8\" x2=\"49.7\" y2=\"63.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"55.8\" x2=\"49.7\" y2=\"55.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"47.8\" x2=\"49.7\" y2=\"47.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"39.8\" x2=\"49.7\" y2=\"39.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"38.7\" y1=\"31.8\" x2=\"58.7\" y2=\"31.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"63.7\" y=\"35.8\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">45</text><text x=\"100.7\" y=\"79\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">mm</text></svg>",
+     "answer": "0.396",
+     "explain": "半毫米线没有露出，固定部分为 $0$；可动刻度约 $39.6$ 格，读数 $0.396\\ \\mathrm{mm}$。",
+     "range": [
+      0.394,
+      0.398
+     ]
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "金属丝长 $50.00\\ \\mathrm{cm}$，直径 $0.400\\ \\mathrm{mm}$，测得电阻为 $4.3\\ \\Omega$，它的电阻率为 ____ Ω·m（结果保留 2 位有效数字）",
+     "answer": "1.1*10^-6",
+     "verify": "pi*(0.4*10^-3)^2*4.3/(4*0.5)",
+     "explain": "$S=\\dfrac{\\pi d^2}{4}\\approx1.26\\times10^{-7}\\ \\mathrm{m^2}$，$\\rho=\\dfrac{RS}{l}=\\dfrac{4.3\\times1.26\\times10^{-7}}{0.5000}\\ \\Omega\\cdot\\mathrm{m}\\approx1.1\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。",
+     "sig": 2
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）关于测量金属丝电阻率的误差，下列分析正确的有",
+     "choices": [
+      "通电时间过长、电流过大，会使电阻率测量值偏大",
+      "把金属丝总长当成接入电路的长度，会使测量值偏小",
+      "多次测直径取平均，是为了消除系统误差",
+      "采用电流表外接法，会使测量值偏大"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "金属丝发热时电阻率增大，测量值偏大；$l$ 量大了，由 $\\rho=\\dfrac{RS}{l}$ 知结果偏小。多次测量取平均减小的是偶然误差。外接法电流示数偏大，电阻、电阻率偏小。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某小组改变金属丝接入电路的长度 $l$，测得对应的 $\\dfrac UI$，描点得到如图所示的直线。金属丝直径为 $0.40\\ \\mathrm{mm}$，实验采用电流表内接法。",
+     "svg": "<svg viewBox=\"0 0 320 210\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"94\" y1=\"176\" x2=\"94\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"176\" x2=\"142\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"190\" y1=\"176\" x2=\"190\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"238\" y1=\"176\" x2=\"238\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"286\" y1=\"176\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"286\" y2=\"176\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"145.6\" x2=\"286\" y2=\"145.6\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"115.2\" x2=\"286\" y2=\"115.2\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"84.8\" x2=\"286\" y2=\"84.8\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"54.4\" x2=\"286\" y2=\"54.4\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"24\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"302\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"302,176 296.5,173.6 296.5,178.4\" fill=\"#1d2320\"/><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"46,10 43.6,15.5 48.4,15.5\" fill=\"#1d2320\"/><text x=\"46\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"142\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"190\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><text x=\"238\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"286\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.5</text><text x=\"41\" y=\"149.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1</text><text x=\"41\" y=\"119.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><text x=\"41\" y=\"88.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">3</text><text x=\"41\" y=\"58.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"41\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">5</text><text x=\"317\" y=\"170\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">长度/m</text><text x=\"54\" y=\"13\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">(U/I)/Ω</text><polyline points=\"46,160.8 166,100 286,39.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"91\" y1=\"133.5\" x2=\"97\" y2=\"139.5\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"91\" y1=\"139.5\" x2=\"97\" y2=\"133.5\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"109.2\" x2=\"145\" y2=\"115.2\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"139\" y1=\"115.2\" x2=\"145\" y2=\"109.2\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"187\" y1=\"84.8\" x2=\"193\" y2=\"90.8\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"187\" y1=\"90.8\" x2=\"193\" y2=\"84.8\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"235\" y1=\"60.5\" x2=\"241\" y2=\"66.5\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"235\" y1=\"66.5\" x2=\"241\" y2=\"60.5\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"283\" y1=\"36.2\" x2=\"289\" y2=\"42.2\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"283\" y1=\"42.2\" x2=\"289\" y2=\"36.2\" stroke=\"#1d2320\" stroke-width=\"1.4\"/></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 图线的斜率为 ____ Ω/m（结果保留 2 位有效数字）",
+       "answer": "8.0",
+       "verify": "(4.5-0.5)/0.5",
+       "explain": "图线过 $(0,\\ 0.5)$ 和 $(0.50,\\ 4.5)$，$k=\\dfrac{4.5-0.5}{0.50}\\ \\Omega/\\mathrm{m}=8.0\\ \\Omega/\\mathrm{m}$。",
+       "sig": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 金属丝的电阻率为 ____ Ω·m（结果保留 2 位有效数字）",
+       "answer": "1.0*10^-6",
+       "verify": "8*pi*(0.4*10^-3)^2/4",
+       "explain": "$\\rho=kS=8.0\\times\\dfrac{\\pi\\times(4.0\\times10^{-4})^2}{4}\\ \\Omega\\cdot\\mathrm{m}\\approx1.0\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。",
+       "sig": 2
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 图线纵截距不为零，主要原因是",
+       "choices": [
+        "电压表的分流",
+        "电流表的内阻",
+        "金属丝温度升高",
+        "直径测量有误差"
+       ],
+       "answer": 1,
+       "explain": "内接法中 $\\dfrac UI=R_A+\\dfrac{\\rho}{S}l$，$l=0$ 时剩下的就是电流表内阻，约 $0.5\\ \\Omega$。"
+      }
+     ],
+     "explain": "把测量式写成 $\\dfrac UI=\\dfrac{\\rho}{S}l+R_A$，斜率求电阻率，截距是附加电阻。用斜率求，电流表内阻不再带来误差。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "只有一只内阻非常大的电压表，没有电流表，某同学用如图所示的电路测金属丝的电阻率。$R_0=10.0\\ \\Omega$ 为定值电阻，$R$ 为滑动变阻器。K 接 1 时电压表示数为 $U_1$，接 2 时示数为 $U_2$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"106.5\"/><line x1=\"40\" y1=\"113.5\" x2=\"40\" y2=\"170\"/><line x1=\"40\" y1=\"40\" x2=\"67\" y2=\"40\"/><line x1=\"93\" y1=\"40\" x2=\"290\" y2=\"40\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"86\"/><line x1=\"290\" y1=\"124\" x2=\"290\" y2=\"170\"/><line x1=\"40\" y1=\"170\" x2=\"91\" y2=\"170\"/><line x1=\"129\" y1=\"170\" x2=\"180\" y2=\"170\"/><line x1=\"240\" y1=\"170\" x2=\"290\" y2=\"170\"/><line x1=\"75\" y1=\"95\" x2=\"75\" y2=\"170\"/><line x1=\"75\" y1=\"95\" x2=\"98\" y2=\"95\"/><line x1=\"122\" y1=\"95\" x2=\"150\" y2=\"95\"/><line x1=\"160\" y1=\"124\" x2=\"160\" y2=\"170\"/><line x1=\"255\" y1=\"124\" x2=\"255\" y2=\"170\"/><line x1=\"182\" y1=\"124\" x2=\"255\" y2=\"124\"/></g><line x1=\"28\" y1=\"113.5\" x2=\"52\" y2=\"113.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"106.5\" x2=\"46\" y2=\"106.5\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><text x=\"23\" y=\"115\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">E</text><circle cx=\"67\" cy=\"40\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"93\" cy=\"40\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"69\" y1=\"39\" x2=\"91\" y2=\"29\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><rect x=\"283.5\" y=\"86\" width=\"13\" height=\"38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"277.5\" y=\"110\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">R</text><line x1=\"272\" y1=\"122\" x2=\"308\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"308,88 302.3,90 305.7,93.5\" fill=\"#1d2320\"/><rect x=\"91\" y=\"163.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"193.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">0</tspan></text><rect x=\"180\" y=\"163.5\" width=\"60\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"193.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">金属丝</text><circle cx=\"75\" cy=\"170\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"170\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"255\" cy=\"170\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"110\" cy=\"95\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><circle cx=\"150\" cy=\"95\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"96\" x2=\"172\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"148\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">K</text><circle cx=\"160\" cy=\"124\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1</text><circle cx=\"180\" cy=\"124\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"184\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">2</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 用 $U_1$、$U_2$、$R_0$ 表示金属丝的电阻 $r=$ ____",
+       "answerKind": "expr",
+       "vars": [
+        "U_1",
+        "U_2",
+        "R_0"
+       ],
+       "answer": "(U_2-U_1)*R_0/U_1",
+       "explain": "K 接 1 测 $R_0$ 的电压，电流 $I=\\dfrac{U_1}{R_0}$；K 接 2 测 $R_0$ 与金属丝的总电压，金属丝的电压为 $U_2-U_1$，所以 $r=\\dfrac{(U_2-U_1)R_0}{U_1}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 某次测得 $U_1=1.00\\ \\mathrm{V}$，$U_2=1.94\\ \\mathrm{V}$，则 $r=$ ____ Ω",
+       "answer": "9.4",
+       "verify": "(1.94-1)*10/1",
+       "explain": "$r=\\dfrac{(1.94-1.00)\\times10.0}{1.00}\\ \\Omega=9.4\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 金属丝长 $60.00\\ \\mathrm{cm}$，直径 $0.300\\ \\mathrm{mm}$，电阻率为 ____ Ω·m（结果保留 2 位有效数字）",
+       "answer": "1.1*10^-6",
+       "verify": "9.4*pi*(0.3*10^-3)^2/4/0.6",
+       "explain": "$S=\\dfrac{\\pi d^2}{4}\\approx7.07\\times10^{-8}\\ \\mathrm{m^2}$，$\\rho=\\dfrac{rS}{l}=\\dfrac{9.4\\times7.07\\times10^{-8}}{0.6000}\\ \\Omega\\cdot\\mathrm{m}\\approx1.1\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。",
+       "sig": 2
+      }
+     ],
+     "explain": "定值电阻加电压表可以代替电流表。电压表内阻非常大，切换 K 不改变电路中的电流，两次读数可以直接相减。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "某次实验中，螺旋测微器的示数总比真实值大约 $2\\%$，其他各量都测准，则算出的电阻率比真实值",
+     "choices": [
+      "约大 2%",
+      "约大 4%",
+      "约小 2%",
+      "约小 4%"
+     ],
+     "answer": 1,
+     "explain": "$\\rho\\propto d^2$，$d$ 变为 $1.02$ 倍，$\\rho$ 变为 $1.02^2\\approx1.04$ 倍，约偏大 $4\\%$。平方关系把误差放大一倍，所以直径要用最精密的仪器测。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "金属丝电阻为 {rr:d} Ω，横截面积为 {ss:d} $\\mathrm{mm^2}$，接入长度为 {ll:d} m，电阻率为 ____ $\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$",
+     "vars": {
+      "rr": [
+       2,
+       9
+      ],
+      "ss": {
+       "choose": [
+        0.1,
+        0.2,
+        0.25,
+        0.4,
+        0.5
+       ]
+      },
+      "ll": {
+       "choose": [
+        0.5,
+        0.8,
+        1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "kk": "rr*ss/ll"
+     },
+     "answer": "kk",
+     "difficulty": 1,
+     "explain": "$\\rho=\\dfrac{RS}{l}=\\dfrac{{rr:d}\\times{ss:d}\\times10^{-6}}{{ll:d}}\\ \\Omega\\cdot\\mathrm{m}={kk:d}\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "金属丝的 $\\dfrac UI$-$l$ 图线过点（{aa:d} m，{r1:d} Ω）和（{bb:d} m，{r2:d} Ω），横截面积为 {ss:d} $\\mathrm{mm^2}$，电阻率为 ____ $\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$",
+     "vars": {
+      "aa": {
+       "choose": [
+        0.1,
+        0.2
+       ]
+      },
+      "dd": {
+       "choose": [
+        0.2,
+        0.3,
+        0.4,
+        0.5
+       ]
+      },
+      "kk": [
+       3,
+       12
+      ],
+      "cc": {
+       "choose": [
+        0.2,
+        0.4,
+        0.5,
+        1
+       ]
+      },
+      "ss": {
+       "choose": [
+        0.1,
+        0.2,
+        0.5
+       ]
+      }
+     },
+     "let": {
+      "bb": "aa+dd",
+      "r1": "cc+kk*aa",
+      "r2": "cc+kk*bb",
+      "pp": "kk*ss"
+     },
+     "answer": "pp",
+     "difficulty": 2,
+     "explain": "斜率 $k={kk:d}\\ \\Omega/\\mathrm{m}$，$\\rho=kS={pp:d}\\times10^{-6}\\ \\Omega\\cdot\\mathrm{m}$。截距是固定的附加电阻，不影响结果。"
+    },
+    {
+     "id": "t3",
+     "stem": "定值电阻 {rr:d} Ω 与金属丝串联，用内阻很大的电压表测得定值电阻两端电压为 {u1:d} V，两者总电压为 {u2:d} V，金属丝的电阻为 ____ Ω",
+     "vars": {
+      "rr": {
+       "choose": [
+        5,
+        10,
+        20
+       ]
+      },
+      "u1": {
+       "choose": [
+        0.5,
+        1,
+        1.25,
+        2
+       ]
+      },
+      "kk": {
+       "choose": [
+        0.4,
+        0.6,
+        0.8,
+        1.2,
+        1.6
+       ]
+      }
+     },
+     "let": {
+      "u2": "u1*(1+kk)",
+      "xx": "rr*kk"
+     },
+     "answer": "xx",
+     "difficulty": 2,
+     "explain": "串联电流相等，$\\dfrac{R_x}{R_0}=\\dfrac{U_2-U_1}{U_1}$，得 $R_x={xx:d}\\ \\Omega$。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phba11t01",
+   "title": "伏安法：内外接与分压限流",
+   "band": 1,
+   "prereq": [
+    "phba11p04",
+    "phba11p05"
+   ],
+   "keywords": [
+    "伏安法测电阻 内接外接",
+    "分压式 限流式 选择",
+    "描绘小灯泡伏安特性曲线"
+   ],
+   "method": {
+    "name": "先定表，再定内外接，后定分压限流",
+    "steps": [
+     "**估电流、选电表**：用 $I=\\dfrac{U}{R_x}$ 估算最大电流，使指针偏转超过满刻度的三分之一又不超量程。",
+     "**比内阻、定接法**：比较 $\\dfrac{R_x}{R_A}$ 与 $\\dfrac{R_V}{R_x}$，前者大用内接，后者大用外接（大内小外）。若 $R_A$ 或 $R_V$ 已知准确值，就选能把它算进去、消掉误差的接法。",
+     "**看要求、定控制电路**：要求电压从零调起、滑动变阻器总阻值远小于 $R_x$、限流时会超量程，三者有其一就用分压；否则用限流，省电又简单。",
+     "**定起始位置**：分压时滑片放在使测量电路电压为零的一端；限流时放在接入电阻最大处。",
+     "**写真实关系式**：电压表读的是谁的电压、电流表读的是谁的电流，按实际连接列式再求 $R_x$。"
+    ]
+   },
+   "norm": "说明接法要写比较的式子，如“$\\dfrac{R_V}{R_x}>\\dfrac{R_x}{R_A}$，用外接”；结果按要求保留有效数字；误差分析要写清是哪只表的分流或分压造成的。",
+   "examples": [
+    {
+     "stem": "要较精确地测量阻值约 $100\\ \\Omega$ 的电阻 $R_x$，并多测几组数据。器材：电源（$4.5\\ \\mathrm{V}$，内阻不计）、电压表（$0\\sim3\\ \\mathrm{V}$，约 $3\\ \\mathrm{k\\Omega}$）、电流表 $A_1$（$0\\sim30\\ \\mathrm{mA}$，约 $5\\ \\Omega$）、电流表 $A_2$（$0\\sim0.6\\ \\mathrm{A}$，约 $0.2\\ \\Omega$）、滑动变阻器（$0\\sim10\\ \\Omega$，$2\\ \\mathrm{A}$）。选择电流表，确定测量电路和控制电路。",
+     "steps": [
+      "选电流表：$R_x$ 上电压最大约 $3\\ \\mathrm{V}$，$I_{\\max}\\approx\\dfrac{3}{100}\\ \\mathrm{A}=30\\ \\mathrm{mA}$，选 $A_1$。用 $A_2$ 时指针几乎不偏转。",
+      "定内外接：$\\dfrac{R_x}{R_A}=\\dfrac{100}{5}=20$，$\\dfrac{R_V}{R_x}=\\dfrac{3000}{100}=30$，电压表分流的影响更小，用外接法。",
+      "定控制电路：若用限流，变阻器全部接入时 $R_x$ 中的电流仍约为 $\\dfrac{4.5}{100+10+5}\\ \\mathrm{A}\\approx39\\ \\mathrm{mA}$，超过 $30\\ \\mathrm{mA}$，而且调节范围极小，所以用分压式。",
+      "起始位置：闭合开关前滑片放在使 $R_x$ 两端电压为零的一端。",
+      "误差：外接法中电流表示数包含电压表的电流，$R_{测}=\\dfrac UI$ 略小于真实值。"
+     ]
+    },
+    {
+     "stem": "测一个约 $12\\ \\Omega$ 的电阻 $R_x$，电流表量程 $0\\sim0.3\\ \\mathrm{A}$，内阻**准确值**为 $1.0\\ \\Omega$，电压表量程 $0\\sim3\\ \\mathrm{V}$，内阻约 $3\\ \\mathrm{k\\Omega}$。某次测量时电压表示数 $2.60\\ \\mathrm{V}$，电流表示数 $0.200\\ \\mathrm{A}$。为消除系统误差，应怎样接？$R_x$ 是多少？",
+     "steps": [
+      "按“大内小外”，$\\dfrac{R_V}{R_x}=250$，$\\dfrac{R_x}{R_A}=12$，似乎应外接。",
+      "但电流表内阻是准确值，而电压表内阻只是约数。用内接法，电压表读的是 $R_x$ 与电流表的总电压，电流表读的恰是 $R_x$ 的电流，可以准确扣除。",
+      "列式：$U=I(R_x+R_A)$，所以 $R_x=\\dfrac UI-R_A$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：代入数据，$R_x=$ ____ Ω",
+      "answer": "12",
+      "verify": "2.6/0.2-1",
+      "explain": "$R_x=\\dfrac{2.60}{0.200}\\ \\Omega-1.0\\ \\Omega=13.0\\ \\Omega-1.0\\ \\Omega=12.0\\ \\Omega$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "用如图所示的电路试触，判断电流表的接法。K 接 a 时，电压表、电流表示数为 $2.50\\ \\mathrm{V}$、$0.500\\ \\mathrm{A}$；K 接 b 时为 $2.75\\ \\mathrm{V}$、$0.495\\ \\mathrm{A}$。为减小误差，应选择的接法和测量值为",
+     "svg": "<svg viewBox=\"0 0 320 180\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"30\" y1=\"50\" x2=\"30\" y2=\"127\"/><line x1=\"30\" y1=\"50\" x2=\"101\" y2=\"50\"/><line x1=\"139\" y1=\"50\" x2=\"213\" y2=\"50\"/><line x1=\"237\" y1=\"50\" x2=\"300\" y2=\"50\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"127\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"115\"/><line x1=\"70\" y1=\"115\" x2=\"108\" y2=\"115\"/><line x1=\"132\" y1=\"115\" x2=\"165\" y2=\"115\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"74\"/><line x1=\"265\" y1=\"50\" x2=\"265\" y2=\"74\"/><line x1=\"200\" y1=\"74\" x2=\"265\" y2=\"74\"/></g><circle cx=\"30\" cy=\"130\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"130\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"101\" y=\"43.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"37.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">x</tspan></text><circle cx=\"225\" cy=\"50\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"225\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"70\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"120\" cy=\"115\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><circle cx=\"168\" cy=\"115\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"113\" x2=\"180\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"176\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">K</text><circle cx=\"170\" cy=\"74\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"158\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><circle cx=\"200\" cy=\"74\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"265\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"208\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text></svg>",
+     "choices": [
+      "K 接 a，$5.00\\ \\Omega$",
+      "K 接 b，$5.56\\ \\Omega$",
+      "K 接 a，$5.05\\ \\Omega$",
+      "K 接 b，$5.50\\ \\Omega$"
+     ],
+     "answer": 0,
+     "explain": "从 a 换到 b，电压变化 $\\dfrac{0.25}{2.50}=10\\%$，电流变化只有 $1\\%$，说明电流表分压的影响大，应避免，所以用外接法（K 接 a），$R=\\dfrac{2.50}{0.500}\\ \\Omega=5.00\\ \\Omega$。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）下列情况中，滑动变阻器应采用分压式接法的有",
+     "choices": [
+      "要求待测电阻两端的电压从零开始连续变化",
+      "滑动变阻器的最大阻值远小于待测电阻",
+      "滑动变阻器全部接入限流时，电流仍超过电表量程",
+      "要求电路尽量节能、连接简单"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "分压式的电压调节范围大，能从零开始，适合前三种情况。限流式少一条并联支路，耗电少、连线简单，条件允许时优先用它。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "某同学用如图所示的电路描绘小灯泡（$2.5\\ \\mathrm{V}$，$0.3\\ \\mathrm{A}$）的伏安特性曲线，电源电动势为 $6\\ \\mathrm{V}$。闭合开关的瞬间，灯泡闪亮一下就熄灭，检查发现灯丝烧断。最可能的原因是",
+     "svg": "<svg viewBox=\"0 0 320 210\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"130\" x2=\"40\" y2=\"185\"/><line x1=\"40\" y1=\"130\" x2=\"105\" y2=\"130\"/><line x1=\"195\" y1=\"130\" x2=\"260\" y2=\"130\"/><line x1=\"260\" y1=\"130\" x2=\"260\" y2=\"185\"/><line x1=\"40\" y1=\"185\" x2=\"116.5\" y2=\"185\"/><line x1=\"123.5\" y1=\"185\" x2=\"187\" y2=\"185\"/><line x1=\"213\" y1=\"185\" x2=\"260\" y2=\"185\"/><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"130\"/><line x1=\"75\" y1=\"30\" x2=\"109\" y2=\"30\"/><line x1=\"131\" y1=\"30\" x2=\"150\" y2=\"30\"/><line x1=\"150\" y1=\"30\" x2=\"183\" y2=\"30\"/><line x1=\"207\" y1=\"30\" x2=\"230\" y2=\"30\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"100\"/><line x1=\"150\" y1=\"100\" x2=\"230\" y2=\"100\"/><line x1=\"150\" y1=\"100\" x2=\"150\" y2=\"112\"/><line x1=\"95\" y1=\"30\" x2=\"95\" y2=\"68\"/><line x1=\"95\" y1=\"68\" x2=\"113\" y2=\"68\"/><line x1=\"137\" y1=\"68\" x2=\"155\" y2=\"68\"/><line x1=\"155\" y1=\"30\" x2=\"155\" y2=\"68\"/></g><rect x=\"105\" y=\"123\" width=\"90\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"98\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"204\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><circle cx=\"75\" cy=\"130\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"104\" x2=\"150\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"150,122 152.4,116.5 147.6,116.5\" fill=\"#1d2320\"/><text x=\"162\" y=\"114\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><line x1=\"116.5\" y1=\"173\" x2=\"116.5\" y2=\"197\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"123.5\" y1=\"179\" x2=\"123.5\" y2=\"191\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><circle cx=\"187\" cy=\"185\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"213\" cy=\"185\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"189\" y1=\"184\" x2=\"211\" y2=\"174\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><circle cx=\"120\" cy=\"30\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"112.2\" y1=\"22.2\" x2=\"127.8\" y2=\"37.8\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"112.2\" y1=\"37.8\" x2=\"127.8\" y2=\"22.2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"195\" cy=\"30\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"195\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"95\" cy=\"30\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"155\" cy=\"30\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"125\" cy=\"68\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"125\" y=\"73\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text></svg>",
+     "choices": [
+      "闭合开关前滑片 P 在 a 端",
+      "闭合开关前滑片 P 在 b 端",
+      "电压表没有接好",
+      "电流表内阻太大"
+     ],
+     "answer": 1,
+     "explain": "灯泡接在滑动变阻器的 a 端与滑片 P 之间，P 在 b 端时灯泡几乎承受全部 $6\\ \\mathrm{V}$，远超额定电压而烧断。闭合开关前应把 P 移到 a 端，使灯泡电压为零。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "描绘“$2.5\\ \\mathrm{V}$，$0.3\\ \\mathrm{A}$”小灯泡的伏安特性曲线。可选器材：电压表（$0\\sim3\\ \\mathrm{V}$，约 $3\\ \\mathrm{k\\Omega}$）、电流表（$0\\sim0.6\\ \\mathrm{A}$，约 $0.5\\ \\Omega$）、滑动变阻器 $R_1$（$0\\sim5\\ \\Omega$，$2\\ \\mathrm{A}$）、滑动变阻器 $R_2$（$0\\sim1\\ \\mathrm{k\\Omega}$，$0.3\\ \\mathrm{A}$）、电源、开关、导线。实验得到的 $I$-$U$ 图线如图所示。",
+     "svg": "<svg viewBox=\"0 0 320 210\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"></g><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"86\" y1=\"176\" x2=\"86\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"126\" y1=\"176\" x2=\"126\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"166\" y1=\"176\" x2=\"166\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"206\" y1=\"176\" x2=\"206\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"246\" y1=\"176\" x2=\"246\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"286\" y1=\"176\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"286\" y2=\"176\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"150.7\" x2=\"286\" y2=\"150.7\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"125.3\" x2=\"286\" y2=\"125.3\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"100\" x2=\"286\" y2=\"100\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"74.7\" x2=\"286\" y2=\"74.7\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"49.3\" x2=\"286\" y2=\"49.3\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"24\" x2=\"286\" y2=\"24\" stroke=\"#b9beba\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"176\" x2=\"302\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"302,176 296.5,173.6 296.5,178.4\" fill=\"#1d2320\"/><line x1=\"46\" y1=\"176\" x2=\"46\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"46,10 43.6,15.5 48.4,15.5\" fill=\"#1d2320\"/><text x=\"46\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"126\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"206\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"286\" y=\"191\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"41\" y=\"129.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><text x=\"41\" y=\"78.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><text x=\"41\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><text x=\"317\" y=\"170\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">U/V</text><text x=\"54\" y=\"13\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">I/A</text><polyline points=\"46,176 47.3,173 48.6,170 49.8,167 51,164 52.3,161 53.5,157.9 54.8,155 56.1,152 57.4,149 58.9,146.2 60.4,143.3 62,140.5 63.7,137.8 65.4,135.1 67.1,132.5 68.8,129.9 70.6,127.4 72.5,124.9 74.5,122.4 76.5,119.9 78.7,117.4 81,115 83.4,112.6 86,110.1 88.8,107.7 91.7,105.2 94.9,102.8 98.1,100.3 101.5,97.8 105,95.4 108.5,93 112.1,90.7 115.6,88.5 119.1,86.3 122.6,84.2 126,82.3 129.3,80.4 132.7,78.7 136,77.1 139.3,75.5 142.7,74 146,72.6 149.3,71.2 152.7,69.9 156,68.6 159.3,67.2 162.7,65.9 166,64.5 169.3,63.2 172.7,61.8 176,60.5 179.3,59.2 182.7,57.9 186,56.6 189.3,55.4 192.7,54.1 196,52.9 199.3,51.7 202.7,50.5 206,49.3 209.3,48.2 212.7,47.1 216,46 219.3,44.9 222.7,43.8 226,42.7 229.3,41.7 232.7,40.7 236,39.7 239.3,38.7 242.7,37.7 246,36.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"49.3\" r=\"2.6\" fill=\"#1d2320\"/></svg>",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 电流表的接法和滑动变阻器的选择分别为",
+       "choices": [
+        "外接，$R_1$",
+        "外接，$R_2$",
+        "内接，$R_1$",
+        "内接，$R_2$"
+       ],
+       "answer": 0,
+       "explain": "灯泡电阻约 $8\\ \\Omega$，$\\dfrac{R_V}{R}\\approx360$，$\\dfrac{R}{R_A}\\approx16$，用外接。电压要从零调起，用分压式，选总阻值小的 $R_1$ 调节方便。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 灯泡两端电压为 $2.0\\ \\mathrm{V}$ 时，它的电阻为 ____ Ω",
+       "answer": "8",
+       "verify": "2/0.25",
+       "explain": "由图读出 $U=2.0\\ \\mathrm{V}$ 时 $I=0.25\\ \\mathrm{A}$，$R=\\dfrac{2.0}{0.25}\\ \\Omega=8.0\\ \\Omega$。",
+       "score": 2,
+       "tol": 0.04
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 把两只这样的灯泡串联，接在 $4.0\\ \\mathrm{V}$ 的恒压电源两端，每只灯泡的实际功率为 ____ W",
+       "answer": "0.5",
+       "verify": "2*0.25",
+       "explain": "两灯相同，各分 $2.0\\ \\mathrm{V}$，$P=UI=2.0\\times0.25\\ \\mathrm{W}=0.50\\ \\mathrm{W}$。",
+       "score": 3,
+       "tol": 0.04
+      },
+      {
+       "type": "choice",
+       "stem": "(4) 图线逐渐向横轴弯曲，原因是",
+       "choices": [
+        "电压表分流越来越大",
+        "灯丝温度升高，电阻变大",
+        "电流表内阻随电流变大",
+        "电源电压不稳定"
+       ],
+       "answer": 1,
+       "explain": "电流增大，灯丝温度升高，金属的电阻率变大，$\\dfrac UI$ 变大，图线上的点与原点连线越来越平。",
+       "score": 2
+      }
+     ],
+     "explain": "小灯泡的伏安特性曲线几乎固定搭配：外接、分压、小阻值变阻器。求电阻用该点的坐标之比，不用切线。"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "要精确测量阻值约 $100\\ \\Omega$ 的电阻 $R_x$，但手边没有电压表。器材有：电流表 $A_1$（$0\\sim3\\ \\mathrm{mA}$，内阻 $r_1=200\\ \\Omega$ 准确已知）、电流表 $A_2$（$0\\sim10\\ \\mathrm{mA}$，内阻约 $20\\ \\Omega$）、滑动变阻器 $R$（$0\\sim10\\ \\Omega$）、电源（$1.5\\ \\mathrm{V}$，内阻不计）、开关和导线。设计的电路如图所示。",
+     "svg": "<svg viewBox=\"0 0 320 220\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"195\"/><line x1=\"40\" y1=\"140\" x2=\"110\" y2=\"140\"/><line x1=\"200\" y1=\"140\" x2=\"270\" y2=\"140\"/><line x1=\"270\" y1=\"140\" x2=\"270\" y2=\"195\"/><line x1=\"40\" y1=\"195\" x2=\"106.5\" y2=\"195\"/><line x1=\"113.5\" y1=\"195\" x2=\"197\" y2=\"195\"/><line x1=\"223\" y1=\"195\" x2=\"270\" y2=\"195\"/><line x1=\"75\" y1=\"50\" x2=\"75\" y2=\"140\"/><line x1=\"75\" y1=\"50\" x2=\"131\" y2=\"50\"/><line x1=\"169\" y1=\"50\" x2=\"209\" y2=\"50\"/><line x1=\"235\" y1=\"50\" x2=\"245\" y2=\"50\"/><line x1=\"245\" y1=\"50\" x2=\"245\" y2=\"112\"/><line x1=\"155\" y1=\"112\" x2=\"245\" y2=\"112\"/><line x1=\"155\" y1=\"112\" x2=\"155\" y2=\"122\"/><line x1=\"105\" y1=\"20\" x2=\"105\" y2=\"50\"/><line x1=\"105\" y1=\"20\" x2=\"137\" y2=\"20\"/><line x1=\"163\" y1=\"20\" x2=\"195\" y2=\"20\"/><line x1=\"195\" y1=\"20\" x2=\"195\" y2=\"50\"/></g><rect x=\"110\" y=\"133\" width=\"90\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><circle cx=\"75\" cy=\"140\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"100\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"210\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><line x1=\"155\" y1=\"114\" x2=\"155\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"155,132 157.4,126.5 152.6,126.5\" fill=\"#1d2320\"/><line x1=\"106.5\" y1=\"183\" x2=\"106.5\" y2=\"207\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"113.5\" y1=\"189\" x2=\"113.5\" y2=\"201\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><circle cx=\"197\" cy=\"195\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"223\" cy=\"195\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"199\" y1=\"194\" x2=\"221\" y2=\"184\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><rect x=\"131\" y=\"43.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"73.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">x</tspan></text><circle cx=\"150\" cy=\"20\" r=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"8.6\">1</tspan></text><circle cx=\"105\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"195\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"222\" cy=\"50\" r=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"222\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"8.6\">2</tspan></text></svg>",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 电路中用来代替电压表的是",
+       "choices": [
+        "电流表 A₁，因为它的内阻已知",
+        "电流表 A₂，因为它的量程较大",
+        "电流表 A₁，因为它的内阻很大",
+        "电流表 A₂，因为它的内阻较小"
+       ],
+       "answer": 0,
+       "explain": "内阻准确已知的电流表，示数乘内阻就是两端电压，$U=I_1r_1$，满偏时相当于 $0.6\\ \\mathrm{V}$ 的电压表。",
+       "score": 2
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 采用分压式接法的主要原因是",
+       "choices": [
+        "电源电动势太小",
+        "变阻器总阻值远小于负载，限流时几乎调不动",
+        "可以减小电源消耗的电能",
+        "可以消除电表内阻的影响"
+       ],
+       "answer": 1,
+       "explain": "测量电路总电阻约 $\\dfrac{100\\times200}{300}\\ \\Omega+20\\ \\Omega\\approx87\\ \\Omega$，远大于 $10\\ \\Omega$，限流调节范围很小，也难以测多组数据。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $A_1$、$A_2$ 的示数为 $I_1$、$I_2$，用 $I_1$、$I_2$、$r_1$ 表示 $R_x=$ ____",
+       "answerKind": "expr",
+       "vars": [
+        "I_1",
+        "I_2",
+        "r_1"
+       ],
+       "answer": "I_1*r_1/(I_2-I_1)",
+       "explain": "$A_2$ 测总电流，$R_x$ 中的电流为 $I_2-I_1$，两端电压为 $I_1r_1$，$R_x=\\dfrac{I_1r_1}{I_2-I_1}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(4) 某次测得 $I_1=2.40\\ \\mathrm{mA}$，$I_2=7.20\\ \\mathrm{mA}$，则 $R_x=$ ____ Ω",
+       "answer": "100",
+       "verify": "2.4*200/(7.2-2.4)",
+       "explain": "$R_x=\\dfrac{2.40\\times200}{7.20-2.40}\\ \\Omega=100\\ \\Omega$。",
+       "score": 3
+      }
+     ],
+     "explain": "“缺表”问题的思路：已知内阻的电流表可当电压表，已知内阻的电压表可当电流表。列式时两只表的内阻影响都已计入，没有系统误差。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "如图所示的电路，单刀双掷开关 K 接 1 时，电压表、电流表示数为 $U_1$、$I_1$；接 2 时为 $U_2$、$I_2$。两表内阻都未知，$R_1$ 为保护电阻。关于 $R_x$ 的测量，下列说法正确的是",
+     "svg": "<svg viewBox=\"0 0 320 225\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"30\" y1=\"60\" x2=\"30\" y2=\"190\"/><line x1=\"30\" y1=\"60\" x2=\"63\" y2=\"60\"/><line x1=\"87\" y1=\"60\" x2=\"116\" y2=\"60\"/><line x1=\"154\" y1=\"60\" x2=\"206\" y2=\"60\"/><line x1=\"244\" y1=\"60\" x2=\"290\" y2=\"60\"/><line x1=\"290\" y1=\"60\" x2=\"290\" y2=\"190\"/><line x1=\"30\" y1=\"190\" x2=\"76.5\" y2=\"190\"/><line x1=\"83.5\" y1=\"190\" x2=\"127\" y2=\"190\"/><line x1=\"153\" y1=\"190\" x2=\"206\" y2=\"190\"/><line x1=\"244\" y1=\"190\" x2=\"290\" y2=\"190\"/><line x1=\"48\" y1=\"20\" x2=\"48\" y2=\"60\"/><line x1=\"48\" y1=\"20\" x2=\"98\" y2=\"20\"/><line x1=\"122\" y1=\"20\" x2=\"205\" y2=\"20\"/><line x1=\"175\" y1=\"42\" x2=\"175\" y2=\"60\"/><line x1=\"265\" y1=\"42\" x2=\"265\" y2=\"60\"/><line x1=\"235\" y1=\"42\" x2=\"265\" y2=\"42\"/></g><line x1=\"76.5\" y1=\"178\" x2=\"76.5\" y2=\"202\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"83.5\" y1=\"184\" x2=\"83.5\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><circle cx=\"127\" cy=\"190\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"153\" cy=\"190\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"129\" y1=\"189\" x2=\"151\" y2=\"179\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"140\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><rect x=\"206\" y=\"183.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"225\" y=\"213.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><line x1=\"207\" y1=\"206\" x2=\"243\" y2=\"174\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"243,174 237.3,175.8 240.5,179.5\" fill=\"#1d2320\"/><circle cx=\"75\" cy=\"60\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"75\" y=\"65\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><rect x=\"116\" y=\"53.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"135\" y=\"83.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><rect x=\"206\" y=\"53.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"225\" y=\"83.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">x</tspan></text><circle cx=\"48\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"175\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"265\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"110\" cy=\"20\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><circle cx=\"207\" cy=\"20\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"22\" x2=\"190\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"222\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">K</text><circle cx=\"175\" cy=\"42\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"162\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><circle cx=\"235\" cy=\"42\" r=\"2.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"248\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text></svg>",
+     "choices": [
+      "$R_x=\\dfrac{U_2-U_1}{I_2}$，电压表分流会带来误差",
+      "$R_x=\\dfrac{U_2}{I_2}-\\dfrac{U_1}{I_1}$，没有系统误差",
+      "$R_x=\\dfrac{U_2}{I_2}-\\dfrac{U_1}{I_1}$，测量值偏大",
+      "$R_x=\\dfrac{U_1}{I_1}-\\dfrac{U_2}{I_2}$，测量值偏小"
+     ],
+     "answer": 1,
+     "explain": "电压表的一端接在电流表的外侧，电流表测的是 $R_1$ 支路的真实电流。K 接 1：$\\dfrac{U_1}{I_1}=R_A+R_1$；K 接 2：$\\dfrac{U_2}{I_2}=R_A+R_1+R_x$。两式相减，$R_A$、$R_1$ 都消掉，电压表分流也不影响，没有系统误差。"
+    }
+   ]
+  },
+  {
+   "id": "phba11t02",
+   "title": "电表改装与内阻测量",
+   "band": 2,
+   "prereq": [
+    "phba11p04",
+    "phba11t01"
+   ],
+   "keywords": [
+    "电表改装 校准",
+    "半偏法测电表内阻",
+    "改装电压表 电流表 误差"
+   ],
+   "method": {
+    "name": "盯住表头的满偏电流，按串并联列式",
+    "steps": [
+     "**先求内阻**：半偏法（并联测电流表、串联测电压表）、替代法，或用已知电表列 $R=\\dfrac UI$。",
+     "**再算改装电阻**：改电压表串联 $R=\\dfrac{U}{I_g}-R_g$；改电流表并联 $R=\\dfrac{I_gR_g}{I-I_g}$。多量程就对每个量程各列一个满偏方程。",
+     "**校准**：与标准表并联（电压表）或串联（电流表）比较。示数偏大，说明流过表头的电流偏大：电压表要增大串联电阻，电流表要减小并联电阻。",
+     "**分析误差**：半偏法假设“总电流不变”或“分压不变”，看这个假设实际往哪边偏，再定测量值偏大还是偏小。"
+    ]
+   },
+   "norm": "改装计算先写“满偏时”，再写电压或电流关系；误差分析按“谁变了→所以真实的…更大（小）→测量值偏…”三步写。",
+   "examples": [
+    {
+     "stem": "用半偏法测表头 G（$I_g=1\\ \\mathrm{mA}$，内阻约 $100\\ \\Omega$）的内阻，电路如图所示。先闭合 $S_1$，调 $R$ 使 G 满偏；再闭合 $S_2$，保持 $R$ 不变，调电阻箱 $R^\\prime$ 使 G 半偏，此时 $R^\\prime=98.0\\ \\Omega$。求 $R_g$ 的测量值并分析误差，再把 G 改装成 $0\\sim5\\ \\mathrm{V}$ 的电压表。",
+     "svg": "<svg viewBox=\"0 0 320 200\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"175\"/><line x1=\"40\" y1=\"40\" x2=\"108\" y2=\"40\"/><line x1=\"132\" y1=\"40\" x2=\"226\" y2=\"40\"/><line x1=\"264\" y1=\"40\" x2=\"280\" y2=\"40\"/><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"175\"/><line x1=\"40\" y1=\"175\" x2=\"106.5\" y2=\"175\"/><line x1=\"113.5\" y1=\"175\" x2=\"197\" y2=\"175\"/><line x1=\"223\" y1=\"175\" x2=\"280\" y2=\"175\"/><line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"95\"/><line x1=\"75\" y1=\"95\" x2=\"88\" y2=\"95\"/><line x1=\"132\" y1=\"95\" x2=\"152\" y2=\"95\"/><line x1=\"178\" y1=\"95\" x2=\"200\" y2=\"95\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"95\"/></g><circle cx=\"120\" cy=\"40\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><circle cx=\"75\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"88\" y=\"88.5\" width=\"44\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"95.6\" y1=\"109\" x2=\"124.4\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"124.4,81 118.8,83.1 122.2,86.6\" fill=\"#1d2320\"/><text x=\"110\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R'</text><circle cx=\"152\" cy=\"95\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"178\" cy=\"95\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"154\" y1=\"94\" x2=\"176\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"165\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><rect x=\"226\" y=\"33.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"228\" y1=\"56\" x2=\"262\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"262,24 256.3,26 259.7,29.5\" fill=\"#1d2320\"/><text x=\"272\" y=\"28\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text><line x1=\"106.5\" y1=\"163\" x2=\"106.5\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"113.5\" y1=\"169\" x2=\"113.5\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><text x=\"110\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><circle cx=\"197\" cy=\"175\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"223\" cy=\"175\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"199\" y1=\"174\" x2=\"221\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text></svg>",
+     "steps": [
+      "认为闭合 $S_2$ 前后干路电流不变，仍为 $I_g$。G 半偏时，$R^\\prime$ 中电流也是 $\\dfrac{I_g}{2}$，两者并联、电流相等，所以 $R_g=R^\\prime=98.0\\ \\Omega$。",
+      "误差：并上 $R^\\prime$ 后总电阻变小，干路电流实际略大于 $I_g$，$R^\\prime$ 中电流略大于 $\\dfrac{I_g}{2}$，因此 $R^\\prime<R_g$，测量值偏小。$R$ 越大于 $R_g$，误差越小。",
+      "改装：满偏时总电阻 $\\dfrac{U}{I_g}=\\dfrac{5}{1\\times10^{-3}}\\ \\Omega=5000\\ \\Omega$。",
+      "应串联 $R_{串}=5000\\ \\Omega-98\\ \\Omega=4902\\ \\Omega$。",
+      "影响：$R_g$ 真实值略大于 $98\\ \\Omega$，改装后总电阻略大于 $5000\\ \\Omega$，通过表头的电流偏小，改装表示数略偏小。"
+     ]
+    },
+    {
+     "stem": "表头 G 的 $I_g=2\\ \\mathrm{mA}$，$R_g=147\\ \\Omega$。先把它改装成 $0\\sim0.1\\ \\mathrm{A}$ 的电流表，再把这只电流表看成新表头，改装成 $0\\sim3\\ \\mathrm{V}$ 的电压表。求两次所需的电阻。",
+     "steps": [
+      "第一次：并联分流电阻，满偏时 $I_gR_g=(I-I_g)R_1$，$R_1=\\dfrac{2\\times147}{100-2}\\ \\Omega=3\\ \\Omega$。",
+      "新表头满偏电流 $I_A=0.1\\ \\mathrm{A}$，内阻 $R_A=\\dfrac{147\\times3}{147+3}\\ \\Omega=2.94\\ \\Omega$。",
+      "第二次：串联分压电阻，满偏时总电阻为 $\\dfrac{U}{I_A}=\\dfrac{3}{0.1}\\ \\Omega=30\\ \\Omega$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：应串联的电阻 $R_2=$ ____ Ω",
+      "answer": "27.06",
+      "verify": "3/0.1-147*3/150",
+      "explain": "$R_2=30\\ \\Omega-2.94\\ \\Omega=27.06\\ \\Omega$。这样改装的电压表内阻只有 $30\\ \\Omega$，分流严重，所以实际都直接用小量程表头改装电压表。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "把表头改装成电压表后，与标准电压表并联校准，发现改装表的示数总是偏大。应采取的措施是",
+     "choices": [
+      "略微增大串联的电阻",
+      "略微减小串联的电阻",
+      "给表头并联一个小电阻箱并调到零",
+      "换用电动势更大的电源校准"
+     ],
+     "answer": 0,
+     "explain": "示数偏大说明同样电压下流过表头的电流偏大，总电阻偏小，应增大串联电阻。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "两只完全相同的表头，分别改装成量程 $0\\sim0.6\\ \\mathrm{A}$ 的电流表 $A_1$ 和 $0\\sim3\\ \\mathrm{A}$ 的电流表 $A_2$。把 $A_1$、$A_2$ 并联后接入电路，则",
+     "choices": [
+      "两表示数相同，指针偏角不同",
+      "两表示数不同，指针偏角相同",
+      "两表示数相同，指针偏角相同",
+      "两表示数不同，指针偏角不同"
+     ],
+     "answer": 1,
+     "explain": "并联时两只改装表两端电压相等，也就是两个表头两端电压相等，流过表头的电流相同，偏角相同。偏角相同时，示数按量程之比 $1:5$。若改为串联，则示数相同，$A_1$ 偏角大。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）用如图所示的电路以半偏法测表头 G 的内阻：先闭合 $S_1$，调 $R$ 使 G 满偏；再闭合 $S_2$，只调 $R^\\prime$ 使 G 半偏，把此时的 $R^\\prime$ 当作 $R_g$。下列说法正确的有",
+     "svg": "<svg viewBox=\"0 0 320 200\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"175\"/><line x1=\"40\" y1=\"40\" x2=\"108\" y2=\"40\"/><line x1=\"132\" y1=\"40\" x2=\"226\" y2=\"40\"/><line x1=\"264\" y1=\"40\" x2=\"280\" y2=\"40\"/><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"175\"/><line x1=\"40\" y1=\"175\" x2=\"106.5\" y2=\"175\"/><line x1=\"113.5\" y1=\"175\" x2=\"197\" y2=\"175\"/><line x1=\"223\" y1=\"175\" x2=\"280\" y2=\"175\"/><line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"95\"/><line x1=\"75\" y1=\"95\" x2=\"88\" y2=\"95\"/><line x1=\"132\" y1=\"95\" x2=\"152\" y2=\"95\"/><line x1=\"178\" y1=\"95\" x2=\"200\" y2=\"95\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"95\"/></g><circle cx=\"120\" cy=\"40\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><circle cx=\"75\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"88\" y=\"88.5\" width=\"44\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"95.6\" y1=\"109\" x2=\"124.4\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"124.4,81 118.8,83.1 122.2,86.6\" fill=\"#1d2320\"/><text x=\"110\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R'</text><circle cx=\"152\" cy=\"95\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"178\" cy=\"95\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"154\" y1=\"94\" x2=\"176\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"165\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><rect x=\"226\" y=\"33.5\" width=\"38\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"228\" y1=\"56\" x2=\"262\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"262,24 256.3,26 259.7,29.5\" fill=\"#1d2320\"/><text x=\"272\" y=\"28\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text><line x1=\"106.5\" y1=\"163\" x2=\"106.5\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"113.5\" y1=\"169\" x2=\"113.5\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><text x=\"110\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><circle cx=\"197\" cy=\"175\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"223\" cy=\"175\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"199\" y1=\"174\" x2=\"221\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text></svg>",
+     "choices": [
+      "$R$ 的阻值应远大于 $R^\\prime$",
+      "闭合 $S_2$ 后干路电流略大于原来的满偏电流",
+      "$R_g$ 的测量值大于真实值",
+      "适当增大电源电动势并相应增大 R，可以减小误差"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "方法假设闭合 $S_2$ 后干路电流不变，这要求 $R\\gg R_g$。实际总电阻变小，干路电流略变大，$R^\\prime$ 中电流大于 G 中电流，$R^\\prime<R_g$，测量值偏小。电动势越大、$R$ 越大，干路电流变化越小，误差越小。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "表头 G 标称满偏电流 $I_g=200\\ \\mathrm{\\mu A}$、内阻 $R_g=500\\ \\Omega$，用两只电阻箱把它改装成量程 $1\\ \\mathrm{V}$ 和 $5\\ \\mathrm{V}$ 的双量程电压表，电路如图所示。",
+     "svg": "<svg viewBox=\"0 0 320 200\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"172\"/><line x1=\"60\" y1=\"50\" x2=\"83\" y2=\"50\"/><line x1=\"107\" y1=\"50\" x2=\"138\" y2=\"50\"/><line x1=\"182\" y1=\"50\" x2=\"215\" y2=\"50\"/><line x1=\"215\" y1=\"50\" x2=\"270\" y2=\"50\"/><line x1=\"215\" y1=\"50\" x2=\"215\" y2=\"140\"/><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"73\"/><line x1=\"270\" y1=\"117\" x2=\"270\" y2=\"140\"/></g><circle cx=\"95\" cy=\"50\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"95\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><rect x=\"138\" y=\"43.5\" width=\"44\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"37.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><line x1=\"145.6\" y1=\"64\" x2=\"174.4\" y2=\"36\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"174.4,36 168.8,38.1 172.2,41.6\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"50\" r=\"0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"263.5\" y=\"73\" width=\"13\" height=\"44\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"282.5\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">2</tspan></text><line x1=\"255.6\" y1=\"109\" x2=\"284.4\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"284.4,81 278.8,83.1 282.2,86.6\" fill=\"#1d2320\"/><circle cx=\"60\" cy=\"175\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"60\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">公共端</text><circle cx=\"215\" cy=\"143\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"163\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1 V</text><circle cx=\"270\" cy=\"143\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"270\" y=\"163\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">5 V</text></svg>",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $R_1$ 应调为 ____ Ω",
+       "answer": "4500",
+       "verify": "1/(200*10^-6)-500",
+       "explain": "$1\\ \\mathrm{V}$ 量程满偏时总电阻 $\\dfrac{1}{200\\times10^{-6}}\\ \\Omega=5000\\ \\Omega$，$R_1=5000\\ \\Omega-500\\ \\Omega=4500\\ \\Omega$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $R_2$ 应调为 ____ Ω",
+       "answer": "20000",
+       "verify": "4/(200*10^-6)",
+       "explain": "从 $1\\ \\mathrm{V}$ 扩到 $5\\ \\mathrm{V}$，多出的 $4\\ \\mathrm{V}$ 由 $R_2$ 承担，$R_2=\\dfrac{4}{200\\times10^{-6}}\\ \\Omega=20000\\ \\Omega$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 用 $1\\ \\mathrm{V}$ 挡与标准电压表并联校准，G 恰好满偏时标准表示数为 $0.96\\ \\mathrm{V}$，说明 G 的内阻实际为 ____ Ω",
+       "answer": "300",
+       "verify": "0.96/(200*10^-6)-4500",
+       "explain": "实际总电阻 $\\dfrac{0.96}{200\\times10^{-6}}\\ \\Omega=4800\\ \\Omega$，减去 $R_1=4500\\ \\Omega$，$R_g=300\\ \\Omega$。",
+       "score": 3
+      },
+      {
+       "type": "choice",
+       "stem": "(4) 要使两个量程都准确，只需",
+       "choices": [
+        "把 $R_1$ 增大 $200\\ \\Omega$",
+        "把 $R_2$ 增大 $200\\ \\Omega$",
+        "把 $R_1$ 减小 $200\\ \\Omega$",
+        "把 $R_1$、$R_2$ 都增大 $200\\ \\Omega$"
+       ],
+       "answer": 0,
+       "explain": "两个量程都包含 G 与 $R_1$，内阻少了 $200\\ \\Omega$，让 $R_1$ 补上即可，$R_2$ 本身没有问题。",
+       "score": 2
+      }
+     ],
+     "explain": "多量程电压表是一串电阻逐级分压，每个量程都用“满偏电流 × 总电阻 = 量程”列式。校准先求实际总电阻，再判断该调哪一只。"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "用如图所示的电路测量电压表 V（$0\\sim3\\ \\mathrm{V}$，内阻约 $3\\ \\mathrm{k\\Omega}$）的内阻。电源电动势 $4.5\\ \\mathrm{V}$，滑动变阻器 $R_1$ 总阻值 $20\\ \\Omega$，电阻箱 $R$ 范围 $0\\sim9999\\ \\Omega$。先把 $R$ 调为零，闭合 S，移动 P 使 V 满偏；保持 P 不动，调节 $R$ 使 V 的示数为 $1.50\\ \\mathrm{V}$，此时 $R=2950\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 215\" font-family=\"sans-serif\"><g stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"square\"><line x1=\"40\" y1=\"135\" x2=\"40\" y2=\"190\"/><line x1=\"40\" y1=\"135\" x2=\"105\" y2=\"135\"/><line x1=\"195\" y1=\"135\" x2=\"260\" y2=\"135\"/><line x1=\"260\" y1=\"135\" x2=\"260\" y2=\"190\"/><line x1=\"40\" y1=\"190\" x2=\"106.5\" y2=\"190\"/><line x1=\"113.5\" y1=\"190\" x2=\"192\" y2=\"190\"/><line x1=\"218\" y1=\"190\" x2=\"260\" y2=\"190\"/><line x1=\"75\" y1=\"50\" x2=\"75\" y2=\"135\"/><line x1=\"75\" y1=\"50\" x2=\"103\" y2=\"50\"/><line x1=\"127\" y1=\"50\" x2=\"158\" y2=\"50\"/><line x1=\"202\" y1=\"50\" x2=\"230\" y2=\"50\"/><line x1=\"230\" y1=\"50\" x2=\"230\" y2=\"105\"/><line x1=\"150\" y1=\"105\" x2=\"230\" y2=\"105\"/><line x1=\"150\" y1=\"105\" x2=\"150\" y2=\"117\"/></g><rect x=\"105\" y=\"128\" width=\"90\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"159\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10.1\">1</tspan></text><text x=\"98\" y=\"127\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"204\" y=\"127\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><circle cx=\"75\" cy=\"135\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"107\" x2=\"150\" y2=\"127\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"150,127 152.4,121.5 147.6,121.5\" fill=\"#1d2320\"/><text x=\"163\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><line x1=\"106.5\" y1=\"178\" x2=\"106.5\" y2=\"202\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"113.5\" y1=\"184\" x2=\"113.5\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"2.8\"/><circle cx=\"192\" cy=\"190\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><circle cx=\"218\" cy=\"190\" r=\"2.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"194\" y1=\"189\" x2=\"216\" y2=\"179\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"205\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><circle cx=\"115\" cy=\"50\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"115\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><rect x=\"158\" y=\"43.5\" width=\"44\" height=\"13\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"180\" y=\"37.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><line x1=\"165.6\" y1=\"64\" x2=\"194.4\" y2=\"36\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"194.4,36 188.8,38.1 192.2,41.6\" fill=\"#1d2320\"/></svg>",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 闭合 S 前，滑片 P 应置于",
+       "choices": [
+        "a 端",
+        "b 端",
+        "正中间",
+        "任意位置"
+       ],
+       "answer": 0,
+       "explain": "测量电路接在 a 与 P 之间，P 在 a 端时测量电路电压为零，最安全。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 电压表内阻的测量值为 ____ Ω",
+       "answer": "2950",
+       "verify": "2950*1.5/(3-1.5)",
+       "explain": "认为 a、P 间电压保持 $3\\ \\mathrm{V}$ 不变，V 分到一半，电阻箱也分到一半，串联电流相同，$R_V=R=2950\\ \\Omega$。",
+       "score": 3
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 该测量值与真实值相比",
+       "choices": [
+        "偏小，因为 a、P 间电压实际变小",
+        "偏大，因为 a、P 间电压实际变大",
+        "偏大，因为电阻箱有分流",
+        "相等，因为 P 没有移动"
+       ],
+       "answer": 1,
+       "explain": "接入 $R$ 后测量支路电阻变大，a、P 间并联电阻略变大，电压略大于 $3\\ \\mathrm{V}$，电阻箱分到的电压略大于 $1.5\\ \\mathrm{V}$，所以 $R>R_V$，测量值偏大。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(4) 按测量值，把该电压表改装成量程 $0\\sim15\\ \\mathrm{V}$ 的电压表，应串联 ____ Ω 的电阻",
+       "answer": "11800",
+       "verify": "2950*(15-3)/3",
+       "explain": "满偏时 V 分 $3\\ \\mathrm{V}$，串联电阻分 $12\\ \\mathrm{V}$，是 V 的 4 倍，$R=4\\times2950\\ \\Omega=11800\\ \\Omega$。",
+       "score": 3
+      }
+     ],
+     "explain": "电压半偏法的假设是“分压不变”，要求 $R_1\\ll R_V$。它与电流半偏法的误差方向相反，记原因比记结论可靠。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "用半偏法测出表头内阻后，按测量值计算并接好分流电阻，改装成 $0\\sim0.6\\ \\mathrm{A}$ 的电流表。与标准电流表串联校准，标准表示数为 $0.60\\ \\mathrm{A}$ 时，改装表指针还没到满偏。若分流电阻的阻值准确，合理的解释是",
+     "choices": [
+      "表头内阻的真实值比测量值小",
+      "表头内阻的真实值比测量值大",
+      "改装表与标准表串联，电流不相等",
+      "校准用的电源电动势偏小"
+     ],
+     "answer": 1,
+     "explain": "串联电流相等，$0.60\\ \\mathrm{A}$ 时表头电流不足 $I_g$，说明分流电阻分走的电流偏多。分流电阻准确，那就是表头实际内阻偏大，两端电压相同时表头电流偏小。这与电流半偏法测内阻“测量值偏小”正好吻合。"
+    }
+   ]
+  }
+ ]
+}

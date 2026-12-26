@@ -1,0 +1,1396 @@
+{
+ "unit": "ph8b11",
+ "points": [
+  {
+   "id": "ph8b11p01",
+   "title": "功",
+   "prereq": [],
+   "keywords": [
+    "功 做功的两个必要因素",
+    "功的计算 W=Fs"
+   ],
+   "lesson": "力作用在物体上，物体又在这个力的方向上移动了一段距离，物理学就说这个力对物体做了**功**。功量的是“力的成效”，后面学功率、机械能、机械效率，都从它算起。\n\n做功有两个必要因素：一是有作用在物体上的力，二是物体在这个力的方向上移动了距离。缺一个，功就是零。\n\n$$W=Fs$$\n\n$F$ 是力，单位 $\\mathrm{N}$；$s$ 是物体在力的方向上移动的距离，单位 $\\mathrm{m}$；功 $W$ 的单位是焦耳，$1\\ \\mathrm{J}=1\\ \\mathrm{N\\cdot m}$。两个鸡蛋重约 $1\\ \\mathrm{N}$，把它们举高 $2\\ \\mathrm{m}$，做功约 $2\\ \\mathrm{J}$。\n\n三种情况不做功：推了没推动（有力没距离）；冰壶离手后自己滑（有距离，手已经没有力）；提着桶水平走（提力向上，移动沿水平，两者垂直）。\n\n**例** 重 $200\\ \\mathrm{N}$ 的箱子，先用 $50\\ \\mathrm{N}$ 的水平推力在地面上匀速推 $4\\ \\mathrm{m}$，再匀速搬上 $1.5\\ \\mathrm{m}$ 高的货车。人一共做了多少功？\n\n解：水平推时，沿运动方向的力是推力，$W_1=Fs=50\\ \\mathrm{N}\\times 4\\ \\mathrm{m}=200\\ \\mathrm{J}$，重力竖直向下，不做功。向上搬时，搬力等于重力，$W_2=Gh=200\\ \\mathrm{N}\\times 1.5\\ \\mathrm{m}=300\\ \\mathrm{J}$。总功 $W=W_1+W_2=500\\ \\mathrm{J}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：功随距离怎样增加",
+     "body": "横轴是物体沿力的方向移动的距离 $x$（m），纵轴是力做的功（J），滑块 $k$ 是力的大小（N）。先不动滑块，拖图上的点往右走：距离变成 $2$ 倍，功也变成 $2$ 倍，因为力没变，每多走 $1\\ \\mathrm{m}$ 就多做同样多的功。再把 $k$ 调大，直线变陡：同样走 $1\\ \\mathrm{m}$，力越大，做的功越多。把 $k$ 调到 $0$，直线贴在横轴上，走再远功也是零——这就是冰壶离手以后“手的推力”的情形。结论：功等于力乘以沿力方向移动的距离，两个因素缺一不可。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "k*x"
+       }
+      ],
+      "params": {
+       "k": [
+        0,
+        50,
+        5,
+        20
+       ]
+      },
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       300
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "用 $20\\ \\mathrm{N}$ 的水平力推车，车沿力的方向前进 $6\\ \\mathrm{m}$，推力做功 ____ J",
+      "answer": "120",
+      "verify": "20*6",
+      "explain": "$W=Fs=20\\ \\mathrm{N}\\times 6\\ \\mathrm{m}=120\\ \\mathrm{J}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：球滚了多远，脚就做了多远的功？",
+     "body": "题目：用 $200\\ \\mathrm{N}$ 的力踢球，球离脚后滚了 $30\\ \\mathrm{m}$。有人算 $W=200\\times 30=6000\\ \\mathrm{J}$。先想一想，这 $30\\ \\mathrm{m}$ 里脚还在推球吗？没有。球离脚以后靠惯性前进，踢力早已消失。所以踢力做功的距离，只是**脚和球接触的那一小段**，这 $30\\ \\mathrm{m}$ 根本不能用。题目没给接触距离，就算不出踢力做的功。避免的办法：代入 $s$ 之前先问两句——这段路上，这个力一直在吗？物体移动的方向，是这个力的方向吗？两句都答“是”，才能相乘。",
+     "check": {
+      "type": "choice",
+      "stem": "保龄球离手后在水平球道上滚了 18 m，这段路上手的推力对球做的功",
+      "choices": [
+       "等于推力乘以 18 m",
+       "等于球的重力乘以 18 m",
+       "等于零，因为推力已不存在",
+       "无法判断，因为球在运动"
+      ],
+      "answer": 2,
+      "explain": "球离手后不再受手的推力，有距离没有力，推力不做功。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "举重台上的三个阶段",
+     "body": "举重运动员把 $150\\ \\mathrm{kg}$ 的杠铃从地面举过头顶，大约升高 $2\\ \\mathrm{m}$（$g$ 取 $10\\ \\mathrm{N/kg}$）。第一阶段，杠铃上升：举力向上，杠铃也向上移动，克服重力做功约 $1500\\ \\mathrm{N}\\times 2\\ \\mathrm{m}=3000\\ \\mathrm{J}$。第二阶段，举在头顶停住 $3\\ \\mathrm{s}$：手臂很累，可杠铃没有移动，举力对杠铃做的功是零。第三阶段，如果举着杠铃水平走两步：举力向上，移动沿水平，两个方向垂直，举力还是不做功。人觉得累，是肌肉在消耗体内的能量；物理学里的功，只看力和沿力方向的距离。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列情境中，人对物体做了功的是",
+     "choices": [
+      "提着书包站在站台上等车",
+      "提着书包在水平路面上匀速行走",
+      "提着书包从一楼走上三楼",
+      "用力推停在路边的汽车，车没有动"
+     ],
+     "answer": 2,
+     "explain": "上楼时提力向上，书包也向上移动，提力做功。站着等车和推不动车都没有移动距离；水平行走时提力与移动方向垂直，都不做功。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "起重机把重 $3000\\ \\mathrm{N}$ 的钢材匀速提升 $8\\ \\mathrm{m}$，起重机对钢材的拉力做功 ____ J",
+     "answer": "24000",
+     "verify": "3000*8",
+     "explain": "匀速提升时拉力等于重力，$W=Fs=3000\\ \\mathrm{N}\\times 8\\ \\mathrm{m}=2.4\\times10^4\\ \\mathrm{J}$。货物沿拉力方向移动，拉力做功。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于功的说法",
+     "statements": [
+      "只要有力作用在物体上，这个力就一定做功",
+      "物体在水平面上移动时，重力对它不做功",
+      "$1\\ \\mathrm{J}$ 就是 $1\\ \\mathrm{N}$ 的力使物体沿力的方向移动 $1\\ \\mathrm{m}$ 所做的功",
+      "举着杠铃不动，时间越长，举力做的功越多"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "做功要同时有力和沿力方向的距离。水平移动时重力与移动方向垂直，不做功；举着不动时距离为零，功为零，和时间无关。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 2,
+     "stem": "如图，重 $200\\ \\mathrm{N}$ 的木箱在 $60\\ \\mathrm{N}$ 的水平拉力作用下，沿水平地面前进了 $5\\ \\mathrm{m}$。拉力做功 ____ J，重力做功 ____ J",
+     "answer": "300,0",
+     "verify": "60*5,200*0",
+     "explain": "拉力沿运动方向，$W=60\\ \\mathrm{N}\\times 5\\ \\mathrm{m}=300\\ \\mathrm{J}$。重力竖直向下，木箱在竖直方向没有移动，重力做功为 $0$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"140\" x2=\"20\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"38\" y1=\"140\" x2=\"32\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"140\" x2=\"44\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"140\" x2=\"56\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"140\" x2=\"68\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"140\" x2=\"80\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"140\" x2=\"92\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"140\" x2=\"104\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"140\" x2=\"116\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"140\" x2=\"128\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"140\" x2=\"140\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"140\" x2=\"152\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"140\" x2=\"164\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"140\" x2=\"176\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"140\" x2=\"188\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"140\" x2=\"200\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"140\" x2=\"212\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"140\" x2=\"224\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"140\" x2=\"236\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"140\" x2=\"248\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"140\" x2=\"260\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"140\" x2=\"272\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"140\" x2=\"284\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"90\" y=\"90\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"225.0,115.0 216.0,118.6 216.0,111.4\" fill=\"#1d2320\"/><text x=\"232\" y=\"120\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F=60 N</text><line x1=\"125\" y1=\"115\" x2=\"125\" y2=\"169\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"125.0,178.0 121.4,169.0 128.6,169.0\" fill=\"#1d2320\"/><text x=\"134\" y=\"182\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">G=200 N</text><text x=\"125\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">运动方向</text><line x1=\"85\" y1=\"60\" x2=\"156\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"165.0,60.0 156.0,63.6 156.0,56.4\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "match",
+     "difficulty": 2,
+     "stem": "把每个力和它的做功情况连起来",
+     "left": [
+      "用力推墙，墙对应的推力",
+      "冰壶离手后滑行时，手的推力",
+      "抬担架在水平路面匀速走，抬担架的力",
+      "从井里往上提水桶，提桶的力"
+     ],
+     "right": [
+      "有距离，但这个力已不存在，不做功",
+      "力的方向与移动方向垂直，不做功",
+      "力的方向上有移动距离，做功",
+      "有力，但没有移动距离，不做功"
+     ],
+     "answer": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "explain": "逐个检查做功的两个因素：力在不在，沿力的方向有没有移动距离。两条都满足才做功。"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "把一本物理课本从地面捡起，放到课桌上，人对课本做的功最接近",
+     "choices": [
+      "$0.02\\ \\mathrm{J}$",
+      "$2\\ \\mathrm{J}$",
+      "$20\\ \\mathrm{J}$",
+      "$200\\ \\mathrm{J}$"
+     ],
+     "answer": 1,
+     "explain": "课本质量约 $0.3\\ \\mathrm{kg}$，重约 $3\\ \\mathrm{N}$；课桌高约 $0.8\\ \\mathrm{m}$，$W=Gh\\approx 3\\ \\mathrm{N}\\times 0.8\\ \\mathrm{m}=2.4\\ \\mathrm{J}$，最接近 $2\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "小车在水平拉力作用下沿直线前进，拉力 $F$ 随前进距离 $s$ 的变化如图。前进 $10\\ \\mathrm{m}$ 的过程中，拉力做的总功为 ____ J",
+     "answer": "240",
+     "verify": "30*4+20*(10-4)",
+     "explain": "力的大小变了，要分段算：前 $4\\ \\mathrm{m}$ 做功 $30\\times 4=120\\ \\mathrm{J}$，后 $6\\ \\mathrm{m}$ 做功 $20\\times 6=120\\ \\mathrm{J}$，合计 $240\\ \\mathrm{J}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"165\" x2=\"281\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"290.0,165.0 281.0,168.6 281.0,161.4\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"50.0,25.0 53.6,34.0 46.4,34.0\" fill=\"#1d2320\"/><text x=\"42\" y=\"179\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"290\" y=\"157\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">s/m</text><text x=\"56\" y=\"29\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><line x1=\"130\" y1=\"165\" x2=\"130\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"130\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"250\" y1=\"165\" x2=\"250\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"50\" y1=\"105\" x2=\"54\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"110\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"50\" y1=\"75\" x2=\"54\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"80\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">30</text><line x1=\"50\" y1=\"75\" x2=\"130\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"105\" x2=\"250\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"75\" x2=\"130\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"250\" y1=\"105\" x2=\"250\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"105\" x2=\"130\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "用水平推力 $F$ 推静止在水平地面上的箱子，$F$ 随时间的变化如图甲，箱子的速度随时间的变化如图乙。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $t=1\\ \\mathrm{s}$ 时，箱子受到的摩擦力大小为 ____ N",
+       "answer": "20",
+       "verify": "20",
+       "explain": "前 $3\\ \\mathrm{s}$ 速度为零，箱子静止，静摩擦力与推力平衡，等于 $20\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $t=4\\ \\mathrm{s}$ 时，箱子受到的摩擦力大小为 ____ N",
+       "answer": "40",
+       "verify": "40",
+       "explain": "$6\\sim10\\ \\mathrm{s}$ 匀速，滑动摩擦力等于推力 $40\\ \\mathrm{N}$。滑动摩擦力只与压力和接触面有关，$4\\ \\mathrm{s}$ 时箱子已在滑动，摩擦力也是 $40\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $6\\sim10\\ \\mathrm{s}$ 内，推力对箱子做功 ____ J",
+       "answer": "320",
+       "verify": "40*2*(10-6)",
+       "explain": "这段时间 $s=vt=2\\ \\mathrm{m/s}\\times 4\\ \\mathrm{s}=8\\ \\mathrm{m}$，$W=Fs=40\\ \\mathrm{N}\\times 8\\ \\mathrm{m}=320\\ \\mathrm{J}$。"
+      }
+     ],
+     "explain": "先从 $v$-$t$ 图判断运动状态，再用二力平衡求摩擦力；求功时，力和距离必须取同一段时间里的。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 202\"><line x1=\"38\" y1=\"160\" x2=\"159\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"168.0,160.0 159.0,163.6 159.0,156.4\" fill=\"#1d2320\"/><line x1=\"38\" y1=\"160\" x2=\"38\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"38.0,30.0 41.6,39.0 34.4,39.0\" fill=\"#1d2320\"/><text x=\"30\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"168\" y=\"152\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"44\" y=\"34\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><line x1=\"68\" y1=\"160\" x2=\"68\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"68\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"98\" y1=\"160\" x2=\"98\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"98\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"138\" y1=\"160\" x2=\"138\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"138\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"38\" y1=\"120\" x2=\"42\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"32\" y=\"125\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"38\" y1=\"80\" x2=\"42\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"32\" y=\"85\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">40</text><line x1=\"38\" y1=\"60\" x2=\"42\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"32\" y=\"65\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">50</text><line x1=\"38\" y1=\"120\" x2=\"68\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"68\" y1=\"60\" x2=\"98\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"98\" y1=\"80\" x2=\"138\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"68\" y1=\"60\" x2=\"68\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"98\" y1=\"60\" x2=\"98\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"38\" y1=\"60\" x2=\"68\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"38\" y1=\"80\" x2=\"98\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"212\" y1=\"160\" x2=\"333\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"342.0,160.0 333.0,163.6 333.0,156.4\" fill=\"#1d2320\"/><line x1=\"212\" y1=\"160\" x2=\"212\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"212.0,30.0 215.6,39.0 208.4,39.0\" fill=\"#1d2320\"/><text x=\"204\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"342\" y=\"152\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"218\" y=\"34\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><line x1=\"242\" y1=\"160\" x2=\"242\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"242\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"272\" y1=\"160\" x2=\"272\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"272\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"312\" y1=\"160\" x2=\"312\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"312\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"212\" y1=\"100\" x2=\"216\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"206\" y=\"105\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"212\" y1=\"160\" x2=\"242\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"242\" y1=\"160\" x2=\"272\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"272\" y1=\"100\" x2=\"312\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"272\" y1=\"100\" x2=\"272\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"212\" y1=\"100\" x2=\"272\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"197\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"275\" y=\"197\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）用大小都是 $20\\ \\mathrm{N}$ 的水平推力，先后推同一只箱子，一次在光滑水平面上，一次在粗糙水平面上，箱子都由静止开始沿推力方向前进 $3\\ \\mathrm{m}$。下列说法正确的是",
+     "choices": [
+      "两次推力做的功一样多",
+      "在粗糙面上推力做的功更多",
+      "两次箱子的重力都不做功",
+      "前进 3 m 时，光滑面上的箱子更快"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "推力做功只看推力和沿推力方向的距离，两次都是 $20\\times3=60\\ \\mathrm{J}$。重力与移动方向垂直，不做功。粗糙面上有摩擦阻碍，箱子速度增加得少。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "踢球时，脚与球接触的过程中，脚对球的平均作用力为 $500\\ \\mathrm{N}$，球沿力的方向移动了 $0.1\\ \\mathrm{m}$，随后球离开脚，在空中飞行 $25\\ \\mathrm{m}$ 落地。脚对球做的功为 ____ J",
+     "answer": "50",
+     "verify": "500*0.1",
+     "explain": "只有接触的这 $0.1\\ \\mathrm{m}$ 里脚才对球有力，$W=500\\ \\mathrm{N}\\times0.1\\ \\mathrm{m}=50\\ \\mathrm{J}$。飞行的 $25\\ \\mathrm{m}$ 里脚对球没有力，不做功。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "叉车把质量为 {m:d} kg 的货物匀速举高 {h:d} m，$g$ 取 $10\\ \\mathrm{N/kg}$，叉车对货物的举力做功 ____ J",
+     "vars": {
+      "m": {
+       "choose": [
+        50,
+        80,
+        100,
+        120,
+        150,
+        200
+       ]
+      },
+      "h": {
+       "choose": [
+        0.5,
+        1,
+        1.2,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "W": "m*10*h"
+     },
+     "answer": "W",
+     "difficulty": 1,
+     "explain": "匀速举高，举力等于重力 $G=mg$，$W=mgh={m:d}\\times10\\times{h:d}={W:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "用 {F:d} N 的水平拉力拉着重 {G:d} N 的箱子沿水平地面前进，拉力共做功 {W:d} J，箱子前进了 ____ m",
+     "vars": {
+      "F": {
+       "choose": [
+        20,
+        30,
+        40,
+        50,
+        60
+       ]
+      },
+      "s": [
+       2,
+       12
+      ],
+      "k": {
+       "choose": [
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "G": "F*k",
+      "W": "F*s"
+     },
+     "answer": "s",
+     "difficulty": 2,
+     "explain": "做功的是水平拉力，不是重力。$s=\\dfrac{ W }{ F }=\\dfrac{{W:d}}{{F:d}}={s:d}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "stem": "先用 {a:d} N 的水平力推箱子前进 {s:d} m，再把重 {G:d} N 的箱子匀速搬上 {h:d} m 高的平台，人对箱子一共做功",
+     "vars": {
+      "a": {
+       "choose": [
+        40,
+        50,
+        60
+       ]
+      },
+      "s": [
+       3,
+       8
+      ],
+      "G": {
+       "choose": [
+        100,
+        150,
+        200
+       ]
+      },
+      "h": {
+       "choose": [
+        1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "W": "a*s+G*h",
+      "x1": "(a+G)*(s+h)",
+      "x2": "a*s",
+      "x3": "G*(s+h)"
+     },
+     "choices": [
+      "{W:d} J",
+      "{x1:d} J",
+      "{x2:d} J",
+      "{x3:d} J"
+     ],
+     "mathChoices": false,
+     "difficulty": 3,
+     "explain": "分两段算再相加：水平推 ${a:d}\\times{s:d}$，向上搬 ${G:d}\\times{h:d}$，合计 ${W:d}\\ \\mathrm{J}$。水平推时重力不做功。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b11p02",
+   "title": "功率",
+   "prereq": [
+    "ph8b11p01"
+   ],
+   "keywords": [
+    "功率 做功的快慢",
+    "功率的计算 P=Fv",
+    "测量登楼的功率"
+   ],
+   "lesson": "同样把一吨砖送上楼，起重机一两分钟，人要搬半天。做的功一样多，快慢差得远。**功率**表示做功的快慢，等于功与做功所用时间之比：\n\n$$P=\\dfrac{W}{t}$$\n\n$W$ 是功，单位 $\\mathrm{J}$；$t$ 是做这些功用的时间，单位 $\\mathrm{s}$；功率 $P$ 的单位是瓦特，$1\\ \\mathrm{W}=1\\ \\mathrm{J/s}$，工程上常用 $1\\ \\mathrm{kW}=10^3\\ \\mathrm{W}$。人长时间骑自行车的功率约 $100\\ \\mathrm{W}$，家用轿车发动机的功率在 $100\\ \\mathrm{kW}$ 上下。\n\n功率大，说的是每秒做的功多，不等于做的功多，还要看做了多长时间。\n\n如果物体在力 $F$ 的作用下，沿力的方向以速度 $v$ 匀速运动，那么 $P=\\dfrac{W}{t}=\\dfrac{Fs}{t}=Fv$。算的时候 $v$ 要用 $\\mathrm{m/s}$。功率一定时，力和速度此消彼长，所以汽车上陡坡要换低速挡。\n\n**例** 质量 $50\\ \\mathrm{kg}$ 的同学用 $20\\ \\mathrm{s}$ 从一楼走到五楼，升高 $12\\ \\mathrm{m}$，$g$ 取 $10\\ \\mathrm{N/kg}$，他上楼的功率多大？\n\n解：上楼要克服重力做功，$W=Gh=mgh=50\\times10\\times12\\ \\mathrm{J}=6000\\ \\mathrm{J}$。功率 $P=\\dfrac{W}{t}=\\dfrac{6000\\ \\mathrm{J}}{20\\ \\mathrm{s}}=300\\ \\mathrm{W}$。这里用的是升高的高度，不是楼梯的长度。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：陡的那条线功率大",
+     "body": "图中有两台机器，横轴是工作时间 $x$（s），纵轴是做的功（J），滑块 $a$、$b$ 分别是两台机器的功率（W）。拖图上的点，看同一时刻两条线的高度：功率大的那条线更高，说明在相同时间里做功更多。再看同一高度：功率大的那条线更早到达，说明做同样的功用时更短。把 $b$ 调小，直线变平，但只要时间够长，它做的功照样能超过另一台工作一小会儿做的功。因为 $W=Pt$，直线的倾斜程度就是功率。结论：功率比的是快慢，不是多少。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "a*x",
+        "color": 0
+       },
+       {
+        "f": "b*x",
+        "color": 1
+       }
+      ],
+      "params": {
+       "a": [
+        0,
+        100,
+        10,
+        80
+       ],
+       "b": [
+        0,
+        100,
+        10,
+        30
+       ]
+      },
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       1000
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "甲机器的功率比乙大，下列说法一定正确的是",
+      "choices": [
+       "甲做的功比乙多",
+       "甲工作的时间比乙短",
+       "甲每秒做的功比乙多",
+       "甲用的力比乙大"
+      ],
+      "answer": 2,
+      "explain": "功率是每秒做的功。做功多少还要看工作时间，力的大小还要看速度，都不能只凭功率判断。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：时间直接代了“分钟”",
+     "body": "题目：抽水机 $5\\ \\mathrm{min}$ 内把 $30\\ \\mathrm{m^3}$、也就是 $3\\times10^4\\ \\mathrm{kg}$ 的水抽到 $6\\ \\mathrm{m}$ 高处，求功率（$g$ 取 $10\\ \\mathrm{N/kg}$）。有人这样算：$W=3\\times10^4\\times6=1.8\\times10^5\\ \\mathrm{J}$，$P=\\dfrac{1.8\\times10^5}{5}=3.6\\times10^4\\ \\mathrm{W}$。这里有两处错。第一，质量不是力，克服重力做功要先乘 $g$：$W=mgh=1.8\\times10^6\\ \\mathrm{J}$。第二，$1\\ \\mathrm{W}=1\\ \\mathrm{J/s}$，时间必须化成秒：$t=300\\ \\mathrm{s}$。正确结果 $P=\\dfrac{1.8\\times10^6}{300}=6000\\ \\mathrm{W}$。代数之前，把单位统一成 $\\mathrm{N}$、$\\mathrm{m}$、$\\mathrm{s}$，这两个错都不会犯。",
+     "check": {
+      "type": "fill",
+      "stem": "电动机在 $2\\ \\mathrm{min}$ 内做功 $3.6\\times10^4\\ \\mathrm{J}$，它的功率为 ____ W",
+      "answer": "300",
+      "verify": "3.6*10^4/120",
+      "explain": "$t=2\\ \\mathrm{min}=120\\ \\mathrm{s}$，$P=\\dfrac{3.6\\times10^4}{120}=300\\ \\mathrm{W}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "测一测自己上楼的功率",
+     "body": "第一步，想清楚原理：上楼克服自身重力做功，$P=\\dfrac{mgh}{t}$，所以要测三个量——质量、高度、时间。第二步，用体重计测质量，比如 $60\\ \\mathrm{kg}$。第三步，用皮尺测**竖直高度**：量一级台阶的高，再乘台阶数，比如 $0.15\\ \\mathrm{m}\\times 60=9\\ \\mathrm{m}$，不要去量楼梯的斜长。第四步，从起步到登顶用停表计时，比如 $15\\ \\mathrm{s}$。第五步，代入计算：$P=\\dfrac{60\\times10\\times9}{15}\\ \\mathrm{W}=360\\ \\mathrm{W}$。跑得越快，时间越短，功率越大，但克服重力做的功一直是 $5400\\ \\mathrm{J}$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "甲、乙两台起重机的功率之比为 $2:1$，这说明",
+     "choices": [
+      "甲做的功是乙的 2 倍",
+      "相同时间内，甲做的功是乙的 2 倍",
+      "做相同的功，甲用的时间是乙的 2 倍",
+      "甲提起的货物重力是乙的 2 倍"
+     ],
+     "answer": 1,
+     "explain": "功率表示做功快慢，$W=Pt$，时间相同时功与功率成正比。做相同的功时，甲用的时间应是乙的一半。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "一台抽水机 $1\\ \\mathrm{min}$ 内做功 $1.2\\times10^5\\ \\mathrm{J}$，它的功率为 ____ W",
+     "answer": "2000",
+     "verify": "1.2*10^5/60",
+     "explain": "$t=60\\ \\mathrm{s}$，$P=\\dfrac{W}{t}=\\dfrac{1.2\\times10^5}{60}=2000\\ \\mathrm{W}$。算功率前先把分钟化成秒。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于功率的说法",
+     "statements": [
+      "做功越多，功率一定越大",
+      "功率大的机器，做功一定快",
+      "$1\\ \\mathrm{kW}=1000\\ \\mathrm{J/s}$",
+      "机器用时越短，功率一定越大"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "功率由功和时间共同决定，只知道其中一个不能比较功率；功率的意义就是做功快慢。"
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "要粗略测量一位同学登楼的功率，计划先测质量，再测高度，最后登楼计时。选出需要的步骤并排好顺序（有一步是多余的）",
+     "steps": [
+      "根据 $P=\\dfrac{mgh}{t}$ 算出功率",
+      "用体重计测出这位同学的质量",
+      "到达三楼时立即停表，记下时间",
+      "用皮尺测出一楼到三楼的竖直高度",
+      "从一楼起步，同时按下停表",
+      "用皮尺测出楼梯的斜面长度"
+     ],
+     "answer": [
+      1,
+      3,
+      4,
+      2,
+      0
+     ],
+     "explain": "克服重力做功用的是竖直高度，所以不需要测楼梯的斜长。计时要从起步开始，到达时停止，最后计算。"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 2,
+     "stem": "甲、乙两台机器做的功 $W$ 随时间 $t$ 的变化如图。甲的功率为 ____ W，乙的功率为 ____ W",
+     "answer": "200,50",
+     "verify": "600/3,300/6",
+     "explain": "在图上取点代入 $P=\\dfrac{W}{t}$：甲 $\\dfrac{600\\ \\mathrm{J}}{3\\ \\mathrm{s}}=200\\ \\mathrm{W}$，乙 $\\dfrac{300\\ \\mathrm{J}}{6\\ \\mathrm{s}}=50\\ \\mathrm{W}$。直线越陡，功率越大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"165\" x2=\"281\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"290.0,165.0 281.0,168.6 281.0,161.4\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"165\" x2=\"55\" y2=\"29\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"55.0,20.0 58.6,29.0 51.4,29.0\" fill=\"#1d2320\"/><text x=\"47\" y=\"179\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"290\" y=\"182\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"61\" y=\"24\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">W/J</text><line x1=\"115\" y1=\"165\" x2=\"115\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"115\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"175\" y1=\"165\" x2=\"175\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"175\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"55\" y1=\"105\" x2=\"59\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"110\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">300</text><line x1=\"55\" y1=\"45\" x2=\"59\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"50\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">600</text><line x1=\"55\" y1=\"165\" x2=\"115\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"115\" y1=\"45\" x2=\"122\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"55\" y1=\"165\" x2=\"215\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"135\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"230\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"115\" y1=\"45\" x2=\"115\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"45\" x2=\"115\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"175\" y1=\"105\" x2=\"175\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"105\" x2=\"175\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "小汽车在平直公路上以 $72\\ \\mathrm{km/h}$ 的速度匀速行驶，受到的阻力为 $800\\ \\mathrm{N}$，牵引力的功率为 ____ kW",
+     "answer": "16",
+     "verify": "800*72/3.6/1000",
+     "explain": "匀速时牵引力等于阻力，$F=800\\ \\mathrm{N}$；$v=72\\ \\mathrm{km/h}=20\\ \\mathrm{m/s}$。$P=Fv=800\\times20\\ \\mathrm{W}=1.6\\times10^4\\ \\mathrm{W}=16\\ \\mathrm{kW}$。"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "甲、乙、丙三位同学登楼的数据如表所示。他们登楼功率的大小关系是",
+     "choices": [
+      "甲最大，丙最小",
+      "乙最大，丙最小",
+      "甲、乙一样大，丙最小",
+      "乙最大，甲、丙一样大"
+     ],
+     "answer": 1,
+     "explain": "$P=\\dfrac{Gh}{t}$：甲 $\\dfrac{500\\times12}{30}=200\\ \\mathrm{W}$，乙 $\\dfrac{600\\times9}{20}=270\\ \\mathrm{W}$，丙 $\\dfrac{450\\times12}{30}=180\\ \\mathrm{W}$。做功的多少和用时都要考虑，不能只看谁高或谁快。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316 136\"><line x1=\"8\" y1=\"12\" x2=\"308\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"40\" x2=\"308\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"68\" x2=\"308\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"96\" x2=\"308\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"124\" x2=\"308\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"12\" x2=\"8\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"33\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\"></text><text x=\"33\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"33\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"33\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><line x1=\"58\" y1=\"12\" x2=\"58\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"98\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">体重/N</text><text x=\"98\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">500</text><text x=\"98\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">600</text><text x=\"98\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">450</text><line x1=\"138\" y1=\"12\" x2=\"138\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"188\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">登楼高度/m</text><text x=\"188\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><text x=\"188\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><text x=\"188\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><line x1=\"238\" y1=\"12\" x2=\"238\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"273\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">时间/s</text><text x=\"273\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">30</text><text x=\"273\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><text x=\"273\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">30</text><line x1=\"308\" y1=\"12\" x2=\"308\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "ρ",
+      "g",
+      "V",
+      "h",
+      "t"
+     ],
+     "difficulty": 3,
+     "stem": "水泵在时间 $t$ 内把体积为 $V$ 的水抽到高 $h$ 处的水塔里。水的密度为 $\\rho$，不计其他损失，用 $\\rho$、$g$、$V$、$h$、$t$ 表示水泵抽水的功率 $P=$ ____",
+     "answer": "ρ*V*g*h/t",
+     "explain": "水的质量 $m=\\rho V$，重力 $G=\\rho Vg$，克服重力做功 $W=\\rho Vgh$，所以 $P=\\dfrac{W}{t}=\\dfrac{\\rho Vgh}{t}$。"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "用竖直向上的拉力提着重 $30\\ \\mathrm{N}$ 的水桶，水桶上升的高度 $s$ 随时间 $t$ 的变化如图，不计空气阻力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $0\\sim4\\ \\mathrm{s}$ 内，水桶上升的速度为 ____ m/s",
+       "answer": "2",
+       "verify": "8/4",
+       "explain": "$v=\\dfrac{s}{t}=\\dfrac{8\\ \\mathrm{m}}{4\\ \\mathrm{s}}=2\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $0\\sim4\\ \\mathrm{s}$ 内，拉力的功率为 ____ W",
+       "answer": "60",
+       "verify": "30*8/4",
+       "explain": "匀速上升，拉力等于重力 $30\\ \\mathrm{N}$，$P=Fv=30\\times2=60\\ \\mathrm{W}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) $4\\sim6\\ \\mathrm{s}$ 内，拉力的功率为",
+       "choices": [
+        "$60\\ \\mathrm{W}$",
+        "$30\\ \\mathrm{W}$",
+        "$15\\ \\mathrm{W}$",
+        "$0$"
+       ],
+       "answer": 3,
+       "explain": "这段时间水桶高度不变，有拉力但没有移动距离，拉力不做功，功率为零。"
+      },
+      {
+       "type": "fill",
+       "stem": "(4) 整个 $10\\ \\mathrm{s}$ 内，拉力做功的平均功率为 ____ W",
+       "answer": "36",
+       "verify": "30*12/10",
+       "explain": "总共上升 $12\\ \\mathrm{m}$，$W=30\\times12=360\\ \\mathrm{J}$，平均功率用总功除以总时间，$P=\\dfrac{360\\ \\mathrm{J}}{10\\ \\mathrm{s}}=36\\ \\mathrm{W}$。"
+      }
+     ],
+     "explain": "图线的倾斜段是匀速上升，水平段是静止。平均功率要用总功除以总时间，停留的时间也算在内。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"165\" x2=\"281\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"290.0,165.0 281.0,168.6 281.0,161.4\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"29\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"50.0,20.0 53.6,29.0 46.4,29.0\" fill=\"#1d2320\"/><text x=\"42\" y=\"179\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"290\" y=\"157\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"56\" y=\"24\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">s/m</text><line x1=\"130\" y1=\"165\" x2=\"130\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"130\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"250\" y1=\"165\" x2=\"250\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"50\" y1=\"85\" x2=\"54\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"90\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><line x1=\"50\" y1=\"45\" x2=\"54\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"50\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">12</text><line x1=\"50\" y1=\"165\" x2=\"130\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"85\" x2=\"170\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"170\" y1=\"85\" x2=\"250\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"130\" y1=\"85\" x2=\"130\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"85\" x2=\"130\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"85\" x2=\"170\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"45\" x2=\"250\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）一辆汽车从平路开上陡坡，司机换成低速挡，发动机仍以最大功率工作。下列说法正确的是",
+     "choices": [
+      "换低速挡是为了增大牵引力",
+      "换低速挡能增大发动机的最大功率",
+      "功率一定时，速度越小，牵引力越大",
+      "上坡时牵引力和速度的乘积变小"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "由 $P=Fv$，功率一定时，速度减小，牵引力就增大，有利于爬坡。最大功率由发动机本身决定，换挡不改变它；功率不变，$F$ 与 $v$ 的乘积也不变。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "质量为 {m:d} kg 的同学用 {t:d} s 登上 {h:d} m 高的楼层，$g$ 取 $10\\ \\mathrm{N/kg}$，他登楼克服重力做功的功率为 ____ W",
+     "vars": {
+      "m": {
+       "choose": [
+        40,
+        45,
+        50,
+        55,
+        60
+       ]
+      },
+      "h": {
+       "choose": [
+        6,
+        9,
+        12,
+        15
+       ]
+      },
+      "t": {
+       "choose": [
+        10,
+        12,
+        15,
+        20,
+        25,
+        30
+       ]
+      }
+     },
+     "let": {
+      "P": "m*10*h/t"
+     },
+     "where": "P<=600 and mod(P,1)==0",
+     "answer": "P",
+     "difficulty": 1,
+     "explain": "$P=\\dfrac{W}{ t }=\\dfrac{mgh}{ t }=\\dfrac{{m:d}\\times10\\times{h:d}}{{t:d}}={P:d}\\ \\mathrm{W}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "货车以 {k:d} km/h 的速度在平直公路上匀速行驶，牵引力的功率为 {P:d} kW，它受到的阻力为 ____ N",
+     "vars": {
+      "v": {
+       "choose": [
+        10,
+        15,
+        20,
+        25
+       ]
+      },
+      "f": {
+       "choose": [
+        1000,
+        1200,
+        1600,
+        2000,
+        2400,
+        3000
+       ]
+      }
+     },
+     "let": {
+      "k": "v*18/5",
+      "P": "f*v/1000"
+     },
+     "answer": "f",
+     "difficulty": 3,
+     "explain": "$v={k:d}\\ \\mathrm{km/h}={v:d}\\ \\mathrm{m/s}$，牵引力 $F=\\dfrac{ P }{ v }=\\dfrac{{P:d}\\times10^3}{{v:d}}={f:d}\\ \\mathrm{N}$，匀速行驶时阻力等于牵引力。"
+    },
+    {
+     "id": "t3",
+     "stem": "功率为 {P:d} kW 的水泵，把 {m:d} t 水抽到 {h:d} m 高的水塔，$g$ 取 $10\\ \\mathrm{N/kg}$，不计损失，需要 ____ s",
+     "vars": {
+      "P": {
+       "choose": [
+        1,
+        2,
+        4,
+        5
+       ]
+      },
+      "m": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+       ]
+      },
+      "h": {
+       "choose": [
+        5,
+        8,
+        10,
+        15,
+        20
+       ]
+      }
+     },
+     "let": {
+      "t": "m*1000*10*h/(P*1000)"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$W=mgh={m:d}\\times10^3\\times10\\times{h:d}\\ \\mathrm{J}$，$t=\\dfrac{W}{ P }={t:d}\\ \\mathrm{s}$。注意把吨化成千克、千瓦化成瓦。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b11p03",
+   "title": "动能和势能",
+   "prereq": [
+    "ph8b11p01"
+   ],
+   "keywords": [
+    "动能 重力势能 弹性势能",
+    "探究动能的大小与什么有关"
+   ],
+   "lesson": "一个物体能够对外做功，我们就说它具有**能量**，单位也是焦耳。流动的空气能推动风车，举高的重锤能把桩打进地里，压缩的弹簧能弹开小球，它们都有能量。\n\n**动能**：物体由于运动而具有的能。质量越大、速度越大，动能越大。\n\n**重力势能**：物体由于被举高而具有的能。质量越大、位置越高，重力势能越大。\n\n**弹性势能**：物体由于发生弹性形变而具有的能。同一根弹簧，弹性形变越大，弹性势能越大。\n\n动能看不见，怎样比较？让钢球从斜面滚下撞木块，木块被推得越远，说明钢球对它做功越多，动能越大。这叫转换法。实验还要控制变量：同一钢球从不同高度滚下，改变的是速度；不同质量的钢球从同一高度滚下，到水平面时速度相同，改变的是质量。\n\n**例** 一架植保无人机先匀速竖直上升，再停在空中喷洒农药。两个阶段里，它的动能和重力势能怎样变化？\n\n解：匀速上升时，质量、速度都不变，动能不变；高度增加，重力势能增大。悬停喷药时，速度为零，动能为零；高度不变，但药液喷出、总质量减小，重力势能减小。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：小球下落时的两根能量条",
+     "body": "图中小球从高处自由下落，旁边的条形分别表示动能和重力势能。慢慢往下拖小球，你会看到：高度减小，重力势能的条变短；速度增大，动能的条变长。把小球放回最高处，它静止不动，动能为零，但重力势能最大——因为它虽然没动，却随时能落下来对外做功。拖到接近地面处，情况正好反过来。注意质量始终没变，变的只有速度和高度，因为动能看质量和速度，重力势能看质量和高度。结论：判断能量变化，就去查决定它的那两个因素有没有变。",
+     "explore": {
+      "kind": "energy",
+      "mode": "fall",
+      "h": 5,
+      "m": 1
+     },
+     "check": {
+      "type": "choice",
+      "stem": "熟透的苹果从树上落向地面的过程中（质量不变）",
+      "choices": [
+       "动能减小，重力势能减小",
+       "动能增大，重力势能减小",
+       "动能增大，重力势能增大",
+       "动能不变，重力势能减小"
+      ],
+      "answer": 1,
+      "explain": "下落时速度增大，动能增大；高度减小，重力势能减小。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：谁快谁的动能就大？",
+     "body": "题目：步枪子弹速度约 $900\\ \\mathrm{m/s}$，高铁列车速度约 $80\\ \\mathrm{m/s}$，谁的动能大？有人答：子弹快得多，子弹动能大。这个理由少看了一个因素：动能由质量和速度**共同**决定。子弹质量不到 $10\\ \\mathrm{g}$，列车质量有几百吨，是子弹的几千万倍，列车的动能其实大得多。只有在质量相同的时候，才能说“速度大的动能大”；只有在速度相同的时候，才能说“质量大的动能大”。同样，比较重力势能时，也不能只看谁更高。避免的办法：下结论之前，先写一句“质量相同时”或“速度相同时”，写不出来就说明条件不够。",
+     "check": {
+      "type": "choice",
+      "stem": "甲车的速度比乙车大，关于它们的动能，下列说法正确的是",
+      "choices": [
+       "甲车的动能一定较大",
+       "乙车的动能一定较大",
+       "两车的动能一定相等",
+       "还需要知道两车的质量"
+      ],
+      "answer": 3,
+      "explain": "动能与质量、速度都有关。只知道速度，不知道质量，无法比较动能。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "限速牌上的物理",
+     "body": "高速公路上，小型载客汽车最高可以开到 $120\\ \\mathrm{km/h}$，大型客车和货车最高只能开到 $100\\ \\mathrm{km/h}$。为什么大车限得更低？同样的速度，大车质量大，动能就大，刹车时要靠制动力做更多的功才能停下来，刹车距离容易变长；一旦相撞，破坏力也更大。降低速度，就是把动能降下来。对同一辆车，质量不变，超速时动能增大得很快，这也是限速对所有车都有效的原因。同一条道路，不同车型不同限速，背后就是“动能与质量、速度都有关”这一句话。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列物体中，具有弹性势能的是",
+     "choices": [
+      "在水平轨道上行驶的列车",
+      "被拉满弦的弓",
+      "停在山顶上的石块",
+      "在空中匀速上升的气球"
+     ],
+     "answer": 1,
+     "explain": "弓被拉弯，发生弹性形变，具有弹性势能。列车有动能，山顶石块有重力势能，上升的气球有动能和重力势能。"
+    },
+    {
+     "id": "q2",
+     "type": "match",
+     "difficulty": 1,
+     "stem": "以地面为高度的零点，把物体和它具有的机械能连起来",
+     "left": [
+      "静止在屋顶的瓦片",
+      "被压弯的跳水板",
+      "在水平地面上滚动的保龄球",
+      "在高空飞行的客机"
+     ],
+     "right": [
+      "只有动能",
+      "既有动能又有重力势能",
+      "只有重力势能",
+      "有弹性势能"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "运动的物体有动能，被举高的物体有重力势能，发生弹性形变的物体有弹性势能；三种能可以同时存在。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于能量的说法",
+     "statements": [
+      "一个物体能够对外做功，就说它具有能量",
+      "挂在高处不动的吊灯没有做功，所以它没有能量",
+      "质量相同的物体，速度大的动能大",
+      "静止的物体一定没有势能"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "有能量是指“能够”做功，不一定正在做功。吊灯被举高，具有重力势能；静止的物体也可以因为位置高或发生弹性形变而有势能。"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "植保无人机在水平方向上匀速飞行并喷洒农药。喷洒过程中，无人机（含药液）的",
+     "choices": [
+      "动能不变，重力势能不变",
+      "动能减小，重力势能不变",
+      "动能不变，重力势能减小",
+      "动能减小，重力势能减小"
+     ],
+     "answer": 3,
+     "explain": "喷洒时药液减少，总质量减小。速度不变、质量减小，动能减小；高度不变、质量减小，重力势能减小。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "让钢球从同一斜面上由静止滚下，撞击水平面上的同一木块，三次实验的数据如表。要研究动能与质量的关系，应比较",
+     "choices": [
+      "第 1 次和第 2 次",
+      "第 1 次和第 3 次",
+      "第 2 次和第 3 次",
+      "三次数据一起比较"
+     ],
+     "answer": 2,
+     "explain": "研究质量的影响，要让速度相同，也就是释放高度相同，只改变质量。第 2、3 次高度都是 20 cm，质量不同。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 354 136\"><line x1=\"8\" y1=\"12\" x2=\"346\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"40\" x2=\"346\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"68\" x2=\"346\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"96\" x2=\"346\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"124\" x2=\"346\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"12\" x2=\"8\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"30\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">次数</text><text x=\"30\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"30\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"30\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"52\" y1=\"12\" x2=\"52\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"95\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">钢球质量/g</text><text x=\"95\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><text x=\"95\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><text x=\"95\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">40</text><line x1=\"138\" y1=\"12\" x2=\"138\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"184\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">释放高度/cm</text><text x=\"184\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"184\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><text x=\"184\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><line x1=\"230\" y1=\"12\" x2=\"230\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"288\" y=\"31\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">木块移动距离/cm</text><text x=\"288\" y=\"59\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"288\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">12</text><text x=\"288\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">24</text><line x1=\"346\" y1=\"12\" x2=\"346\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，甲、乙、丙三个小球静止在不同高度，质量分别为 $m$、$m$、$2m$。它们的重力势能从大到小依次是",
+     "choices": [
+      "甲、丙、乙",
+      "丙、甲、乙",
+      "丙、乙、甲",
+      "甲、乙、丙"
+     ],
+     "answer": 1,
+     "explain": "丙和甲一样高，丙的质量大，重力势能大于甲；甲和乙质量相同，甲更高，重力势能大于乙。所以丙最大，乙最小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-10 0 320 200\"><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"170\" x2=\"20\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"38\" y1=\"170\" x2=\"32\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"170\" x2=\"44\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"170\" x2=\"56\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"170\" x2=\"68\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"170\" x2=\"80\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"170\" x2=\"92\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"170\" x2=\"104\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"170\" x2=\"116\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"170\" x2=\"128\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"170\" x2=\"140\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"170\" x2=\"152\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"170\" x2=\"164\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"170\" x2=\"176\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"170\" x2=\"188\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"170\" x2=\"200\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"170\" x2=\"212\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"170\" x2=\"224\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"170\" x2=\"236\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"170\" x2=\"248\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"170\" x2=\"260\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"170\" x2=\"272\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"170\" x2=\"284\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"60\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"150\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"240\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><circle cx=\"60\" cy=\"50\" r=\"9\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"110\" r=\"9\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"240\" cy=\"50\" r=\"14\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"76\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">m</text><text x=\"166\" y=\"106\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">m</text><text x=\"260\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">2m</text><line x1=\"20\" y1=\"50\" x2=\"290\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"20\" y1=\"110\" x2=\"290\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"16\" y=\"54\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2h</text><text x=\"16\" y=\"114\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">h</text></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "要研究物体的动能与**速度**的关系，选出需要的步骤并排好顺序（有一步是多余的）",
+     "steps": [
+      "让同一钢球从更高的位置由静止滚下，再测木块移动的距离",
+      "换一个质量更大的钢球，从原来的高度滚下",
+      "比较两次木块移动的距离，得出结论",
+      "让钢球从斜面上某一高度由静止滚下，测出木块移动的距离",
+      "把斜面、水平木板和木块装好，标出木块的初始位置"
+     ],
+     "answer": [
+      4,
+      3,
+      0,
+      2
+     ],
+     "explain": "研究速度的影响，质量必须保持不变，所以一直用同一个钢球，只改变释放高度；换质量不同的钢球是研究质量影响时才做的。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，用斜面、钢球和木块探究动能的大小与什么有关。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验中，钢球动能的大小是通过什么来比较的？",
+       "choices": [
+        "钢球在斜面上滚动的时间",
+        "木块被撞后移动的距离",
+        "钢球从斜面滚下的高度",
+        "木块受到的重力的大小"
+       ],
+       "answer": 1,
+       "explain": "动能不能直接看出，用木块被推动的距离来反映，距离越远，钢球对木块做功越多，动能越大。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 让质量不同的钢球从同一高度由静止滚下，目的是使它们",
+       "choices": [
+        "对斜面的压力相同",
+        "到达水平面时的动能相同",
+        "到达水平面时的速度相同",
+        "在斜面上受的摩擦力相同"
+       ],
+       "answer": 2,
+       "explain": "从同一高度滚下，到达水平面时速度相同，这样只有质量不同，才能看出质量对动能的影响。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 如果水平面绝对光滑，木块被撞后将",
+       "choices": [
+        "很快停下来",
+        "做匀速直线运动",
+        "速度越来越大",
+        "沿原路返回"
+       ],
+       "answer": 1,
+       "explain": "没有阻力，木块在水平方向不受力，由牛顿第一定律，它将一直匀速直线运动下去，也就无法用移动的距离来比较动能了。"
+      }
+     ],
+     "explain": "这个实验同时用到转换法（用距离反映动能）和控制变量法（一次只改变质量或速度）。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"100\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"150\" x2=\"100\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"118\" y1=\"150\" x2=\"112\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"130\" y1=\"150\" x2=\"124\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"142\" y1=\"150\" x2=\"136\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"154\" y1=\"150\" x2=\"148\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"166\" y1=\"150\" x2=\"160\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"178\" y1=\"150\" x2=\"172\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190\" y1=\"150\" x2=\"184\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"202\" y1=\"150\" x2=\"196\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"150\" x2=\"208\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"226\" y1=\"150\" x2=\"220\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238\" y1=\"150\" x2=\"232\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"250\" y1=\"150\" x2=\"244\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"262\" y1=\"150\" x2=\"256\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"274\" y1=\"150\" x2=\"268\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"286\" y1=\"150\" x2=\"280\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"298\" y1=\"150\" x2=\"292\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"20\" y1=\"80\" x2=\"100\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"80\" x2=\"20\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"20\" y1=\"150\" x2=\"100\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"41\" cy=\"87\" r=\"9\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"80\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">钢球</text><rect x=\"180\" y=\"126\" width=\"26\" height=\"24\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"193\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">木块</text><rect x=\"255\" y=\"126\" width=\"26\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"210\" y1=\"175\" x2=\"259\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><polygon points=\"268.0,175.0 259.0,178.6 259.0,171.4\" fill=\"#1d2320\"/><line x1=\"251\" y1=\"175\" x2=\"202\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><polygon points=\"193.0,175.0 202.0,171.4 202.0,178.6\" fill=\"#1d2320\"/><line x1=\"193\" y1=\"152\" x2=\"193\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"268\" y1=\"152\" x2=\"268\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"231\" y=\"193\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">s</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）跳伞运动员打开伞后，在一段时间内竖直向下匀速运动。这段时间内，关于运动员和伞的说法正确的是",
+     "choices": [
+      "动能保持不变",
+      "重力势能不断减小",
+      "动能不断增大",
+      "受到的重力做了功"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "质量和速度都不变，动能不变；高度减小，重力势能减小。重力向下，运动方向也向下，重力做了功。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 3,
+     "stem": "打桩机把质量为 $200\\ \\mathrm{kg}$ 的重锤从桩顶匀速提升 $5\\ \\mathrm{m}$，$g$ 取 $10\\ \\mathrm{N/kg}$，克服重力做功 ____ J。这些功全部变成重锤增加的重力势能。若改为提升 $3\\ \\mathrm{m}$，增加的重力势能比原来少 ____ J",
+     "answer": "10000,4000",
+     "verify": "200*10*5,200*10*(5-3)",
+     "explain": "$W=mgh=200\\times10\\times5=1\\times10^4\\ \\mathrm{J}$，重力势能就增加 $1\\times10^4\\ \\mathrm{J}$。提升 $3\\ \\mathrm{m}$ 时增加 $6000\\ \\mathrm{J}$，少了 $4000\\ \\mathrm{J}$。质量相同，举得越高，重力势能越大。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "type": "judge",
+     "stem": "甲、乙两物体的质量分别为 {a:d} kg 和 {b:d} kg，都以 {v:d} m/s 的速度运动。甲的动能比乙的大。",
+     "vars": {
+      "a": [
+       1,
+       20
+      ],
+      "b": [
+       1,
+       20
+      ],
+      "v": [
+       2,
+       15
+      ]
+     },
+     "where": "a!=b",
+     "truth": "a>b",
+     "difficulty": 1,
+     "explain": "速度相同时，质量大的物体动能大，比较两者的质量就能判断。"
+    },
+    {
+     "id": "t2",
+     "type": "choice",
+     "stem": "同一斜面上，质量为 {a:d} g 的钢球从 {h:d} cm 高处由静止滚下撞击木块。要探究动能与速度的关系，下一次应选用",
+     "vars": {
+      "a": {
+       "choose": [
+        20,
+        30,
+        40
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        3
+       ]
+      },
+      "h": {
+       "choose": [
+        10,
+        15,
+        20
+       ]
+      }
+     },
+     "let": {
+      "b": "a*k",
+      "h2": "h*2"
+     },
+     "choices": [
+      "{a:d} g 的钢球，从 {h2:d} cm 高处滚下",
+      "{b:d} g 的钢球，从 {h:d} cm 高处滚下",
+      "{b:d} g 的钢球，从 {h2:d} cm 高处滚下",
+      "{a:d} g 的钢球，从 {h:d} cm 高处滚下"
+     ],
+     "mathChoices": false,
+     "difficulty": 2,
+     "explain": "探究动能与速度的关系，要保持质量不变，只改变释放高度，从而改变到达水平面时的速度。"
+    },
+    {
+     "id": "t3",
+     "stem": "把质量为 {m:d} kg 的水桶从地面匀速提到 {h:d} m 高处，$g$ 取 $10\\ \\mathrm{N/kg}$，克服重力做的功全部变成重力势能，水桶的重力势能增加了 ____ J",
+     "vars": {
+      "m": [
+       4,
+       15
+      ],
+      "h": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "E": "m*10*h"
+     },
+     "answer": "E",
+     "difficulty": 2,
+     "explain": "增加的重力势能等于克服重力做的功：$mgh={m:d}\\times10\\times{h:d}={E:d}\\ \\mathrm{J}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b11p04",
+   "title": "机械能及其转化",
+   "prereq": [
+    "ph8b11p03"
+   ],
+   "keywords": [
+    "机械能 动能和势能的转化",
+    "机械能守恒 条件"
+   ],
+   "lesson": "动能、重力势能和弹性势能统称**机械能**。它们之间可以互相转化：荡秋千往下摆，越来越低也越来越快，重力势能变成动能；往上摆，动能又变回重力势能。\n\n如果只有动能和势能相互转化，机械能的总和就保持不变，这叫**机械能守恒**。用式子写就是\n\n$$E_{机}=E_{动}+E_{势}=\\text{不变}$$\n\n各个量的单位都是 $\\mathrm{J}$。条件很重要：不受摩擦和空气阻力，也没有别的力给它“加能量”。真实的秋千越荡越低，是因为要克服摩擦和空气阻力做功，机械能一点点变成了内能。人造地球卫星在大气层外运行，没有空气阻力，机械能守恒：从远地点向近地点运动，重力势能减小，动能增大，在近地点最快。\n\n**例** 小球从 $A$ 点由静止沿轨道滚下，在 $A$ 点重力势能为 $20\\ \\mathrm{J}$，滚到 $B$ 点时重力势能为 $8\\ \\mathrm{J}$。（1）不计摩擦，在 $B$ 点动能多大？（2）若实测在 $B$ 点动能只有 $10\\ \\mathrm{J}$，说明什么？\n\n解：（1）$A$ 点静止，机械能就是 $20\\ \\mathrm{J}$。机械能守恒，$B$ 点动能为 $20\\ \\mathrm{J}-8\\ \\mathrm{J}=12\\ \\mathrm{J}$。（2）此时 $B$ 点机械能只有 $18\\ \\mathrm{J}$，少了 $2\\ \\mathrm{J}$，说明有摩擦，这 $2\\ \\mathrm{J}$ 机械能转化成了内能。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：单摆摆动时能量怎样换来换去",
+     "body": "图中是一个不计阻力的单摆，旁边是动能和重力势能的条形。把小球从一侧最高点往下拖，你会看到重力势能的条变短、动能的条变长；到最低点，动能最大，重力势能最小；再往另一侧上升，两根条又换回来。看总高度：两根条加起来始终一样长，因为这里只有动能和势能相互转化，没有能量跑掉。所以小球能升到和出发点一样的高度，不会更高。结论：只有动能和势能相互转化时，机械能总量不变，一个减少多少，另一个就增加多少。",
+     "explore": {
+      "kind": "energy",
+      "mode": "pendulum",
+      "h": 2,
+      "m": 1
+     },
+     "check": {
+      "type": "choice",
+      "stem": "不计阻力，单摆从一侧最高点摆到最低点的过程中",
+      "choices": [
+       "动能增大，机械能增大",
+       "重力势能减小，机械能减小",
+       "重力势能转化为动能，机械能不变",
+       "动能转化为重力势能，机械能不变"
+      ],
+      "answer": 2,
+      "explain": "高度降低，重力势能减小，速度增大，动能增大；只有这两种能相互转化，机械能总量不变。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：匀速下降，机械能就不变？",
+     "body": "题目：跳伞运动员匀速下降，机械能怎样变化？有人想：匀速说明平衡，平衡说明什么都不变，所以机械能不变。错在把“速度不变”当成了“能量不变”。逐项查一遍：质量不变，速度不变，动能不变；高度在减小，重力势能减小。机械能等于两者之和，所以机械能在**减小**。减少的能量到哪去了？运动员受空气阻力，机械能转化成了内能。反过来，匀速上升的电梯，动能不变、重力势能增大，机械能在增大，多出的能量来自电动机。避免的办法：不要凭运动状态猜，动能一项、势能一项，各自判断完再相加。",
+     "check": {
+      "type": "choice",
+      "stem": "电梯载着乘客匀速上升，乘客的机械能",
+      "choices": [
+       "增大，因为重力势能增大",
+       "不变，因为速度没有改变",
+       "减小，因为动能不断减小",
+       "不变，因为动能转化为势能"
+      ],
+      "answer": 0,
+      "explain": "乘客质量、速度不变，动能不变；高度增加，重力势能增大，机械能增大。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步判断机械能的变化",
+     "body": "第一步，看速度和质量，定动能。例：雪橇沿坡加速滑下，动能增大。第二步，看高度和质量，定重力势能；有弹簧、蹦床，再看形变定弹性势能。例：雪橇高度降低，重力势能减小。第三步，看有没有阻力或外来的力做功，定总量。不计摩擦和空气阻力，只有动能和势能相互转化，机械能不变；有阻力，机械能减小，减少的部分变成内能；有发动机、人的推力帮忙，机械能会增大。例：粗糙雪坡上，雪橇的重力势能减少 $500\\ \\mathrm{J}$，动能只增加 $420\\ \\mathrm{J}$，差的 $80\\ \\mathrm{J}$ 就是克服阻力变成的内能。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列过程中，重力势能转化为动能的是",
+     "choices": [
+      "雪橇从坡顶加速滑到坡底",
+      "火箭点火后加速升空",
+      "骑车人用力蹬车冲上斜坡",
+      "被压缩的弹簧把小球弹出"
+     ],
+     "answer": 0,
+     "explain": "雪橇高度降低、速度增大，重力势能转化为动能。火箭升空动能、势能都增大；骑车上坡重力势能增大；弹簧弹出小球是弹性势能转化为动能。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "一只鸟在空中飞行，某时刻动能为 $6\\ \\mathrm{J}$，重力势能为 $90\\ \\mathrm{J}$，它的机械能为 ____ J",
+     "answer": "96",
+     "verify": "6+90",
+     "explain": "机械能是动能与势能之和，$6\\ \\mathrm{J}+90\\ \\mathrm{J}=96\\ \\mathrm{J}$。机械能包括动能和各种势能，直接相加即可。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于机械能的说法",
+     "statements": [
+      "动能和势能可以相互转化",
+      "只有动能和势能相互转化时，机械能总量不变",
+      "物体做匀速运动时，机械能一定不变",
+      "荡秋千越荡越低，是因为机械能在减少"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "explain": "匀速上升的物体，动能不变而重力势能增大，机械能在增大。秋千受摩擦和空气阻力，一部分机械能转化为内能，所以越荡越低。"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，人造地球卫星沿椭圆轨道运行，$A$ 是近地点，$B$ 是远地点，大气层外没有空气阻力。卫星从 $A$ 运动到 $B$ 的过程中",
+     "choices": [
+      "动能减小，重力势能增大，机械能不变",
+      "动能增大，重力势能减小，机械能不变",
+      "动能减小，重力势能增大，机械能增大",
+      "动能不变，重力势能增大，机械能增大"
+     ],
+     "answer": 0,
+     "explain": "从近地点到远地点，高度增加，重力势能增大，速度减小，动能减小。没有阻力，只有动能和势能相互转化，机械能不变。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><ellipse cx=\"160\" cy=\"100\" rx=\"125\" ry=\"72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"92\" cy=\"100\" r=\"20\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"92\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">地球</text><circle cx=\"35\" cy=\"100\" r=\"4\" fill=\"#1d2320\"/><circle cx=\"285\" cy=\"100\" r=\"4\" fill=\"#1d2320\"/><text x=\"26\" y=\"104\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"294\" y=\"104\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><line x1=\"150\" y1=\"28.2\" x2=\"159.001\" y2=\"28.1\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"168.0,28.0 159.0,31.7 159.0,24.5\" fill=\"#1d2320\"/><text x=\"160\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">运行方向</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "match",
+     "difficulty": 2,
+     "stem": "蹦床运动员从高处落下，触网后继续向下，最后被弹起。把每个阶段和能量变化连起来（不计空气阻力）",
+     "left": [
+      "在空中下落，还没有触网",
+      "从速度最大处继续下压到最低点",
+      "从最低点开始向上，网面逐渐恢复原状",
+      "离开网面后上升"
+     ],
+     "right": [
+      "弹性势能转化为动能和重力势能",
+      "重力势能转化为动能",
+      "动能和重力势能转化为弹性势能",
+      "动能转化为重力势能"
+     ],
+     "answer": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "explain": "看哪种能减少、哪种能增加：下落时势能变动能；向下压网时网的弹性形变增大，弹性势能增加；弹起时弹性势能释放出来；离网上升时动能变重力势能。"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图是皮球落地后弹跳的轨迹，$A$、$B$ 两点高度相同，$A$ 在第一次落地之前，$B$ 在第一次弹起之后。下列说法正确的是",
+     "choices": [
+      "皮球在 A、B 两点的动能相等",
+      "皮球在 A 点的机械能大于在 B 点的机械能",
+      "皮球在 A 点的重力势能大于在 B 点的重力势能",
+      "皮球弹跳过程中机械能不变"
+     ],
+     "answer": 1,
+     "explain": "弹起的高度一次比一次低，说明机械能不断减少，所以 A 点机械能大。A、B 等高，重力势能相等，因此 A 点动能也比 B 点大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"15\" y1=\"165\" x2=\"305\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"21\" y1=\"165\" x2=\"15\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"33\" y1=\"165\" x2=\"27\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"45\" y1=\"165\" x2=\"39\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"57\" y1=\"165\" x2=\"51\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"69\" y1=\"165\" x2=\"63\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"81\" y1=\"165\" x2=\"75\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"93\" y1=\"165\" x2=\"87\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"105\" y1=\"165\" x2=\"99\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"117\" y1=\"165\" x2=\"111\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"129\" y1=\"165\" x2=\"123\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"141\" y1=\"165\" x2=\"135\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"153\" y1=\"165\" x2=\"147\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"165\" y1=\"165\" x2=\"159\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"177\" y1=\"165\" x2=\"171\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"189\" y1=\"165\" x2=\"183\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"201\" y1=\"165\" x2=\"195\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"213\" y1=\"165\" x2=\"207\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"225\" y1=\"165\" x2=\"219\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"237\" y1=\"165\" x2=\"231\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"249\" y1=\"165\" x2=\"243\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"261\" y1=\"165\" x2=\"255\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"273\" y1=\"165\" x2=\"267\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"285\" y1=\"165\" x2=\"279\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"297\" y1=\"165\" x2=\"291\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M20 45 Q52 45 70 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M70 165 Q120.0 -15 170 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M170 165 Q207.5 65 245 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M245 165 Q270.0 119 295 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"115\" x2=\"300\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"60.7141\" cy=\"115\" r=\"4\" fill=\"#1d2320\"/><circle cx=\"86.6667\" cy=\"115\" r=\"4\" fill=\"#1d2320\"/><text x=\"52.7141\" y=\"109\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"95.6667\" y=\"132\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><circle cx=\"20\" cy=\"45\" r=\"6\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "不计空气阻力，把小球竖直向上抛出。小球离手后上升的过程中",
+     "choices": [
+      "动能增大，重力势能减小",
+      "动能减小，机械能减小",
+      "动能减小，重力势能增大",
+      "重力势能增大，机械能增大"
+     ],
+     "answer": 2,
+     "explain": "上升时高度增加，重力势能增大；速度减小，动能减小。不计空气阻力，动能转化为重力势能，机械能不变。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，质量为 $0.2\\ \\mathrm{kg}$ 的小球从 $A$ 点由静止沿轨道滚下，经过最低点 $B$，再滚到 $C$ 点。以 $B$ 点为高度的零点，小球在 $A$ 点的重力势能为 $4\\ \\mathrm{J}$，在 $C$ 点的重力势能为 $2\\ \\mathrm{J}$，$g$ 取 $10\\ \\mathrm{N/kg}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若不计摩擦，小球在 $C$ 点的动能为 ____ J",
+       "answer": "2",
+       "verify": "4-2",
+       "explain": "$A$ 点静止，机械能为 $4\\ \\mathrm{J}$。机械能守恒，$C$ 点动能 $4\\ \\mathrm{J}-2\\ \\mathrm{J}=2\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若轨道有摩擦，测得小球在 $C$ 点的动能为 $1.4\\ \\mathrm{J}$，从 $A$ 到 $C$ 损失的机械能为 ____ J",
+       "answer": "0.6",
+       "verify": "4-(2+1.4)",
+       "explain": "$C$ 点机械能为 $2\\ \\mathrm{J}+1.4\\ \\mathrm{J}=3.4\\ \\mathrm{J}$，比 $A$ 点少 $0.6\\ \\mathrm{J}$，转化成了内能。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $A$ 点比 $B$ 点高 ____ m",
+       "answer": "2",
+       "verify": "4/(0.2*10)",
+       "explain": "从 $B$ 提到 $A$ 克服重力做的功等于增加的重力势能，$mgh=4\\ \\mathrm{J}$，$h=\\dfrac{4}{0.2\\times10}=2\\ \\mathrm{m}$。"
+      }
+     ],
+     "explain": "先确定起点的机械能，再在每个位置用“动能加势能”来核对总量，差多少就是损失了多少。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"180\" x2=\"10\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"28\" y1=\"180\" x2=\"22\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"180\" x2=\"34\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"180\" x2=\"46\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"180\" x2=\"58\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"180\" x2=\"70\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"180\" x2=\"82\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"180\" x2=\"94\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"180\" x2=\"106\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"180\" x2=\"118\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"180\" x2=\"130\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"180\" x2=\"142\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"180\" x2=\"154\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"180\" x2=\"166\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"180\" x2=\"178\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"180\" x2=\"190\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"180\" x2=\"202\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"180\" x2=\"214\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"180\" x2=\"226\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"180\" x2=\"238\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"180\" x2=\"250\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"180\" x2=\"262\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"180\" x2=\"274\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"180\" x2=\"286\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"180\" x2=\"298\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M20 50 C70 50 80 178 140 178 C185 178 190 110 240 110 L300 110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"42\" r=\"8\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"30\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"140\" cy=\"178\" r=\"3.5\" fill=\"#1d2320\"/><text x=\"140\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"255\" cy=\"110\" r=\"3.5\" fill=\"#1d2320\"/><text x=\"255\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）下列过程中，物体的机械能保持不变的是（“不计阻力”指不计摩擦和空气阻力）",
+     "choices": [
+      "不计阻力，小球沿光滑轨道滚下",
+      "塔吊吊着货物匀速上升",
+      "不计阻力，抛出的铅球在空中飞行",
+      "汽车在水平路上刹车减速"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "只有动能和势能相互转化时机械能才不变，A、C 符合。货物匀速上升，动能不变、重力势能增大，机械能增大；刹车时动能减小，机械能转化为内能。"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 3,
+     "stem": "一个小球从 $3\\ \\mathrm{m}$ 高处由静止落下，不计空气阻力，它的动能和重力势能随离地高度 $h$ 的变化如图。小球的机械能为 ____ J，小球受到的重力为 ____ N",
+     "answer": "60,20",
+     "verify": "60,60/3",
+     "explain": "在 $h=3\\ \\mathrm{m}$ 处动能为零，重力势能 $60\\ \\mathrm{J}$ 就是机械能，下落中保持不变。重力势能等于把小球举高 $3\\ \\mathrm{m}$ 克服重力做的功，$Gh=60\\ \\mathrm{J}$，所以 $G=\\dfrac{60\\ \\mathrm{J}}{3\\ \\mathrm{m}}=20\\ \\mathrm{N}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"165\" x2=\"281\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"290.0,165.0 281.0,168.6 281.0,161.4\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"165\" x2=\"55\" y2=\"29\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"55.0,20.0 58.6,29.0 51.4,29.0\" fill=\"#1d2320\"/><text x=\"47\" y=\"179\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"290\" y=\"182\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">h/m</text><text x=\"61\" y=\"24\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">E/J</text><line x1=\"115\" y1=\"165\" x2=\"115\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"115\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"175\" y1=\"165\" x2=\"175\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"175\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"235\" y1=\"165\" x2=\"235\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"181\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"55\" y1=\"105\" x2=\"59\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"110\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">30</text><line x1=\"55\" y1=\"45\" x2=\"59\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"50\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">60</text><line x1=\"55\" y1=\"165\" x2=\"235\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"45\" x2=\"235\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"145\" y1=\"105\" x2=\"145\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"105\" x2=\"145\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"228\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">重力势能</text><text x=\"100\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">动能</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "不计摩擦和空气阻力，小球从静止开始沿轨道滚下，开始时重力势能为 {E:d} J，滚到某点时重力势能为 {p:d} J，此时动能为 ____ J",
+     "vars": {
+      "E": [
+       20,
+       90
+      ],
+      "p": [
+       4,
+       60
+      ]
+     },
+     "where": "p<E-3",
+     "let": {
+      "k": "E-p"
+     },
+     "answer": "k",
+     "difficulty": 1,
+     "explain": "机械能守恒，动能等于减少的重力势能：${E:d}\\ \\mathrm{J}-{p:d}\\ \\mathrm{J}={k:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "雪橇从坡顶由静止滑下，重力势能减少了 {E:d} J，到坡底时动能为 {k:d} J，下滑过程中转化为内能的机械能为 ____ J",
+     "vars": {
+      "E": {
+       "choose": [
+        500,
+        600,
+        800,
+        900,
+        1000
+       ]
+      },
+      "q": {
+       "choose": [
+        50,
+        80,
+        100,
+        120,
+        150
+       ]
+      }
+     },
+     "let": {
+      "k": "E-q"
+     },
+     "answer": "q",
+     "difficulty": 2,
+     "explain": "减少的重力势能一部分变成动能，其余克服阻力变成内能：${E:d}-{k:d}={q:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "物体在 $A$ 点动能为 {a:d} J、重力势能为 {b:d} J，运动到 $B$ 点时动能为 {c:d} J、重力势能为 {d:d} J。从 $A$ 到 $B$，物体的机械能守恒。",
+     "vars": {
+      "a": [
+       1,
+       12
+      ],
+      "b": [
+       8,
+       25
+      ],
+      "t": [
+       1,
+       7
+      ],
+      "s": {
+       "choose": [
+        0,
+        0,
+        1,
+        2
+       ]
+      }
+     },
+     "let": {
+      "c": "a+t",
+      "d": "b-t-s"
+     },
+     "where": "d>=0",
+     "truth": "s==0",
+     "difficulty": 2,
+     "explain": "$A$ 点机械能为 ${a:d}+{b:d}$（J），$B$ 点为 ${c:d}+{d:d}$（J），两个和相等就守恒，不相等就不守恒。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

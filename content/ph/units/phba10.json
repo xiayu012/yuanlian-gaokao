@@ -1,0 +1,2430 @@
+{
+ "unit": "phba10",
+ "points": [
+  {
+   "id": "phba10p01",
+   "title": "电势能和电势",
+   "prereq": [],
+   "keywords": [
+    "电势能 电场力做功",
+    "电势 等势面",
+    "沿电场线方向 电势降低"
+   ],
+   "lesson": "重力做功与路径无关，才有重力势能。静电力做功也与路径无关，所以电荷在电场里有**电势能** $E_\\mathrm{p}$。用能量看电场，很多算不清受力的问题会变得简单。\n\n**做功与电势能：** \n$$W_{AB}=E_{\\mathrm{p}A}-E_{\\mathrm{p}B}$$\n静电力做正功，电势能减小；做负功，电势能增大。电势能是相对的，先选零势能位置（常取无限远或大地）。电荷在某点的电势能，等于把它从该点移到零势能位置时静电力做的功。\n\n**电势：** 电势能与电荷量的比值，\n$$\\varphi=\\dfrac{E_\\mathrm{p}}{q}$$\n单位是伏特（$\\mathrm{V}$），$1\\ \\mathrm{V}=1\\ \\mathrm{J/C}$。电势是标量，由电场和零电势点决定，与放入的电荷无关。计算时 $q$、$E_\\mathrm{p}$ 都带正负号。\n\n**两条规律：** 沿电场线方向电势逐渐降低；电势相等的点构成**等势面**，它处处与电场线垂直，电荷在同一等势面上移动，静电力不做功。\n\n**例** 把 $q=-2.0\\times10^{-8}\\ \\mathrm{C}$ 的点电荷从 A 点移到零电势点 B，静电力做功 $-6.0\\times10^{-7}\\ \\mathrm{J}$。求它在 A 点的电势能和 A 点的电势。\n\n解：$W_{AB}=E_{\\mathrm{p}A}-E_{\\mathrm{p}B}$，$E_{\\mathrm{p}B}=0$，所以 $E_{\\mathrm{p}A}=-6.0\\times10^{-7}\\ \\mathrm{J}$。\n$\\varphi_A=\\dfrac{E_{\\mathrm{p}A}}{q}=\\dfrac{-6.0\\times10^{-7}}{-2.0\\times10^{-8}}\\ \\mathrm{V}=30\\ \\mathrm{V}$。负电荷在高电势处，电势能反而是负的。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：等势面和电场线怎样相交",
+     "body": "画面里有一对等量异种点电荷，实线是电场线，虚线是等势线。拖动试探点沿着电场线走，你会看到它从正电荷一侧走向负电荷一侧，穿过一条又一条等势线，电势一路降低，因为沿电场线方向静电力对正电荷做正功，电势能减小。再让试探点沿等势线走，场强箭头总与等势线垂直，因为在等势线上移动静电力不做功，力在运动方向上不能有分量。连线的中垂线本身就是一条等势线，与无限远处电势相等。结论：电场线垂直于等势面，并由高电势指向低电势。",
+     "explore": {
+      "kind": "field",
+      "charges": [
+       {
+        "q": 1,
+        "x": -2
+       },
+       {
+        "q": -1,
+        "x": 2
+       }
+      ],
+      "show": [
+       "lines",
+       "equi",
+       "probe"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在等量异种点电荷的电场中，把一个正电荷沿连线的中垂线移向无限远，静电力做的功",
+      "choices": [
+       "为正",
+       "为负",
+       "为零",
+       "先正后负"
+      ],
+      "answer": 2,
+      "explain": "中垂线是等势线，场强始终与中垂线垂直，力与位移垂直，不做功。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：负电荷的电势能",
+     "body": "题目：A 点电势 $10\\ \\mathrm{V}$，B 点电势 $-10\\ \\mathrm{V}$，电子在哪一点电势能大？\n错误解法：“A 点电势高，所以电势能大，选 A。”这句话只对正电荷成立。\n由 $E_\\mathrm{p}=q\\varphi$，电子的 $q=-e$，在 A 点 $E_\\mathrm{p}=-10\\ \\mathrm{eV}$，在 B 点 $E_\\mathrm{p}=+10\\ \\mathrm{eV}$，所以在 B 点电势能大。\n避免方法有两个：一是带符号代入 $E_\\mathrm{p}=q\\varphi$；二是看做功，电子受力指向高电势一侧，自由释放会向高电势处跑，电势能减小。两种方法互相验证，就不会错。\n还要注意：电势为零的地方场强不一定为零，场强为零的地方电势也不一定为零，两者没有必然联系。",
+     "check": {
+      "type": "choice",
+      "stem": "一个电子只在静电力作用下由静止开始运动，它会",
+      "choices": [
+       "向电势高处运动，电势能增大",
+       "向电势低处运动，电势能增大",
+       "向电势低处运动，电势能减小",
+       "向电势高处运动，电势能减小"
+      ],
+      "answer": 3,
+      "explain": "电子受力与场强方向相反，指向高电势处。由静止释放，静电力做正功，电势能减小。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "讲透道理：做功为什么与路径无关",
+     "body": "在匀强电场 $E$ 中，把正电荷 $q$ 从 A 移到 B，AB 与场强夹角为 $\\theta$，长 $l$。\n沿直线：$W=qE\\,l\\cos\\theta$。\n先沿电场方向走 $l\\cos\\theta$，再垂直电场方向走：第一段做功 $qE\\,l\\cos\\theta$，第二段力与位移垂直，做功为零，总功一样。\n任意曲线都可以切成许多小段，每段分解为“沿电场”和“垂直电场”两部分，只有沿电场的部分做功，加起来仍是 $qE\\,l\\cos\\theta$。\n在点电荷的电场里，同样只有沿半径方向的那部分位移做功，结果只取决于起点、终点到场源的距离。\n多个点电荷的电场叠加后，总功等于各部分的和，也与路径无关。正因为这样，“某点的电势能”才有确定的值。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "沿着电场线的方向，下列物理量一定逐渐减小的是",
+     "choices": [
+      "电场强度的大小",
+      "电势",
+      "电荷受到的静电力",
+      "电荷的电势能"
+     ],
+     "answer": 1,
+     "explain": "沿电场线方向电势一定降低。场强的大小看疏密，不一定减小；电势能还与电荷的正负有关，负电荷沿电场线方向移动时电势能增大。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "一个点电荷在电场中从 A 点移到 B 点，电势能由 $5.0\\times10^{-6}\\ \\mathrm{J}$ 变为 $2.0\\times10^{-6}\\ \\mathrm{J}$。静电力对它做的功为 ____ $\\times10^{-6}\\ \\mathrm{J}$",
+     "answer": "3",
+     "verify": "5-2",
+     "explain": "$W_{AB}=E_{\\mathrm{p}A}-E_{\\mathrm{p}B}=3.0\\times10^{-6}\\ \\mathrm{J}$。电势能减小，静电力做正功。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "电势的高低与零电势点的选取有关",
+      "等势面一定与电场线垂直",
+      "电势为零的点，场强也一定为零",
+      "在同一等势面上移动电荷，静电力做功为零"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "explain": "电势是相对量，场强不是。等量异种点电荷连线中点取无限远为零时电势为零，场强却不为零。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "把 $q=+4.0\\times10^{-9}\\ \\mathrm{C}$ 的点电荷从电势为 $200\\ \\mathrm{V}$ 的 A 点移到电势为 $-50\\ \\mathrm{V}$ 的 B 点。它在 A 点的电势能为 ____ $\\times10^{-7}\\ \\mathrm{J}$，移动过程中静电力做功 ____ $\\times10^{-7}\\ \\mathrm{J}$",
+     "answerKind": "tuple",
+     "answer": "8,10",
+     "verify": [
+      "4*10^-9*200/10^-7",
+      "4*10^-9*(200+50)/10^-7"
+     ],
+     "explain": "$E_{\\mathrm{p}A}=q\\varphi_A=8.0\\times10^{-7}\\ \\mathrm{J}$，$E_{\\mathrm{p}B}=q\\varphi_B=-2.0\\times10^{-7}\\ \\mathrm{J}$，$W_{AB}=E_{\\mathrm{p}A}-E_{\\mathrm{p}B}=1.0\\times10^{-6}\\ \\mathrm{J}=10\\times10^{-7}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，虚线是以负点电荷为圆心的两个同心圆，a 在小圆上，b、c 在大圆上。下列说法正确的是",
+     "choices": [
+      "a 点的电势高于 b 点的电势",
+      "b、c 两点的电场强度相同",
+      "正试探电荷在 a 点电势能最大",
+      "电子从 b 移到 a，静电力做负功"
+     ],
+     "answer": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"150\" cy=\"100\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"145.5\" y1=\"100\" x2=\"154.5\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"100\" r=\"42\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"100\" r=\"85\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"142.9\" y1=\"92.9\" x2=\"82.8\" y2=\"32.8\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"142.9\" y1=\"107.1\" x2=\"82.8\" y2=\"167.2\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"157.1\" y1=\"107.1\" x2=\"217.2\" y2=\"167.2\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"157.1\" y1=\"92.9\" x2=\"217.2\" y2=\"32.8\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"192\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"200\" y=\"96\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a</text><circle cx=\"235\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"243\" y=\"96\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><circle cx=\"150\" cy=\"15\" r=\"3\" fill=\"#1d2320\"/><text x=\"160\" y=\"13\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">c</text></svg>",
+     "explain": "负点电荷的电场线指向圆心，越靠近它电势越低，$\\varphi_a<\\varphi_b=\\varphi_c$，正电荷在 a 点电势能最小。b、c 场强大小相等但方向不同。电子受到斥力，向内移动时静电力做负功。"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "difficulty": 2,
+     "stem": "（多选）质子在某静电场中的 A 点由静止释放，只在静电力作用下运动到 B 点。下列说法一定正确的是",
+     "choices": [
+      "A 点的电势高于 B 点的电势",
+      "质子的电势能减小，动能增大",
+      "A 点的场强大于 B 点的场强",
+      "质子的动能与电势能之和不变"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "由静止开始运动，静电力做正功，电势能减小、动能增大，正电荷电势能减小说明电势降低。只有静电力做功时，动能与电势能之和守恒。A、B 场强的大小无法判断。"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，M、N 是某电场中一条直电场线上的两点，箭头表示电场线的方向，此外没有其他信息。可以确定的是",
+     "choices": [
+      "M 点的场强大于 N 点的场强",
+      "M 点的电势高于 N 点的电势",
+      "电子在 M 点受到的力较大",
+      "电子在 M 点的电势能较大"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"100\" x2=\"284\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"290,100 282.6,97 282.6,103\" fill=\"#1d2320\"/><circle cx=\"100\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"210\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"100\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><text x=\"210\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">N</text></svg>",
+     "explain": "只有一条电场线，看不出疏密，不能比较场强和受力。沿电场线方向电势降低，$\\varphi_M>\\varphi_N$，电子带负电，在 M 点电势能较小。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "把电荷量 $q=-5.0\\times10^{-9}\\ \\mathrm{C}$ 的点电荷从 A 点移到 B 点，静电力做功 $-2.0\\times10^{-7}\\ \\mathrm{J}$；再从 B 点移到 C 点，静电力做功 $5.0\\times10^{-7}\\ \\mathrm{J}$。取 B 点电势为零。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 从 A 点直接移到 C 点，静电力做功 ____ $\\times10^{-7}\\ \\mathrm{J}$",
+       "answer": "3",
+       "verify": "-2+5",
+       "explain": "静电力做功与路径无关，$W_{AC}=W_{AB}+W_{BC}=3.0\\times10^{-7}\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) A 点的电势为 ____ V",
+       "answer": "40",
+       "verify": "-2*10^-7/(-5*10^-9)",
+       "explain": "$E_{\\mathrm{p}A}=W_{AB}+E_{\\mathrm{p}B}=-2.0\\times10^{-7}\\ \\mathrm{J}$，$\\varphi_A=\\dfrac{-2.0\\times10^{-7}}{-5.0\\times10^{-9}}\\ \\mathrm{V}=40\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) C 点的电势为 ____ V",
+       "answer": "100",
+       "verify": "-5*10^-7/(-5*10^-9)",
+       "explain": "$E_{\\mathrm{p}C}=E_{\\mathrm{p}B}-W_{BC}=-5.0\\times10^{-7}\\ \\mathrm{J}$，$\\varphi_C=\\dfrac{-5.0\\times10^{-7}}{-5.0\\times10^{-9}}\\ \\mathrm{V}=100\\ \\mathrm{V}$。"
+      }
+     ],
+     "explain": "先由做功求电势能，再由 $\\varphi=\\dfrac{E_\\mathrm{p}}{q}$ 求电势，每个量都带正负号。验算：负电荷从 B 到 C 静电力做正功，说明它移向高电势处，$\\varphi_C>\\varphi_B$，符合。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "带电小球在电场中由 A 点运动到 B 点，重力做功 $4.0\\ \\mathrm{J}$，克服静电力做功 $1.5\\ \\mathrm{J}$，克服空气阻力做功 $0.5\\ \\mathrm{J}$。小球的动能增加了 ____ J，机械能减少了 ____ J",
+     "answerKind": "tuple",
+     "answer": "2,2",
+     "verify": [
+      "4-1.5-0.5",
+      "1.5+0.5"
+     ],
+     "explain": "动能的变化等于合力的功：$4.0-1.5-0.5=2.0\\ \\mathrm{J}$。机械能（动能加重力势能）的变化等于重力以外的力做的功：$-1.5-0.5=-2.0\\ \\mathrm{J}$，减少 $2.0\\ \\mathrm{J}$，其中 $1.5\\ \\mathrm{J}$ 转化为电势能。"
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图，两个等量正点电荷固定，O 是连线中点，P、P′ 在中垂线上关于 O 对称。电子从 P 点由静止释放，只受静电力。从 P 运动到 P′ 的过程中，电子的",
+     "choices": [
+      "加速度一直不变，到 P′ 时速度最大",
+      "电势能先增大后减小，到 O 点时最大",
+      "速度先增大后减小，到 P′ 时速度为零",
+      "动能一直增大，电势能一直减小"
+     ],
+     "answer": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"100\" x2=\"270\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"55.5\" y1=\"100\" x2=\"64.5\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"95.5\" x2=\"60\" y2=\"104.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"260\" cy=\"100\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"255.5\" y1=\"100\" x2=\"264.5\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"95.5\" x2=\"260\" y2=\"104.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"168\" y=\"94\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><circle cx=\"160\" cy=\"45\" r=\"3\" fill=\"#1d2320\"/><text x=\"168\" y=\"49\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><circle cx=\"160\" cy=\"155\" r=\"3\" fill=\"#1d2320\"/><text x=\"168\" y=\"159\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P′</text><text x=\"60\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">+Q</text><text x=\"260\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">+Q</text></svg>",
+     "explain": "中垂线上场强由 O 向外，电势在 O 点最高。电子受力始终指向 O，先加速后减速，O 点速度最大、电势能最小；由对称性，到 P′ 时速度恰好为零，之后往复运动。加速度随位置变化。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "电场中 A 点的电势为 ${ph:d}\\ \\mathrm{V}$。电荷量为 $-{n:d}\\times10^{-9}\\ \\mathrm{C}$ 的点电荷放在 A 点，它的电势能为 ____ $\\times10^{-7}\\ \\mathrm{J}$（为负时写负号）",
+     "vars": {
+      "ph": {
+       "choose": [
+        20,
+        40,
+        50,
+        80,
+        100,
+        200
+       ]
+      },
+      "n": [
+       1,
+       8
+      ]
+     },
+     "let": {
+      "t": "-ph*n/100"
+     },
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "$E_\\mathrm{p}=q\\varphi=-{n:d}\\times10^{-9}\\times{ph:d}\\ \\mathrm{J}={t:d}\\times10^{-7}\\ \\mathrm{J}$。负电荷在电势为正的点，电势能为负。"
+    },
+    {
+     "id": "t2",
+     "stem": "把电荷量为 $+{n:d}\\times10^{-8}\\ \\mathrm{C}$ 的点电荷从 A 点移到零电势点，静电力做功 ${w:d}\\times10^{-6}\\ \\mathrm{J}$。A 点的电势为 ____ V",
+     "vars": {
+      "n": [
+       1,
+       8
+      ],
+      "t": {
+       "choose": [
+        50,
+        100,
+        150,
+        200,
+        250,
+        300
+       ]
+      }
+     },
+     "let": {
+      "w": "n*t/100"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$E_{\\mathrm{p}A}=W={w:d}\\times10^{-6}\\ \\mathrm{J}$，$\\varphi_A=\\dfrac{E_{\\mathrm{p}A}}{q}={t:d}\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "把电荷量为 ${q:d}\\ \\mathrm{nC}$ 的点电荷从电势为 ${a:d}\\ \\mathrm{V}$ 的点移到电势为 ${b:d}\\ \\mathrm{V}$ 的点，它的电势能增大",
+     "vars": {
+      "q": {
+       "choose": [
+        -3,
+        -2,
+        2,
+        3
+       ]
+      },
+      "a": [
+       -9,
+       9
+      ],
+      "b": [
+       -9,
+       9
+      ]
+     },
+     "let": {
+      "t": "q*(b-a)"
+     },
+     "where": "a!=b",
+     "truth": "t>0",
+     "difficulty": 2,
+     "explain": "电势能的变化 $\\Delta E_\\mathrm{p}=q(\\varphi_2-\\varphi_1)={t:d}\\ \\mathrm{nJ}$，正值表示增大，负值表示减小。"
+    }
+   ]
+  },
+  {
+   "id": "phba10p02",
+   "title": "电势差",
+   "prereq": [
+    "phba10p01"
+   ],
+   "keywords": [
+    "电势差",
+    "静电力做功与电势差 W=qU",
+    "电子伏特"
+   ],
+   "lesson": "电势的值与零电势点有关，两点之间电势的**差**却与零电势点无关。电势差也叫电压，它直接告诉我们：把单位电荷从一点移到另一点，静电力做多少功。\n\n**定义：** $U_{AB}=\\varphi_A-\\varphi_B$，单位 $\\mathrm{V}$。$U_{AB}>0$ 表示 A 点电势比 B 点高；$U_{BA}=-U_{AB}$；三点之间 $U_{AC}=U_{AB}+U_{BC}$。\n\n**与做功的关系：**\n$$W_{AB}=qU_{AB}$$\n$q$、$U_{AB}$、$W_{AB}$ 都带正负号，下标顺序要一致。它对任何电场都成立，不管场强怎样变化、路径怎样弯曲。\n\n**只有静电力做功时：** $qU_{AB}=\\dfrac12mv_B^2-\\dfrac12mv_A^2$。\n\n**电子伏：** 电子经过 $1\\ \\mathrm{V}$ 电压加速获得的能量，$1\\ \\mathrm{eV}=1.6\\times10^{-19}\\ \\mathrm{J}$。电荷量为 $e$ 的粒子，经过多少伏，动能就变化多少电子伏。\n\n**例** 把 $q=-3.0\\times10^{-9}\\ \\mathrm{C}$ 的点电荷从 A 移到 B，克服静电力做功 $6.0\\times10^{-7}\\ \\mathrm{J}$；已知 $U_{BC}=-50\\ \\mathrm{V}$。求 $U_{AB}$ 和 $U_{AC}$。\n\n解：克服静电力做功，$W_{AB}=-6.0\\times10^{-7}\\ \\mathrm{J}$。\n$U_{AB}=\\dfrac{W_{AB}}{q}=\\dfrac{-6.0\\times10^{-7}}{-3.0\\times10^{-9}}\\ \\mathrm{V}=200\\ \\mathrm{V}$。\n$U_{AC}=U_{AB}+U_{BC}=200\\ \\mathrm{V}-50\\ \\mathrm{V}=150\\ \\mathrm{V}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：加速电压与粒子的动能",
+     "body": "横轴 $x$ 是加速电压（单位 kV），蓝线是粒子由静止加速后得到的动能（单位 keV），滑块 $n$ 表示粒子带几个元电荷。拖动曲线上的点，你会看到动能与电压成正比：$n=1$ 时，经过 $3\\ \\mathrm{kV}$ 得到 $3\\ \\mathrm{keV}$。把 $n$ 拖到 $2$，同样的电压得到两倍的动能，直线变陡。因为 $W=qU$，做功只取决于电荷量和电势差，与两板之间的距离、场强是否均匀、粒子的质量都无关。结论：动能的增加量 $\\Delta E_\\mathrm{k}=qU$，用电子伏作单位，一眼就能看出结果。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "n*x"
+       }
+      ],
+      "params": {
+       "n": [
+        1,
+        3,
+        1,
+        1
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       12
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$\\alpha$ 粒子（电荷量 $2e$）由静止经过 $500\\ \\mathrm{V}$ 电压加速，获得的动能为 ____ eV",
+      "answer": "1000",
+      "verify": "2*500",
+      "explain": "$E_\\mathrm{k}=2e\\times500\\ \\mathrm{V}=1000\\ \\mathrm{eV}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：下标和正负号",
+     "body": "题目：电子从 A 移到 B，静电力做功 $8\\ \\mathrm{eV}$，求 $U_{AB}$。\n错误解法：“$U_{AB}=\\dfrac Wq=\\dfrac{8\\ \\mathrm{eV}}{e}=8\\ \\mathrm{V}$，A 比 B 高 $8\\ \\mathrm{V}$。”\n错在漏了电子电荷量的负号。正确：$U_{AB}=\\dfrac{8\\ \\mathrm{eV}}{-e}=-8\\ \\mathrm{V}$，B 点电势高 $8\\ \\mathrm{V}$。\n用物理图景检查：静电力对电子做正功，电子是顺着受力方向走的，受力指向高电势，所以终点 B 电势高，符合。\n算这类题两条路选一条走到底：要么三个量全带符号代入；要么全用绝对值算大小，再单独判断高低。最怕一半带符号、一半不带。",
+     "check": {
+      "type": "fill",
+      "stem": "把电荷量为 $-2.0\\times10^{-8}\\ \\mathrm{C}$ 的点电荷从 M 移到 N，静电力做功 $4.0\\times10^{-6}\\ \\mathrm{J}$。$U_{MN}=$ ____ V（为负时写负号）",
+      "answer": "-200",
+      "verify": "4*10^-6/(-2*10^-8)",
+      "explain": "$U_{MN}=\\dfrac{W_{MN}}{q}=\\dfrac{4.0\\times10^{-6}}{-2.0\\times10^{-8}}\\ \\mathrm{V}=-200\\ \\mathrm{V}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "拆成小步：用动能定理求电势差",
+     "body": "电场不均匀时没法用 $W=Fl$，电势差就派上用场了。步骤如下。\n第一步，选过程，标出初、末速度。例：质量 $m=1.0\\times10^{-3}\\ \\mathrm{kg}$、$q=+2.0\\times10^{-6}\\ \\mathrm{C}$ 的小球从 A 点静止开始竖直下落 $0.5\\ \\mathrm{m}$ 到 B 点，速度为 $4\\ \\mathrm{m/s}$，不计空气阻力。\n第二步，列出做功的力。重力做功 $mgh=5\\times10^{-3}\\ \\mathrm{J}$（$g$ 取 $10\\ \\mathrm{m/s^2}$），静电力做功 $qU_{AB}$。\n第三步，写动能定理：$mgh+qU_{AB}=\\dfrac12mv^2-0$，右边是 $8\\times10^{-3}\\ \\mathrm{J}$。\n第四步，解出 $U_{AB}=\\dfrac{3\\times10^{-3}}{2.0\\times10^{-6}}\\ \\mathrm{V}=1.5\\times10^{3}\\ \\mathrm{V}$。\n第五步，看符号：正值说明 A 点电势高，静电力对正电荷做了正功，合理。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "电场中两点 $U_{AB}=-5\\ \\mathrm{V}$，它表示",
+     "choices": [
+      "A 点的电势是 $-5\\ \\mathrm{V}$",
+      "A 点的电势比 B 点高 $5\\ \\mathrm{V}$",
+      "B 点的电势比 A 点高 $5\\ \\mathrm{V}$",
+      "A、B 两点的电势都为负"
+     ],
+     "answer": 2,
+     "explain": "$U_{AB}=\\varphi_A-\\varphi_B=-5\\ \\mathrm{V}$，所以 $\\varphi_B$ 比 $\\varphi_A$ 高 $5\\ \\mathrm{V}$。电势差不能告诉我们各点电势的具体值。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "电场中 $\\varphi_A=8\\ \\mathrm{V}$，$\\varphi_B=-12\\ \\mathrm{V}$，则 $U_{AB}=$ ____ V",
+     "answer": "20",
+     "verify": "8+12",
+     "explain": "$U_{AB}=\\varphi_A-\\varphi_B=8\\ \\mathrm{V}-(-12\\ \\mathrm{V})=20\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "把电荷量为 $-2.5\\times10^{-8}\\ \\mathrm{C}$ 的点电荷从 A 点移到 B 点，$U_{AB}=40\\ \\mathrm{V}$。静电力做的功为 ____ $\\times10^{-6}\\ \\mathrm{J}$（为负时写负号）",
+     "answer": "-1",
+     "verify": "-2.5*10^-8*40/10^-6",
+     "explain": "$W_{AB}=qU_{AB}=-2.5\\times10^{-8}\\times40\\ \\mathrm{J}=-1.0\\times10^{-6}\\ \\mathrm{J}$，即克服静电力做功。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "电场中 A、B、C 三点，$U_{AB}=60\\ \\mathrm{V}$，$U_{BC}=-100\\ \\mathrm{V}$，取 C 点电势为零。则 $U_{AC}=$ ____ V，B 点的电势 $\\varphi_B=$ ____ V（为负时写负号）",
+     "answerKind": "tuple",
+     "answer": "-40,-100",
+     "verify": [
+      "60-100",
+      "-100"
+     ],
+     "explain": "$U_{AC}=U_{AB}+U_{BC}=-40\\ \\mathrm{V}$；$U_{BC}=\\varphi_B-\\varphi_C$，$\\varphi_C=0$，得 $\\varphi_B=-100\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，虚线是某电场中的三个等势面，电势分别为 $10\\ \\mathrm{V}$、$20\\ \\mathrm{V}$、$30\\ \\mathrm{V}$。把一个电子沿图中曲线从 a 移到 b，静电力对它做的功为",
+     "choices": [
+      "$-20\\ \\mathrm{eV}$",
+      "$20\\ \\mathrm{eV}$",
+      "$-30\\ \\mathrm{eV}$",
+      "$40\\ \\mathrm{eV}$"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">10 V</text><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 V</text><line x1=\"240\" y1=\"24\" x2=\"240\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"240\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">30 V</text><polyline points=\"80,130 83.5,121.1 87.2,112.8 91.2,105.2 95.6,98.1 100.1,91.5 105,85.6 110.1,80.3 115.6,75.6 121.2,71.4 127.2,67.8 133.5,64.9 140,62.5 146.8,60.7 153.9,59.5 161.2,58.9 168.9,58.9 176.8,59.5 185,60.6 193.5,62.4 202.2,64.7 211.2,67.7 220.6,71.2 230.1,75.3 240,80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"144,61.3 136,60.7 137.8,66.3\" fill=\"#1d2320\"/><circle cx=\"80\" cy=\"130\" r=\"3\" fill=\"#1d2320\"/><text x=\"70\" y=\"134\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><circle cx=\"240\" cy=\"80\" r=\"3\" fill=\"#1d2320\"/><text x=\"250\" y=\"84\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text></svg>",
+     "explain": "做功与路径形状无关，$W_{ab}=qU_{ab}=(-e)\\times(10-30)\\ \\mathrm{V}=20\\ \\mathrm{eV}$。电子移向高电势处，静电力做正功。"
+    },
+    {
+     "id": "q6",
+     "type": "judge",
+     "difficulty": 2,
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "$W_{AB}=qU_{AB}$ 只适用于匀强电场",
+      "两点间的电势差与零电势点的选取无关",
+      "电子从低电势处移到高电势处，电势能减小",
+      "$1\\ \\mathrm{eV}$ 是电压的单位"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "$W=qU$ 对任何静电场都成立。电势差是两点电势之差，零点选在哪里都一样。电子伏是能量单位，$1\\ \\mathrm{eV}=1.6\\times10^{-19}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "某次闪电前，云与地面间的电势差约为 $2.0\\times10^{8}\\ \\mathrm{V}$，闪电过程中通过空气转移的电荷量约为 $20\\ \\mathrm{C}$，设电势差近似不变。静电力做功约 ____ $\\times10^{9}\\ \\mathrm{J}$，相当于 ____ $\\times10^{3}\\ \\mathrm{kW\\cdot h}$ 的电能（结果都保留两位有效数字，$1\\ \\mathrm{kW\\cdot h}=3.6\\times10^{6}\\ \\mathrm{J}$）",
+     "answerKind": "tuple",
+     "answer": "4,1.1",
+     "verify": [
+      "20*2*10^8/10^9",
+      "20*2*10^8/(3.6*10^6)/10^3"
+     ],
+     "sig": 2,
+     "explain": "$W=qU=20\\times2.0\\times10^{8}\\ \\mathrm{J}=4.0\\times10^{9}\\ \\mathrm{J}$，除以 $3.6\\times10^{6}$ 得约 $1.1\\times10^{3}\\ \\mathrm{kW\\cdot h}$。能量不小，但在不到一秒内释放，难以利用。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，粗糙绝缘水平面上 A、B、C 三点在一条直线上，$AB=BC=0.5\\ \\mathrm{m}$，空间有沿该直线方向的电场，各处场强不一定相同。质量 $m=0.02\\ \\mathrm{kg}$、电荷量 $q=+1.0\\times10^{-5}\\ \\mathrm{C}$ 的小物块从 A 点由静止释放，到 B 点时速度为 $2\\ \\mathrm{m/s}$，到 C 点时速度恰好为零。物块与水平面间的动摩擦因数为 $0.2$，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) A、B 两点的电势差 $U_{AB}=$ ____ V",
+       "answer": "6000",
+       "verify": "(0.5*0.02*2^2+0.2*0.02*10*0.5)/10^-5",
+       "explain": "$qU_{AB}-\\mu mgx_1=\\dfrac12mv_B^2$，$\\mu mgx_1=0.02\\ \\mathrm{J}$，$\\dfrac12mv_B^2=0.04\\ \\mathrm{J}$，$U_{AB}=\\dfrac{0.06}{1.0\\times10^{-5}}\\ \\mathrm{V}=6000\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) B、C 两点的电势差 $U_{BC}=$ ____ V（为负时写负号）",
+       "answer": "-2000",
+       "verify": "(0.2*0.02*10*0.5-0.5*0.02*2^2)/10^-5",
+       "explain": "$qU_{BC}-\\mu mgx_2=0-\\dfrac12mv_B^2$，$qU_{BC}=0.02\\ \\mathrm{J}-0.04\\ \\mathrm{J}=-0.02\\ \\mathrm{J}$，$U_{BC}=-2000\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 从 A 到 C，物块的电势能减少了 ____ J",
+       "answer": "0.04",
+       "verify": "10^-5*(6000-2000)",
+       "explain": "$U_{AC}=U_{AB}+U_{BC}=4000\\ \\mathrm{V}$，静电力做功 $W_{AC}=qU_{AC}=0.04\\ \\mathrm{J}$，电势能减少 $0.04\\ \\mathrm{J}$，恰好等于全程克服摩擦力做的功。"
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"130\" x2=\"19\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"33\" y1=\"130\" x2=\"28\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"42\" y1=\"130\" x2=\"37\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"51\" y1=\"130\" x2=\"46\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"130\" x2=\"55\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"69\" y1=\"130\" x2=\"64\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"78\" y1=\"130\" x2=\"73\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"87\" y1=\"130\" x2=\"82\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"96\" y1=\"130\" x2=\"91\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"105\" y1=\"130\" x2=\"100\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"114\" y1=\"130\" x2=\"109\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"123\" y1=\"130\" x2=\"118\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"132\" y1=\"130\" x2=\"127\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"141\" y1=\"130\" x2=\"136\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"130\" x2=\"145\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"159\" y1=\"130\" x2=\"154\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"168\" y1=\"130\" x2=\"163\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"177\" y1=\"130\" x2=\"172\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"186\" y1=\"130\" x2=\"181\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"195\" y1=\"130\" x2=\"190\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"130\" x2=\"199\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"213\" y1=\"130\" x2=\"208\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"222\" y1=\"130\" x2=\"217\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"231\" y1=\"130\" x2=\"226\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"240\" y1=\"130\" x2=\"235\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"249\" y1=\"130\" x2=\"244\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"258\" y1=\"130\" x2=\"253\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"267\" y1=\"130\" x2=\"262\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"276\" y1=\"130\" x2=\"271\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"285\" y1=\"130\" x2=\"280\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"294\" y1=\"130\" x2=\"289\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"50\" y=\"112\" width=\"20\" height=\"18\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"60\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"160\" cy=\"130\" r=\"3\" fill=\"#1d2320\"/><text x=\"160\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"260\" cy=\"130\" r=\"3\" fill=\"#1d2320\"/><text x=\"260\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"140\" x2=\"260\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"162\" x2=\"67\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"61,162 68.4,165 68.4,159\" fill=\"#1d2320\"/><line x1=\"134\" y1=\"162\" x2=\"153\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"159,162 151.6,159 151.6,165\" fill=\"#1d2320\"/><text x=\"110\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.5 m</text><line x1=\"186\" y1=\"162\" x2=\"167\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"161,162 168.4,165 168.4,159\" fill=\"#1d2320\"/><line x1=\"234\" y1=\"162\" x2=\"253\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"259,162 251.6,159 251.6,165\" fill=\"#1d2320\"/><text x=\"210\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.5 m</text></svg>",
+     "explain": "场强未知且可能变化，不能用力乘位移求静电力的功，要用动能定理把 $qU$ 解出来。"
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图，a、b、c、d 是某电场中的四个等势面，相邻等势面间的电势差相等，c 的电势为零。一个质子沿直线依次穿过它们，经过 a 时动能为 $18\\ \\mathrm{eV}$，从 a 到 d 动能减少 $9\\ \\mathrm{eV}$，只受静电力。下列说法正确的是",
+     "choices": [
+      "等势面 a 的电势为 $6\\ \\mathrm{V}$",
+      "质子经过 c 时的动能为 $12\\ \\mathrm{eV}$",
+      "质子经过 b 时的电势能为 $3\\ \\mathrm{eV}$",
+      "质子经过 d 时的速度是经过 a 时的一半"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"24\" x2=\"70\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><line x1=\"190\" y1=\"24\" x2=\"190\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text><line x1=\"250\" y1=\"24\" x2=\"250\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"250\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">d</text><line x1=\"30\" y1=\"100\" x2=\"294\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"300,100 292.6,97 292.6,103\" fill=\"#1d2320\"/><text x=\"40\" y=\"90\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">质子</text></svg>",
+     "explain": "a 到 d 有三个间隔，每过一个动能减少 $3\\ \\mathrm{eV}$，说明质子向高电势运动，相邻电势差 $3\\ \\mathrm{V}$：$\\varphi_a=-6\\ \\mathrm{V}$，$\\varphi_b=-3\\ \\mathrm{V}$，$\\varphi_d=3\\ \\mathrm{V}$。c 处动能 $18-6=12\\ \\mathrm{eV}$。d 处动能是 a 处的一半，速度是 $\\dfrac{\\sqrt2}{2}$ 倍。"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）质子、氘核（电荷量 $e$，质量是质子的 $2$ 倍）和 $\\alpha$ 粒子（电荷量 $2e$，质量是质子的 $4$ 倍）分别由静止经过同一加速电压 $U$。加速后",
+     "choices": [
+      "$\\alpha$ 粒子的动能是质子的 $2$ 倍",
+      "三种粒子的动能相等",
+      "氘核与 $\\alpha$ 粒子的速度大小相等",
+      "质子的速度是三者中最小的"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$E_\\mathrm{k}=qU$，动能之比为 $1:1:2$。$v=\\sqrt{\\dfrac{2qU}{m}}$，由比荷决定，氘核和 $\\alpha$ 粒子比荷相同，速度相等；质子比荷最大，速度最大。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "电场中 $\\varphi_A={a:d}\\ \\mathrm{V}$，$\\varphi_B={b:d}\\ \\mathrm{V}$，则 $U_{AB}=$ ____ V（为负时写负号）",
+     "vars": {
+      "a": [
+       -20,
+       20
+      ],
+      "b": [
+       -20,
+       20
+      ]
+     },
+     "let": {
+      "t": "a-b"
+     },
+     "where": "a!=b",
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "$U_{AB}=\\varphi_A-\\varphi_B={t:d}\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "把电荷量为 $-{n:d}\\times10^{-9}\\ \\mathrm{C}$ 的点电荷从 A 移到 B，克服静电力做功 ${w:d}\\times10^{-7}\\ \\mathrm{J}$。$U_{AB}=$ ____ V（为负时写负号）",
+     "vars": {
+      "n": [
+       1,
+       8
+      ],
+      "t": {
+       "choose": [
+        50,
+        100,
+        150,
+        200,
+        300,
+        400
+       ]
+      }
+     },
+     "let": {
+      "w": "n*t/100"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$W_{AB}=-{w:d}\\times10^{-7}\\ \\mathrm{J}$，$U_{AB}=\\dfrac{W_{AB}}{q}={t:d}\\ \\mathrm{V}$，两个负号相除为正。"
+    },
+    {
+     "id": "t3",
+     "stem": "电荷量为 ${n:d}e$ 的正离子以 ${k:d}\\ \\mathrm{eV}$ 的动能进入电场，从电势 ${a:d}\\ \\mathrm{V}$ 处运动到电势 ${b:d}\\ \\mathrm{V}$ 处，只受静电力。它的动能变为 ____ eV",
+     "vars": {
+      "n": [
+       1,
+       3
+      ],
+      "k": {
+       "choose": [
+        100,
+        200,
+        300
+       ]
+      },
+      "a": {
+       "choose": [
+        20,
+        40,
+        60,
+        80
+       ]
+      },
+      "b": {
+       "choose": [
+        0,
+        -20,
+        -40,
+        30,
+        50
+       ]
+      }
+     },
+     "let": {
+      "t": "k+n*(a-b)"
+     },
+     "where": "t>0 and a!=b",
+     "answer": "t",
+     "difficulty": 3,
+     "explain": "静电力做功 $W=qU={n:d}e\\times[{a:d}-({b:d})]\\ \\mathrm{V}$，动能变为 ${t:d}\\ \\mathrm{eV}$。"
+    }
+   ]
+  },
+  {
+   "id": "phba10p03",
+   "title": "电势差与电场强度的关系",
+   "prereq": [
+    "phba10p02"
+   ],
+   "keywords": [
+    "电势差与电场强度的关系 U=Ed",
+    "匀强电场 等分法",
+    "等差等势面 疏密"
+   ],
+   "lesson": "场强描述“力”，电势描述“能”，同一个电场的两种描述之间一定有联系。把电荷沿电场方向移动，功既等于 $qEd$ 又等于 $qU$，由此得到\n\n**匀强电场中：**\n$$U_{AB}=Ed,\\qquad E=\\dfrac{U}{d}$$\n$d$ 是两点**沿电场方向**的距离，单位 $\\mathrm{m}$；$E$ 的单位 $\\mathrm{V/m}$ 与 $\\mathrm{N/C}$ 相同。如果 AB 与电场方向夹角为 $\\theta$，则 $U_{AB}=E\\,l_{AB}\\cos\\theta$。\n\n**物理意义：** 场强等于沿电场方向每单位距离降低的电势；场强的方向就是电势降低最快的方向。\n\n**在非匀强电场中**不能直接计算，但可以定性判断：电势差相等的等势面，越密的地方场强越大。\n\n**匀强电场的两个推论：** 沿任意一条直线，电势均匀变化，线段中点的电势等于两端电势的平均值；两条平行且相等的线段，两端的电势差相等。用它们可以找等势线，进而画出电场方向。\n\n**例** 匀强电场平行于纸面，A、B 相距 $4\\ \\mathrm{cm}$，$\\varphi_A=10\\ \\mathrm{V}$，$\\varphi_B=2\\ \\mathrm{V}$，C 在 AB 的中垂线上，$\\varphi_C=6\\ \\mathrm{V}$。求场强。\n\n解：AB 中点 D 的电势为 $\\dfrac{10+2}{2}\\ \\mathrm{V}=6\\ \\mathrm{V}$，与 C 相等，所以 CD 是等势线，场强方向垂直于 CD，即沿 AB，由 A 指向 B。\n$E=\\dfrac{U_{AB}}{d}=\\dfrac{8}{0.04}\\ \\mathrm{V/m}=200\\ \\mathrm{V/m}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电势图线的斜率就是场强",
+     "body": "横轴 $x$ 是沿电场方向的距离（cm），纵轴是电势（V），滑块 $k$ 表示每厘米降低多少伏，也就是场强。先令 $k=2$，拖动图线上的点，每向右 $1\\ \\mathrm{cm}$，电势降 $2\\ \\mathrm{V}$。把 $k$ 拖大，直线变陡，同样的距离电势差更大；把 $k$ 拖到 $0$，图线变平，场强为零，各点电势相等。整条图线能碰到 $0$，甚至降到负值，但斜率不变，因为场强由“变化的快慢”决定，和电势本身的值无关。结论：$E=\\dfrac Ud$，场强看的是电势降低得有多快。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "10-k*x"
+       }
+      ],
+      "params": {
+       "k": [
+        0,
+        4,
+        0.5,
+        2
+       ]
+      },
+      "x": [
+       0,
+       8
+      ],
+      "y": [
+       -12,
+       12
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "匀强电场中，沿电场方向每前进 $2\\ \\mathrm{cm}$，电势降低 $6\\ \\mathrm{V}$。场强大小为 ____ V/m",
+      "answer": "300",
+      "verify": "6/0.02",
+      "explain": "$E=\\dfrac Ud=\\dfrac{6}{0.02}\\ \\mathrm{V/m}=300\\ \\mathrm{V/m}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：$d$ 不是两点间的距离",
+     "body": "题目：匀强电场场强 $100\\ \\mathrm{V/m}$，A、B 相距 $10\\ \\mathrm{cm}$，连线与电场方向成 $60^\\circ$，求 $U_{AB}$ 的大小。\n错误解法：“$U=Ed=100\\times0.1\\ \\mathrm{V}=10\\ \\mathrm{V}$。”\n错在把 A、B 的直线距离当成 $d$。$d$ 是沿电场方向的距离，也就是过 A、B 的两个等势面之间的距离，$d=0.1\\times\\cos60^\\circ\\ \\mathrm{m}=0.05\\ \\mathrm{m}$，$U=5\\ \\mathrm{V}$。\n另一个常见错误是在点电荷的电场里也用 $U=Ed$。从 a 到 b 场强在变，中点的电势并不是两端的平均值，靠近点电荷的那一半降得更多。\n用公式前先问两句：电场是匀强的吗？这段距离是沿电场方向的吗？",
+     "check": {
+      "type": "choice",
+      "stem": "匀强电场中 A、B 两点相距 $l$，连线与场强方向的夹角为 $\\theta$，场强大小为 $E$，则 $|U_{AB}|$ 等于",
+      "choices": [
+       "$El$",
+       "$El\\sin\\theta$",
+       "$\\dfrac{El}{\\cos\\theta}$",
+       "$El\\cos\\theta$"
+      ],
+      "answer": 3,
+      "explain": "沿电场方向的距离是 $l\\cos\\theta$，所以 $|U_{AB}|=El\\cos\\theta$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "拆成小步：等分法画电场线",
+     "body": "已知匀强电场中三点的电势，求场强方向，按四步做。\n例：$\\varphi_A=15\\ \\mathrm{V}$，$\\varphi_B=3\\ \\mathrm{V}$，$\\varphi_C=7\\ \\mathrm{V}$，三点不共线。\n第一步，连接电势最高和最低的两点 AB，差 $12\\ \\mathrm{V}$。\n第二步，在 AB 上找到与第三点等电势的 D。从 A 到 D 要降 $8\\ \\mathrm{V}$，占 $12\\ \\mathrm{V}$ 的 $\\dfrac23$，所以 $AD=\\dfrac23AB$。\n第三步，连 CD，这就是等势线。\n第四步，过 A 或 B 作 CD 的垂线，由高电势指向低电势，就是电场线的方向。\n要求大小，再量出 B 到 CD 的垂直距离 $d$，$E=\\dfrac{U_{CB}}{d}=\\dfrac{4\\ \\mathrm{V}}{d}$。\n原理只有一句：匀强电场中沿直线电势均匀变化。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "两块平行金属板相距 $1.5\\ \\mathrm{cm}$，加上 $300\\ \\mathrm{V}$ 的电压，板间可看成匀强电场。场强大小为 ____ $\\times10^{4}\\ \\mathrm{V/m}$",
+     "answer": "2",
+     "verify": "300/0.015/10^4",
+     "explain": "$E=\\dfrac Ud=\\dfrac{300}{1.5\\times10^{-2}}\\ \\mathrm{V/m}=2.0\\times10^{4}\\ \\mathrm{V/m}$。"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "在匀强电场中使用 $U_{AB}=Ed$ 时，$d$ 指的是",
+     "choices": [
+      "A、B 两点之间的直线距离",
+      "A、B 两点沿电场方向的距离",
+      "A 点到带电体的距离",
+      "A、B 两点沿等势面的距离"
+     ],
+     "answer": 1,
+     "explain": "只有沿电场方向移动时电势才降低，沿等势面方向电势不变，所以 $d$ 取连线在电场方向上的投影长度。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "$1\\ \\mathrm{V/m}$ 与 $1\\ \\mathrm{N/C}$ 是相同的单位",
+      "场强越大的地方，电势一定越高",
+      "沿场强方向，电势降低得最快",
+      "等差等势面越密的地方，场强越大"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "$1\\ \\mathrm{V/m}=1\\ \\mathrm{J/(C\\cdot m)}=1\\ \\mathrm{N/C}$。场强反映电势变化的快慢，与电势本身的高低没有必然联系。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "如图，匀强电场的场强大小为 $500\\ \\mathrm{V/m}$，方向水平向右。A、B 两点相距 $10\\ \\mathrm{cm}$，连线与电场方向成 $60^\\circ$ 角。$U_{AB}=$ ____ V",
+     "answer": "25",
+     "verify": "500*0.1*cos(60 deg)",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"30\" x2=\"284\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"290,30 282.6,27 282.6,33\" fill=\"#1d2320\"/><line x1=\"30\" y1=\"72\" x2=\"284\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"290,72 282.6,69 282.6,75\" fill=\"#1d2320\"/><line x1=\"30\" y1=\"170\" x2=\"284\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"290,170 282.6,167 282.6,173\" fill=\"#1d2320\"/><text x=\"280\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"110\" cy=\"150\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"165\" cy=\"54.7\" r=\"3\" fill=\"#1d2320\"/><line x1=\"110\" y1=\"150\" x2=\"165\" y2=\"54.7\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"150\" x2=\"190\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"134,150 133.9,148.4 133.8,146.9 133.5,145.3 133.2,143.8 132.7,142.3 132.2,140.8 131.5,139.4 130.8,138 130,136.7 129,135.4 128,134.2 127,133 125.8,132 124.6,131 123.3,130 122,129.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"148\" y=\"141\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">60°</text><text x=\"100\" y=\"155\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"176\" y=\"56\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text></svg>",
+     "explain": "$U_{AB}=E\\,l\\cos60^\\circ=500\\times0.10\\times0.5\\ \\mathrm{V}=25\\ \\mathrm{V}$。B 在电场方向的下游，A 点电势高，$U_{AB}$ 为正。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，a、b 是正点电荷产生的一条电场线上的两点，c 是 a、b 的中点，$\\varphi_a=30\\ \\mathrm{V}$，$\\varphi_b=10\\ \\mathrm{V}$。c 点的电势",
+     "choices": [
+      "等于 $20\\ \\mathrm{V}$",
+      "大于 $20\\ \\mathrm{V}$",
+      "小于 $20\\ \\mathrm{V}$",
+      "条件不足，无法判断"
+     ],
+     "answer": 2,
+     "svg": "<svg viewBox=\"0 0 320 160\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"100\" x2=\"289\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"295,100 287.6,97 287.6,103\" fill=\"#1d2320\"/><circle cx=\"80\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"80\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"160\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text><text x=\"240\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><circle cx=\"30\" cy=\"100\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"25.5\" y1=\"100\" x2=\"34.5\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"95.5\" x2=\"30\" y2=\"104.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "离点电荷越近场强越大，ac 段的平均场强大于 cb 段，距离相等，所以 $U_{ac}>U_{cb}$。两者之和为 $20\\ \\mathrm{V}$，故 $U_{ac}>10\\ \\mathrm{V}$，$\\varphi_c<20\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "干燥空气的击穿场强约为 $3\\times10^{6}\\ \\mathrm{V/m}$。冬天手指靠近金属门把，间隙为 $2\\ \\mathrm{mm}$ 时出现火花。把间隙中的电场看成匀强电场，手指与门把间的电压约为 ____ kV",
+     "answer": "6",
+     "verify": "3*10^6*2*10^-3/10^3",
+     "explain": "$U=Ed=3\\times10^{6}\\times2\\times10^{-3}\\ \\mathrm{V}=6\\times10^{3}\\ \\mathrm{V}=6\\ \\mathrm{kV}$。电压虽高，但电荷量很小，放电时间极短，所以一般不会伤人。"
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "difficulty": 2,
+     "stem": "（多选）某神经细胞静息时，细胞膜内侧比外侧电势低 $70\\ \\mathrm{mV}$，膜厚约 $7\\ \\mathrm{nm}$，膜内的电场可看成匀强电场。下列说法正确的是",
+     "choices": [
+      "膜内场强的大小约为 $1\\times10^{7}\\ \\mathrm{V/m}$",
+      "膜内场强的方向由外侧指向内侧",
+      "钾离子 $\\mathrm{K^+}$ 由内侧移到外侧，静电力做负功",
+      "氯离子 $\\mathrm{Cl^-}$ 在内侧的电势能比在外侧小"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$E=\\dfrac Ud=\\dfrac{70\\times10^{-3}}{7\\times10^{-9}}\\ \\mathrm{V/m}=1\\times10^{7}\\ \\mathrm{V/m}$，由高电势的外侧指向内侧。正离子移向高电势处，静电力做负功；负离子在低电势的内侧电势能较大。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，边长为 $10\\ \\mathrm{cm}$ 的正方形 abcd 处在匀强电场中，电场方向与正方形平面平行。已知 $\\varphi_a=20\\ \\mathrm{V}$，$\\varphi_b=4\\ \\mathrm{V}$，$\\varphi_d=8\\ \\mathrm{V}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) c 点的电势为 ____ V（为负时写负号）",
+       "answer": "-8",
+       "verify": "4+8-20",
+       "explain": "ab 与 dc 平行且相等，$U_{ab}=U_{dc}$，$\\varphi_c=\\varphi_d-(\\varphi_a-\\varphi_b)=8\\ \\mathrm{V}-16\\ \\mathrm{V}=-8\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 场强的大小为 ____ V/m",
+       "answer": "200",
+       "verify": "sqrt((16/0.1)^2+(12/0.1)^2)",
+       "explain": "沿 ab 方向的分量 $E_x=\\dfrac{16}{0.1}\\ \\mathrm{V/m}=160\\ \\mathrm{V/m}$，沿 ad 方向的分量 $E_y=\\dfrac{12}{0.1}\\ \\mathrm{V/m}=120\\ \\mathrm{V/m}$，$E=\\sqrt{160^2+120^2}\\ \\mathrm{V/m}=200\\ \\mathrm{V/m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 一个电子从 b 点移到 d 点，静电力做功 ____ eV",
+       "answer": "4",
+       "verify": "-(4-8)",
+       "explain": "$W_{bd}=qU_{bd}=(-e)\\times(4-8)\\ \\mathrm{V}=4\\ \\mathrm{eV}$。"
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"100\" y=\"36\" width=\"130\" height=\"130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"176\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><text x=\"240\" y=\"176\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><text x=\"240\" y=\"36\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">c</text><text x=\"90\" y=\"36\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">d</text><text x=\"165\" y=\"184\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10 cm</text><circle cx=\"100\" cy=\"166\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"230\" cy=\"166\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"230\" cy=\"36\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"100\" cy=\"36\" r=\"3\" fill=\"#1d2320\"/></svg>",
+     "explain": "匀强电场中，平行且相等的线段两端电势差相等。求场强时可以沿两条互相垂直的边分解，再合成，不必去找等势线。"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "如图，匀强电场的场强大小为 $400\\ \\mathrm{V/m}$，方向水平向右，与圆平面平行。圆的半径为 $5\\ \\mathrm{cm}$，直径 ab 与电场方向成 $37^\\circ$ 角，$\\cos37^\\circ=0.8$。$U_{ab}=$ ____ V，圆周上电势最高点与最低点的电势差为 ____ V",
+     "answerKind": "tuple",
+     "answer": "32,40",
+     "verify": [
+      "400*0.1*0.8",
+      "400*0.1"
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"100\" r=\"70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"24\" x2=\"290\" y2=\"24\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"296,24 288.6,21 288.6,27\" fill=\"#7a827d\"/><line x1=\"24\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"296,100 288.6,97 288.6,103\" fill=\"#7a827d\"/><line x1=\"24\" y1=\"176\" x2=\"290\" y2=\"176\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"296,176 288.6,173 288.6,179\" fill=\"#7a827d\"/><text x=\"290\" y=\"16\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"104.1\" y1=\"142.1\" x2=\"215.9\" y2=\"57.9\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"104.1\" cy=\"142.1\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"215.9\" cy=\"57.9\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"94.1\" y=\"154.1\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><text x=\"223.9\" y=\"53.9\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><text x=\"158\" y=\"92\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><polyline points=\"186,100 186,99 185.9,97.9 185.8,96.9 185.7,95.8 185.5,94.8 185.2,93.8 185,92.8 184.7,91.8 184.3,90.8 183.9,89.8 183.5,88.8 183,87.9 182.5,87 182,86.1 181.4,85.2 180.8,84.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"198\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text></svg>",
+     "explain": "$U_{ab}=E\\cdot2R\\cos37^\\circ=400\\times0.10\\times0.8\\ \\mathrm{V}=32\\ \\mathrm{V}$。电势最高、最低的点是平行于电场的那条直径的两端，电势差 $E\\cdot2R=40\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图，正六边形 ABCDEF 处在平行于其平面的匀强电场中，$\\varphi_A=2\\ \\mathrm{V}$，$\\varphi_B=6\\ \\mathrm{V}$，$\\varphi_C=10\\ \\mathrm{V}$。下列说法正确的是",
+     "choices": [
+      "D 点的电势为 $14\\ \\mathrm{V}$",
+      "E 点的电势为 $6\\ \\mathrm{V}$",
+      "电场方向由 A 指向 C，与 AC 平行",
+      "F 点的电势为 $-2\\ \\mathrm{V}$"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"122,167.8 198,167.8 236,102 198,36.2 122,36.2 84,102\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"122\" cy=\"167.8\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"198\" cy=\"167.8\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"236\" cy=\"102\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"198\" cy=\"36.2\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"122\" cy=\"36.2\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"84\" cy=\"102\" r=\"3\" fill=\"#1d2320\"/><text x=\"114\" y=\"186.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"206\" y=\"186.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"252\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"206\" y=\"27.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><text x=\"114\" y=\"27.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><text x=\"68\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text></svg>",
+     "explain": "AC 中点电势为 $6\\ \\mathrm{V}$，与 B 相等，所以 BE 是等势线，$\\varphi_E=6\\ \\mathrm{V}$。AF、CD 都与 BE 平行，也是等势线，$\\varphi_F=2\\ \\mathrm{V}$，$\\varphi_D=10\\ \\mathrm{V}$。电场垂直于 BE，由高电势指向低电势，即由 C 指向 A。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "平行金属板间的匀强电场，两板电压为 ${U:d}\\ \\mathrm{V}$，相距 ${d:d}\\ \\mathrm{cm}$。板间场强大小为 ____ $\\times10^{3}\\ \\mathrm{V/m}$",
+     "vars": {
+      "d": {
+       "choose": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "t": [
+       2,
+       20
+      ]
+     },
+     "let": {
+      "U": "t*d*10"
+     },
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "$E=\\dfrac Ud=\\dfrac{{U:d}}{{d:d}\\times10^{-2}}\\ \\mathrm{V/m}={t:d}\\times10^{3}\\ \\mathrm{V/m}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "匀强电场中 A、B 两点相距 ${l:d}\\ \\mathrm{cm}$，连线与场强方向成 $60^\\circ$ 角，$U_{AB}={U:d}\\ \\mathrm{V}$。场强大小为 ____ V/m",
+     "vars": {
+      "l": {
+       "choose": [
+        4,
+        5,
+        8,
+        10,
+        20
+       ]
+      },
+      "t": {
+       "choose": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600
+       ]
+      }
+     },
+     "let": {
+      "U": "t*l/200"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "沿电场方向的距离 $d=l\\cos60^\\circ$，$E=\\dfrac{U_{AB}}{l\\cos60^\\circ}={t:d}\\ \\mathrm{V/m}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "匀强电场中，线段 AB 被 C 点分成 $AC:CB={m:d}:{n:d}$，$\\varphi_A={a:d}\\ \\mathrm{V}$，$\\varphi_B={b:d}\\ \\mathrm{V}$。C 点的电势为 ____ V",
+     "vars": {
+      "m": [
+       1,
+       4
+      ],
+      "n": [
+       1,
+       4
+      ],
+      "b": [
+       -10,
+       10
+      ],
+      "s": {
+       "choose": [
+        -4,
+        -3,
+        -2,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "a": "b+s*(m+n)",
+      "t": "a-s*m"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "沿直线电势均匀变化，$\\varphi_C=\\varphi_A-\\dfrac{{m:d}}{{m:d}+{n:d}}(\\varphi_A-\\varphi_B)={t:d}\\ \\mathrm{V}$。"
+    }
+   ]
+  },
+  {
+   "id": "phba10p04",
+   "title": "电容器的电容",
+   "prereq": [
+    "phba10p03"
+   ],
+   "keywords": [
+    "电容器 电容",
+    "平行板电容器 动态分析",
+    "观察电容器的充放电 实验"
+   ],
+   "lesson": "两块靠近而彼此绝缘的导体就是一个电容器，它能储存电荷和电能。手机触摸屏、相机闪光灯、汽车安全气囊的传感器都用到它。\n\n**电容：** \n$$C=\\dfrac QU$$\n$Q$ 是一个极板所带电荷量的绝对值，$U$ 是两板间的电压。单位是法拉，$1\\ \\mathrm{F}=10^{6}\\ \\mathrm{\\mu F}=10^{12}\\ \\mathrm{pF}$。$C$ 由电容器本身的构造决定，与是否带电无关。\n\n**平行板电容器：**\n$$C=\\dfrac{\\varepsilon_\\mathrm{r}S}{4\\pi kd}$$\n$S$ 是正对面积，$d$ 是板间距离，$\\varepsilon_\\mathrm{r}$ 是电介质的相对介电常数。\n\n**动态分析先看连接：** 始终接着电源，$U$ 不变；充电后断开电源，$Q$ 不变。再依次判断 $C$、$Q$（或 $U$）、$E=\\dfrac Ud$。\n\n**充放电实验：** 充电、放电时电流都是先大后小，最后为零。$I$-$t$ 图线与时间轴所围的面积等于电荷量 $Q$，除以充电后的电压就得到电容。\n\n**例** 平行板电容器充电后断开电源，把板间距离拉大到原来的 $2$ 倍，板间电压和场强怎样变？\n\n解：断开电源，$Q$ 不变。$C\\propto\\dfrac1d$，$C$ 变为 $\\dfrac12$，由 $U=\\dfrac QC$，电压变为 $2$ 倍。\n$E=\\dfrac Ud=\\dfrac{Q}{Cd}=\\dfrac{4\\pi kQ}{\\varepsilon_\\mathrm{r}S}$，与 $d$ 无关，场强不变。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：接着电源和断开电源大不一样",
+     "body": "先让电容器接着电源，拖大板间距离 $d$，你会看到电压 $U$ 不变，电容 $C$ 和电荷量 $Q$ 都减小，场强 $E$ 也减小，多余的电荷流回了电源。再切换到断开电源，同样拖大 $d$，这回 $Q$ 一动不动，$C$ 减小，$U$ 反而升高，而场强 $E$ 保持不变。因为断开后电荷无处可去，板上的电荷密度没变，电场线的疏密就不变。再试着减小正对面积 $S$，断开状态下 $E$ 会增大，因为同样的电荷挤在更小的面积上。结论：先看接没接电源，再定哪个量不变。",
+     "explore": {
+      "kind": "capacitor",
+      "S": 1,
+      "d": 2,
+      "er": 1,
+      "on": true
+     },
+     "check": {
+      "type": "choice",
+      "stem": "平行板电容器充电后与电源断开，只把两板间的距离减小，板间的场强",
+      "choices": [
+       "增大",
+       "减小",
+       "不变",
+       "先增后减"
+      ],
+      "answer": 2,
+      "explain": "$Q$、$S$ 不变，$E=\\dfrac{4\\pi kQ}{\\varepsilon_\\mathrm{r}S}$ 与 $d$ 无关。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：把 $C=\\dfrac QU$ 当成决定式",
+     "body": "有同学说：“由 $C=\\dfrac QU$，电容器不带电时 $Q=0$，所以 $C=0$；电压加倍，电容减半。”\n错在把定义式当成决定式。电压加倍时，电荷量也加倍，比值不变；不带电的电容器仍然有电容，就像空杯子也有容积。真正决定 $C$ 的是 $\\varepsilon_\\mathrm{r}$、$S$、$d$。\n做动态分析时另一处常错：没有分清接电源还是断电源，就直接套“$d$ 增大，$E=\\dfrac Ud$ 减小”。如果已经断开电源，$U$ 会随 $d$ 一起变大，$E$ 其实不变。\n建议每次都先在草稿上写一行：“接电源，$U$ 不变”或“断电源，$Q$ 不变”，再往下推。",
+     "check": {
+      "type": "fill",
+      "stem": "某电容器带电荷量 $4.0\\times10^{-6}\\ \\mathrm{C}$ 时电压为 $2\\ \\mathrm{V}$。把电压升到 $6\\ \\mathrm{V}$，它的电容为 ____ $\\mathrm{\\mu F}$",
+      "answer": "2",
+      "verify": "4*10^-6/2*10^6",
+      "explain": "$C=\\dfrac QU=2\\ \\mathrm{\\mu F}$，电压变化时电容不变。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "拆成小步：从 $I$-$t$ 图求电容",
+     "body": "用电流传感器记录充电电流，得到一条下降的曲线，求电容分四步。\n第一步，算一小格代表多少电荷。例：横向一格 $0.5\\ \\mathrm{s}$，纵向一格 $0.1\\ \\mathrm{mA}$，一格就是 $0.1\\times10^{-3}\\times0.5\\ \\mathrm{C}=5\\times10^{-5}\\ \\mathrm{C}$。\n第二步，数曲线下的格子，大于半格算一格，不足半格舍去。例如数得 $40$ 格。\n第三步，求总电荷量，$Q=40\\times5\\times10^{-5}\\ \\mathrm{C}=2\\times10^{-3}\\ \\mathrm{C}$。\n第四步，除以充电结束时的电压。若为 $5\\ \\mathrm{V}$，$C=\\dfrac QU=4\\times10^{-4}\\ \\mathrm{F}=400\\ \\mathrm{\\mu F}$。\n为什么面积就是电荷量？把时间切成许多小段，每段 $\\Delta q=I\\Delta t$，是一个窄长方形的面积，加起来就是总面积。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "关于电容器的电容 $C=\\dfrac QU$，下列说法正确的是",
+     "choices": [
+      "电容器带电越多，电容越大",
+      "两板间电压越高，电容越小",
+      "电容由电容器自身构造决定",
+      "不带电的电容器，电容为零"
+     ],
+     "answer": 2,
+     "explain": "$C=\\dfrac QU$ 是比值定义，$Q$ 与 $U$ 成正比，比值不变。电容只取决于极板的形状、大小、距离和电介质。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "相机闪光灯用的电容器，电容为 $200\\ \\mathrm{\\mu F}$，充电到 $300\\ \\mathrm{V}$。它储存的电荷量为 ____ C",
+     "answer": "0.06",
+     "verify": "200*10^-6*300",
+     "explain": "$Q=CU=200\\times10^{-6}\\times300\\ \\mathrm{C}=0.06\\ \\mathrm{C}$。闪光时这些电荷在约千分之一秒内放完，电流很大。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "关于平行板电容器，判断下列说法是否正确。",
+     "statements": [
+      "只增大两板的正对面积，电容增大",
+      "只增大两板间的距离，电容增大",
+      "两板间插入绝缘的电介质板，电容增大",
+      "一个极板带 $+Q$，另一个极板带 $-Q$，电容器的电荷量是 $2Q$"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "由 $C=\\dfrac{\\varepsilon_\\mathrm{r}S}{4\\pi kd}$ 可判断前三句。电容器的电荷量指一个极板电荷量的绝对值，是 $Q$。"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，平行板电容器始终与电压恒定的电源相连。现把 N 板向上平移一小段距离，则",
+     "choices": [
+      "电容不变，极板电荷量不变",
+      "电容增大，极板电荷量不变",
+      "电容减小，板间场强减小",
+      "电容增大，板间场强增大"
+     ],
+     "answer": 3,
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"95\" x2=\"104\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"83\" y1=\"105\" x2=\"97\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"90\" y1=\"105\" x2=\"90\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"220\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"125\" x2=\"220\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"85\" x2=\"270\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"170\" y1=\"125\" x2=\"270\" y2=\"125\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><text x=\"280\" y=\"90\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"280\" y=\"130\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><text x=\"62\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">U</text></svg>",
+     "explain": "$d$ 减小，$C$ 增大。接着电源，$U$ 不变，$Q=CU$ 增大，$E=\\dfrac Ud$ 增大。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，平行板电容器充电后与电源断开，A 板接地，B 板与静电计的金属球相连，静电计指针张开一定角度，反映两板间的电压。现把一块绝缘的玻璃板插入两板之间，指针的张角将",
+     "choices": [
+      "变大",
+      "变小",
+      "不变",
+      "先变大后变小"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"80\" y1=\"36\" x2=\"80\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"112\" y1=\"36\" x2=\"112\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><text x=\"80\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"112\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"112\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"80\" x2=\"150\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"34\" x2=\"220\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"220\" y1=\"34\" x2=\"220\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"95\" r=\"44\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"70\" x2=\"244\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"139\" x2=\"220\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"198\" y1=\"160\" x2=\"242\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"274\" y=\"100\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">静电计</text><line x1=\"80\" y1=\"80\" x2=\"46\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"46\" y1=\"80\" x2=\"46\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"32\" y1=\"150\" x2=\"62\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"150\" x2=\"31\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"45\" y1=\"150\" x2=\"40\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"54\" y1=\"150\" x2=\"49\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "explain": "断开电源后 $Q$ 不变。插入玻璃板，$\\varepsilon_\\mathrm{r}$ 增大，$C$ 增大，由 $U=\\dfrac QC$，电压减小，张角变小。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "如图是某电容器充电时电流随时间变化的图线，横轴每小格 $0.5\\ \\mathrm{s}$，纵轴每小格 $0.2\\ \\mathrm{mA}$，图线与坐标轴所围的面积约为 $32$ 个小格。充电完成后电容器两端的电压为 $8.0\\ \\mathrm{V}$。充电的电荷量约为 ____ $\\times10^{-3}\\ \\mathrm{C}$，电容约为 ____ $\\mathrm{\\mu F}$",
+     "answerKind": "tuple",
+     "answer": "3.2,400",
+     "verify": [
+      "32*0.5*0.2*10^-3/10^-3",
+      "32*0.5*0.2*10^-3/8*10^6"
+     ],
+     "svg": "<svg viewBox=\"0 0 320 206\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"58\" y1=\"170\" x2=\"58\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"70\" y1=\"170\" x2=\"70\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"82\" y1=\"170\" x2=\"82\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"94\" y1=\"170\" x2=\"94\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"106\" y1=\"170\" x2=\"106\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"118\" y1=\"170\" x2=\"118\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"130\" y1=\"170\" x2=\"130\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"142\" y1=\"170\" x2=\"142\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"154\" y1=\"170\" x2=\"154\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"166\" y1=\"170\" x2=\"166\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"178\" y1=\"170\" x2=\"178\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"202\" y1=\"170\" x2=\"202\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"214\" y1=\"170\" x2=\"214\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"226\" y1=\"170\" x2=\"226\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"238\" y1=\"170\" x2=\"238\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"250\" y1=\"170\" x2=\"250\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"262\" y1=\"170\" x2=\"262\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"274\" y1=\"170\" x2=\"274\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"286\" y1=\"170\" x2=\"286\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"153\" x2=\"286\" y2=\"153\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"136\" x2=\"286\" y2=\"136\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"119\" x2=\"286\" y2=\"119\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"102\" x2=\"286\" y2=\"102\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"85\" x2=\"286\" y2=\"85\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"68\" x2=\"286\" y2=\"68\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"51\" x2=\"286\" y2=\"51\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><line x1=\"46\" y1=\"34\" x2=\"286\" y2=\"34\" stroke=\"#b4bab5\" stroke-width=\"0.6\"/><polyline points=\"46,34 49,42.2 52,50 55,57.3 58,64.1 61,70.5 64,76.5 67,82.2 70,87.5 73,92.5 76,97.2 79,101.6 82,105.8 85,109.7 88,113.3 91,116.7 94,120 97,123 100,125.8 103,128.5 106,131 109,133.4 112,135.6 115,137.7 118,139.7 121,141.5 124,143.2 127,144.8 130,146.4 133,147.8 136,149.1 139,150.4 142,151.6 145,152.7 148,153.8 151,154.7 154,155.7 157,156.5 160,157.4 163,158.1 166,158.8 169,159.5 172,160.1 175,160.7 178,161.3 181,161.8 184,162.3 187,162.8 190,163.2 193,163.6 196,164 199,164.4 202,164.7 205,165 208,165.3 211,165.6 214,165.9 217,166.1 220,166.4 223,166.6 226,166.8 229,167 232,167.2 235,167.3 238,167.5 241,167.7 244,167.8 247,167.9 250,168.1 253,168.2 256,168.3 259,168.4 262,168.5 265,168.6 268,168.7 271,168.7 274,168.8 277,168.9 280,169 283,169 286,169.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"46\" y1=\"170\" x2=\"298\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"304,170 296.6,167 296.6,173\" fill=\"#1d2320\"/><line x1=\"46\" y1=\"170\" x2=\"46\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"46,14 43,21.4 49,21.4\" fill=\"#1d2320\"/><text x=\"302\" y=\"187\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\"></text><text x=\"53\" y=\"23\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">I / mA</text><text x=\"94\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"142\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"190\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"238\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"286\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"312\" y=\"200\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t / s</text><text x=\"41\" y=\"140\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"41\" y=\"106\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.8</text><text x=\"41\" y=\"72\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1.2</text><text x=\"41\" y=\"38\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1.6</text><text x=\"41\" y=\"182\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "explain": "每小格代表 $0.2\\times10^{-3}\\times0.5\\ \\mathrm{C}=1\\times10^{-4}\\ \\mathrm{C}$，$Q=32\\times10^{-4}\\ \\mathrm{C}=3.2\\times10^{-3}\\ \\mathrm{C}$，$C=\\dfrac QU=\\dfrac{3.2\\times10^{-3}}{8.0}\\ \\mathrm{F}=400\\ \\mathrm{\\mu F}$。"
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "用电流传感器、单刀双掷开关等器材测量电容器的电容。请排出合理的实验顺序（有一步是多余的）。",
+     "steps": [
+      "按电路图连接器材，开关先断开",
+      "开关接充电一侧，记录电流随时间的变化",
+      "电流减到零后，用电压表测电容器两端电压",
+      "由 $I$-$t$ 图线所围面积求出电荷量 $Q$",
+      "由 $C=\\dfrac QU$ 算出电容",
+      "充电刚开始、电流最大时读出电压作为 $U$"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "必须等充电结束、电流为零时再测电压，这时的 $U$ 才与面积求出的总电荷量 $Q$ 对应。刚开始充电时电容器两端电压接近零。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "用如图电路观察电容器的充电和放电，电源电动势 $E=6.0\\ \\mathrm{V}$，内阻不计，A 为电流传感器（电阻不计），$R$、$R^{\\prime}$ 是定值电阻。电容器原来不带电。先把开关 S 接 1，测得刚接通时电流为 $3.0\\ \\mathrm{mA}$，之后电流逐渐减小到零，$I$-$t$ 图线与时间轴围成的面积对应电荷量 $2.4\\times10^{-3}\\ \\mathrm{C}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 电阻 $R$ 的阻值为 ____ $\\mathrm{k\\Omega}$",
+       "answer": "2",
+       "verify": "6/(3*10^-3)/10^3",
+       "explain": "刚接通时电容器两端电压为零，电源电压全部加在 $R$ 上，$R=\\dfrac{6.0}{3.0\\times10^{-3}}\\ \\Omega=2.0\\ \\mathrm{k\\Omega}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 电容器的电容为 ____ $\\mathrm{\\mu F}$",
+       "answer": "400",
+       "verify": "2.4*10^-3/6*10^6",
+       "explain": "充电结束时电流为零，电容器电压等于电源电动势，$C=\\dfrac QU=\\dfrac{2.4\\times10^{-3}}{6.0}\\ \\mathrm{F}=400\\ \\mathrm{\\mu F}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若只把 $R$ 换成阻值更大的电阻，重新充电，得到的 $I$-$t$ 图线与原来相比",
+       "choices": [
+        "起始电流较小，所围面积不变",
+        "起始电流较小，所围面积较小",
+        "起始电流不变，所围面积不变",
+        "起始电流较大，所围面积较大"
+       ],
+       "answer": 0,
+       "explain": "起始电流 $\\dfrac ER$ 变小；充电结束时的电压仍为 $E$，$Q=CE$ 不变，面积不变，只是充电时间变长。"
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"46\" y1=\"95\" x2=\"74\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"53\" y1=\"105\" x2=\"67\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"60\" y1=\"105\" x2=\"60\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"165\" x2=\"270\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"40\" x2=\"85\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"85\" y=\"33\" width=\"40\" height=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text><line x1=\"125\" y1=\"40\" x2=\"142\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"142\" cy=\"40\" r=\"3\" fill=\"#1d2320\"/><text x=\"142\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"165\" y1=\"62\" x2=\"146\" y2=\"43\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"64\" r=\"3\" fill=\"#1d2320\"/><text x=\"152\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><circle cx=\"188\" cy=\"40\" r=\"3\" fill=\"#1d2320\"/><text x=\"188\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"188\" y1=\"40\" x2=\"270\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"40\" x2=\"270\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"263\" y=\"80\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R′</text><line x1=\"270\" y1=\"120\" x2=\"270\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"64\" x2=\"165\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"95\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"165\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><line x1=\"165\" y1=\"106\" x2=\"165\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"149\" y1=\"128\" x2=\"181\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"149\" y1=\"138\" x2=\"181\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"165\" y1=\"138\" x2=\"165\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"188\" y=\"138\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">C</text><text x=\"38\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text></svg>",
+     "explain": "抓住两个时刻：刚接通时电容器相当于一段导线，充满后相当于断路。面积始终等于电容器得到的电荷量。"
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图是一种液面高度传感器：金属芯外包一层绝缘层，插入导电液体中，金属芯与导电液体构成电容器的两极，并与电源、灵敏电流计 G 相连。当液面缓慢上升时",
+     "choices": [
+      "电容变小，电容器放电",
+      "电容变小，电容器充电",
+      "电容变大，电容器充电",
+      "电容变大，电容器放电"
+     ],
+     "answer": 2,
+     "svg": "<svg viewBox=\"0 0 330 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"150\" y1=\"165\" x2=\"260\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"151\" y1=\"98\" x2=\"196\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"214\" y1=\"98\" x2=\"259\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"196\" y=\"30\" width=\"18\" height=\"122\" fill=\"#dfe3df\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"205\" y1=\"20\" x2=\"205\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"156\" y1=\"112\" x2=\"166\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"156\" y1=\"128\" x2=\"166\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"156\" y1=\"144\" x2=\"166\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"174\" y1=\"112\" x2=\"184\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"174\" y1=\"128\" x2=\"184\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"174\" y1=\"144\" x2=\"184\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220.8\" y1=\"112\" x2=\"230.8\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220.8\" y1=\"128\" x2=\"230.8\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220.8\" y1=\"144\" x2=\"230.8\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238.8\" y1=\"112\" x2=\"248.8\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238.8\" y1=\"128\" x2=\"248.8\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238.8\" y1=\"144\" x2=\"248.8\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"222\" y=\"42\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">绝缘层</text><text x=\"210\" y=\"18\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">金属芯</text><line x1=\"205\" y1=\"20\" x2=\"90\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"56\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"61\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><line x1=\"90\" y1=\"67\" x2=\"90\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"115\" x2=\"104\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"83\" y1=\"125\" x2=\"97\" y2=\"125\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"90\" y1=\"125\" x2=\"90\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"150\" x2=\"150\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"268\" y=\"104\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">导电液体</text></svg>",
+     "explain": "液面上升，金属芯与液体的正对面积增大，$C$ 增大。电容器与电源相连，$U$ 不变，$Q=CU$ 增大，电容器充电，G 中有充电电流。液面下降时电流方向相反，由此可以判断升降。"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）如图，水平放置的平行板电容器充电后与电源断开，N 板接地，一带电油滴恰好静止在 P 点。现把 M 板竖直向上平移一小段距离，电荷量保持不变。下列说法正确的是",
+     "choices": [
+      "两板间的电压增大",
+      "油滴仍保持静止",
+      "P 点的电势升高",
+      "油滴在 P 点的电势能不变"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"70\" y1=\"140\" x2=\"250\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><text x=\"262\" y=\"55\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"262\" y=\"145\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><circle cx=\"160\" cy=\"95\" r=\"4\" fill=\"#1d2320\"/><text x=\"170\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"146\" y1=\"158\" x2=\"174\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"151\" y1=\"163\" x2=\"169\" y2=\"163\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"168\" x2=\"164\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "$Q$ 不变，$E=\\dfrac{4\\pi kQ}{\\varepsilon_\\mathrm{r}S}$ 不变，油滴受力不变，仍静止。$U=Ed$ 随 $d$ 增大。P 点到接地板 N 的距离不变，$|\\varphi_P|=E\\,d_{PN}$ 不变，油滴的电势能也不变。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "电容为 ${cc:d}\\ \\mathrm{\\mu F}$ 的电容器，两端电压为 ${U:d}\\ \\mathrm{V}$。它的电荷量为 ____ $\\times10^{-6}\\ \\mathrm{C}$",
+     "vars": {
+      "cc": {
+       "choose": [
+        2,
+        4,
+        5,
+        10,
+        20,
+        47,
+        100
+       ]
+      },
+      "U": [
+       2,
+       12
+      ]
+     },
+     "let": {
+      "t": "cc*U"
+     },
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "$Q=CU={cc:d}\\times10^{-6}\\times{U:d}\\ \\mathrm{C}={t:d}\\times10^{-6}\\ \\mathrm{C}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "一个电容器的电压由 ${a:d}\\ \\mathrm{V}$ 升高到 ${b:d}\\ \\mathrm{V}$，电荷量增加了 ${q:d}\\times10^{-6}\\ \\mathrm{C}$。它的电容为 ____ $\\mathrm{\\mu F}$",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "u": [
+       1,
+       6
+      ],
+      "t": {
+       "choose": [
+        2,
+        3,
+        5,
+        10,
+        20,
+        50
+       ]
+      }
+     },
+     "let": {
+      "b": "a+u",
+      "q": "t*u"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$C=\\dfrac{\\Delta Q}{\\Delta U}=\\dfrac{{q:d}\\times10^{-6}}{{u:d}}\\ \\mathrm{F}={t:d}\\ \\mathrm{\\mu F}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "平行板电容器充电后断开电源，两板间电压为 ${U:d}\\ \\mathrm{V}$。把板间距离变为原来的 ${n:d}$ 倍，正对面积变为原来的 ${s:d}$ 倍，两板间的电压变为 ____ V",
+     "vars": {
+      "U": {
+       "choose": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ]
+      },
+      "n": {
+       "choose": [
+        2,
+        3,
+        4,
+        0.5
+       ]
+      },
+      "s": {
+       "choose": [
+        0.5,
+        0.25,
+        2
+       ]
+      }
+     },
+     "let": {
+      "t": "U*n/s"
+     },
+     "where": "n!=s",
+     "answer": "t",
+     "difficulty": 3,
+     "explain": "断开电源，$Q$ 不变。由 $C\\propto\\dfrac Sd$，$U=\\dfrac QC\\propto\\dfrac dS$，所以电压变为 ${U:d}\\times{n:d}\\div{s:d}={t:d}\\ \\mathrm{V}$。"
+    }
+   ]
+  },
+  {
+   "id": "phba10p05",
+   "title": "带电粒子在电场中的运动",
+   "prereq": [
+    "phba10p02",
+    "phba10p03"
+   ],
+   "keywords": [
+    "带电粒子在电场中的加速",
+    "带电粒子在电场中的偏转",
+    "示波管 原理"
+   ],
+   "lesson": "电视显像管、示波器、直线加速器、静电除尘器，做的都是同一件事：用电场控制带电粒子。它的规律就是牛顿定律、动能定理和平抛运动的方法。\n\n**重力要不要算：** 电子、质子、$\\alpha$ 粒子、离子等微观粒子的重力远小于静电力，一般不计；油滴、尘埃、小球一般要计，除非题目说明。\n\n**加速：** 由静止经过电压 $U_1$，\n$$qU_1=\\dfrac12mv_0^2$$\n\n**偏转：** 以 $v_0$ 垂直进入板长 $L$、间距 $d$、电压 $U_2$ 的匀强电场。沿板方向匀速，$t=\\dfrac{L}{v_0}$；垂直板方向匀加速，$a=\\dfrac{qU_2}{md}$，\n$$y=\\dfrac12at^2=\\dfrac{qU_2L^2}{2mdv_0^2},\\qquad \\tan\\theta=\\dfrac{at}{v_0}=\\dfrac{qU_2L}{mdv_0^2}$$\n能飞出的条件是侧移量不超过边界（从中线射入时 $y\\le\\dfrac d2$）。\n\n**例** 电子由静止经 $U_1=1000\\ \\mathrm{V}$ 加速后，沿中线射入板长 $L=10\\ \\mathrm{cm}$、间距 $d=4\\ \\mathrm{cm}$、电压 $U_2=80\\ \\mathrm{V}$ 的平行板。求射出时的侧移量和偏转角的正切。\n\n解：把 $mv_0^2=2eU_1$ 代入，$y=\\dfrac{U_2L^2}{4dU_1}=\\dfrac{80\\times0.10^2}{4\\times0.04\\times1000}\\ \\mathrm{m}=5\\times10^{-3}\\ \\mathrm{m}$，小于 $\\dfrac d2=2\\ \\mathrm{cm}$，能飞出。\n$\\tan\\theta=\\dfrac{U_2L}{2dU_1}=\\dfrac{80\\times0.10}{2\\times0.04\\times1000}=0.1$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：什么决定偏转的大小",
+     "body": "粒子先经 $U_1$ 加速，再进入偏转板。先把偏转电压 $U_2$ 拖大，你会看到轨迹弯得更厉害，侧移量与 $U_2$ 成正比，因为侧向的力变大了。再把加速电压 $U_1$ 拖大，轨迹反而变直，因为粒子跑得更快，在板间停留的时间更短。继续增大 $U_2$，侧移量超过板间距离的一半，粒子就打在板上飞不出去。整个过程没有出现粒子的质量和电荷量，因为 $y=\\dfrac{U_2L^2}{4dU_1}$ 里它们全消掉了。结论：偏转大小看 $\\dfrac{U_2}{U_1}$ 和板的尺寸。",
+     "explore": {
+      "kind": "deflect",
+      "U1": 500,
+      "U2": 50,
+      "L": 10,
+      "d": 4
+     },
+     "check": {
+      "type": "choice",
+      "stem": "粒子由静止经电压 $U_1$ 加速后，垂直进入偏转电场，能射出。只把 $U_1$ 变为原来的 $2$ 倍，射出时的侧移量变为原来的",
+      "choices": [
+       "$4$ 倍",
+       "$2$ 倍",
+       "$\\dfrac14$",
+       "$\\dfrac12$"
+      ],
+      "answer": 3,
+      "explain": "$y=\\dfrac{U_2L^2}{4dU_1}$，与 $U_1$ 成反比。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：先判断能不能飞出去",
+     "body": "题目：板长 $L=8\\ \\mathrm{cm}$，间距 $d=2\\ \\mathrm{cm}$，粒子沿中线射入，按公式算得在板间的侧移量 $y=\\dfrac{qU_2L^2}{2mdv_0^2}=1.6\\ \\mathrm{cm}$，问射出时的侧移量。\n错误解法：“$1.6\\ \\mathrm{cm}$。”\n错在没有和 $\\dfrac d2=1\\ \\mathrm{cm}$ 比较。$1.6\\ \\mathrm{cm}>1\\ \\mathrm{cm}$，粒子还没走到板的末端就已经打在板上，$t=\\dfrac{L}{v_0}$ 不成立。这时运动时间由竖直方向决定：$\\dfrac d2=\\dfrac12at^2$，再求它打在板上的水平位置。\n还有两个常见漏洞：偏转过程中静电力做功是 $q\\dfrac{U_2}{d}y$，不是 $qU_2$；从板边射入时，允许的侧移量是 $d$，不是 $\\dfrac d2$。",
+     "check": {
+      "type": "choice",
+      "stem": "粒子沿两板中线射入偏转电场，板间电压为 $U$，刚好从极板边缘飞出。这一过程中静电力做的功为",
+      "choices": [
+       "$qU$",
+       "$\\dfrac12qU$",
+       "$2qU$",
+       "$\\dfrac14qU$"
+      ],
+      "answer": 1,
+      "explain": "侧移量为 $\\dfrac d2$，两点间电势差为 $\\dfrac U2$，$W=\\dfrac12qU$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "讲透道理：出射方向的反向延长线过哪里",
+     "body": "粒子射出时速度方向与中线的夹角满足 $\\tan\\theta=\\dfrac{v_y}{v_0}$，侧移量 $y=\\dfrac{v_y}{2}t$，板长 $L=v_0t$。\n把出射速度反向延长，与中线交于一点，设它到板右端的距离为 $x$，则\n$$x=\\dfrac{y}{\\tan\\theta}=\\dfrac{v_yt}{2}\\cdot\\dfrac{v_0}{v_y}=\\dfrac{v_0t}{2}=\\dfrac L2$$\n所以粒子好像是从板的**中点**沿直线射出来的，与电压、电荷量、质量都无关。\n好处在于求屏上的偏移：板右端到屏的距离为 $D$，直接用相似三角形，$Y=\\left(\\dfrac L2+D\\right)\\tan\\theta$，不用分两段算。\n平抛运动也有同样的结论，因为两者都是“一个方向匀速，另一个方向从零开始匀加速”。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "示波管中，电子由静止经 $2.0\\times10^{3}\\ \\mathrm{V}$ 的电压加速。$e=1.6\\times10^{-19}\\ \\mathrm{C}$，$m_e=9.1\\times10^{-31}\\ \\mathrm{kg}$。电子获得的速度大小约为 ____ $\\times10^{7}\\ \\mathrm{m/s}$（结果保留两位有效数字）",
+     "answer": "2.7",
+     "verify": "sqrt(2*1.6*10^-19*2*10^3/(9.1*10^-31))/10^7",
+     "sig": 2,
+     "explain": "$eU=\\dfrac12m_ev^2$，$v=\\sqrt{\\dfrac{2eU}{m_e}}=\\sqrt{\\dfrac{2\\times1.6\\times10^{-19}\\times2.0\\times10^{3}}{9.1\\times10^{-31}}}\\ \\mathrm{m/s}\\approx2.7\\times10^{7}\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "研究电子在示波管的偏转电场中运动时，通常不计电子的重力，主要是因为",
+     "choices": [
+      "电子不受重力作用",
+      "电子的速度非常大",
+      "电子的重力远小于静电力",
+      "偏转电场方向是竖直的"
+     ],
+     "answer": 2,
+     "explain": "以场强 $10^{4}\\ \\mathrm{V/m}$ 为例，静电力约 $10^{-15}\\ \\mathrm{N}$，重力约 $10^{-29}\\ \\mathrm{N}$，差 $14$ 个数量级。重力存在，只是可以忽略。"
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "不计重力的带电粒子以初速度 $v_0$ 垂直于场强方向射入匀强电场。在电场中，粒子",
+     "choices": [
+      "沿初速度方向做匀速运动",
+      "做匀速圆周运动",
+      "沿场强方向做匀速运动",
+      "速度的方向保持不变"
+     ],
+     "answer": 0,
+     "explain": "粒子只受沿场强方向的恒力，沿初速度方向不受力，保持匀速；沿场强方向做初速度为零的匀加速运动，合起来是类平抛运动。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "如图，粒子由静止经 $U_1=1000\\ \\mathrm{V}$ 加速后，沿中线射入平行板间，板长 $L=8.0\\ \\mathrm{cm}$，间距 $d=2.0\\ \\mathrm{cm}$，板间电压 $U_2=100\\ \\mathrm{V}$，不计重力。粒子射出极板时的侧移量 $y=$ ____ cm",
+     "answer": "0.8",
+     "verify": "100*8^2/(4*2*1000)",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"100\" y1=\"60\" x2=\"230\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"100\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"40\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"78,100 70.6,97 70.6,103\" fill=\"#1d2320\"/><text x=\"58\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"100,100 105.4,99.9 110.8,99.8 116.2,99.5 121.7,99.1 127.1,98.6 132.5,98 137.9,97.3 143.3,96.4 148.8,95.5 154.2,94.4 159.6,93.3 165,92 170.4,90.6 175.8,89.1 181.2,87.5 186.7,85.8 192.1,83.9 197.5,82 202.9,79.9 208.3,77.8 213.8,75.5 219.2,73.1 224.6,70.6 230,68\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"230\" y1=\"68\" x2=\"280\" y2=\"43.4\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"238\" y1=\"100\" x2=\"238\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238\" y1=\"86\" x2=\"238\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"238,100 240.2,94.4 235.8,94.4\" fill=\"#1d2320\"/><line x1=\"238\" y1=\"82\" x2=\"238\" y2=\"72.5\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"238,68.5 235.8,74.1 240.2,74.1\" fill=\"#1d2320\"/><text x=\"245\" y=\"89\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">y</text><text x=\"165\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">+  +  +  +  +</text><text x=\"165\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">−  −  −  −  −</text><line x1=\"100\" y1=\"160\" x2=\"100\" y2=\"184\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"160\" x2=\"230\" y2=\"184\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"155\" y1=\"176\" x2=\"105\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"101,176 106.6,178.2 106.6,173.8\" fill=\"#1d2320\"/><line x1=\"175\" y1=\"176\" x2=\"225\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"229,176 223.4,173.8 223.4,178.2\" fill=\"#1d2320\"/><text x=\"165\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text></svg>",
+     "explain": "$y=\\dfrac12\\cdot\\dfrac{qU_2}{md}\\cdot\\dfrac{L^2}{v_0^2}$，代入 $mv_0^2=2qU_1$ 得 $y=\\dfrac{U_2L^2}{4dU_1}=0.8\\ \\mathrm{cm}$，小于 $\\dfrac d2=1.0\\ \\mathrm{cm}$，确实能射出。"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "质子和 $\\alpha$ 粒子分别由静止经同一电压 $U_1$ 加速，再沿中线进入同一偏转电场（电压 $U_2$ 不变），都能射出，不计重力。两种粒子",
+     "choices": [
+      "射出偏转电场时的动能相同",
+      "穿过偏转电场的时间相同",
+      "射出偏转电场时的侧移量相同",
+      "在偏转电场中的加速度相同"
+     ],
+     "answer": 2,
+     "explain": "$y=\\dfrac{U_2L^2}{4dU_1}$，$\\tan\\theta=\\dfrac{U_2L}{2dU_1}$，都与电荷量、质量无关，所以轨迹重合。$\\alpha$ 粒子的比荷较小，速度较小，时间较长；动能是质子的 $2$ 倍。"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "difficulty": 2,
+     "stem": "（多选）某示波管中，电子由静止经加速电压 $U_1$ 加速后，进入板长 $L$、间距 $d$、电压 $U_2$ 的偏转电场并射出。要增大电子射出时的侧移量，可以",
+     "choices": [
+      "只增大偏转电压 $U_2$",
+      "只减小加速电压 $U_1$",
+      "只增大两板间距离 $d$",
+      "只增大极板长度 $L$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "由 $y=\\dfrac{U_2L^2}{4dU_1}$ 可直接判断。增大 $d$ 会使板间场强减小，侧移量减小。以上都以电子仍能射出为前提。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "difficulty": 2,
+     "answerKind": "expr",
+     "vars": [
+      "m",
+      "v_0",
+      "q",
+      "E"
+     ],
+     "stem": "如图，质量为 $m$、电荷量为 $+q$ 的粒子以初速度 $v_0$ 逆着电场线方向射入场强为 $E$ 的匀强电场，不计重力。粒子能前进的最大距离为 ____（用 $m$、$v_0$、$q$、$E$ 表示）",
+     "answer": "m*v_0^2/(2*q*E)",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"290\" y1=\"40\" x2=\"36\" y2=\"40\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"30,40 37.4,43 37.4,37\" fill=\"#7a827d\"/><line x1=\"290\" y1=\"80\" x2=\"36\" y2=\"80\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"30,80 37.4,83 37.4,77\" fill=\"#7a827d\"/><line x1=\"290\" y1=\"150\" x2=\"36\" y2=\"150\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"30,150 37.4,153 37.4,147\" fill=\"#7a827d\"/><text x=\"36\" y=\"34\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"80\" cy=\"115\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"75.5\" y1=\"115\" x2=\"84.5\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"110.5\" x2=\"80\" y2=\"119.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"115\" x2=\"134\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"140,115 132.6,112 132.6,118\" fill=\"#1d2320\"/><text x=\"112\" y=\"107\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text></svg>",
+     "explain": "静电力与初速度反向，粒子做匀减速直线运动。由动能定理 $-qEx=0-\\dfrac12mv_0^2$，$x=\\dfrac{mv_0^2}{2qE}$。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，电子由静止经 $U_1=1000\\ \\mathrm{V}$ 加速后，沿中线进入平行板偏转电场，板长 $L=4.0\\ \\mathrm{cm}$，间距 $d=1.0\\ \\mathrm{cm}$，偏转电压 $U_2=50\\ \\mathrm{V}$。极板右端到荧光屏的距离 $D=16\\ \\mathrm{cm}$，O 是中线与屏的交点，电子打在屏上的 P 点。不计重力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 电子射出偏转电场时的侧移量为 ____ cm",
+       "answer": "0.2",
+       "verify": "50*4^2/(4*1*1000)",
+       "explain": "$y=\\dfrac{U_2L^2}{4dU_1}=\\dfrac{50\\times4.0^2}{4\\times1.0\\times1000}\\ \\mathrm{cm}=0.2\\ \\mathrm{cm}$，小于 $0.5\\ \\mathrm{cm}$，能射出。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 射出时速度方向与中线夹角的正切 $\\tan\\theta=$ ____",
+       "answer": "0.1",
+       "verify": "50*4/(2*1*1000)",
+       "explain": "$\\tan\\theta=\\dfrac{U_2L}{2dU_1}=\\dfrac{50\\times4.0}{2\\times1.0\\times1000}=0.1$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) P 点到 O 点的距离为 ____ cm",
+       "answer": "1.8",
+       "verify": "(4/2+16)*0.1",
+       "explain": "出射方向的反向延长线过极板中点，$OP=\\left(\\dfrac L2+D\\right)\\tan\\theta=(2.0+16)\\times0.1\\ \\mathrm{cm}=1.8\\ \\mathrm{cm}$。也可以算 $0.2+16\\times0.1=1.8\\ \\mathrm{cm}$ 验证。"
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 204\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"100\" x2=\"269\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><rect x=\"28\" y=\"84\" width=\"6\" height=\"32\" fill=\"#dfe3df\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"72\" x2=\"60\" y2=\"94\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"60\" y1=\"106\" x2=\"60\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><text x=\"45\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">加速</text><line x1=\"100\" y1=\"65\" x2=\"190\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"100\" y1=\"135\" x2=\"190\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"100,100 103.8,100 107.5,99.8 111.2,99.6 115,99.3 118.8,98.9 122.5,98.4 126.2,97.8 130,97.1 133.8,96.3 137.5,95.5 141.2,94.5 145,93.5 148.8,92.4 152.5,91.2 156.2,89.8 160,88.4 163.8,87 167.5,85.4 171.2,83.7 175,81.9 178.8,80.1 182.5,78.2 186.2,76.1 190,74\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"100\" y1=\"100\" x2=\"40\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"74\" x2=\"270\" y2=\"27.8\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"270\" y1=\"14\" x2=\"270\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><circle cx=\"270\" cy=\"27.8\" r=\"3\" fill=\"#1d2320\"/><text x=\"280\" y=\"32.8\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><text x=\"278\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><text x=\"270\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">屏</text><line x1=\"190\" y1=\"140\" x2=\"190\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"140\" x2=\"100\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"137\" y1=\"164\" x2=\"105\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"101,164 106.6,166.2 106.6,161.8\" fill=\"#1d2320\"/><line x1=\"153\" y1=\"164\" x2=\"185\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"189,164 183.4,161.8 183.4,166.2\" fill=\"#1d2320\"/><text x=\"145\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><line x1=\"222\" y1=\"164\" x2=\"195\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"191,164 196.6,166.2 196.6,161.8\" fill=\"#1d2320\"/><line x1=\"238\" y1=\"164\" x2=\"265\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"269,164 263.4,161.8 263.4,166.2\" fill=\"#1d2320\"/><text x=\"230\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">D</text></svg>",
+     "explain": "加速用动能定理，偏转用类平抛，出电场后做匀速直线运动。三段连起来，中间量只有 $v_0$ 和出射角。"
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "粒子由静止经电压 $U_1$ 加速后，沿中线射入平行板偏转电场，板长是间距的 $5$ 倍，不计重力。要使粒子能从板间射出，偏转电压 $U_2$ 与 $U_1$ 之比最大为",
+     "choices": [
+      "$\\dfrac{2}{25}$",
+      "$\\dfrac{1}{25}$",
+      "$\\dfrac{4}{25}$",
+      "$\\dfrac{1}{5}$"
+     ],
+     "answer": 0,
+     "explain": "恰好从板边缘射出时 $y=\\dfrac d2$，即 $\\dfrac{U_2L^2}{4dU_1}=\\dfrac d2$，$\\dfrac{U_2}{U_1}=\\dfrac{2d^2}{L^2}=\\dfrac{2}{25}$。"
+    },
+    {
+     "id": "q10",
+     "type": "judge",
+     "difficulty": 3,
+     "stem": "两块正对的平行金属板 A、B 间距足够大，加上如图所示的交变电压，$U_{BA}$ 为正时 B 板电势较高。紧靠 A 板的电子由静止释放，不计重力。判断下列说法是否正确。",
+     "statements": [
+      "电子在 $t=0$ 时释放，会一直向 B 板运动",
+      "电子在 $t=0$ 时释放，$t=T$ 时速度最大",
+      "电子在 $t=\\dfrac T4$ 时释放，$t=\\dfrac{5T}{4}$ 时回到出发点",
+      "电子在 $t=\\dfrac T8$ 时释放，经过一个周期回到出发点"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"100\" x2=\"294\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,100 292.6,97 292.6,103\" fill=\"#1d2320\"/><line x1=\"40\" y1=\"186\" x2=\"40\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,16 37,23.4 43,23.4\" fill=\"#1d2320\"/><text x=\"48\" y=\"24\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">U<tspan dy=\"4\" font-size=\"10\">BA</tspan></text><text x=\"298\" y=\"118\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">t</text><polyline points=\"40,50 95,50 95,150 150,150 150,50 205,50 205,150 260,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"32\" y=\"55\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">U<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"34\" y=\"154\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">−U<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"99\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">0.5T</text><text x=\"154\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">T</text><text x=\"209\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">1.5T</text><text x=\"30\" y=\"104\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "explain": "$t=0$ 释放：前半周期加速，后半周期减速到零，如此重复，方向始终不变，$t=T$ 时速度为零。$t=\\dfrac T4$ 释放：向 B 加速 $\\dfrac T4$、减速 $\\dfrac T4$，再反向加速 $\\dfrac T4$、减速 $\\dfrac T4$，正好回到出发点。$t=\\dfrac T8$ 释放：向 B 运动的时间比返回的时间长，一个周期后净位移指向 B。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "电荷量为 ${n:d}e$ 的离子由静止经过 ${U:d}\\ \\mathrm{V}$ 电压加速，获得的动能为 ____ eV",
+     "vars": {
+      "n": [
+       1,
+       3
+      ],
+      "U": {
+       "choose": [
+        100,
+        200,
+        300,
+        500,
+        800,
+        1000
+       ]
+      }
+     },
+     "let": {
+      "t": "n*U"
+     },
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "$E_\\mathrm{k}=qU={n:d}e\\times{U:d}\\ \\mathrm{V}={t:d}\\ \\mathrm{eV}$，与质量无关。"
+    },
+    {
+     "id": "t2",
+     "stem": "粒子由静止经 $U_1={A:d}\\ \\mathrm{V}$ 加速后，沿中线射入板长 ${L:d}\\ \\mathrm{cm}$、间距 ${d:d}\\ \\mathrm{cm}$、电压 $U_2={B:d}\\ \\mathrm{V}$ 的平行板，不计重力。射出时的侧移量为 ____ cm",
+     "vars": {
+      "A": {
+       "choose": [
+        500,
+        1000,
+        2000
+       ]
+      },
+      "L": {
+       "choose": [
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "d": {
+       "choose": [
+        1,
+        2,
+        4
+       ]
+      },
+      "B": {
+       "choose": [
+        20,
+        40,
+        50,
+        80,
+        100
+       ]
+      }
+     },
+     "let": {
+      "t": "B*L^2/(4*d*A)"
+     },
+     "where": "t<d/2",
+     "answer": "t",
+     "sig": 2,
+     "difficulty": 2,
+     "explain": "$y=\\dfrac{U_2L^2}{4dU_1}\\approx{t:d}\\ \\mathrm{cm}$，小于 $\\dfrac d2$，能射出。"
+    },
+    {
+     "id": "t3",
+     "stem": "粒子由静止经 ${A:d}\\ \\mathrm{V}$ 电压加速后，沿中线射入平行板偏转电场，板长是间距的 ${n:d}$ 倍，不计重力。粒子能从板间射出时，偏转电压最大为 ____ V",
+     "vars": {
+      "A": {
+       "choose": [
+        500,
+        1000,
+        2000,
+        4000
+       ]
+      },
+      "n": {
+       "choose": [
+        2,
+        4,
+        5,
+        10
+       ]
+      }
+     },
+     "let": {
+      "t": "2*A/n^2"
+     },
+     "answer": "t",
+     "difficulty": 3,
+     "explain": "由 $\\dfrac{U_2L^2}{4dU_1}=\\dfrac d2$ 得 $U_2=\\dfrac{2d^2}{L^2}U_1={t:d}\\ \\mathrm{V}$。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phba10t01",
+   "title": "电场线、等势面与轨迹判断",
+   "band": 1,
+   "prereq": [
+    "phba10p01",
+    "phba10p02"
+   ],
+   "keywords": [
+    "电场线 等势面 轨迹",
+    "带电粒子的轨迹 电势能 加速度",
+    "等势面 动能 电势能 守恒"
+   ],
+   "method": {
+    "name": "先由弯曲方向定受力，再由受力定做功、能量和电势",
+    "steps": [
+     "在轨迹上取一点，画出速度方向（切线）",
+     "受力方向沿电场线（垂直等势面），并指向轨迹弯曲的内侧",
+     "受力与速度夹角小于 $90^\\circ$ 做正功，电势能减小、动能增大；大于 $90^\\circ$ 则相反",
+     "由电性和受力定场强方向，沿场强方向电势降低；或用 $E_\\mathrm{p}=q\\varphi$ 判断",
+     "比较加速度看疏密：电场线（等差等势面）越密，场强越大"
+    ]
+   },
+   "norm": "选择题也要在图上画出“速度切线”和“受力箭头”；计算题写明“只有静电力做功，动能与电势能之和不变”，再列 $qU=\\Delta E_\\mathrm{k}$。",
+   "examples": [
+    {
+     "stem": "如图，带箭头的实线是某点电荷电场中的电场线，虚线是一个带电粒子只在静电力作用下由 M 运动到 N 的轨迹。判断粒子的电性，并比较它在 M、N 两点的加速度、动能和电势能。",
+     "svg": "<svg viewBox=\"0 0 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"52.9\" y1=\"86\" x2=\"180.2\" y2=\"12.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"154.8,27.2 147.8,28.2 150.4,32.7\" fill=\"#1d2320\"/><line x1=\"56.7\" y1=\"95.2\" x2=\"285.6\" y2=\"33.8\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"239.8,46.1 232.9,45.3 234.2,50.3\" fill=\"#1d2320\"/><line x1=\"58\" y1=\"105\" x2=\"295\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"247.6,105 241.1,102.4 241.1,107.6\" fill=\"#1d2320\"/><line x1=\"56.7\" y1=\"114.8\" x2=\"285.6\" y2=\"176.2\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"239.8,163.9 234.2,159.7 232.9,164.7\" fill=\"#1d2320\"/><line x1=\"52.9\" y1=\"124\" x2=\"180.2\" y2=\"197.5\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"154.8,182.8 150.4,177.3 147.8,181.8\" fill=\"#1d2320\"/><polyline points=\"113,24 114.1,27.3 115.3,30.6 116.5,33.9 117.9,37.2 119.3,40.4 120.7,43.5 122.3,46.6 123.9,49.6 125.7,52.7 127.5,55.6 129.4,58.5 131.3,61.4 133.4,64.3 135.5,67.1 137.7,69.9 140,72.7 142.4,75.5 144.9,78.2 147.4,80.9 150,83.6 152.7,86.3 155.5,89 158.3,91.7 161.2,94.3 164.2,97 167.2,99.7 170.3,102.3 173.4,105 176.6,107.6 179.8,110.3 183,112.8 186.3,115.5 189.7,118.2 193.1,120.8 196.6,123.5 200.1,126.2 203.7,128.9 207.3,131.5 210.9,134.2 214.5,136.9 218.2,139.6 221.9,142.3 225.7,145.1 229.5,147.8 233.3,150.5 237.1,153.2 241,156 244.8,158.7 248.8,161.4 252.7,164.2 256.6,167 260.6,169.7 264.6,172.5 268.6,175.3 272.6,178 276.7,180.8 280.7,183.6 284.8,186.4 288.9,189.2 293,192\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\" stroke-dasharray=\"4 3\"/><circle cx=\"120.7\" cy=\"43.5\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"268.8\" cy=\"175.4\" r=\"3\" fill=\"#1d2320\"/><text x=\"112.7\" y=\"39.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">M</text><text x=\"260.8\" y=\"191.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">N</text></svg>",
+     "steps": [
+      "受力沿电场线所在直线，且指向轨迹弯曲的内侧。轨迹向右侧（远离场源的一侧）弯曲，所以受力方向与电场线箭头方向一致，粒子带正电。",
+      "M 处的电场线与 N 处相比，看疏密：两点中离场源较近的那点电场线较密，场强较大，加速度较大。本图中 M 离场源较近，$a_M>a_N$。",
+      "场源在左侧，电场线由它发出，离场源越远电势越低，所以 $\\varphi_M>\\varphi_N$。",
+      "粒子带正电，$E_{\\mathrm{p}M}>E_{\\mathrm{p}N}$；只有静电力做功，动能与电势能之和不变，所以 $E_{\\mathrm{k}M}<E_{\\mathrm{k}N}$。",
+      "检查：从 M 到 N 总的效果是远离同号场源，静电力总功为正，动能增大，与上面一致。"
+     ]
+    },
+    {
+     "stem": "如图，竖直虚线是匀强电场中的等势面，一个电子只在静电力作用下沿实线从 P 运动到 Q，P 点速度方向竖直向下，动能为 $15\\ \\mathrm{eV}$。求它经过 Q 点时的动能。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"24\" x2=\"70\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2 V</text><line x1=\"130\" y1=\"24\" x2=\"130\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">4 V</text><line x1=\"190\" y1=\"24\" x2=\"190\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"190\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">6 V</text><line x1=\"250\" y1=\"24\" x2=\"250\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"250\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">8 V</text><polyline points=\"70,40 70.3,47.4 71.2,54.6 72.8,61.6 75,68.3 77.8,74.9 81.2,81.2 85.3,87.4 90,93.3 95.3,99.1 101.2,104.6 107.8,109.9 115,115 122.8,119.9 131.2,124.6 140.3,129.1 150,133.3 160.3,137.4 171.2,141.2 182.8,144.9 195,148.3 207.8,151.6 221.2,154.6 235.3,157.4 250,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\"/><circle cx=\"70\" cy=\"40\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"250\" cy=\"160\" r=\"3\" fill=\"#1d2320\"/><text x=\"60\" y=\"45\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">P</text><text x=\"260\" y=\"156\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Q</text><line x1=\"70\" y1=\"40\" x2=\"70\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"70,68 73,60.6 67,60.6\" fill=\"#1d2320\"/></svg>",
+     "steps": [
+      "轨迹向右弯，电子受力垂直于等势面向右。",
+      "图中向右电势升高，电子受力指向高电势一侧，与轨迹相符。",
+      "P 在 $2\\ \\mathrm{V}$ 等势面上，Q 在 $8\\ \\mathrm{V}$ 等势面上，$U_{PQ}=2\\ \\mathrm{V}-8\\ \\mathrm{V}=-6\\ \\mathrm{V}$。",
+      "静电力做功 $W=(-e)U_{PQ}=6\\ \\mathrm{eV}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：由动能定理，电子在 Q 点的动能为 ____ eV",
+      "answer": "21",
+      "verify": "15+6",
+      "explain": "$E_{\\mathrm{k}Q}=E_{\\mathrm{k}P}+W=15\\ \\mathrm{eV}+6\\ \\mathrm{eV}=21\\ \\mathrm{eV}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "如图，实线是匀强电场的电场线，虚线是一个带电粒子只在静电力作用下从 a 到 b 的运动轨迹。下列说法正确的是",
+     "choices": [
+      "粒子带正电，电势能减小",
+      "粒子带负电，电势能减小",
+      "粒子带正电，动能减小",
+      "粒子带负电，动能减小"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"24\" x2=\"60\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"60,176 63,168.6 57,168.6\" fill=\"#1d2320\"/><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"110,176 113,168.6 107,168.6\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"160,176 163,168.6 157,168.6\" fill=\"#1d2320\"/><line x1=\"210\" y1=\"24\" x2=\"210\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"210,176 213,168.6 207,168.6\" fill=\"#1d2320\"/><line x1=\"260\" y1=\"24\" x2=\"260\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"260,176 263,168.6 257,168.6\" fill=\"#1d2320\"/><polyline points=\"40,150 48,149.9 56,149.5 64,148.9 72,148.1 80,147.1 88,145.8 96,144.3 104,142.5 112,140.6 120,138.3 128,135.9 136,133.2 144,130.3 152,127.1 160,123.8 168,120.1 176,116.3 184,112.2 192,107.9 200,103.3 208,98.6 216,93.5 224,88.3 232,82.8 240,77.1 248,71.1 256,64.9 264,58.5 272,51.9 280,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\" stroke-dasharray=\"4 3\"/><circle cx=\"88\" cy=\"145.8\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"77.1\" r=\"3\" fill=\"#1d2320\"/><text x=\"86\" y=\"163.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"250\" y=\"91.1\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><text x=\"268\" y=\"36\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">E</text></svg>",
+     "explain": "轨迹向上弯，粒子受力向上，与场强方向相反，粒子带负电。从 a 到 b，力与速度的夹角小于 $90^\\circ$，静电力做正功，电势能减小、动能增大。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图，O 处固定一个点电荷，虚线是一个电子从 a 经 b 到 c 的运动轨迹，b 是离 O 最近的点，电子只受静电力。下列说法正确的是",
+     "choices": [
+      "O 处的点电荷带正电",
+      "电子在 b 点的加速度最小",
+      "b 点的电势比 a 点低",
+      "从 b 到 c，电子的动能减小"
+     ],
+     "answer": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"150\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><polyline points=\"24.8,95.4 27.6,95.4 30.5,95.4 33.4,95.4 36.2,95.4 39.1,95.3 41.9,95.3 44.7,95.2 47.5,95.2 50.3,95.1 53.1,95.1 55.7,95 58.5,94.9 61.2,94.8 63.8,94.7 66.5,94.6 69.2,94.4 71.8,94.3 74.3,94.1 76.9,93.9 79.4,93.7 81.9,93.5 84.4,93.2 86.9,93 89.3,92.7 91.6,92.4 94,92 96.4,91.7 98.6,91.3 100.9,90.9 103.1,90.4 105.4,89.9 107.5,89.4 109.6,88.9 111.8,88.3 113.8,87.6 115.9,87 117.9,86.2 119.9,85.5 121.8,84.7 123.8,83.8 125.7,82.9 127.5,82 129.4,80.9 131.2,79.9 133.1,78.7 134.8,77.6 136.6,76.4 138.4,75.1 140.1,73.9 141.8,72.5 143.6,71.1 145.3,69.6 146.9,68.1 148.7,66.6 150.4,65 152,63.4 153.7,61.7 155.4,60 157.1,58.2 158.7,56.5 160.4,54.6 162.1,52.7 163.7,50.9 165.4,49 167.1,47 168.8,45 170.4,43 172.1,41 173.8,38.9 175.5,36.9 177.2,34.7 178.9,32.6 180.6,30.4 182.3,28.3 184,26 185.7,23.8 187.4,21.6 189.1,19.3 190.9,17 192.6,14.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\" stroke-dasharray=\"4 3\"/><circle cx=\"65\" cy=\"94.6\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"126.1\" cy=\"82.7\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"169.8\" cy=\"43.8\" r=\"3\" fill=\"#1d2320\"/><text x=\"65\" y=\"85.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"123.1\" y=\"72.7\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">b</text><text x=\"175.8\" y=\"59.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text><polygon points=\"98.3,91.4 90.4,89.7 91.4,95.5\" fill=\"#1d2320\"/></svg>",
+     "explain": "轨迹向远离 O 的一侧弯曲，电子被排斥，O 处是负电荷。负电荷周围越近电势越低，所以 b 点电势最低。b 点离场源最近，场强和加速度最大；从 b 到 c 斥力做正功，动能增大。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图，虚线是以正点电荷为圆心的两个等势面，半径之比为 $1:2$，电势分别为 $20\\ \\mathrm{V}$ 和 $10\\ \\mathrm{V}$。实线是一个电子只在静电力作用下的运动轨迹，A、C 在外侧等势面上，B 在内侧等势面上。下列说法正确的是",
+     "choices": [
+      "电子在 B 点的动能比在 A 点大 $10\\ \\mathrm{eV}$",
+      "A、C 两点的电场强度相同",
+      "电子在 B 点的加速度是 A 点的 $4$ 倍",
+      "电子从 A 到 B，静电力做负功"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "svg": "<svg viewBox=\"0 0 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"112\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"155.5\" y1=\"112\" x2=\"164.5\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"107.5\" x2=\"160\" y2=\"116.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"112\" r=\"46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"112\" r=\"92\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"48.1,98.4 50.4,97.3 52.8,96.2 55.2,95.2 57.6,94.1 60,93.1 62.5,92 64.9,90.9 67.4,89.9 69.8,88.8 72.4,87.8 74.8,86.8 77.4,85.7 79.9,84.7 82.6,83.7 85.2,82.6 87.8,81.7 90.5,80.7 93.1,79.7 95.9,78.7 98.6,77.8 101.4,76.8 104.1,75.9 107,75 109.8,74.2 112.8,73.3 115.6,72.5 118.6,71.7 121.7,70.9 124.7,70.2 127.8,69.5 130.8,68.9 134,68.3 137.1,67.8 140.4,67.3 143.5,67 146.9,66.6 150,66.4 153.4,66.2 156.6,66 160,66 163.2,66 166.4,66.1 169.8,66.3 173,66.6 176.3,66.9 179.5,67.3 182.7,67.8 185.8,68.3 189,68.9 192.1,69.5 195.2,70.2 198.2,70.9 201.2,71.7 204.2,72.5 207.1,73.3 210.1,74.1 212.9,75 215.7,75.9 218.5,76.8 221.3,77.7 224,78.7 226.7,79.7 229.4,80.6 232.1,81.6 234.6,82.6 237.3,83.6 240,84.7 242.5,85.7 245.1,86.7 247.5,87.7 250.1,88.8 252.5,89.8 255,90.9 257.4,91.9 259.9,93 262.3,94 264.7,95.1 267.1,96.2 269.5,97.3 271.9,98.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\"/><circle cx=\"71\" cy=\"88.3\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"160\" cy=\"66\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"249\" cy=\"88.3\" r=\"3\" fill=\"#1d2320\"/><text x=\"63\" y=\"82.3\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"160\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"257\" y=\"82.3\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">C</text><text x=\"210\" y=\"118\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">20 V</text><text x=\"256\" y=\"118\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">10 V</text><polygon points=\"116.9,72.2 109,71.2 110.5,77\" fill=\"#1d2320\"/></svg>",
+     "explain": "电子受引力，从 A 到 B 静电力做功 $W=(-e)(10-20)\\ \\mathrm{V}=10\\ \\mathrm{eV}$，为正功，动能增加 $10\\ \\mathrm{eV}$。$E=k\\dfrac{Q}{r^2}$，B 处半径是 A 处的一半，加速度是 $4$ 倍。A、C 场强大小相等、方向不同。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图，竖直虚线是匀强电场的四个等势面，相邻两个相距 $2\\ \\mathrm{cm}$，电势如图所示。一个电子只在静电力作用下沿实线从 a 运动到 b，经过 a 点时动能为 $45\\ \\mathrm{eV}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 匀强电场的场强大小为 ____ V/m",
+       "answer": "500",
+       "verify": "10/0.02",
+       "explain": "相邻等势面电势差 $10\\ \\mathrm{V}$，距离 $2\\ \\mathrm{cm}$，$E=\\dfrac Ud=\\dfrac{10}{0.02}\\ \\mathrm{V/m}=500\\ \\mathrm{V/m}$，方向水平向左。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 电子经过 b 点时的动能为 ____ eV",
+       "answer": "75",
+       "verify": "45+(40-10)",
+       "explain": "$W_{ab}=(-e)(10-40)\\ \\mathrm{V}=30\\ \\mathrm{eV}$，$E_{\\mathrm{k}b}=45\\ \\mathrm{eV}+30\\ \\mathrm{eV}=75\\ \\mathrm{eV}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若电子以同样的动能从 a 点出发，正对着电势降低的方向运动，且电场区域足够大，它能到达的最低电势为 ____ V（为负时写负号）",
+       "answer": "-35",
+       "verify": "10-45",
+       "explain": "电子克服静电力做功，动能减到零时电势最低：$0-45\\ \\mathrm{eV}=(-e)(10\\ \\mathrm{V}-\\varphi)$，得 $\\varphi=-35\\ \\mathrm{V}$。",
+       "score": 4
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"80\" y1=\"24\" x2=\"80\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">10 V</text><line x1=\"140\" y1=\"24\" x2=\"140\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"140\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 V</text><line x1=\"200\" y1=\"24\" x2=\"200\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"200\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">30 V</text><line x1=\"260\" y1=\"24\" x2=\"260\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"260\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">40 V</text><polyline points=\"80,40 82.7,46.6 85.8,53 89.4,59.2 93.3,65.3 97.7,71.2 102.5,76.9 107.7,82.4 113.3,87.8 119.4,93 125.8,98 132.7,102.8 140,107.5 147.7,112 155.8,116.3 164.4,120.5 173.3,124.4 182.7,128.2 192.5,131.9 202.7,135.3 213.3,138.6 224.4,141.7 235.8,144.7 247.7,147.4 260,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\"/><circle cx=\"80\" cy=\"40\" r=\"3\" fill=\"#1d2320\"/><text x=\"72\" y=\"40\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><circle cx=\"260\" cy=\"150\" r=\"3\" fill=\"#1d2320\"/><text x=\"268\" y=\"148\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><line x1=\"80\" y1=\"14\" x2=\"80\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"14\" x2=\"140\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"110\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2 cm</text></svg>",
+     "explain": "用电子伏作能量单位，电势每变化 $1\\ \\mathrm{V}$，电子的动能就变化 $1\\ \\mathrm{eV}$：移向高电势处动能增大，移向低电势处动能减小。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图，质量为 $m$、电荷量为 $+q$ 的粒子在水平向右的匀强电场中运动，只受静电力。经过 A 点时速度大小为 $v_0$，方向与场强方向成 $53^\\circ$；经过 B 点时速度方向与场强方向成 $37^\\circ$。$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 从 A 到 B，粒子的哪个量保持不变",
+       "choices": [
+        "速度的大小",
+        "速度沿场强方向的分量",
+        "动能",
+        "速度垂直场强方向的分量"
+       ],
+       "answer": 3,
+       "explain": "粒子只在场强方向受力，垂直场强方向做匀速运动。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 粒子在 B 点的速度大小是 $v_0$ 的 ____ 倍（结果可用分数表示）",
+       "answer": "4/3",
+       "verify": "0.8/0.6",
+       "explain": "垂直场强方向的分速度不变：$v_0\\sin53^\\circ=v_B\\sin37^\\circ$，$v_B=\\dfrac{0.8}{0.6}v_0=\\dfrac43v_0$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "m",
+        "q",
+        "v_0"
+       ],
+       "stem": "(3) A、B 两点的电势差 $U_{AB}=$ ____（用 $m$、$q$、$v_0$ 表示）",
+       "answer": "7*m*v_0^2/(18*q)",
+       "explain": "由动能定理 $qU_{AB}=\\dfrac12mv_B^2-\\dfrac12mv_0^2=\\dfrac12m\\left(\\dfrac{16}{9}-1\\right)v_0^2=\\dfrac{7}{18}mv_0^2$，$U_{AB}=\\dfrac{7mv_0^2}{18q}$。",
+       "score": 5
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"24\" y1=\"26\" x2=\"294\" y2=\"26\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,26 292.6,23 292.6,29\" fill=\"#7a827d\"/><line x1=\"24\" y1=\"105\" x2=\"294\" y2=\"105\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,105 292.6,102 292.6,108\" fill=\"#7a827d\"/><line x1=\"24\" y1=\"185\" x2=\"294\" y2=\"185\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,185 292.6,182 292.6,188\" fill=\"#7a827d\"/><text x=\"294\" y=\"20\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><polyline points=\"75,165 78,161 81.2,157 84.3,153 87.6,149 91,145 94.4,141 97.9,137 101.5,133 105.2,129 108.9,125 112.7,121 116.6,117 120.6,113 124.6,109 128.8,105 133,101 137.2,97 141.6,93 146,89 150.6,85 155.2,81 159.8,77 164.6,73 169.4,69 174.3,65 179.3,61 184.4,57 189.5,53 194.7,49 200,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.9\"/><circle cx=\"75\" cy=\"165\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"45\" r=\"3\" fill=\"#1d2320\"/><line x1=\"75\" y1=\"165\" x2=\"107.4\" y2=\"121.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"111,117 104.2,121.2 108.9,124.7\" fill=\"#1d2320\"/><line x1=\"200\" y1=\"45\" x2=\"243.2\" y2=\"12.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"248,9 240.3,11.1 243.8,15.8\" fill=\"#1d2320\"/><text x=\"67\" y=\"177\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"194\" y=\"37\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">B</text><text x=\"97\" y=\"123\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><line x1=\"75\" y1=\"165\" x2=\"125\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"200\" y1=\"45\" x2=\"262\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"95,165 95,163.8 94.9,162.7 94.7,161.5 94.5,160.4 94.2,159.3 93.8,158.2 93.4,157.1 92.9,156.1 92.4,155.1 91.7,154.1 91.1,153.1 90.4,152.2 89.6,151.3 88.8,150.5 87.9,149.7 87,149\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"226,45 226,44 225.9,42.9 225.8,41.9 225.7,40.8 225.5,39.8 225.2,38.8 225,37.8 224.7,36.8 224.3,35.8 223.9,34.8 223.5,33.8 223,32.9 222.5,32 222,31.1 221.4,30.2 220.8,29.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"111\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">53°</text><text x=\"244\" y=\"37\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text></svg>",
+     "explain": "匀强电场中的一般曲线运动，抓住垂直场强方向分速度不变，把两点速度联系起来，再用动能定理求电势差，不需要知道场强和时间。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）如图，O 处固定电荷量为 $+Q$ 的点电荷，电子只在它的静电力作用下沿椭圆轨道运动，O 是椭圆的一个焦点。P、R 分别是离 O 最近和最远的点，$OP=r$，$OR=3r$。取无限远处电势为零，点电荷电场中的电势 $\\varphi=k\\dfrac Qr$，电子电荷量大小为 $e$。下列说法正确的是",
+     "choices": [
+      "电子在 P、R 两点的加速度大小之比为 $9:1$",
+      "电子从 P 到 R，动能减少 $\\dfrac{2kQe}{3r}$",
+      "电子从 P 到 R，电势能减少 $\\dfrac{2kQe}{3r}$",
+      "电子在 P 点时动能与电势能之和最大"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"160\" cy=\"100\" rx=\"100\" ry=\"86.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"100\" x2=\"260\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"110\" cy=\"100\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"105.5\" y1=\"100\" x2=\"114.5\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"95.5\" x2=\"110\" y2=\"104.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"260\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"50\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">P</text><text x=\"270\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"84\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">r</text><text x=\"190\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">3r</text><polygon points=\"166,13.4 158.6,10.4 158.6,16.4\" fill=\"#1d2320\"/></svg>",
+     "explain": "$a\\propto\\dfrac{1}{r^2}$，加速度之比 $9:1$。$U_{PR}=\\dfrac{kQ}{r}-\\dfrac{kQ}{3r}=\\dfrac{2kQ}{3r}$，静电力做功 $-eU_{PR}=-\\dfrac{2kQe}{3r}$，动能减少、电势能增加同样多，两者之和始终不变。",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phba10t02",
+   "title": "电场中的图像问题",
+   "band": 2,
+   "prereq": [
+    "phba10p03",
+    "phba10t01"
+   ],
+   "keywords": [
+    "电场 φ-x 图像 斜率",
+    "E-x 图像 面积 电势差",
+    "Ep-x 图像 静电力"
+   ],
+   "method": {
+    "name": "先看纵轴，再看斜率或面积的物理意义",
+    "steps": [
+     "认清纵轴是 $\\varphi$、$E$、$E_\\mathrm{p}$ 还是 $v$，写出它与 $x$（或 $t$）的关系式",
+     "$\\varphi$-$x$ 图：斜率的绝对值等于场强沿 $x$ 轴的分量大小，电势降低的方向就是场强方向",
+     "$E$-$x$ 图：图线与 $x$ 轴所围面积等于电势差，$x$ 轴上、下方的面积符号相反",
+     "$E_\\mathrm{p}$-$x$ 图：斜率的绝对值等于静电力大小，电势能降低的方向就是受力方向",
+     "把图像翻译成一段真实运动，再用牛顿定律或动能定理求解"
+    ]
+   },
+   "norm": "写清“由图像斜率（面积）可知……”再代入数值；用面积时注明单位换算，用斜率时注明正负号代表的方向。",
+   "examples": [
+    {
+     "stem": "某静电场沿 $x$ 轴方向，$x$ 轴上电势随位置的变化如图。一个电荷量 $q=+1.0\\times10^{-8}\\ \\mathrm{C}$ 的粒子从 $x=0$ 处以 $3.0\\times10^{-7}\\ \\mathrm{J}$ 的初动能沿 $x$ 轴正方向运动，只受静电力。求它在 $0\\sim0.2\\ \\mathrm{m}$ 和 $0.2\\sim0.4\\ \\mathrm{m}$ 两段受到的静电力，以及到达 $x=0.4\\ \\mathrm{m}$ 处的动能。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,14 47,21.4 53,21.4\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"100\" x2=\"294\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,100 292.6,97 292.6,103\" fill=\"#1d2320\"/><text x=\"58\" y=\"22\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">φ / V</text><text x=\"300\" y=\"118\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x / m</text><polyline points=\"50,50 140,50 230,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"140\" y1=\"50\" x2=\"140\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"230\" y1=\"150\" x2=\"230\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"44\" y=\"55\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">20</text><text x=\"44\" y=\"155\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">−20</text><text x=\"140\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"236\" y=\"94\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">0.4</text><text x=\"44\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "steps": [
+      "$0\\sim0.2\\ \\mathrm{m}$：图线水平，斜率为零，场强为零，静电力为零，粒子做匀速直线运动。",
+      "$0.2\\sim0.4\\ \\mathrm{m}$：图线是倾斜直线，场强 $E=\\left|\\dfrac{\\Delta\\varphi}{\\Delta x}\\right|=\\dfrac{40}{0.2}\\ \\mathrm{V/m}=200\\ \\mathrm{V/m}$，电势沿 $+x$ 降低，场强沿 $+x$ 方向。",
+      "静电力 $F=qE=1.0\\times10^{-8}\\times200\\ \\mathrm{N}=2.0\\times10^{-6}\\ \\mathrm{N}$，沿 $+x$ 方向，粒子做匀加速直线运动。",
+      "由动能定理 $qU=E_\\mathrm{k}-E_{\\mathrm{k}0}$，$U=20\\ \\mathrm{V}-(-20\\ \\mathrm{V})=40\\ \\mathrm{V}$。",
+      "$E_\\mathrm{k}=3.0\\times10^{-7}\\ \\mathrm{J}+1.0\\times10^{-8}\\times40\\ \\mathrm{J}=7.0\\times10^{-7}\\ \\mathrm{J}$。"
+     ]
+    },
+    {
+     "stem": "某静电场沿 $x$ 轴正方向，场强大小随位置的变化如图。一个电荷量 $q=+2.0\\times10^{-8}\\ \\mathrm{C}$ 的粒子从 $x=0$ 处由静止释放，只受静电力。求它到达 $x=0.4\\ \\mathrm{m}$ 处的动能。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"160\" x2=\"294\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,160 292.6,157 292.6,163\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"160\" x2=\"50\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,20 47,27.4 53,27.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"177\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x / m</text><text x=\"57\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">E / (V·m⁻¹)</text><polyline points=\"50,60 150,60 250,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"44\" y=\"65\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">300</text><text x=\"150\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"250\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"44\" y=\"172\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "steps": [
+      "场强在变化，不能直接用 $U=Ed$；$E$-$x$ 图线与 $x$ 轴所围面积表示电势差。",
+      "$0\\sim0.2\\ \\mathrm{m}$ 是矩形，面积 $300\\times0.2\\ \\mathrm{V}=60\\ \\mathrm{V}$。",
+      "$0.2\\sim0.4\\ \\mathrm{m}$ 是三角形，面积 $\\dfrac12\\times300\\times0.2\\ \\mathrm{V}=30\\ \\mathrm{V}$。",
+      "$x=0$ 与 $x=0.4\\ \\mathrm{m}$ 之间的电势差 $U=60\\ \\mathrm{V}+30\\ \\mathrm{V}=90\\ \\mathrm{V}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：由动能定理，粒子的动能为 ____ $\\times10^{-6}\\ \\mathrm{J}$",
+      "answer": "1.8",
+      "verify": "2*10^-8*90/10^-6",
+      "explain": "$E_\\mathrm{k}=qU=2.0\\times10^{-8}\\times90\\ \\mathrm{J}=1.8\\times10^{-6}\\ \\mathrm{J}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "某静电场中，$x$ 轴上电势 $\\varphi$ 随 $x$ 变化的图线如图。从 $x_1$ 到 $x_2$，场强沿 $x$ 轴的分量",
+     "choices": [
+      "沿 $+x$ 方向，逐渐增大",
+      "沿 $+x$ 方向，逐渐减小",
+      "沿 $-x$ 方向，逐渐增大",
+      "沿 $-x$ 方向，逐渐减小"
+     ],
+     "answer": 1,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"165\" x2=\"294\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,165 292.6,162 292.6,168\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,16 47,23.4 53,23.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x</text><text x=\"57\" y=\"25\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">φ</text><polyline points=\"50,22.5 58,52.5 66,72.1 74,85.8 82,96 90,103.9 98,110.2 106,115.3 114,119.5 122,123.1 130,126.1 138,128.8 146,131.1 154,133.1 162,134.9 170,136.5 178,137.9 186,139.2 194,140.4 202,141.5 210,142.5 218,143.4 226,144.2 234,145 242,145.7 250,146.4 258,147 266,147.6 274,148.2 282,148.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"98\" y1=\"165\" x2=\"98\" y2=\"110.2\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"200\" y1=\"165\" x2=\"200\" y2=\"141.2\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"98\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"200\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x<tspan dy=\"4\" font-size=\"10\">2</tspan></text><text x=\"44\" y=\"178\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text></svg>",
+     "explain": "电势沿 $+x$ 方向降低，场强分量沿 $+x$ 方向。图线切线越来越平，斜率的绝对值减小，场强减小。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "一个电子只在静电力作用下沿一条直电场线由 A 运动到 B，它的 $v$-$t$ 图线如图。下列判断正确的是",
+     "choices": [
+      "$E_A>E_B$，$\\varphi_A>\\varphi_B$",
+      "$E_A<E_B$，$\\varphi_A<\\varphi_B$",
+      "$E_A>E_B$，$\\varphi_A<\\varphi_B$",
+      "$E_A<E_B$，$\\varphi_A>\\varphi_B$"
+     ],
+     "answer": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"165\" x2=\"294\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,165 292.6,162 292.6,168\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,16 47,23.4 53,23.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"182\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t</text><text x=\"57\" y=\"25\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v</text><polyline points=\"50,40 54,40 58,40.2 62,40.4 66,40.6 70,41 74,41.4 78,41.9 82,42.5 86,43.2 90,44 94,44.8 98,45.7 102,46.7 106,47.8 110,48.9 114,50.2 118,51.5 122,52.9 126,54.3 130,55.9 134,57.5 138,59.2 142,61 146,62.9 150,64.8 154,66.8 158,68.9 162,71.1 166,73.4 170,75.7 174,78.1 178,80.6 182,83.2 186,85.9 190,88.6 194,91.4 198,94.3 202,97.3 206,100.4 210,103.5 214,106.7 218,110 222,113.4 226,116.8 230,120.4 234,124 238,127.7 242,131.4 246,135.3 250,139.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"44\" y=\"45\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><circle cx=\"50\" cy=\"40\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"250\" cy=\"139.2\" r=\"3\" fill=\"#1d2320\"/><text x=\"60\" y=\"60\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">A</text><text x=\"260\" y=\"143.2\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><text x=\"44\" y=\"178\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text></svg>",
+     "explain": "图线斜率的绝对值增大，加速度增大，说明 $E_A<E_B$。电子减速，静电力做负功，电势能增大；电子带负电，电势能增大意味着电势降低，$\\varphi_A>\\varphi_B$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）质子只在静电力作用下沿 $x$ 轴运动，它的电势能 $E_\\mathrm{p}$ 随 $x$ 的变化如图，$x_2\\sim x_3$ 段是直线，$x_1$ 处图线的切线水平。下列说法正确的是",
+     "choices": [
+      "$x_1$ 处的场强沿 $x$ 轴的分量为零",
+      "$x_1$、$x_2$、$x_3$ 三处中，$x_1$ 处电势最高",
+      "$x_2\\sim x_3$ 段场强不变，方向沿 $+x$",
+      "质子从 $x_1$ 到 $x_2$ 做匀减速运动"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"170\" x2=\"294\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,170 292.6,167 292.6,173\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,16 47,23.4 53,23.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"187\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x</text><text x=\"58\" y=\"25\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">E<tspan dy=\"4\" font-size=\"10\">p</tspan></text><polyline points=\"50,60 53,67.8 56,75.2 59,82.2 62,88.8 65,95 68,100.8 71,106.2 74,111.2 77,115.8 80,120 83,123.8 86,127.2 89,130.2 92,132.8 95,135 98,136.8 101,138.2 104,139.2 107,139.8 110,140 114,139.8 118,139.1 122,138 126,136.4 130,134.4 134,131.9 138,129 142,125.6 146,121.8 150,117.5 154,112.8 158,107.6 162,102 166,95.9 170,89.4 174,82.4 178,75 182,67.1 186,58.8 190,50 260,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"190\" y1=\"50\" x2=\"190\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"260\" y1=\"120\" x2=\"260\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"110\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"190\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x<tspan dy=\"4\" font-size=\"10\">2</tspan></text><text x=\"260\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">x<tspan dy=\"4\" font-size=\"10\">3</tspan></text><text x=\"44\" y=\"183\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text></svg>",
+     "explain": "$E_\\mathrm{p}$-$x$ 图线的斜率大小等于静电力，$x_1$ 处斜率为零，场强分量为零。质子带正电，电势能最低处电势最低。$x_2\\sim x_3$ 斜率恒定，力恒定且指向电势能减小的 $+x$ 方向。$x_1\\sim x_2$ 斜率在变，加速度不恒定。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "某静电场沿 $x$ 轴方向，$x$ 轴上电势的分布如图，关于 $x=0$ 对称。质量 $m=1.0\\times10^{-10}\\ \\mathrm{kg}$、电荷量 $q=-2.0\\times10^{-9}\\ \\mathrm{C}$ 的粒子从 $x=-0.09\\ \\mathrm{m}$ 处由静止释放，只受静电力，沿 $x$ 轴运动。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $x$ 轴正半轴 $0\\sim0.2\\ \\mathrm{m}$ 内的场强大小为 ____ V/m",
+       "answer": "1000",
+       "verify": "200/0.2",
+       "explain": "由图线斜率，$E=\\dfrac{200}{0.2}\\ \\mathrm{V/m}=1000\\ \\mathrm{V/m}$，方向沿 $+x$；负半轴大小相同，方向沿 $-x$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 粒子经过 $x=0$ 时的速度大小为 ____ m/s",
+       "answer": "60",
+       "verify": "sqrt(2*2*10^-9*1000*0.09/10^-10)",
+       "explain": "负电荷受力始终指向 $x=0$。由动能定理 $|q|E\\cdot0.09\\ \\mathrm{m}=\\dfrac12mv^2$，$v=\\sqrt{\\dfrac{2\\times2.0\\times10^{-6}\\times0.09}{1.0\\times10^{-10}}}\\ \\mathrm{m/s}=60\\ \\mathrm{m/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 粒子往复运动的周期为 ____ s",
+       "answer": "0.012",
+       "verify": "4*60/(2*10^-9*1000/10^-10)",
+       "explain": "加速度 $a=\\dfrac{|q|E}{m}=2.0\\times10^{4}\\ \\mathrm{m/s^2}$，从释放到 $x=0$ 用时 $t=\\dfrac va=3\\times10^{-3}\\ \\mathrm{s}$。由对称性，一个周期包含四段相同的时间，$T=4t=0.012\\ \\mathrm{s}$。",
+       "score": 4
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"150\" x2=\"298\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"304,150 296.6,147 296.6,153\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,20 157,27.4 163,27.4\" fill=\"#1d2320\"/><text x=\"168\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">φ / V</text><text x=\"306\" y=\"140\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x / m</text><polyline points=\"60,150 160,55 260,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"153\" y=\"53\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">200</text><text x=\"60\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">−0.2</text><text x=\"260\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"152\" y=\"166\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">O</text></svg>",
+     "explain": "折线形的 $\\varphi$-$x$ 图说明两侧各是匀强电场。粒子在两侧做匀变速直线运动，受力大小不变、方向在原点处反转，所以是往复运动，但不是简谐运动。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "粗糙绝缘水平面上有沿 $+x$ 方向的电场，场强大小随 $x$ 均匀减小，如图。质量 $m=0.040\\ \\mathrm{kg}$、电荷量 $q=+1.0\\times10^{-5}\\ \\mathrm{C}$ 的小物块从 $x=0$ 处由静止释放，与水平面间的动摩擦因数 $\\mu=0.50$，$g$ 取 $10\\ \\mathrm{m/s^2}$，物块的电荷量不变。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $x=0$ 与 $x=0.4\\ \\mathrm{m}$ 两点间的电势差为 ____ V",
+       "answer": "8000",
+       "verify": "0.5*4*10^4*0.4",
+       "explain": "$E$-$x$ 图线下的面积 $U=\\dfrac12\\times4\\times10^{4}\\times0.4\\ \\mathrm{V}=8000\\ \\mathrm{V}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 物块速度最大时的位置坐标 $x=$ ____ m",
+       "answer": "0.2",
+       "verify": "0.4*(1-0.5*0.04*10/(10^-5*4*10^4))",
+       "explain": "速度最大时 $qE=\\mu mg=0.20\\ \\mathrm{N}$，$E=2\\times10^{4}\\ \\mathrm{N/C}$，由图线得 $x=0.2\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 物块的最大速度为 ____ m/s",
+       "answer": "1",
+       "verify": "sqrt(2*(10^-5*0.5*(4+2)*10^4*0.2-0.5*0.04*10*0.2)/0.04)",
+       "explain": "$0\\sim0.2\\ \\mathrm{m}$ 的电势差是梯形面积 $\\dfrac12(4+2)\\times10^{4}\\times0.2\\ \\mathrm{V}=6000\\ \\mathrm{V}$。$qU^{\\prime}-\\mu mgx=\\dfrac12mv^2$，$0.06\\ \\mathrm{J}-0.04\\ \\mathrm{J}=\\dfrac12\\times0.040v^2$，$v=1\\ \\mathrm{m/s}$。",
+       "score": 5
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"56\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,150 292.6,147 292.6,153\" fill=\"#1d2320\"/><line x1=\"56\" y1=\"150\" x2=\"56\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"56,20 53,27.4 59,27.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"167\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x / m</text><text x=\"63\" y=\"29\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">E / (10⁴ N·C⁻¹)</text><polyline points=\"56,60 236,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"50\" y=\"65\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"236\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"50\" y=\"162\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "explain": "变力做功用面积求，速度最大用受力平衡找位置。验算：物块到 $x=0.4\\ \\mathrm{m}$ 时静电力做功 $0.08\\ \\mathrm{J}$，克服摩擦力做功也是 $0.08\\ \\mathrm{J}$，正好停在那里。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）如图，两个点电荷分别固定在 $x$ 轴上的 O、M 两点，$OM=L$，M 右侧 $x$ 轴上的电势 $\\varphi$ 随 $x$ 变化如图中曲线。$x=\\dfrac43L$ 的 B 点电势为零，$x=2L$ 的 C 点电势最高，取无限远处电势为零。下列说法正确的是",
+     "choices": [
+      "C 点的电场强度为零",
+      "O 处电荷量的大小是 M 处的 $4$ 倍",
+      "电子从 B 点移到 C 点，电势能增大",
+      "质子从 C 点向右移动，静电力做正功"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"306,130 298.6,127 298.6,133\" fill=\"#1d2320\"/><line x1=\"40\" y1=\"196\" x2=\"40\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,14 37,21.4 43,21.4\" fill=\"#1d2320\"/><text x=\"48\" y=\"24\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">φ</text><text x=\"304\" y=\"147\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x</text><polyline points=\"95.9,177.1 96.8,159.5 97.6,144.7 98.5,131.9 99.4,121 100.3,111.6 101.2,103.3 102,96.2 102.9,89.9 103.8,84.4 104.7,79.6 105.6,75.3 106.4,71.5 107.3,68.2 108.2,65.2 109.1,62.6 110,60.2 110.8,58.2 111.7,56.3 112.6,54.7 113.5,53.3 114.4,52 115.2,50.9 116.1,49.9 117,49 117.9,48.3 118.8,47.7 119.6,47.1 120.5,46.6 121.4,46.2 122.3,45.9 123.2,45.6 124,45.4 124.9,45.2 125.8,45.1 126.7,45 127.6,45 128.4,45 129.3,45 130.2,45.1 131.1,45.2 132,45.3 132.8,45.4 133.7,45.6 134.6,45.8 135.5,46 136.4,46.2 137.2,46.4 138.1,46.6 139,46.9 139.9,47.1 140.8,47.4 141.6,47.7 142.5,48 143.4,48.3 144.3,48.6 145.2,48.9 146,49.2 146.9,49.5 147.8,49.8 148.7,50.2 149.6,50.5 150.4,50.8 151.3,51.2 152.2,51.5 153.1,51.8 154,52.2 154.8,52.5 155.7,52.9 156.6,53.2 157.5,53.6 158.4,53.9 159.2,54.2 160.1,54.6 161,54.9 161.9,55.3 162.8,55.6 163.6,56 164.5,56.3 165.4,56.6 166.3,57 167.2,57.3 168,57.7 168.9,58 169.8,58.3 170.7,58.7 171.6,59 172.4,59.3 173.3,59.7 174.2,60 175.1,60.3 176,60.6 176.8,61 177.7,61.3 178.6,61.6 179.5,61.9 180.4,62.2 181.2,62.5 182.1,62.9 183,63.2 183.9,63.5 184.8,63.8 185.6,64.1 186.5,64.4 187.4,64.7 188.3,65 189.2,65.3 190,65.6 190.9,65.9 191.8,66.1 192.7,66.4 193.6,66.7 194.4,67 195.3,67.3 196.2,67.6 197.1,67.8 198,68.1 198.8,68.4 199.7,68.7 200.6,68.9 201.5,69.2 202.4,69.5 203.2,69.7 204.1,70 205,70.2 205.9,70.5 206.8,70.8 207.6,71 208.5,71.3 209.4,71.5 210.3,71.8 211.2,72 212,72.3 212.9,72.5 213.8,72.7 214.7,73 215.6,73.2 216.4,73.5 217.3,73.7 218.2,73.9 219.1,74.1 220,74.4 220.8,74.6 221.7,74.8 222.6,75.1 223.5,75.3 224.4,75.5 225.2,75.7 226.1,75.9 227,76.2 227.9,76.4 228.8,76.6 229.6,76.8 230.5,77 231.4,77.2 232.3,77.4 233.2,77.6 234,77.8 234.9,78 235.8,78.2 236.7,78.4 237.6,78.6 238.4,78.8 239.3,79 240.2,79.2 241.1,79.4 242,79.6 242.8,79.8 243.7,80 244.6,80.2 245.5,80.4 246.4,80.5 247.2,80.7 248.1,80.9 249,81.1 249.9,81.3 250.8,81.4 251.6,81.6 252.5,81.8 253.4,82 254.3,82.1 255.2,82.3 256,82.5 256.9,82.7 257.8,82.8 258.7,83 259.6,83.2 260.4,83.3 261.3,83.5 262.2,83.7 263.1,83.8 264,84 264.8,84.1 265.7,84.3 266.6,84.5 267.5,84.6 268.4,84.8 269.2,84.9 270.1,85.1 271,85.2 271.9,85.4 272.8,85.5 273.6,85.7 274.5,85.8 275.4,86 276.3,86.1 277.2,86.3 278,86.4 278.9,86.6 279.8,86.7 280.7,86.9 281.6,87 282.4,87.1 283.3,87.3 284.2,87.4 285.1,87.6 286,87.7 286.8,87.8 287.7,88 288.6,88.1 289.5,88.2 290.4,88.4 291.2,88.5 292.1,88.6 293,88.8 293.9,88.9 294.8,89 295.6,89.2 296.5,89.3 297.4,89.4 298.3,89.5 299.2,89.7 300,89.8 300.9,89.9 301.8,90\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"130\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"35.5\" y1=\"130\" x2=\"44.5\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"125.5\" x2=\"40\" y2=\"134.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"84\" cy=\"130\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"79.5\" y1=\"130\" x2=\"88.5\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"98.7\" cy=\"130\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"128\" cy=\"130\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"128\" y1=\"130\" x2=\"128\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"102.7\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"130\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"26\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"82\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text></svg>",
+     "explain": "C 点图线切线水平，场强为零：$\\dfrac{kQ_O}{(2L)^2}=\\dfrac{kQ_M}{L^2}$，得 $Q_O=4Q_M$。B 到 C 电势升高，电子的电势能减小。C 点右侧电势沿 $+x$ 降低，场强沿 $+x$，质子向右移动静电力做正功。",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phba10t03",
+   "title": "带电粒子的偏转",
+   "band": 2,
+   "prereq": [
+    "phba10p05"
+   ],
+   "keywords": [
+    "带电粒子在电场中的偏转 计算题",
+    "类平抛 荧光屏 偏移",
+    "交变电场 偏转"
+   ],
+   "method": {
+    "name": "像平抛一样分解：沿板匀速定时间，垂直板匀加速定侧移",
+    "steps": [
+     "判断重力是否要计，确定初速度：有加速电场时先用 $qU_1=\\dfrac12mv_0^2$",
+     "沿板方向匀速：$t=\\dfrac{L}{v_0}$，先假设粒子能飞出",
+     "垂直板方向匀加速：$a=\\dfrac{qU_2}{md}$，$y=\\dfrac12at^2$，$v_y=at$",
+     "把 $y$ 与边界比较：能飞出就继续，不能飞出则改用边界条件求时间",
+     "出电场后匀速直线运动，屏上偏移 $Y=\\left(\\dfrac L2+D\\right)\\tan\\theta$",
+     "交变电场中先比较穿越时间与周期，再分段计算"
+    ]
+   },
+   "norm": "写明“粒子在垂直于板的方向做初速度为零的匀加速直线运动，沿板方向做匀速直线运动”，先列字母方程，再代入数值；能否飞出要写出比较的依据。",
+   "examples": [
+    {
+     "stem": "如图，电子以速度 $v_0$ 沿中线射入板长为 $L$、间距为 $d$、电压为 $U$ 的平行板，射出后打在与极板右端相距 $D$ 的荧光屏上 P 点。电子质量为 $m$，电荷量大小为 $e$，不计重力。求 P 点到屏中心 O 的距离。",
+     "svg": "<svg viewBox=\"0 0 320 196\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"100\" x2=\"269\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"80\" y1=\"65\" x2=\"180\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"80\" y1=\"135\" x2=\"180\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"24\" y1=\"100\" x2=\"56\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"62,100 54.6,97 54.6,103\" fill=\"#1d2320\"/><text x=\"42\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"80,100 84.2,100 88.3,99.8 92.5,99.6 96.7,99.3 100.8,99 105,98.5 109.2,98 113.3,97.3 117.5,96.6 121.7,95.8 125.8,95 130,94 134.2,93 138.3,91.8 142.5,90.6 146.7,89.3 150.8,88 155,86.5 159.2,85 163.3,83.3 167.5,81.6 171.7,79.8 175.8,78 180,76\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"180\" y1=\"76\" x2=\"270\" y2=\"32.8\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"130\" y1=\"100\" x2=\"180\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"270\" y1=\"14\" x2=\"270\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><text x=\"278\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><circle cx=\"270\" cy=\"32.8\" r=\"3\" fill=\"#1d2320\"/><text x=\"280\" y=\"37.8\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><line x1=\"80\" y1=\"140\" x2=\"80\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"164\" x2=\"85\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"81,164 86.6,166.2 86.6,161.8\" fill=\"#1d2320\"/><line x1=\"138\" y1=\"164\" x2=\"175\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"179,164 173.4,161.8 173.4,166.2\" fill=\"#1d2320\"/><text x=\"130\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><line x1=\"217\" y1=\"164\" x2=\"185\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"181,164 186.6,166.2 186.6,161.8\" fill=\"#1d2320\"/><line x1=\"233\" y1=\"164\" x2=\"265\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"269,164 263.4,161.8 263.4,166.2\" fill=\"#1d2320\"/><text x=\"225\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">D</text></svg>",
+     "steps": [
+      "电子在板间沿 $v_0$ 方向匀速，运动时间 $t=\\dfrac{L}{v_0}$。",
+      "垂直板方向 $a=\\dfrac{eU}{md}$，射出时 $v_y=at=\\dfrac{eUL}{mdv_0}$。",
+      "偏转角满足 $\\tan\\theta=\\dfrac{v_y}{v_0}=\\dfrac{eUL}{mdv_0^2}$，侧移量 $y=\\dfrac12at^2=\\dfrac{eUL^2}{2mdv_0^2}$。",
+      "离开极板后做匀速直线运动，在屏上又偏移 $D\\tan\\theta$。",
+      "$OP=y+D\\tan\\theta=\\dfrac{eUL}{mdv_0^2}\\left(\\dfrac L2+D\\right)$。这个结果相当于电子从极板中点沿直线射出。"
+     ]
+    },
+    {
+     "stem": "如图，比荷 $\\dfrac qm=1.0\\times10^{8}\\ \\mathrm{C/kg}$ 的带正电粒子以 $v_0=2.0\\times10^{6}\\ \\mathrm{m/s}$ 沿中线射入平行板，板长 $L=10\\ \\mathrm{cm}$，间距 $d=4.0\\ \\mathrm{cm}$，恰好从下板右边缘飞出，不计重力。求两板间的电压。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"45\" x2=\"240\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"90\" y1=\"145\" x2=\"240\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"32\" y1=\"95\" x2=\"66\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"72,95 64.6,92 64.6,98\" fill=\"#1d2320\"/><text x=\"52\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"90,95 96.2,95.1 102.5,95.3 108.8,95.8 115,96.4 121.2,97.2 127.5,98.1 133.8,99.3 140,100.6 146.2,102 152.5,103.7 158.8,105.5 165,107.5 171.2,109.7 177.5,112 183.8,114.5 190,117.2 196.2,120.1 202.5,123.1 208.8,126.3 215,129.7 221.2,133.3 227.5,137 233.8,140.9 240,145\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><text x=\"165\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">+  +  +  +  +</text><text x=\"165\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">−  −  −  −  −</text><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"155\" y1=\"182\" x2=\"95\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"91,182 96.6,184.2 96.6,179.8\" fill=\"#1d2320\"/><line x1=\"175\" y1=\"182\" x2=\"235\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"239,182 233.4,179.8 233.4,184.2\" fill=\"#1d2320\"/><text x=\"165\" y=\"187\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><line x1=\"244\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"145\" x2=\"270\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"85\" x2=\"260\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"260,46 257.8,51.6 262.2,51.6\" fill=\"#1d2320\"/><line x1=\"260\" y1=\"105\" x2=\"260\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"260,144 262.2,138.4 257.8,138.4\" fill=\"#1d2320\"/><text x=\"260\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text></svg>",
+     "steps": [
+      "沿板方向匀速：$t=\\dfrac{L}{v_0}=\\dfrac{0.10}{2.0\\times10^{6}}\\ \\mathrm{s}=5.0\\times10^{-8}\\ \\mathrm{s}$。",
+      "恰好从边缘飞出，侧移量 $y=\\dfrac d2=0.020\\ \\mathrm{m}$。",
+      "由 $y=\\dfrac12at^2$ 得 $a=\\dfrac{2y}{t^2}=\\dfrac{2\\times0.020}{(5.0\\times10^{-8})^2}\\ \\mathrm{m/s^2}=1.6\\times10^{13}\\ \\mathrm{m/s^2}$。",
+      "由牛顿第二定律 $a=\\dfrac{qU}{md}$，得 $U=\\dfrac{mda}{q}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：代入数据，两板间的电压为 ____ $\\times10^{3}\\ \\mathrm{V}$",
+      "answer": "6.4",
+      "verify": "0.04*1.6*10^13/10^8/10^3",
+      "explain": "$U=\\dfrac{ad}{q/m}=\\dfrac{1.6\\times10^{13}\\times0.040}{1.0\\times10^{8}}\\ \\mathrm{V}=6.4\\times10^{3}\\ \\mathrm{V}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "质子和 $\\alpha$ 粒子以相同的初动能垂直射入同一匀强偏转电场，都能射出，不计重力。质子与 $\\alpha$ 粒子偏转角的正切之比为",
+     "choices": [
+      "$1:1$",
+      "$1:2$",
+      "$2:1$",
+      "$1:4$"
+     ],
+     "answer": 1,
+     "explain": "$\\tan\\theta=\\dfrac{qUL}{mdv_0^2}=\\dfrac{qUL}{2dE_\\mathrm{k}}$，初动能相同时正比于电荷量，比值为 $1:2$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "示波管的荧光屏正对观察者，如图，亮点出现在右上方的一个固定位置。已知电子打向屏的方向与视线方向相反，X 极板在右，X′ 在左，Y 极板在上，Y′ 在下。这时",
+     "choices": [
+      "X 电势高于 X′，Y 电势高于 Y′",
+      "X 电势高于 X′，Y 电势低于 Y′",
+      "X 电势低于 X′，Y 电势高于 Y′",
+      "X 电势低于 X′，Y 电势低于 Y′"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 320 202\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"100\" r=\"82\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"66\" y1=\"100\" x2=\"254\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"8\" x2=\"160\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"214\" cy=\"58\" r=\"4\" fill=\"#1d2320\"/><text x=\"262\" y=\"105\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">X</text><text x=\"56\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">X′</text><text x=\"166\" y=\"14\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Y</text><text x=\"166\" y=\"196\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Y′</text></svg>",
+     "explain": "电子带负电，偏向电势高的极板。亮点偏右，说明 X 板电势高；偏上，说明 Y 板电势高。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "steps",
+     "stem": "如图，某静电除尘通道由一对平行金属板组成，板长 $L=0.50\\ \\mathrm{m}$，间距 $d=0.080\\ \\mathrm{m}$。带负电的粉尘均匀分布在气流中，以 $v_0=10\\ \\mathrm{m/s}$ 平行于板进入，粉尘的比荷均为 $1.0\\times10^{-3}\\ \\mathrm{C/kg}$。不计重力、空气阻力和粉尘间的相互作用，粉尘碰到极板即被收集。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 未被收集的粉尘穿过通道所用的时间为 ____ s",
+       "answer": "0.05",
+       "verify": "0.5/10",
+       "explain": "沿板方向匀速，$t=\\dfrac{L}{v_0}=\\dfrac{0.50}{10}\\ \\mathrm{s}=0.05\\ \\mathrm{s}$。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 要使粉尘恰好全部被收集，两板间的电压应为 ____ V",
+       "answer": "5120",
+       "verify": "2*0.08^2/(10^-3*0.05^2)",
+       "explain": "紧靠上板进入的粉尘恰好落到下板右边缘：$d=\\dfrac12at^2$，$a=\\dfrac{2\\times0.080}{0.05^2}\\ \\mathrm{m/s^2}=64\\ \\mathrm{m/s^2}$，$U=\\dfrac{ad}{q/m}=\\dfrac{64\\times0.080}{1.0\\times10^{-3}}\\ \\mathrm{V}=5120\\ \\mathrm{V}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若电压为 $3840\\ \\mathrm{V}$，被收集的粉尘占总数的 ____ %",
+       "answer": "75",
+       "verify": "3840/5120*100",
+       "explain": "侧移量与电压成正比，$y=\\dfrac{3840}{5120}d=0.75d$，只有进入时距下板不超过 $0.75d$ 的粉尘能被收集，占 $75\\%$。",
+       "score": 4
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"50\" x2=\"260\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"60\" y1=\"140\" x2=\"260\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"16\" y1=\"62\" x2=\"50\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"56,62 48.6,59 48.6,65\" fill=\"#1d2320\"/><line x1=\"16\" y1=\"95\" x2=\"50\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"56,95 48.6,92 48.6,98\" fill=\"#1d2320\"/><line x1=\"16\" y1=\"128\" x2=\"50\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"56,128 48.6,125 48.6,131\" fill=\"#1d2320\"/><text x=\"36\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"60,50 68.3,50.2 76.7,50.6 85,51.4 93.3,52.5 101.7,53.9 110,55.6 118.3,57.7 126.7,60 135,62.7 143.3,65.6 151.7,68.9 160,72.5 168.3,76.4 176.7,80.6 185,85.2 193.3,90 201.7,95.2 210,100.6 218.3,106.4 226.7,112.5 235,118.9 243.3,125.6 251.7,132.7 260,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">接电源负极</text><text x=\"160\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">接电源正极</text><line x1=\"60\" y1=\"144\" x2=\"60\" y2=\"188\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"144\" x2=\"260\" y2=\"188\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"180\" x2=\"65\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"61,180 66.6,182.2 66.6,177.8\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"180\" x2=\"255\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"259,180 253.4,177.8 253.4,182.2\" fill=\"#1d2320\"/><text x=\"160\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><line x1=\"264\" y1=\"50\" x2=\"290\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"264\" y1=\"140\" x2=\"290\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"86\" x2=\"280\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"280,51 277.8,56.6 282.2,56.6\" fill=\"#1d2320\"/><line x1=\"280\" y1=\"106\" x2=\"280\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"280,139 282.2,133.4 277.8,133.4\" fill=\"#1d2320\"/><text x=\"280\" y=\"101\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text></svg>",
+     "explain": "“恰好全部收集”对应最不利的那一粒：离收集板最远的粉尘在末端刚好碰到极板。收集效率等于侧移量与板间距离之比。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图，P、Q 两种粒子先后以相同的速度 $v_0$ 从同一位置紧贴上极板射入匀强电场，分别打在下极板上，水平位移之比为 $1:2$，不计重力。P 与 Q 的比荷之比为",
+     "choices": [
+      "$2:1$",
+      "$1:4$",
+      "$4:1$",
+      "$\\sqrt2:1$"
+     ],
+     "answer": 2,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70\" y1=\"40\" x2=\"290\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"70\" y1=\"150\" x2=\"290\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"20\" y1=\"40\" x2=\"60\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"66,40 58.6,37 58.6,43\" fill=\"#1d2320\"/><text x=\"42\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"70,40 73.8,40.2 77.5,40.8 81.2,41.7 85,43.1 88.8,44.8 92.5,46.9 96.2,49.4 100,52.2 103.8,55.5 107.5,59.1 111.2,63.1 115,67.5 118.8,72.3 122.5,77.4 126.2,83 130,88.9 133.8,95.2 137.5,101.9 141.2,108.9 145,116.4 148.8,124.2 152.5,132.4 156.2,141 160,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polyline points=\"70,40 77.5,40.2 85,40.8 92.5,41.7 100,43.1 107.5,44.8 115,46.9 122.5,49.4 130,52.2 137.5,55.5 145,59.1 152.5,63.1 160,67.5 167.5,72.3 175,77.4 182.5,83 190,88.9 197.5,95.2 205,101.9 212.5,108.9 220,116.4 227.5,124.2 235,132.4 242.5,141 250,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"160\" cy=\"150\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"250\" cy=\"150\" r=\"3\" fill=\"#1d2320\"/><text x=\"160\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"250\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Q</text></svg>",
+     "explain": "水平方向匀速，时间之比 $1:2$。竖直位移相同，$d=\\dfrac12\\cdot\\dfrac{qE}{m}t^2$，比荷与 $t^2$ 成反比，所以为 $4:1$。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图，平行板 M、N 间距为 $d$，加上周期为 $T$ 的方波电压，大小为 $U_0$，$U_{MN}$ 随时间的变化如图。质量为 $m$、电荷量为 $+q$ 的粒子以恒定的速度沿中线不断射入，每个粒子穿过极板的时间恰好等于 $T$，不计重力，粒子都没有碰到极板。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "q",
+        "U_0",
+        "m",
+        "d",
+        "T"
+       ],
+       "stem": "(1) 粒子在板间的加速度大小为 ____（用 $q$、$U_0$、$m$、$d$、$T$ 表示）",
+       "answer": "q*U_0/(m*d)",
+       "explain": "$a=\\dfrac{qE}{m}=\\dfrac{qU_0}{md}$，大小不变，方向每半个周期改变一次。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "q",
+        "U_0",
+        "m",
+        "d",
+        "T"
+       ],
+       "stem": "(2) $t=0$ 时刻射入的粒子，射出时偏离中线的距离为 ____（用 $q$、$U_0$、$m$、$d$、$T$ 表示）",
+       "answer": "q*U_0*T^2/(4*m*d)",
+       "explain": "前半周期加速，位移 $\\dfrac12a\\left(\\dfrac T2\\right)^2=\\dfrac18aT^2$；后半周期减速到零，位移相同。总偏移 $\\dfrac14aT^2=\\dfrac{qU_0T^2}{4md}$，射出时速度平行于中线。",
+       "score": 5
+      },
+      {
+       "type": "choice",
+       "stem": "(3) $t=\\dfrac T4$ 时刻射入的粒子，射出时",
+       "choices": [
+        "恰好在中线上，速度平行于中线",
+        "在中线上方，速度平行于中线",
+        "在中线下方，速度斜向下",
+        "恰好在中线上，速度斜向上"
+       ],
+       "answer": 0,
+       "explain": "垂直板方向依次加速 $\\dfrac T4$、减速 $\\dfrac T4$、反向加速 $\\dfrac T4$、反向减速 $\\dfrac T4$，位移和速度都回到零。",
+       "score": 4
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"46\" y1=\"60\" x2=\"130\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"46\" y1=\"140\" x2=\"130\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"20\" y1=\"100\" x2=\"140\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"8\" y1=\"100\" x2=\"34\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,100 32.6,97 32.6,103\" fill=\"#1d2320\"/><text x=\"22\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"88\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><text x=\"88\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"176\" y1=\"100\" x2=\"306\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"312,100 304.6,97 304.6,103\" fill=\"#1d2320\"/><line x1=\"176\" y1=\"172\" x2=\"176\" y2=\"28\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"176,22 173,29.4 179,29.4\" fill=\"#1d2320\"/><text x=\"183\" y=\"30\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">U<tspan dy=\"4\" font-size=\"10\">MN</tspan></text><text x=\"312\" y=\"117\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">t</text><polyline points=\"176,56 206,56 206,144 236,144 236,56 266,56 266,144 296,144\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"170\" y=\"60\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">U<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"170\" y=\"149\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">−U<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"238\" y=\"116\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">T</text><text x=\"298\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2T</text><text x=\"168\" y=\"105\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text></svg>",
+     "explain": "所有粒子的穿越时间都是一个周期，正、负电压作用时间相等，所以射出时垂直板方向的速度都为零，出射方向都平行于中线，只是偏移不同。画出 $v_y$-$t$ 图，用面积求偏移最清楚。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）如图，粒子由静止经电压 $U_1$ 加速后，从下极板左边缘以与极板成 $45^\\circ$ 的速度 $v_0$ 射入平行板间的匀强电场，轨迹恰好与上极板相切于 P 点，并从下极板右边缘飞出。板间距离为 $d$，板间电压为 $U_2$，不计重力。下列说法正确的是",
+     "choices": [
+      "粒子经过 P 点时的速度为零",
+      "板长 $L=4d$",
+      "$U_2:U_1=1:2$",
+      "换用比荷更大的同种电性粒子，轨迹不变"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"50\" y1=\"95\" x2=\"270\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"50,150 55.5,144.6 61,139.6 66.5,134.7 72,130.2 77.5,125.9 83,122 88.5,118.2 94,114.8 99.5,111.6 105,108.8 110.5,106.1 116,103.8 121.5,101.7 127,99.9 132.5,98.4 138,97.2 143.5,96.2 149,95.5 154.5,95.1 160,95 165.5,95.1 171,95.5 176.5,96.2 182,97.2 187.5,98.4 193,100 198.5,101.7 204,103.8 209.5,106.1 215,108.8 220.5,111.6 226,114.8 231.5,118.2 237,121.9 242.5,125.9 248,130.2 253.5,134.7 259,139.5 264.5,144.6 270,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"24\" y1=\"176\" x2=\"44.8\" y2=\"155.2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"49,151 41.6,154.2 45.8,158.4\" fill=\"#1d2320\"/><text x=\"22\" y=\"168\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><polyline points=\"80,150 80,148.5 79.9,147.1 79.7,145.6 79.4,144.1 79.1,142.7 78.7,141.3 78.2,139.9 77.7,138.5 77.1,137.2 76.5,135.9 75.7,134.6 74.9,133.3 74.1,132.1 73.2,131 72.2,129.9 71.2,128.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"93\" y=\"143\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">45°</text><text x=\"160\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><circle cx=\"160\" cy=\"95\" r=\"3\" fill=\"#1d2320\"/><line x1=\"274\" y1=\"95\" x2=\"296\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"274\" y1=\"150\" x2=\"296\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"286\" y1=\"116\" x2=\"286\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"286,96 283.8,101.6 288.2,101.6\" fill=\"#1d2320\"/><line x1=\"286\" y1=\"130\" x2=\"286\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"286,149 288.2,143.4 283.8,143.4\" fill=\"#1d2320\"/><text x=\"286\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text><line x1=\"50\" y1=\"156\" x2=\"50\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"270\" y1=\"154\" x2=\"270\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"182\" x2=\"55\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"51,182 56.6,184.2 56.6,179.8\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"182\" x2=\"265\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"269,182 263.4,179.8 263.4,184.2\" fill=\"#1d2320\"/><text x=\"160\" y=\"187\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text></svg>",
+     "explain": "垂直板方向 $v_y=v_0\\sin45^\\circ$ 减到零时到达 P：$d=\\dfrac{v_y}{2}\\cdot t_1$；沿板方向 $L=v_0\\cos45^\\circ\\cdot2t_1$，$v_x=v_y$，所以 $L=4d$，P 点速度为 $v_x$，不为零。$qU_2=\\dfrac12mv_y^2=\\dfrac12\\cdot\\dfrac12mv_0^2=\\dfrac12qU_1$，$U_2:U_1=1:2$。结果与比荷无关，轨迹不变。",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phba10t04",
+   "title": "等效重力场与电场中的能量",
+   "band": 3,
+   "prereq": [
+    "phba10p05",
+    "phba10t03"
+   ],
+   "keywords": [
+    "等效重力场 电场 圆周运动",
+    "带电小球 复合场 最低点 最高点",
+    "电场 重力场 能量 动能定理"
+   ],
+   "method": {
+    "name": "把重力和匀强电场力合成一个恒力，当成“新的重力”来用",
+    "steps": [
+     "分析受力：重力 $mg$ 和静电力 $qE$ 都是恒力，合成等效重力 $F^{\\prime}=\\sqrt{(mg)^2+(qE)^2}$，$g^{\\prime}=\\dfrac{F^{\\prime}}{m}$",
+     "过圆心沿 $F^{\\prime}$ 方向作直线，与圆的两个交点就是等效最低点和等效最高点",
+     "等效最低点速度最大（平衡位置），等效最高点速度最小",
+     "临界：绳或内轨道，等效最高点 $mg^{\\prime}=\\dfrac{mv^2}{R}$；杆或圆环，最小速度为零",
+     "用动能定理联系各点速度，重力和静电力的功分别算；求拉力、压力在等效最低点列牛顿第二定律"
+    ]
+   },
+   "norm": "先写“重力与静电力的合力为……，方向与竖直方向成……角”，再指出等效最高点的位置；能量方程写成 $W_G+W_E=\\Delta E_\\mathrm{k}$，电势能和机械能的变化分别说明。",
+   "examples": [
+    {
+     "stem": "如图，长为 $L$ 的绝缘轻绳一端固定在 O 点，另一端系质量为 $m$、带正电的小球，空间有水平向右的匀强电场。小球静止在 C 点时，绳与竖直方向成 $37^\\circ$ 角。重力加速度为 $g$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。要使小球从 C 点出发后能在竖直面内做完整的圆周运动，在 C 点至少要给它多大的速度？",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"22\" x2=\"294\" y2=\"22\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,22 292.6,19 292.6,25\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"100\" x2=\"294\" y2=\"100\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,100 292.6,97 292.6,103\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"184\" x2=\"294\" y2=\"184\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,184 292.6,181 292.6,187\" fill=\"#7a827d\"/><text x=\"296\" y=\"16\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"160\" cy=\"100\" r=\"66\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"100\" x2=\"199.6\" y2=\"152.8\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"199.6\" cy=\"152.8\" r=\"7\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"100\" x2=\"160\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"160,128 161.1,128 162.3,127.9 163.4,127.8 164.5,127.6 165.6,127.4 166.7,127.2 167.8,126.9 168.9,126.6 169.9,126.2 171,125.8 172,125.3 173,124.8 174,124.2 175,123.6 175.9,123 176.9,122.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"172\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"#1d2320\"/><text x=\"150\" y=\"96\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><circle cx=\"120.4\" cy=\"47.2\" r=\"3\" fill=\"#1d2320\"/><text x=\"112.4\" y=\"43.2\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">D</text><text x=\"211.6\" y=\"162.8\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">C</text></svg>",
+     "steps": [
+      "小球静止在 C 点，重力与静电力的合力 $F^{\\prime}=\\dfrac{mg}{\\cos37^\\circ}=\\dfrac54mg$，沿 OC 方向，等效重力加速度 $g^{\\prime}=\\dfrac54g$。",
+      "C 是等效最低点，CO 的延长线与圆的交点 D 是等效最高点，小球在 D 点最容易脱离圆周。",
+      "恰好通过 D 点时绳的拉力为零：$\\dfrac54mg=\\dfrac{mv_D^2}{L}$，$v_D^2=\\dfrac54gL$。",
+      "从 C 到 D，等效重力做功 $-\\dfrac54mg\\cdot2L$，由动能定理 $-\\dfrac52mgL=\\dfrac12mv_D^2-\\dfrac12mv_C^2$。",
+      "$v_C^2=\\dfrac54gL+5gL=\\dfrac{25}{4}gL$，$v_C=\\dfrac52\\sqrt{gL}$。与只有重力时的 $\\sqrt{5gL}$ 相比，只是把 $g$ 换成 $\\dfrac54g$。"
+     ]
+    },
+    {
+     "stem": "如图，半径为 $R$ 的光滑绝缘圆环固定在竖直面内，空间有水平向右的匀强电场。质量为 $m$、带正电的小珠套在环上，静电力大小等于重力 $mg$。小珠从与圆心 O 等高的最左点 M 由静止释放，求它的最大动能。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"22\" x2=\"294\" y2=\"22\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,22 292.6,19 292.6,25\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"184\" x2=\"294\" y2=\"184\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,184 292.6,181 292.6,187\" fill=\"#7a827d\"/><text x=\"296\" y=\"16\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"160\" cy=\"102\" r=\"66\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"94\" y1=\"102\" x2=\"226\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"36\" x2=\"160\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"94\" cy=\"102\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"82\" y=\"107\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">M</text><circle cx=\"160\" cy=\"102\" r=\"3\" fill=\"#1d2320\"/><text x=\"168\" y=\"98\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><circle cx=\"206.7\" cy=\"148.7\" r=\"3\" fill=\"#1d2320\"/><text x=\"216.7\" y=\"158.7\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><line x1=\"160\" y1=\"102\" x2=\"206.7\" y2=\"148.7\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"192\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">45°</text></svg>",
+     "steps": [
+      "静电力 $qE=mg$ 向右，重力向下，合力 $F^{\\prime}=\\sqrt2mg$，方向与竖直方向成 $45^\\circ$，指向右下。",
+      "等效最低点 N 在圆心右下方 $45^\\circ$ 处，小珠经过 N 点时动能最大。",
+      "从 M 到 N，小珠下降的高度 $h=R\\sin45^\\circ=\\dfrac{\\sqrt2}{2}R$，重力做功 $W_G=\\dfrac{\\sqrt2}{2}mgR$。",
+      "水平向右的位移 $x=R+R\\cos45^\\circ=\\left(1+\\dfrac{\\sqrt2}{2}\\right)R$，静电力做功 $W_E=\\left(1+\\dfrac{\\sqrt2}{2}\\right)mgR$。"
+     ],
+     "last": {
+      "type": "fill",
+      "answerKind": "expr",
+      "vars": [
+       "m",
+       "g",
+       "R"
+      ],
+      "stem": "最后一步：环的弹力不做功，由动能定理，小珠的最大动能为 ____（用 $m$、$g$、$R$ 表示）",
+      "answer": "(1+sqrt(2))*m*g*R",
+      "explain": "$E_\\mathrm{km}=W_G+W_E=(1+\\sqrt2)mgR$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "质量为 $m$、带正电的小球用长为 $L$ 的绝缘细绳系在 O 点，处在竖直向上的匀强电场中，静电力大小为 $\\dfrac12mg$，重力加速度为 $g$。小球恰好能在竖直面内做完整的圆周运动，它经过最高点时的速度大小为",
+     "choices": [
+      "$\\sqrt{gL}$",
+      "$\\sqrt{2gL}$",
+      "$\\sqrt{\\dfrac{gL}{2}}$",
+      "$\\sqrt{\\dfrac{3gL}{2}}$"
+     ],
+     "answer": 2,
+     "explain": "重力与静电力的合力 $\\dfrac12mg$ 向下，等效重力加速度 $\\dfrac g2$。恰好通过最高点时绳拉力为零，$\\dfrac12mg=\\dfrac{mv^2}{L}$，$v=\\sqrt{\\dfrac{gL}{2}}$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图，带正电的小球用绝缘细线悬挂在水平向右的匀强电场中，能静止在 B 点，此时细线与竖直方向成 $37^\\circ$ 角。现把小球拉到最低点 A 由静止释放，不计空气阻力，细线偏离竖直方向的最大角度为",
+     "choices": [
+      "$74^\\circ$",
+      "$37^\\circ$",
+      "$53^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 0,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"30\" x2=\"294\" y2=\"30\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,30 292.6,27 292.6,33\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"100\" x2=\"294\" y2=\"100\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,100 292.6,97 292.6,103\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"180\" x2=\"294\" y2=\"180\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,180 292.6,177 292.6,183\" fill=\"#7a827d\"/><text x=\"296\" y=\"24\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"110\" y1=\"22\" x2=\"210\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"114\" y1=\"22\" x2=\"119\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"123\" y1=\"22\" x2=\"128\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"132\" y1=\"22\" x2=\"137\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"141\" y1=\"22\" x2=\"146\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"22\" x2=\"155\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"159\" y1=\"22\" x2=\"164\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"168\" y1=\"22\" x2=\"173\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"177\" y1=\"22\" x2=\"182\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"186\" y1=\"22\" x2=\"191\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"195\" y1=\"22\" x2=\"200\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"22\" x2=\"209\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"158\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"22\" x2=\"236.8\" y2=\"124.4\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"241.6\" cy=\"130.8\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"160,62 161.6,62 163.2,61.9 164.8,61.7 166.4,61.5 168,61.2 169.6,60.8 171.2,60.4 172.7,59.9 174.2,59.4 175.7,58.8 177.2,58.1 178.6,57.4 180,56.6 181.4,55.8 182.8,54.9 184.1,53.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"178\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text><text x=\"145\" y=\"163\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">A</text><text x=\"255.6\" y=\"135.8\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text></svg>",
+     "explain": "B 是等效最低点。小球从 A 释放后像单摆一样以 B 为中心摆动，两侧摆角相等，都是 $37^\\circ$，所以最大偏角为 $74^\\circ$。到 B 点时小球有速度，不会停在那里。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图，空间有水平向右的匀强电场，带正电的小球从 P 点以速度 $v_0$ 竖直向上抛出，后来经过与 P 等高的 Q 点。小球受到的静电力大小是重力的 $\\dfrac34$，重力加速度为 $g$，不计空气阻力。下列说法正确的是",
+     "choices": [
+      "小球在最高点的速度大小为 $\\dfrac34v_0$",
+      "P、Q 两点的距离为 $\\dfrac{3v_0^2}{2g}$",
+      "小球上升过程中，动能一直减小",
+      "小球在运动过程中机械能守恒"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"24\" x2=\"294\" y2=\"24\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,24 292.6,21 292.6,27\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"190\" x2=\"294\" y2=\"190\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,190 292.6,187 292.6,193\" fill=\"#7a827d\"/><text x=\"296\" y=\"18\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"40\" y1=\"176\" x2=\"300\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><polyline points=\"60,176 60.1,169.2 60.5,162.7 61.2,156.6 62.1,150.8 63.3,145.4 64.7,140.3 66.4,135.6 68.4,131.2 70.6,127.2 73.1,123.5 75.9,120.2 78.9,117.2 82.2,114.6 85.7,112.3 89.5,110.4 93.6,108.8 97.9,107.6 102.5,106.7 107.4,106.2 112.5,106 117.9,106.2 123.5,106.7 129.4,107.6 135.6,108.8 142,110.4 148.7,112.3 155.7,114.6 162.9,117.2 170.4,120.2 178.1,123.5 186.1,127.2 194.4,131.2 202.9,135.6 211.7,140.3 220.8,145.4 230.1,150.8 239.7,156.6 249.5,162.7 259.6,169.2 270,176\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"60\" y1=\"176\" x2=\"60\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"60,136 57,143.4 63,143.4\" fill=\"#1d2320\"/><text x=\"50\" y=\"146\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><circle cx=\"60\" cy=\"176\" r=\"3\" fill=\"#1d2320\"/><circle cx=\"112.5\" cy=\"106\" r=\"3\" fill=\"#1d2320\"/><text x=\"112.5\" y=\"97\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">最高点</text><circle cx=\"270\" cy=\"176\" r=\"3\" fill=\"#1d2320\"/><text x=\"52\" y=\"172\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">P</text><text x=\"278\" y=\"170\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Q</text></svg>",
+     "explain": "竖直方向是竖直上抛，到最高点用时 $\\dfrac{v_0}{g}$，水平加速度 $\\dfrac34g$，水平速度 $\\dfrac34v_0$。到 Q 用时 $\\dfrac{2v_0}{g}$，$PQ=\\dfrac12\\cdot\\dfrac34g\\cdot\\left(\\dfrac{2v_0}{g}\\right)^2=\\dfrac{3v_0^2}{2g}$。速度与合力垂直时动能最小，这发生在到达最高点之前，之后动能增大。静电力做功，机械能增加。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图，质量 $m=0.040\\ \\mathrm{kg}$、电荷量 $q=+1.0\\times10^{-5}\\ \\mathrm{C}$ 的小球用长 $L=0.40\\ \\mathrm{m}$ 的绝缘细线系在 O 点，处在水平向右的匀强电场中，可以静止在 B 点，此时细线与竖直方向成 $37^\\circ$ 角。现把小球拉到与 O 等高的 A 点，细线伸直，由静止释放。$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，不计空气阻力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 匀强电场的场强大小为 ____ $\\times10^{4}\\ \\mathrm{N/C}$",
+       "answer": "3",
+       "verify": "0.04*10*0.75/10^-5/10^4",
+       "explain": "在 B 点平衡，$qE=mg\\tan37^\\circ=0.40\\times0.75\\ \\mathrm{N}=0.30\\ \\mathrm{N}$，$E=\\dfrac{0.30}{1.0\\times10^{-5}}\\ \\mathrm{N/C}=3\\times10^{4}\\ \\mathrm{N/C}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 小球的最大速度为 ____ m/s",
+       "answer": "2",
+       "verify": "sqrt(2*(0.4*0.4*0.8-0.3*0.4*(1-0.6))/0.04)",
+       "explain": "B 是等效最低点，速度最大。从 A 到 B：重力做功 $mgL\\cos37^\\circ=0.128\\ \\mathrm{J}$，静电力做功 $-qEL(1-\\sin37^\\circ)=-0.048\\ \\mathrm{J}$，合计 $0.080\\ \\mathrm{J}=\\dfrac12mv^2$，$v=2\\ \\mathrm{m/s}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 小球速度最大时，细线的拉力大小为 ____ N",
+       "answer": "0.9",
+       "verify": "0.04*10/0.8+0.04*2^2/0.4",
+       "explain": "等效重力 $F^{\\prime}=\\dfrac{mg}{\\cos37^\\circ}=0.50\\ \\mathrm{N}$，沿细线方向 $F_T-F^{\\prime}=\\dfrac{mv^2}{L}=0.40\\ \\mathrm{N}$，$F_T=0.90\\ \\mathrm{N}$。",
+       "score": 4
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"30\" x2=\"294\" y2=\"30\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,30 292.6,27 292.6,33\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"184\" x2=\"294\" y2=\"184\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,184 292.6,181 292.6,187\" fill=\"#7a827d\"/><text x=\"296\" y=\"24\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"110\" cy=\"60\" r=\"3\" fill=\"#1d2320\"/><text x=\"100\" y=\"56\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><line x1=\"110\" y1=\"60\" x2=\"230\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"237\" cy=\"60\" r=\"7\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"56\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">A</text><line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"60\" x2=\"182\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"186.2\" cy=\"161.6\" r=\"7\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"198.2\" y=\"167.6\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><polyline points=\"110,90 111.2,90 112.4,89.9 113.6,89.8 114.8,89.6 116,89.4 117.2,89.1 118.4,88.8 119.5,88.4 120.7,88 121.8,87.6 122.9,87.1 124,86.5 125,86 126.1,85.3 127.1,84.7 128.1,84\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"123\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text><polyline points=\"186.4,161.4 192.2,156.8 197.6,151.9 202.8,146.7 207.6,141.2 212.2,135.4 216.4,129.4 220.2,123.1 223.7,116.7 226.7,110 229.4,103.2 231.7,96.2 233.6,89.1 235.1,81.9 236.2,74.7 236.8,67.3 237,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "explain": "平衡位置就是等效最低点。求速度时两个力的功分开算，不容易错；求拉力时把两个力合成一个等效重力，方程最简单。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图，光滑绝缘水平轨道与半径 $R=0.60\\ \\mathrm{m}$ 的光滑绝缘竖直圆轨道在最低点 B 平滑连接，小滑块从 B 点进入圆轨道，沿内侧运动一周后可从 B 点离开。整个空间有水平向右的匀强电场。质量 $m=0.020\\ \\mathrm{kg}$、带正电的小滑块受到的静电力大小为 $0.15\\ \\mathrm{N}$，从水平轨道上的 A 点由静止释放，恰好能沿圆轨道运动一周而不脱离。$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 滑块所受重力与静电力的合力大小为 ____ N",
+       "answer": "0.25",
+       "verify": "sqrt(0.2^2+0.15^2)",
+       "explain": "$F^{\\prime}=\\sqrt{0.20^2+0.15^2}\\ \\mathrm{N}=0.25\\ \\mathrm{N}$，方向右下方，与竖直方向成 $37^\\circ$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 滑块在圆轨道上的最小速度为 ____ m/s（结果保留两位有效数字）",
+       "answer": "2.7",
+       "verify": "sqrt(0.25*0.6/0.02)",
+       "sig": 2,
+       "explain": "等效最高点 D 在圆心左上方，与竖直方向成 $37^\\circ$。恰好不脱离时轨道压力为零，$F^{\\prime}=\\dfrac{mv_D^2}{R}$，$v_D=\\sqrt{\\dfrac{0.25\\times0.60}{0.020}}\\ \\mathrm{m/s}\\approx2.7\\ \\mathrm{m/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) A、B 之间的距离 $s=$ ____ m",
+       "answer": "2.3",
+       "verify": "(0.5*0.25*0.6+0.2*(0.6+0.6*0.8))/0.15+0.6*0.6",
+       "explain": "D 点在 B 点左侧 $R\\sin37^\\circ=0.36\\ \\mathrm{m}$，比 B 高 $R(1+\\cos37^\\circ)=1.08\\ \\mathrm{m}$。从 A 到 D 由动能定理：$0.15(s-0.36)-0.20\\times1.08=\\dfrac12mv_D^2=0.075$，解得 $s=2.3\\ \\mathrm{m}$。",
+       "score": 6
+      }
+     ],
+     "svg": "<svg viewBox=\"0 0 320 198\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"40\" x2=\"114\" y2=\"40\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"120,40 112.6,37 112.6,43\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"80\" x2=\"114\" y2=\"80\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"120,80 112.6,77 112.6,83\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"120\" x2=\"114\" y2=\"120\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"120,120 112.6,117 112.6,123\" fill=\"#7a827d\"/><text x=\"114\" y=\"34\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"30\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"230\" cy=\"96\" r=\"64\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"96\" r=\"3\" fill=\"#1d2320\"/><text x=\"238\" y=\"92\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><rect x=\"60\" y=\"148\" width=\"14\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"67\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"230\" cy=\"160\" r=\"3\" fill=\"#1d2320\"/><text x=\"230\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"67\" y1=\"164\" x2=\"67\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"180\" x2=\"230\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"187\" x2=\"72\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"68,187 73.6,189.2 73.6,184.8\" fill=\"#1d2320\"/><line x1=\"158\" y1=\"187\" x2=\"225\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"229,187 223.4,184.8 223.4,189.2\" fill=\"#1d2320\"/><text x=\"149\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">s</text><line x1=\"230\" y1=\"96\" x2=\"275.3\" y2=\"141.3\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"258\" y=\"118\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">R</text></svg>",
+     "explain": "最容易脱离轨道的位置不是几何最高点，而是等效最高点。静电力的功只看水平位移，从 A 到 D 的水平位移是 $s-R\\sin37^\\circ$。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "如图，半径为 $R$ 的光滑绝缘圆环固定在竖直面内，空间有水平向右的匀强电场。质量为 $m$、带正电的小珠套在环上，静电力大小为 $\\dfrac{\\sqrt3}{3}mg$，重力加速度为 $g$。小珠恰好能沿圆环做完整的圆周运动，它的最大动能为",
+     "choices": [
+      "$2mgR$",
+      "$\\dfrac{2\\sqrt3}{3}mgR$",
+      "$4mgR$",
+      "$\\dfrac{4\\sqrt3}{3}mgR$"
+     ],
+     "answer": 3,
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"22\" x2=\"294\" y2=\"22\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,22 292.6,19 292.6,25\" fill=\"#7a827d\"/><line x1=\"20\" y1=\"184\" x2=\"294\" y2=\"184\" stroke=\"#7a827d\" stroke-width=\"1\"/><polygon points=\"300,184 292.6,181 292.6,187\" fill=\"#7a827d\"/><text x=\"296\" y=\"16\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><circle cx=\"160\" cy=\"102\" r=\"66\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"102\" r=\"3\" fill=\"#1d2320\"/><text x=\"168\" y=\"98\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">O</text><circle cx=\"160\" cy=\"168\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "等效重力 $F^{\\prime}=\\sqrt{(mg)^2+\\left(\\dfrac{\\sqrt3}{3}mg\\right)^2}=\\dfrac{2\\sqrt3}{3}mg$。小珠套在环上，环既能推也能拉，恰好做完整圆周时在等效最高点速度为零。到等效最低点，$E_\\mathrm{km}=F^{\\prime}\\cdot2R=\\dfrac{4\\sqrt3}{3}mgR$。",
+     "tier": "压轴"
+    }
+   ]
+  }
+ ]
+}

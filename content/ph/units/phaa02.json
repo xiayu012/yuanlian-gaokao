@@ -1,0 +1,1838 @@
+{
+ "unit": "phaa02",
+ "points": [
+  {
+   "id": "phaa02p01",
+   "title": "匀变速直线运动的速度与时间的关系",
+   "prereq": [],
+   "keywords": [
+    "匀变速直线运动 速度与时间",
+    "v=v0+at",
+    "v-t图像 匀变速"
+   ],
+   "lesson": "沿一条直线、加速度保持不变的运动，叫**匀变速直线运动**。汽车起步和刹车、物体下落，常可近似看成这种运动。它最大的特点是：相等时间内速度的变化量相等。\n\n由加速度的定义 $a=\\dfrac{v-v_0}{t}$，得到速度与时间的关系：\n\n$$v=v_0+at$$\n\n$v_0$ 是初速度，$v$ 是 $t$ 时刻的速度，单位都是 $\\mathrm{m/s}$；$a$ 是加速度，单位 $\\mathrm{m/s^2}$。公式只适用于匀变速直线运动。\n\n$v_0$、$v$、$a$ 都是矢量，先选正方向，通常取 $v_0$ 的方向为正。加速时 $a>0$，减速时 $a<0$。\n\n在 $v-t$ 图像中，匀变速直线运动的图线是倾斜直线：纵截距是 $v_0$，斜率是 $a$。图线穿过时间轴，表示速度反向。\n\n用公式前要看实际情况：汽车刹车，速度减到 0 就停住，不会倒着走。\n\n**例** 汽车以 $20\\ \\mathrm{m/s}$ 行驶，刹车时加速度大小为 $5\\ \\mathrm{m/s^2}$。求刹车后 $3\\ \\mathrm{s}$ 末和 $5\\ \\mathrm{s}$ 末的速度。\n\n解：取初速度方向为正，$a=-5\\ \\mathrm{m/s^2}$。\n先求停下的时间：$t_0=\\dfrac{0-20}{-5}=4\\ \\mathrm{s}$。\n$3\\ \\mathrm{s}<4\\ \\mathrm{s}$，$v=20-5\\times3=5\\ \\mathrm{m/s}$。\n$5\\ \\mathrm{s}>4\\ \\mathrm{s}$，车已停下，$v=0$，不能写成 $-5\\ \\mathrm{m/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：每过一秒，速度加一样多",
+     "body": "小车的初速度是 $2\\ \\mathrm{m/s}$，加速度是 $1\\ \\mathrm{m/s^2}$。拖动时间，每隔 $1\\ \\mathrm{s}$ 停一下，读出速度：2、3、4、5……你会看到，每过 $1\\ \\mathrm{s}$ 速度都正好增加 $1\\ \\mathrm{m/s}$，所以速度图线是一条直线，不拐弯。图线和纵轴的交点就是出发时的速度 $2\\ \\mathrm{m/s}$；直线倾斜的程度就是加速度。因为加速度不变，速度随时间均匀变化，$t$ 秒内一共增加 $1\\times t$，再加上原来的 $2$，就得到 $v=2+t$。把停下的位置换成 $2.5\\ \\mathrm{s}$，不用算式，直接从图线上读出 $4.5\\ \\mathrm{m/s}$，再代入式子核对。结论：$v=v_0+at$ 说的就是“原来的速度加上变化的速度”。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 2,
+      "a": 1,
+      "T": 6,
+      "show": [
+       "v"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "物体做匀变速直线运动，初速度为 $2\\ \\mathrm{m/s}$，加速度为 $1.5\\ \\mathrm{m/s^2}$，$4\\ \\mathrm{s}$ 末的速度为 ____ m/s",
+      "answer": "8",
+      "verify": "2+1.5*4",
+      "explain": "$v=v_0+at=2+1.5\\times4=8\\ \\mathrm{m/s}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：刹车刹出了负速度",
+     "body": "题目：汽车以 $72\\ \\mathrm{km/h}$ 行驶，刹车时加速度大小为 $4\\ \\mathrm{m/s^2}$，求刹车后 $8\\ \\mathrm{s}$ 末的速度。\n\n错误解法：$v_0=20\\ \\mathrm{m/s}$，$v=20-4\\times8=-12\\ \\mathrm{m/s}$，“负号表示汽车倒着开”。\n\n单位换算对了，正负号也对了，错在没有想实际过程。刹车时的加速度来自地面的摩擦阻力，车停下以后就没有这个加速度了，汽车不会倒退。$20\\div4=5\\ \\mathrm{s}$ 时车已经停住，$8\\ \\mathrm{s}$ 末的速度是 0。\n\n避免的办法：凡是刹车问题，第一步先求停车时间 $t_0=\\dfrac{v_0}{|a|}$，再和题目给的时间比较。但有些运动减速到零以后会反向，例如沿光滑斜面上滑的物块，加速度一直不变，这时负速度是有意义的。",
+     "check": {
+      "type": "fill",
+      "stem": "汽车以 $15\\ \\mathrm{m/s}$ 的速度行驶，刹车时加速度大小为 $5\\ \\mathrm{m/s^2}$，刹车后 $4\\ \\mathrm{s}$ 末的速度大小为 ____ m/s",
+      "answer": "0",
+      "verify": "0",
+      "explain": "停车时间 $\\dfrac{15}{5}=3\\ \\mathrm{s}<4\\ \\mathrm{s}$，车早已停下，速度为 0。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "两段运动接起来算",
+     "body": "一列地铁从静止出发，先以 $1.2\\ \\mathrm{m/s^2}$ 的加速度加速 $15\\ \\mathrm{s}$，再匀速行驶 $60\\ \\mathrm{s}$，最后匀减速，用 $20\\ \\mathrm{s}$ 停下。求匀速时的速度和减速时的加速度。\n\n第一段：$v_0=0$，$v=v_0+at=1.2\\times15=18\\ \\mathrm{m/s}$。这也是第二段的速度。\n\n第三段：初速度就是前一段的末速度，$v_0=18\\ \\mathrm{m/s}$，末速度为 0，$a=\\dfrac{0-18}{20}=-0.9\\ \\mathrm{m/s^2}$，负号表示与运动方向相反。\n\n关键在“接头”：前一段的末速度等于后一段的初速度，而每一段的加速度各不相同，公式必须分段用。\n\n最后一步留给你：从出发到停下，$5\\ \\mathrm{s}$ 末和最后 $5\\ \\mathrm{s}$ 开始时，哪一刻的速度大？（提示：最后 $5\\ \\mathrm{s}$ 倒过来看，就是从 0 开始以 $0.9\\ \\mathrm{m/s^2}$ 加速 $5\\ \\mathrm{s}$。）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一列动车出站后沿直线匀加速行驶，速度为 $10\\ \\mathrm{m/s}$ 时开始计时，加速度大小为 $0.4\\ \\mathrm{m/s^2}$，则 $60\\ \\mathrm{s}$ 末动车的速度大小为 ____ m/s",
+     "answer": "34",
+     "verify": "10+0.4*60",
+     "explain": "$v=v_0+at=10+0.4\\times60=34\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于匀变速直线运动，下列说法正确的是",
+     "choices": [
+      "速度的大小一定越来越大",
+      "任意相等时间内的位移相等",
+      "加速度的大小均匀地变化",
+      "任意相等时间内速度的变化量相等"
+     ],
+     "answer": 3,
+     "explain": "匀变速直线运动的加速度不变，由 $\\Delta v=a\\Delta t$，相等时间内速度变化量相等。它可以加速，也可以减速；相等时间内位移相等的是匀速直线运动。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "匀变速直线运动的 v-t 图线是一条倾斜的直线",
+      "v-t 图线向下倾斜，物体一定在减速",
+      "v-t 图线穿过时间轴，说明速度方向改变",
+      "由 v=v₀+at 可知，速度与时间成正比"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "图线向下倾斜只表示加速度为负。若速度也为负，物体在反向加速。只有 $v_0=0$ 时，$v$ 才与 $t$ 成正比，否则只是一次函数关系。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "汽车以 $72\\ \\mathrm{km/h}$ 的速度在平直公路上行驶，发现险情后紧急刹车，加速度大小为 $5\\ \\mathrm{m/s^2}$。从刹车开始计时，$3\\ \\mathrm{s}$ 末汽车的速度大小为 ____ m/s，$6\\ \\mathrm{s}$ 末汽车的速度大小为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "5,0",
+     "verify": [
+      "20-5*3",
+      "0"
+     ],
+     "explain": "$v_0=20\\ \\mathrm{m/s}$，停车时间 $t_0=\\dfrac{20}{5}=4\\ \\mathrm{s}$。$3\\ \\mathrm{s}$ 末 $v=20-15=5\\ \\mathrm{m/s}$；$6\\ \\mathrm{s}$ 末车已停下，速度为 0。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "甲、乙两物体沿同一直线运动的 $v-t$ 图像如图所示。下列说法正确的是",
+     "choices": [
+      "2 s 末甲、乙两物体的速度相同",
+      "2 s 末甲、乙两物体一定相遇",
+      "甲、乙两物体的加速度相同",
+      "0～4 s 内甲、乙的运动方向相反"
+     ],
+     "answer": 0,
+     "explain": "图线交点表示同一时刻速度相同，都是 $4\\ \\mathrm{m/s}$；是否相遇还要看出发位置和位移。甲的加速度为 $1\\ \\mathrm{m/s^2}$，乙为 $-1\\ \\mathrm{m/s^2}$，方向相反；两者速度都为正，运动方向相同。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"116.9\" y1=\"42.0\" x2=\"116.9\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"185.8\" y1=\"42.0\" x2=\"185.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"254.8\" y1=\"42.0\" x2=\"254.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"133.8\" x2=\"272.0\" y2=\"133.8\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"95.5\" x2=\"272.0\" y2=\"95.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"57.3\" x2=\"272.0\" y2=\"57.3\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"116.9\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"185.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"254.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"138.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2</text><text x=\"42\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"61.8\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,133.8 185.8,57.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,57.3 254.8,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"189.3\" y=\"56.3\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">甲</text><text x=\"230.6\" y=\"147.1\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "电梯由静止开始向上匀加速运动，加速度大小为 $a_1$，经时间 $t_1$ 后立即改为匀减速运动，加速度大小为 $a_2$。再经时间 $t_2$（电梯仍在上升），用已知量表示，电梯的速度大小为 ____",
+     "vars": [
+      "a_1",
+      "a_2",
+      "t_1",
+      "t_2"
+     ],
+     "answer": "a_1*t_1-a_2*t_2",
+     "explain": "加速阶段末速度 $v_1=a_1t_1$，它是减速阶段的初速度。取向上为正，$v=v_1-a_2t_2=a_1t_1-a_2t_2$。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "物体做直线运动，速度随时间变化的关系如左栏（均为国际单位），把它与从 $t=0$ 开始的运动情况连起来。",
+     "left": [
+      "$v=3+2t$",
+      "$v=6-2t$",
+      "$v=-4t$",
+      "$v=-5$"
+     ],
+     "right": [
+      "沿负方向匀速运动",
+      "先沿正方向减速，后反向加速",
+      "由静止开始沿负方向匀加速运动",
+      "沿正方向匀加速运动"
+     ],
+     "answer": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "explain": "对照 $v=v_0+at$：$v_0$ 与 $a$ 同号则一直加速，异号则先减速，减到零再反向加速；$v_0=0$ 是由静止开始；没有 $t$ 的项就是匀速。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "无人机从地面起飞，沿竖直方向运动，取竖直向上为正方向，它的 $v-t$ 图像如图所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $5\\ \\mathrm{s}\\sim9\\ \\mathrm{s}$ 内无人机的加速度为 ____ m/s²",
+       "answer": "-4",
+       "verify": "(-8-8)/(9-5)",
+       "explain": "斜率 $\\dfrac{-8-8}{9-5}=-4\\ \\mathrm{m/s^2}$，负号表示方向竖直向下。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 无人机到达最高点的时刻为 $t=$ ____ s",
+       "answer": "7",
+       "verify": "5+8/4",
+       "explain": "速度由正变负的时刻到达最高点。$8-4\\Delta t=0$，$\\Delta t=2\\ \\mathrm{s}$，即 $t=7\\ \\mathrm{s}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) $7\\ \\mathrm{s}\\sim9\\ \\mathrm{s}$ 内，无人机",
+       "choices": [
+        "向上减速",
+        "向下减速",
+        "向上加速",
+        "向下加速"
+       ],
+       "answer": 3,
+       "explain": "速度为负，向下运动；加速度也为负，与速度同向，所以向下加速。"
+      }
+     ],
+     "explain": "$v-t$ 图线的斜率是加速度，图线与时间轴的交点是速度反向的时刻，对竖直运动就是最高点。加速还是减速，看速度和加速度是否同号。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"97.8\" y1=\"42.0\" x2=\"97.8\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"172.4\" y1=\"42.0\" x2=\"172.4\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"222.2\" y1=\"42.0\" x2=\"222.2\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"272.0\" y1=\"42.0\" x2=\"272.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"177.5\" x2=\"272.0\" y2=\"177.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"42.0\" x2=\"272.0\" y2=\"42.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"109.765\" x2=\"297\" y2=\"109.765\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,109.8 292.0,106.2 292.0,113.4\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"101.76470588235294\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"97.8\" y=\"125.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"172.4\" y=\"125.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"213.2\" y=\"125.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"281.0\" y=\"125.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><text x=\"42\" y=\"182.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−8</text><text x=\"42\" y=\"46.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"114.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,109.8 97.8,42.0 172.4,42.0 272.0,177.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "用打点计时器研究小车的运动，根据纸带算出几个时刻的速度，在坐标纸上描点并画出拟合直线，如图所示，直线过点 $(0.2,\\ 0.34)$ 和 $(0,\\ 0.20)$。由图像可得，计时开始时小车的速度大小为 ____ m/s，小车的加速度大小为 ____ m/s²（结果均保留 2 位有效数字）。",
+     "answerKind": "tuple",
+     "answer": "0.20,0.70",
+     "verify": [
+      "0.20",
+      "(0.34-0.20)/0.2"
+     ],
+     "sig": 2,
+     "explain": "图线的纵截距表示 $t=0$ 时的速度，为 $0.20\\ \\mathrm{m/s}$；斜率表示加速度，$a=\\dfrac{0.34-0.20}{0.2}=0.70\\ \\mathrm{m/s^2}$。求斜率要在直线上取点，不要取偏离直线的实验点。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"88.7\" y1=\"42.0\" x2=\"88.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"129.5\" y1=\"42.0\" x2=\"129.5\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"170.2\" y1=\"42.0\" x2=\"170.2\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"210.9\" y1=\"42.0\" x2=\"210.9\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"151.0\" x2=\"272.0\" y2=\"151.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"130.1\" x2=\"272.0\" y2=\"130.1\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"109.1\" x2=\"272.0\" y2=\"109.1\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"88.1\" x2=\"272.0\" y2=\"88.1\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"67.2\" x2=\"272.0\" y2=\"67.2\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"46.2\" x2=\"272.0\" y2=\"46.2\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"88.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"129.5\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"170.2\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><text x=\"210.9\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"251.6\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.5</text><text x=\"42\" y=\"155.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.1</text><text x=\"42\" y=\"134.6\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><text x=\"42\" y=\"113.6\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.3</text><text x=\"42\" y=\"92.6\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"42\" y=\"71.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.5</text><text x=\"42\" y=\"50.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,130.1 263.9,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"88.7\" cy=\"115.4\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"129.5\" cy=\"99.7\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"170.2\" cy=\"87.1\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"210.9\" cy=\"71.4\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"251.6\" cy=\"56.7\" r=\"2.6\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "质点做匀变速直线运动，$2\\ \\mathrm{s}$ 末速度大小为 $6\\ \\mathrm{m/s}$，$5\\ \\mathrm{s}$ 末速度大小为 $9\\ \\mathrm{m/s}$，这两个时刻速度的方向相反。取 $2\\ \\mathrm{s}$ 末速度的方向为正方向，质点的加速度为 ____ m/s²，$t=0$ 时的速度为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "-5,16",
+     "verify": [
+      "(-9-6)/(5-2)",
+      "6-(-9-6)/(5-2)*2"
+     ],
+     "explain": "$v_2=6\\ \\mathrm{m/s}$，$v_5=-9\\ \\mathrm{m/s}$，$a=\\dfrac{-9-6}{3}=-5\\ \\mathrm{m/s^2}$。由 $v_2=v_0+a\\times2$ 得 $v_0=6+10=16\\ \\mathrm{m/s}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "物体做匀加速直线运动，初速度为 {u:d} m/s，加速度为 {a:d} m/s²，则 {t:d} s 末的速度为 ____ m/s",
+     "vars": {
+      "u": [
+       1,
+       12
+      ],
+      "a": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        2.5,
+        3,
+        4
+       ]
+      },
+      "t": [
+       2,
+       8
+      ]
+     },
+     "let": {
+      "v": "u+a*t"
+     },
+     "answer": "v",
+     "difficulty": 1,
+     "explain": "$v=v_0+at={u:d}+{a:d}\\times{t:d}={v:d}$ m/s。"
+    },
+    {
+     "id": "t2",
+     "stem": "汽车以 {u:d} m/s 的速度行驶，刹车时加速度大小为 {a:d} m/s²。从开始刹车计时，{t:d} s 末汽车的速度大小为 ____ m/s",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      },
+      "a": {
+       "choose": [
+        4,
+        5,
+        6,
+        8
+       ]
+      },
+      "t": [
+       2,
+       7
+      ]
+     },
+     "let": {
+      "u": "k*a",
+      "v": "max(u-a*t,0)"
+     },
+     "answer": "v",
+     "difficulty": 2,
+     "explain": "先求停车时间 $t_0=\\dfrac{{u:d}}{{a:d}}={k:d}$ s，再和 {t:d} s 比较：没停就用 $v=v_0-at$，已停则速度为 0。所以 {t:d} s 末的速度为 {v:d} m/s。"
+    },
+    {
+     "id": "t3",
+     "stem": "滑块沿足够长的光滑斜面上滑，初速度为 {u:d} m/s，加速度大小恒为 {a:d} m/s²，方向沿斜面向下。滑块速度变为大小 {w:d} m/s、方向沿斜面向下时，所用的时间为 ____ s",
+     "vars": {
+      "a": {
+       "choose": [
+        2,
+        4,
+        5
+       ]
+      },
+      "m": [
+       1,
+       4
+      ],
+      "n": [
+       1,
+       3
+      ]
+     },
+     "let": {
+      "u": "a*m",
+      "w": "a*n",
+      "t": "m+n"
+     },
+     "answer": "t",
+     "difficulty": 3,
+     "explain": "取沿斜面向上为正，末速度为 $-{w:d}$ m/s，$t=\\dfrac{-{w:d}-{u:d}}{-{a:d}}={t:d}$ s。"
+    }
+   ]
+  },
+  {
+   "id": "phaa02p02",
+   "title": "匀变速直线运动的位移与时间的关系",
+   "prereq": [
+    "phaa02p01"
+   ],
+   "keywords": [
+    "匀变速直线运动 位移与时间",
+    "v-t图像 面积 位移",
+    "x=v0t+at²/2"
+   ],
+   "lesson": "知道速度怎样变，就能算出走了多远。匀速运动的位移 $vt$，正好是 $v-t$ 图线下矩形的面积。对匀变速运动，把时间分成许多很短的小段，每一小段近似匀速，把所有小矩形的面积加起来，分得越细，就越接近图线与时间轴围成的梯形面积。所以：**$v-t$ 图线与时间轴围成的面积表示位移**，时间轴上方为正，下方为负。\n\n梯形面积 $x=\\dfrac{v_0+v}{2}t$，代入 $v=v_0+at$，得\n\n$$x=v_0t+\\dfrac12at^2$$\n\n$v_0$ 是初速度（$\\mathrm{m/s}$），$a$ 是加速度（$\\mathrm{m/s^2}$），$t$ 是时间（$\\mathrm{s}$），$x$ 是位移（$\\mathrm{m}$）。只适用于匀变速直线运动，代入时 $v_0$、$a$、$x$ 都带正负号。$v_0=0$ 时，$x=\\dfrac12at^2$。\n\n刹车问题里，$t$ 不能超过停车时间。\n\n**例** 汽车以 $10\\ \\mathrm{m/s}$ 行驶，以 $2\\ \\mathrm{m/s^2}$ 的加速度匀加速 $4\\ \\mathrm{s}$，求这段时间的位移和第 $4\\ \\mathrm{s}$ 内的位移。\n\n解：$x_4=v_0t+\\dfrac12at^2=10\\times4+\\dfrac12\\times2\\times4^2=56\\ \\mathrm{m}$。\n第 $4\\ \\mathrm{s}$ 内是 $3\\ \\mathrm{s}$ 末到 $4\\ \\mathrm{s}$ 末，前 $3\\ \\mathrm{s}$ 位移 $x_3=10\\times3+\\dfrac12\\times2\\times3^2=39\\ \\mathrm{m}$。\n第 $4\\ \\mathrm{s}$ 内的位移 $x_4-x_3=17\\ \\mathrm{m}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：阴影面积就是走过的位移",
+     "body": "小车由静止开始以 $2\\ \\mathrm{m/s^2}$ 加速。拖动时间，看速度图线下面的阴影：$1\\ \\mathrm{s}$ 时是一个小三角形，面积是 $\\dfrac12\\times1\\times2=1$，小车正好走了 $1\\ \\mathrm{m}$；$2\\ \\mathrm{s}$ 时底和高都变成 2 倍，面积是 $4$，小车走了 $4\\ \\mathrm{m}$；$3\\ \\mathrm{s}$ 时是 $9\\ \\mathrm{m}$。你会看到，阴影面积的数值始终等于小车的位移，因为每一小段时间里“速度乘时间”就是那一小条阴影，全部加起来就是总位移。时间变成 2 倍，位移变成 4 倍，因为底和高同时变大，所以位移和时间的平方成正比。结论：$v-t$ 图线与时间轴围成的面积表示位移。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 0,
+      "a": 2,
+      "T": 5,
+      "show": [
+       "v",
+       "x"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "物体由静止开始匀加速直线运动，第 $1\\ \\mathrm{s}$ 内位移为 $2\\ \\mathrm{m}$，则前 $3\\ \\mathrm{s}$ 内的位移为 ____ m",
+      "answer": "18",
+      "verify": "2*3^2",
+      "explain": "$x=\\dfrac12at^2$，位移与时间的平方成正比，$2\\times3^2=18\\ \\mathrm{m}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：把时间直接代进刹车公式",
+     "body": "题目：汽车以 $12\\ \\mathrm{m/s}$ 行驶，刹车加速度大小为 $6\\ \\mathrm{m/s^2}$，求刹车后 $3\\ \\mathrm{s}$ 内的位移。\n\n错误解法：$x=12\\times3-\\dfrac12\\times6\\times3^2=9\\ \\mathrm{m}$。\n\n结果是正数，看上去也合理，却是错的。停车时间只有 $\\dfrac{12}{6}=2\\ \\mathrm{s}$，$2\\ \\mathrm{s}$ 内的位移是 $12\\times2-\\dfrac12\\times6\\times2^2=12\\ \\mathrm{m}$，车已经停在 $12\\ \\mathrm{m}$ 处不动。把 $t=3\\ \\mathrm{s}$ 代进去，等于认为车在第 $3\\ \\mathrm{s}$ 又倒退了 $3\\ \\mathrm{m}$，所以算少了。\n\n避免的办法：刹车题分两步。第一步求 $t_0=\\dfrac{v_0}{|a|}$；第二步取 $t$ 和 $t_0$ 中较小的一个代入公式。结果是正数也不代表没有问题，要养成先判断的习惯。",
+     "check": {
+      "type": "fill",
+      "stem": "汽车以 $20\\ \\mathrm{m/s}$ 行驶，刹车加速度大小为 $10\\ \\mathrm{m/s^2}$，刹车后 $5\\ \\mathrm{s}$ 内的位移大小为 ____ m",
+      "answer": "20",
+      "verify": "20*2-0.5*10*2^2",
+      "explain": "$t_0=2\\ \\mathrm{s}$，之后车静止，$x=20\\times2-\\dfrac12\\times10\\times2^2=20\\ \\mathrm{m}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "从面积推出公式",
+     "body": "为什么面积就是位移？先看匀速运动：$x=vt$，正好是高为 $v$、底为 $t$ 的矩形面积。\n\n匀变速运动的速度一直在变。把时间 $t$ 平均分成 $n$ 小段，每一段都用开始时的速度当作匀速来算，得到一排台阶形的矩形。$n$ 越大，台阶和斜线之间的小三角形越小；$n$ 很大时，误差趋近于 0，矩形总面积就等于梯形面积。\n\n梯形的上底是 $v_0$，下底是 $v$，高是 $t$：\n\n$$x=\\dfrac{v_0+v}{2}t=\\dfrac{v_0+(v_0+at)}{2}t=v_0t+\\dfrac12at^2$$\n\n从图上看，梯形可以拆成一个矩形和一个三角形：矩形 $v_0t$ 是保持初速度能走的位移，三角形 $\\dfrac12\\cdot at\\cdot t$ 是因为加速多走的位移。\n\n“先分小段，再求和”的办法对任何直线运动都成立，所以图线是曲线时，面积仍然表示位移。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "滑雪者以 $2\\ \\mathrm{m/s}$ 的初速度沿直雪道匀加速下滑，加速度大小为 $3\\ \\mathrm{m/s^2}$，在 $4\\ \\mathrm{s}$ 内的位移大小为 ____ m",
+     "answer": "32",
+     "verify": "2*4+0.5*3*4^2",
+     "explain": "$x=v_0t+\\dfrac12at^2=2\\times4+\\dfrac12\\times3\\times4^2=32\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "质点做直线运动，位移随时间变化的关系为 $x=5t+t^2$（均为国际单位），则质点的初速度和加速度分别为",
+     "choices": [
+      "$5\\ \\mathrm{m/s}$，$1\\ \\mathrm{m/s^2}$",
+      "$1\\ \\mathrm{m/s}$，$5\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s}$，$2\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s}$，$0.5\\ \\mathrm{m/s^2}$"
+     ],
+     "answer": 2,
+     "explain": "与 $x=v_0t+\\dfrac12at^2$ 比较，$v_0=5\\ \\mathrm{m/s}$，$\\dfrac12a=1\\ \\mathrm{m/s^2}$，所以 $a=2\\ \\mathrm{m/s^2}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "v-t 图线与时间轴围成的面积表示位移的大小",
+      "时间轴下方的面积表示位移沿负方向",
+      "由静止开始的匀加速运动，位移与时间成正比",
+      "v-t 图线是曲线时，面积就不能表示位移"
+     ],
+     "answer": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "explain": "分割求和的办法对任何直线运动都成立。由静止开始时 $x=\\dfrac12at^2$，位移与时间的平方成正比。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "汽车以 $108\\ \\mathrm{km/h}$ 的速度行驶，前方出现障碍，司机立即刹车，加速度大小为 $7.5\\ \\mathrm{m/s^2}$。从刹车开始，$2\\ \\mathrm{s}$ 内汽车的位移大小为 ____ m，$6\\ \\mathrm{s}$ 内汽车的位移大小为 ____ m。",
+     "answerKind": "tuple",
+     "answer": "45,60",
+     "verify": [
+      "30*2-0.5*7.5*2^2",
+      "30*4-0.5*7.5*4^2"
+     ],
+     "explain": "$v_0=30\\ \\mathrm{m/s}$，停车时间 $t_0=\\dfrac{30}{7.5}=4\\ \\mathrm{s}$。$2\\ \\mathrm{s}$ 内 $x=30\\times2-\\dfrac12\\times7.5\\times2^2=45\\ \\mathrm{m}$；$6\\ \\mathrm{s}$ 内只运动了 $4\\ \\mathrm{s}$，$x=30\\times4-\\dfrac12\\times7.5\\times4^2=60\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "物体由静止开始做匀加速直线运动，加速度大小为 $2\\ \\mathrm{m/s^2}$，它在第 $3\\ \\mathrm{s}$ 内的位移大小为 ____ m",
+     "answer": "5",
+     "verify": "0.5*2*3^2-0.5*2*2^2",
+     "explain": "第 $3\\ \\mathrm{s}$ 内是从 $2\\ \\mathrm{s}$ 末到 $3\\ \\mathrm{s}$ 末，$x=\\dfrac12\\times2\\times3^2-\\dfrac12\\times2\\times2^2=9-4=5\\ \\mathrm{m}$，不是前 $3\\ \\mathrm{s}$ 的 $9\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "物体做匀加速直线运动，加速度大小为 $a$，在时间 $t$ 内的位移大小为 $x$。用已知量表示，物体的初速度大小为 ____",
+     "vars": [
+      "a",
+      "t",
+      "x"
+     ],
+     "answer": "x/t-a*t/2",
+     "explain": "由 $x=v_0t+\\dfrac12at^2$，两边除以 $t$ 并移项，得 $v_0=\\dfrac xt-\\dfrac12at$。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "甲、乙两辆玩具车同时从同一地点由静止出发，沿同一直线运动，$v-t$ 图像如图所示，甲的图线为直线，$t_0$ 时刻两车速度都为 $v_m$。在 $0\\sim t_0$ 时间内，下列说法正确的是",
+     "choices": [
+      "甲的位移大于乙的位移",
+      "$t_0$ 时刻两车恰好相遇",
+      "两车的平均速度都是 $\\dfrac{v_m}{2}$",
+      "乙的平均速度大于 $\\dfrac{v_m}{2}$"
+     ],
+     "answer": 3,
+     "explain": "乙图线下的面积比甲大，位移大，平均速度也大。甲做匀加速运动，平均速度为 $\\dfrac{v_m}{2}$，所以乙的平均速度大于 $\\dfrac{v_m}{2}$。$t_0$ 时刻两车速度相等，但乙在甲的前面。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,172.0 236.2,63.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,172.0 52.7,167.7 57.4,163.5 62.1,159.3 66.8,155.1 71.5,150.9 76.2,146.7 80.9,142.6 85.6,138.5 90.3,134.5 95.0,130.5 99.7,126.6 104.4,122.8 109.2,119.1 113.9,115.4 118.6,111.8 123.3,108.3 128.0,104.9 132.7,101.6 137.4,98.5 142.1,95.4 146.8,92.4 151.5,89.6 156.2,86.9 160.9,84.4 165.6,81.9 170.3,79.6 175.0,77.5 179.7,75.5 184.4,73.6 189.1,71.9 193.8,70.4 198.5,69.0 203.2,67.7 207.9,66.7 212.6,65.7 217.3,65.0 222.0,64.4 226.8,64.0 231.5,63.8 236.2,63.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"236.2,63.7 236.2,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"48.0,63.7 236.2,63.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><text x=\"160.0\" y=\"122.2\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">甲</text><text x=\"101.8\" y=\"94.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"236.2\" y=\"186.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">t₀</text><text x=\"42.6\" y=\"66.9\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">vₘ</text></svg>"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某新能源汽车在封闭的直道上做性能测试，它的 $v-t$ 图像如图所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 前 $3\\ \\mathrm{s}$ 内汽车的位移大小为 ____ m",
+       "answer": "18",
+       "verify": "0.5*(20/5)*3^2",
+       "explain": "加速度 $a=\\dfrac{20}{5}=4\\ \\mathrm{m/s^2}$，$x=\\dfrac12\\times4\\times3^2=18\\ \\mathrm{m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $0\\sim11\\ \\mathrm{s}$ 内汽车的总位移大小为 ____ m",
+       "answer": "150",
+       "verify": "(4+11)*20/2",
+       "explain": "总位移等于梯形面积：$\\dfrac{(4+11)\\times20}{2}=150\\ \\mathrm{m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $0\\sim11\\ \\mathrm{s}$ 内汽车的平均速度大小为 ____ m/s（结果保留 3 位有效数字）",
+       "answer": "13.6",
+       "verify": "150/11",
+       "sig": 3,
+       "explain": "$\\bar v=\\dfrac{x}{t}=\\dfrac{150}{11}\\approx13.6\\ \\mathrm{m/s}$。"
+      }
+     ],
+     "explain": "多段运动的总位移，用 $v-t$ 图线下的总面积最快。整个过程不是匀变速运动，平均速度只能用总位移除以总时间。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"141.3\" y1=\"42.0\" x2=\"141.3\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"216.0\" y1=\"42.0\" x2=\"216.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"253.3\" y1=\"42.0\" x2=\"253.3\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"63.7\" x2=\"272.0\" y2=\"63.7\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"141.3\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"216.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><text x=\"253.3\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">11</text><text x=\"42\" y=\"68.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,172.0 141.3,63.7 216.0,63.7 253.3,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）一质点沿直线做匀变速运动，它的 $\\dfrac xt-t$ 图像如图所示，$x$ 是从 $t=0$ 开始的位移。下列说法正确的有",
+     "choices": [
+      "质点的加速度大小为 1 m/s²",
+      "质点的初速度大小为 2 m/s",
+      "质点在前 3 s 内的位移为 15 m",
+      "质点在 4 s 末的速度为 6 m/s"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "由 $x=v_0t+\\dfrac12at^2$ 得 $\\dfrac xt=v_0+\\dfrac a2t$，纵截距 $v_0=2\\ \\mathrm{m/s}$，斜率 $\\dfrac a2=1$，$a=2\\ \\mathrm{m/s^2}$。$3\\ \\mathrm{s}$ 时 $\\dfrac xt=5\\ \\mathrm{m/s}$，$x=15\\ \\mathrm{m}$；$4\\ \\mathrm{s}$ 末 $v=2+2\\times4=10\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"98.9\" y1=\"42.0\" x2=\"98.9\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"149.8\" y1=\"42.0\" x2=\"149.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"200.7\" y1=\"42.0\" x2=\"200.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"132.6\" x2=\"272.0\" y2=\"132.6\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"93.2\" x2=\"272.0\" y2=\"93.2\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"53.8\" x2=\"272.0\" y2=\"53.8\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">(x/t)/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"98.9\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"149.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"200.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"251.6\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"137.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2</text><text x=\"42\" y=\"97.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"58.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,132.6 251.6,53.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一辆汽车刹车后做匀减速直线运动，经 $4\\ \\mathrm{s}$ 停下，它在最后 $1\\ \\mathrm{s}$ 内的位移大小为 $2\\ \\mathrm{m}$，则汽车的刹车距离为 ____ m",
+     "answer": "32",
+     "verify": "0.5*(2*2/1^2)*4^2",
+     "explain": "把刹车过程倒过来看，是由静止开始的匀加速运动。由 $2=\\dfrac12a\\times1^2$ 得 $a=4\\ \\mathrm{m/s^2}$，刹车距离 $x=\\dfrac12\\times4\\times4^2=32\\ \\mathrm{m}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "物体做匀加速直线运动，初速度为 {u:d} m/s，加速度为 {a:d} m/s²，{t:d} s 内的位移为 ____ m",
+     "vars": {
+      "u": [
+       1,
+       10
+      ],
+      "a": {
+       "choose": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      "t": {
+       "choose": [
+        2,
+        4,
+        5,
+        6
+       ]
+      }
+     },
+     "let": {
+      "x": "u*t+a*t^2/2"
+     },
+     "answer": "x",
+     "difficulty": 1,
+     "explain": "$x=v_0t+\\dfrac12at^2={u:d}\\times{t:d}+\\dfrac12\\times{a:d}\\times{t:d}^2={x:d}$ m。"
+    },
+    {
+     "id": "t2",
+     "stem": "汽车以 {u:d} m/s 的速度行驶，刹车时加速度大小为 {a:d} m/s²，从开始刹车起 {t:d} s 内的位移为 ____ m",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        3,
+        4
+       ]
+      },
+      "a": {
+       "choose": [
+        4,
+        5,
+        6,
+        8
+       ]
+      },
+      "t": [
+       2,
+       7
+      ]
+     },
+     "let": {
+      "u": "k*a",
+      "s": "min(t,k)",
+      "x": "u*s-a*s^2/2"
+     },
+     "answer": "x",
+     "difficulty": 2,
+     "explain": "停车时间 $t_0=\\dfrac{{u:d}}{{a:d}}={k:d}$ s，实际运动的时间为 {s:d} s，$x={u:d}\\times{s:d}-\\dfrac12\\times{a:d}\\times{s:d}^2={x:d}$ m。"
+    },
+    {
+     "id": "t3",
+     "stem": "物体由静止开始做匀加速直线运动，第 {n:d} s 内的位移为 {x:d} m，则物体的加速度为 ____ m/s²",
+     "vars": {
+      "n": [
+       2,
+       6
+      ],
+      "a": {
+       "choose": [
+        1,
+        2,
+        3,
+        4,
+        6
+       ]
+      }
+     },
+     "let": {
+      "x": "a*(2*n-1)/2",
+      "m": "n-1"
+     },
+     "answer": "a",
+     "difficulty": 3,
+     "explain": "第 {n:d} s 内的位移等于前 {n:d} s 与前 {m:d} s 位移之差：$\\dfrac12a({n:d}^2-{m:d}^2)={x:d}$，解得 $a={a:d}$ m/s²。"
+    }
+   ]
+  },
+  {
+   "id": "phaa02p03",
+   "title": "速度与位移的关系及推论",
+   "prereq": [
+    "phaa02p01",
+    "phaa02p02"
+   ],
+   "keywords": [
+    "速度与位移的关系 v²-v0²=2ax",
+    "匀变速 中间时刻速度",
+    "匀变速 推论 Δx=aT²"
+   ],
+   "lesson": "有些题不给时间，也不问时间，例如“刹车距离多长”。从 $v=v_0+at$ 和 $x=v_0t+\\dfrac12at^2$ 中消去 $t$，得到**速度与位移的关系**：\n\n$$v^2-v_0^2=2ax$$\n\n$v_0$、$v$ 是初、末速度（$\\mathrm{m/s}$），$a$ 是加速度（$\\mathrm{m/s^2}$），$x$ 是位移（$\\mathrm{m}$），$a$ 和 $x$ 要带正负号。\n\n由匀变速运动的规律还能得到几个常用推论，它们只对匀变速直线运动成立：\n\n- **平均速度**：$\\bar v=\\dfrac{v_0+v}{2}$，并且等于这段时间**中间时刻**的瞬时速度。\n- **相邻相等时间 $T$ 内的位移差**：$\\Delta x=x_2-x_1=aT^2$，隔几段则 $x_m-x_n=(m-n)aT^2$。\n- **由静止开始**：第 1 个、第 2 个、第 3 个相等时间内的位移之比为 $1:3:5$。\n\n选公式的窍门：先列出已知量和要求的量，题目没涉及哪个量，就选不含那个量的式子。\n\n**例** 飞机着陆后匀减速滑行，着陆速度为 $60\\ \\mathrm{m/s}$，加速度大小为 $3\\ \\mathrm{m/s^2}$，求滑行的距离和时间。\n\n解：取滑行方向为正，$v_0=60\\ \\mathrm{m/s}$，$v=0$，$a=-3\\ \\mathrm{m/s^2}$。\n由 $v^2-v_0^2=2ax$ 得 $x=\\dfrac{0-60^2}{2\\times(-3)}=600\\ \\mathrm{m}$。\n由 $x=\\dfrac{v_0+v}{2}t$ 得 $t=\\dfrac{2\\times600}{60}=20\\ \\mathrm{s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：每一秒多走一样多",
+     "body": "小车由静止开始以 $2\\ \\mathrm{m/s^2}$ 加速，图上每隔 $1\\ \\mathrm{s}$ 留下一个频闪点。拖动时间到最后，数一数相邻两点的间距：第 $1\\ \\mathrm{s}$ 内 $1\\ \\mathrm{m}$，第 $2\\ \\mathrm{s}$ 内 $3\\ \\mathrm{m}$，第 $3\\ \\mathrm{s}$ 内 $5\\ \\mathrm{m}$，第 $4\\ \\mathrm{s}$ 内 $7\\ \\mathrm{m}$。你会看到，间距越来越大，但每次都正好多 $2\\ \\mathrm{m}$，因为每过 $1\\ \\mathrm{s}$ 速度都多 $2\\ \\mathrm{m/s}$，同样是 $1\\ \\mathrm{s}$ 就多走 $2\\ \\mathrm{m}$。再看速度图线：第 $3\\ \\mathrm{s}$ 内走了 $5\\ \\mathrm{m}$，平均速度 $5\\ \\mathrm{m/s}$，恰好是 $2.5\\ \\mathrm{s}$ 那一刻的速度。结论：匀变速直线运动中，相邻相等时间内的位移差 $\\Delta x=aT^2$ 是定值，平均速度等于中间时刻的速度。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 0,
+      "a": 2,
+      "T": 5,
+      "show": [
+       "v",
+       "x",
+       "strobe"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "物体做匀加速直线运动，在相邻的两个 $2\\ \\mathrm{s}$ 内位移分别为 $10\\ \\mathrm{m}$ 和 $22\\ \\mathrm{m}$，加速度大小为 ____ m/s²",
+      "answer": "3",
+      "verify": "(22-10)/2^2",
+      "explain": "$\\Delta x=aT^2$，$a=\\dfrac{22-10}{2^2}=3\\ \\mathrm{m/s^2}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：中点的速度是平均值吗",
+     "body": "题目：列车匀加速通过一段直轨，进入时速度 $10\\ \\mathrm{m/s}$，离开时速度 $70\\ \\mathrm{m/s}$，求通过这段轨道**中点**时的速度。\n\n错误解法：$v=\\dfrac{10+70}{2}=40\\ \\mathrm{m/s}$。\n\n错在把“位移的中点”当成了“时间的中点”。$40\\ \\mathrm{m/s}$ 是中间**时刻**的速度。前一半时间走得慢，路程短，此刻还没到中点；到中点时已经更快了。\n\n正确解法：设轨道长 $2s$，前后两半分别用 $v^2-v_0^2=2ax$：$v^2-10^2=2as$，$70^2-v^2=2as$，两式相等，$v^2=\\dfrac{10^2+70^2}{2}=2500$，$v=50\\ \\mathrm{m/s}$。\n\n避免的办法：看清问的是中间时刻还是中间位置。无论加速还是减速，中间位置的速度都大于中间时刻的速度。",
+     "check": {
+      "type": "judge",
+      "stem": "匀减速直线运动中，中间位置的速度小于中间时刻的速度。",
+      "answer": false,
+      "explain": "无论匀加速还是匀减速，中间位置的速度 $\\sqrt{\\dfrac{v_0^2+v^2}{2}}$ 都大于中间时刻的速度 $\\dfrac{v_0+v}{2}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "缺什么量，就选什么式子",
+     "body": "匀变速直线运动有五个量：$v_0$、$v$、$a$、$t$、$x$，知道三个就能求另外两个。\n\n**第 1 步，列表。** 把五个量写成一行，已知的填数，要求的打问号，剩下的画横线。\n\n**第 2 步，看横线选式子。** 没有 $x$，用 $v=v_0+at$；没有 $v$，用 $x=v_0t+\\dfrac12at^2$；没有 $t$，用 $v^2-v_0^2=2ax$；没有 $a$，用 $x=\\dfrac{v_0+v}{2}t$。\n\n**第 3 步，带正负号代入。** 例：汽车从 $20\\ \\mathrm{m/s}$ 刹车，滑行 $40\\ \\mathrm{m}$ 停下，求 $a$。没有 $t$，选第三个式子：$0-20^2=2a\\times40$，$a=-5\\ \\mathrm{m/s^2}$。\n\n**第 4 步，遇到连续相等的时间，先想推论。** 给出两段相等时间的位移，用 $\\Delta x=aT^2$ 求 $a$，用平均速度求中间时刻的速度，常常两行就能解完。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "飞机着陆后在跑道上匀减速滑行，滑行 $1200\\ \\mathrm{m}$ 后速度由 $70\\ \\mathrm{m/s}$ 减小到 $10\\ \\mathrm{m/s}$，飞机的加速度大小为 ____ m/s²",
+     "answer": "2",
+     "verify": "(70^2-10^2)/(2*1200)",
+     "explain": "由 $v^2-v_0^2=2ax$，$a=\\dfrac{10^2-70^2}{2\\times1200}=-2\\ \\mathrm{m/s^2}$，大小为 $2\\ \\mathrm{m/s^2}$。题目不涉及时间，选这个式子最直接。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "匀变速直线运动中，把每组已知条件和最适合直接使用的关系式连起来。",
+     "left": [
+      "已知 $v_0$、$a$、$t$，求 $v$",
+      "已知 $v_0$、$v$、$a$，求 $x$",
+      "已知 $v_0$、$v$、$t$，求 $x$",
+      "已知 $v_0$、$a$、$t$，求 $x$"
+     ],
+     "right": [
+      "$x=\\dfrac{v_0+v}{2}t$",
+      "$v=v_0+at$",
+      "$x=v_0t+\\dfrac12at^2$",
+      "$v^2-v_0^2=2ax$"
+     ],
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "explain": "看题目没有涉及哪个量，就选不含那个量的式子。例如第二组不涉及时间，选 $v^2-v_0^2=2ax$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "物体做匀加速直线运动，在相邻的两个 $1\\ \\mathrm{s}$ 内的位移分别为 $5\\ \\mathrm{m}$ 和 $8\\ \\mathrm{m}$，则它的加速度大小为",
+     "choices": [
+      "$1.5\\ \\mathrm{m/s^2}$",
+      "$3\\ \\mathrm{m/s^2}$",
+      "$6\\ \\mathrm{m/s^2}$",
+      "$6.5\\ \\mathrm{m/s^2}$"
+     ],
+     "answer": 1,
+     "explain": "$\\Delta x=aT^2$，$a=\\dfrac{8-5}{1^2}=3\\ \\mathrm{m/s^2}$。$6.5\\ \\mathrm{m/s}$ 是这 $2\\ \\mathrm{s}$ 中间时刻的速度，不是加速度。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一列高速列车以 $252\\ \\mathrm{km/h}$ 的速度行驶，进站前匀减速运动 $140\\ \\mathrm{s}$ 后停下，减速过程中列车的位移大小为 ____ m",
+     "answer": "4900",
+     "verify": "252/3.6/2*140",
+     "explain": "$v_0=70\\ \\mathrm{m/s}$，匀变速运动的平均速度 $\\bar v=\\dfrac{70+0}{2}=35\\ \\mathrm{m/s}$，$x=35\\times140=4900\\ \\mathrm{m}$。不必先求加速度。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "物体做匀加速直线运动，经过 $A$ 点时速度为 $1\\ \\mathrm{m/s}$，经过 $B$ 点时速度为 $7\\ \\mathrm{m/s}$。从 $A$ 到 $B$，中间时刻的速度大小为 ____ m/s，经过 $AB$ 中点时的速度大小为 ____ m/s。",
+     "answerKind": "tuple",
+     "answer": "4,5",
+     "verify": [
+      "(1+7)/2",
+      "sqrt((1^2+7^2)/2)"
+     ],
+     "explain": "中间时刻速度等于平均速度，$\\dfrac{1+7}{2}=4\\ \\mathrm{m/s}$。对前后两半位移用 $v^2-v_0^2=2ax$，得中点速度 $\\sqrt{\\dfrac{1^2+7^2}{2}}=5\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，一列由静止开始匀加速启动的列车，每节车厢等长（连接处长度不计）。启动时观察者正对第 1 节车厢的前端，测得第 1 节车厢通过他用时 $3\\ \\mathrm{s}$，则前 4 节车厢通过他共用时 ____ s",
+     "answer": "6",
+     "verify": "3*sqrt(4)",
+     "explain": "设每节长 $l$，$l=\\dfrac12a\\times3^2$，$4l=\\dfrac12at^2$，两式相比 $\\dfrac{t^2}{3^2}=4$，$t=6\\ \\mathrm{s}$。位移变为 4 倍，时间变为 2 倍，不是 4 倍。",
+     "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"130\" x2=\"312\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"20\" y=\"92\" width=\"56\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"82\" y=\"92\" width=\"56\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"92\" width=\"56\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"206\" y=\"92\" width=\"56\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"32\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"64\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"94\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"126\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"188\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"218\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"250\" cy=\"125\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"48\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"110\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"172\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"234\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"76\" y1=\"112\" x2=\"82\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"112\" x2=\"144\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"112\" x2=\"206\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"272\" cy=\"74\" r=\"4\" fill=\"#1d2320\"/><line x1=\"272\" y1=\"78\" x2=\"272\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"272\" y1=\"100\" x2=\"266\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"272\" y1=\"100\" x2=\"278\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">观察者</text><line x1=\"110\" y1=\"76\" x2=\"147\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"150.0,76.0 142.0,72.4 142.0,79.6\" fill=\"#1d2320\"/><text x=\"130\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">行驶方向</text></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）汽车刹车后做匀减速直线运动，经过 $3\\ \\mathrm{s}$ 恰好停下。下列说法正确的有",
+     "choices": [
+      "第 1 s 内与第 3 s 内的位移之比为 5∶1",
+      "第 1 s 末的速度是初速度的一半",
+      "相邻 1 s 内的位移之差相等",
+      "全程的平均速度等于 1.5 s 末的速度"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "倒过来看是由静止开始的匀加速运动，三个 $1\\ \\mathrm{s}$ 内位移之比为 $5:3:1$，相邻两段之差都等于 $aT^2$。第 $1\\ \\mathrm{s}$ 末的速度是初速度的 $\\dfrac23$；平均速度等于中间时刻即 $1.5\\ \\mathrm{s}$ 末的速度。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "汽车匀减速直线行驶，依次经过 $A$、$B$ 两根电线杆时的速度大小分别为 $v_1$、$v_2$，用时为 $t$。用已知量表示，汽车经过 $AB$ 中点时的速度大小为 ____",
+     "vars": [
+      "v_1",
+      "v_2",
+      "t"
+     ],
+     "answer": "sqrt((v_1^2+v_2^2)/2)",
+     "explain": "设 $AB=2s$，前半段 $v^2-v_1^2=2as$，后半段 $v_2^2-v^2=2as$，所以 $v^2=\\dfrac{v_1^2+v_2^2}{2}$。它与时间 $t$ 无关，也不等于中间时刻的速度 $\\dfrac{v_1+v_2}{2}$。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，轮滑场地上沿直线等间距摆放着许多锥筒，相邻锥筒的间距为 $1.5\\ \\mathrm{m}$。某同学不蹬地，沿直线匀减速滑行，从 1 号锥筒到 2 号锥筒用时 $0.50\\ \\mathrm{s}$，从 2 号到 3 号用时 $0.75\\ \\mathrm{s}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 该同学滑行的加速度大小为 ____ m/s²",
+       "answer": "1.6",
+       "verify": "(1.5/0.5-1.5/0.75)/(0.25+0.375)",
+       "explain": "两段平均速度为 $3\\ \\mathrm{m/s}$ 和 $2\\ \\mathrm{m/s}$，分别等于各段中间时刻的速度，两时刻相隔 $0.25+0.375=0.625\\ \\mathrm{s}$，$a=\\dfrac{3-2}{0.625}=1.6\\ \\mathrm{m/s^2}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 该同学经过 1 号锥筒时的速度大小为 ____ m/s",
+       "answer": "3.4",
+       "verify": "3+1.6*0.25",
+       "explain": "第一段中间时刻的速度为 $3\\ \\mathrm{m/s}$，再往前推 $0.25\\ \\mathrm{s}$，$v_1=3+1.6\\times0.25=3.4\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 该同学最远能经过第几号锥筒？第 ____ 号",
+       "answer": "3",
+       "verify": "1+floor(3.4^2/(2*1.6)/1.5)",
+       "explain": "从 1 号到停下的位移 $x=\\dfrac{3.4^2}{2\\times1.6}\\approx3.6\\ \\mathrm{m}$，$3.0\\ \\mathrm{m}<3.6\\ \\mathrm{m}<4.5\\ \\mathrm{m}$，能经过 3 号，到不了 4 号。"
+      }
+     ],
+     "explain": "题目给的是相等位移、不相等的时间，不能用 $\\Delta x=aT^2$。用“平均速度等于中间时刻的速度”，可以避免解方程组。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"120\" x2=\"312\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M63 120 L70 98 L77 120 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M138 120 L145 98 L152 120 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M213 120 L220 98 L227 120 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M288 120 L295 98 L302 120 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1 号</text><text x=\"145\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2 号</text><text x=\"220\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">3 号</text><text x=\"295\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">4 号</text><circle cx=\"38\" cy=\"66\" r=\"7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"73\" x2=\"38\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"96\" x2=\"30\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"96\" x2=\"46\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"82\" x2=\"52\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"30\" cy=\"117\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"46\" cy=\"117\" r=\"3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"80\" x2=\"89\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"92.0,80.0 84.0,76.4 84.0,83.6\" fill=\"#1d2320\"/><text x=\"76\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">v</text><line x1=\"70\" y1=\"148\" x2=\"70\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"145\" y1=\"148\" x2=\"145\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"107\" y1=\"160\" x2=\"74\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"71.0,160.0 79.0,163.6 79.0,156.4\" fill=\"#1d2320\"/><line x1=\"107\" y1=\"160\" x2=\"141\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"144.0,160.0 136.0,156.4 136.0,163.6\" fill=\"#1d2320\"/><text x=\"107\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1.5 m</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）质点做匀加速直线运动，第 $2\\ \\mathrm{s}$ 内的位移为 $6\\ \\mathrm{m}$，第 $5\\ \\mathrm{s}$ 内的位移为 $12\\ \\mathrm{m}$。下列说法正确的有",
+     "choices": [
+      "质点的加速度大小为 2 m/s²",
+      "质点的初速度大小为 3 m/s",
+      "第 3 s 末的速度大小为 8 m/s",
+      "前 5 s 内的位移大小为 40 m"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "隔 3 段：$x_5-x_2=3aT^2$，$a=2\\ \\mathrm{m/s^2}$。$1.5\\ \\mathrm{s}$ 末速度为 $6\\ \\mathrm{m/s}$，$v_0=6-2\\times1.5=3\\ \\mathrm{m/s}$。$3\\ \\mathrm{s}$ 末 $v=9\\ \\mathrm{m/s}$；前 $5\\ \\mathrm{s}$ 位移 $3\\times5+\\dfrac12\\times2\\times5^2=40\\ \\mathrm{m}$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "汽车以 {u:d} m/s 的速度行驶，紧急刹车时加速度大小为 {a:d} m/s²，刹车距离为 ____ m",
+     "vars": {
+      "u": {
+       "choose": [
+        10,
+        12,
+        15,
+        16,
+        18,
+        20,
+        24,
+        25,
+        30
+       ]
+      },
+      "a": {
+       "choose": [
+        4,
+        5,
+        6,
+        7.5,
+        8
+       ]
+      }
+     },
+     "let": {
+      "x": "u^2/(2*a)",
+      "k": "2*a"
+     },
+     "where": "x*8==floor(x*8)",
+     "answer": "x",
+     "difficulty": 1,
+     "explain": "$0-v_0^2=-2ax$，$x=\\dfrac{v_0^2}{2a}=\\dfrac{{u:d}^2}{{k:d}}={x:d}$ m。"
+    },
+    {
+     "id": "t2",
+     "stem": "纸带上相邻计数点的时间间隔为 0.1 s，相邻两段的长度依次为 {p:d} cm 和 {q:d} cm，物体做匀加速直线运动，加速度大小为 ____ m/s²",
+     "vars": {
+      "p": {
+       "choose": [
+        2.1,
+        2.8,
+        3.2,
+        4.5,
+        5.4
+       ]
+      },
+      "a": {
+       "choose": [
+        0.5,
+        0.6,
+        0.8,
+        1.2,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "q": "p+a"
+     },
+     "answer": "a",
+     "difficulty": 2,
+     "explain": "$\\Delta x={q:d}-{p:d}={a:d}$ cm，$a=\\dfrac{\\Delta x}{T^2}=\\dfrac{{a:d}\\times10^{-2}}{0.1^2}={a:d}$ m/s²。"
+    },
+    {
+     "id": "t3",
+     "stem": "物体做匀变速直线运动，经过 A 点时速度为 {u:d} m/s，{t:d} s 后经过 B 点，A、B 间的距离为 {x:d} m，途中运动方向不变。物体经过 B 点时的速度为 ____ m/s",
+     "vars": {
+      "u": [
+       2,
+       20
+      ],
+      "v": [
+       2,
+       24
+      ],
+      "t": {
+       "choose": [
+        2,
+        4,
+        5,
+        6
+       ]
+      }
+     },
+     "let": {
+      "x": "(u+v)*t/2",
+      "w": "x/t"
+     },
+     "where": "u!=v",
+     "answer": "v",
+     "difficulty": 2,
+     "explain": "平均速度 $\\bar v=\\dfrac{{x:d}}{{t:d}}={w:d}$ m/s，由 $\\bar v=\\dfrac{v_A+v_B}{2}$ 得 $v_B=2\\times{w:d}-{u:d}={v:d}$ m/s。"
+    }
+   ]
+  },
+  {
+   "id": "phaa02p04",
+   "title": "自由落体与竖直上抛",
+   "prereq": [
+    "phaa02p01",
+    "phaa02p02",
+    "phaa02p03"
+   ],
+   "keywords": [
+    "自由落体运动",
+    "竖直上抛运动",
+    "重力加速度 测量"
+   ],
+   "lesson": "物体只在重力作用下、从静止开始下落的运动，叫**自由落体运动**。空气阻力比重力小得多时，下落可以近似看成自由落体。同一地点，一切物体自由下落的加速度都相同，叫**重力加速度** $g$，方向竖直向下，大小约 $9.8\\ \\mathrm{m/s^2}$，粗略计算取 $10\\ \\mathrm{m/s^2}$。纬度越高 $g$ 越大，高度越高 $g$ 越小。\n\n它是 $v_0=0$、$a=g$ 的匀加速直线运动：\n\n$$v=gt,\\quad h=\\dfrac12gt^2,\\quad v^2=2gh$$\n\n以初速度 $v_0$ 竖直向上抛出，只受重力，就是**竖直上抛**。取向上为正，全程加速度都是 $-g$，是一个匀变速直线运动：\n\n$$v=v_0-gt,\\quad x=v_0t-\\dfrac12gt^2$$\n\n$x$ 是相对抛出点的位移，$x<0$ 表示在抛出点下方。上升时间 $\\dfrac{v_0}{g}$，最大高度 $\\dfrac{v_0^2}{2g}$。上升和下落对称：经过同一高度时速率相等。最高点速度为 0，加速度仍为 $g$。\n\n**例** 从 $25\\ \\mathrm{m}$ 高的平台边缘，以 $20\\ \\mathrm{m/s}$ 竖直上抛一小球，$g$ 取 $10\\ \\mathrm{m/s^2}$，求小球落地的时间。\n\n解：取向上为正，落地时 $x=-25\\ \\mathrm{m}$。\n$-25=20t-5t^2$，即 $t^2-4t-5=0$。\n解得 $t=5\\ \\mathrm{s}$，另一根 $t=-1\\ \\mathrm{s}$ 舍去。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：上去和下来是同一个运动",
+     "body": "把画面里的向右想成竖直向上，小车就代表一个竖直上抛的小球：初速度 $20\\ \\mathrm{m/s}$，加速度始终是 $-10\\ \\mathrm{m/s^2}$。拖动时间，看速度图线：$0\\sim2\\ \\mathrm{s}$ 速度从 20 降到 0，小球上升；$2\\ \\mathrm{s}$ 时到达最高点，位置是 $20\\ \\mathrm{m}$；之后速度变负，小球下落，$4\\ \\mathrm{s}$ 时回到出发点，速度是 $-20\\ \\mathrm{m/s}$。你会看到，整条图线是一条不拐弯的直线，因为从头到尾加速度都没有变，最高点也不例外。再比较 $1\\ \\mathrm{s}$ 和 $3\\ \\mathrm{s}$：位置都是 $15\\ \\mathrm{m}$，速度大小都是 $10\\ \\mathrm{m/s}$，只是方向相反。结论：竖直上抛是一个完整的匀变速运动，上升和下落关于最高点对称。",
+     "explore": {
+      "kind": "motion",
+      "x0": 0,
+      "v0": 20,
+      "a": -10,
+      "T": 4,
+      "show": [
+       "v",
+       "x"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "竖直上抛的小球到达最高点的瞬间",
+      "choices": [
+       "速度和加速度都为零",
+       "速度为零，加速度不为零",
+       "速度不为零，加速度为零",
+       "速度和加速度都不为零"
+      ],
+      "answer": 1,
+      "explain": "最高点速度为零，但小球仍受重力，加速度为 $g$，方向竖直向下。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：从上升的气球上掉下来",
+     "body": "题目：热气球以 $5\\ \\mathrm{m/s}$ 匀速上升，离地 $30\\ \\mathrm{m}$ 时掉下一个小沙袋，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$，沙袋多久落地？\n\n错误解法：沙袋自由下落，$30=\\dfrac12\\times10\\times t^2$，$t=\\sqrt6\\ \\mathrm{s}\\approx2.4\\ \\mathrm{s}$。\n\n错在把“掉下”当成从静止开始。沙袋离开前和气球一起以 $5\\ \\mathrm{m/s}$ 向上运动，离开的瞬间它仍有这个速度，所以接下来先上升，再下落，做的是竖直上抛。\n\n正确解法：取向上为正，$-30=5t-5t^2$，即 $t^2-t-6=0$，$t=3\\ \\mathrm{s}$（$-2\\ \\mathrm{s}$ 舍去）。\n\n避免的办法：看到物体“脱离、掉落、释放”，先问一句“脱离前它跟着谁在动，速度多大”。只有原来静止，才是自由落体。",
+     "check": {
+      "type": "judge",
+      "stem": "从匀速上升的直升机上掉落的螺丝，脱离瞬间相对地面的速度为零。",
+      "answer": false,
+      "explain": "脱离瞬间螺丝具有与直升机相同的向上的速度，之后做竖直上抛运动。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：一把尺子量反应快慢",
+     "body": "让同伴捏住直尺的上端，你的手指虚放在零刻度处，不碰尺子。同伴突然松手，你看到后立刻捏住，读出手指处的刻度 $h$。尺子从静止开始下落，近似是自由落体，下落的时间就是你的反应时间：$t=\\sqrt{\\dfrac{2h}{g}}$。\n\n取 $g=10\\ \\mathrm{m/s^2}$，捏住 $20\\ \\mathrm{cm}$ 处，$t=\\sqrt{\\dfrac{2\\times0.20}{10}}=0.2\\ \\mathrm{s}$，这是多数人的水平。捏住 $5\\ \\mathrm{cm}$ 处对应 $0.1\\ \\mathrm{s}$，几乎没有人能做到。\n\n有意思的是，刻度从 $5\\ \\mathrm{cm}$ 到 $20\\ \\mathrm{cm}$ 变成 4 倍，时间只变成 2 倍，因为 $h$ 与 $t^2$ 成正比。如果直接在尺子上标出时间，刻度就不是均匀的，越往上，相邻两格的距离越大。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "在抽成真空的玻璃管内，让羽毛和铁片从同一高度同时由静止下落。下列说法正确的是",
+     "choices": [
+      "铁片下落得更快，因为它更重",
+      "羽毛先做加速运动，后做匀速运动",
+      "铁片的加速度大于羽毛的加速度",
+      "两者同时落到底部，末速度也相同"
+     ],
+     "answer": 3,
+     "explain": "真空中没有空气阻力，两者都做自由落体运动，加速度都为 $g$，与质量无关，所以时间和末速度都相同。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "小石子从井口由静止自由下落，$2\\ \\mathrm{s}$ 后落到水面。不计空气阻力和声音传播的时间，$g$ 取 $10\\ \\mathrm{m/s^2}$，井口到水面的距离为 ____ m",
+     "answer": "20",
+     "verify": "0.5*10*2^2",
+     "explain": "$h=\\dfrac12gt^2=\\dfrac12\\times10\\times2^2=20\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "不计空气阻力，判断下列说法是否正确。",
+     "statements": [
+      "竖直上抛的物体上升时加速度向上，下落时加速度向下",
+      "竖直上抛的物体上升时间等于落回抛出点的时间",
+      "地球上各处的重力加速度完全相同",
+      "由静止释放的物体，下落 1 s 时速度约为 10 m/s"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "竖直上抛全程加速度都是 $g$，方向竖直向下。上升和回落对称，用时相等。重力加速度随纬度、高度略有变化。最后一句忽略了空气阻力，$v=gt\\approx10\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一个小铁球从楼顶由静止自由下落，它在落地前最后 $1\\ \\mathrm{s}$ 内下落了 $25\\ \\mathrm{m}$。$g$ 取 $10\\ \\mathrm{m/s^2}$，楼的高度为 ____ m",
+     "answer": "45",
+     "verify": "0.5*10*((25+5)/10)^2",
+     "explain": "设下落总时间为 $t$，$\\dfrac12gt^2-\\dfrac12g(t-1)^2=25$，即 $10t-5=25$，$t=3\\ \\mathrm{s}$，$h=\\dfrac12\\times10\\times3^2=45\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "从地面竖直上抛一小球，取向上为正方向，小球的 $v-t$ 图像如图所示。下列说法正确的是",
+     "choices": [
+      "2 s 末小球的加速度为零",
+      "1 s 末与 3 s 末小球的速度相同",
+      "小球上升的最大高度为 20 m",
+      "0～4 s 内小球的位移为 40 m"
+     ],
+     "answer": 2,
+     "explain": "图线斜率恒为 $-10\\ \\mathrm{m/s^2}$，加速度始终不变。$2\\ \\mathrm{s}$ 末到最高点，高度为 $\\dfrac12\\times2\\times20=20\\ \\mathrm{m}$。$1\\ \\mathrm{s}$ 末与 $3\\ \\mathrm{s}$ 末速度大小相等、方向相反；$4\\ \\mathrm{s}$ 内位移为 0，路程为 $40\\ \\mathrm{m}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"98.9\" y1=\"42.0\" x2=\"98.9\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"149.8\" y1=\"42.0\" x2=\"149.8\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"200.7\" y1=\"42.0\" x2=\"200.7\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"179.5\" x2=\"272.0\" y2=\"179.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"146.7\" x2=\"272.0\" y2=\"146.7\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"81.3\" x2=\"272.0\" y2=\"81.3\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"48.5\" x2=\"272.0\" y2=\"48.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114\" x2=\"297\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,114.0 292.0,110.4 292.0,117.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"106.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"98.9\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"141.8\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"200.7\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"251.6\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"184.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−20</text><text x=\"42\" y=\"151.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−10</text><text x=\"42\" y=\"85.8\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">10</text><text x=\"42\" y=\"53.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><text x=\"42\" y=\"118.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,48.5 251.6,179.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "竖直向上抛出一小球，小球在抛出后 $t_1$ 时刻和 $t_2$ 时刻两次经过空中同一点。重力加速度为 $g$，不计空气阻力。用已知量表示，小球抛出时的速度大小为 ____",
+     "vars": [
+      "g",
+      "t_1",
+      "t_2"
+     ],
+     "answer": "g*(t_1+t_2)/2",
+     "explain": "由对称性，到达最高点的时刻是 $t_1$、$t_2$ 的正中间，即 $\\dfrac{t_1+t_2}{2}$。上升到最高点时速度减为零，$v_0=g\\cdot\\dfrac{t_1+t_2}{2}$。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "测反应时间时，同伴捏住直尺上端使它竖直静止，被测者的手指放在零刻度处。同伴松手后，被测者在 $16.2\\ \\mathrm{cm}$ 刻度处捏住直尺。$g$ 取 $10\\ \\mathrm{m/s^2}$，被测者的反应时间为 ____ s",
+     "answer": "0.18",
+     "verify": "sqrt(2*0.162/10)",
+     "explain": "直尺近似做自由落体运动，$t=\\sqrt{\\dfrac{2h}{g}}=\\sqrt{\\dfrac{2\\times0.162}{10}}=0.18\\ \\mathrm{s}$。注意把厘米化成米。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "一架无人机以 $10\\ \\mathrm{m/s}$ 的速度竖直向上匀速飞行，离地 $75\\ \\mathrm{m}$ 时，一个小零件从机身上脱落。不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 零件离地的最大高度为 ____ m",
+       "answer": "80",
+       "verify": "75+10^2/(2*10)",
+       "explain": "零件脱落时有向上的速度 $10\\ \\mathrm{m/s}$，还能上升 $\\dfrac{10^2}{2\\times10}=5\\ \\mathrm{m}$，最大高度 $80\\ \\mathrm{m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 零件从脱落到落地所用的时间为 ____ s",
+       "answer": "5",
+       "verify": "(10+sqrt(10^2+2*10*75))/10",
+       "explain": "取向上为正，$-75=10t-5t^2$，即 $t^2-2t-15=0$，$t=5\\ \\mathrm{s}$（$-3\\ \\mathrm{s}$ 舍去）。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 零件落地时的速度大小为 ____ m/s",
+       "answer": "40",
+       "verify": "abs(10-10*5)",
+       "explain": "$v=v_0-gt=10-50=-40\\ \\mathrm{m/s}$，大小为 $40\\ \\mathrm{m/s}$。也可由 $80\\ \\mathrm{m}$ 高处自由下落验证：$\\sqrt{2\\times10\\times80}=40\\ \\mathrm{m/s}$。"
+      }
+     ],
+     "explain": "脱落的瞬间，零件和无人机速度相同，所以做竖直上抛而不是自由落体。整个过程加速度不变，可以把上升和下落当作一个匀变速运动列一个方程。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某同学用电磁铁和光电门研究小钢球的下落。钢球由静止释放，测出球心到光电门的高度差 $h$ 和对应的下落时间 $t$，改变 $h$ 多次测量，作出 $h-t^2$ 图像如图所示，图线过原点和点 $(0.20,\\ 0.98)$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 图线的斜率为 ____ m/s²（结果保留 2 位有效数字）",
+       "answer": "4.9",
+       "verify": "0.98/0.20",
+       "sig": 2,
+       "explain": "$k=\\dfrac{0.98}{0.20}=4.9\\ \\mathrm{m/s^2}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 由图像得到的重力加速度大小为 ____ m/s²（结果保留 2 位有效数字）",
+       "answer": "9.8",
+       "verify": "2*0.98/0.20",
+       "sig": 2,
+       "explain": "由 $h=\\dfrac12gt^2$，斜率 $k=\\dfrac g2$，$g=2k=9.8\\ \\mathrm{m/s^2}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若某次实验时，切断电磁铁电源后，钢球过了一小段时间才落下，而计时从切断电源时开始，则由这组数据算出的 $g$",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不受影响",
+        "可能偏大也可能偏小"
+       ],
+       "answer": 1,
+       "explain": "测得的时间比真实下落时间长，$g=\\dfrac{2h}{t^2}$ 偏小。"
+      }
+     ],
+     "explain": "先写出 $h=\\dfrac12gt^2$，就知道 $h-t^2$ 图线是过原点的直线，斜率是 $\\dfrac g2$ 而不是 $g$。分析误差时看测错的量在分子还是分母。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"96.7\" y1=\"42.0\" x2=\"96.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"145.4\" y1=\"42.0\" x2=\"145.4\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"194.1\" y1=\"42.0\" x2=\"194.1\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"242.8\" y1=\"42.0\" x2=\"242.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"148.4\" x2=\"272.0\" y2=\"148.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"124.7\" x2=\"272.0\" y2=\"124.7\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"101.1\" x2=\"272.0\" y2=\"101.1\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"77.5\" x2=\"272.0\" y2=\"77.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"53.8\" x2=\"272.0\" y2=\"53.8\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">h/m</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t²/s²</text><text x=\"96.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.05</text><text x=\"145.4\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"194.1\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.15</text><text x=\"242.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"42\" y=\"152.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.2</text><text x=\"42\" y=\"129.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.4</text><text x=\"42\" y=\"105.6\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.6</text><text x=\"42\" y=\"82.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0.8</text><text x=\"42\" y=\"58.3\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">1</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,172.0 262.3,44.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"87\" cy=\"148.8\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"125.9\" cy=\"125.7\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"164.9\" cy=\"102.5\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"203.8\" cy=\"79.3\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"242.8\" cy=\"56.2\" r=\"2.6\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）从高塔边缘以 $20\\ \\mathrm{m/s}$ 的速度竖直上抛一个小球，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计空气阻力，塔足够高。小球到抛出点的距离为 $15\\ \\mathrm{m}$ 时，经历的时间可能为",
+     "choices": [
+      "1 s",
+      "3 s",
+      "4 s",
+      "$(2+\\sqrt7)\\ \\mathrm{s}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "取向上为正。在抛出点上方 $15\\ \\mathrm{m}$ 处：$15=20t-5t^2$，$t=1\\ \\mathrm{s}$ 或 $3\\ \\mathrm{s}$；在抛出点下方 $15\\ \\mathrm{m}$ 处：$-15=20t-5t^2$，$t=(2+\\sqrt7)\\ \\mathrm{s}$。$4\\ \\mathrm{s}$ 时小球正好回到抛出点。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "物体从 {h:d} m 高处由静止自由下落，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计空气阻力，落地前瞬间的速度大小为 ____ m/s",
+     "vars": {
+      "t": {
+       "choose": [
+        0.4,
+        0.6,
+        0.8,
+        1,
+        1.2,
+        2,
+        3,
+        4
+       ]
+      }
+     },
+     "let": {
+      "h": "5*t^2",
+      "v": "10*t"
+     },
+     "answer": "v",
+     "difficulty": 1,
+     "explain": "由 $v^2=2gh=2\\times10\\times{h:d}$，得 $v={v:d}$ m/s。"
+    },
+    {
+     "id": "t2",
+     "stem": "将小球从地面以 {v:d} m/s 的速度竖直上抛，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计空气阻力。小球能上升的最大高度为 ____ m，从抛出到落回地面用时 ____ s",
+     "vars": {
+      "v": {
+       "choose": [
+        5,
+        6,
+        8,
+        10,
+        12,
+        15,
+        18,
+        20,
+        30
+       ]
+      }
+     },
+     "let": {
+      "h": "v^2/20",
+      "t": "v/5"
+     },
+     "answer": "[h,t]",
+     "answerKind": "tuple",
+     "difficulty": 2,
+     "explain": "最大高度 $h=\\dfrac{v_0^2}{2g}={h:d}$ m；上升和下落用时相等，总时间 $t=\\dfrac{2v_0}{g}={t:d}$ s。"
+    },
+    {
+     "id": "t3",
+     "stem": "热气球以 {v:d} m/s 的速度匀速上升，离地 {h:d} m 时从吊篮上掉下一个小物体，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计空气阻力，小物体经过 ____ s 落地",
+     "vars": {
+      "v": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "t": [
+       3,
+       6
+      ]
+     },
+     "let": {
+      "h": "5*t^2-v*t"
+     },
+     "where": "h>=20",
+     "answer": "t",
+     "difficulty": 3,
+     "explain": "小物体做竖直上抛运动，取向上为正：$-{h:d}={v:d}t-5t^2$，解得 $t={t:d}$ s（负根舍去）。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phaa02t01",
+   "title": "运动图像：看斜率和面积",
+   "band": 1,
+   "prereq": [
+    "phaa02p01",
+    "phaa02p02"
+   ],
+   "keywords": [
+    "v-t图像 x-t图像",
+    "运动图像 斜率 面积",
+    "非常规运动图像"
+   ],
+   "method": {
+    "name": "先看清坐标轴，再把图线的斜率、面积、截距翻译成物理量",
+    "steps": [
+     "看坐标轴：纵轴、横轴各是什么量，单位是什么，纵轴是不是从 0 开始。",
+     "写关系式：$x-t$ 图斜率是速度；$v-t$ 图斜率是加速度、面积是位移；$a-t$ 图面积是速度变化量。",
+     "遇到不常见的图像（如 $v^2-x$、$\\dfrac xt-t$、$\\dfrac{x}{t^2}-\\dfrac1t$），先用运动学公式整理成 $y=kx+b$ 的样子，再认斜率和截距。",
+     "抓特殊点：交点（$x-t$ 图是相遇，$v-t$ 图是速度相等）、拐点（加速度改变）、与 $t$ 轴的交点（$v-t$ 图中速度反向）。",
+     "还原过程：用一句话说出每一段物体怎样运动，再计算。"
+    ]
+   },
+   "norm": "解答题要写出依据，如“$v-t$ 图线与时间轴围成的面积表示位移”。时间轴下方的面积取负；求路程时各部分取绝对值相加。",
+   "examples": [
+    {
+     "stem": "质点沿直线运动，$v-t$ 图像如图所示，$t=0$ 时质点在原点。求：（1）$0\\sim4\\ \\mathrm{s}$ 内的加速度；（2）$0\\sim6\\ \\mathrm{s}$ 内质点离原点的最大距离；（3）$6\\ \\mathrm{s}$ 末质点的位置。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"115.9\" y1=\"42.0\" x2=\"115.9\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"183.8\" y1=\"42.0\" x2=\"183.8\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"171.6\" x2=\"272.0\" y2=\"171.6\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"56.4\" x2=\"272.0\" y2=\"56.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114\" x2=\"297\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,114.0 292.0,110.4 292.0,117.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"106.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"106.9\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"192.8\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"260.6\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"176.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−4</text><text x=\"42\" y=\"60.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"118.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,56.4 183.8,171.6 251.6,114.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+     "steps": [
+      "（1）$0\\sim4\\ \\mathrm{s}$ 图线是一条直线，斜率不变：$a=\\dfrac{-4-4}{4}=-2\\ \\mathrm{m/s^2}$。大小为 $2\\ \\mathrm{m/s^2}$，方向沿负方向。",
+      "（2）$2\\ \\mathrm{s}$ 前速度为正，$2\\sim6\\ \\mathrm{s}$ 速度为负，所以 $2\\ \\mathrm{s}$ 末沿正方向走得最远：$x_1=\\dfrac12\\times2\\times4=4\\ \\mathrm{m}$。",
+      "$2\\sim6\\ \\mathrm{s}$ 一直沿负方向运动，位移 $x_2=-\\dfrac12\\times4\\times4=-8\\ \\mathrm{m}$。",
+      "（3）$6\\ \\mathrm{s}$ 末的位置 $x=x_1+x_2=4-8=-4\\ \\mathrm{m}$，在原点负方向一侧 $4\\ \\mathrm{m}$ 处。",
+      "比较 $2\\ \\mathrm{s}$ 末和 $6\\ \\mathrm{s}$ 末，离原点的距离都是 $4\\ \\mathrm{m}$，所以（2）中的最大距离是 $4\\ \\mathrm{m}$。"
+     ]
+    },
+    {
+     "stem": "一辆遥控小车在水平地面上刹车，速度的平方 $v^2$ 与刹车后位移 $x$ 的关系如图所示。求小车从刹车到停下所用的时间。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"96.7\" y1=\"42.0\" x2=\"96.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"145.4\" y1=\"42.0\" x2=\"145.4\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"194.1\" y1=\"42.0\" x2=\"194.1\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"242.8\" y1=\"42.0\" x2=\"242.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114.2\" x2=\"272.0\" y2=\"114.2\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"56.4\" x2=\"272.0\" y2=\"56.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v²/(m²·s⁻²)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">x/m</text><text x=\"96.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"145.4\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"194.1\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"242.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"118.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"60.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">16</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,56.4 242.8,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+     "steps": [
+      "写关系式：由 $v^2-v_0^2=2ax$，得 $v^2=v_0^2+2ax$，图线的纵截距是 $v_0^2$，斜率是 $2a$。",
+      "纵截距 $v_0^2=16\\ \\mathrm{m^2/s^2}$，所以 $v_0=4\\ \\mathrm{m/s}$。",
+      "斜率 $2a=\\dfrac{0-16}{4}=-4\\ \\mathrm{m/s^2}$，所以 $a=-2\\ \\mathrm{m/s^2}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：由 $v=v_0+at$，令 $v=0$，小车刹车用时 ____ s",
+      "answer": "2",
+      "verify": "4/2",
+      "explain": "$t=\\dfrac{0-4}{-2}=2\\ \\mathrm{s}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "甲、乙两人沿同一条直路步行，位置—时间图像如图所示。下列说法正确的是",
+     "choices": [
+      "甲比乙晚出发 2 s",
+      "6 s 末两人的速度相同",
+      "乙的速度大小为 2 m/s",
+      "6 s 末乙恰好追上甲"
+     ],
+     "answer": 3,
+     "explain": "$x-t$ 图线的交点表示同一时刻在同一位置，$6\\ \\mathrm{s}$ 末都在 $12\\ \\mathrm{m}$ 处，乙追上甲。乙晚出发 $2\\ \\mathrm{s}$；斜率表示速度，甲为 $2\\ \\mathrm{m/s}$，乙为 $\\dfrac{12}{4}=3\\ \\mathrm{m/s}$，始终不同。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"115.9\" y1=\"42.0\" x2=\"115.9\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"183.8\" y1=\"42.0\" x2=\"183.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"133.5\" x2=\"272.0\" y2=\"133.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"95.0\" x2=\"272.0\" y2=\"95.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"56.4\" x2=\"272.0\" y2=\"56.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">x/m</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"115.9\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"183.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"251.6\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"138.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"99.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"60.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">12</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,172.0 261.8,50.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"115.9,172.0 261.8,47.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"132.8\" y=\"112.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"207.5\" y=\"118.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）甲、乙两车 $t=0$ 时从同一地点出发，沿同一直线运动，$v-t$ 图像如图所示。下列说法正确的有",
+     "choices": [
+      "2 s 末两车相遇",
+      "0～4 s 内两车的平均速度相等",
+      "0～4 s 内，2 s 末两车相距最远",
+      "2 s 末以后乙车一直在甲车前面"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "$v-t$ 图线的交点表示速度相等，此时甲在前面，相距最远，为 $4\\ \\mathrm{m}$。$4\\ \\mathrm{s}$ 内两图线下的面积都是 $16\\ \\mathrm{m}$，此时相遇，平均速度相等；$4\\ \\mathrm{s}$ 以后乙才在甲前面。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"94.7\" y1=\"42.0\" x2=\"94.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"141.3\" y1=\"42.0\" x2=\"141.3\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"188.0\" y1=\"42.0\" x2=\"188.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"234.7\" y1=\"42.0\" x2=\"234.7\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"144.3\" x2=\"272.0\" y2=\"144.3\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"116.7\" x2=\"272.0\" y2=\"116.7\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"89.0\" x2=\"272.0\" y2=\"89.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"61.4\" x2=\"272.0\" y2=\"61.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"94.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"141.3\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"188.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"234.7\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"148.8\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">2</text><text x=\"42\" y=\"121.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"93.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"65.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,116.7 262.7,116.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,172.0 258.0,47.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"269.7\" y=\"111.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"237.0\" y=\"51.7\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "电梯由静止开始向上运动，它的加速度随时间变化的图像如图所示，取竖直向上为正方向。下列说法正确的是",
+     "choices": [
+      "2 s～6 s 内电梯静止",
+      "10 s 末电梯的速度为零",
+      "6 s～10 s 内电梯下降",
+      "0～10 s 内电梯上升了 10 m"
+     ],
+     "answer": 1,
+     "explain": "$a-t$ 图线围成的面积是速度变化量：$2\\ \\mathrm{s}$ 末 $v=2\\ \\mathrm{m/s}$，之后匀速上升，$6\\sim10\\ \\mathrm{s}$ 减少 $2\\ \\mathrm{m/s}$，$10\\ \\mathrm{s}$ 末恰好为零，全程都在上升。上升高度 $2+8+4=14\\ \\mathrm{m}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"48\" y1=\"129.652\" x2=\"297\" y2=\"129.652\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,129.7 292.0,126.1 292.0,133.3\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a/(m·s⁻²)</text><text x=\"298\" y=\"121.65217391304347\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"88.7\" y=\"145.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"162.2\" y=\"145.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"263.6\" y=\"145.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"42\" y=\"165.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−0.5</text><text x=\"42\" y=\"71.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">1</text><text x=\"42\" y=\"134.2\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,67.0 88.7,67.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"88.7,129.7 170.2,129.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"170.2,161.0 251.6,161.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"88.7,67.0 88.7,129.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"170.2,129.7 170.2,161.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polyline points=\"251.6,129.7 251.6,161.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "仓库里的机器人沿直线轨道运动，$v-t$ 图像如图所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $5\\ \\mathrm{s}\\sim9\\ \\mathrm{s}$ 内机器人的加速度大小为 ____ m/s²",
+       "answer": "2",
+       "verify": "abs((-4-4)/(9-5))",
+       "explain": "$a=\\dfrac{-4-4}{4}=-2\\ \\mathrm{m/s^2}$，大小为 $2\\ \\mathrm{m/s^2}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $0\\sim11\\ \\mathrm{s}$ 内机器人离出发点的最大距离为 ____ m",
+       "answer": "20",
+       "verify": "0.5*2*4+3*4+0.5*2*4",
+       "explain": "$7\\ \\mathrm{s}$ 末速度减为零并开始反向，此时离出发点最远：$\\dfrac12\\times2\\times4+3\\times4+\\dfrac12\\times2\\times4=20\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $11\\ \\mathrm{s}$ 末机器人离出发点的距离为 ____ m",
+       "answer": "12",
+       "verify": "20-0.5*(11-7)*4",
+       "explain": "$7\\sim11\\ \\mathrm{s}$ 反向运动，位移大小 $\\dfrac12\\times4\\times4=8\\ \\mathrm{m}$，$20-8=12\\ \\mathrm{m}$。",
+       "score": 3
+      }
+     ],
+     "explain": "速度过零的时刻是运动方向改变的时刻，也是离出发点最远的时刻。时间轴上方的面积为正位移，下方的面积为负位移，相加得到总位移。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"85.3\" y1=\"42.0\" x2=\"85.3\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"141.3\" y1=\"42.0\" x2=\"141.3\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"216.0\" y1=\"42.0\" x2=\"216.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"253.3\" y1=\"42.0\" x2=\"253.3\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"171.6\" x2=\"272.0\" y2=\"171.6\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"56.4\" x2=\"272.0\" y2=\"56.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114\" x2=\"297\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,114.0 292.0,110.4 292.0,117.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"106.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"85.3\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"141.3\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"225.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><text x=\"264.3\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">11</text><text x=\"42\" y=\"176.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−4</text><text x=\"42\" y=\"60.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"118.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,114.0 85.3,56.4 141.3,56.4 216.0,171.6 253.3,114.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）几个物体做直线运动，$x$ 为从 $t=0$ 开始的位移，$v$ 为瞬时速度。关于它们的图像，下列说法正确的有",
+     "choices": [
+      "若 $x-t$ 图线是开口向上的抛物线，物体的加速度恒定",
+      "若 $v^2-x$ 图线是倾斜直线，其斜率等于加速度",
+      "若 $\\dfrac xt-t$ 图线是倾斜直线，其斜率等于加速度的一半",
+      "若 $x-t$ 图线是一条曲线，物体的运动轨迹也是曲线"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$x=v_0t+\\dfrac12at^2$ 是二次函数，抛物线对应 $a$ 恒定。$v^2=v_0^2+2ax$，斜率是 $2a$；$\\dfrac xt=v_0+\\dfrac a2t$，斜率是 $\\dfrac a2$。图线的形状不是运动轨迹，物体始终在一条直线上运动。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "汽车在平直公路上刹车，做匀减速直线运动直到停下。以开始刹车为计时起点，汽车的位移为 $x$，刹车过程的 $\\dfrac{x}{t^2}-\\dfrac1t$ 图像如图中实线所示，虚线是实线的延长线，延长线与纵轴交于 $-2$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 汽车刹车时的加速度大小为 ____ m/s²",
+       "answer": "4",
+       "verify": "2*2",
+       "explain": "由 $x=v_0t+\\dfrac12at^2$ 得 $\\dfrac{x}{t^2}=v_0\\cdot\\dfrac1t+\\dfrac a2$。纵截距 $\\dfrac a2=-2\\ \\mathrm{m/s^2}$，$a=-4\\ \\mathrm{m/s^2}$，大小为 $4\\ \\mathrm{m/s^2}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 汽车开始刹车时的速度大小为 ____ m/s",
+       "answer": "12",
+       "verify": "(10-(-2))/1",
+       "explain": "斜率 $v_0=\\dfrac{10-(-2)}{1-0}=12\\ \\mathrm{m/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 刹车后 $5\\ \\mathrm{s}$ 内汽车的位移大小为 ____ m",
+       "answer": "18",
+       "verify": "12^2/(2*4)",
+       "explain": "停车时间 $t_0=\\dfrac{12}{4}=3\\ \\mathrm{s}<5\\ \\mathrm{s}$，位移等于刹车距离 $\\dfrac{12^2}{2\\times4}=18\\ \\mathrm{m}$。",
+       "score": 4
+      }
+     ],
+     "explain": "先把公式整理成图像的坐标形式，斜率和截距的意义就清楚了。实线只画到 $\\dfrac1t=\\dfrac13\\ \\mathrm{s^{-1}}$，正说明 $3\\ \\mathrm{s}$ 时车已停下，再往左公式不适用。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"148.0\" y1=\"42.0\" x2=\"148.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"248.0\" y1=\"42.0\" x2=\"248.0\" y2=\"186.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"174.1\" x2=\"272.0\" y2=\"174.1\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"114.5\" x2=\"272.0\" y2=\"114.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"54.9\" x2=\"272.0\" y2=\"54.9\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"154.221\" x2=\"297\" y2=\"154.221\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,154.2 292.0,150.6 292.0,157.8\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"192\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">(x·t⁻²)/(m·s⁻²)</text><text x=\"298\" y=\"146.2206896551724\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t⁻¹/s⁻¹</text><text x=\"152.0\" y=\"170.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.5</text><text x=\"248.0\" y=\"170.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"42\" y=\"178.6\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">−2</text><text x=\"42\" y=\"119.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"59.4\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">10</text><text x=\"42\" y=\"158.7\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"114.7,134.4 258.0,49.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,174.1 114.7,134.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/></svg>"
+    }
+   ]
+  },
+  {
+   "id": "phaa02t02",
+   "title": "多过程运动与刹车问题",
+   "band": 1,
+   "prereq": [
+    "phaa02p03",
+    "phaa02p04"
+   ],
+   "keywords": [
+    "多过程 匀变速直线运动",
+    "刹车问题 反应时间",
+    "先加速后减速 最短时间"
+   ],
+   "method": {
+    "name": "分段画图，抓住衔接处的速度，刹车先求停车时间",
+    "steps": [
+     "画过程示意图或 $v-t$ 草图，把运动按加速度分成几段，标出已知量。",
+     "设出衔接处的速度：前一段的末速度就是后一段的初速度。",
+     "刹车类先求停车时间 $t_0=\\dfrac{v_0}{a}$，再判断题目给的时间内车停了没有；有反应时间的，先加上一段匀速。",
+     "每一段选不含多余量的公式，分别列式。",
+     "用总时间、总位移或速度限制把各段联系起来求解。",
+     "检验：最大速度有没有超过限制，加速和减速的位移之和有没有超过总位移。"
+    ]
+   },
+   "norm": "每段都写清“在……阶段”，用不同下标区分，如 $x_1$、$t_1$、$a_1$。减速段若用加速度大小列式，要写成 $v=v_0-at$，不要正负号和大小混用。",
+   "examples": [
+    {
+     "stem": "汽车以 $72\\ \\mathrm{km/h}$ 的速度行驶，司机发现前方 $40\\ \\mathrm{m}$ 处有障碍物，经过 $0.6\\ \\mathrm{s}$ 的反应时间后开始刹车，刹车加速度大小为 $8\\ \\mathrm{m/s^2}$。汽车会不会撞上障碍物？",
+     "steps": [
+      "$v_0=72\\ \\mathrm{km/h}=20\\ \\mathrm{m/s}$。整个过程分两段：反应时间内匀速，之后匀减速到停下。",
+      "反应时间内的位移 $x_1=v_0t_1=20\\times0.6=12\\ \\mathrm{m}$。",
+      "刹车过程的位移 $x_2=\\dfrac{v_0^2}{2a}=\\dfrac{20^2}{2\\times8}=25\\ \\mathrm{m}$。",
+      "停车总距离 $x=x_1+x_2=37\\ \\mathrm{m}<40\\ \\mathrm{m}$。",
+      "答：不会撞上，停下时离障碍物还有 $3\\ \\mathrm{m}$。反应时间内的 $12\\ \\mathrm{m}$ 占了将近三分之一，这就是分心驾驶危险的原因。"
+     ]
+    },
+    {
+     "stem": "地铁两站间的距离为 $1600\\ \\mathrm{m}$，线路限速 $72\\ \\mathrm{km/h}$。列车启动和制动时加速度大小都不超过 $1\\ \\mathrm{m/s^2}$。求列车从一站由静止出发、到另一站停下的最短时间。",
+     "steps": [
+      "要时间最短，应以最大加速度加速到限速 $v=20\\ \\mathrm{m/s}$，匀速行驶，再以最大加速度减速到停。",
+      "加速段：$t_1=\\dfrac{v}{a}=20\\ \\mathrm{s}$，$x_1=\\dfrac{v}{2}t_1=200\\ \\mathrm{m}$。减速段与它对称，$t_3=20\\ \\mathrm{s}$，$x_3=200\\ \\mathrm{m}$。",
+      "检验：$x_1+x_3=400\\ \\mathrm{m}<1600\\ \\mathrm{m}$，能达到限速。",
+      "匀速段：$x_2=1600-400=1200\\ \\mathrm{m}$，$t_2=\\dfrac{1200}{20}=60\\ \\mathrm{s}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：把三段时间相加，最短时间为 ____ s",
+      "answer": "100",
+      "verify": "20+(1600-400)/20+20",
+      "explain": "$t=20+60+20=100\\ \\mathrm{s}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "汽车以 $20\\ \\mathrm{m/s}$ 的速度在平直公路上行驶，刹车时的加速度大小为 $5\\ \\mathrm{m/s^2}$。刹车后 $3\\ \\mathrm{s}$ 内与刹车后 $8\\ \\mathrm{s}$ 内汽车的位移之比为",
+     "choices": [
+      "3∶8",
+      "5∶4",
+      "15∶16",
+      "9∶64"
+     ],
+     "answer": 2,
+     "explain": "停车时间 $t_0=\\dfrac{20}{5}=4\\ \\mathrm{s}$。$3\\ \\mathrm{s}$ 内 $x=20\\times3-\\dfrac12\\times5\\times3^2=37.5\\ \\mathrm{m}$；$8\\ \\mathrm{s}$ 内车只运动了 $4\\ \\mathrm{s}$，位移 $40\\ \\mathrm{m}$。比值为 $37.5:40=15:16$。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "汽车以 $108\\ \\mathrm{km/h}$ 的速度行驶。司机专心驾驶时反应时间为 $0.5\\ \\mathrm{s}$，低头看手机时反应时间增大到 $2.0\\ \\mathrm{s}$。两种情况下刹车的加速度相同，看手机时汽车从发现险情到停下的距离比专心驾驶时多",
+     "choices": [
+      "15 m",
+      "30 m",
+      "45 m",
+      "60 m"
+     ],
+     "answer": 2,
+     "explain": "$v_0=30\\ \\mathrm{m/s}$。刹车距离相同，只差反应时间内匀速行驶的位移：$30\\times(2.0-0.5)=45\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "如图，汽车以 $15\\ \\mathrm{m/s}$ 的速度匀速驶近收费站，在 ETC 通道的 $AB$ 段（长 $10\\ \\mathrm{m}$）内必须以 $5\\ \\mathrm{m/s}$ 的速度匀速通过。汽车匀减速行驶，到 $A$ 处时恰好减为 $5\\ \\mathrm{m/s}$，过 $B$ 后立即匀加速恢复到 $15\\ \\mathrm{m/s}$，加速和减速的加速度大小都是 $2.5\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 汽车开始减速的位置到 $A$ 处的距离为 ____ m",
+       "answer": "40",
+       "verify": "(15^2-5^2)/(2*2.5)",
+       "explain": "$x_1=\\dfrac{15^2-5^2}{2\\times2.5}=40\\ \\mathrm{m}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 汽车从开始减速到恢复 $15\\ \\mathrm{m/s}$ 所用的时间为 ____ s",
+       "answer": "10",
+       "verify": "2*(15-5)/2.5+10/5",
+       "explain": "减速 $\\dfrac{15-5}{2.5}=4\\ \\mathrm{s}$，匀速 $\\dfrac{10}{5}=2\\ \\mathrm{s}$，加速 $4\\ \\mathrm{s}$，共 $10\\ \\mathrm{s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 与一直以 $15\\ \\mathrm{m/s}$ 匀速通过这段路相比，汽车多用的时间为 ____ s",
+       "answer": "4",
+       "verify": "10-(40+10+40)/15",
+       "explain": "三段总位移 $40+10+40=90\\ \\mathrm{m}$，匀速通过需 $\\dfrac{90}{15}=6\\ \\mathrm{s}$，多用 $4\\ \\mathrm{s}$。",
+       "score": 4
+      }
+     ],
+     "explain": "减速段、匀速段、加速段分别列式，衔接处的速度是 $5\\ \\mathrm{m/s}$。求耽误的时间，要拿同一段路程来比较。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"8\" y1=\"120\" x2=\"312\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"8\" y1=\"84\" x2=\"312\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"84\" x2=\"120\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"200\" y1=\"84\" x2=\"200\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><rect x=\"24\" y=\"94\" width=\"34\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"102\" x2=\"85\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"88.0,102.0 80.0,98.4 80.0,105.6\" fill=\"#1d2320\"/><text x=\"74\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">15 m/s</text><text x=\"120\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"200\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"120\" y1=\"146\" x2=\"120\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"200\" y1=\"146\" x2=\"200\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"158\" x2=\"124\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"121.0,158.0 129.0,161.6 129.0,154.4\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"158\" x2=\"196\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"199.0,158.0 191.0,154.4 191.0,161.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">10 m</text><text x=\"160\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5 m/s</text><text x=\"160\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">ETC 通道</text><text x=\"270\" y=\"107\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">加速区</text></svg>"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）货梯从一楼由静止上升 $12\\ \\mathrm{m}$ 后停下，先匀加速、紧接着匀减速，加速和减速的加速度大小相等，全程用时 $4\\ \\mathrm{s}$。下列说法正确的有",
+     "choices": [
+      "货梯的最大速度为 3 m/s",
+      "货梯的加速度大小为 3 m/s²",
+      "货梯的平均速度大小为 3 m/s",
+      "加速阶段上升的高度为 4 m"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "全程平均速度 $\\dfrac{12}{4}=3\\ \\mathrm{m/s}$。两段的平均速度都是 $\\dfrac{v_m}{2}$，所以 $v_m=6\\ \\mathrm{m/s}$。加速用时 $2\\ \\mathrm{s}$，$a=3\\ \\mathrm{m/s^2}$，加速阶段上升 $6\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）汽车以速度 $v_0$ 行驶，刹车后做匀减速直线运动直到停下，刹车距离为 $x$。下列说法正确的有",
+     "choices": [
+      "把刹车时间三等分，各段位移之比为 5∶3∶1",
+      "刹车位移为 $\\dfrac x2$ 时，速度为 $\\dfrac{v_0}{2}$",
+      "刹车时间过半时，速度为 $\\dfrac{v_0}{2}$",
+      "刹车的前一半时间内，位移为 $\\dfrac34x$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "倒过来看是由静止开始的匀加速运动。相等时间内的位移之比为 $1:3:5$（三段）、$1:3$（两段），所以前一半时间走了 $\\dfrac34x$。时间过半时速度减半；位移过半时速度为 $\\dfrac{v_0}{\\sqrt2}$。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "矿井升降机把矿石从井底由静止提升到井口，到达井口时速度恰好为零。升降机的速度不能超过 $10\\ \\mathrm{m/s}$，加速时加速度大小不超过 $2\\ \\mathrm{m/s^2}$，减速时加速度大小不超过 $2.5\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 升降机以最大加速度由静止加速到 $10\\ \\mathrm{m/s}$，上升的高度为 ____ m",
+       "answer": "25",
+       "verify": "10^2/(2*2)",
+       "explain": "$h_1=\\dfrac{v^2}{2a_1}=\\dfrac{100}{4}=25\\ \\mathrm{m}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若井深 $125\\ \\mathrm{m}$，提升所用的最短时间为 ____ s",
+       "answer": "17",
+       "verify": "10/2+10/2.5+(125-25-20)/10",
+       "explain": "减速段高度 $\\dfrac{100}{2\\times2.5}=20\\ \\mathrm{m}$，匀速段 $125-25-20=80\\ \\mathrm{m}$，$t=5+8+4=17\\ \\mathrm{s}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若井深只有 $28.8\\ \\mathrm{m}$，提升所用的最短时间为 ____ s",
+       "answer": "7.2",
+       "verify": "sqrt(28.8/(1/4+1/5))*(1/2+1/2.5)",
+       "explain": "$28.8\\ \\mathrm{m}<45\\ \\mathrm{m}$，达不到 $10\\ \\mathrm{m/s}$，先加速后立即减速。$\\dfrac{v^2}{2\\times2}+\\dfrac{v^2}{2\\times2.5}=28.8$，$v=8\\ \\mathrm{m/s}$，$t=\\dfrac82+\\dfrac{8}{2.5}=7.2\\ \\mathrm{s}$。",
+       "score": 6
+      }
+     ],
+     "explain": "时间最短，就要让速度尽量大：用最大加速度加速，尽可能长时间保持最大速度，再用最大加速度减速。先检验能不能达到限速，达不到就没有匀速段。"
+    }
+   ]
+  },
+  {
+   "id": "phaa02t03",
+   "title": "追及相遇",
+   "band": 2,
+   "prereq": [
+    "phaa02p02",
+    "phaa02p03",
+    "phaa02t01"
+   ],
+   "keywords": [
+    "追及相遇",
+    "速度相等 临界",
+    "避免相撞 安全距离"
+   ],
+   "method": {
+    "name": "一个临界条件（速度相等），两个关系（时间关系、位移关系）",
+    "steps": [
+     "画示意图，标出开始时两物体的位置和间距 $x_0$，写出各自的运动性质。",
+     "找时间关系：是不是同时开始运动，有没有反应时间或中途停下。",
+     "令两物体速度相等，求出此时刻 $t_1$；间距在这一刻最大或最小。",
+     "写位移关系：追上时 $x_后=x_前+x_0$，列方程求时间。",
+     "判断合理性：被追的车若在刹车，先求它何时停下；若停下后才被追上，停下后的位移不再增加。",
+     "也可以画 $v-t$ 图，用两图线间的面积表示间距的变化来检验。"
+    ]
+   },
+   "norm": "必须写出“当两车速度相等时，间距最大（或最小）”这句依据。避免相撞的条件写成“速度相等时，$x_后\\le x_前+x_0$”。不要只写判别式，不说明物理意义。",
+   "examples": [
+    {
+     "stem": "一辆汽车以 $10\\ \\mathrm{m/s}$ 的速度匀速驶过路口，停在路口的警车同时启动，以 $2.5\\ \\mathrm{m/s^2}$ 的加速度沿同一方向匀加速追赶。求：（1）警车追上汽车前，两车的最大距离；（2）警车追上汽车所用的时间和此时警车的速度。",
+     "steps": [
+      "（1）开始时警车比汽车慢，间距越来越大；警车速度超过汽车后，间距越来越小。所以速度相等时间距最大。",
+      "$at_1=v$，$t_1=\\dfrac{10}{2.5}=4\\ \\mathrm{s}$。",
+      "最大距离 $\\Delta x=vt_1-\\dfrac12at_1^2=10\\times4-\\dfrac12\\times2.5\\times4^2=20\\ \\mathrm{m}$。",
+      "（2）追上时两车位移相等：$vt_2=\\dfrac12at_2^2$，$t_2=\\dfrac{2v}{a}=8\\ \\mathrm{s}$（$t_2=0$ 是出发时刻，舍去）。",
+      "此时警车的速度 $v_2=at_2=20\\ \\mathrm{m/s}$，是汽车速度的 2 倍。"
+     ]
+    },
+    {
+     "stem": "甲车以 $20\\ \\mathrm{m/s}$ 的速度行驶，司机发现正前方 $25\\ \\mathrm{m}$ 处乙车正以 $5\\ \\mathrm{m/s}$ 的速度同向匀速行驶，立即刹车（反应时间不计）。为避免相撞，甲车刹车的加速度至少多大？",
+     "steps": [
+      "甲车比乙车快时，间距一直减小；甲车减速到与乙车速度相等后，间距不再减小。所以临界情况是：速度相等时恰好到达同一位置。",
+      "设经时间 $t$ 速度相等：$20-at=5$，即 $at=15$。",
+      "位移关系：$x_甲-x_乙=25$，其中 $x_甲=\\dfrac{20+5}{2}t$，$x_乙=5t$，所以 $7.5t=25$，$t=\\dfrac{10}{3}\\ \\mathrm{s}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：由 $at=15$，甲车加速度的大小至少为 ____ m/s²",
+      "answer": "4.5",
+      "verify": "15/(10/3)",
+      "explain": "$a=\\dfrac{15}{10/3}=4.5\\ \\mathrm{m/s^2}$。验算：以乙车为参考系，甲车初速度 $15\\ \\mathrm{m/s}$，$a=\\dfrac{15^2}{2\\times25}=4.5\\ \\mathrm{m/s^2}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "甲、乙两车从同一地点同时出发，沿同一方向做直线运动，$v-t$ 图像如图所示。在乙车追上甲车之前，两车的最大距离为",
+     "choices": [
+      "6 m",
+      "9 m",
+      "18 m",
+      "36 m"
+     ],
+     "answer": 1,
+     "explain": "速度相等时距离最大。$t=3\\ \\mathrm{s}$ 时两车速度都是 $6\\ \\mathrm{m/s}$，甲的位移为 $18\\ \\mathrm{m}$，乙的位移为 $\\dfrac12\\times3\\times6=9\\ \\mathrm{m}$，相距 $9\\ \\mathrm{m}$，等于两图线之间三角形的面积。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"144.0\" y1=\"42.0\" x2=\"144.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"240.0\" y1=\"42.0\" x2=\"240.0\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"116.3\" x2=\"272.0\" y2=\"116.3\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"60.6\" x2=\"272.0\" y2=\"60.6\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"144.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"240.0\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"120.8\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"65.1\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">12</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,116.3 259.2,116.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,172.0 259.2,49.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"270.4\" y=\"119.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"236.8\" y=\"52.2\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "在平直公路上，后车匀减速行驶，前车匀速行驶，开始时后车的速度大于前车。当两车速度相等时，后车还没有追上前车，则此后",
+     "choices": [
+      "两车还会相遇一次",
+      "后车再也追不上前车",
+      "两车还会相遇两次",
+      "两车的距离保持不变"
+     ],
+     "answer": 1,
+     "explain": "速度相等时两车的距离最小。之后后车比前车慢，距离越来越大，所以速度相等时没有追上，就再也追不上。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "甲车以 $8\\ \\mathrm{m/s}$ 的速度匀速行驶，在它前方 $23\\ \\mathrm{m}$ 处，乙车正以 $10\\ \\mathrm{m/s}$ 的速度同向行驶，此时乙车开始刹车，加速度大小为 $2\\ \\mathrm{m/s^2}$，直到停下。从乙车刹车开始，甲车追上乙车所用的时间为",
+     "choices": [
+      "5.0 s",
+      "$(1+2\\sqrt6)\\ \\mathrm{s}$",
+      "6.0 s",
+      "7.5 s"
+     ],
+     "answer": 2,
+     "explain": "乙车经 $5\\ \\mathrm{s}$ 停下，位移 $\\dfrac{10^2}{2\\times2}=25\\ \\mathrm{m}$。$5\\ \\mathrm{s}$ 内甲车位移 $40\\ \\mathrm{m}<25+23=48\\ \\mathrm{m}$，还没追上。追上时乙车已停，$t=\\dfrac{48}{8}=6\\ \\mathrm{s}$。直接列二次方程得到的 $(1+2\\sqrt6)\\ \\mathrm{s}\\approx5.9\\ \\mathrm{s}$ 相当于让乙车倒退，是错的。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）甲、乙两车沿同一平直公路同向行驶，$t=0$ 时甲车在乙车后方 $x_0$ 处，两车的 $v-t$ 图像如图所示，甲车 $6\\ \\mathrm{s}$ 末停下。两车在并列的车道上行驶，不会相撞。下列说法正确的有",
+     "choices": [
+      "若 $x_0=16\\ \\mathrm{m}$，两车恰好相遇一次",
+      "若 $x_0=15\\ \\mathrm{m}$，两车会相遇两次",
+      "若 $x_0=20\\ \\mathrm{m}$，两车不会相遇",
+      "无论 $x_0$ 多大，$4\\ \\mathrm{s}$ 末两车一定相遇"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "$4\\ \\mathrm{s}$ 末速度相等，此前甲比乙多走 $\\dfrac12\\times(12-4)\\times4=16\\ \\mathrm{m}$，这是甲能多走的最大距离。$x_0=16\\ \\mathrm{m}$ 恰好追上一次；$x_0>16\\ \\mathrm{m}$ 追不上；$x_0=15\\ \\mathrm{m}$ 时 $8t-t^2=15$，$t=3\\ \\mathrm{s}$ 和 $5\\ \\mathrm{s}$ 相遇两次。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"115.9\" y1=\"42.0\" x2=\"115.9\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"183.8\" y1=\"42.0\" x2=\"183.8\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"251.6\" y1=\"42.0\" x2=\"251.6\" y2=\"172.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"133.5\" x2=\"272.0\" y2=\"133.5\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"95.0\" x2=\"272.0\" y2=\"95.0\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"56.4\" x2=\"272.0\" y2=\"56.4\" stroke=\"#c9cec9\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"172\" x2=\"297\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300.0,172.0 292.0,168.4 292.0,175.6\" fill=\"#1d2320\"/><line x1=\"48\" y1=\"172\" x2=\"48\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48.0,14.0 44.4,22.0 51.6,22.0\" fill=\"#1d2320\"/><text x=\"56\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"298\" y=\"164.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/s</text><text x=\"115.9\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"183.8\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"251.6\" y=\"188.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"42\" y=\"138.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"99.5\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">8</text><text x=\"42\" y=\"60.9\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">12</text><text x=\"42\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"48.0,56.4 251.6,172.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><polyline points=\"48.0,133.5 261.8,133.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"92.1\" y=\"71.9\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">甲</text><text x=\"266.9\" y=\"128.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "一辆超载货车以 $20\\ \\mathrm{m/s}$ 的速度匀速驶过停在路边的警车。货车经过警车后 $2\\ \\mathrm{s}$，警车由静止开始以 $5\\ \\mathrm{m/s^2}$ 的加速度沿同一方向追赶，速度达到 $30\\ \\mathrm{m/s}$ 后保持匀速。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 警车追上货车前，两车的最大距离为 ____ m",
+       "answer": "80",
+       "verify": "20*(2+4)-0.5*5*4^2",
+       "explain": "警车启动后 $t_1=\\dfrac{20}{5}=4\\ \\mathrm{s}$ 两车速度相等，距离最大。货车位移 $20\\times6=120\\ \\mathrm{m}$，警车位移 $40\\ \\mathrm{m}$，相距 $80\\ \\mathrm{m}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 警车刚达到 $30\\ \\mathrm{m/s}$ 时，两车的距离为 ____ m",
+       "answer": "70",
+       "verify": "20*(2+6)-30^2/(2*5)",
+       "explain": "警车加速用时 $6\\ \\mathrm{s}$，位移 $\\dfrac{30^2}{2\\times5}=90\\ \\mathrm{m}$；货车位移 $20\\times8=160\\ \\mathrm{m}$，相距 $70\\ \\mathrm{m}$，还没追上。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 警车从启动到追上货车所用的时间为 ____ s",
+       "answer": "13",
+       "verify": "6+70/(30-20)",
+       "explain": "此后警车每秒比货车多走 $10\\ \\mathrm{m}$，再用 $\\dfrac{70}{10}=7\\ \\mathrm{s}$ 追上，共 $6+7=13\\ \\mathrm{s}$。",
+       "score": 3
+      }
+     ],
+     "explain": "警车有最大速度，必须先判断加速阶段能不能追上。加速结束时还差 $70\\ \\mathrm{m}$，之后是匀速追匀速，用速度差求时间。"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "前、后两车在平直公路的同一车道上都以 $20\\ \\mathrm{m/s}$ 的速度匀速行驶。前车突然刹车，加速度大小为 $8\\ \\mathrm{m/s^2}$，直到停下。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若后车司机在前车刹车后经 $0.5\\ \\mathrm{s}$ 才开始刹车，加速度大小为 $5\\ \\mathrm{m/s^2}$，为避免相撞，两车原来的间距至少为 ____ m",
+       "answer": "25",
+       "verify": "20*0.5+20^2/(2*5)-20^2/(2*8)",
+       "explain": "后车的速度始终不小于前车，间距一直减小，直到后车停下，所以只需比较停车位置。后车 $10+40=50\\ \\mathrm{m}$，前车 $25\\ \\mathrm{m}$，间距至少 $25\\ \\mathrm{m}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若后车装有自动紧急制动系统，前车刹车后 $0.1\\ \\mathrm{s}$ 就开始刹车，加速度大小也为 $8\\ \\mathrm{m/s^2}$，两车原来的间距至少为 ____ m",
+       "answer": "2",
+       "verify": "20*0.1",
+       "explain": "两车刹车距离相同，只差反应时间内的位移，$20\\times0.1=2\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若两车原来相距 $17\\ \\mathrm{m}$，后车在前车刹车后 $0.5\\ \\mathrm{s}$ 开始刹车，为避免相撞，后车刹车的加速度大小至少为 ____ m/s²",
+       "answer": "6.25",
+       "verify": "20^2/(2*(25+17-10))",
+       "explain": "后车从前车刹车起最多能走 $25+17=42\\ \\mathrm{m}$，扣去反应时间内的 $10\\ \\mathrm{m}$，刹车距离最多 $32\\ \\mathrm{m}$，$a=\\dfrac{20^2}{2\\times32}=6.25\\ \\mathrm{m/s^2}$。",
+       "score": 5
+      }
+     ],
+     "explain": "“速度相等时距离最近”在这里表现为两车都停下的时刻：前车先停，后车在停下之前一直比前车快。因此安全间距等于两车停车位移之差，反应时间越长，需要的间距越大。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1338 @@
+{
+ "unit": "ph9a15",
+ "points": [
+  {
+   "id": "ph9a15p01",
+   "title": "两种电荷",
+   "prereq": [],
+   "keywords": [
+    "两种电荷 摩擦起电",
+    "验电器 同种电荷相互排斥",
+    "元电荷 原子结构"
+   ],
+   "lesson": "干燥的冬天脱毛衣会噼啪作响，原因是衣物摩擦后**带了电**。物体能吸引轻小物体，就说它带了电荷。\n\n**只有两种电荷**：用丝绸摩擦过的玻璃棒所带的电荷叫**正电荷**，用毛皮摩擦过的橡胶棒所带的电荷叫**负电荷**。同种电荷互相排斥，异种电荷互相吸引。验电器张开，就是因为两片箔片带了同种电荷。\n\n**电荷从哪里来**：原子由带正电的原子核和带负电的电子构成，平时正负相等，不显电性。摩擦时，束缚电子能力弱的物体**失去电子带正电**，另一个得到电子带等量负电。所以摩擦起电是**电子的转移**，并没有创造电荷。\n\n**电荷量** $Q$ 的单位是库仑（C）。最小的电荷叫元电荷，$e=1.6\\times10^{-19}\\ \\mathrm{C}$，任何带电体的电荷量都是 $e$ 的整数倍。\n\n容易导电的叫导体（金属、人体、盐水），金属靠**自由电子**导电；不容易导电的叫绝缘体（橡胶、玻璃）。\n\n**例** 吊起的小球 A 被毛皮摩擦过的橡胶棒排斥，小球 B 与 A 靠近时互相吸引。A、B 的带电情况怎样？\n解：橡胶棒带负电，排斥只发生在同种电荷之间，所以 A 一定带负电。B 被 A 吸引，可能是异种相吸，也可能是带电体吸引轻小物体，所以 B 带正电或不带电。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：试探点往哪边跑",
+     "body": "画面左边是一个正电荷，右边是一个负电荷。拖动那个很小的带正电的试探点，箭头就是它受力的方向（图下的读数先不用管）。先把它放到左边正电荷附近，不管放在哪一侧，箭头都背向正电荷；再放到右边负电荷附近，箭头总是指向负电荷。放在两个电荷正中间，箭头由正电荷指向负电荷，因为一个推它、一个拉它，两个作用方向相同。结论：同种电荷互相排斥，异种电荷互相吸引。",
+     "explore": {
+      "kind": "field",
+      "charges": [
+       {
+        "q": 1,
+        "x": -2
+       },
+       {
+        "q": -1,
+        "x": 2
+       }
+      ],
+      "show": [
+       "lines",
+       "probe"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把带正电的试探点换成带负电的，放在负电荷附近，它会",
+      "choices": [
+       "被推开",
+       "被吸过去",
+       "不受力",
+       "先吸后推"
+      ],
+      "answer": 0,
+      "explain": "负电荷和负电荷是同种电荷，互相排斥，所以被推开。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "互相吸引，就一定带异种电荷吗",
+     "body": "题目：用丝绸摩擦过的玻璃棒靠近轻质小球，小球被吸引，小球带什么电？\n有同学答：“玻璃棒带正电，吸引说明是异种电荷，所以小球带负电。”先找找哪里不对。\n问题在于漏掉了一种情况：带电体能吸引**不带电**的轻小物体，梳子吸纸屑就是这样。所以“吸引”只能推出“带异种电荷，或者不带电”。\n怎样避免：看到**排斥**，才能肯定两个物体都带电，而且带同种电荷；看到**吸引**，先写出两种可能，再找别的条件排除。",
+     "check": {
+      "type": "choice",
+      "stem": "两个轻质小球靠近时互相排斥，可以肯定",
+      "choices": [
+       "两球都带电且电荷种类相同",
+       "两球都带电且电荷种类不同",
+       "只有一个球带电",
+       "两球都不带电"
+      ],
+      "answer": 0,
+      "explain": "只有同种电荷之间才会排斥，所以两球一定都带电，并且种类相同。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "为什么摩擦不会“生出”电荷",
+     "body": "原子中心是原子核，带正电；核外电子带负电。两者电荷量相等，所以平时物体是中性的。\n不同物质的原子核束缚电子的本领不同。毛皮和橡胶棒紧密摩擦时，毛皮束缚电子较弱，一部分电子跑到橡胶棒上：橡胶棒多了电子，带负电；毛皮少了同样多的电子，带正电，两者电荷量相等。\n原子核在原子内部，不会被摩擦带走，所以固体之间转移的总是电子。电子一个一个地转移，每个电子带 $1.6\\times10^{-19}\\ \\mathrm{C}$ 的负电，所以物体的电荷量只能是它的整数倍，不会出现“半个电子”的电荷量。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "干燥的天气里，用塑料梳子梳头后，梳子能吸起桌上的碎纸屑，原因是",
+     "choices": [
+      "梳子受热后有了黏性",
+      "梳子与头发摩擦带了电",
+      "梳子被头发磨出了磁性",
+      "纸屑本来就带有正电"
+     ],
+     "answer": 1,
+     "explain": "塑料梳子和头发摩擦，电子发生转移，梳子带电。带电体能吸引轻小物体，所以吸起纸屑。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "同种电荷互相排斥。摩擦起电只是电子转移，没有创造电荷。金属导电靠自由电子。橡胶是绝缘体，不容易导电，但摩擦后可以带电。",
+     "statements": [
+      "两个都带负电的物体靠近时互相排斥",
+      "摩擦起电是通过摩擦创造了电荷",
+      "金属能导电是因为内部有大量自由电子",
+      "绝缘体不能导电，所以摩擦后也不会带电"
+     ]
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把左边的名称和右边的描述连起来。",
+     "left": [
+      "验电器",
+      "元电荷",
+      "库仑",
+      "绝缘体"
+     ],
+     "right": [
+      "电荷量的单位",
+      "不容易导电的物体",
+      "利用同种电荷互相排斥来检验带电",
+      "最小的电荷，$1.6\\times10^{-19}\\ \\mathrm{C}$"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "验电器靠箔片带同种电荷而张开来检验带电；元电荷是最小的电荷；库仑是电荷量的单位；不容易导电的物体叫绝缘体。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "三个轻质小球 A、B、C 用绝缘细线悬挂。如图甲，A 与 B 靠近时互相吸引；如图乙，B 与 C 靠近时互相排斥。已知 C 带正电，则 A",
+     "choices": [
+      "一定带正电",
+      "一定带负电",
+      "带负电或不带电",
+      "带正电或不带电"
+     ],
+     "answer": 2,
+     "explain": "B 与 C 排斥，两者带同种电荷，所以 B 带正电。A 与 B 吸引，A 可能带负电，也可能不带电。",
+     "svg": "<svg viewBox=\"0 0 320 175\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,30 140,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"46,30 52,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"58,30 64,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"70,30 76,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"82,30 88,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"94,30 100,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"106,30 112,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"118,30 124,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"130,30 136,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"58,30 72.3,87.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"74.9\" cy=\"97.9\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"74.9\" y=\"125.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"122,30 107.7,87.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105.1\" cy=\"97.9\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105.1\" y=\"125.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><polyline points=\"180,30 290,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"186,30 192,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"198,30 204,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"210,30 216,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"222,30 228,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"234,30 240,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"246,30 252,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"258,30 264,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"270,30 276,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"282,30 288,23\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"222,30 205.7,86.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"202.7\" cy=\"97.3\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"202.7\" y=\"125.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><polyline points=\"248,30 264.3,86.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"267.3\" cy=\"97.3\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"267.3\" y=\"125.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"90\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">图甲</text><text x=\"235\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">图乙</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一根橡胶棒和毛皮摩擦后，带的电荷量是 $-3.2\\times10^{-9}\\ \\mathrm{C}$。元电荷 $e=1.6\\times10^{-19}\\ \\mathrm{C}$，橡胶棒得到的电子数为 ____ 个（可用科学记数法）",
+     "answer": "2*10^10",
+     "verify": "3.2*10^-9/(1.6*10^-19)",
+     "explain": "每个电子带 $1.6\\times10^{-19}\\ \\mathrm{C}$ 的负电，电子数 $n=\\dfrac{Q}{e}=\\dfrac{3.2\\times10^{-9}}{1.6\\times10^{-19}}=2\\times10^{10}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，用丝绸摩擦过的玻璃棒接触不带电的验电器的金属球，箔片张开。下列说法正确的是",
+     "choices": [
+      "两片箔片带上了同种电荷",
+      "两片箔片分别带正电和负电",
+      "接触时有电子从验电器转移到玻璃棒",
+      "接触时有正电荷从玻璃棒流进箔片"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "玻璃棒带正电、缺少电子，接触后验电器上的电子转移到玻璃棒，验电器也缺少电子而带正电。两片箔片都带正电，同种电荷互相排斥而张开。金属中能移动的是自由电子，原子核不会流动。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"170\" cy=\"62\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"170,70 170,137\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"164\" y=\"86\" width=\"12\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"140,98 140,162 200,162 200,98 140,98\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"170,128 155,154\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><polyline points=\"170,128 185,154\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><g transform=\"rotate(-20 178 50)\"><rect x=\"176\" y=\"44\" width=\"110\" height=\"10\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"3\"/></g><text x=\"262\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">玻璃棒</text><text x=\"226\" y=\"92\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">金属球</text><polyline points=\"222,88 180,66\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"226\" y=\"150\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">箔片</text><polyline points=\"224,146 184,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）毛皮和橡胶棒摩擦后，橡胶棒带负电。下列说法正确的是",
+     "choices": [
+      "毛皮束缚电子的本领比橡胶棒弱",
+      "电子从橡胶棒转移到了毛皮上",
+      "毛皮带上了等量的正电荷",
+      "摩擦使橡胶棒失去了质子"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "电子从束缚本领弱的毛皮转移到橡胶棒，橡胶棒多了电子带负电，毛皮少了同样多的电子，带等量正电。质子在原子核里，摩擦时不会转移。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，验电器甲带正电，乙不带电。用带绝缘柄的金属杆把两个金属球连起来，甲的箔片张角变小，乙的箔片张开。连接的瞬间，金属杆中",
+     "choices": [
+      "电子从甲移向乙，电流由乙到甲",
+      "电子从乙移向甲，电流由甲到乙",
+      "正电荷从甲移向乙，电流由乙到甲",
+      "电子从乙移向甲，电流由乙到甲"
+     ],
+     "answer": 1,
+     "explain": "甲带正电，缺少电子；连通后乙上的电子经金属杆移向甲，乙因失去电子也带正电。电子带负电，电流方向和电子定向移动的方向相反，所以电流由甲到乙。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"85\" cy=\"60\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"85,68 85,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"79\" y=\"84\" width=\"12\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"55,96 55,160 115,160 115,96 55,96\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"85,126 68,152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><polyline points=\"85,126 102,152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><text x=\"85\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><circle cx=\"235\" cy=\"60\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"235,68 235,135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"229\" y=\"84\" width=\"12\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"205,96 205,160 265,160 265,96 205,96\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"233.5,126 233.5,154\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><polyline points=\"236.5,126 236.5,154\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><text x=\"235\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><rect x=\"78\" y=\"46\" width=\"164\" height=\"6\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"160,46 160,18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"155\" y=\"8\" width=\"10\" height=\"24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"172\" y=\"24\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">绝缘柄</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "某同学记录了四个带电油滴的电荷量，其中一个数据一定是错的。元电荷 $e=1.6\\times10^{-19}\\ \\mathrm{C}$，错误的数据是",
+     "choices": [
+      "$3.2\\times10^{-19}\\ \\mathrm{C}$",
+      "$4.8\\times10^{-19}\\ \\mathrm{C}$",
+      "$6.0\\times10^{-19}\\ \\mathrm{C}$",
+      "$8.0\\times10^{-19}\\ \\mathrm{C}$"
+     ],
+     "answer": 2,
+     "explain": "带电体的电荷量必须是元电荷的整数倍。四个数据分别除以 $1.6\\times10^{-19}$ 得 $2$、$3$、$3.75$、$5$，只有 $6.0\\times10^{-19}\\ \\mathrm{C}$ 不是整数倍。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "实验桌上有两根玻璃棒、两根橡胶棒、一块丝绸、一块毛皮。如图，把一根棒 M 用细线水平吊起，用另一根棒 N 靠近它的一端，观察 M 的转动。已知 M 是用丝绸摩擦过的玻璃棒。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) N 是用丝绸摩擦过的另一根玻璃棒时，M 的一端会",
+       "choices": [
+        "转向 N",
+        "远离 N",
+        "静止不动",
+        "上下摆动"
+       ],
+       "answer": 1,
+       "explain": "两根玻璃棒带同种电荷，互相排斥，M 的一端远离 N。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) N 换成用毛皮摩擦过的橡胶棒，M 的一端会",
+       "choices": [
+        "转向 N",
+        "远离 N",
+        "静止不动",
+        "上下摆动"
+       ],
+       "answer": 0,
+       "explain": "玻璃棒带正电，橡胶棒带负电，异种电荷互相吸引，M 转向 N。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 有人发现另一根带电棒 X 靠近 M 时排斥 M，靠近被毛皮摩擦过的橡胶棒时会吸引它。由大量类似实验可以得出",
+       "choices": [
+        "X 带第三种电荷",
+        "X 带的是负电荷",
+        "电荷只有正、负两种",
+        "X 可能不带电"
+       ],
+       "answer": 2,
+       "explain": "X 排斥 M，说明带正电，与它吸引橡胶棒一致。所有带电体要么像玻璃棒，要么像橡胶棒，没有发现第三种情况，所以电荷只有两种。"
+      }
+     ],
+     "explain": "判断依据只有一条：同种电荷互相排斥，异种电荷互相吸引。把每次看到的现象和这条规律对照，就能定出带电种类。",
+     "svg": "<svg viewBox=\"0 0 320 170\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"110,24 190,24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"116,24 122,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128,24 134,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"140,24 146,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"152,24 158,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"164,24 170,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"176,24 182,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"188,24 194,17\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"150,24 150,80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"80\" width=\"160\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"4\"/><text x=\"150\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">悬挂的棒 M</text><rect x=\"236\" y=\"120\" width=\"70\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"4\"/><text x=\"262\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">棒 N</text><polyline points=\"228,92 240,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "一个油滴上有 {n:d} 个多余的电子，元电荷取 $1.6\\times10^{-19}\\ \\mathrm{C}$，油滴带的负电荷的电荷量大小为 ____ $\\times10^{-19}\\ \\mathrm{C}$",
+     "vars": {
+      "n": [
+       2,
+       15
+      ]
+     },
+     "let": {
+      "q": "n*1.6"
+     },
+     "answer": "q",
+     "difficulty": 1,
+     "explain": "电荷量等于电子数乘元电荷：${n:d}\\times1.6\\times10^{-19}={q:d}\\times10^{-19}\\ \\mathrm{C}$。",
+     "id": "t1"
+    },
+    {
+     "stem": "毛皮摩擦过的橡胶棒带电 $-{q:d}\\times10^{-10}\\ \\mathrm{C}$，元电荷取 $1.6\\times10^{-19}\\ \\mathrm{C}$，它得到的电子数是 ____ $\\times10^{9}$ 个",
+     "vars": {
+      "n": [
+       1,
+       20
+      ]
+     },
+     "let": {
+      "q": "n*1.6"
+     },
+     "answer": "n",
+     "difficulty": 2,
+     "explain": "$\\dfrac{{q:d}\\times10^{-10}}{1.6\\times10^{-19}}={n:d}\\times10^{9}$，每得到一个电子，就多一份元电荷。",
+     "id": "t2"
+    },
+    {
+     "type": "choice",
+     "stem": "小球 P 带{a}电，小球 M 与 P 靠近时互相{s}，小球 N 与 M 靠近时互相排斥。N 带的电荷",
+     "vars": {
+      "a": {
+       "choose": [
+        "正",
+        "负"
+       ]
+      },
+      "s": {
+       "choose": [
+        "排斥",
+        "吸引"
+       ]
+      }
+     },
+     "let": {
+      "b": "equalText(a,\"正\") ? \"负\" : \"正\"",
+      "r": "equalText(s,\"排斥\") ? a : b",
+      "w": "equalText(s,\"排斥\") ? b : a"
+     },
+     "choices": [
+      "一定是{r}电荷",
+      "一定是{w}电荷",
+      "可能是{r}电荷，也可能不带电",
+      "无法判断"
+     ],
+     "difficulty": 2,
+     "mathChoices": false,
+     "explain": "M 与 N 排斥，说明 M、N 都带电且种类相同。P 带{a}电，M 与 P {s}，所以 M 带{r}电，N 也带{r}电。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a15p02",
+   "title": "电流和电路",
+   "prereq": [
+    "ph9a15p01"
+   ],
+   "keywords": [
+    "电流的形成 电流方向",
+    "电路的组成 通路 断路 短路",
+    "电路图 二极管 单向导电"
+   ],
+   "lesson": "把一堆电荷放在那里不动，灯不会亮；让电荷**定向移动**起来，才形成**电流**。\n\n**电流的方向**：规定**正电荷**定向移动的方向为电流方向。在电源外部，电流从电源**正极**流出，经过用电器，回到**负极**。金属导线里移动的其实是自由电子，电子带负电，所以电子定向移动的方向和电流方向**相反**。\n\n**电路**由四部分组成：电源（提供电能）、用电器（消耗电能）、开关（控制通断）、导线（输送电能）。要有持续的电流，两个条件缺一不可：**有电源，电路是闭合的**。\n\n**电路的三种状态**\n- 通路：处处连通，用电器工作。\n- 断路：某处断开，没有电流。\n- 短路：电源两极直接用导线相连。这时电流很大，会烧坏电源甚至起火。只把某个用电器两端用导线连起来，它就被短接，不工作。\n\n二极管只让电流从一个方向通过，电路符号里三角形的尖指向电流能通过的方向。\n\n**例** 小灯泡、电池、开关接成一圈。闭合开关后灯不亮，用导线直接接在开关两端，灯就亮了。哪里出了问题？\n解：导线跨过开关后灯亮，说明其余部分都完好；原来电流过不了开关，所以开关处断路，例如触点接触不良。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：沿着电流走一圈",
+     "body": "先用手指从电源正极出发，沿着导线走：经过电流表、电阻、变阻器，回到负极。这一圈没有断开，所以有电流，电流表有示数。再拖动变阻器的滑片，你会看到电流表的示数跟着变，但只要这一圈是连通的，示数就不会变成零。再点“断开开关”，电流表立刻回到零：这一圈上任何一处断开，整圈的电流都会消失，因为电荷没有路可走。结论：有电源，而且电路闭合，才有持续的电流。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在这个电路里，电源外部的电流方向是",
+      "choices": [
+       "从正极流向负极",
+       "从负极流向正极",
+       "从两极流向电阻",
+       "左右来回变化"
+      ],
+      "answer": 0,
+      "explain": "规定正电荷定向移动的方向为电流方向，在电源外部，电流从正极出发，回到负极。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "用导线碰一碰，灯为什么灭了",
+     "body": "题目：两只灯 L₁、L₂ 一个接一个连成一圈，都亮着。用一根导线把 L₂ 的两端直接连起来，会怎样？\n有同学答：“多了一条路，两只灯都更亮。”先找找哪里不对。\n电流遇到两条路：一条要经过灯丝，一条是几乎没有阻碍的导线。电流基本上全走导线，L₂ 里几乎没有电流，所以 L₂ 熄灭；L₁ 仍在电流的路上，继续发光，而且比原来更亮。\n怎样避免：用铅笔从正极出发描电流的路，凡是能不经过用电器就走通的，那个用电器就被短接了。如果从正极到负极一个用电器都不经过，就是电源短路，不能接。",
+     "check": {
+      "type": "choice",
+      "stem": "下列做法会造成电源短路的是",
+      "choices": [
+       "用导线直接连接电池两极",
+       "用导线连接开关的两端",
+       "取下电路中唯一的灯泡",
+       "断开电路中的开关"
+      ],
+      "answer": 0,
+      "explain": "电源短路指电源两极之间没有经过用电器而直接被导线连通。连接开关两端相当于闭合开关，取下灯泡和断开开关都是断路。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "同一块电池，两种身份",
+     "body": "出门时用充电宝给手机充电，充电宝把化学能变成电能送出去，它是**电源**；手机电池在接收电能，把电能变成化学能存起来，它这时相当于**用电器**。\n拔掉线，用手机看视频，手机电池又开始往外供电，它变成了**电源**，屏幕和芯片才是用电器。\n所以判断谁是电源，不看它叫什么，而看能量往哪边走：把其他形式的能变成电能、对外供电的是电源；消耗电能的是用电器。\n充电线里的铜芯是导线，外面的塑料皮是绝缘体，保证电流只沿铜芯走。充电口进水会危险，就是因为水把本来隔开的两极连通，可能造成短路。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "如图，用充电宝给手机充电。在充电过程中，手机里的电池相当于电路中的",
+     "choices": [
+      "电源",
+      "用电器",
+      "开关",
+      "导线"
+     ],
+     "answer": 1,
+     "explain": "充电时手机电池消耗电能，把电能转化为化学能储存起来，所以相当于用电器。提供电能的充电宝是电源。",
+     "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"70\" width=\"60\" height=\"34\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"4\"/><text x=\"100\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">充电宝</text><rect x=\"210\" y=\"60\" width=\"60\" height=\"54\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"4\"/><text x=\"240\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">手机</text><polyline points=\"130,80 210,80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"130,96 210,96\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"158,72 180,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"186,72 178,68.6 178,75.4\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把电路的组成部分和它的作用连起来。",
+     "left": [
+      "电源",
+      "用电器",
+      "开关",
+      "导线"
+     ],
+     "right": [
+      "控制电路的通断",
+      "提供电能",
+      "输送电能",
+      "消耗电能"
+     ],
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "explain": "电源提供电能，用电器把电能转化成需要的其他形式的能，开关控制通断，导线把电能输送到各处。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "answer": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "explain": "电流方向规定为正电荷定向移动的方向，而电子带负电，移动方向与它相反。有电源但电路断开，没有电流。电源短路时电流很大，会损坏电源。",
+     "statements": [
+      "在电源外部，电流从正极流向负极",
+      "金属导线中，自由电子定向移动的方向就是电流方向",
+      "电路中只要有电源就一定有电流",
+      "不经过用电器就把电源两极连通，会损坏电源"
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，电路中多接了一根导线 a。闭合开关 S 后",
+     "choices": [
+      "$L_1$、$L_2$ 都亮",
+      "$L_1$ 亮，$L_2$ 不亮",
+      "$L_1$ 不亮，$L_2$ 亮",
+      "电源被短路，两灯都不亮"
+     ],
+     "answer": 1,
+     "explain": "导线 a 把 $L_2$ 的两端直接连起来，$L_2$ 被短接，电流经过 $L_1$ 后走导线 a，所以只有 $L_1$ 亮。电流仍要经过 $L_1$，电源没有短路。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"50,50 100,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,39 100,61\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,44 106.6,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,39 113.4,61\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,44 120,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,50 193.8,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"50\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"50\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,48.5 221,38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,50 270,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"50,150 99,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"150\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"102.2,142.2 117.8,157.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"102.2,157.8 117.8,142.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"121,150 199,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"150\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,142.2 217.8,157.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,157.8 217.8,142.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,150 270,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"50,50 50,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"270,50 270,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"180\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"180,150 180,112 240,112 240,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">导线 a</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，$D_1$、$D_2$ 是两个二极管，电池长线一端是正极。闭合开关 S 后",
+     "choices": [
+      "$L_1$、$L_2$ 都发光",
+      "只有 $L_1$ 发光",
+      "只有 $L_2$ 发光",
+      "两灯都不发光"
+     ],
+     "answer": 1,
+     "explain": "电池正极在左，电流从左边流入两条支路，方向向右。$D_1$ 的三角形尖向右，电流能通过；$D_2$ 的尖向左，电流通不过，所以只有 $L_1$ 发光。",
+     "svg": "<svg viewBox=\"0 0 320 185\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 111,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"111,91 111,109 129,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"129,91 129,109\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"111,100 129,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"129,100 189,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,92.2 207.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,107.8 207.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"211,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 111,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"129,151 129,169 111,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"111,151 111,169\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"111,160 129,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"129,160 189,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,152.2 207.8,167.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,167.8 207.8,152.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"211,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）关于电流的形成和方向，下列说法正确的是",
+     "choices": [
+      "电荷的定向移动形成电流",
+      "只有正电荷定向移动才能形成电流",
+      "盐水导电时正、负离子都在定向移动",
+      "金属导线里电子从电源正极向负极移动"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "正电荷、负电荷定向移动都能形成电流；盐水中的正、负离子向相反方向移动，都参与导电。在外电路的导线里，电流由正极到负极，电子移动方向相反，由负极到正极。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "按电路图连接一个小灯泡电路，把正确的步骤排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "检查开关和小灯泡，把开关断开",
+      "从电源正极出发，依次连接开关、小灯泡，回到负极",
+      "对照电路图检查一遍连线",
+      "闭合开关，观察小灯泡是否发光",
+      "先闭合开关，再把导线接到电源两极"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "连接电路时开关必须断开，防止接错线时立刻出现大电流。从正极出发依次连接不容易漏接，检查无误后才能闭合开关。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "电流的大小等于每秒通过导体横截面的电荷量。某充电线中，$10\\ \\mathrm{s}$ 内通过横截面的电荷量是 $20\\ \\mathrm{C}$；一次闪电在 $0.002\\ \\mathrm{s}$ 内通过的电荷量是 $40\\ \\mathrm{C}$。充电线中每秒通过 ____ C，闪电的电流是充电线电流的 ____ 倍",
+     "answerKind": "tuple",
+     "answer": "2,10000",
+     "verify": [
+      "20/10",
+      "(40/0.002)/(20/10)"
+     ],
+     "explain": "充电线每秒通过 $20\\div10=2\\ \\mathrm{C}$。闪电折算成每秒通过 $40\\div0.002=20000\\ \\mathrm{C}$，是充电线的 $20000\\div2=10000$ 倍。时间虽短，电流却极大。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）把一只小灯泡、一个发光二极管（LED）、一个开关和电池依次接成一圈，闭合开关后，灯和 LED 都不亮。检查发现元件都是好的，各处接触良好。可能的原因是",
+     "choices": [
+      "LED 的正负极接反了",
+      "小灯泡的两端接反了",
+      "一根导线把开关两端连通了",
+      "一根导线把电池两极连通了"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "LED 具有单向导电性，接反后整个电路没有电流。电池两极被导线直接连通时，电流几乎都走导线，灯和 LED 也不亮，电池还会发热损坏。小灯泡没有正负极之分；开关两端被连通只相当于开关一直闭合。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图是手电筒的电路，电池左端是正极。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 闭合开关 S 后，图中 a、b 两处的电流方向是",
+       "choices": [
+        "a 处向下，b 处向上",
+        "a 处向上，b 处向下",
+        "a、b 处都向下",
+        "a、b 处都向上"
+       ],
+       "answer": 0,
+       "explain": "电流从电池左端的正极流出，沿左边导线向下经过 a，再向右通过小灯泡，沿右边导线向上经过 b，经开关回到负极。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 此时 a 处导线中的自由电子",
+       "choices": [
+        "向上定向移动",
+        "向下定向移动",
+        "静止不动",
+        "只在原处振动"
+       ],
+       "answer": 0,
+       "explain": "电子带负电，定向移动方向与电流方向相反。a 处电流向下，所以电子向上移动。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 闭合开关后灯不亮。取一段导线接在开关两端，灯仍不亮；再接到小灯泡两端，接触的瞬间冒出火花。故障可能是",
+       "choices": [
+        "开关接触不良",
+        "小灯泡灯丝断了",
+        "导线 a 处断了",
+        "电池没有电了"
+       ],
+       "answer": 1,
+       "explain": "跨接小灯泡时出现火花，说明此时电路里有很大的电流，电池、开关和导线都是通的，只有小灯泡处断开，所以灯丝断了。跨接小灯泡会使电源短路，不能这样检查，应当换一只好灯泡来试。"
+      }
+     ],
+     "explain": "描出电流从正极回到负极的路线，再把电子的移动方向反过来。找断点时看“跨过哪里电流就通了”。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"50,50 100,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,39 100,61\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,44 106.6,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,39 113.4,61\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,44 120,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,50 193.8,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"50\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"50\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,48.5 221,38\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,50 270,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"50,150 149,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"150\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,142.2 167.8,157.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,157.8 167.8,142.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">小灯泡</text><polyline points=\"171,150 270,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"50,50 50,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"270,50 270,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"86\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">+</text><text x=\"136\" y=\"42\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\">-</text><text x=\"40\" y=\"104\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><text x=\"280\" y=\"104\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "type": "choice",
+     "stem": "一段水平的金属导线中，自由电子正在向{a}定向移动。导线中的电流方向是",
+     "vars": {
+      "a": {
+       "choose": [
+        "左",
+        "右",
+        "东",
+        "西",
+        "南",
+        "北"
+       ]
+      }
+     },
+     "let": {
+      "b": "equalText(a,\"左\") ? \"右\" : equalText(a,\"右\") ? \"左\" : equalText(a,\"东\") ? \"西\" : equalText(a,\"西\") ? \"东\" : equalText(a,\"南\") ? \"北\" : \"南\""
+     },
+     "choices": [
+      "向{b}",
+      "向{a}",
+      "先向{a}再向{b}",
+      "没有电流"
+     ],
+     "difficulty": 1,
+     "mathChoices": false,
+     "explain": "电流方向规定为正电荷定向移动的方向。电子带负电，电子向{a}移动，电流方向就向{b}。",
+     "id": "t1"
+    },
+    {
+     "stem": "电流的大小等于每秒通过导体横截面的电荷量，每秒通过 $1\\ \\mathrm{C}$ 就是 $1\\ \\mathrm{A}$。一段导线在 {t:d} s 内通过的电荷量是 {q:d} C，电流是 ____ A",
+     "vars": {
+      "t": {
+       "choose": [
+        2,
+        4,
+        5,
+        10,
+        20
+       ]
+      },
+      "q": [
+       1,
+       30
+      ]
+     },
+     "let": {
+      "i": "q/t"
+     },
+     "where": "i<=6",
+     "answer": "i",
+     "difficulty": 1,
+     "explain": "每秒通过的电荷量是 ${q:d}\\div{t:d}={i:d}$ C，所以电流是 ${i:d}$ A。",
+     "id": "t2"
+    },
+    {
+     "stem": "电流的大小等于每秒通过导体横截面的电荷量，每秒通过 $1\\ \\mathrm{C}$ 就是 $1\\ \\mathrm{A}$。手机快充时电流稳定在 {i:d} A，充电 {m:d} min，通过充电线横截面的电荷量是 ____ C",
+     "vars": {
+      "i": {
+       "choose": [
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        5
+       ]
+      },
+      "m": [
+       2,
+       20
+      ]
+     },
+     "let": {
+      "q": "i*m*60"
+     },
+     "answer": "q",
+     "difficulty": 2,
+     "explain": "${m:d}$ min 合 ${m:d}\\times60$ s，每秒通过 {i:d} C，共 ${i:d}\\times{m:d}\\times60={q:d}$ C。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a15p03",
+   "title": "串联和并联",
+   "prereq": [
+    "ph9a15p02"
+   ],
+   "keywords": [
+    "串联电路 并联电路 区别",
+    "识别串联和并联 电流路径法",
+    "干路 支路 开关的作用"
+   ],
+   "lesson": "节日小彩灯一只坏了，一串都不亮；教室里一只灯坏了，别的照常亮。差别就在**连接方式**。\n\n**串联**：用电器首尾依次相连，接到电路中。电流只有**一条路**，任何一处断开，整个电路都没有电流；开关放在哪里都控制整个电路。\n\n**并联**：用电器两端分别连在一起，再接到电路中。电流有**两条或更多条路**。各支路共用的那部分叫**干路**，从分叉点到汇合点之间叫**支路**。支路之间互不影响；干路开关控制整个电路，支路开关只控制它所在的支路。\n\n**怎样识别**\n1. 电流路径法：从电源正极出发描线，不分叉是串联，有分叉、分别经过不同用电器再汇合是并联。\n2. 拆除法：假想拿掉一个用电器，其他也不工作是串联，其他仍工作是并联。\n\n家里的灯、插座、空调要能各自独立工作，所以都是并联；开关和它控制的灯是串联。\n\n**例** 一条街道的路灯傍晚同时亮、清晨同时灭，中间一盏坏了，其他仍正常。路灯之间怎样连接？\n解：同时亮灭只说明有一个总开关控制，串联、并联都能做到，不能作为依据。一盏坏了其他仍亮，说明各灯互不影响，电流各走各的路，所以是并联，总开关在干路上。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：一条路上，牵一处动全身",
+     "body": "这个电路里两个电阻首尾相连，从电源正极出发沿导线走一圈，中途没有分叉，电流只有一条路，这就是串联。拖动滑块，只改变其中一个电阻的大小，你会看到电流表的示数变了：另一个电阻明明没有动，通过它的电流也跟着变，因为它们在同一条路上。再想象把其中一个取下来，整圈断开，另一个也没有电流。如果把两个电阻改成各走一条路，就不会这样互相影响。结论：判断连接方式，看电流有几条路，看一个变化会不会影响另一个。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "series",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把其中一个电阻取下，断口处不接导线，另一个电阻中",
+      "choices": [
+       "仍有电流通过",
+       "不再有电流",
+       "电流反向",
+       "电流变得更大"
+      ],
+      "answer": 1,
+      "explain": "串联电路只有一条电流路径，取下一个电阻，整个电路断开，另一个电阻中也没有电流。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "“一起亮一起灭”能说明串联吗",
+     "body": "题目：教室里 6 盏灯由一个开关控制，同时亮、同时灭，它们是串联吗？\n有同学答：“同时亮灭，互相影响，所以是串联。”先找找哪里不对。\n同时亮灭是**开关**造成的。把开关放在干路上，并联的灯也会一起亮、一起灭。真正的判断依据是用电器之间是否**互相影响**：拿掉一盏，其余的还亮不亮。教室里坏一盏灯，其余照常亮，所以是并联。\n怎样避免：看到“一起亮灭”先不下结论，去题目里找“一盏坏了”或“单独控制”这样的信息，再描一遍电流的路。画图时灯并排放着，也不等于并联，要看电流有没有分叉。",
+     "check": {
+      "type": "choice",
+      "stem": "能说明两盏灯是并联的现象是",
+      "choices": [
+       "取下一盏，另一盏仍发光",
+       "两盏灯同时亮同时灭",
+       "两盏灯的亮度不同",
+       "两盏灯并排装在一起"
+      ],
+      "answer": 0,
+      "explain": "取下一盏后另一盏仍发光，说明它有自己独立的电流路径，所以是并联。亮度、位置和是否同时亮灭都不能作为依据。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "认电路的三个小步骤",
+     "body": "**第一步 找两极**：从电源正极出发，用笔沿导线走。只有一节电池接一只灯时，路只有一条。\n**第二步 找分叉**：走到导线相交的地方看有没有连接点。两只灯时，如果路在某点分成两条，各经过一只灯，再汇合，就是并联；始终不分叉就是串联。\n**第三步 用“同一点”检查**：一段没有用电器的导线，无论多长多弯，它的两头都可以看成同一点。把每个用电器两端标上字母，两端字母完全相同的用电器就是并联。例如 L₁ 接在 A、B 之间，L₂ 也接在 A、B 之间，两灯并联；L₁ 接 A、C，L₂ 接 C、B，两灯串联。\n开关闭合时也当作一段导线，断开时把它所在的那条路擦掉。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "一排路灯中有一盏灯的灯丝断了，其余路灯仍正常发光。这些路灯之间",
+     "choices": [
+      "一定是串联",
+      "一定是并联",
+      "可能串联也可能并联",
+      "一半串联一半并联"
+     ],
+     "answer": 1,
+     "explain": "一盏断路后其他仍正常工作，说明各灯互不影响，有各自的电流路径，所以是并联。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "串联只有一条电流路径，开关位置不影响控制作用。并联电路中，支路开关只控制它所在的支路。家用电器都并联，才能独立工作。两灯同时亮灭只说明由同一个开关控制，也可能是并联。",
+     "statements": [
+      "串联电路中，开关换一个位置，控制作用不变",
+      "并联电路中，任何一个开关都能控制所有用电器",
+      "家里的冰箱和电视机是并联的",
+      "两盏灯同时亮、同时灭，它们一定是串联"
+     ]
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把应用和它的连接方式的理由连起来。",
+     "left": [
+      "开关和它控制的灯",
+      "房间里的几个插座",
+      "一串只有一条电流路径的小彩灯",
+      "干路上的总闸"
+     ],
+     "right": [
+      "并联，各自独立工作",
+      "串联，断开它灯就灭",
+      "断开后所有支路都断电",
+      "串联，一只断路全部熄灭"
+     ],
+     "answer": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "explain": "开关必须和被控制的用电器串联；插座之间并联才能互不影响；一条路径的彩灯是串联；总闸在干路上，控制所有支路。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，要让 $L_2$ 发光而 $L_1$ 不发光，应闭合的开关是",
+     "choices": [
+      "只闭合 $S$",
+      "只闭合 $S_2$",
+      "$S$ 和 $S_1$",
+      "$S$ 和 $S_2$"
+     ],
+     "answer": 3,
+     "explain": "两灯并联，$S$ 在干路，必须闭合；$S_2$ 控制 $L_2$ 所在的支路，也要闭合；$S_1$ 断开，$L_1$ 不发光。",
+     "svg": "<svg viewBox=\"0 0 320 185\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 93.8,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"100\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"100\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.5,98.5 121,88\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"126.2,100 189,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,92.2 207.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,107.8 207.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"211,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 93.8,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.5,158.5 121,148\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"126.2,160 189,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,152.2 207.8,167.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,167.8 207.8,152.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"211,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图所示的电路中，下列说法正确的是",
+     "choices": [
+      "只闭合 $S_3$ 时，两灯串联",
+      "只闭合 $S_1$、$S_2$ 时，两灯并联",
+      "只闭合 $S_1$、$S_3$ 时，两灯都亮",
+      "同时闭合三个开关，两灯都亮"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "只闭合 $S_3$，电流依次经过 $L_1$、$L_2$，是串联。只闭合 $S_1$、$S_2$，两灯各占一条支路，是并联。闭合 $S_1$、$S_3$，$L_1$ 两端被导线连通而被短接，只有 $L_2$ 亮。三个开关都闭合，电源两极经 $S_1$、$S_3$、$S_2$ 直接连通，发生短路。",
+     "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,100 74,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"77.2,92.2 92.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"77.2,107.8 92.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"85\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"96,100 143.8,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"146\" cy=\"100\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174\" cy=\"100\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"147.5,98.5 171,88\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">3</tspan></text><polyline points=\"176.2,100 224,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"227.2,92.2 242.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"227.2,107.8 242.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"246,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 40,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,45 98.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"101\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"129\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"102.5,43.5 126,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"115\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"131.2,45 195,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"195,45 195,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,100 125,145\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,145 183.8,145\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"186\" cy=\"145\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"214\" cy=\"145\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"187.5,143.5 211,133\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"173\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"216.2,145 280,145\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,100 280,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 40,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,185 75,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"75,174 75,196\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"81.6,179 81.6,191\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"88.4,174 88.4,196\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"95,179 95,191\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"95,185 280,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"125\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"195\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"145\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "病房里每张病床的床头都有一个呼叫按钮，按下任意一个按钮，护士站的铃都会响。设计电路时，各个按钮（相当于开关）应",
+     "choices": [
+      "互相串联，再与铃串联",
+      "互相并联，再与铃串联",
+      "互相串联，再与铃并联",
+      "互相并联，再与铃并联"
+     ],
+     "answer": 1,
+     "explain": "任何一个按钮闭合都能接通电路，按钮之间必须互不影响，所以并联；按钮要能控制铃，所以这组按钮和铃串联。如果按钮和铃并联，按下时会把铃短接。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，闭合开关 S 后三盏灯都发光。如果取下 $L_1$，还能发光的灯有 ____ 盏；如果不取 $L_1$，只取下 $L_3$，还能发光的灯有 ____ 盏",
+     "answerKind": "tuple",
+     "answer": "1,2",
+     "verify": [
+      "3-2",
+      "3-1"
+     ],
+     "explain": "$L_1$ 和 $L_2$ 串联在同一条支路，取下 $L_1$，这条支路断开，只剩 $L_3$ 发光，共 1 盏。取下 $L_3$ 只断开它自己的支路，$L_1$、$L_2$ 仍发光，共 2 盏。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,45 100,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,39 106.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,34 113.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,39 120,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,45 193.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,43.5 221,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,45 280,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,45 40,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,45 280,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,105 99,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"105\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"102.2,97.2 117.8,112.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"102.2,112.8 117.8,97.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"121,105 199,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"105\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,97.2 217.8,112.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,112.8 217.8,97.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,105 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,155 149,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"155\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,147.2 167.8,162.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,162.8 167.8,147.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">3</tspan></text><polyline points=\"171,155 280,155\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图是某电吹风的简化电路。使用时发现只能吹冷风，不能吹热风，可能的原因是",
+     "choices": [
+      "开关 $S_1$ 断路",
+      "电热丝断路",
+      "电动机断路",
+      "电热丝被短接"
+     ],
+     "answer": 1,
+     "explain": "能吹冷风，说明电源、$S_1$ 和电动机都正常。不能吹热风，说明电热丝这条支路没有工作，可能是电热丝或 $S_2$ 断路。如果电热丝被短接，闭合 $S_2$ 时电源会短路，电动机也不能正常工作。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 101.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"116\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"29\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">220 V 电源</text><polyline points=\"118.2,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 149,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电动机</text><polyline points=\"171,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 93.8,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"96\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"124\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.5,158.5 121,148\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"126.2,160 190,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"153\" width=\"40\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电热丝</text><polyline points=\"230,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，三盏灯排成一行，a 与 c、b 与 d 之间各接了一根导线。闭合开关 S 后，三盏灯",
+     "choices": [
+      "依次串联",
+      "只有 $L_2$ 亮",
+      "互相并联",
+      "全部被短接"
+     ],
+     "answer": 2,
+     "explain": "导线把 a 和 c 连成同一点，把 b 和 d 连成同一点。$L_1$ 接在 a、b 之间，$L_2$ 接在 b、c 之间，$L_3$ 接在 c、d 之间，每盏灯的两端都是这两个点，所以三盏灯并联，都能发光。",
+     "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"20,110 69,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"72.2,102.2 87.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"72.2,117.8 87.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"91,110 149,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,102.2 167.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,117.8 167.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"171,110 229,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"240\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"232.2,102.2 247.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"232.2,117.8 247.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"240\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">3</tspan></text><polyline points=\"251,110 300,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,110 40,70 200,70 200,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,110 120,45 280,45 280,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"120\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"40\" y=\"134\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"120\" y=\"134\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><text x=\"200\" y=\"134\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text><text x=\"280\" y=\"134\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">d</text><polyline points=\"20,110 20,175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"300,110 300,175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"20,175 100,175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,164 100,186\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,169 106.6,181\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,164 113.4,186\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,169 120,181\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,175 193.8,175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"175\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"175\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,173.5 221,163\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,175 300,175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图是楼梯灯的控制电路，$S_A$ 装在楼下，$S_B$ 装在楼上。两个开关的刀片都能拨到触点 1 或触点 2，图中 $S_A$ 接 1，$S_B$ 接 2。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 图示状态下，灯",
+       "choices": [
+        "发光",
+        "不发光",
+        "时亮时灭",
+        "被短接"
+       ],
+       "answer": 1,
+       "explain": "$S_A$ 接上面的导线，$S_B$ 接下面的导线，两段不相通，电路断开，灯不发光。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 从图示状态开始，在楼下只拨动一次 $S_A$，灯",
+       "choices": [
+        "开始发光",
+        "仍不发光",
+        "先亮后灭",
+        "被短接"
+       ],
+       "answer": 0,
+       "explain": "$S_A$ 拨到 2 后，两个开关都接下面的导线，电路接通，灯发光。上楼后拨动 $S_B$，又可以把灯关掉。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 两个开关一共有 4 种位置组合，其中灯发光的有 ____ 种",
+       "answer": "2",
+       "verify": "2",
+       "explain": "两个开关同接 1 或同接 2 时电路接通，共 2 种；一个接 1、一个接 2 时断路。"
+      }
+     ],
+     "explain": "两个触点相同时电路才接通。任何一个开关拨动一次，都会使电路由通变断或由断变通，所以楼上楼下都能控制。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,75 85,75\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"235,75 280,75\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,50 195,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,100 195,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"85,75 122,52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"235,75 198,98\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"75\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"50\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"125\" cy=\"100\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"50\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"100\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"75\" r=\"2.4\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"125\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"125\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"195\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"195\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"72\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">A</tspan></text><text x=\"250\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S<tspan dy=\"4\" font-size=\"10\">B</tspan></text><polyline points=\"40,75 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,75 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 101.8,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"116\" cy=\"160\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"149\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电源</text><polyline points=\"118.2,160 204,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,152.2 222.8,167.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,167.8 222.8,152.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">灯</text><polyline points=\"226,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "教室里有 {n:d} 盏灯并联，闭合总开关后，其中 {m:d} 盏因灯丝断了不发光，其余完好。能发光的灯有 ____ 盏",
+     "vars": {
+      "n": [
+       6,
+       16
+      ],
+      "m": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "k": "n-m"
+     },
+     "answer": "k",
+     "difficulty": 1,
+     "explain": "并联的各盏灯互不影响，坏掉 {m:d} 盏，其余 ${n:d}-{m:d}={k:d}$ 盏照常发光。",
+     "id": "t1"
+    },
+    {
+     "stem": "一套装饰灯由 {a:d} 串小灯泡并联而成，每一串由 {b:d} 只小灯泡串联。其中一只小灯泡的灯丝断了，其余完好，此时还能发光的小灯泡有 ____ 只",
+     "vars": {
+      "a": [
+       2,
+       8
+      ],
+      "b": {
+       "choose": [
+        5,
+        8,
+        10,
+        12,
+        20
+       ]
+      }
+     },
+     "let": {
+      "k": "(a-1)*b"
+     },
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "断了一只，它所在的一整串都没有电流，共 {b:d} 只不发光；其余 ${a:d}-1$ 串不受影响，还有 $({a:d}-1)\\times{b:d}={k:d}$ 只发光。",
+     "id": "t2"
+    },
+    {
+     "stem": "一套装饰灯共有 {n:d} 只小灯泡，先若干只串联成一串，再把各串并联，每串只数相同。其中一只断路后，有 {b:d} 只小灯泡不发光。这套灯共有 ____ 串",
+     "vars": {
+      "a": [
+       3,
+       12
+      ],
+      "b": {
+       "choose": [
+        5,
+        8,
+        10,
+        15,
+        20
+       ]
+      }
+     },
+     "let": {
+      "n": "a*b"
+     },
+     "answer": "a",
+     "difficulty": 3,
+     "explain": "一只断路使整串熄灭，所以每串有 {b:d} 只，共有 ${n:d}\\div{b:d}={a:d}$ 串。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a15p04",
+   "title": "电流的测量与规律",
+   "prereq": [
+    "ph9a15p03"
+   ],
+   "keywords": [
+    "电流表的使用和读数",
+    "串联电路 并联电路 电流规律",
+    "电流单位 安培 毫安"
+   ],
+   "lesson": "灯有明有暗，因为通过它的电流有强有弱。**电流** $I$ 表示电流的强弱，单位是安培（A），$1\\ \\mathrm{A}=10^3\\ \\mathrm{mA}$，$1\\ \\mathrm{mA}=10^3\\ \\mathrm{\\mu A}$。LED 指示灯约几毫安，手电筒小灯泡约 $0.2\\ \\mathrm{A}$，家用空调约 $5\\ \\mathrm{A}$。\n\n**电流表的使用**\n- 和被测用电器**串联**；电流从“+”接线柱流进，从“-”接线柱流出。\n- 不能超过量程。学生用表有 0～0.6 A（每小格 0.02 A）和 0～3 A（每小格 0.1 A）两个量程，不知道大小时先用大量程**试触**。读数＝指针左边的大格示数＋小格数×分度值。\n- 绝不允许不经过用电器直接接到电源两极，它相当于一根导线，会造成短路。\n\n**规律**\n- 串联电路中，电流**处处相等**：$I=I_1=I_2$。因为只有一条路，电荷不会在中途堆积或消失。\n- 并联电路中，干路电流等于各支路电流**之和**：$I=I_1+I_2$。支路电流不一定相等。\n\n**例** 两灯并联，干路电流 $0.5\\ \\mathrm{A}$，通过 $L_1$ 的电流是 $180\\ \\mathrm{mA}$，求通过 $L_2$ 的电流。\n解：先统一单位，$I_1=180\\ \\mathrm{mA}=0.18\\ \\mathrm{A}$。由并联电路电流规律 $I=I_1+I_2$，得 $I_2=I-I_1=0.5\\ \\mathrm{A}-0.18\\ \\mathrm{A}=0.32\\ \\mathrm{A}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：分开的电流加起来",
+     "body": "电路里两个电阻并联。先看三个电流：两条支路各有一个，干路有一个。把两条支路的电流加起来，正好等于干路电流。开始时两个电阻一样大，两条支路的电流也相等。再拖动滑块改变 $R_2$，$R_2$ 变大，这条支路的电流变小，干路电流也减小同样多；$R_2$ 变小，两者又一起变大，加起来始终相等。因为电荷到分叉点分成两路，到汇合点又合到一起，中途不会多也不会少。结论：并联电路中 $I=I_1+I_2$。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "parallel",
+      "E": 6,
+      "R1": 10,
+      "R2": 10
+     },
+     "check": {
+      "type": "fill",
+      "stem": "干路电流是 0.9 A，一条支路的电流是 0.6 A，另一条支路的电流是 ____ A",
+      "answer": "0.3",
+      "verify": "0.9-0.6",
+      "explain": "干路电流等于两条支路电流之和，另一条支路的电流为 $0.9-0.6=0.3\\ \\mathrm{A}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "电流经过灯泡会被“用掉”吗",
+     "body": "题目：两只不同的灯 L₁、L₂ 串联，电流先经过 L₁，再经过 L₂。哪只灯里的电流大？\n有同学答：“电流先到 L₁，被它消耗一部分，剩下的才到 L₂，所以 L₁ 里电流大。”先找找哪里不对。\n灯泡消耗的是**电能**，不是电荷。电荷像水渠里的水，流进灯泡多少，就流出多少，既不会减少，也不会堆在某处。一条路上每一处每秒通过的电荷一样多，所以电流处处相等。闭合开关时，两只灯也几乎同时亮。\n怎样避免：看到串联，先写 $I_1=I_2$，跟灯泡的先后顺序、规格、亮暗都没有关系。两灯亮暗不同，是因为灯丝电阻不同，不是电流不同。",
+     "check": {
+      "type": "choice",
+      "stem": "一串联电路中，电流先后经过甲灯和乙灯，甲比乙亮。通过它们的电流",
+      "choices": [
+       "甲大于乙",
+       "甲小于乙",
+       "甲等于乙",
+       "无法比较"
+      ],
+      "answer": 2,
+      "explain": "串联电路中电流处处相等，与灯的先后位置和亮暗都没有关系。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "看懂两只电流表",
+     "body": "**例一** 两灯并联，电流表 A₁ 在干路上，示数 1.2 A；A₂ 与 L₂ 串联，示数 0.5 A。求通过 L₁ 的电流。\n先认表：A₁ 测的是总电流，A₂ 测的是 L₂ 的电流。再列式：$I_1=I-I_2=1.2\\ \\mathrm{A}-0.5\\ \\mathrm{A}=0.7\\ \\mathrm{A}$。\n**例二** 换两只灯后，两只表的指针偏转角度相同，A₁ 的示数是 1.0 A。求两灯的电流。\n干路电流一定大于支路电流，指针位置却相同，说明两表量程不同：A₁ 用 0～3 A，A₂ 用 0～0.6 A。同一位置，大量程的示数是小量程的 5 倍，所以 A₂ 示数为 $1.0\\div5=0.2\\ \\mathrm{A}$，这就是 L₂ 的电流。最后一步留给你：L₁ 的电流是多少？（答案：0.8 A）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一部手机在播放音乐时，电池输出的电流约为 $250\\ \\mathrm{mA}$，合 ____ A",
+     "answer": "0.25",
+     "verify": "250/1000",
+     "explain": "$1\\ \\mathrm{A}=1000\\ \\mathrm{mA}$，$250\\ \\mathrm{mA}=250\\div1000=0.25\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "如图，电流表使用的是 0～0.6 A 量程，示数为 ____ A",
+     "answer": "0.34",
+     "range": [
+      0.335,
+      0.345
+     ],
+     "verify": "0.2+7*0.02",
+     "explain": "量程 0～0.6 A，每小格 $0.02\\ \\mathrm{A}$。指针在 $0.2\\ \\mathrm{A}$ 右边第 7 小格，示数为 $0.2+7\\times0.02=0.34\\ \\mathrm{A}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M75.7 79.3 A110 110 0 0 1 244.3 79.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"75.7,79.3 84.9,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,74.5 84.4,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"84.5,70 88.6,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"89.3,65.7 93.2,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"94.3,61.8 97.9,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"99.6,58.1 104.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"105,54.7 108,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"110.6,51.7 113.3,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"116.4,49 118.8,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"122.4,46.6 124.4,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128.5,44.6 131.9,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"134.6,43 136,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"140.9,41.7 141.9,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"147.2,40.7 147.9,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153.6,40.2 154,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,40 160,49\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166.4,40.2 166,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"172.8,40.7 172.1,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"179.1,41.7 178.1,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"185.4,43 184,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"191.5,44.6 188.1,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.6,46.6 195.6,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"203.6,49 201.2,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209.4,51.7 206.7,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"215,54.7 212,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"220.4,58.1 215.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"225.7,61.8 222.1,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"230.7,65.7 226.8,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"235.5,70 231.4,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"240,74.5 235.6,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"244.3,79.3 235.1,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"67.3\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94.1\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"125.3\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"135.3\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"194.7\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"184.7\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"252.7\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"225.9\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><polyline points=\"160,150 172.4,43.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"54\" y=\"44\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"160\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">接线柱用“-”和“0.6”</text><rect x=\"30\" y=\"14\" width=\"260\" height=\"172\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"8\"/></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "用电流表测量通过小灯泡的电流，下列做法正确的是",
+     "choices": [
+      "电流表与小灯泡并联",
+      "让电流从“+”接线柱流进",
+      "把电流表直接接在电池两极",
+      "读数前先把小灯泡短接"
+     ],
+     "answer": 1,
+     "explain": "电流表要与被测的小灯泡串联，电流从“+”接线柱流进、从“-”接线柱流出。不经过用电器直接接到电源两极，会造成短路，烧坏电流表和电源。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，电流表用的是 0～3 A 量程，示数为 ____ A。如果指针位置不变，但用的是 0～0.6 A 量程，示数应为 ____ A",
+     "answerKind": "tuple",
+     "answer": "1.7,0.34",
+     "verify": [
+      "1+7*0.1",
+      "0.2+7*0.02"
+     ],
+     "explain": "0～3 A 量程每小格 $0.1\\ \\mathrm{A}$，示数为 $1+7\\times0.1=1.7\\ \\mathrm{A}$。0～0.6 A 量程每小格 $0.02\\ \\mathrm{A}$，示数为 $0.2+7\\times0.02=0.34\\ \\mathrm{A}$，正好是前者的五分之一。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M75.7 79.3 A110 110 0 0 1 244.3 79.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"75.7,79.3 84.9,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,74.5 84.4,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"84.5,70 88.6,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"89.3,65.7 93.2,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"94.3,61.8 97.9,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"99.6,58.1 104.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"105,54.7 108,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"110.6,51.7 113.3,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"116.4,49 118.8,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"122.4,46.6 124.4,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128.5,44.6 131.9,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"134.6,43 136,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"140.9,41.7 141.9,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"147.2,40.7 147.9,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153.6,40.2 154,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,40 160,49\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166.4,40.2 166,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"172.8,40.7 172.1,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"179.1,41.7 178.1,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"185.4,43 184,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"191.5,44.6 188.1,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.6,46.6 195.6,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"203.6,49 201.2,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209.4,51.7 206.7,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"215,54.7 212,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"220.4,58.1 215.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"225.7,61.8 222.1,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"230.7,65.7 226.8,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"235.5,70 231.4,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"240,74.5 235.6,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"244.3,79.3 235.1,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"67.3\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94.1\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"125.3\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"135.3\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"194.7\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"184.7\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"252.7\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"225.9\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><polyline points=\"160,150 172.4,43.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"54\" y=\"44\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"160\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">接线柱用“-”和“3”</text><rect x=\"30\" y=\"14\" width=\"260\" height=\"172\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"8\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，闭合开关后，电流表 $A_1$ 的示数为 $0.52\\ \\mathrm{A}$，$A_2$ 的示数为 $0.24\\ \\mathrm{A}$，通过 $L_1$ 的电流为 ____ A",
+     "answer": "0.28",
+     "verify": "0.52-0.24",
+     "explain": "$A_1$ 在干路，测总电流；$A_2$ 与 $L_2$ 串联，测 $L_2$ 的电流。由 $I=I_1+I_2$ 得 $I_1=0.52-0.24=0.28\\ \\mathrm{A}$。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 90,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,29 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"96.6,34 96.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"103.4,29 103.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"110,34 110,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"110,40 153.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"184\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"157.5,38.5 181,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"186.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"246,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 149,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,92.2 167.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,107.8 167.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 99,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"121,160 189,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"200\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,152.2 207.8,167.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"192.2,167.8 207.8,152.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"211,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "闭合开关后，发现电流表指针向零刻度线左边偏转，原因是",
+     "choices": [
+      "所选的量程太大",
+      "所选的量程太小",
+      "正、负接线柱接反了",
+      "电流表与灯泡串联了"
+     ],
+     "answer": 2,
+     "explain": "电流从“-”接线柱流进时，指针反向偏转。量程太小时指针会偏过右端满刻度，量程太大时指针偏转很小。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断关于电流规律的说法。",
+     "answer": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "explain": "串联电路只有一条路，电流处处相等。并联电路的支路电流不一定相等，只有两灯规格相同时才相等。并联电路中干路电流等于各支路电流之和，所以大于任何一条支路的电流。",
+     "statements": [
+      "两只不同的灯串联，通过它们的电流相等",
+      "两只灯并联，通过它们的电流一定相等",
+      "串联电路中，离电源正极越近，电流越大",
+      "并联电路中，干路电流大于任何一条支路的电流"
+     ]
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "两灯并联，电流表 $A_1$ 测干路电流，$A_2$ 测通过 $L_2$ 的电流。闭合开关后，两表的指针偏转角度相同，如图。则 $A_1$ 的示数为 ____ A，$A_2$ 的示数为 ____ A，通过 $L_1$ 的电流为 ____ A",
+     "answerKind": "tuple",
+     "answer": "1.5,0.3,1.2",
+     "verify": [
+      "1+5*0.1",
+      "0.2+5*0.02",
+      "(1+5*0.1)-(0.2+5*0.02)"
+     ],
+     "explain": "干路电流一定大于支路电流，指针位置又相同，所以 $A_1$ 用 0～3 A 量程，$A_2$ 用 0～0.6 A 量程。指针在正中间，$A_1$ 示数为 $1.5\\ \\mathrm{A}$，$A_2$ 示数为 $0.3\\ \\mathrm{A}$，通过 $L_1$ 的电流为 $1.5-0.3=1.2\\ \\mathrm{A}$。",
+     "svg": "<svg viewBox=\"0 0 320 175\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M32.5 85.1 A62 62 0 0 1 127.5 85.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"32.5,85.1 39.4,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"34.9,82.5 37.8,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"37.5,79.9 40.2,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"40.1,77.5 42.7,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"43,75.3 45.4,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"45.9,73.2 49.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"49,71.3 51,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"52.2,69.6 54,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"55.4,68.1 57,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"58.8,66.7 60.2,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"62.2,65.6 64.8,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"65.7,64.7 66.6,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"69.2,63.9 69.9,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"72.8,63.4 73.3,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"76.4,63.1 76.6,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"80,63 80,69.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"83.6,63.1 83.4,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"87.2,63.4 86.7,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"90.8,63.9 90.1,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"94.3,64.7 93.4,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"97.8,65.6 95.2,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"101.2,66.7 99.8,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"104.6,68.1 103,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"107.8,69.6 106,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"111,71.3 109,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"114.1,73.2 110.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"117,75.3 114.6,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"119.9,77.5 117.3,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"122.5,79.9 119.8,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"125.1,82.5 122.2,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"127.5,85.1 120.6,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"25.6\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"44.8\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"59.6\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"66.8\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"100.4\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"93.2\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"134.4\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"115.2\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><polyline points=\"80,125 80,65\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"80\" cy=\"125\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"80\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"10\">1</tspan></text><rect x=\"10\" y=\"36\" width=\"140\" height=\"120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"6\"/><path d=\"M190.5 85.1 A62 62 0 0 1 285.5 85.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"190.5,85.1 197.4,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"192.9,82.5 195.8,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"195.5,79.9 198.2,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"198.1,77.5 200.7,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"201,75.3 203.4,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"203.9,73.2 207.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"207,71.3 209,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"210.2,69.6 212,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"213.4,68.1 215,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"216.8,66.7 218.2,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"220.2,65.6 222.8,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"223.7,64.7 224.6,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"227.2,63.9 227.9,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"230.8,63.4 231.3,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"234.4,63.1 234.6,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"238,63 238,69.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"241.6,63.1 241.4,67.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"245.2,63.4 244.7,67.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"248.8,63.9 248.1,67.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"252.3,64.7 251.4,68.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"255.8,65.6 253.2,74.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"259.2,66.7 257.8,70.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"262.6,68.1 261,71.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"265.8,69.6 264,73.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"269,71.3 267,74.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"272.1,73.2 268.5,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"275,75.3 272.6,78.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"277.9,77.5 275.3,80.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"280.5,79.9 277.8,82.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"283.1,82.5 280.2,85.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"0.7\"/><polyline points=\"285.5,85.1 278.6,90.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"183.6\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"202.8\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"217.6\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"224.8\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><text x=\"258.4\" y=\"61\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"251.2\" y=\"84.9\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><text x=\"292.4\" y=\"83.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"273.2\" y=\"99.4\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><polyline points=\"238,125 238,65\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"238\" cy=\"125\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"238\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A<tspan dy=\"4\" font-size=\"10\">2</tspan></text><rect x=\"168\" y=\"36\" width=\"140\" height=\"120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"6\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用如图电路探究并联电路的电流规律，用一只电流表先后测出 A、B、C 三处的电流：$I_A=0.24\\ \\mathrm{A}$，$I_B=0.24\\ \\mathrm{A}$，$I_C=0.48\\ \\mathrm{A}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 有人根据这组数据得出“并联电路各支路电流相等”。这个结论不可靠，主要因为",
+       "choices": [
+        "读数时没有估读",
+        "两只灯的规格相同，数据又只有一组",
+        "电流表的量程选得太大",
+        "没有测量电源内部的电流"
+       ],
+       "answer": 1,
+       "explain": "两支路电流相等，是两只灯规格相同造成的特殊情况。只有一组数据，也不能得出普遍规律。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 为了得到普遍规律，接下来应当",
+       "choices": [
+        "换用不同规格的灯泡，再测几组",
+        "用原来的灯泡，再重复测三次",
+        "把 A、B 两处的灯泡互换位置",
+        "只增加导线的长度，再测一次"
+       ],
+       "answer": 0,
+       "explain": "换用不同规格的灯泡，改变支路电流的大小，多测几组，才能排除特殊情况。重复测同一电路只能减小误差。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 换上不同的灯后，测得 $I_A=0.18\\ \\mathrm{A}$，$I_C=0.50\\ \\mathrm{A}$，按规律 $I_B$ 应为 ____ A",
+       "answer": "0.32",
+       "verify": "0.50-0.18",
+       "explain": "干路电流等于各支路电流之和，$I_B=I_C-I_A=0.50-0.18=0.32\\ \\mathrm{A}$。"
+      }
+     ],
+     "explain": "探究规律要换不同规格的器材多次测量。并联电路中干路电流等于各支路电流之和。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,105 149,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"105\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,97.2 167.8,112.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,112.8 167.8,97.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"87\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,105 280,105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,160 149,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,152.2 167.8,167.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,167.8 167.8,152.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"171,160 280,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"105\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"100\" cy=\"105\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"160\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"70\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"97\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"100\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"28\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）把两只不同规格的小灯泡串联，用电流表分别测出电源正极附近、两灯之间、电源负极附近的电流，换灯再测，数据如下：第一次 $0.22$、$0.22$、$0.22$（单位 A），第二次 $0.30$、$0.30$、$0.30$。实验中正确的认识是",
+     "choices": [
+      "电流经过灯泡后没有减少",
+      "两次电流不同，说明规律不成立",
+      "换灯后各处电流一起变化，但仍处处相等",
+      "离正极越近的地方，应当测得更大的电流"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "串联电路中电流处处相等，灯泡消耗的是电能而不是电荷。换灯后电路的电流大小变了，但同一次实验里各处电流仍然相等，这正说明规律有普遍性。"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "两盏灯并联，通过它们的电流分别是 {a:d} A 和 {b:d} A，干路电流是 ____ A",
+     "vars": {
+      "a": {
+       "choose": [
+        0.12,
+        0.16,
+        0.2,
+        0.24,
+        0.28,
+        0.3
+       ]
+      },
+      "b": {
+       "choose": [
+        0.14,
+        0.18,
+        0.22,
+        0.26,
+        0.32,
+        0.4
+       ]
+      }
+     },
+     "let": {
+      "i": "a+b"
+     },
+     "answer": "i",
+     "difficulty": 1,
+     "explain": "并联电路中，干路电流等于各支路电流之和：${a:d}+{b:d}={i:d}$ A。",
+     "id": "t1"
+    },
+    {
+     "stem": "台灯和电风扇并联在家庭电路中，干路电流是 {i:d} A，通过台灯的电流是 {m:d} mA，通过电风扇的电流是 ____ A",
+     "vars": {
+      "i": {
+       "choose": [
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5
+       ]
+      },
+      "m": {
+       "choose": [
+        40,
+        50,
+        60,
+        80,
+        120,
+        150
+       ]
+      }
+     },
+     "let": {
+      "a": "m/1000",
+      "b": "i-a"
+     },
+     "answer": "b",
+     "difficulty": 2,
+     "explain": "先统一单位：${m:d}$ mA $={a:d}$ A。电风扇支路的电流为 ${i:d}-{a:d}={b:d}$ A。",
+     "id": "t2"
+    },
+    {
+     "stem": "某同学用电流表测电流，实际接的是 0～0.6 A 量程，却按 0～3 A 量程读成了 {x:d} A。正确的电流应是 ____ A",
+     "vars": {
+      "x": {
+       "choose": [
+        0.6,
+        0.8,
+        1.2,
+        1.3,
+        1.4,
+        1.6,
+        1.8,
+        2.1,
+        2.4,
+        2.6
+       ]
+      }
+     },
+     "let": {
+      "y": "x/5"
+     },
+     "answer": "y",
+     "difficulty": 3,
+     "explain": "同一指针位置，0～3 A 量程的读数是 0～0.6 A 量程的 5 倍，所以正确的电流是 ${x:d}\\div5={y:d}$ A。",
+     "id": "t3"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

@@ -1,0 +1,717 @@
+{
+ "unit": "phcb05",
+ "points": [
+  {
+   "id": "phcb05p01",
+   "title": "认识传感器与常见敏感元件",
+   "prereq": [],
+   "keywords": [
+    "传感器 敏感元件",
+    "光敏电阻 热敏电阻",
+    "电阻应变片 霍尔元件 传感器"
+   ],
+   "lesson": "电饭煲煮熟自动跳开、手机靠近耳朵时屏幕熄灭，都要先“感觉”到外界的变化。**传感器**就是这样的器件：感受温度、光、力、磁等被测量，按一定规律转换成便于传送和处理的信号，通常是电压、电流或电路的通断。\n\n它一般由**敏感元件**（直接感受被测量）、转换元件和转换电路组成。\n\n常见敏感元件：\n- **光敏电阻**：光照越强，载流子越多，电阻越小。\n- **热敏电阻**（半导体，常见的负温度系数型）：温度升高，电阻明显减小，灵敏度高。\n- **金属热电阻**（如铂丝）：温度升高，电阻增大，变化较小，但线性好、测温范围大。\n- **电阻应变片**：拉长变细时电阻增大，压缩时减小，把形变（力）转换成电阻变化。\n- **霍尔元件**：把磁感应强度转换成电压，$U_H=k\\dfrac{IB}{d}$。\n- **电容式传感器**：位移、压力改变极板间距 $d$ 或正对面积 $S$，电容随之改变。\n\n**例** 光敏电阻 $R_G$ 与定值电阻 $R_0=10\\ \\mathrm{k\\Omega}$ 串联在电动势 $6\\ \\mathrm{V}$、内阻不计的电源上。强光下 $R_G=2\\ \\mathrm{k\\Omega}$，黑暗中 $R_G=40\\ \\mathrm{k\\Omega}$。求两种情况下 $R_0$ 两端的电压。\n解：串联分压，$U_0=\\dfrac{R_0}{R_0+R_G}E$。\n强光：$U_0=\\dfrac{10}{12}\\times6\\ \\mathrm{V}=5\\ \\mathrm{V}$；黑暗：$U_0=\\dfrac{10}{50}\\times6\\ \\mathrm{V}=1.2\\ \\mathrm{V}$。\n光变强，$U_0$ 变大，光信号就变成了电压信号。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：把位移变成电容",
+     "body": "这是一只平行板电容器。拖动板间距离 $d$ 变小，电容 $C$ 变大；拖动正对面积 $S$ 变大，$C$ 也变大，因为 $C=\\dfrac{\\varepsilon_rS}{4\\pi kd}$。保持接通电源时电压 $U$ 不变，$C$ 变大时电荷量 $Q=CU$ 随着变大，电路里就有充电电流。所以，只要让被测物体带动一块极板移动，测出 $C$ 或电流的变化，就知道物体移动了多少。结论：电容式传感器靠改变 $d$、$S$ 或电介质，把位移、压力、液面高度变成电学量。",
+     "explore": {
+      "kind": "capacitor",
+      "S": 1,
+      "d": 2,
+      "er": 1,
+      "on": true
+     },
+     "check": {
+      "type": "choice",
+      "stem": "电容式压力传感器的可动极板受压后向固定极板靠近，始终与电源相连。此过程中",
+      "choices": [
+       "电容增大，极板电荷量减少",
+       "电容减小，极板电荷量减少",
+       "电容增大，极板电荷量增加",
+       "电容减小，极板电荷量增加"
+      ],
+      "answer": 2,
+      "explain": "$d$ 减小，$C$ 增大；$U$ 不变，$Q=CU$ 增加，电路中有充电电流。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：电流变大，电压就变大吗",
+     "body": "题目：热敏电阻 $R_T$（温度升高阻值减小）与定值电阻 $R_0$ 串联接在电源上，电源内阻不计。温度升高时，$R_T$ 两端的电压怎样变？\n有人这样想：温度升高，电流变大，由 $U=IR$，$R_T$ 的电压变大。\n错在哪？对 $R_T$ 来说，$I$ 变大的同时 $R_T$ 在变小，$U=IR$ 判断不了。应该先看**阻值不变**的 $R_0$：$I$ 变大，$U_0=IR_0$ 变大；再用总电压减：$U_T=E-U_0$，变小。\n避免的办法：顺序固定为“被测量 → 敏感元件的阻值 → 总电流 → 定值电阻的电压 → 敏感元件的电压”。",
+     "check": {
+      "type": "choice",
+      "stem": "光敏电阻与定值电阻串联接在内阻不计的电源上。光照变弱时，光敏电阻两端的电压",
+      "choices": [
+       "不变",
+       "变小",
+       "变大",
+       "先变大后变小"
+      ],
+      "answer": 2,
+      "explain": "光照变弱，光敏电阻阻值变大，电流变小，定值电阻的电压变小，光敏电阻的电压变大。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "电子秤怎样“感觉”重量",
+     "body": "拆开一台电子秤，会看到一根一端固定的金属梁，梁的上、下表面各贴着应变片。\n放上重物，梁的自由端被压低，梁微微弯曲：上表面被拉长，贴在上面的应变片跟着变长变细，电阻变大；下表面被压缩，应变片的电阻变小。\n两片应变片里的电流保持相同，于是上面那片的电压变大、下面那片的电压变小，两者之差就是输出信号。重物越重，弯曲越厉害，差值越大。\n转换的链条是：重力 → 梁的形变 → 电阻的变化 → 电压的变化 → 显示的数字。用两片一起工作，还有一个好处：温度升高时两片电阻一起变大，相减后影响基本抵消。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "关于传感器，下列说法正确的是",
+     "choices": [
+      "传感器常把非电学量转换成电学量",
+      "传感器只能感受力和温度",
+      "传感器的作用是把电能变成内能",
+      "所有传感器的敏感元件都是半导体"
+     ],
+     "answer": 0,
+     "explain": "传感器把温度、光、力、磁等转换成电压、电流或电路的通断，便于测量和控制。金属应变片、金属热电阻、干簧管的敏感部分都不是半导体。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "match",
+     "stem": "把敏感元件和它主要感受的物理量连起来",
+     "left": [
+      "光敏电阻",
+      "热敏电阻",
+      "电阻应变片",
+      "霍尔元件"
+     ],
+     "right": [
+      "微小形变（力）",
+      "磁感应强度",
+      "温度",
+      "光照强度"
+     ],
+     "answer": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "explain": "光敏电阻、热敏电阻、应变片都是靠电阻变化反映被测量，霍尔元件输出与磁感应强度成正比的电压。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "金属热电阻的阻值随温度升高而减小",
+      "干簧管可以感知附近有没有较强的磁场",
+      "常见的负温度系数热敏电阻，温度升高时阻值减小"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "半导体热敏电阻温度升高时载流子增多，阻值减小；金属的电阻率随温度升高而增大。干簧管的簧片在磁场中被磁化而吸合。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图所示，图线①、②分别是两种感温元件的电阻随温度变化的图线，一种是金属热电阻，另一种是半导体热敏电阻。下列说法正确的是",
+     "choices": [
+      "②是热敏电阻，在低温段更灵敏",
+      "①是金属热电阻，灵敏度比②高",
+      "①是热敏电阻，在低温段更灵敏",
+      "②是金属热电阻，线性比①好"
+     ],
+     "answer": 0,
+     "explain": "金属的电阻随温度均匀缓慢增大，对应①；热敏电阻随温度升高而减小，对应②。图线越陡，同样的温度变化引起的电阻变化越大，越灵敏，②在低温段最陡。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><line x1=\"45\" y1=\"165\" x2=\"295\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"295,165 287.6,161.9 287.6,168.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"165\" x2=\"45\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,15 41.9,22.4 48.1,22.4\" fill=\"#1d2320\"/><text x=\"293\" y=\"182\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t</text><text x=\"53\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">R</text><text x=\"36\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"45\" y1=\"130\" x2=\"270\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M55 28 Q80 130 270 152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"280\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">①</text><text x=\"284\" y=\"150\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">②</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "如图所示，光敏电阻 $R_G$ 与定值电阻 $R_0=20\\ \\mathrm{k\\Omega}$ 串联，电源电动势 $E=6\\ \\mathrm{V}$，内阻不计，理想电压表并联在 $R_0$ 两端。某一光照下电压表示数为 $4\\ \\mathrm{V}$，此时光敏电阻的阻值为 ____ kΩ",
+     "answer": "10",
+     "verify": "(6-4)/(4/20)",
+     "explain": "电流 $I=\\dfrac{4\\ \\mathrm{V}}{20\\ \\mathrm{k\\Omega}}=0.2\\ \\mathrm{mA}$，$R_G=\\dfrac{6\\ \\mathrm{V}-4\\ \\mathrm{V}}{0.2\\ \\mathrm{mA}}=10\\ \\mathrm{k\\Omega}$。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M60 45 L60 165 L150 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"154\" y1=\"165\" x2=\"146\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M160 165 L240 165 L240 45 L60 45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"151\" y1=\"154\" x2=\"151\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"159\" y1=\"159\" x2=\"159\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"152\" y=\"160\" width=\"6\" height=\"10\" fill=\"#fff\"/><line x1=\"151\" y1=\"154\" x2=\"151\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"159\" y1=\"159\" x2=\"159\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"83\" y=\"38\" width=\"44\" height=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"168\" y=\"38\" width=\"44\" height=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"18\" x2=\"97\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"97,34 95.1,26.2 90.1,30.0\" fill=\"#1d2320\"/><line x1=\"98\" y1=\"15\" x2=\"110\" y2=\"31\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"110,31 108.1,23.2 103.1,27.0\" fill=\"#1d2320\"/><text x=\"105\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">G</tspan></text><text x=\"190\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><path d=\"M155 45 L155 105 L178 105 M202 105 L228 105 L228 45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"105\" r=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"190\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">V</text><circle cx=\"155\" cy=\"45\" r=\"2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"45\" r=\"2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">E</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）如图所示是一种电容式液位计，金属芯线外包着一层绝缘物质，插在导电液体中，芯线和导电液体构成电容器的两极。下列说法正确的是",
+     "choices": [
+      "它是通过改变两极正对面积来工作的",
+      "液面升高时，两极间的距离减小",
+      "测得电容减小，说明液面升高",
+      "液面升高时，电容增大"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "绝缘层厚度就是两极间距，不随液面变化。液面高度 $h$ 增大，正对面积增大，电容增大；电容减小说明液面下降。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 335 185\"><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"40\" x2=\"240\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"81\" y=\"80\" width=\"158\" height=\"89\" fill=\"#dfe8ec\"/><line x1=\"80\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"148\" y=\"25\" width=\"24\" height=\"130\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"156\" y=\"15\" width=\"8\" height=\"134\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"172\" y1=\"60\" x2=\"262\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"264\" y=\"64\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d2320\">绝缘层</text><line x1=\"164\" y1=\"24\" x2=\"262\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"264\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d2320\">金属芯线</text><line x1=\"172\" y1=\"128\" x2=\"262\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"264\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d2320\">导电液体</text><line x1=\"118\" y1=\"112\" x2=\"118\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"118,82 114.9,89.4 121.1,89.4\" fill=\"#1d2320\"/><line x1=\"118\" y1=\"128\" x2=\"118\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"118,168 121.1,160.6 114.9,160.6\" fill=\"#1d2320\"/><text x=\"118\" y=\"125\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">h</text></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "霍尔元件的输出电压满足 $U_H=k\\dfrac{IB}{d}$，其中 $d$ 是元件厚度，$k$ 是由材料决定的常量。同一元件，若通过的电流变为原来的一半，磁感应强度变为原来的 3 倍，则输出电压变为原来的 ____ 倍",
+     "answer": "1.5",
+     "verify": "3/2",
+     "explain": "$k$、$d$ 不变，$U_H$ 与 $IB$ 成正比，$\\dfrac12\\times3=1.5$。电流恒定时，$U_H$ 与 $B$ 成正比，就能用电压表示磁感应强度。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图所示是一种加速度传感器的原理图。质量 $m=0.5\\ \\mathrm{kg}$ 的滑块可在光滑框架内沿水平方向滑动，两侧用劲度系数均为 $k=100\\ \\mathrm{N/m}$ 的相同弹簧与框架相连，静止时滑块在中央。滑块上的滑片 $P$ 与长 $10\\ \\mathrm{cm}$ 的均匀电阻丝 $AB$ 接触良好，电阻丝两端加有恒定电压 $U_0=6\\ \\mathrm{V}$。框架固定在车上，不计滑片与电阻丝间的摩擦。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 车向前做匀加速运动，加速度大小为 $4\\ \\mathrm{m/s^2}$，稳定后滑块相对框架偏离中央的距离为 ____ cm",
+       "answer": "1",
+       "verify": "0.5*4/(2*100)*100",
+       "explain": "一侧弹簧伸长 $x$，另一侧压缩 $x$，合力为 $2kx=ma$，$x=\\dfrac{0.5\\times4}{2\\times100}\\ \\mathrm{m}=0.01\\ \\mathrm{m}=1\\ \\mathrm{cm}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 此时滑片 $P$ 与静止时的位置之间的电压大小为 ____ V",
+       "answer": "0.6",
+       "verify": "6*1/10",
+       "explain": "均匀电阻丝上电压与长度成正比，$U=\\dfrac{1}{10}\\times6\\ \\mathrm{V}=0.6\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 滑片不滑出电阻丝时，这个传感器能测量的最大加速度为 ____ m/s²",
+       "answer": "20",
+       "verify": "2*100*0.05/0.5",
+       "explain": "最大偏离 $5\\ \\mathrm{cm}$，$a_m=\\dfrac{2kx_m}{m}=\\dfrac{2\\times100\\times0.05}{0.5}\\ \\mathrm{m/s^2}=20\\ \\mathrm{m/s^2}$。"
+      }
+     ],
+     "explain": "加速度 → 弹簧形变 → 滑片位置 → 电压，每一步都成正比，所以输出电压与加速度成正比，刻度均匀。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><line x1=\"30\" y1=\"40\" x2=\"30\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"40\" x2=\"24\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"50\" x2=\"24\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"60\" x2=\"24\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"70\" x2=\"24\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"80\" x2=\"24\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"90\" x2=\"24\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"40\" x2=\"296\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"50\" x2=\"296\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"60\" x2=\"296\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"70\" x2=\"296\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"80\" x2=\"296\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"90\" x2=\"296\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"95\" x2=\"290\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"30.0,78.0 38.3,78.0 42.5,72.0 50.8,84.0 59.2,72.0 67.5,84.0 75.8,72.0 84.2,84.0 92.5,72.0 100.8,84.0 109.2,72.0 117.5,84.0 121.7,78.0 130.0,78.0\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"190.0,78.0 198.3,78.0 202.5,72.0 210.8,84.0 219.2,72.0 227.5,84.0 235.8,72.0 244.2,84.0 252.5,72.0 260.8,84.0 269.2,72.0 277.5,84.0 281.7,78.0 290.0,78.0\"/><rect x=\"130\" y=\"62\" width=\"60\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"83\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,128 163.1,120.6 156.9,120.6\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"128\" x2=\"160\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"80\" y=\"130\" width=\"160\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"136\" x2=\"62\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"136\" x2=\"258\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"62\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"258\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"172\" y=\"116\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">P</text><line x1=\"62\" y1=\"136\" x2=\"62\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"62\" y1=\"185\" x2=\"150\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"185\" x2=\"258\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"258\" y1=\"185\" x2=\"258\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"174\" x2=\"150\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"179\" x2=\"158\" y2=\"191\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"170\" y=\"177\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">U<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"75\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">k</text><text x=\"240\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">k</text><line x1=\"240\" y1=\"28\" x2=\"280\" y2=\"28\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"280,28 272.6,24.9 272.6,31.1\" fill=\"#1d2320\"/><text x=\"230\" y=\"32\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">前</text><text x=\"160\" y=\"158\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">电阻丝 AB</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "某热敏电阻的阻值 $R_T$ 随温度 $t$ 变化的图像如图所示。把它与 $100\\ \\mathrm{\\Omega}$ 的定值电阻串联，接在电动势为 $3.0\\ \\mathrm{V}$、内阻不计的电源上，测得电路中的电流为 $10\\ \\mathrm{mA}$，则热敏电阻所处的温度为 ____ ℃",
+     "answer": "40",
+     "verify": "20+20*log(400/(3/0.01-100))/log(2)",
+     "explain": "总电阻 $\\dfrac{3.0}{10\\times10^{-3}}\\ \\mathrm{\\Omega}=300\\ \\mathrm{\\Omega}$，$R_T=300\\ \\mathrm{\\Omega}-100\\ \\mathrm{\\Omega}=200\\ \\mathrm{\\Omega}$。在图线上找到 $200\\ \\mathrm{\\Omega}$，对应 $40$ ℃。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"97\" y1=\"175\" x2=\"97\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"149\" y1=\"175\" x2=\"149\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"201\" y1=\"175\" x2=\"201\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"253\" y1=\"175\" x2=\"253\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"157\" x2=\"253\" y2=\"157\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"139\" x2=\"253\" y2=\"139\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"121\" x2=\"253\" y2=\"121\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"103\" x2=\"253\" y2=\"103\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"85\" x2=\"253\" y2=\"85\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"67\" x2=\"253\" y2=\"67\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"49\" x2=\"253\" y2=\"49\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"31\" x2=\"253\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"295,175 287.6,171.9 287.6,178.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"175\" x2=\"45\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,10 41.9,17.4 48.1,17.4\" fill=\"#1d2320\"/><text x=\"293\" y=\"192\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/℃</text><text x=\"53\" y=\"18\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">T</tspan><tspan dy=\"-4\">/Ω</tspan></text><text x=\"36\" y=\"189\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><path d=\"M97.0,31.0 L102.2,40.6 L107.4,49.6 L112.6,58.0 L117.8,65.9 L123.0,73.2 L128.2,80.0 L133.4,86.4 L138.6,92.3 L143.8,97.8 L149.0,103.0 L154.2,107.8 L159.4,112.3 L164.6,116.5 L169.8,120.4 L175.0,124.1 L180.2,127.5 L185.4,130.7 L190.6,133.6 L195.8,136.4 L201.0,139.0 L206.2,141.4 L211.4,143.7 L216.6,145.8 L221.8,147.7 L227.0,149.5 L232.2,151.2 L237.4,152.8 L242.6,154.3 L247.8,155.7 L253.0,157.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"97\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">20</text><text x=\"149\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">40</text><text x=\"201\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">60</text><text x=\"253\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">80</text><text x=\"40\" y=\"144\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">100</text><text x=\"40\" y=\"108\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">200</text><text x=\"40\" y=\"72\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">300</text><text x=\"40\" y=\"36\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">400</text></svg>",
+     "range": [
+      39,
+      41
+     ]
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "stem": "（多选）如图所示，电子秤的金属梁左端固定，上、下表面各贴一片相同的电阻应变片 $R_1$、$R_2$，两片中通过的电流始终相等且恒定。在梁的右端施加向下的压力 $F$，下列说法正确的是",
+     "choices": [
+      "$R_1$ 被拉伸，阻值增大",
+      "$R_1$ 两端的电压大于 $R_2$ 两端的电压",
+      "$F$ 越大，两应变片的电压差越小",
+      "$R_1$ 与 $R_2$ 的阻值同时增大"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "梁向下弯，上表面被拉伸，$R_1$ 变长变细，阻值增大；下表面被压缩，$R_2$ 阻值减小。电流相等，所以 $U_1>U_2$，$F$ 越大弯曲越厉害，电压差越大。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><line x1=\"40\" y1=\"60\" x2=\"40\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"60\" x2=\"34\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"70\" x2=\"34\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"80\" x2=\"34\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"90\" x2=\"34\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"100\" x2=\"34\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"110\" x2=\"34\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"120\" x2=\"34\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"130\" x2=\"34\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"40\" y=\"88\" width=\"200\" height=\"18\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"81\" width=\"44\" height=\"7\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"106\" width=\"44\" height=\"7\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"117\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"117\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">2</tspan></text><line x1=\"230\" y1=\"48\" x2=\"230\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"230,86 233.1,78.6 226.9,78.6\" fill=\"#1d2320\"/><text x=\"243\" y=\"62\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">F</text><text x=\"190\" y=\"101\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">金属梁</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "光敏电阻与 {b:d} kΩ 的定值电阻串联，接在电动势 {E:d} V、内阻不计的电源上。某光照下光敏电阻的阻值为 {a:d} kΩ，此时定值电阻两端的电压为 ____ V",
+     "vars": {
+      "a": [
+       2,
+       40
+      ],
+      "b": {
+       "choose": [
+        5,
+        10,
+        20
+       ]
+      },
+      "E": {
+       "choose": [
+        3,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "difficulty": 1,
+     "explain": "串联分压：$U_0=\\dfrac{R_0}{R_0+R_G}E=\\dfrac{{b:d}}{{a:d}+{b:d}}\\times{E:d}\\ \\mathrm{V}$。",
+     "answer": "E*b/(a+b)",
+     "tol": 0.01
+    },
+    {
+     "id": "t2",
+     "stem": "热敏电阻与 {b:d} Ω 的定值电阻串联，接在电动势 {E:d} V、内阻不计的电源上，理想电流表的示数为 {I:d} mA，热敏电阻的阻值为 ____ Ω",
+     "vars": {
+      "b": {
+       "choose": [
+        50,
+        100,
+        150
+       ]
+      },
+      "E": {
+       "choose": [
+        3,
+        6,
+        9
+       ]
+      },
+      "I": {
+       "choose": [
+        5,
+        10,
+        12,
+        15,
+        20
+       ]
+      }
+     },
+     "difficulty": 2,
+     "explain": "总电阻 $\\dfrac EI=\\dfrac{{E:d}}{{I:d}\\times10^{-3}}\\ \\mathrm{\\Omega}={s:d}\\ \\mathrm{\\Omega}$，减去 {b:d} Ω 就是热敏电阻的阻值。",
+     "answer": "E*1000/I-b",
+     "let": {
+      "s": "E*1000/I"
+     },
+     "where": "E*1000/I>b"
+    },
+    {
+     "id": "t3",
+     "stem": "霍尔元件的电流保持不变，磁感应强度为 {a:d} mT 时输出电压为 {u:d} mV。把它放到待测磁场中，输出电压为 {w:d} mV，待测磁场的磁感应强度为 ____ mT",
+     "vars": {
+      "a": {
+       "choose": [
+        10,
+        20,
+        40,
+        50
+       ]
+      },
+      "u": {
+       "choose": [
+        2,
+        4,
+        5,
+        8
+       ]
+      },
+      "w": [
+       1,
+       12
+      ]
+     },
+     "difficulty": 2,
+     "explain": "电流不变时 $U_H$ 与 $B$ 成正比，$B=\\dfrac{{w:d}}{{u:d}}\\times{a:d}\\ \\mathrm{mT}$。",
+     "answer": "a*w/u",
+     "where": "w!=u"
+    }
+   ]
+  },
+  {
+   "id": "phcb05p02",
+   "title": "实验：利用传感器制作简单的自动控制装置",
+   "prereq": [
+    "phcb05p01"
+   ],
+   "keywords": [
+    "传感器 自动控制 实验",
+    "光控开关 电路",
+    "门窗防盗报警 干簧管 继电器"
+   ],
+   "lesson": "自动控制装置都是同一个结构：**传感器**（感受变化）→ **控制电路**（到达设定值就动作）→ **执行装置**（灯、蜂鸣器、电动机、加热器）。做这类实验和题目，就是把这条链走通。\n\n**门窗防盗报警**：磁体装在门上，干簧管装在门框上。门关着时磁体靠近，干簧管的簧片被磁化而吸合，继电器线圈通电，蜂鸣器支路断开；门被打开，磁体远离，干簧管断开，继电器线圈断电，触点弹回，蜂鸣器响。\n\n**光控开关**：光敏电阻 $R_G$ 与定值电阻 $R_0$ 串联分压，$R_G$ 两端的电压送给控制开关（三极管或控制模块）。天黑时 $R_G$ 变大，电压升高，到达设定值时接通路灯。\n\n**继电器**的线圈在小电流的控制电路里，触点在工作电路里，用小电流控制大电流。\n\n**调整动作点**：控制开关的动作电压不变，所以动作时 $R_G$ 与 $R_0$ 的比值不变。改变 $R_0$，就改变了动作时的光照。\n\n**例** 电源电动势 $6\\ \\mathrm{V}$，内阻不计。$R_G$ 两端电压升到 $4\\ \\mathrm{V}$ 时路灯接通。要在 $R_G=20\\ \\mathrm{k\\Omega}$ 的光照下开灯，$R_0$ 应为多大？不计控制开关对电路的影响。\n解：动作时 $R_0$ 两端电压为 $2\\ \\mathrm{V}$，串联电路电压与电阻成正比：\n$\\dfrac{R_0}{R_G}=\\dfrac{2}{4}$，$R_0=10\\ \\mathrm{k\\Omega}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：滑动变阻器扮演热敏电阻",
+     "body": "图中定值电阻 $R_1$ 与滑动变阻器串联。把滑动变阻器当成热敏电阻：阻值拖小，代表温度升高；阻值拖大，代表温度降低。阻值变小时，电流变大，$R_1$ 两端的电压变大，变阻器两端的电压变小，因为两者之和始终等于电源电压。如果规定“某个电压达到 $4\\ \\mathrm{V}$ 就报警”，看看要把阻值拖到哪里才触发：这个位置就是设定温度对应的阻值。再改变 $R_1$，触发时的阻值跟着变。结论：定值电阻的大小决定装置在什么条件下动作。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "r": 0,
+      "R1": 10,
+      "R2": 40
+     },
+     "check": {
+      "type": "choice",
+      "stem": "热敏电阻（温度升高阻值减小）与定值电阻 $R_1$ 串联。要在温度升高到某值时，让升高的电压触发报警器，报警器应并联在",
+      "choices": [
+       "热敏电阻两端",
+       "两电阻串联后的两端",
+       "$R_1$ 两端",
+       "电源两端"
+      ],
+      "answer": 2,
+      "explain": "温度升高，电流增大，$R_1$ 的电压升高，热敏电阻的电压降低；电源内阻不计时总电压不变。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：想让灯晚点亮，电阻往哪调",
+     "body": "题目：路灯的控制开关与光敏电阻 $R_G$ 并联，$R_G$ 两端电压升到设定值时开灯。现在天还没黑透灯就亮了，应该怎样调 $R_0$？\n有人说：灯亮得早，说明电压太高，要减小 $R_0$，让总电阻小一点。\n错在哪？$R_0$ 减小，它分到的电压变小，$R_G$ 分到的更大，灯会更早亮。\n正确思路：希望更暗时才亮，更暗意味着动作时 $R_G$ **更大**；动作电压不变，比值 $\\dfrac{R_G}{R_0}$ 不变，所以 $R_0$ 要**增大**。\n避免的办法：抓住“动作时比值不变”，先定敏感元件的阻值怎样变，再定 $R_0$。",
+     "check": {
+      "type": "choice",
+      "stem": "温度报警器与定值电阻 $R_0$ 并联，$R_0$ 与热敏电阻（温度升高阻值减小）串联，$R_0$ 的电压达到设定值就报警。要提高报警温度，应",
+      "choices": [
+       "保持 $R_0$ 不变",
+       "增大 $R_0$",
+       "提高电源的电压",
+       "减小 $R_0$"
+      ],
+      "answer": 3,
+      "explain": "报警温度提高，动作时热敏电阻的阻值更小，电压比不变，$R_0$ 要按比例减小。提高电源电压会更早报警。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "用电阻箱给报警器“定标”",
+     "body": "装好的报警器不能靠真的升温慢慢试，可以用电阻箱代替热敏电阻来调。\n**第一步，查阻值。** 从 $R_T-t$ 图线查出设定温度对应的阻值。例：$60$ ℃ 对应 $100\\ \\mathrm{\\Omega}$。\n**第二步，替代。** 把电阻箱调到 $100\\ \\mathrm{\\Omega}$，用单刀双掷开关先接电阻箱，滑动变阻器先放在阻值最大的位置，防止电流过大。\n**第三步，找动作点。** 闭合开关，慢慢减小滑动变阻器的阻值，直到报警器刚好开始报警，停住。\n**第四步，换回来。** 滑片不动，把开关改接热敏电阻，装置就会在 $60$ ℃ 时报警。\n关键是第四步“滑片不动”，否则前面的调节全部作废。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "楼道里的声光控灯，在夜晚有人走动时自动点亮。这个装置中信号传递的顺序是",
+     "choices": [
+      "传感器→灯→控制电路",
+      "传感器→控制电路→灯",
+      "控制电路→传感器→灯",
+      "灯→传感器→控制电路"
+     ],
+     "answer": 1,
+     "explain": "传感器先感受声音和光照，把它们变成电信号；控制电路判断是否满足条件；最后由执行装置（灯）动作。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图所示的门窗防盗装置中，磁体嵌在门上，干簧管嵌在门框上，两者正对。门关闭时，干簧管的状态和原因是",
+     "choices": [
+      "簧片被磁化吸合，电路接通",
+      "簧片被磁化排斥，电路断开",
+      "簧片中有感应电流，电路接通",
+      "簧片受热膨胀，电路接通"
+     ],
+     "answer": 0,
+     "explain": "干簧管里两片软磁性材料的簧片，在磁体的磁场中被磁化，相对的两端极性相反，相互吸引而接触。门打开后磁场减弱，簧片靠弹性分开。",
+     "difficulty": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\"><rect x=\"40\" y=\"30\" width=\"70\" height=\"130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"75\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">门框</text><rect x=\"110\" y=\"30\" width=\"110\" height=\"130\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"100\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">门</text><rect x=\"118\" y=\"48\" width=\"24\" height=\"12\" fill=\"#d9d4c4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"48\" x2=\"130\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"176\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">磁体</text><rect x=\"76\" y=\"48\" width=\"30\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"54\" x2=\"93\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"54\" x2=\"89\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"54\" x2=\"56\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"60\" x2=\"106\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"82\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">干簧管</text></svg>"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "继电器可以用较小的电流控制较大电流的电路",
+      "光敏电阻可以直接发光，用作指示灯",
+      "自动控制装置里，执行装置可以是蜂鸣器、灯或电动机"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "继电器的线圈和触点分属两个电路，线圈的小电流产生磁场，带动触点通断。光敏电阻只能感受光，发光要用灯或发光二极管。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "stem": "为热敏电阻温度报警器设定报警温度，电路中热敏电阻与电阻箱由单刀双掷开关切换，并与滑动变阻器、报警器串联。把下列操作按正确顺序排列（有一项是错误操作，不要选入）",
+     "steps": [
+      "缓慢减小滑动变阻器的阻值，直到报警器恰好开始报警",
+      "把单刀双掷开关接到电阻箱一侧，闭合电源开关",
+      "保持滑片位置不变，把单刀双掷开关改接到热敏电阻一侧",
+      "改接热敏电阻后，再移动滑片使报警器停止报警",
+      "把电阻箱调到报警温度对应的热敏电阻阻值，滑动变阻器调到最大阻值"
+     ],
+     "answer": [
+      4,
+      1,
+      0,
+      2
+     ],
+     "explain": "用电阻箱模拟报警温度下的热敏电阻，找到动作点后滑片就不能再动，再换回热敏电阻即可正常使用。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "如图所示是路灯的光控电路，电源内阻不计，控制开关与光敏电阻 $R_G$ 并联，电压升高到设定值时自动接通路灯。若希望天色更暗时路灯才点亮，应",
+     "choices": [
+      "增大电源的电动势",
+      "减小 $R_0$ 的阻值",
+      "把 $R_0$ 与 $R_G$ 对调",
+      "增大 $R_0$ 的阻值"
+     ],
+     "answer": 3,
+     "explain": "天色更暗，动作时 $R_G$ 更大。动作电压不变，$\\dfrac{R_G}{R_0}$ 不变，$R_0$ 应增大。增大电动势会使灯更早点亮；对调后变成光照强时亮灯。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><path d=\"M50 40 L50 170 L112 170 M122 170 L190 170\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"40\" x2=\"190\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"40\" x2=\"190\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"113\" y1=\"159\" x2=\"113\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"121\" y1=\"164\" x2=\"121\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"117\" y=\"196\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">E</text><rect x=\"183\" y=\"50\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"183\" y=\"115\" width=\"14\" height=\"40\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"164\" y=\"75\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"164\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">G</tspan></text><line x1=\"222\" y1=\"104\" x2=\"202\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"202,118 209.8,116.3 206.2,111.2\" fill=\"#1d2320\"/><line x1=\"222\" y1=\"120\" x2=\"202\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"202,134 209.8,132.3 206.2,127.2\" fill=\"#1d2320\"/><line x1=\"190\" y1=\"102\" x2=\"250\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"102\" r=\"2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"170\" r=\"2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"238\" y=\"110\" width=\"62\" height=\"52\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"102\" x2=\"250\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"162\" x2=\"250\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"269\" y=\"133\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">控制</text><text x=\"269\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">开关</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "一个温度报警器由电源（电动势 $18\\ \\mathrm{V}$，内阻不计）、滑动变阻器、热敏电阻和报警器串联而成。报警器的内阻为 $100\\ \\mathrm{\\Omega}$，通过它的电流达到 $10\\ \\mathrm{mA}$ 时报警。热敏电阻在 $50$ ℃ 时的阻值为 $900\\ \\mathrm{\\Omega}$，要在 $50$ ℃ 时开始报警，滑动变阻器接入电路的阻值应为 ____ Ω",
+     "answer": "800",
+     "verify": "18/0.01-900-100",
+     "explain": "报警时总电阻 $\\dfrac{18}{10\\times10^{-3}}\\ \\mathrm{\\Omega}=1800\\ \\mathrm{\\Omega}$，滑动变阻器 $1800\\ \\mathrm{\\Omega}-900\\ \\mathrm{\\Omega}-100\\ \\mathrm{\\Omega}=800\\ \\mathrm{\\Omega}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）如图所示是恒温箱的控制电路，热敏电阻 $R_T$ 放在箱内，温度升高时阻值减小。线圈中的电流较大时，衔铁被吸下与触点 $b$ 接触；电流较小时，衔铁被弹簧（未画出）拉起与触点 $a$ 接触。下列说法正确的是",
+     "choices": [
+      "增大 $R'$ 的阻值，可以提高恒温箱的设定温度",
+      "箱内的加热器应接在触点 $a$ 与 $c$ 所在的电路中",
+      "衔铁与触点 $b$ 接触时，加热器应开始加热",
+      "箱内温度升高时，线圈中的电流增大"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "温度升高，$R_T$ 减小，电流增大，衔铁被吸下，此时应停止加热，所以加热器接在 $a$ 触点一路。动作时总电阻一定，$R'$ 增大，要求 $R_T$ 更小，对应的温度更高。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><path d=\"M20 40 L20 172 L55 172 M65 172 L110 172 L110 146 L170 146\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"56\" y1=\"161\" x2=\"56\" y2=\"183\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"166\" x2=\"64\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"3\"/><path d=\"M20 40 L110 40 L110 120 L170 120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"29\" y=\"34\" width=\"30\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"71\" y=\"34\" width=\"30\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"76\" y1=\"52\" x2=\"98\" y2=\"28\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"42\" y=\"64\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R'</text><text x=\"84\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">T</tspan></text><rect x=\"170\" y=\"104\" width=\"26\" height=\"52\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"113\" x2=\"196\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"123\" x2=\"196\" y2=\"119\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"133\" x2=\"196\" y2=\"129\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"143\" x2=\"196\" y2=\"139\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"153\" x2=\"196\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"202\" y=\"135\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d2320\">线圈</text><line x1=\"134\" y1=\"86\" x2=\"250\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"3\"/><circle cx=\"250\" cy=\"80\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"72\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">衔铁</text><circle cx=\"138\" cy=\"66\" r=\"2.5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"138\" cy=\"104\" r=\"2.5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"128\" y=\"68\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">a</text><text x=\"128\" y=\"109\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">b</text><line x1=\"250\" y1=\"80\" x2=\"285\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"292\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">c</text></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "用继电器控制恒温箱：控制电路由电源（电动势 $6\\ \\mathrm{V}$，内阻不计）、电阻箱 $R'$、热敏电阻 $R_T$ 和电阻为 $50\\ \\mathrm{\\Omega}$ 的继电器线圈串联组成。线圈中的电流达到 $20\\ \\mathrm{mA}$ 时衔铁被吸下，加热电路断开；低于 $20\\ \\mathrm{mA}$ 时加热电路接通。$R_T$ 随温度变化的图像如图所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 要把温度控制在 $40$ ℃，电阻箱 $R'$ 应调到 ____ Ω",
+       "answer": "50",
+       "verify": "6/0.02-50-200",
+       "explain": "动作时总电阻 $\\dfrac{6}{20\\times10^{-3}}\\ \\mathrm{\\Omega}=300\\ \\mathrm{\\Omega}$，由图读出 $40$ ℃ 时 $R_T=200\\ \\mathrm{\\Omega}$，$R'=300\\ \\mathrm{\\Omega}-50\\ \\mathrm{\\Omega}-200\\ \\mathrm{\\Omega}=50\\ \\mathrm{\\Omega}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 要把温度改为控制在 $60$ ℃，电阻箱 $R'$ 应调到 ____ Ω",
+       "answer": "150",
+       "verify": "6/0.02-50-100",
+       "explain": "$60$ ℃ 时 $R_T=100\\ \\mathrm{\\Omega}$，$R'=300\\ \\mathrm{\\Omega}-50\\ \\mathrm{\\Omega}-100\\ \\mathrm{\\Omega}=150\\ \\mathrm{\\Omega}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 使用较长时间后，电源的电动势略有减小（内阻仍不计），其他条件不变，恒温箱实际控制的温度将",
+       "choices": [
+        "比设定值高",
+        "无法判断",
+        "与设定值相同",
+        "比设定值低"
+       ],
+       "answer": 0,
+       "explain": "动作电流不变，$E$ 减小，动作时总电阻 $\\dfrac EI$ 减小，要求 $R_T$ 更小，温度要更高才断开加热。"
+      }
+     ],
+     "explain": "抓住“动作电流不变”：由 $E$ 和 $I$ 定总电阻，再减去各固定电阻得到动作时的 $R_T$，最后查图得温度。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"97\" y1=\"175\" x2=\"97\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"149\" y1=\"175\" x2=\"149\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"201\" y1=\"175\" x2=\"201\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"253\" y1=\"175\" x2=\"253\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"157\" x2=\"253\" y2=\"157\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"139\" x2=\"253\" y2=\"139\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"121\" x2=\"253\" y2=\"121\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"103\" x2=\"253\" y2=\"103\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"85\" x2=\"253\" y2=\"85\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"67\" x2=\"253\" y2=\"67\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"49\" x2=\"253\" y2=\"49\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"31\" x2=\"253\" y2=\"31\" stroke=\"#c9ccc6\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"175\" x2=\"295\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"295,175 287.6,171.9 287.6,178.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"175\" x2=\"45\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,10 41.9,17.4 48.1,17.4\" fill=\"#1d2320\"/><text x=\"293\" y=\"192\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/℃</text><text x=\"53\" y=\"18\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">R<tspan dy=\"4\" font-size=\"10\">T</tspan><tspan dy=\"-4\">/Ω</tspan></text><text x=\"36\" y=\"189\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><path d=\"M97.0,31.0 L102.2,40.6 L107.4,49.6 L112.6,58.0 L117.8,65.9 L123.0,73.2 L128.2,80.0 L133.4,86.4 L138.6,92.3 L143.8,97.8 L149.0,103.0 L154.2,107.8 L159.4,112.3 L164.6,116.5 L169.8,120.4 L175.0,124.1 L180.2,127.5 L185.4,130.7 L190.6,133.6 L195.8,136.4 L201.0,139.0 L206.2,141.4 L211.4,143.7 L216.6,145.8 L221.8,147.7 L227.0,149.5 L232.2,151.2 L237.4,152.8 L242.6,154.3 L247.8,155.7 L253.0,157.0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"97\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">20</text><text x=\"149\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">40</text><text x=\"201\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">60</text><text x=\"253\" y=\"192\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">80</text><text x=\"40\" y=\"144\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">100</text><text x=\"40\" y=\"108\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">200</text><text x=\"40\" y=\"72\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">300</text><text x=\"40\" y=\"36\" text-anchor=\"end\" font-size=\"12\" fill=\"#1d2320\">400</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "某桥梁的超载报警装置由压力传感器 $R_1$ 与定值电阻 $R_2=100\\ \\mathrm{\\Omega}$ 串联，接在电动势 $9\\ \\mathrm{V}$、内阻不计的电源上，报警器并联在 $R_2$ 两端，电压达到 $4.5\\ \\mathrm{V}$ 时报警（报警器的电流不计）。$R_1$ 的阻值随压力 $F$ 均匀减小：$F=0$ 时为 $300\\ \\mathrm{\\Omega}$，压力每增大 $1\\ \\mathrm{kN}$，阻值减小 $10\\ \\mathrm{\\Omega}$。报警时传感器受到的压力为 ____ kN",
+     "answer": "20",
+     "verify": "(300-100*(9-4.5)/4.5)/10",
+     "explain": "报警时 $R_2$ 与 $R_1$ 的电压都是 $4.5\\ \\mathrm{V}$，所以 $R_1=R_2=100\\ \\mathrm{\\Omega}$。由 $300-10F=100$ 得 $F=20\\ \\mathrm{kN}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "stem": "某同学设计光控照明装置：光敏电阻 $R_G$ 与电阻箱 $R_0$ 串联，接在电动势 $6\\ \\mathrm{V}$、内阻不计的电源上，控制开关与 $R_G$ 并联，$R_G$ 两端的电压升到 $4\\ \\mathrm{V}$ 时自动开灯，不计控制开关的电流。测得照度为 $1.0\\ \\mathrm{lx}$、$2.0\\ \\mathrm{lx}$、$3.0\\ \\mathrm{lx}$ 时 $R_G$ 分别为 $30\\ \\mathrm{k\\Omega}$、$18\\ \\mathrm{k\\Omega}$、$12\\ \\mathrm{k\\Omega}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 要在照度降到 $2.0\\ \\mathrm{lx}$ 时开灯，$R_0$ 应调到 ____ kΩ",
+       "answer": "9",
+       "verify": "18*2/4",
+       "explain": "开灯时 $R_0$ 的电压为 $6\\ \\mathrm{V}-4\\ \\mathrm{V}=2\\ \\mathrm{V}$，$R_0=\\dfrac24\\times18\\ \\mathrm{k\\Omega}=9\\ \\mathrm{k\\Omega}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 按 (1) 调好后，照度为 $3.0\\ \\mathrm{lx}$ 时 $R_G$ 两端的电压为 ____ V（结果保留两位有效数字）",
+       "answer": "3.4",
+       "verify": "6*12/(12+9)",
+       "explain": "$U_G=\\dfrac{12}{12+9}\\times6\\ \\mathrm{V}\\approx3.4\\ \\mathrm{V}$，小于 $4\\ \\mathrm{V}$，灯不亮，符合设计要求。",
+       "sig": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若要改为照度降到 $1.0\\ \\mathrm{lx}$ 时才开灯，$R_0$ 应调到 ____ kΩ",
+       "answer": "15",
+       "verify": "30*2/4",
+       "explain": "此时 $R_G=30\\ \\mathrm{k\\Omega}$，$R_0=\\dfrac24\\times30\\ \\mathrm{k\\Omega}=15\\ \\mathrm{k\\Omega}$，比原来大，与“想更暗才亮就增大 $R_0$”一致。"
+      }
+     ],
+     "explain": "动作电压一定，动作时两电阻的比值一定。算完后代入另一个照度检验灯该亮还是该灭，是调试时的好习惯。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "温度报警器由电动势 {E:d} V（内阻不计）的电源、热敏电阻、滑动变阻器和报警器（内阻 {g:d} Ω）串联而成，电流达到 {I:d} mA 时报警。设定温度下热敏电阻的阻值为 {a:d} Ω，滑动变阻器接入的阻值应为 ____ Ω",
+     "vars": {
+      "E": {
+       "choose": [
+        6,
+        9,
+        12
+       ]
+      },
+      "g": {
+       "choose": [
+        20,
+        50
+       ]
+      },
+      "I": {
+       "choose": [
+        10,
+        15,
+        20
+       ]
+      },
+      "a": {
+       "choose": [
+        80,
+        120,
+        200,
+        250,
+        300
+       ]
+      }
+     },
+     "difficulty": 1,
+     "explain": "报警时总电阻 $\\dfrac EI={s:d}\\ \\mathrm{\\Omega}$，减去报警器和热敏电阻的阻值：${s:d}-{g:d}-{a:d}$（Ω）。",
+     "answer": "E*1000/I-g-a",
+     "let": {
+      "s": "E*1000/I"
+     },
+     "where": "E*1000/I-g-a>0"
+    },
+    {
+     "id": "t2",
+     "stem": "光控电路中，光敏电阻与定值电阻串联接在 {E:d} V 的电源上（内阻不计），光敏电阻两端电压升到 {U:d} V 时开灯。要在光敏电阻为 {a:d} kΩ 时开灯，定值电阻应为 ____ kΩ",
+     "vars": {
+      "E": {
+       "choose": [
+        5,
+        6,
+        9,
+        12
+       ]
+      },
+      "U": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      "a": {
+       "choose": [
+        10,
+        12,
+        15,
+        20,
+        30
+       ]
+      }
+     },
+     "difficulty": 2,
+     "explain": "动作时 $\\dfrac{R_0}{R_G}=\\dfrac{E-U}{U}$，$R_0=\\dfrac{{E:d}-{U:d}}{{U:d}}\\times{a:d}\\ \\mathrm{k\\Omega}$。",
+     "answer": "a*(E-U)/U",
+     "where": "E>U",
+     "tol": 0.01
+    },
+    {
+     "id": "t3",
+     "stem": "压力传感器的阻值随压力均匀减小，$F=0$ 时为 {a:d} Ω，压力每增大 1 kN 减小 {k:d} Ω。它与 {b:d} Ω 的电阻串联接在内阻不计的 {E:d} V 电源上，{b:d} Ω 电阻的电压达到 {U:d} V 时报警。报警时的压力为 ____ kN",
+     "vars": {
+      "a": {
+       "choose": [
+        300,
+        400,
+        500
+       ]
+      },
+      "k": {
+       "choose": [
+        5,
+        10,
+        20
+       ]
+      },
+      "b": {
+       "choose": [
+        50,
+        100
+       ]
+      },
+      "E": {
+       "choose": [
+        9,
+        12
+       ]
+      },
+      "U": {
+       "choose": [
+        3,
+        4,
+        6
+       ]
+      }
+     },
+     "difficulty": 3,
+     "explain": "报警时传感器的阻值 $R_1=\\dfrac{E-U}{U}R_2={s:d}\\ \\mathrm{\\Omega}$，再由 ${a:d}-{k:d}F={s:d}$ 求出 $F$。",
+     "answer": "(a-b*(E-U)/U)/k",
+     "let": {
+      "s": "b*(E-U)/U"
+     },
+     "where": "a>b*(E-U)/U"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

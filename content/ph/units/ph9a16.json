@@ -1,0 +1,1345 @@
+{
+ "unit": "ph9a16",
+ "points": [
+  {
+   "id": "ph9a16p01",
+   "title": "电压",
+   "prereq": [],
+   "keywords": [
+    "电压的作用",
+    "电压表的使用和读数",
+    "常见的电压值 干电池 1.5V"
+   ],
+   "lesson": "水要流动，两端要有水位差；电荷要定向移动，电路两端要有**电压**。**电压是形成电流的原因**，电源的作用就是给用电器两端提供电压。\n\n电压用 $U$ 表示，单位是伏特（V）。$1\\ \\mathrm{kV}=10^3\\ \\mathrm{V}$，$1\\ \\mathrm{V}=10^3\\ \\mathrm{mV}$。常见的值要记住：一节干电池 1.5 V，一个铅蓄电池 2 V，手机电池约 3.7 V，家庭电路 220 V。\n\n**电压表的使用**\n- 和被测部分**并联**：把它的两个接线柱接在被测用电器的两端。\n- 电流从“+”接线柱流进，从“-”接线柱流出。\n- 不能超过量程。学生用表有 0～3 V（每小格 0.1 V）和 0～15 V（每小格 0.5 V），不清楚时先用大量程试触。\n- 可以直接接在电源两极，测的就是电源电压。因为电压表对电流的阻碍极大，几乎没有电流通过它。\n\n说电压时要讲清是“谁两端”的电压；说电流时讲的是“通过谁”。\n\n**例** 电压表的指针停在大格“1”（0～3 V 刻度）右边第 4 小格。若用 0～3 V 量程，示数是多少？若用 0～15 V 量程呢？\n解：0～3 V 量程每小格 0.1 V，示数为 $1+4\\times0.1=1.4\\ \\mathrm{V}$。同一位置在 0～15 V 量程上对应“5”右边第 4 小格，示数为 $5+4\\times0.5=7\\ \\mathrm{V}$，正好是前者的 5 倍。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电压是对“两端”说的",
+     "body": "电路里电源、电阻、变阻器接成一圈。电流表串在路上，电压表的两条线跨在用电器的两端。拖动变阻器的滑片，你会看到电流表的示数和电阻两端的电压一起变，但电源电压一直是 6 V，没有动。再看一个细节：不管怎么拖，电阻两端的电压都不会超过 6 V，因为电压由电源提供，一圈里各部分只是在分它。结论：有电压才会有电流；读电压表时，先看清它的两端接在谁的两端。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "要测小灯泡两端的电压，电压表应当",
+      "choices": [
+       "和小灯泡串联",
+       "和小灯泡并联",
+       "代替小灯泡",
+       "接在开关两端"
+      ],
+      "answer": 1,
+      "explain": "电压表要并联在被测用电器的两端，测的就是这两端之间的电压。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "把电压表当成电流表接",
+     "body": "题目：测小灯泡两端电压时，小明把电压表和小灯泡串联后接到电源上。闭合开关，会看到什么？\n有同学答：“电压表量不到电压，示数是 0，灯正常发光。”先找找哪里不对。\n电压表对电流的阻碍非常大，串联在电路里，整条路几乎没有电流，所以灯**不亮**；而电压表的两端通过灯丝和导线连到了电源两极，示数**接近电源电压**。\n反过来，把电流表并联在小灯泡两端更危险：电流表几乎没有阻碍，相当于导线，会使灯泡短接，甚至烧坏电流表和电源。\n怎样避免：记住“电流表串进去，电压表跨两边”。连线时先接好主电路，最后再把电压表并上去。",
+     "check": {
+      "type": "choice",
+      "stem": "误把电压表和小灯泡串联接入电路，闭合开关后",
+      "choices": [
+       "灯亮，电压表示数为零",
+       "灯不亮，电压表示数接近电源电压",
+       "灯亮，电压表烧坏",
+       "灯不亮，电压表示数为零"
+      ],
+      "answer": 1,
+      "explain": "电压表阻碍电流的作用极大，电路中几乎没有电流，灯不亮；电压表的两端经灯丝和导线与电源两极相连，示数接近电源电压。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "电压表读数四步",
+     "body": "**第一步 看接线柱**：接“-”和“3”，看 0～3 V 那排数字；接“-”和“15”，看 0～15 V 那排数字。\n**第二步 算分度值**：一个大格分成 10 小格。0～3 V 每大格 1 V，每小格 0.1 V；0～15 V 每大格 5 V，每小格 0.5 V。\n**第三步 数格子**：先读指针左边的大格数字，再加上小格数乘分度值。例如 0～15 V 量程，指针在 10 右边第 3 小格：$10+3\\times0.5=11.5\\ \\mathrm{V}$。\n**第四步 验合理**：两节干电池供电时，读出 11.5 V 就一定看错了量程，因为电源只有 3 V。用错量程时可以换算：同一位置，大量程读数是小量程的 5 倍。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "某手机电池的电压为 $3.85\\ \\mathrm{V}$，合 ____ mV",
+     "answer": "3850",
+     "verify": "3.85*1000",
+     "explain": "$1\\ \\mathrm{V}=1000\\ \\mathrm{mV}$，$3.85\\ \\mathrm{V}=3.85\\times1000=3850\\ \\mathrm{mV}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "如图，电压表使用的是 0～3 V 量程，示数为 ____ V",
+     "answer": "2.3",
+     "range": [
+      2.25,
+      2.35
+     ],
+     "verify": "2+3*0.1",
+     "explain": "量程 0～3 V，每小格 $0.1\\ \\mathrm{V}$。指针在 $2\\ \\mathrm{V}$ 右边第 3 小格，示数为 $2+3\\times0.1=2.3\\ \\mathrm{V}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M75.7 79.3 A110 110 0 0 1 244.3 79.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"75.7,79.3 84.9,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,74.5 84.4,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"84.5,70 88.6,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"89.3,65.7 93.2,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"94.3,61.8 97.9,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"99.6,58.1 104.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"105,54.7 108,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"110.6,51.7 113.3,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"116.4,49 118.8,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"122.4,46.6 124.4,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128.5,44.6 131.9,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"134.6,43 136,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"140.9,41.7 141.9,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"147.2,40.7 147.9,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153.6,40.2 154,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,40 160,49\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166.4,40.2 166,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"172.8,40.7 172.1,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"179.1,41.7 178.1,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"185.4,43 184,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"191.5,44.6 188.1,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.6,46.6 195.6,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"203.6,49 201.2,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209.4,51.7 206.7,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"215,54.7 212,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"220.4,58.1 215.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"225.7,61.8 222.1,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"230.7,65.7 226.8,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"235.5,70 231.4,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"240,74.5 235.6,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"244.3,79.3 235.1,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"67.3\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94.1\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"125.3\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"135.3\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"194.7\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"184.7\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"252.7\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><text x=\"225.9\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><polyline points=\"160,150 208,54.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"54\" y=\"44\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><text x=\"160\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">接线柱用“-”和“3”</text><rect x=\"30\" y=\"14\" width=\"260\" height=\"172\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"8\"/></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把物体和它的电压值连起来。",
+     "left": [
+      "一节新干电池",
+      "我国家庭电路",
+      "一个铅蓄电池（单格）",
+      "高压输电线路"
+     ],
+     "right": [
+      "220 V",
+      "2 V",
+      "1.5 V",
+      "几万伏到上百万伏"
+     ],
+     "answer": [
+      2,
+      0,
+      1,
+      3
+     ],
+     "explain": "一节干电池 1.5 V，一个铅蓄电池 2 V，我国家庭电路 220 V，远距离输电用几万伏到上百万伏的高压。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，电压表用的是 0～15 V 量程，示数为 ____ V。如果指针位置不变，但用的是 0～3 V 量程，示数应为 ____ V",
+     "answerKind": "tuple",
+     "answer": "8.5,1.7",
+     "verify": [
+      "5+7*0.5",
+      "1+7*0.1"
+     ],
+     "explain": "0～15 V 量程每小格 $0.5\\ \\mathrm{V}$，指针在 $5\\ \\mathrm{V}$ 右边第 7 小格，示数为 $5+7\\times0.5=8.5\\ \\mathrm{V}$。0～3 V 量程每小格 $0.1\\ \\mathrm{V}$，示数为 $1+7\\times0.1=1.7\\ \\mathrm{V}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M75.7 79.3 A110 110 0 0 1 244.3 79.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"75.7,79.3 84.9,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"80,74.5 84.4,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"84.5,70 88.6,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"89.3,65.7 93.2,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"94.3,61.8 97.9,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"99.6,58.1 104.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"105,54.7 108,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"110.6,51.7 113.3,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"116.4,49 118.8,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"122.4,46.6 124.4,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128.5,44.6 131.9,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"134.6,43 136,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"140.9,41.7 141.9,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"147.2,40.7 147.9,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153.6,40.2 154,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,40 160,49\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166.4,40.2 166,46.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"172.8,40.7 172.1,46.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"179.1,41.7 178.1,47.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"185.4,43 184,48.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"191.5,44.6 188.1,56.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.6,46.6 195.6,52.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"203.6,49 201.2,54.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209.4,51.7 206.7,57.1\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"215,54.7 212,59.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"220.4,58.1 215.5,65.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"225.7,61.8 222.1,66.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"230.7,65.7 226.8,70.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"235.5,70 231.4,74.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"240,74.5 235.6,78.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"244.3,79.3 235.1,87\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"67.3\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"94.1\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"125.3\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"135.3\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"194.7\" y=\"38.1\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><text x=\"184.7\" y=\"71.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"252.7\" y=\"76.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">15</text><text x=\"225.9\" y=\"98.7\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><polyline points=\"160,150 172.4,43.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"54\" y=\"44\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><text x=\"160\" y=\"174\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">接线柱用“-”和“15”</text><rect x=\"30\" y=\"14\" width=\"260\" height=\"172\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"8\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，闭合开关 S 后，电压表测量的是",
+     "choices": [
+      "$L_1$ 两端的电压",
+      "$L_2$ 两端的电压",
+      "电源两端的电压",
+      "开关两端的电压"
+     ],
+     "answer": 0,
+     "explain": "电压表的两条线接在 $L_1$ 的两端，和 $L_1$ 并联，所以测的是 $L_1$ 两端的电压。",
+     "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 90,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,29 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"96.6,34 96.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"103.4,29 103.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"110,34 110,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"110,40 173.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"176\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"204\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"177.5,38.5 201,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"190\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"206.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,110 94,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,102.2 112.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,117.8 112.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"116,110 204,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,102.2 222.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,117.8 222.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"226,110 280,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"65,110 65,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"145,110 145,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"65,160 94,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"116,160 145,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"65\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"145\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，甲、乙是两只电表，闭合开关后两灯都正常发光。则",
+     "choices": [
+      "甲是电流表，乙是电压表",
+      "甲是电压表，乙是电流表",
+      "甲、乙都是电流表",
+      "甲、乙都是电压表"
+     ],
+     "answer": 0,
+     "explain": "甲串联在 $L_2$ 所在的支路中，是电流表；乙跨接在 $L_2$ 两端，和 $L_2$ 并联，是电压表。如果乙是电流表，$L_2$ 会被短接而不亮。",
+     "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 149,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,92.2 167.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,107.8 167.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,150 149,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"150\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,142.2 167.8,157.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,157.8 167.8,142.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"171,150 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"150\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"85\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><polyline points=\"120,150 120,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"200,150 200,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,185 200,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"185\" r=\"11\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><circle cx=\"120\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"40\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用电压表测小灯泡两端的电压，把正确的操作排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "检查电压表指针是否指零，断开开关",
+      "连好电源、开关和小灯泡的串联电路",
+      "把电压表并联在小灯泡两端，选大量程并注意正负接线柱",
+      "闭合开关试触，确定合适的量程后读数",
+      "把电压表与小灯泡串联，再读数"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "先调零、断开开关，再连主电路，最后并上电压表。大小未知时先用大量程试触，能用小量程就换小量程，读数更准确。电压表不能与被测用电器串联。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，闭合开关 S 后，$L_1$、$L_2$ 都不发光，电流表无示数，电压表有明显示数。电路中只有一处故障，故障可能是",
+     "choices": [
+      "$L_1$ 断路",
+      "$L_2$ 断路",
+      "$L_1$ 短路",
+      "$L_2$ 短路"
+     ],
+     "answer": 0,
+     "explain": "电流表无示数，说明电路某处断开。电压表仍有示数，说明电压表两端能和电源两极连通，$L_2$、开关、电流表处都是通的，断开的只能是与电压表并联的 $L_1$。",
+     "svg": "<svg viewBox=\"0 0 320 182\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 90,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,29 90,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"96.6,34 96.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"103.4,29 103.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"110,34 110,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"110,40 173.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"176\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"204\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"177.5,38.5 201,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"190\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"206.2,40 234,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"245\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"245\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"256,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,110 94,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,102.2 112.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,117.8 112.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"116,110 204,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"110\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,102.2 222.8,117.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,117.8 222.8,102.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"226,110 280,110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"65,110 65,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"145,110 145,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"65,160 94,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"160\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"116,160 145,160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"65\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"145\" cy=\"110\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "实验室里有一个由 3 节新干电池串联组成的电池组，要用学生电压表（量程 0～3 V 和 0～15 V）测它的电压。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 电池组的电压约为 ____ V",
+       "answer": "4.5",
+       "verify": "3*1.5",
+       "explain": "每节干电池 $1.5\\ \\mathrm{V}$，串联后电压相加，$3\\times1.5=4.5\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 测量时应当选用的量程是",
+       "choices": [
+        "0～3 V",
+        "0～15 V",
+        "两个都可以",
+        "两个都不行"
+       ],
+       "answer": 1,
+       "explain": "$4.5\\ \\mathrm{V}$ 超过了 $3\\ \\mathrm{V}$，只能用 0～15 V 量程，否则指针会偏过满刻度，可能损坏电表。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 测量时，电压表的两个接线柱",
+       "choices": [
+        "可以直接接在电池组两极",
+        "必须先串联一只灯泡",
+        "只能接在导线的同一端",
+        "必须与开关串联"
+       ],
+       "answer": 0,
+       "explain": "电压表可以直接接在电源两极测电源电压，因为通过它的电流极小，不会造成短路。电流表则绝不能这样接。"
+      }
+     ],
+     "explain": "干电池串联，总电压等于各节电压之和。选量程的原则是不超过量程，并且指针偏转尽量大。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "某同学用电压表测两节旧干电池串联后的电压，使用的是 0～3 V 量程，却按 0～15 V 量程读成了 $13.5\\ \\mathrm{V}$。实际电压是 ____ V，比两节新干电池串联的电压低 ____ V",
+     "answerKind": "tuple",
+     "answer": "2.7,0.3",
+     "verify": [
+      "13.5/5",
+      "2*1.5-13.5/5"
+     ],
+     "explain": "指针位置相同时，0～15 V 量程的读数是 0～3 V 量程的 5 倍，所以实际电压为 $13.5\\div5=2.7\\ \\mathrm{V}$。两节新干电池共 $3\\ \\mathrm{V}$，低了 $3-2.7=0.3\\ \\mathrm{V}$。"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "某遥控玩具的电池盒里串联了 {n:d} 节新干电池，它们提供的总电压是 ____ V",
+     "vars": {
+      "n": [
+       2,
+       8
+      ]
+     },
+     "let": {
+      "u": "n*1.5"
+     },
+     "answer": "u",
+     "difficulty": 1,
+     "explain": "每节干电池 1.5 V，串联后电压相加，${n:d}\\times1.5={u:d}$ V。",
+     "id": "t1"
+    },
+    {
+     "stem": "用电压表测小灯泡两端的电压，实际接的是 0～3 V 量程，却按 0～15 V 量程读成了 {x:d} V。小灯泡两端的实际电压是 ____ V",
+     "vars": {
+      "x": {
+       "choose": [
+        4,
+        5.5,
+        6,
+        6.5,
+        7,
+        7.5,
+        8,
+        9,
+        10.5,
+        11,
+        12,
+        12.5
+       ]
+      }
+     },
+     "let": {
+      "y": "x/5"
+     },
+     "answer": "y",
+     "difficulty": 2,
+     "explain": "同一指针位置，0～15 V 量程的读数是 0～3 V 量程的 5 倍，实际电压为 ${x:d}\\div5={y:d}$ V。",
+     "id": "t2"
+    },
+    {
+     "stem": "一辆电动车的电池组电压为 {u:d} V，由若干个 {e:d} V 的蓄电池串联而成。需要 ____ 个这样的蓄电池",
+     "vars": {
+      "n": [
+       3,
+       8
+      ],
+      "e": {
+       "choose": [
+        2,
+        6,
+        12
+       ]
+      }
+     },
+     "let": {
+      "u": "n*e"
+     },
+     "answer": "n",
+     "difficulty": 2,
+     "explain": "电池串联时总电压等于各电池电压之和，个数为 ${u:d}\\div{e:d}={n:d}$。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a16p02",
+   "title": "串、并联电路的电压规律",
+   "prereq": [
+    "ph9a16p01"
+   ],
+   "keywords": [
+    "串联电路 电压规律 实验",
+    "并联电路 电压规律",
+    "电池串联 电压相加"
+   ],
+   "lesson": "一只额定电压 2.5 V 的小彩灯，为什么能接到 220 V 的插座上？因为几十只串起来，每只只分到一小部分电压。\n\n**串联电路**：两端的总电压等于各部分电压**之和**，$U=U_1+U_2$。各部分分到的电压不一定相等，只有规格完全相同才平分。\n\n**并联电路**：各支路两端的电压**相等**，$U=U_1=U_2$，并且等于电源电压（不计导线影响）。因为每条支路的两端都接在同样的两个点上。\n\n**电池组**：干电池串联，总电压等于各节电压之和；相同的电池并联，总电压仍等于一节的电压，但能用更久。\n\n和电流规律放在一起记：串联“电流相等，电压相加”，并联“电压相等，电流相加”。\n\n实验中，要换用不同规格的灯泡测多组数据，才能说明规律普遍成立。\n\n**例** 三节新干电池串联，给串联的 $L_1$、$L_2$ 供电，电压表测得 $L_1$ 两端电压为 $1.9\\ \\mathrm{V}$。求 $L_2$ 两端的电压；如果把两灯改为并联，$L_2$ 两端电压是多少？\n解：电源电压 $U=3\\times1.5\\ \\mathrm{V}=4.5\\ \\mathrm{V}$。两灯串联时，$U_2=U-U_1=4.5\\ \\mathrm{V}-1.9\\ \\mathrm{V}=2.6\\ \\mathrm{V}$。两灯并联时，各支路两端电压都等于电源电压，所以 $U_2=4.5\\ \\mathrm{V}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：总电压怎么分",
+     "body": "两个电阻串联，电源电压 6 V。开始时两个电阻都是 10 Ω，每个分到 3 V，加起来正好 6 V。再拖动滑块，把其中一个电阻调大，你会看到它两端的电压变大，另一个电阻两端的电压变小，但两个数加起来仍是 6 V。这是因为总电压由电源决定，两个电阻只是在分配它：电阻大的分得多，电阻小的分得少，只有一样大时才平分。结论：串联电路中，总电压等于各部分电压之和，不一定平分。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "series",
+      "E": 6,
+      "R1": 10,
+      "R2": 10
+     },
+     "check": {
+      "type": "fill",
+      "stem": "两个电阻串联在 6 V 的电源上，其中一个两端的电压是 2.2 V，另一个两端的电压是 ____ V",
+      "answer": "3.8",
+      "verify": "6-2.2",
+      "explain": "串联电路总电压等于各部分电压之和，另一个电阻两端的电压为 $6-2.2=3.8\\ \\mathrm{V}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "串联就一定平分电压吗",
+     "body": "题目：两只灯串联在 6 V 的电源上，求每只灯两端的电压。\n有同学直接写：“两只灯，$6\\div2=3\\ \\mathrm{V}$。”先找找哪里不对。\n题目没有说两只灯**规格相同**。串联只保证 $U_1+U_2=6\\ \\mathrm{V}$，至于各分多少，要看它们的电阻。一只灯可能是 2.5 V，另一只是 3.5 V。只有写明“两只相同的灯”，才能平分。\n另一个常见错误是把并联当成串联来加：两灯并联在 6 V 电源上，每只灯两端都是 6 V，不是 3 V。\n怎样避免：先判断连接方式，再写对应的公式，最后检查题目有没有“相同”“完全一样”的条件。",
+     "check": {
+      "type": "choice",
+      "stem": "两只不同规格的灯泡并联在 3 V 的电源上，它们两端的电压",
+      "choices": [
+       "都是 3 V",
+       "各是 1.5 V",
+       "之和是 3 V",
+       "电阻大的灯分得多"
+      ],
+      "answer": 0,
+      "explain": "并联电路各支路两端的电压相等，都等于电源电压 3 V，与灯泡规格无关。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "为什么一个相加、一个相等",
+     "body": "可以用登山来想。电压好比高度差。\n**串联**：从山顶到山脚只有一条路，先经过上半段，再经过下半段。总的高度差等于两段高度差之和，这就是 $U=U_1+U_2$。每段高度差是多少，要看路怎么分段，不一定一半一半。\n**并联**：从同一个山顶到同一个山脚有两条小路，不管走哪条，起点和终点相同，高度差就相同，这就是 $U=U_1=U_2$。\n电路里也是这样：电压由两个点决定。串联的两只灯，中间多了一个连接点，把总电压分成两段；并联的两只灯，两端接在同样两个点上，电压自然相等。所以判断电压关系，先看“两端接在哪两个点”。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "两只灯串联在 $6\\ \\mathrm{V}$ 的电源两端，$L_1$ 两端的电压为 $2.4\\ \\mathrm{V}$，则 $L_2$ 两端的电压为 ____ V",
+     "answer": "3.6",
+     "verify": "6-2.4",
+     "explain": "串联电路的总电压等于各部分电压之和，$U_2=U-U_1=6-2.4=3.6\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "如图，闭合开关后，电压表的示数为 $3\\ \\mathrm{V}$。下列判断正确的是",
+     "choices": [
+      "$L_1$ 两端的电压为 $3\\ \\mathrm{V}$",
+      "电源电压为 $6\\ \\mathrm{V}$",
+      "$L_1$ 两端的电压为 $1.5\\ \\mathrm{V}$",
+      "电源电压为 $1.5\\ \\mathrm{V}$"
+     ],
+     "answer": 0,
+     "explain": "两灯并联，各支路两端的电压相等，都等于电源电压。电压表测 $L_2$ 两端为 $3\\ \\mathrm{V}$，所以 $L_1$ 两端和电源电压都是 $3\\ \\mathrm{V}$。",
+     "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,95 149,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"95\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,87.2 167.8,102.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,102.8 167.8,87.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"77\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,95 280,95\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,150 149,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"150\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,142.2 167.8,157.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.2,157.8 167.8,142.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"171,150 280,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"40\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"280\" cy=\"95\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"115,150 115,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"205,150 205,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"115,185 149,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"185\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><polyline points=\"171,185 205,185\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"115\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"205\" cy=\"150\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断关于电压规律的说法。",
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "串联电路中各部分电压之和等于总电压，规格不同时各部分电压不相等。并联电路各支路两端电压相等。干电池串联时电压相加。两灯电压相等，可能并联，也可能是两只相同的灯串联。",
+     "statements": [
+      "串联电路中，各用电器两端的电压一定相等",
+      "并联电路中，各支路两端的电压一定相等",
+      "四节干电池串联，总电压是 6 V",
+      "两盏灯两端的电压相等，它们一定并联"
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，闭合开关后，电压表 $V_1$ 的示数为 $9\\ \\mathrm{V}$，$V_2$ 的示数为 $3.4\\ \\mathrm{V}$。电源电压为 ____ V，$L_1$ 两端的电压为 ____ V",
+     "answerKind": "tuple",
+     "answer": "9,5.6",
+     "verify": [
+      "9",
+      "9-3.4"
+     ],
+     "explain": "两灯串联。$V_1$ 接在两只灯的外侧，测总电压，等于电源电压 $9\\ \\mathrm{V}$；$V_2$ 测 $L_2$ 两端的电压。$L_1$ 两端的电压为 $9-3.4=5.6\\ \\mathrm{V}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 89,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"92.2,92.2 107.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"92.2,107.8 107.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"111,100 199,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,92.2 217.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,107.8 217.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"165,100 165,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"255,100 255,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"165,140 199,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"140\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,140 255,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"255\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"55,100 55,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"265,100 265,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"55,180 149,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"180\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,180 265,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"55\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"265\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）探究串联电路电压规律时，三次实验测得 $U_1$、$U_2$ 和总电压 $U$（单位 V）：第一次 $1.4$、$1.6$、$3.0$；第二次 $1.1$、$1.9$、$3.0$；第三次 $2.0$、$2.5$、$4.5$。由数据可知",
+     "choices": [
+      "总电压等于各部分电压之和",
+      "各部分电压不一定相等",
+      "各部分电压一定相等",
+      "总电压总是 $3\\ \\mathrm{V}$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "三次都满足 $U=U_1+U_2$，而每次的 $U_1$ 与 $U_2$ 都不相等。总电压由电源决定，第三次为 $4.5\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一种小彩灯每只正常工作时两端的电压为 $2.5\\ \\mathrm{V}$。要把它们接到 $220\\ \\mathrm{V}$ 的电路中正常工作，需要把 ____ 只相同的小彩灯串联起来",
+     "answer": "88",
+     "verify": "220/2.5",
+     "explain": "相同的灯串联时平分总电压，每只分到 $2.5\\ \\mathrm{V}$，需要 $220\\div2.5=88$ 只。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "每节新干电池 1.5 V，每个铅蓄电池 2 V。把电池组和它的总电压连起来。",
+     "left": [
+      "3 节干电池串联",
+      "3 节干电池并联",
+      "6 个铅蓄电池串联",
+      "1 节干电池与 1 个铅蓄电池同向串联"
+     ],
+     "right": [
+      "1.5 V",
+      "3.5 V",
+      "4.5 V",
+      "12 V"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "串联时电压相加：$3\\times1.5=4.5\\ \\mathrm{V}$，$6\\times2=12\\ \\mathrm{V}$，$1.5+2=3.5\\ \\mathrm{V}$。相同的电池并联，总电压等于一节的电压，仍是 $1.5\\ \\mathrm{V}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，闭合开关后，两只电压表的指针偏转角度完全相同，它们都是有 0～3 V 和 0～15 V 两个量程的学生电压表。$L_1$ 与 $L_2$ 两端的电压之比为",
+     "choices": [
+      "$5:1$",
+      "$1:5$",
+      "$4:1$",
+      "$1:4$"
+     ],
+     "answer": 2,
+     "explain": "$V_1$ 测总电压，$V_2$ 测 $L_2$ 两端的电压，总电压较大，所以 $V_1$ 用大量程，$V_2$ 用小量程，$U=5U_2$。于是 $U_1=U-U_2=4U_2$，$U_1:U_2=4:1$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,100 89,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"100\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"92.2,92.2 107.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"92.2,107.8 107.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"111,100 199,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"100\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,92.2 217.8,107.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"202.2,107.8 217.8,92.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,100 280,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"165,100 165,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"255,100 255,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"165,140 199,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"140\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"221,140 255,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"255\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><polyline points=\"55,100 55,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"265,100 265,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"55,180 149,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"180\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">V<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"171,180 265,180\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"55\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"265\" cy=\"100\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用如图电路探究串联电路的电压规律。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 测出 $U_{AB}$ 后，保持电压表接 B 的线不动，只把接 A 的线改接到 C，想测 $U_{BC}$。这样做",
+       "choices": [
+        "可以，这样操作更方便",
+        "不行，电压表正负接线柱会接反",
+        "不行，测的是总电压",
+        "可以，但要换成大量程"
+       ],
+       "answer": 1,
+       "explain": "电流从 A 流向 B 再到 C。测 $U_{AB}$ 时 B 接“-”接线柱；测 $U_{BC}$ 时 B 应接“+”接线柱。只换一根线会使指针反向偏转。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 实验中选用 $L_1$、$L_2$ 时，最好",
+       "choices": [
+        "规格相同，便于比较大小",
+        "规格不同，换灯多测几组",
+        "规格相同，只测一组即可",
+        "规格不同，只测一组即可"
+       ],
+       "answer": 1,
+       "explain": "规格相同会得到“各部分电压相等”的特殊结果。选规格不同的灯并换灯多测几组，结论才有普遍性。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 某次测得 $U_{AB}=1.7\\ \\mathrm{V}$，$U_{BC}=2.7\\ \\mathrm{V}$，按规律 $U_{AC}$ 应为 ____ V",
+       "answer": "4.4",
+       "verify": "1.7+2.7",
+       "explain": "总电压等于各部分电压之和，$U_{AC}=1.7+2.7=4.4\\ \\mathrm{V}$。"
+      }
+     ],
+     "explain": "串联电路 $U_{AC}=U_{AB}+U_{BC}$。使用电压表时，电流必须从“+”接线柱流进；换不同规格的灯多次测量，是为了得到普遍规律。",
+     "svg": "<svg viewBox=\"0 0 320 155\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,45 100,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,39 106.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,34 113.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,39 120,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,45 193.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,43.5 221,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,45 280,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,45 40,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,45 280,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,120 94,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"120\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,112.2 112.8,127.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,127.8 112.8,112.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"116,120 204,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"120\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,112.2 222.8,127.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,127.8 222.8,112.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"226,120 280,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"60\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"160\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"160\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"260\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"260\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，电源电压为 $6\\ \\mathrm{V}$。闭合开关后两灯都不发光，用电压表测得 $U_{AB}=0$，$U_{BC}=6\\ \\mathrm{V}$，$U_{AC}=6\\ \\mathrm{V}$。如果只有一处故障，则",
+     "choices": [
+      "$L_1$ 断路",
+      "$L_2$ 断路",
+      "$L_2$ 短路",
+      "开关断路"
+     ],
+     "answer": 1,
+     "explain": "两灯都不亮，说明电路断开。$U_{AC}=6\\ \\mathrm{V}$，说明 A、C 以外的部分是通的；$U_{BC}=6\\ \\mathrm{V}$，说明 B、C 两点都能连到电源两极，断开处在 B、C 之间，即 $L_2$ 断路。没有电流时 $L_1$ 两端电压为零。",
+     "svg": "<svg viewBox=\"0 0 320 155\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,45 100,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,34 100,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,39 106.6,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,34 113.4,56\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,39 120,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,45 193.8,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"45\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,43.5 221,33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"27\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,45 280,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,45 40,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,45 280,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,120 94,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"120\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,112.2 112.8,127.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97.2,127.8 112.8,112.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">1</tspan></text><polyline points=\"116,120 204,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"120\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,112.2 222.8,127.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"207.2,127.8 222.8,112.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"215\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L<tspan dy=\"4\" font-size=\"10\">2</tspan></text><polyline points=\"226,120 280,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"60\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"160\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"160\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"260\" cy=\"120\" r=\"2.8\" fill=\"#1d2320\"/><text x=\"260\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "两只灯串联后接在 {u:d} V 的电源两端，其中一只灯两端的电压是 {a:d} V，另一只灯两端的电压是 ____ V",
+     "vars": {
+      "u": {
+       "choose": [
+        4.5,
+        6,
+        9,
+        12
+       ]
+      },
+      "a": {
+       "choose": [
+        1.2,
+        1.8,
+        2.3,
+        2.5,
+        2.8,
+        3.4,
+        3.8
+       ]
+      }
+     },
+     "let": {
+      "b": "u-a"
+     },
+     "answer": "b",
+     "difficulty": 1,
+     "explain": "串联电路的总电压等于各部分电压之和，${u:d}-{a:d}={b:d}$ V。",
+     "id": "t1"
+    },
+    {
+     "stem": "装饰用的小灯泡每只正常工作时两端的电压是 {e:d} V，把相同的小灯泡串联后接在 {u:d} V 的电源上，要使它们正常工作，应串联 ____ 只",
+     "vars": {
+      "n": {
+       "choose": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        20
+       ]
+      },
+      "e": {
+       "choose": [
+        1.5,
+        2.5,
+        3,
+        3.8,
+        6
+       ]
+      }
+     },
+     "let": {
+      "u": "n*e"
+     },
+     "answer": "n",
+     "difficulty": 2,
+     "explain": "相同的灯串联时平分总电压，只数为 ${u:d}\\div{e:d}={n:d}$。",
+     "id": "t2"
+    },
+    {
+     "stem": "{n:d} 节新干电池（每节 1.5 V）串联，给 $L_1$、$L_2$ 供电。两灯串联时，$L_1$ 两端的电压是 {a:d} V，$L_2$ 两端的电压是 ____ V；改为两灯并联后，$L_2$ 两端的电压是 ____ V",
+     "vars": {
+      "n": [
+       3,
+       6
+      ],
+      "a": {
+       "choose": [
+        1.2,
+        1.6,
+        1.7,
+        2.1,
+        2.4,
+        2.8
+       ]
+      }
+     },
+     "let": {
+      "u": "n*1.5",
+      "b": "u-a"
+     },
+     "answer": [
+      "b",
+      "u"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 3,
+     "explain": "电源电压为 ${n:d}\\times1.5={u:d}$ V。串联时电压相加，$L_2$ 两端为 ${u:d}-{a:d}={b:d}$ V；并联时各支路电压都等于电源电压 ${u:d}$ V。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a16p03",
+   "title": "电阻",
+   "prereq": [
+    "ph9a16p02"
+   ],
+   "keywords": [
+    "电阻 影响电阻大小的因素",
+    "控制变量法 电阻实验",
+    "半导体 超导体 电阻"
+   ],
+   "lesson": "同一节电池、同一只灯，电路里串一段铜丝，灯很亮；换成同样粗细长短的镍铬合金丝，灯就暗了。导体在让电流通过的同时，也**阻碍**电流，这种阻碍作用的大小叫**电阻** $R$。\n\n单位是欧姆（Ω），$1\\ \\mathrm{k\\Omega}=10^3\\ \\Omega$，$1\\ \\mathrm{M\\Omega}=10^6\\ \\Omega$。手电筒小灯泡发光时约十欧，1 米长、1 平方毫米粗的铜导线只有约 0.02 欧。\n\n**决定电阻大小的因素**（用控制变量法研究）\n- 材料：同样长短粗细，银、铜、铝电阻小，镍铬合金大得多。\n- 长度：越长，电阻越大。同种材料、粗细相同时，电阻与长度成正比。\n- 横截面积：越粗，电阻越小。\n- 温度：多数金属温度越高，电阻越大。\n\n电阻是**导体本身的性质**，和它两端有没有电压、有没有电流通过无关。没接入电路的电阻丝，照样有电阻。\n\n导电能力介于导体和绝缘体之间的叫半导体，如硅、锗；某些材料温度降到很低时电阻变为零，叫超导现象。\n\n**例** 一根粗细均匀的电阻丝电阻是 $15\\ \\Omega$，剪去全长的 $\\dfrac{2}{5}$，剩下部分的电阻是多少？\n解：材料、横截面积不变，电阻与长度成正比。剩下的长度是原来的 $1-\\dfrac{2}{5}=\\dfrac{3}{5}$，电阻为 $15\\ \\Omega\\times\\dfrac{3}{5}=9\\ \\Omega$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：长短、粗细、材料",
+     "body": "图中横轴 $x$ 是导线的长度（米），纵轴是电阻（欧）。参数 $r$ 代表材料，它是这种材料做成 1 米长、1 平方毫米粗的导线时的电阻，镍铬合金约 1.1；参数 $s$ 是横截面积（平方毫米）。先只看图线：长度加倍，电阻也加倍。拖大 $s$，图线变平，同样长的导线电阻变小，因为导线越粗，电流通过的路越宽。再拖小 $r$，图线几乎贴着横轴，这就像换成了铜线，所以导线多用铜和铝。结论：电阻由材料、长度、横截面积共同决定。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "r*x/s"
+       }
+      ],
+      "params": {
+       "r": [
+        0.1,
+        1.5,
+        0.1,
+        1.1
+       ],
+       "s": [
+        0.5,
+        3,
+        0.5,
+        1
+       ]
+      },
+      "x": [
+       0,
+       5
+      ],
+      "y": [
+       0,
+       8
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "材料和长度不变，把导线换得更粗，它的电阻会",
+      "choices": [
+       "变大",
+       "变小",
+       "不变",
+       "变为零"
+      ],
+      "answer": 1,
+      "explain": "其他条件相同时，横截面积越大，对电流的阻碍越小，电阻越小。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "没有电流，就没有电阻吗",
+     "body": "题目：一只 $10\\ \\Omega$ 的电阻从电路里拆下来放在桌上，它的电阻是多少？把它接到两倍的电压上，电阻又是多少？\n有同学答：“拆下来没有电流，电阻为 0；电压加倍，电流变大，电阻就变小。”先找找哪里不对。\n电阻描述的是导体**自己**对电流的阻碍本领，由材料、长度、横截面积和温度决定。就像一条路窄不窄，与有没有车经过无关。所以放在桌上是 $10\\ \\Omega$，电压加倍后仍是 $10\\ \\Omega$（温度变化不大时）。\n怎样避免：判断电阻变不变，只检查四件事：材料、长度、粗细、温度有没有变。电压和电流不在这张清单里。",
+     "check": {
+      "type": "choice",
+      "stem": "把一只电阻两端的电压从 3 V 减小到 0，它的电阻（温度不变）",
+      "choices": [
+       "减小到 0",
+       "逐渐增大",
+       "保持不变",
+       "先减小后增大"
+      ],
+      "answer": 2,
+      "explain": "电阻是导体本身的性质，由材料、长度、横截面积和温度决定，与两端的电压和通过的电流无关。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "控制变量，一次只变一个",
+     "body": "**例** 桌上有四根导线：A 镍铬合金，长 0.5 m，粗 0.2 mm²；B 镍铬合金，长 1 m，粗 0.2 mm²；C 镍铬合金，长 1 m，粗 0.4 mm²；D 铜，长 1 m，粗 0.4 mm²。怎样选导线来研究三个因素？\n想研究长度，就要材料、粗细都相同，只有长度不同：选 A 和 B。\n想研究横截面积，就要材料、长度相同：选 B 和 C。\n想研究材料，就要长度、粗细相同：选 C 和 D。\n把导线分别接入同一个电路，看电流表：电流越小，说明电阻越大。电阻看不见，用电流的大小来反映，这叫**转换法**。\n留给你最后一步：选 A 和 C 比较，能得出电阻与长度的关系吗？（答案：不能，因为粗细也变了。）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "电路板上一只电阻标着 $4.7\\ \\mathrm{k\\Omega}$，合 ____ Ω",
+     "answer": "4700",
+     "verify": "4.7*1000",
+     "explain": "$1\\ \\mathrm{k\\Omega}=1000\\ \\Omega$，$4.7\\ \\mathrm{k\\Omega}=4.7\\times1000=4700\\ \\Omega$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断关于电阻的说法。",
+     "answer": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "explain": "电阻是导体本身的性质，由材料、长度、横截面积和温度决定。没有电流通过时电阻依然存在；电压变化不会改变电阻；多数金属温度升高，电阻变大。",
+     "statements": [
+      "导体的电阻是导体本身的一种性质",
+      "导体中没有电流时，它的电阻为零",
+      "导体两端的电压越大，它的电阻越大",
+      "多数金属导体温度升高时，电阻变大"
+     ]
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "电线的线芯多用铜制成，而不用铁，主要是因为在长度和粗细相同时，铜",
+     "choices": [
+      "密度更大",
+      "电阻更小",
+      "更容易磁化",
+      "熔点更高"
+     ],
+     "answer": 1,
+     "explain": "长度和横截面积相同时，铜的电阻比铁小得多，对电流的阻碍小，输电时损失也小。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用如图电路研究影响电阻大小的因素，把电阻丝分别接在 M、N 之间，比较电流表的示数。现有四根电阻丝：a 镍铬合金，$0.5\\ \\mathrm{m}$，$0.4\\ \\mathrm{mm^2}$；b 镍铬合金，$1\\ \\mathrm{m}$，$0.2\\ \\mathrm{mm^2}$；c 镍铬合金，$1\\ \\mathrm{m}$，$0.4\\ \\mathrm{mm^2}$；d 锰铜合金，$1\\ \\mathrm{m}$，$0.4\\ \\mathrm{mm^2}$。研究电阻与长度的关系，应选",
+     "choices": [
+      "a 和 b",
+      "a 和 c",
+      "b 和 c",
+      "c 和 d"
+     ],
+     "answer": 1,
+     "explain": "研究长度的影响，要控制材料和横截面积相同，只改变长度。a 和 c 都是镍铬合金、都是 $0.4\\ \\mathrm{mm^2}$，长度不同，符合要求。",
+     "svg": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"30,40 85,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"85,29 85,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"91.6,34 91.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"98.4,29 98.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"105,34 105,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"105,40 148.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"151\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"179\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"152.5,38.5 176,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"165\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"181.2,40 224,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"40\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"235\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"246,40 290,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,40 30,150 90,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"290,40 290,150 230,150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"90,150 107.4,135.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"112,132 103.7,134.5 107.9,139.7\" fill=\"#1d2320\"/><polyline points=\"230,150 212.6,135.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"208,132 212.1,139.7 216.3,134.5\" fill=\"#1d2320\"/><text x=\"108\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">夹子</text><text x=\"214\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">夹子</text><polyline points=\"112,128 208,128\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"160\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">电阻丝</text><text x=\"100\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><text x=\"220\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">N</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一根粗细均匀的电阻丝，电阻为 $12\\ \\Omega$。已知材料和横截面积相同时，电阻与长度成正比。剪去全长的 $\\dfrac{1}{3}$ 后，剩余部分的电阻为 ____ Ω",
+     "answer": "8",
+     "verify": "12*(1-1/3)",
+     "explain": "剩下的长度是原来的 $\\dfrac{2}{3}$，材料和粗细不变，电阻与长度成正比，为 $12\\times\\dfrac{2}{3}=8\\ \\Omega$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "把现象和它反映的影响电阻的因素连起来。",
+     "left": [
+      "同规格的插线板，线越长，末端的灯越暗",
+      "输电线用铝或铜而不用铁",
+      "功率大的空调要配较粗的电线",
+      "白炽灯在刚通电的瞬间电流最大"
+     ],
+     "right": [
+      "材料",
+      "温度",
+      "长度",
+      "横截面积"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "线越长电阻越大；铜、铝比铁电阻小，是材料的影响；线越粗电阻越小；灯丝刚通电时温度低、电阻小，所以电流最大。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）一段粗细均匀的电阻丝，下列做法能使它接入电路的电阻变小的是",
+     "choices": [
+      "剪去一半，把剩下的接入",
+      "把它对折后并在一起接入",
+      "把它均匀拉长后接入",
+      "把加在它两端的电压减半"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "剪去一半，长度变短，电阻变小。对折后长度变短、横截面积变大，电阻更小。拉长后又长又细，电阻变大。电压改变不影响电阻。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图是某种热敏电阻的阻值随温度变化的图象。温度为 $20\\ ^\\circ\\mathrm{C}$ 时它的电阻是 ____ kΩ；当电阻减小到 $2\\ \\mathrm{k\\Omega}$ 时，温度是 ____ ℃；从 $20\\ ^\\circ\\mathrm{C}$ 升到 $60\\ ^\\circ\\mathrm{C}$，电阻减小了 ____ kΩ",
+     "answerKind": "tuple",
+     "answer": "8,80,5",
+     "verify": [
+      "8",
+      "80",
+      "8-3"
+     ],
+     "explain": "从图象上找点：$20\\ ^\\circ\\mathrm{C}$ 对应 $8\\ \\mathrm{k\\Omega}$，$2\\ \\mathrm{k\\Omega}$ 对应 $80\\ ^\\circ\\mathrm{C}$，$60\\ ^\\circ\\mathrm{C}$ 对应 $3\\ \\mathrm{k\\Omega}$，减小了 $8-3=5\\ \\mathrm{k\\Omega}$。这种材料温度越高电阻越小，和多数金属相反，常用来测温度。",
+     "svg": "<svg viewBox=\"0 0 320 195\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"96\" y1=\"165\" x2=\"96\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"96\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">20</text><line x1=\"142\" y1=\"165\" x2=\"142\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"142\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">40</text><line x1=\"188\" y1=\"165\" x2=\"188\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"188\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">60</text><line x1=\"234\" y1=\"165\" x2=\"234\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"234\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">80</text><line x1=\"280\" y1=\"165\" x2=\"280\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"280\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">100</text><line x1=\"50\" y1=\"139\" x2=\"280\" y2=\"139\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"143\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"50\" y1=\"113\" x2=\"280\" y2=\"113\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"117\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"50\" y1=\"87\" x2=\"280\" y2=\"87\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"91\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">6</text><line x1=\"50\" y1=\"61\" x2=\"280\" y2=\"61\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"65\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">8</text><line x1=\"50\" y1=\"35\" x2=\"280\" y2=\"35\" stroke=\"#b9c2bd\" stroke-width=\"0.8\"/><text x=\"44\" y=\"39\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">10</text><text x=\"44\" y=\"178\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><polyline points=\"50,165 290,165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"296,165 288,161.6 288,168.4\" fill=\"#1d2320\"/><polyline points=\"50,165 50,25\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,19 46.6,27 53.4,27\" fill=\"#1d2320\"/><text x=\"300\" y=\"159\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">t/℃</text><text x=\"58\" y=\"25\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">R/kΩ</text><polyline points=\"73,40.2 75.5,42.5 79,45.6 83.1,49.3 87.5,53.3 91.9,57.3 96,61 99.8,64.5 103.7,68 107.5,71.6 111.3,75.1 115.2,78.5 119,81.8 122.8,85 126.7,88.2 130.5,91.3 134.3,94.3 138.2,97.2 142,100 145.8,102.6 149.7,105.2 153.5,107.6 157.3,109.9 161.2,112.1 165,114.3 168.8,116.4 172.7,118.5 176.5,120.6 180.3,122.5 184.2,124.3 188,126 191.8,127.6 195.7,129 199.5,130.3 203.3,131.5 207.2,132.7 211,133.8 214.8,134.8 218.7,135.8 222.5,136.6 226.3,137.5 230.2,138.2 234,139 237.8,139.7 241.7,140.4 245.5,141.1 249.3,141.7 253.2,142.3 257,142.9 261.1,143.4 265.5,144 269.9,144.4 274,144.9 277.5,145.2 280,145.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"61\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"188\" cy=\"126\" r=\"2.8\" fill=\"#1d2320\"/><circle cx=\"234\" cy=\"139\" r=\"2.8\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一段金属丝的电阻为 $5\\ \\Omega$，把它均匀拉长到原来的 2 倍（体积不变）。已知材料相同时，电阻与长度成正比，与横截面积成反比。拉长后的电阻为 ____ Ω",
+     "answer": "20",
+     "verify": "5*2*2",
+     "explain": "体积不变，长度变为 2 倍，横截面积就变为 $\\dfrac{1}{2}$。长度使电阻变为 2 倍，变细又使电阻变为 2 倍，共为 4 倍，$5\\times4=20\\ \\Omega$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "研究电阻的影响因素时，把五根合金丝先后接入同一电路的 M、N 之间（电源电压不变），得到下表数据：\n\n| 编号 | 材料 | 长度/m | 横截面积/mm² | 电流/A |\n|---|---|---|---|---|\n| 1 | 镍铬 | 0.5 | 0.1 | 0.60 |\n| 2 | 镍铬 | 1.0 | 0.1 | 0.30 |\n| 3 | 镍铬 | 0.5 | 0.2 | 1.20 |\n| 4 | 锰铜 | 0.5 | 0.1 | 1.50 |\n| 5 | 镍铬 | 1.0 | 0.2 | ？ |",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 比较 1、3 两次数据，可以得出：材料和长度相同时",
+       "choices": [
+        "横截面积越大，电阻越小",
+        "横截面积越大，电阻越大",
+        "长度越大，电阻越大",
+        "电阻与横截面积无关"
+       ],
+       "answer": 0,
+       "explain": "1、3 两次材料、长度相同，横截面积变大，电流变大，说明电阻变小。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 要研究电阻与材料的关系，应比较",
+       "choices": [
+        "1 和 2",
+        "1 和 4",
+        "2 和 4",
+        "3 和 4"
+       ],
+       "answer": 1,
+       "explain": "研究材料的影响，长度和横截面积要相同，只有材料不同，应选 1 和 4。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 已知材料相同时电阻与长度成正比、与横截面积成反比，MN 以外部分的电阻忽略不计，5 号的电流应为 ____ A",
+       "answer": "0.6",
+       "verify": "0.60",
+       "explain": "5 号和 1 号相比，长度是 2 倍，横截面积也是 2 倍，电阻不变。电源电压不变，电流与 1 号相同，为 $0.60\\ \\mathrm{A}$。"
+      }
+     ],
+     "explain": "每次比较都要保证只有一个因素不同。电路和电源不变时，电流越大说明接入的电阻越小。"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "某热敏电阻在室温下的阻值是 {a:d} kΩ，合 ____ Ω",
+     "vars": {
+      "a": {
+       "choose": [
+        1.2,
+        1.5,
+        2.2,
+        2.7,
+        3.3,
+        4.7,
+        5.6,
+        6.8,
+        10,
+        22
+       ]
+      }
+     },
+     "let": {
+      "b": "a*1000"
+     },
+     "answer": "b",
+     "difficulty": 1,
+     "explain": "$1\\ \\mathrm{k\\Omega}=1000\\ \\Omega$，${a:d}\\times1000={b:d}\\ \\Omega$。",
+     "id": "t1"
+    },
+    {
+     "stem": "一卷粗细均匀的镍铬合金丝，{l:d} m 长的电阻是 {r:d} Ω。已知材料和横截面积相同时电阻与长度成正比，从中剪下 {m:d} m，这一段的电阻是 ____ Ω",
+     "vars": {
+      "l": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "k": [
+       2,
+       9
+      ],
+      "m": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "r": "l*k",
+      "s": "k*m"
+     },
+     "where": "m<l",
+     "answer": "s",
+     "difficulty": 2,
+     "explain": "每米的电阻是 ${r:d}\\div{l:d}={k:d}\\ \\Omega$，${m:d}$ m 长的电阻是 ${k:d}\\times{m:d}={s:d}\\ \\Omega$。",
+     "id": "t2"
+    },
+    {
+     "stem": "一段电阻丝的电阻是 {r:d} Ω，把它均匀拉长到原来的 {n:d} 倍，体积不变。已知材料相同时，电阻与长度成正比，与横截面积成反比。拉长后的电阻是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        10,
+        12
+       ]
+      },
+      "n": [
+       2,
+       5
+      ]
+     },
+     "let": {
+      "s": "r*n*n"
+     },
+     "answer": "s",
+     "difficulty": 3,
+     "explain": "长度变为 {n:d} 倍，横截面积变为原来的 $\\dfrac{1}{ {n:d} }$，电阻变为 ${n:d}\\times{n:d}$ 倍，即 ${r:d}\\times{n:d}\\times{n:d}={s:d}\\ \\Omega$。",
+     "id": "t3"
+    }
+   ]
+  },
+  {
+   "id": "ph9a16p04",
+   "title": "变阻器",
+   "prereq": [
+    "ph9a16p03"
+   ],
+   "keywords": [
+    "滑动变阻器 原理 接法",
+    "滑动变阻器 一上一下",
+    "电阻箱 读数"
+   ],
+   "lesson": "台灯能由暗慢慢变亮，音箱能平滑地调音量，靠的都是能改变电阻的元件，叫**变阻器**。\n\n**滑动变阻器的原理**：把电阻丝绕在瓷筒上，移动滑片 P，改变**接入电路部分的长度**，从而改变电阻。\n\n**接线口诀“一上一下”**：上面金属杆两端的 C、D 是同一条导体，任选一个；下面线圈两端的 A、B 选一个。接入电路的，是**所接的下接线柱到滑片之间**的那段电阻丝。滑片离所接的下接线柱越远，电阻越大。\n- 两个都接下面：电阻固定为最大值，滑片不起作用。\n- 两个都接上面：相当于一根导线，电阻几乎为零。\n\n铭牌“20 Ω  2 A”表示最大电阻 $20\\ \\Omega$，允许通过的最大电流是 $2\\ \\mathrm{A}$。使用时要与被控制的用电器**串联**；闭合开关前，把滑片移到**阻值最大处**，防止电流过大。\n\n电阻箱用旋钮改变电阻，能直接读出阻值：各旋钮示数乘倍率，再相加。\n\n**例** 变阻器标有“50 Ω  1 A”，电阻丝均匀绕制，接 A、C 两接线柱，滑片在距 A 端为全长 $\\dfrac{1}{5}$ 处。接入的电阻是多少？改接 B、C 呢？\n解：接 A 时，接入的是 A 到滑片的一段，$50\\ \\Omega\\times\\dfrac{1}{5}=10\\ \\Omega$。接 B 时，接入 B 到滑片的一段，$50\\ \\Omega\\times\\dfrac{4}{5}=40\\ \\Omega$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：滑片怎样控制电流",
+     "body": "电路中定值电阻和滑动变阻器串联。把滑片慢慢拖向接入电阻变大的一边，你会看到电流表示数变小；拖向另一边，电流表示数变大。注意看变阻器接入电路的那一段：滑片移动，接入的电阻丝变长或变短，电阻就变大或变小，而电源和定值电阻都没有动。因为这个变化是连续的，所以灯光、音量能平滑地调节，不会一跳一跳。结论：变阻器靠改变接入的电阻丝长度改变电阻，从而控制电流。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "滑动变阻器接入电路的电阻丝变短时，电路中的电流",
+      "choices": [
+       "变大",
+       "变小",
+       "不变",
+       "变为零"
+      ],
+      "answer": 0,
+      "explain": "接入的电阻丝变短，电阻变小，电源电压不变，电路中的电流变大。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "滑片向右移，电阻一定变大吗",
+     "body": "题目：滑动变阻器的滑片 P 向右移动，接入的电阻怎样变？\n有同学答：“向右就是变大。”先找找哪里不对。\n这要看**下面接的是哪一端**。接左下 A 时，接入的是 A 到 P，P 右移，这一段变长，电阻变大；接右下 B 时，接入的是 P 到 B，P 右移，这一段变短，电阻变小。上面接 C 还是 D 没有影响，因为金属杆的电阻几乎为零。\n怎样避免：先找到所接的下接线柱，用笔把“它到滑片”这一段涂黑。滑片**远离**它，电阻变大；滑片**靠近**它，电阻变小。\n如果滑片怎么移电流都不变，就去查是不是同时接了两个下接线柱或两个上接线柱。",
+     "check": {
+      "type": "choice",
+      "stem": "变阻器接的是右下接线柱和左上接线柱，滑片向左移动时，接入的电阻",
+      "choices": [
+       "变大",
+       "变小",
+       "不变",
+       "变为零"
+      ],
+      "answer": 0,
+      "explain": "接的是右下端，接入的是右端到滑片的一段。滑片向左移，离右端更远，这一段变长，电阻变大。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "连好变阻器的四步",
+     "body": "**第一步 串进去**：变阻器和要控制的灯串联，开关断开。\n**第二步 一上一下**：上面随便选一个，下面按要求选。例如要求“滑片向左移，灯变亮”：灯变亮需要电阻变小，也就是滑片向左移时要靠近所接的下端，所以接**左下**。\n**第三步 放到最大**：闭合开关前，把滑片移到离所接下端最远的位置。接左下，就把滑片放到最右端。这样闭合瞬间电流最小，不会烧坏灯或电表。\n**第四步 看上限**：铭牌“20 Ω  2 A”表示通过它的电流不能超过 2 A。\n最小的例子：接左下，滑片在正中间，20 Ω 的变阻器接入 10 Ω。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "某滑动变阻器的铭牌上标有“$50\\ \\Omega$  $1.5\\ \\mathrm{A}$”，它的含义是",
+     "choices": [
+      "最大阻值 50 Ω，允许的最大电流 1.5 A",
+      "最小阻值 50 Ω，工作时的电流必须是 1.5 A",
+      "阻值固定为 50 Ω，允许的最小电流 1.5 A",
+      "最大阻值 50 Ω，允许的最小电流 1.5 A"
+     ],
+     "answer": 0,
+     "explain": "铭牌上的电阻是滑动变阻器能接入的最大阻值，电流是允许通过的最大电流，超过它可能烧坏变阻器。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "如图，把滑动变阻器的 A、D 两个接线柱接入电路。滑片 P 向右移动时，接入电路的电阻",
+     "choices": [
+      "变大",
+      "变小",
+      "不变",
+      "先变大后变小"
+     ],
+     "answer": 0,
+     "explain": "下面接的是 A，接入电路的是 A 到滑片 P 的一段电阻丝。P 向右移，这一段变长，电阻变大。",
+     "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"70,48 250,48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"90\" y=\"92\" width=\"140\" height=\"24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97,92 97,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"104,92 104,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"111,92 111,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"118,92 118,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"125,92 125,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"132,92 132,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"139,92 139,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"146,92 146,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153,92 153,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,92 160,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"167,92 167,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"174,92 174,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"181,92 181,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"188,92 188,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"195,92 195,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"202,92 202,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209,92 209,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"216,92 216,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"223,92 223,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"136\" y=\"42\" width=\"20\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"146,54 146,86\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"146,92 149.4,84 142.6,84\" fill=\"#1d2320\"/><text x=\"162\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><polyline points=\"90,112 70,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"230,112 250,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"70,112 34,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"250\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"70\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><polyline points=\"250,48 286,48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"250\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">D</text></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断关于变阻器的说法。",
+     "answer": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "explain": "滑动变阻器靠改变接入电阻丝的长度来改变电阻，要与被控制的用电器串联。闭合开关前滑片应放在阻值最大处。两个下接线柱同时接入时，整段电阻丝都接入，移动滑片不起作用。",
+     "statements": [
+      "滑动变阻器是靠改变接入电路的电阻丝长度来改变电阻的",
+      "用变阻器调节灯的亮度时，应与灯串联",
+      "闭合开关前，应把滑片移到阻值最小处",
+      "把两个下接线柱接入电路，移动滑片能改变电阻"
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用滑动变阻器控制小灯泡的亮度。如图，接入的是 B、C 两个接线柱。要使小灯泡变亮，滑片 P 应",
+     "choices": [
+      "向左移动，电阻变小",
+      "向右移动，电阻变小",
+      "向左移动，电阻变大",
+      "向右移动，电阻变大"
+     ],
+     "answer": 1,
+     "explain": "要变亮，电流要变大，接入的电阻要变小。下面接的是 B，接入的是 P 到 B 的一段，P 向右移，这一段变短，电阻变小。",
+     "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"70,48 250,48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"90\" y=\"92\" width=\"140\" height=\"24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97,92 97,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"104,92 104,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"111,92 111,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"118,92 118,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"125,92 125,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"132,92 132,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"139,92 139,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"146,92 146,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153,92 153,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,92 160,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"167,92 167,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"174,92 174,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"181,92 181,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"188,92 188,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"195,92 195,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"202,92 202,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209,92 209,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"216,92 216,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"223,92 223,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"150\" y=\"42\" width=\"20\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"160,54 160,86\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,92 163.4,84 156.6,84\" fill=\"#1d2320\"/><text x=\"176\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><polyline points=\"90,112 70,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"230,112 250,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"250,112 286,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"250\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><polyline points=\"70,48 34,48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"250\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">D</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图是电阻箱的四个旋钮，箭头指向的数字就是该旋钮的示数，电阻箱接入电路的电阻为 ____ Ω",
+     "answer": "2065",
+     "verify": "2*1000+0*100+6*10+5*1",
+     "explain": "各旋钮的示数乘以倍率再相加：$2\\times1000+0\\times100+6\\times10+5\\times1=2065\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 135\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"42\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"42\" y=\"31\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"61.4\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"73.4\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"73.4\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"61.4\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"42\" y=\"97\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"22.6\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"10.6\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"10.6\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"22.6\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><polyline points=\"32.5,63.1 58.2,54.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"62.9,53.2 55.4,52.6 57.2,58.2\" fill=\"#1d2320\"/><text x=\"42\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">×1000</text><circle cx=\"121\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"121\" y=\"31\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"140.4\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"152.4\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"152.4\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"140.4\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"121\" y=\"97\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"101.6\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"89.6\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"89.6\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"101.6\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><polyline points=\"121,70 121,43\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"121,38 118.1,45 123.9,45\" fill=\"#1d2320\"/><text x=\"121\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">×100</text><circle cx=\"200\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"31\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"219.4\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"231.4\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"231.4\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"219.4\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"200\" y=\"97\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"180.6\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"168.6\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"168.6\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"180.6\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><polyline points=\"205.9,51.9 190,73.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"187.1,77.8 193.6,73.9 188.8,70.4\" fill=\"#1d2320\"/><text x=\"200\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">×10</text><circle cx=\"279\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"279\" y=\"31\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"298.4\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"310.4\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"310.4\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><text x=\"298.4\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><text x=\"279\" y=\"97\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><text x=\"259.6\" y=\"90.7\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><text x=\"247.6\" y=\"74.2\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><text x=\"247.6\" y=\"53.8\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><text x=\"259.6\" y=\"37.3\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">9</text><polyline points=\"279,50 279,77\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"279,82 281.9,75 276.1,75\" fill=\"#1d2320\"/><text x=\"279\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">×1</text></svg>",
+     "tol": 0.0001
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）某同学把滑动变阻器和小灯泡串联，闭合开关后移动滑片，发现灯的亮度始终不变。可能的原因是",
+     "choices": [
+      "变阻器同时接了两个下接线柱",
+      "变阻器同时接了两个上接线柱",
+      "变阻器接了一个上、一个下接线柱",
+      "小灯泡与变阻器串联了"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "同时接两个下接线柱，接入的始终是整段电阻丝，灯一直较暗；同时接两个上接线柱，接入的只有金属杆，灯一直较亮。一上一下接线时，滑片移动会改变电阻。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用滑动变阻器使小灯泡由暗逐渐变亮，把正确的操作排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "断开开关，把变阻器按“一上一下”与灯串联",
+      "把滑片移到阻值最大处",
+      "闭合开关，此时灯较暗",
+      "移动滑片使接入电阻逐渐变小，观察灯变亮",
+      "把滑片移到阻值最小处，再闭合开关"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "连接电路时开关断开；闭合前滑片在阻值最大处，保护电路；闭合后逐渐减小接入电阻，电流变大，灯由暗变亮。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图是一种自动测定油箱油量的装置，$R$ 是滑动变阻器，它的滑片 P 与杠杆相连，浮标随油面升降，油量表由电流表改装。当油面下降时",
+     "choices": [
+      "滑片上移，电流表示数变大",
+      "滑片上移，电流表示数变小",
+      "滑片下移，电流表示数变大",
+      "滑片下移，电流表示数变小"
+     ],
+     "answer": 0,
+     "explain": "油面下降，浮标带动杠杆左端下降，右端的滑片 P 上移。变阻器接的是上端，接入的是上端到 P 的一段，这一段变短，电阻变小，电流表示数变大。",
+     "svg": "<svg viewBox=\"0 0 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"70\" width=\"90\" height=\"100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"31\" y=\"118\" width=\"88\" height=\"51\" fill=\"#dfe5e2\"/><polyline points=\"30,118 120,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"52\" y=\"110\" width=\"24\" height=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"4\"/><polyline points=\"64,110 64,52 200,52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"64\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">油箱</text><text x=\"64\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text><polygon points=\"150,52 143,67 157,67\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"212\" y=\"30\" width=\"14\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"200,52 206,52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"212,52 204,48.6 204,55.4\" fill=\"#1d2320\"/><text x=\"232\" y=\"50\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R</text><text x=\"204\" y=\"45\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">P</text><polyline points=\"219,30 219,16 300,16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,67 150,190\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"150,190 179,190\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190\" cy=\"190\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"190\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><polyline points=\"201,190 240,190\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"240,179 240,201\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"246.6,184 246.6,196\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"253.4,179 253.4,201\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"260,184 260,196\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"260,190 300,190\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"300,16 300,190\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"178\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，滑动变阻器标有“$20\\ \\Omega$  $2\\ \\mathrm{A}$”，电阻丝均匀绕制，滑片 P 在距左端为全长 $\\dfrac{1}{4}$ 的位置。接 A、D 接线柱时，接入电阻为 ____ Ω；接 B、D 接线柱时，接入电阻为 ____ Ω；接 A、B 接线柱时，接入电阻为 ____ Ω",
+     "answerKind": "tuple",
+     "answer": "5,15,20",
+     "verify": [
+      "20/4",
+      "20*3/4",
+      "20"
+     ],
+     "explain": "接 A 时接入左端到 P 的一段，$20\\times\\dfrac{1}{4}=5\\ \\Omega$。接 B 时接入 P 到右端的一段，$20\\times\\dfrac{3}{4}=15\\ \\Omega$。接 A、B 时整段都接入，为 $20\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"70,48 250,48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"90\" y=\"92\" width=\"140\" height=\"24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"97,92 97,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"104,92 104,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"111,92 111,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"118,92 118,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"125,92 125,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"132,92 132,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"139,92 139,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"146,92 146,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"153,92 153,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"160,92 160,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"167,92 167,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"174,92 174,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"181,92 181,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"188,92 188,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"195,92 195,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"202,92 202,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"209,92 209,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"216,92 216,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"223,92 223,116\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"115\" y=\"42\" width=\"20\" height=\"12\" fill=\"#d9dedb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"125,54 125,86\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"125,92 128.4,84 121.6,84\" fill=\"#1d2320\"/><text x=\"141\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><polyline points=\"90,112 70,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"230,112 250,112\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"250\" cy=\"112\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"70\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><circle cx=\"250\" cy=\"48\" r=\"3\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"39\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">D</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图是一个简易调光电路，变阻器 $R$ 的最大阻值为 $30\\ \\Omega$，a、b 是电阻丝的两端。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 闭合开关前，滑片 P 应移到",
+       "choices": [
+        "a 端",
+        "b 端",
+        "正中间",
+        "任意位置"
+       ],
+       "answer": 1,
+       "explain": "灯连在 a 端，接入电路的是 a 到 P 的一段。闭合开关前要让电阻最大，P 应在离 a 最远的 b 端。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 闭合开关后，把 P 从 b 端移向 a 端，小灯泡会",
+       "choices": [
+        "逐渐变亮",
+        "逐渐变暗",
+        "亮度不变",
+        "立即熄灭"
+       ],
+       "answer": 0,
+       "explain": "P 移向 a，接入的电阻丝变短，电阻变小，电流变大，灯逐渐变亮。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 电阻丝均匀绕制，P 移到距 a 端为全长 $\\dfrac{2}{5}$ 处，接入的电阻为 ____ Ω",
+       "answer": "12",
+       "verify": "30*2/5",
+       "explain": "接入的长度是全长的 $\\dfrac{2}{5}$，电阻为 $30\\times\\dfrac{2}{5}=12\\ \\Omega$。"
+      }
+     ],
+     "explain": "先找出接入电路的是哪一段电阻丝，再看滑片移动后这一段变长还是变短。",
+     "svg": "<svg viewBox=\"0 0 320 178\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"40,40 100,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"100,29 100,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"106.6,34 106.6,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"113.4,29 113.4,51\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"120,34 120,46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><polyline points=\"120,40 193.8,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"196\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"224\" cy=\"40\" r=\"2.2\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"197.5,38.5 221,28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"210\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><polyline points=\"226.2,40 280,40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,40 40,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"280,40 280,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"40,140 79,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"90\" cy=\"140\" r=\"11\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"82.2,132.2 97.8,147.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"82.2,147.8 97.8,132.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"90\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text><polyline points=\"101,140 158,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"158\" y=\"133\" width=\"64\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"222,140 240,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"196,108 196,127\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"196,133 199.4,125 192.6,125\" fill=\"#1d2320\"/><polyline points=\"196,108 262,108 262,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"262,140 280,140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"184\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"152\" y=\"130\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">a</text><text x=\"236\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><text x=\"190\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">R</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "stem": "电阻箱四个旋钮的示数依次为：×1000 挡是 {a:d}，×100 挡是 {b:d}，×10 挡是 {c:d}，×1 挡是 {d:d}。它接入电路的电阻是 ____ Ω",
+     "vars": {
+      "a": [
+       0,
+       9
+      ],
+      "b": [
+       0,
+       9
+      ],
+      "c": [
+       0,
+       9
+      ],
+      "d": [
+       0,
+       9
+      ]
+     },
+     "let": {
+      "r": "a*1000+b*100+c*10+d"
+     },
+     "where": "r>=20",
+     "answer": "r",
+     "tol": 0.0001,
+     "difficulty": 1,
+     "explain": "各旋钮示数乘倍率再相加：${a:d}\\times1000+{b:d}\\times100+{c:d}\\times10+{d:d}\\times1={r:d}\\ \\Omega$。",
+     "id": "t1"
+    },
+    {
+     "stem": "一个最大阻值为 {r:d} Ω 的滑动变阻器，电阻丝均匀绕制，总长 {l:d} cm。接左下和右上两个接线柱，滑片在距左端 {x:d} cm 处，接入的电阻是 ____ Ω",
+     "vars": {
+      "r": {
+       "choose": [
+        10,
+        20,
+        30,
+        40,
+        50
+       ]
+      },
+      "l": {
+       "choose": [
+        10,
+        20,
+        25
+       ]
+      },
+      "x": [
+       1,
+       24
+      ]
+     },
+     "let": {
+      "s": "r*x/l"
+     },
+     "where": "x<l",
+     "answer": "s",
+     "difficulty": 2,
+     "explain": "接入的是左端到滑片的一段，占全长的 $\\dfrac{ {x:d} }{ {l:d} }$，电阻为 ${r:d}\\times\\dfrac{ {x:d} }{ {l:d} }={s:d}\\ \\Omega$。",
+     "id": "t2"
+    },
+    {
+     "stem": "一个最大阻值为 {r:d} Ω 的滑动变阻器，电阻丝均匀绕制，总长 {l:d} cm，接右下和左上两个接线柱。要使接入的电阻为 {s:d} Ω，滑片应在距左端 ____ cm 处",
+     "vars": {
+      "r": {
+       "choose": [
+        20,
+        40,
+        50
+       ]
+      },
+      "l": {
+       "choose": [
+        10,
+        20
+       ]
+      },
+      "x": [
+       1,
+       19
+      ]
+     },
+     "let": {
+      "s": "r*(l-x)/l"
+     },
+     "where": "x<l",
+     "answer": "x",
+     "difficulty": 3,
+     "explain": "接的是右下端，接入的是滑片到右端的一段，长度为 $\\dfrac{ {s:d} }{ {r:d} }\\times{l:d}$ cm，滑片距左端就是 ${l:d}-\\dfrac{ {s:d} }{ {r:d} }\\times{l:d}={x:d}$ cm。",
+     "id": "t3"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

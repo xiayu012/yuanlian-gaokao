@@ -1,0 +1,2194 @@
+{
+ "unit": "phcc02",
+ "points": [
+  {
+   "id": "phcc02p01",
+   "title": "温度和温标",
+   "prereq": [],
+   "keywords": [
+    "温度和温标 热平衡",
+    "热力学温度 摄氏温度 换算",
+    "绝对零度 热力学温标"
+   ],
+   "lesson": "描述一箱气体的状态，要用三个量：压强 $p$、体积 $V$、温度 $T$。学气体定律之前，先把“温度”说准。\n\n**平衡态**：系统不受外界影响时，经过足够长时间，各处的 $p$、$V$、$T$ 都不再变化，这样的状态叫平衡态。\n\n**热平衡**：两个系统接触后，状态参量不再改变，就说它们达到热平衡。处于热平衡的系统有一个共同的量相等，这个量就是**温度**。如果 A、B 分别与 C 热平衡，A、B 之间也必定热平衡，这叫热平衡定律，它是温度计能用的依据。\n\n**热力学温标**：以绝对零度（约 $-273.15\\ ^\\circ\\mathrm{C}$）为零点，单位开尔文（K）：\n\n$$T=t+273.15\\ \\mathrm{K}$$\n\n计算时常取 273。两种温标每一度的大小相同，所以**温差相等**：$\\Delta T=\\Delta t$；但起点不同，**比值不同**。绝对零度只能逼近，不能达到。\n\n**例** 一只气罐从 $-23\\ ^\\circ\\mathrm{C}$ 的室外搬进 $27\\ ^\\circ\\mathrm{C}$ 的室内，罐内气体的热力学温度从多少变到多少？变化了多少？后来是原来的几倍？\n\n解：$T_1=(-23+273)\\ \\mathrm{K}=250\\ \\mathrm{K}$，$T_2=(27+273)\\ \\mathrm{K}=300\\ \\mathrm{K}$。\n变化量 $\\Delta T=50\\ \\mathrm{K}$，摄氏温度也变化了 $50\\ ^\\circ\\mathrm{C}$，两者一致。\n倍数 $\\dfrac{T_2}{T_1}=\\dfrac{300}{250}=1.2$。摄氏温度的比 $\\dfrac{27}{-23}$ 没有物理意义。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：所有直线都指向同一个温度",
+     "body": "横轴是摄氏温度 $x$（℃），纵轴是气体压强 $y$（单位 $10^5\\ \\mathrm{Pa}$），气体的体积保持不变。拖动 $p_0$（$0\\ ^\\circ\\mathrm{C}$ 时的压强），相当于换一瓶更浓或更稀的气体。你会看到：直线变陡或变缓，但它与横轴的交点一直停在 $-273$ 附近。因为气体越冷，分子撞壁越弱，压强均匀减小，外推到零的温度与气体多少无关。把这个共同的交点当作零点，就得到热力学温标：$T=t+273\\ \\mathrm{K}$。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "p0*(x+273)/273"
+       }
+      ],
+      "params": {
+       "p0": [
+        0.5,
+        2,
+        0.1,
+        1
+       ]
+      },
+      "x": [
+       -300,
+       200
+      ],
+      "y": [
+       0,
+       4
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "这些直线与横轴的交点大约在 $-273\\ ^\\circ\\mathrm{C}$，它的意义是",
+      "choices": [
+       "该气体凝固时的温度",
+       "热力学温标的零点",
+       "气体能达到的最低室温",
+       "水三相共存时的温度"
+      ],
+      "answer": 1,
+      "explain": "把等容气体的压强外推到零，对应的温度就是绝对零度，热力学温标以它为零点。实际气体在到达之前早已液化，所以图线那一段只是外推。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：温度“翻倍”了吗",
+     "body": "有人这样算：“气体从 $20\\ ^\\circ\\mathrm{C}$ 升到 $40\\ ^\\circ\\mathrm{C}$，温度变成原来的 2 倍。”\n\n错在用摄氏温度求比值。摄氏零度是人为选定的冰点，并不表示“没有温度”，所以摄氏温度的比值没有意义。正确做法是先换成热力学温度：$T_1=293\\ \\mathrm{K}$，$T_2=313\\ \\mathrm{K}$，比值只有约 $1.07$。\n\n避免的办法：**求差**，用 ℃ 或 K 都行；**求比、代进气体公式**，一律先换成 K。看到题目给“升高到 77 ℃”，第一步就在旁边写上 $350\\ \\mathrm{K}$；看到“升高了 77 ℃”，写 $\\Delta T=77\\ \\mathrm{K}$，不要再加 273。",
+     "check": {
+      "type": "fill",
+      "stem": "一段空气柱的温度升高了 $30\\ ^\\circ\\mathrm{C}$，热力学温度升高了 ____ K",
+      "answer": "30",
+      "verify": "30",
+      "explain": "两种温标每一度的大小相同，温差不需要加 273，所以升高 $30\\ \\mathrm{K}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "体温计为什么要夹几分钟",
+     "body": "水银体温计量体温时要夹上几分钟，为什么不能一碰就读？\n\n因为温度计显示的其实是**它自己的温度**。刚夹上时，玻璃泡比身体凉，热量从身体传给它，水银柱慢慢上升；等水银柱不再动，说明温度计与身体达到热平衡，这时它的温度才等于体温。\n\n同样的道理，用温度计先后去量两杯水，读数相同，就可以断定两杯水温度相同，不用把它们倒在一起——这正是热平衡定律。\n\n还要注意：温度计本身会吸走一点热量。量一大杯水没有影响；若用粗温度计量一小滴液体，液体温度会被它明显改变，读数就不是原来的温度了。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "把一支温度计插入一杯热水，读数稳定后，下列说法正确的是",
+     "choices": [
+      "温度计与水的内能一定相等",
+      "温度计与水达到了热平衡",
+      "温度计从水中吸收的热量为零",
+      "温度计分子与水分子的速率都相同"
+     ],
+     "answer": 1,
+     "explain": "读数稳定说明两者状态不再变化，已达到热平衡，共同的量是温度。内能还与质量、种类有关，不一定相等；升温过程中温度计吸收了热量。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "常压下液氮的沸点约为 $-196\\ ^\\circ\\mathrm{C}$，用热力学温度表示约为 ____ K（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "77",
+     "verify": "273-196",
+     "explain": "$T=t+273\\ \\mathrm{K}=(-196+273)\\ \\mathrm{K}=77\\ \\mathrm{K}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列关于温度的说法是否正确。",
+     "statements": [
+      "两个系统处于热平衡时，它们的温度一定相等",
+      "温度变化 $1\\ ^\\circ\\mathrm{C}$ 与变化 $1\\ \\mathrm{K}$，变化的大小相同",
+      "只要制冷技术足够好，就可以把物体冷却到绝对零度"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "热平衡的标志就是温度相等；两种温标每一度的大小相同，只是零点不同。绝对零度是低温的极限，只能接近，不能达到。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "answerKind": "tuple",
+     "stem": "月球没有大气调节温度。某月面探测点中午约 $127\\ ^\\circ\\mathrm{C}$，凌晨约 $-173\\ ^\\circ\\mathrm{C}$。换成热力学温度，中午约 ____ K，凌晨约 ____ K，昼夜温差约 ____ K（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "400,100,300",
+     "verify": [
+      "127+273",
+      "-173+273",
+      "127+173"
+     ],
+     "explain": "$T=t+273\\ \\mathrm{K}$，得 $400\\ \\mathrm{K}$ 和 $100\\ \\mathrm{K}$。温差 $300\\ \\mathrm{K}$，与摄氏温度算出的 $300\\ ^\\circ\\mathrm{C}$ 数值相同。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "甲、乙两块金属相隔很远。用同一支温度计先测甲、再测乙，读数相同。由此可以得出",
+     "choices": [
+      "甲、乙的内能一定相等",
+      "甲、乙接触后甲会向乙传热",
+      "甲、乙接触后不会有热传递",
+      "甲、乙的比热容一定相同"
+     ],
+     "answer": 2,
+     "explain": "甲、乙分别与同一状态的温度计热平衡，由热平衡定律，甲、乙之间也热平衡，温度相同，接触后没有热传递。内能和比热容还与质量、材料有关，不能由温度判断。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）关于平衡态和热平衡，下列说法正确的是",
+     "choices": [
+      "一根铁棒一端插在沸水中、一端插在冰水中，稳定后铁棒处于平衡态",
+      "把刚倒出的热水放在房间里，热水还没有处于平衡态",
+      "两系统热平衡时，它们的温度相同，压强可以不同",
+      "温度计能测温，依据的是热平衡定律"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ],
+     "explain": "铁棒两端温度不同，靠外界不断供热、吸热维持，是稳定状态而不是平衡态。热水温度还在变，没有处于平衡态。热平衡只要求温度相同，压强不必相同。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "steps",
+     "stem": "某同学用体积不变的气体做温度计，测出封闭气体的压强 $p$ 与摄氏温度 $t$ 的关系如图，虚线是实线的反向延长线，与横轴交于 M 点。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 温度每升高 $1\\ ^\\circ\\mathrm{C}$，压强增大 ____ Pa",
+       "answer": "200",
+       "verify": "(7.46-5.46)*10^4/100",
+       "explain": "斜率 $k=\\dfrac{(7.46-5.46)\\times10^4\\ \\mathrm{Pa}}{100\\ ^\\circ\\mathrm{C}}=200\\ \\mathrm{Pa/^\\circ C}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 由图中数据算出，M 点对应的温度为 ____ ℃",
+       "answer": "-273",
+       "verify": "-5.46*10^4/200",
+       "explain": "从 $0\\ ^\\circ\\mathrm{C}$ 起压强要降低 $5.46\\times10^4\\ \\mathrm{Pa}$ 才到零，需降温 $\\dfrac{5.46\\times10^4}{200}=273\\ ^\\circ\\mathrm{C}$，所以 M 为 $-273\\ ^\\circ\\mathrm{C}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 某次测量压强为 $6.00\\times10^4\\ \\mathrm{Pa}$，此时温度为 ____ ℃",
+       "answer": "27",
+       "verify": "6.00*10^4/200-273",
+       "explain": "$t=\\dfrac{(6.00-5.46)\\times10^4}{200}\\ ^\\circ\\mathrm{C}=27\\ ^\\circ\\mathrm{C}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"40\" y1=\"162\" x2=\"305\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M305 162 L297 158.4 L297 165.6Z\" fill=\"#1d2320\"/><line x1=\"221.43\" y1=\"162\" x2=\"221.43\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M221.43 12 L217.83 20 L225.03 20Z\" fill=\"#1d2320\"/><text x=\"302\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/℃</text><text x=\"213.43\" y=\"20\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">p/10⁴ Pa</text><line x1=\"221.43\" y1=\"162\" x2=\"221.43\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"221.43\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"278.57\" y1=\"162\" x2=\"278.57\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"278.57\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">100</text><text x=\"65.43\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><line x1=\"278.57\" y1=\"162\" x2=\"278.57\" y2=\"45.96\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M221.43 77.07 L284.29 42.84\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M65.43 162 L221.43 77.07\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"221.43\" cy=\"77.07\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"213.43\" y=\"71.07\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">5.46</text><circle cx=\"278.57\" cy=\"45.96\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"272.57\" y=\"37.96\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">7.46</text></svg>",
+     "explain": "体积不变时，压强随摄氏温度均匀变化，是一条直线。斜率表示每升高 1 ℃ 的压强增量，与横轴的交点就是绝对零度。",
+     "difficulty": 3
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "铂电阻温度计利用金属铂的电阻随温度变化来测温。某铂电阻的 $R-t$ 图像如图（可看成直线）。把它放进恒温箱，测得电阻为 $107.7\\ \\Omega$，箱内的热力学温度为 ____ K（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "293",
+     "verify": "(107.7-100)/(138.5-100)*100+273",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"60\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"60\" y1=\"162\" x2=\"60\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M60 10 L56.4 18 L63.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">t/℃</text><text x=\"67\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">R/Ω</text><line x1=\"60\" y1=\"162\" x2=\"60\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"60\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"151.67\" y1=\"162\" x2=\"151.67\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"151.67\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">50</text><line x1=\"243.33\" y1=\"162\" x2=\"243.33\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"243.33\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">100</text><line x1=\"60\" y1=\"138.67\" x2=\"64\" y2=\"138.67\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"54\" y=\"143.67\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">100.0</text><line x1=\"60\" y1=\"48.83\" x2=\"64\" y2=\"48.83\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"54\" y=\"53.83\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">138.5</text><line x1=\"60\" y1=\"48.83\" x2=\"243.33\" y2=\"48.83\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"243.33\" y1=\"48.83\" x2=\"243.33\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M60 138.67 L261.67 39.85\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"60\" cy=\"138.67\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"243.33\" cy=\"48.83\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "图线斜率为 $\\dfrac{38.5\\ \\Omega}{100\\ ^\\circ\\mathrm{C}}=0.385\\ \\mathrm{\\Omega/^\\circ C}$，电阻增加 $7.7\\ \\Omega$ 对应 $t=20\\ ^\\circ\\mathrm{C}$，即 $T=293\\ \\mathrm{K}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "把一小块烧热的铁放进一大杯冷水中，经过足够长时间（不计与外界的热交换），铁块和水一定相等的是",
+     "choices": [
+      "内能",
+      "温度",
+      "温度的变化量",
+      "每个分子的动能"
+     ],
+     "answer": 1,
+     "explain": "足够长时间后两者热平衡，温度相等。铁降温多、水升温少，温度变化量不等；温度相同只说明分子平均动能相同，不是每个分子的动能都相同。",
+     "difficulty": 2
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "某同学自定义一种温标：标准大气压下，冰水混合物的温度定为 $10$ 度，沸水的温度定为 $160$ 度，中间均匀分度。用它测得一杯水为 $85$ 度，这杯水的热力学温度为 ____ K（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "323",
+     "verify": "(85-10)/(160-10)*100+273",
+     "explain": "自定义温标的 150 度对应 $100\\ ^\\circ\\mathrm{C}$，所以 $t=\\dfrac{85-10}{150}\\times100\\ ^\\circ\\mathrm{C}=50\\ ^\\circ\\mathrm{C}$，$T=323\\ \\mathrm{K}$。温标可以人为规定，但物体的冷热不变。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某实验室冷阱的温度为 ${t:d}\\ ^\\circ\\mathrm{C}$，用热力学温度表示为 ____ K（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "vars": {
+      "t": [
+       -190,
+       -20
+      ]
+     },
+     "answer": "t+273",
+     "difficulty": 1,
+     "explain": "$T=t+273\\ \\mathrm{K}={r:d}\\ \\mathrm{K}$。",
+     "let": {
+      "r": "t+273"
+     }
+    },
+    {
+     "id": "t2",
+     "stem": "一段气体柱初温为 ${t1:d}\\ ^\\circ\\mathrm{C}$，加热后热力学温度变为原来的 {k:d} 倍，末温为 ____ ℃（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "vars": {
+      "t1": {
+       "choose": [
+        -23,
+        7,
+        17,
+        27,
+        47
+       ]
+      },
+      "k": {
+       "choose": [
+        1.1,
+        1.2,
+        1.3,
+        1.5
+       ]
+      }
+     },
+     "let": {
+      "T2": "(t1+273)*k",
+      "t2": "T2-273"
+     },
+     "answer": "t2",
+     "difficulty": 2,
+     "explain": "先换成热力学温度再乘倍数：$T_2={T2:d}\\ \\mathrm{K}$，所以 $t_2={t2:d}\\ ^\\circ\\mathrm{C}$。摄氏温度不能直接乘倍数。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "高空探测气球升空过程中，球内气体从 ${a:d}\\ ^\\circ\\mathrm{C}$ 降到 $-{b:d}\\ ^\\circ\\mathrm{C}$，热力学温度",
+     "vars": {
+      "a": [
+       5,
+       30
+      ],
+      "b": [
+       10,
+       60
+      ]
+     },
+     "let": {
+      "d": "a+b",
+      "e": "273-a-b"
+     },
+     "choices": [
+      "降低了 {d:d} K",
+      "降低了 {e:d} K",
+      "降低到 {d:d} K",
+      "升高了 {d:d} K"
+     ],
+     "difficulty": 1,
+     "explain": "温差与温标零点无关：$\\Delta T=\\Delta t$，降低了 ${a:d}-(-{b:d})={d:d}\\ \\mathrm{K}$。"
+    }
+   ]
+  },
+  {
+   "id": "phcc02p02",
+   "title": "气体的等温变化",
+   "prereq": [
+    "phcc02p01"
+   ],
+   "keywords": [
+    "玻意耳定律 等温变化",
+    "探究气体等温变化的规律 实验",
+    "等温线 p-V图像"
+   ],
+   "lesson": "注射器封住一段空气，慢慢往里推，越推越费劲：体积小了，压强大了。它们的定量关系就是玻意耳定律。\n\n**规律**：一定质量的气体，温度不变时，压强与体积成反比：\n\n$$pV=C\\quad\\text{或}\\quad p_1V_1=p_2V_2$$\n\n$p$ 是气体的**实际压强**（绝对压强），$V$ 是气体体积，两边单位一致即可。条件有两条：质量不变（不漏气）、温度不变。微观上，温度不变则分子平均动能不变，体积减半，分子数密度加倍，压强就加倍。\n\n**图像**：$p-V$ 图上是双曲线的一支，叫等温线；同一气体温度越高，$pV$ 越大，线离原点越远。$p-\\dfrac1V$ 图是过原点的直线，实验中靠它判断反比关系。\n\n**实验要点**：柱塞涂油防漏气；推拉要缓慢，手不握气体部分，保证等温；读出多组 $p$、$V$，作 $p-\\dfrac1V$ 图。\n\n**例** 潜水员在 $20\\ \\mathrm{m}$ 深处呼出一个 $2.0\\ \\mathrm{cm^3}$ 的气泡，水温上下相同。大气压 $1.0\\times10^5\\ \\mathrm{Pa}$，$\\rho=1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。气泡刚到水面时体积多大？\n\n解：$p_1=p_0+\\rho gh=3.0\\times10^5\\ \\mathrm{Pa}$，$p_2=p_0=1.0\\times10^5\\ \\mathrm{Pa}$。\n温度、质量不变，$p_1V_1=p_2V_2$，得 $V_2=\\dfrac{3.0\\times10^5\\times2.0}{1.0\\times10^5}\\ \\mathrm{cm^3}=6.0\\ \\mathrm{cm^3}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：压缩气体，看点沿哪条线走",
+     "body": "拖动活塞改变体积，温度保持不变。你会看到：体积减小一半，压强增大到原来的 2 倍，状态点始终在同一条双曲线上滑动。因为温度不变，分子的平均动能不变，分子撞得并不更猛；变的是单位体积里的分子数，体积小了，撞壁更频繁，压强就大。结论：一定质量的气体等温变化时，$pV$ 保持不变。",
+     "explore": {
+      "kind": "gas",
+      "mode": "T",
+      "p": 1,
+      "V": 2,
+      "T": 300
+     },
+     "check": {
+      "type": "choice",
+      "stem": "一定质量的气体等温压缩，压强增大的微观原因是",
+      "choices": [
+       "分子的平均动能增大",
+       "单位体积内的分子数增多",
+       "分子之间的斥力增大",
+       "气体分子的总数增多"
+      ],
+      "answer": 1,
+      "explain": "温度不变，分子平均动能不变；质量不变，分子总数不变。体积减小使分子数密度增大，单位时间撞到单位面积器壁上的分子增多。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：压强计的读数能直接代吗",
+     "body": "一只足球内胆容积不变，压强计显示 $0.6\\times10^5\\ \\mathrm{Pa}$（表示比大气压高多少）。把里面的气体全部等温放到 $1.0\\times10^5\\ \\mathrm{Pa}$ 的大气中，体积是内胆容积的几倍？\n\n有人算：$0.6V=1.0V'$，$V'=0.6V$。放出来反而变小了，显然不对。\n\n错在把**压强差**当成气体压强。压强计示数是高出大气压的部分，气体的实际压强是 $p=(1.0+0.6)\\times10^5\\ \\mathrm{Pa}$，所以 $1.6V=1.0V'$，$V'=1.6V$。\n\n避免的办法：代公式之前先问一句“这是气体自己的压强，还是比外面高出的部分？”胎压表、血压计、球压计的示数都要加上大气压。",
+     "check": {
+      "type": "fill",
+      "stem": "胎压表显示 $2.5\\times10^5\\ \\mathrm{Pa}$（高出大气压的部分），大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$。胎内气体的实际压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+      "answer": "3.5",
+      "verify": "2.5+1.0",
+      "explain": "胎压表示数是胎内与大气的压强差，实际压强 $p=(2.5+1.0)\\times10^5\\ \\mathrm{Pa}=3.5\\times10^5\\ \\mathrm{Pa}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三小步：求封闭气体的压强",
+     "body": "用玻意耳定律，难点常常是求 $p$。\n\n**第 1 步：选对象。** 选把气体封住的那个物体：活塞，或一段液柱。例：竖直汽缸口朝上，活塞质量 $m$、面积 $S$，就选活塞。\n\n**第 2 步：画受力，列平衡。** 活塞受重力 $mg$、大气向下压 $p_0S$、气体向上顶 $pS$：$pS=p_0S+mg$，得 $p=p_0+\\dfrac{mg}{S}$。如果汽缸口朝下，气体在上，$p=p_0-\\dfrac{mg}{S}$。\n\n**第 3 步：液柱用“厘米汞柱”更快。** 竖直管口朝上，水银柱长 $h$：$p=p_0+h$；管口朝下：$p=p_0-h$；管水平：$p=p_0$。例：$p_0=75\\ \\mathrm{cmHg}$，口朝下，水银柱长 $15\\ \\mathrm{cm}$，气体压强就是 $60\\ \\mathrm{cmHg}$。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "注射器内封有 $20\\ \\mathrm{mL}$、压强为 $1.0\\times10^5\\ \\mathrm{Pa}$ 的空气，缓慢推动柱塞使体积变为 $8.0\\ \\mathrm{mL}$，温度不变且不漏气。此时气体压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+     "answer": "2.5",
+     "verify": "1.0*20/8",
+     "explain": "等温变化 $p_1V_1=p_2V_2$，$p_2=\\dfrac{1.0\\times10^5\\times20}{8.0}\\ \\mathrm{Pa}=2.5\\times10^5\\ \\mathrm{Pa}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图，用注射器和压强传感器探究气体等温变化的规律。下列操作合理的是",
+     "choices": [
+      "手握住注射器的空气柱部分，防止晃动",
+      "快速推柱塞，减少漏气的时间",
+      "在柱塞上涂润滑油，再缓慢推动",
+      "每次推动后立即读数，不必等待"
+     ],
+     "answer": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"150\" y=\"95\" width=\"40\" height=\"45\" fill=\"#eef3f0\"/><path d=\"M150 20 L150 140 L165 148 L165 158 L175 158 L175 148 L190 140 L190 20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"151\" y=\"83\" width=\"38\" height=\"12\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"166\" y=\"40\" width=\"8\" height=\"43\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"145\" y=\"32\" width=\"50\" height=\"8\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"158\" width=\"120\" height=\"24\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">压强传感器</text><line x1=\"190\" y1=\"115\" x2=\"235\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"240\" y=\"120\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">空气柱</text><line x1=\"150\" y1=\"95\" x2=\"125\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"120\" y=\"100\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">柱塞</text></svg>",
+     "explain": "涂油可防漏气，保证质量不变；缓慢推动并等示数稳定，气体才来得及与外界充分热交换，保持温度不变。手握或快推都会使气体温度升高。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "一定质量的气体做等温膨胀，判断下列说法是否正确。",
+     "statements": [
+      "气体的压强减小",
+      "气体分子的平均动能减小",
+      "单位体积内的分子数减少"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "温度不变，分子平均动能不变。体积增大使分子数密度减小，单位时间撞击单位面积器壁的分子数减少，压强减小。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "stem": "用注射器和压强传感器“探究气体等温变化的规律”。请把合理的步骤按先后排好（有一步是错误操作，不要选）。",
+     "steps": [
+      "在柱塞上涂少许润滑油，吸入适量空气",
+      "把注射器口与压强传感器密封连接",
+      "读出初始状态的体积和压强",
+      "缓慢推（或拉）柱塞，待示数稳定后记录 V 和 p",
+      "改变体积，重复测量，得到多组数据",
+      "作 p 与 1/V 的关系图像，得出结论",
+      "用手紧握空气柱部分并快速推动柱塞"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "explain": "先保证气密性，再封闭气体、读初始值，然后缓慢改变体积多次测量，最后作图。手握空气柱并快速推动会使气体温度升高，破坏等温条件。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "探究气体等温变化的规律时，测得多组数据，作出 $p-\\dfrac1V$ 图像如图，图线过原点。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 不直接作 $p-V$ 图，而作 $p-\\dfrac1V$ 图，主要是因为",
+       "choices": [
+        "数据点会更多",
+        "直线比曲线容易判断关系",
+        "可以消除读数误差",
+        "可以不控制温度"
+       ],
+       "answer": 1,
+       "explain": "双曲线很难凭眼睛与别的曲线区分，而过原点的直线一眼就能判断正比关系。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 由图线斜率得 $pV=$ ____ J",
+       "answer": "2.0",
+       "verify": "2.0*10^5/0.10*10^-6",
+       "explain": "斜率 $k=\\dfrac{2.0\\times10^5\\ \\mathrm{Pa}}{0.10\\ \\mathrm{mL^{-1}}}=2.0\\times10^6\\ \\mathrm{Pa\\cdot mL}$，$1\\ \\mathrm{mL}=10^{-6}\\ \\mathrm{m^3}$，所以 $pV=2.0\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若用同一份气体，在更高的恒定温度下重做实验，图线的斜率将",
+       "choices": [
+        "变大",
+        "变小",
+        "不变",
+        "无法判断"
+       ],
+       "answer": 0,
+       "explain": "斜率等于 $pV$。同一份气体温度越高，$pV$ 越大，斜率越大。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"60\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"60\" y1=\"162\" x2=\"60\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M60 10 L56.4 18 L63.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">V⁻¹/mL⁻¹</text><text x=\"67\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">p/10⁵ Pa</text><text x=\"52\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"151.67\" y1=\"162\" x2=\"151.67\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"151.67\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0.05</text><line x1=\"243.33\" y1=\"162\" x2=\"243.33\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"243.33\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0.10</text><line x1=\"60\" y1=\"103.67\" x2=\"64\" y2=\"103.67\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"54\" y=\"108.67\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">1.0</text><line x1=\"60\" y1=\"45.33\" x2=\"64\" y2=\"45.33\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"54\" y=\"50.33\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">2.0</text><line x1=\"60\" y1=\"45.33\" x2=\"243.33\" y2=\"45.33\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"243.33\" y1=\"45.33\" x2=\"243.33\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M60 162 L151.67 103.67 L270.83 27.83\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"151.67\" cy=\"103.67\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"174.58\" cy=\"89.08\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"190.9\" cy=\"78.7\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"212.72\" cy=\"64.82\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"243.33\" cy=\"45.33\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "$p-\\dfrac1V$ 图是过原点的直线，说明 $p$ 与 $V$ 成反比；斜率就是 $pV$，由气体的多少和温度决定。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "图中Ⅰ、Ⅱ是同一份气体在两个不同温度下的等温线，a、b 在Ⅰ上，c 在Ⅱ上。下列说法正确的是",
+     "choices": [
+      "气体在状态 a 的温度比状态 b 高",
+      "气体在状态 b 的分子平均动能比状态 c 大",
+      "从 a 沿Ⅰ变到 b，气体的压强与体积的乘积变小",
+      "气体在状态 c 的温度比状态 a 高"
+     ],
+     "answer": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 10 L46.4 18 L53.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"180\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">V</text><text x=\"57\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">p</text><text x=\"42\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><path d=\"M77.6 32.37 L84.09 57.05 L90.58 73.84 L97.07 86 L103.56 95.21 L110.06 102.43 L116.55 108.24 L123.04 113.01 L129.53 117.01 L136.02 120.41 L142.51 123.33 L149 125.86 L155.49 128.09 L161.98 130.05 L168.48 131.8 L174.97 133.37 L181.46 134.78 L187.95 136.06 L194.44 137.23 L200.93 138.3 L207.42 139.27 L213.91 140.17 L220.4 141 L226.9 141.77 L233.39 142.49 L239.88 143.16 L246.37 143.78 L252.86 144.36 L259.35 144.91 L265.84 145.42 L272.33 145.91\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M111.33 30.75 L116.7 41.31 L122.07 50.3 L127.43 58.04 L132.8 64.78 L138.17 70.7 L143.53 75.93 L148.9 80.6 L154.27 84.79 L159.63 88.57 L165 92 L170.37 95.12 L175.73 97.98 L181.1 100.6 L186.47 103.01 L191.83 105.24 L197.2 107.31 L202.57 109.24 L207.93 111.03 L213.3 112.7 L218.67 114.27 L224.03 115.74 L229.4 117.13 L234.77 118.43 L240.13 119.66 L245.5 120.82 L250.87 121.92 L256.23 122.97 L261.6 123.96 L266.97 124.9 L272.33 125.79\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"88.33\" cy=\"68.67\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"95.33\" y=\"64.67\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a</text><circle cx=\"203.33\" cy=\"138.67\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"207.33\" y=\"130.67\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><circle cx=\"165\" cy=\"92\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"170\" y=\"85\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">c</text><text x=\"284.33\" y=\"149.91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Ⅰ</text><text x=\"284.33\" y=\"129.79\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Ⅱ</text></svg>",
+     "explain": "同一份气体，$pV$ 越大温度越高，离原点远的等温线温度高，所以 $T_c>T_a=T_b$。沿同一条等温线变化时 $pV$ 不变，分子平均动能也不变。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "水底 $30\\ \\mathrm{m}$ 深处冒出一个气泡，上升过程中水温不变、气泡内气体质量不变。大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。气泡体积变为水底时的 2 倍时，它离水面的深度为 ____ m",
+     "answer": "10",
+     "verify": "(4.0*10^5/2-1.0*10^5)/(1.0*10^3*10)",
+     "explain": "水底压强 $p_1=p_0+\\rho gh=4.0\\times10^5\\ \\mathrm{Pa}$。体积加倍，压强减半为 $2.0\\times10^5\\ \\mathrm{Pa}$，$\\rho gh_2=1.0\\times10^5\\ \\mathrm{Pa}$，$h_2=10\\ \\mathrm{m}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "stem": "某同学用注射器和压强传感器做等温实验，忽略了注射器与传感器之间软管内的气体。注射器读数为 $20.0\\ \\mathrm{mL}$ 时压强为 $1.00\\times10^5\\ \\mathrm{Pa}$，读数为 $9.5\\ \\mathrm{mL}$ 时压强为 $2.00\\times10^5\\ \\mathrm{Pa}$。若温度不变、不漏气，软管的容积为 ____ mL",
+     "answer": "1.0",
+     "verify": "(1.00*20.0-2.00*9.5)/(2.00-1.00)",
+     "explain": "气体的真实体积是读数加软管容积 $V_0$：$1.00(20.0+V_0)=2.00(9.5+V_0)$，解得 $V_0=1.0\\ \\mathrm{mL}$。体积越小，漏掉的 $V_0$ 影响越大。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "某同学做气体等温实验，得到的 $p-\\dfrac1V$ 图线如图中实线，体积较小时图线向下偏离直线。可能的原因是",
+     "choices": [
+      "推动柱塞过快，气体温度升高",
+      "柱塞与筒壁间有少量气体漏出",
+      "实验中用手握住了注射器",
+      "实验过程中室温逐渐升高"
+     ],
+     "answer": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 10 L46.4 18 L53.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"180\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">V⁻¹</text><text x=\"57\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">p</text><text x=\"42\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><path d=\"M50 162 L264.67 31.33\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M50 162 L165 92 L195.67 75.67 L226.33 64 L260.83 57\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"107.5\" cy=\"127\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"138.17\" cy=\"108.33\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"92\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"195.67\" cy=\"75.67\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"226.33\" cy=\"64\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"260.83\" cy=\"57\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "图线上某点与原点连线的斜率等于 $pV$。实线下偏说明 $pV$ 变小，可能是气体质量减少（漏气）或温度降低。推得过快、手握、室温升高都使温度升高，图线应向上偏。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "stem": "（多选）一种简易测深器是一根上端封闭、下端开口的均匀细管。在水面处管内充满 $1.0\\times10^5\\ \\mathrm{Pa}$ 的空气，把它竖直沉到某深度，水进入管长的 $\\dfrac34$。水温不变，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$，管长远小于水深。下列说法正确的是",
+     "choices": [
+      "管内空气的压强为 $4.0\\times10^5\\ \\mathrm{Pa}$",
+      "测深器所在的深度约为 $30\\ \\mathrm{m}$",
+      "管内空气分子的平均动能变大了",
+      "若再沉到两倍深处，水进入管长的 $\\dfrac67$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "空气柱剩 $\\dfrac14$，压强变为 4 倍，$\\rho gh=3.0\\times10^5\\ \\mathrm{Pa}$，$h=30\\ \\mathrm{m}$。沉到 $60\\ \\mathrm{m}$ 时压强为 $7.0\\times10^5\\ \\mathrm{Pa}$，空气柱剩 $\\dfrac17$，水进入 $\\dfrac67$。温度不变，分子平均动能不变。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "汽缸内封有体积 ${V1:d}\\ \\mathrm{L}$、压强 ${p1:d}\\times10^5\\ \\mathrm{Pa}$ 的气体，等温变化到体积 ${V2:d}\\ \\mathrm{L}$，压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+     "vars": {
+      "V1": {
+       "choose": [
+        2,
+        3,
+        4,
+        6
+       ]
+      },
+      "V2": {
+       "choose": [
+        1,
+        2.5,
+        4,
+        5,
+        8
+       ]
+      },
+      "p1": {
+       "choose": [
+        1,
+        1.5,
+        2
+       ]
+      }
+     },
+     "let": {
+      "p2": "p1*V1/V2"
+     },
+     "where": "V1!=V2",
+     "answer": "p2",
+     "difficulty": 1,
+     "explain": "$p_1V_1=p_2V_2$，$p_2=\\dfrac{{p1:d}\\times{V1:d}}{{V2:d}}\\times10^5\\ \\mathrm{Pa}={p2:d}\\times10^5\\ \\mathrm{Pa}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "湖底冒出一个气泡，升到水面时体积变为原来的 {k:d} 倍。温度不变，大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。湖水深 ____ m",
+     "vars": {
+      "k": {
+       "choose": [
+        1.5,
+        1.8,
+        2,
+        2.2,
+        2.5,
+        3,
+        3.5,
+        4
+       ]
+      }
+     },
+     "let": {
+      "h": "(k-1)*10"
+     },
+     "answer": "h",
+     "difficulty": 2,
+     "explain": "等温变化，湖底压强是水面的 {k:d} 倍：$p_0+\\rho gh={k:d}p_0$，得 $h={h:d}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "开口向上的竖直汽缸导热良好，用面积 $10\\ \\mathrm{cm^2}$ 的轻活塞封住高 ${h:d}\\ \\mathrm{cm}$ 的空气柱，大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$。在活塞上缓慢放上质量 ${m:d}\\ \\mathrm{kg}$ 的重物，不计摩擦，$g$ 取 $10\\ \\mathrm{m/s^2}$。稳定后空气柱高 ____ cm",
+     "vars": {
+      "h": {
+       "choose": [
+        16,
+        20,
+        24,
+        32,
+        40
+       ]
+      },
+      "m": {
+       "choose": [
+        2.5,
+        6,
+        10
+       ]
+      }
+     },
+     "let": {
+      "p": "1+m/10",
+      "h2": "h/p"
+     },
+     "answer": "h2",
+     "difficulty": 2,
+     "explain": "放上重物后 $p_2=p_0+\\dfrac{mg}{S}={p:d}\\times10^5\\ \\mathrm{Pa}$，等温变化 $p_0hS=p_2h_2S$，$h_2={h2:d}\\ \\mathrm{cm}$。"
+    }
+   ]
+  },
+  {
+   "id": "phcc02p03",
+   "title": "气体的等压变化和等容变化",
+   "prereq": [
+    "phcc02p02"
+   ],
+   "keywords": [
+    "查理定律 盖-吕萨克定律",
+    "气体等压变化 等容变化",
+    "理想气体状态方程"
+   ],
+   "lesson": "夏天的车胎更硬，热气球受热能升空，都是温度在改变气体。固定体积或固定压强，规律都很简单，前提是用**热力学温度**。\n\n**等容变化（查理定律）**：质量、体积不变，压强与热力学温度成正比：$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$。温度高，分子平均动能大，撞壁更猛也更频繁。\n\n**等压变化（盖-吕萨克定律）**：质量、压强不变，体积与热力学温度成正比：$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$。温度高了还要保持压强不变，分子就得稀疏一些。\n\n**理想气体状态方程**：一定质量的理想气体，$\\dfrac{pV}{T}=C$，即\n\n$$\\frac{p_1V_1}{T_1}=\\frac{p_2V_2}{T_2}$$\n\n不计分子大小和分子间作用力的气体叫理想气体。实际气体在压强不太大、温度不太低时可以这样处理。\n\n**图像**：$p-T$ 图的等容线、$V-T$ 图的等压线，延长后都过原点。$p-T$ 图上斜率越大体积越小，$V-T$ 图上斜率越大压强越小。\n\n**例** 汽车停在室外，$7\\ ^\\circ\\mathrm{C}$ 时轮胎内气体压强为 $2.8\\times10^5\\ \\mathrm{Pa}$。行驶后胎内温度升到 $47\\ ^\\circ\\mathrm{C}$，胎的容积变化不计，压强变为多大？\n\n解：$T_1=280\\ \\mathrm{K}$，$T_2=320\\ \\mathrm{K}$。体积、质量不变，由 $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ 得\n$p_2=\\dfrac{320}{280}\\times2.8\\times10^5\\ \\mathrm{Pa}=3.2\\times10^5\\ \\mathrm{Pa}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：加热气体，活塞怎么走",
+     "body": "拖动温度，气体压强保持不变。你会看到：温度升高，分子运动加快，活塞被推开，状态点沿着一条指向原点的直线移动；热力学温度变为 1.5 倍，体积也变为 1.5 倍。因为分子撞得更猛，要让压强不变，只能让分子稀疏一些。结论：压强不变时，$V$ 与 $T$ 成正比，这里的 $T$ 必须是热力学温度。",
+     "explore": {
+      "kind": "gas",
+      "mode": "p",
+      "p": 1,
+      "V": 2,
+      "T": 300
+     },
+     "check": {
+      "type": "fill",
+      "stem": "压强不变，气体从 $300\\ \\mathrm{K}$ 加热到 $450\\ \\mathrm{K}$，体积由 $2\\ \\mathrm{L}$ 变为 ____ L",
+      "answer": "3",
+      "verify": "2*450/300",
+      "explain": "等压变化 $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$，$V_2=2\\times\\dfrac{450}{300}\\ \\mathrm{L}=3\\ \\mathrm{L}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：摄氏温度直接成比例",
+     "body": "密闭钢瓶内气体 $27\\ ^\\circ\\mathrm{C}$ 时压强为 $6.0\\times10^6\\ \\mathrm{Pa}$，搬到太阳下升到 $54\\ ^\\circ\\mathrm{C}$，压强多大？\n\n有人写：温度变为 2 倍，压强变为 $1.2\\times10^7\\ \\mathrm{Pa}$。如果真这样，钢瓶早就不安全了。\n\n错在 $\\dfrac{p}{T}=C$ 里的 $T$ 是热力学温度。正确的写法：$T_1=300\\ \\mathrm{K}$，$T_2=327\\ \\mathrm{K}$，$p_2=\\dfrac{327}{300}\\times6.0\\times10^6\\ \\mathrm{Pa}=6.54\\times10^6\\ \\mathrm{Pa}$，只增大了 $9\\%$。\n\n避免的办法：列方程前先单独写一行“$T_1=\\cdots\\ \\mathrm{K}$，$T_2=\\cdots\\ \\mathrm{K}$”。另外 $p-t$（℃）图上的等容线不过原点，它与横轴交在 $-273\\ ^\\circ\\mathrm{C}$ 处，别把它当正比图线。",
+     "check": {
+      "type": "choice",
+      "stem": "一定质量的气体体积不变，温度由 $0\\ ^\\circ\\mathrm{C}$ 升高到 $273\\ ^\\circ\\mathrm{C}$，压强变为原来的",
+      "choices": [
+       "1 倍，基本不变",
+       "2 倍",
+       "273 倍",
+       "无法比较"
+      ],
+      "answer": 1,
+      "explain": "$T_1=273\\ \\mathrm{K}$，$T_2=546\\ \\mathrm{K}$，热力学温度变为 2 倍，等容时压强也变为 2 倍。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "讲透：两个定律怎样拼成状态方程",
+     "body": "气体从状态 $(p_1,V_1,T_1)$ 变到 $(p_2,V_2,T_2)$，三个量都变了，怎么办？因为结果只由初、末状态决定，可以设计一条好算的路。\n\n第一步，保持温度 $T_1$ 不变，把体积变到 $V_2$，压强变为 $p'$：$p_1V_1=p'V_2$，得 $p'=\\dfrac{p_1V_1}{V_2}$。\n\n第二步，保持体积 $V_2$ 不变，把温度变到 $T_2$：$\\dfrac{p'}{T_1}=\\dfrac{p_2}{T_2}$。\n\n代入消去 $p'$，得 $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$。\n\n$T$、$V$、$p$ 中哪个不变，就约掉哪个，三个实验定律都是它的特例。右边的常量 $C$ 只与气体的种类和质量有关，严格说与物质的量成正比：$pV=nRT$。所以漏气、充气时不能直接套用，要先把质量固定下来。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "fill",
+     "stem": "汽缸中气体温度为 $27\\ ^\\circ\\mathrm{C}$ 时体积为 $3.0\\ \\mathrm{L}$，保持压强不变，加热到 $127\\ ^\\circ\\mathrm{C}$，体积变为 ____ L（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "4.0",
+     "verify": "3.0*(127+273)/(27+273)",
+     "explain": "等压变化，$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$，$V_2=3.0\\times\\dfrac{400}{300}\\ \\mathrm{L}=4.0\\ \\mathrm{L}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "充有少量气体的灯泡密封良好，通电发光后灯泡内气体压强增大，从微观上看是因为",
+     "choices": [
+      "气体分子的数密度增大了",
+      "每个分子的速率都增大了",
+      "分子撞击器壁更频繁、更有力",
+      "气体分子之间的斥力增大了"
+     ],
+     "answer": 2,
+     "explain": "体积和质量都不变，分子数密度不变。温度升高，分子平均动能增大，平均每次撞击的作用更大，单位时间内撞击次数也更多，压强增大。并不是每个分子都变快。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "一定质量的理想气体做等容变化，判断下列说法是否正确。",
+     "statements": [
+      "压强与热力学温度成正比",
+      "压强与摄氏温度成正比",
+      "温度每升高 $1\\ ^\\circ\\mathrm{C}$，压强的增加量相同"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "等容时 $p=CT=C(t+273)$，$p$ 与 $T$ 成正比，与 $t$ 是一次函数关系但不成正比。由于是直线关系，每升高 $1\\ ^\\circ\\mathrm{C}$ 压强增量相同。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "一定质量的理想气体经历 a→b→c 的过程，$V-T$ 图像如图，ab 的反向延长线过原点。三个状态的压强关系是",
+     "choices": [
+      "$p_a=p_b$，$p_c=2p_b$",
+      "$p_a=p_b$，$p_c=\\dfrac12p_b$",
+      "$p_b=2p_a$，$p_c=p_b$",
+      "$p_b=2p_a$，$p_c=2p_b$"
+     ],
+     "answer": 0,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 10 L46.4 18 L53.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">T/K</text><text x=\"57\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">V/L</text><text x=\"42\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"142\" y1=\"162\" x2=\"142\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"142\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">200</text><line x1=\"234\" y1=\"162\" x2=\"234\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"234\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">400</text><line x1=\"50\" y1=\"106\" x2=\"54\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"111\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"50\" y1=\"50\" x2=\"54\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"55\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"50\" y1=\"106\" x2=\"142\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"142\" y1=\"106\" x2=\"142\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"50\" x2=\"234\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"234\" y1=\"50\" x2=\"234\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M50 162 L142 106\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"142\" y1=\"106\" x2=\"234\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M192.6 75.2 L183.89 76.28 L187.64 82.43Z\" fill=\"#1d2320\"/><line x1=\"234\" y1=\"50\" x2=\"234\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M234 80.8 L237.6 72.8 L230.4 72.8Z\" fill=\"#1d2320\"/><circle cx=\"142\" cy=\"106\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"136\" y=\"99\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">a</text><circle cx=\"234\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"242\" y=\"44\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><circle cx=\"234\" cy=\"106\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"242\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">c</text></svg>",
+     "explain": "ab 在过原点的直线上，是等压过程，$p_a=p_b$。b→c 温度不变，体积从 $4\\ \\mathrm{L}$ 减到 $2\\ \\mathrm{L}$，压强加倍，$p_c=2p_b$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "answerKind": "tuple",
+     "stem": "一台冰柜的门关上时，柜内是 $27\\ ^\\circ\\mathrm{C}$、压强等于大气压 $1.0\\times10^5\\ \\mathrm{Pa}$ 的空气。若密封完全不漏气，柜内降到 $-18\\ ^\\circ\\mathrm{C}$ 时，柜内空气压强为 ____ $\\times10^5\\ \\mathrm{Pa}$；门的面积为 $0.50\\ \\mathrm{m^2}$，此时门内外两侧气体的压力差为 ____ N（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "0.85,7500",
+     "verify": [
+      "255/300",
+      "(1-255/300)*10^5*0.5"
+     ],
+     "explain": "等容变化，$p_2=\\dfrac{255}{300}\\times1.0\\times10^5\\ \\mathrm{Pa}=8.5\\times10^4\\ \\mathrm{Pa}$。压力差 $\\Delta F=(p_0-p_2)S=1.5\\times10^4\\times0.50\\ \\mathrm{N}=7500\\ \\mathrm{N}$。实际冰柜留有平衡气孔，就是为了避免门打不开。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "如图，用烧瓶和细玻璃管自制温度计。水银滴封住瓶内空气，瓶和管竖直部分及水平管前 $10\\ \\mathrm{cm}$ 内的空气总体积为 $150\\ \\mathrm{cm^3}$，此时温度为 $27\\ ^\\circ\\mathrm{C}$。水平管内横截面积为 $0.50\\ \\mathrm{cm^2}$，水银滴右侧还有 $20\\ \\mathrm{cm}$ 长的管。大气压不变，水银滴长度不计，这支温度计能测的最高温度为 ____ ℃（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "answer": "47",
+     "verify": "(150+0.5*20)/150*300-273",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M118 92 L100 92 L100 96 L88 110 L70 170 L74 178 L146 178 L150 170 L132 110 L120 96 L120 92\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"102\" y=\"78\" width=\"16\" height=\"20\" fill=\"#c9cfcb\"/><rect x=\"102\" y=\"78\" width=\"16\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">空气</text><path d=\"M107 112 L107 46 L290 46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M113 112 L113 52 L290 52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"107.8\" y=\"46.8\" width=\"4.4\" height=\"60\" fill=\"#eef3f0\"/><rect x=\"107.8\" y=\"46.8\" width=\"60\" height=\"4.4\" fill=\"#eef3f0\"/><rect x=\"168\" y=\"46.4\" width=\"9\" height=\"5.2\" fill=\"#1d2320\"/><text x=\"172\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水银滴</text><line x1=\"110\" y1=\"66\" x2=\"172\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M172 66 L166 63.3 L166 68.7Z\" fill=\"#1d2320\"/><path d=\"M110 66 L116 68.7 L116 63.3Z\" fill=\"#1d2320\"/><text x=\"148\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">10 cm</text><line x1=\"172\" y1=\"66\" x2=\"290\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M290 66 L284 63.3 L284 68.7Z\" fill=\"#1d2320\"/><path d=\"M172 66 L178 68.7 L178 63.3Z\" fill=\"#1d2320\"/><text x=\"232\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 cm</text></svg>",
+     "explain": "水平管中水银滴两侧压强相等，瓶内气体做等压变化。水银滴到管口时 $V_2=(150+0.50\\times20)\\ \\mathrm{cm^3}=160\\ \\mathrm{cm^3}$，$T_2=\\dfrac{160}{150}\\times300\\ \\mathrm{K}=320\\ \\mathrm{K}$，即 $47\\ ^\\circ\\mathrm{C}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）一定质量的理想气体经历 a→b→c→a 的循环，$p-T$ 图像如图，ab 的反向延长线过原点。下列说法正确的是",
+     "choices": [
+      "a→b 过程中气体的体积不变",
+      "b→c 过程中气体的体积减小到原来的一半",
+      "c→a 过程中气体分子的平均动能减小",
+      "c→a 过程中气体分子的数密度减小"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"162\" x2=\"300\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M300 162 L292 158.4 L292 165.6Z\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"162\" x2=\"55\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M55 10 L51.4 18 L58.6 18Z\" fill=\"#1d2320\"/><text x=\"297\" y=\"196\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">T/K</text><text x=\"62\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">p/10⁵ Pa</text><text x=\"47\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"150.83\" y1=\"162\" x2=\"150.83\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150.83\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">300</text><line x1=\"246.67\" y1=\"162\" x2=\"246.67\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"246.67\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">600</text><line x1=\"55\" y1=\"108.15\" x2=\"59\" y2=\"108.15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"113.15\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">1.0</text><line x1=\"55\" y1=\"54.31\" x2=\"59\" y2=\"54.31\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"59.31\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">2.0</text><path d=\"M55 162 L150.83 108.15\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"54.31\" x2=\"150.83\" y2=\"54.31\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"150.83\" y1=\"54.31\" x2=\"150.83\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"246.67\" y1=\"54.31\" x2=\"246.67\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"108.15\" x2=\"150.83\" y2=\"108.15\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"150.83\" y1=\"108.15\" x2=\"246.67\" y2=\"54.31\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M203.54 78.54 L194.8 79.32 L198.33 85.6Z\" fill=\"#1d2320\"/><line x1=\"246.67\" y1=\"54.31\" x2=\"150.83\" y2=\"54.31\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M193.96 54.31 L201.96 57.91 L201.96 50.71Z\" fill=\"#1d2320\"/><line x1=\"150.83\" y1=\"54.31\" x2=\"150.83\" y2=\"108.15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M150.83 83.92 L154.43 75.92 L147.23 75.92Z\" fill=\"#1d2320\"/><circle cx=\"150.83\" cy=\"108.15\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"158.83\" y=\"120.15\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a</text><circle cx=\"246.67\" cy=\"54.31\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"254.67\" y=\"48.31\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><circle cx=\"150.83\" cy=\"54.31\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"144.83\" y=\"47.31\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">c</text></svg>",
+     "explain": "ab 过原点，是等容过程。b→c 压强不变，温度由 600 K 降到 300 K，体积减半。c→a 温度不变，平均动能不变；压强减半，体积加倍，分子数密度减小。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图，竖直汽缸内用质量 $m=5.0\\ \\mathrm{kg}$、面积 $S=50\\ \\mathrm{cm^2}$ 的活塞封住一段空气柱，柱高 $20\\ \\mathrm{cm}$，温度为 $300\\ \\mathrm{K}$。活塞上方 $5\\ \\mathrm{cm}$ 处有卡环。大气压 $p_0=1.0\\times10^5\\ \\mathrm{Pa}$，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计摩擦。现缓慢加热气体。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 加热前气体压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "1.1",
+       "verify": "(1.0*10^5+5*10/(50*10^-4))/10^5",
+       "explain": "活塞平衡：$p_1=p_0+\\dfrac{mg}{S}=1.0\\times10^5\\ \\mathrm{Pa}+\\dfrac{50}{50\\times10^{-4}}\\ \\mathrm{Pa}=1.1\\times10^5\\ \\mathrm{Pa}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 活塞刚碰到卡环时，气体温度为 ____ K",
+       "answer": "375",
+       "verify": "300*25/20",
+       "explain": "碰到卡环前是等压过程，$T_2=\\dfrac{25}{20}\\times300\\ \\mathrm{K}=375\\ \\mathrm{K}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 继续加热到 $450\\ \\mathrm{K}$，气体压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "1.32",
+       "verify": "1.1*450/375",
+       "explain": "碰到卡环后体积不变，$p_3=\\dfrac{450}{375}\\times1.1\\times10^5\\ \\mathrm{Pa}=1.32\\times10^5\\ \\mathrm{Pa}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"80\" width=\"90\" height=\"90\" fill=\"#eef3f0\"/><rect x=\"110\" y=\"70\" width=\"90\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M110 30 L110 170 L200 170 L200 30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"100\" y1=\"170\" x2=\"210\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"112\" y=\"38.5\" width=\"12\" height=\"9\" fill=\"#1d2320\"/><rect x=\"186\" y=\"38.5\" width=\"12\" height=\"9\" fill=\"#1d2320\"/><text x=\"208\" y=\"48\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">卡环</text><text x=\"155\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体</text><line x1=\"200\" y1=\"70\" x2=\"240\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"80\" x2=\"232\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M232 170 L234.7 164 L229.3 164Z\" fill=\"#1d2320\"/><path d=\"M232 80 L229.3 86 L234.7 86Z\" fill=\"#1d2320\"/><line x1=\"200\" y1=\"80\" x2=\"240\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"240\" y=\"130\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">20 cm</text><line x1=\"82\" y1=\"47.5\" x2=\"82\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M82 70 L84.7 64 L79.3 64Z\" fill=\"#1d2320\"/><path d=\"M82 47.5 L79.3 53.5 L84.7 53.5Z\" fill=\"#1d2320\"/><line x1=\"76\" y1=\"70\" x2=\"110\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"47.5\" x2=\"110\" y2=\"47.5\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"72\" y=\"64\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">5 cm</text></svg>",
+     "explain": "先判断活塞能不能动：能自由移动时压强不变，被卡住后体积不变。分段用等压、等容规律。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "一只探空气球在地面充入 $3.0\\ \\mathrm{m^3}$ 氦气，压强为 $1.0\\times10^5\\ \\mathrm{Pa}$，温度为 $300\\ \\mathrm{K}$。升到约 $12\\ \\mathrm{km}$ 高处时，球内压强为 $2.0\\times10^4\\ \\mathrm{Pa}$，温度为 $216\\ \\mathrm{K}$。此时氦气体积为 ____ $\\mathrm{m^3}$",
+     "answer": "10.8",
+     "verify": "1.0*10^5*3.0/300*216/(2.0*10^4)",
+     "explain": "三个量都变，用 $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$：$V_2=\\dfrac{1.0\\times10^5}{2.0\\times10^4}\\times\\dfrac{216}{300}\\times3.0\\ \\mathrm{m^3}=10.8\\ \\mathrm{m^3}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "ρ_0",
+      "T_0",
+      "V",
+      "m"
+     ],
+     "stem": "热气球下端开口，球内体积 $V$ 不变，内外压强始终相等。外界空气密度为 $\\rho_0$、热力学温度为 $T_0$，除球内空气外，气球和载荷的总质量为 $m$。球内空气至少加热到 $T=$ ____（用 $\\rho_0$、$T_0$、$V$、$m$ 表示）时气球才能离地",
+     "answer": "ρ_0*V*T_0/(ρ_0*V-m)",
+     "explain": "压强相同时，空气密度与热力学温度成反比：$\\rho T=\\rho_0T_0$。刚离地时浮力等于总重：$\\rho_0gV=\\rho gV+mg$，得 $\\rho=\\rho_0-\\dfrac mV$，代入得 $T=\\dfrac{\\rho_0VT_0}{\\rho_0V-m}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "钢瓶中气体温度为 ${t1:d}\\ ^\\circ\\mathrm{C}$ 时压强为 ${p1:d}\\times10^6\\ \\mathrm{Pa}$。温度变为 ${t2:d}\\ ^\\circ\\mathrm{C}$，不计钢瓶容积变化，压强为 ____ $\\times10^6\\ \\mathrm{Pa}$（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "vars": {
+      "t1": {
+       "choose": [
+        27
+       ]
+      },
+      "t2": {
+       "choose": [
+        -23,
+        -3,
+        7,
+        17,
+        37,
+        47,
+        57
+       ]
+      },
+      "p1": {
+       "choose": [
+        3,
+        6,
+        9,
+        12,
+        15
+       ]
+      }
+     },
+     "let": {
+      "T1": "t1+273",
+      "T2": "t2+273",
+      "p2": "p1*T2/T1"
+     },
+     "answer": "p2",
+     "difficulty": 1,
+     "explain": "等容变化，$p_2=\\dfrac{T_2}{T_1}p_1=\\dfrac{{T2:d}}{{T1:d}}\\times{p1:d}\\times10^6\\ \\mathrm{Pa}={p2:d}\\times10^6\\ \\mathrm{Pa}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "开口向上的汽缸用轻活塞封住气体，初温 ${t1:d}\\ ^\\circ\\mathrm{C}$，气柱高 ${h1:d}\\ \\mathrm{cm}$。缓慢加热，气柱高度变为 ${h2:d}\\ \\mathrm{cm}$，不计摩擦，气体温度变为 ____ ℃（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "vars": {
+      "t1": {
+       "choose": [
+        7,
+        27,
+        47
+       ]
+      },
+      "h1": {
+       "choose": [
+        20,
+        25,
+        40
+       ]
+      },
+      "k": {
+       "choose": [
+        1.1,
+        1.2,
+        1.4
+       ]
+      }
+     },
+     "let": {
+      "h2": "h1*k",
+      "T2": "(t1+273)*k",
+      "t2": "T2-273"
+     },
+     "answer": "t2",
+     "difficulty": 2,
+     "explain": "活塞能自由移动，气体等压变化：$T_2=\\dfrac{h_2}{h_1}T_1={T2:d}\\ \\mathrm{K}$，即 ${t2:d}\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "空压机把 $300\\ \\mathrm{K}$、$1.0\\times10^5\\ \\mathrm{Pa}$ 的空气 ${V1:d}\\ \\mathrm{L}$ 压缩到 ${V2:d}\\ \\mathrm{L}$，温度升到 ${T2:d}\\ \\mathrm{K}$，压强变为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+     "vars": {
+      "V2": {
+       "choose": [
+        1,
+        2,
+        4
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        4,
+        5
+       ]
+      },
+      "T2": {
+       "choose": [
+        330,
+        360,
+        390,
+        420
+       ]
+      }
+     },
+     "let": {
+      "V1": "V2*k",
+      "p": "k*T2/300"
+     },
+     "answer": "p",
+     "difficulty": 2,
+     "explain": "由 $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$，$p_2=\\dfrac{{V1:d}}{{V2:d}}\\times\\dfrac{{T2:d}}{300}\\times10^5\\ \\mathrm{Pa}={p:d}\\times10^5\\ \\mathrm{Pa}$。"
+    }
+   ]
+  },
+  {
+   "id": "phcc02p04",
+   "title": "固体",
+   "prereq": [
+    "phcc02p01"
+   ],
+   "keywords": [
+    "晶体和非晶体",
+    "单晶体 各向异性",
+    "晶体的微观结构"
+   ],
+   "lesson": "食盐、雪花、玻璃都是固体，性质却差别很大。区别在于内部微粒的排列。\n\n**晶体**有确定的熔点，熔化时吸热但温度不变；**非晶体**没有确定的熔点，加热时逐渐变软。\n\n晶体又分两种：\n- **单晶体**：整块是一个晶体，如水晶、雪花、单晶硅。有天然的规则外形；某些物理性质（导热、导电、透光等）沿不同方向不同，叫**各向异性**。\n- **多晶体**：由许多取向杂乱的小晶粒组成，如各种金属块。没有规则外形，整体表现为**各向同性**，但仍有确定的熔点。\n\n非晶体（玻璃、松香、沥青、橡胶）没有规则外形，也是各向同性。\n\n**微观结构**：晶体中的微粒按一定规律在空间周期性排列，在平衡位置附近振动。同种微粒排列不同，可以形成不同晶体，如金刚石和石墨。晶体与非晶体在一定条件下可以转化，如水晶熔化后快速冷却成为石英玻璃。\n\n**例** 一块固体没有规则外形，测得它沿各方向导热相同。能否断定它是非晶体？怎样进一步判断？\n\n解：不能。多晶体也没有规则外形，也表现为各向同性。\n要区分，应缓慢加热并记录温度：若熔化时有一段时间温度保持不变，说明有确定熔点，是多晶体；若温度一直上升、逐渐变软，则是非晶体。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：熔化时热量去哪儿了",
+     "body": "拖动时间，同时看曲线和微粒。你会看到：固体阶段温度上升，微粒在原位振动得更剧烈；到熔点后曲线变平，加热没停，温度却不升，整齐的排列一点点散开。因为这时吸收的热量用来拆散规则结构、增加分子势能，而平均动能不变。全部熔化后温度才继续上升。结论：有一段水平的平台、有确定熔点的固体是晶体。",
+     "explore": {
+      "kind": "heat",
+      "mode": "melt"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "晶体在熔化过程中不断吸热，温度保持不变，这期间",
+      "choices": [
+       "分子平均动能增大，分子势能不变",
+       "分子平均动能不变，分子势能增大",
+       "分子平均动能和分子势能都不变",
+       "分子平均动能减小，分子势能增大"
+      ],
+      "answer": 1,
+      "explain": "温度不变说明分子平均动能不变；吸收的热量用来破坏规则排列，分子势能增大，所以内能增大。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：各向同性就是非晶体吗",
+     "body": "题目说“某固体各个方向导电性能相同”，有人立刻答：它是非晶体。\n\n错在把“晶体”和“单晶体”混在一起。各向异性只属于**单晶体**。铜、铁是多晶体，内部小晶粒的取向杂乱，各方向平均下来就相同了，所以铜丝、铁块表现为各向同性，但它们有确定的熔点，是晶体。\n\n反过来推才可靠：\n- 表现出各向异性 → 一定是单晶体，一定是晶体；\n- 有确定熔点 → 一定是晶体，单晶、多晶都可能；\n- 各向同性、无规则外形 → 多晶体或非晶体，还要看熔点。\n\n外形也会骗人：把玻璃磨成漂亮的棱柱，它仍是非晶体；把水晶敲碎，每一粒仍是晶体。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下列推理是否正确。",
+      "statements": [
+       "铜块各方向导电性相同，所以铜不是晶体",
+       "某固体有确定的熔点，所以它是晶体",
+       "把玻璃切割成正六棱柱，它就成了晶体"
+      ],
+      "answer": [
+       false,
+       true,
+       false
+      ],
+      "explain": "铜是多晶体，整体各向同性。确定的熔点是晶体的标志。加工出来的外形不改变内部微粒的排列，玻璃仍是非晶体。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "一块硅怎样变成芯片",
+     "body": "芯片的底片是一整块**单晶硅**。工厂把高纯多晶硅熔化，用一小粒单晶硅作“籽晶”接触液面，一边旋转一边慢慢向上提。液态硅贴着籽晶凝固时，原子照着它的排列一层层接上去，最后长成一根粗大的圆柱形单晶硅棒，再切成薄片。\n\n为什么不直接用多晶硅？多晶硅里有许多晶粒，晶粒之间的边界会阻碍电子运动，不同位置的电学性质也不一致，几纳米尺度的电路做不出来。单晶硅整块排列整齐，性质才均匀可控。\n\n硅片还有各向异性：沿某些方向更容易整齐地断开，工人正是顺着这些方向划片。太阳能电池板上带有“碎花纹”的是多晶硅，颜色均匀的多是单晶硅。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列各组固体都属于晶体的是",
+     "choices": [
+      "食盐、雪花、铁",
+      "玻璃、水晶、铜",
+      "松香、食盐、金刚石",
+      "橡胶、沥青、石英玻璃"
+     ],
+     "answer": 0,
+     "explain": "食盐、雪花是单晶体，铁是多晶体，都有确定的熔点。玻璃、松香、橡胶、沥青、石英玻璃都是非晶体。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "match",
+     "stem": "把固体的类别与它的特点连起来。",
+     "left": [
+      "单晶体",
+      "多晶体",
+      "非晶体"
+     ],
+     "right": [
+      "没有确定的熔点，各向同性",
+      "有确定的熔点，某些性质各向异性",
+      "有确定的熔点，各向同性"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "晶体都有确定的熔点。单晶体内部排列整体一致，表现出各向异性；多晶体由取向杂乱的晶粒组成，和非晶体一样表现为各向同性。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "单晶体的所有物理性质都是各向异性的",
+      "同种元素的原子按不同方式排列，可以形成不同的晶体",
+      "天然水晶熔化后再凝固，有可能变成非晶体"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "单晶体只是某些物理性质各向异性，比如密度就与方向无关。金刚石和石墨都由碳原子构成；水晶熔化后较快冷却成石英玻璃，是非晶体。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "在甲、乙两块薄片上均匀涂上很薄的石蜡，用烧热的针尖接触薄片背面的中心，石蜡熔化的区域如图，甲为圆形，乙为椭圆形。由此可以判断",
+     "choices": [
+      "甲一定是非晶体",
+      "乙一定是单晶体",
+      "甲一定没有确定的熔点",
+      "乙可能是多晶体"
+     ],
+     "answer": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"25\" y=\"30\" width=\"120\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"175\" y=\"30\" width=\"120\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"85\" r=\"30\" fill=\"#d9e6ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><ellipse cx=\"235\" cy=\"85\" rx=\"44\" ry=\"20\" fill=\"#d9e6ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"85\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"235\" cy=\"85\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"85\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"235\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"105\" y1=\"62\" x2=\"140\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"160\" y=\"16\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">熔化的石蜡</text><line x1=\"212\" y1=\"68\" x2=\"180\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "explain": "乙沿不同方向导热性能不同，表现出各向异性，只能是单晶体。甲各方向导热相同，可能是非晶体，也可能是多晶体，不能断定有没有确定的熔点。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）用相同的热源分别给固体 M、N 加热，温度随时间变化的图线如图。下列说法正确的是",
+     "choices": [
+      "M 是晶体，N 是非晶体",
+      "图线水平的一段，M 的内能不变",
+      "M 在图线水平的一段正在熔化",
+      "N 可能是玻璃或松香"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"162\" x2=\"295\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M295 162 L287 158.4 L287 165.6Z\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"162\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 10 L46.4 18 L53.6 18Z\" fill=\"#1d2320\"/><text x=\"292\" y=\"180\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">时间</text><text x=\"57\" y=\"19\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">温度</text><text x=\"42\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><path d=\"M50 148 L107.5 92 L184.17 92 L241.67 36\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 156.4 L107.5 129.8 L165 106 L222.5 83.6 L272.33 61.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"249.67\" y=\"44\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"278.33\" y=\"71.2\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><line x1=\"50\" y1=\"92\" x2=\"107.5\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/></svg>",
+     "explain": "M 的图线有一段水平，说明有确定的熔点，是晶体，这段时间固液共存。此时温度不变但仍在吸热，分子势能增大，内能增大。N 温度一直上升，没有确定熔点，是非晶体。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "把 $0.10\\ \\mathrm{kg}$、$0\\ ^\\circ\\mathrm{C}$ 的冰放在绝热容器中，用功率为 $60\\ \\mathrm{W}$ 的电热丝加热，电热丝放出的热量全部被冰吸收，经 $560\\ \\mathrm{s}$ 冰恰好全部熔化成 $0\\ ^\\circ\\mathrm{C}$ 的水。由此测得 $1\\ \\mathrm{kg}$ 冰熔化需要吸收的热量为 ____ $\\times10^5\\ \\mathrm{J}$",
+     "answer": "3.36",
+     "verify": "60*560/0.10/10^5",
+     "explain": "吸收的热量 $Q=Pt=60\\times560\\ \\mathrm{J}=3.36\\times10^4\\ \\mathrm{J}$，对应 $0.10\\ \\mathrm{kg}$，所以每千克需要 $3.36\\times10^5\\ \\mathrm{J}$。这部分热量增加了分子势能，温度并没有变。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "石墨很软，可以做润滑剂；金刚石极硬，可以切割玻璃。两者都由碳原子组成，性质差别大的原因是",
+     "choices": [
+      "碳原子的质量不同",
+      "碳原子的空间排列不同",
+      "其中一种不是晶体",
+      "碳原子的热运动剧烈程度不同"
+     ],
+     "answer": 1,
+     "explain": "石墨中碳原子成层排列，层与层之间距离大、作用力弱，容易滑动；金刚石中碳原子形成立体网状结构，各方向作用力都很强。两者都是晶体，原子种类相同。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "把某种固体材料切成边长为 $1.0\\ \\mathrm{cm}$ 的正方体样品，如图，先后沿 $x$、$y$ 两个方向在相对的两个面之间加电压，测量电流。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 沿 $x$ 方向加 $2.0\\ \\mathrm{V}$ 电压时，电流为 $0.20\\ \\mathrm{A}$，沿该方向的电阻率为 ____ $\\mathrm{\\Omega\\cdot m}$",
+       "answer": "0.1",
+       "verify": "2.0/0.20*(0.01*0.01)/0.01",
+       "explain": "$R_x=\\dfrac{U}{I}=10\\ \\Omega$，$\\rho_x=\\dfrac{RS}{l}=\\dfrac{10\\times1.0\\times10^{-4}}{1.0\\times10^{-2}}\\ \\mathrm{\\Omega\\cdot m}=0.10\\ \\mathrm{\\Omega\\cdot m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 沿 $y$ 方向加 $2.0\\ \\mathrm{V}$ 电压时，电流为 $0.080\\ \\mathrm{A}$，$y$ 方向的电阻是 $x$ 方向的 ____ 倍",
+       "answer": "2.5",
+       "verify": "(2.0/0.080)/(2.0/0.20)",
+       "explain": "$R_y=\\dfrac{2.0}{0.080}\\ \\Omega=25\\ \\Omega$，是 $x$ 方向的 2.5 倍。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 由上述结果可以判断，这块样品",
+       "choices": [
+        "是单晶体",
+        "是多晶体",
+        "是非晶体",
+        "无法判断是不是晶体"
+       ],
+       "answer": 0,
+       "explain": "同一样品沿不同方向的电阻率不同，表现出各向异性，这是单晶体才有的特点。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M90 70 L170 70 L170 150 L90 150Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M90 70 L115 45 L195 45 L170 70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M170 150 L195 125 L195 45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"196\" y1=\"97\" x2=\"250\" y2=\"97\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M250 97 L242 93.4 L242 100.6Z\" fill=\"#1d2320\"/><text x=\"258\" y=\"102\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">x</text><line x1=\"142\" y1=\"56\" x2=\"142\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M142 14 L138.4 22 L145.6 22Z\" fill=\"#1d2320\"/><text x=\"152\" y=\"20\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">y</text><text x=\"130\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">样品</text></svg>",
+     "explain": "样品是正方体，两个方向的长度和截面积相同，电阻之比就是电阻率之比。电阻率与方向有关，说明是各向异性的单晶体。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "一块 $0\\ ^\\circ\\mathrm{C}$ 的冰全部熔化成 $0\\ ^\\circ\\mathrm{C}$ 的水。与熔化前相比",
+     "choices": [
+      "分子平均动能不变，内能增大",
+      "分子平均动能增大，内能增大",
+      "分子平均动能不变，内能不变",
+      "分子势能减小，内能减小"
+     ],
+     "answer": 0,
+     "explain": "温度没有变，分子平均动能不变。熔化时从外界吸热，用来破坏冰的规则结构，分子势能增大，所以内能增大。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "食盐晶体中，钠离子和氯离子交替排列在小立方体的顶点上，平均每个离子占据边长为 $d$ 的小立方体的空间，$d$ 就是相邻两离子的距离。食盐的摩尔质量为 $5.85\\times10^{-2}\\ \\mathrm{kg/mol}$，密度为 $2.17\\times10^3\\ \\mathrm{kg/m^3}$，阿伏加德罗常数取 $6.0\\times10^{23}\\ \\mathrm{mol^{-1}}$。$d$ 约为 ____ $\\times10^{-10}\\ \\mathrm{m}$（结果保留 2 位有效数字）",
+     "answer": "2.8",
+     "verify": "cbrt(5.85*10^-2/(2.17*10^3)/(2*6.0*10^23))*10^10",
+     "sig": 2,
+     "explain": "1 mol 食盐体积 $V=\\dfrac M\\rho=2.70\\times10^{-5}\\ \\mathrm{m^3}$，含 $2N_A$ 个离子。每个离子占 $d^3=\\dfrac{V}{2N_A}=2.25\\times10^{-29}\\ \\mathrm{m^3}$，$d\\approx2.8\\times10^{-10}\\ \\mathrm{m}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "$1\\ \\mathrm{kg}$ 的冰熔化成同温度的水需要吸热 $3.3\\times10^5\\ \\mathrm{J}$。把 ${m:d}\\ \\mathrm{kg}$、$0\\ ^\\circ\\mathrm{C}$ 的冰用 ${P:d}\\ \\mathrm{W}$ 的电热丝加热，热量全部被冰吸收，冰刚好全部熔化需要 ____ s",
+     "vars": {
+      "m": {
+       "choose": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+       ]
+      },
+      "P": {
+       "choose": [
+        55,
+        110,
+        220,
+        330
+       ]
+      }
+     },
+     "let": {
+      "t": "330000*m/P"
+     },
+     "answer": "t",
+     "difficulty": 1,
+     "explain": "吸收的热量 $Q=3.3\\times10^5\\times{m:d}\\ \\mathrm{J}$，$t=\\dfrac QP={t:d}\\ \\mathrm{s}$。熔化期间温度一直是 $0\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "t2",
+     "type": "judge",
+     "stem": "均匀加热某固体，它在 ${a:d}\\ ^\\circ\\mathrm{C}$ 时开始熔化，到 ${b:d}\\ ^\\circ\\mathrm{C}$ 时才完全变成液体。这种固体是晶体。",
+     "vars": {
+      "a": [
+       60,
+       240
+      ],
+      "d": {
+       "choose": [
+        0,
+        0,
+        12,
+        25,
+        40
+       ]
+      }
+     },
+     "let": {
+      "b": "a+d"
+     },
+     "truth": "d==0",
+     "difficulty": 1,
+     "explain": "晶体熔化时温度保持不变，有确定的熔点。看开始熔化与完全熔化时的温度 ${a:d}\\ ^\\circ\\mathrm{C}$ 和 ${b:d}\\ ^\\circ\\mathrm{C}$ 是否相同，就能判断。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "把某固体切成正方体，沿 $x$、$y$ 两个方向加同样的电压，电流分别为 ${i:d}\\ \\mathrm{mA}$ 和 ${j:d}\\ \\mathrm{mA}$。仅由这组数据就能断定它是单晶体。",
+     "vars": {
+      "i": [
+       20,
+       60
+      ],
+      "d": {
+       "choose": [
+        0,
+        0,
+        15,
+        30
+       ]
+      }
+     },
+     "let": {
+      "j": "i+d"
+     },
+     "truth": "d!=0",
+     "difficulty": 2,
+     "explain": "两个方向电流不同，说明导电性能各向异性，只能是单晶体；若电流相同，还可能是多晶体或非晶体，也可能是碰巧这两个方向相同，不能断定。"
+    }
+   ]
+  },
+  {
+   "id": "phcc02p05",
+   "title": "液体",
+   "prereq": [
+    "phcc02p04"
+   ],
+   "keywords": [
+    "液体的表面张力",
+    "浸润和不浸润 毛细现象",
+    "液晶 各向异性"
+   ],
+   "lesson": "缝衣针能停在水面上，纸巾能把水“吸”上来。这些现象都要从分子力说起。\n\n**表面张力**：液体与气体接触的表面层里，分子比内部稀疏，分子间距略大于平衡距离 $r_0$，作用力表现为引力。它使液面有收缩到最小的趋势，像一张绷紧的膜。表面张力的方向跟液面相切，与分界线垂直。体积一定时球的表面积最小，所以小液滴、空间站里的水团近似球形。\n\n**浸润与不浸润**：液体与固体接触处有一层附着层。若固体分子对附着层分子的吸引较强，附着层分子比液体内部密，表现为斥力，附着层有扩展趋势，液体**浸润**固体，如水和洁净玻璃；反之附着层收缩，**不浸润**，如水银和玻璃。同一种液体对不同固体可以不同。\n\n**毛细现象**：浸润液体在细管中上升，不浸润液体在细管中下降。管越细，高度差越大。\n\n**液晶**：像液体一样能流动，又像某些晶体一样具有光学各向异性。外加电压会改变分子排列，从而改变光学性质，液晶屏就利用了这一点。\n\n**例** 用洁净的玻璃管插入水中，管内液面上升且呈凹形；插入水银中，液面下降且呈凸形。用分子力解释水的情况。\n\n解：玻璃对水分子的吸引较强，附着层里水分子比内部密，附着层有沿管壁扩展的趋势，液面边缘上翘成凹形。\n凹形液面的表面张力斜向上拉着液柱，使水上升，直到向上的拉力与升高液柱的重力平衡。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：表面层的分子为什么互相拉",
+     "body": "拖动两个分子的距离 $r$，看分子力 $F$。你会看到：$r=r_0$ 时合力为零；$r$ 稍大于 $r_0$ 时，力变成引力；再拉远，引力先增大后减小，直到可以忽略。液体内部分子间距大约是 $r_0$；表面层的分子受空气一侧影响，分布较稀，间距略大于 $r_0$，正好落在表现为引力的一段。结论：表面层分子间的引力使液面像绷紧的膜，总要收缩，这就是表面张力。",
+     "explore": {
+      "kind": "molecule",
+      "show": [
+       "F"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "液体表面存在张力，是因为表面层中分子间的平均距离",
+      "choices": [
+       "小于平衡距离，表现为斥力",
+       "等于平衡距离，合力为零",
+       "略大于平衡距离，表现为引力",
+       "远大于平衡距离，没有作用力"
+      ],
+      "answer": 2,
+      "explain": "表面层分子比内部稀疏，分子间距略大于 $r_0$，分子力表现为引力，使液面有收缩的趋势。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "先找错：缝衣针停在水面靠浮力？",
+     "body": "“钢针能停在水面，说明水对它的浮力等于重力。”这句话错在哪？\n\n钢的密度约是水的 8 倍，就算整根针都浸没，浮力也只有重力的八分之一左右，托不住。真正起作用的是**表面张力**：针把水面压出一个凹槽，绷紧的液面沿切线方向斜向上拉它，竖直分力与很小的浮力一起平衡重力。\n\n验证很简单：滴一点洗洁精，水的表面张力变小，针立刻沉下去，而水的密度几乎没变。\n\n再对照两句常见错话：\n- “毛细管中的液面都比外面高”——错，不浸润时比外面低。\n- “水能浸润一切固体”——错，水不浸润荷叶、蜡。能不能浸润，由**液体和固体两方**共同决定。",
+     "check": {
+      "type": "choice",
+      "stem": "在停着缝衣针的水面上滴一滴洗洁精，针沉入水底。主要原因是",
+      "choices": [
+       "水的密度变小，浮力变小",
+       "水的表面张力变小",
+       "针与水的摩擦变小",
+       "针的重力变大"
+      ],
+      "answer": 1,
+      "explain": "洗洁精使水的表面张力减小，液面撑不住针的重力。水的密度和针的重力几乎没有变化。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "空间站里的水膜与水球",
+     "body": "在空间站里，航天员把一个金属圈浸入水袋再慢慢抽出，圈上会留下一张完整的水膜；继续往膜上注水，它鼓成一个晶莹的大水球。在地面上为什么做不到？\n\n水面总想收缩，体积一定时球面最小，所以水团趋向球形。地面上，重力会把较大的水团压扁、拉破，只有很小的水滴才近似球形。在轨道上，水和空间站一起绕地球运动，处于完全失重状态，重力不再把水往下压，表面张力就成了主角，水膜能做得很大，水球也很圆。\n\n同样的道理，地面上把熔化的金属从高塔洒落，液滴下落时处于失重状态，收缩成球形并凝固，过去就用这种办法制造弹丸。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列现象中，与表面张力无关的是",
+     "choices": [
+      "清晨草叶上的露珠近似球形",
+      "硬币轻放后停在水面上",
+      "木块漂浮在水面上",
+      "吹出的肥皂泡呈球形"
+     ],
+     "answer": 2,
+     "explain": "木块漂浮靠的是浮力，木块密度小于水。露珠、肥皂泡成球形是液面收缩的结果；硬币密度大于水，能停在水面靠表面张力。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "液体的表面张力方向总与液面垂直",
+      "水能浸润玻璃，但不能浸润蜡",
+      "液晶具有流动性，也具有光学各向异性"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "表面张力沿液面的切线方向，使液面收缩。浸润与否由液体和固体共同决定。液晶介于液体与晶体之间，兼有流动性和光学各向异性。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "stem": "把现象与主要原因连起来。",
+     "left": [
+      "纸巾一角浸入水中，水慢慢向上爬",
+      "缝衣针轻放后停在水面",
+      "细玻璃管插入水银，管内液面比外面低",
+      "加上电压后，显示屏的明暗发生变化"
+     ],
+     "right": [
+      "液晶的光学性质随电压改变",
+      "毛细现象，液体浸润固体",
+      "不浸润液体在细管中下降",
+      "表面张力"
+     ],
+     "answer": [
+      1,
+      3,
+      2,
+      0
+     ],
+     "explain": "纸巾纤维间的缝隙相当于细管，水浸润纤维而上升；缝衣针靠表面张力支持；水银不浸润玻璃，在细管中下降；液晶分子排列随电压改变，光学性质随之改变。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图，铁丝环上蒙有肥皂膜，膜中有一个松弛的棉线圈。用热针刺破棉线圈内部的膜后，棉线圈将",
+     "choices": [
+      "保持原来的形状",
+      "张开成圆形",
+      "收拢成一团",
+      "被拉成一条直线"
+     ],
+     "answer": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"85\" cy=\"90\" r=\"62\" fill=\"#d9e6ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M60 74 C72 56 84 84 98 62 C116 58 104 88 116 102 C104 122 92 100 78 116 C58 118 66 92 60 74 Z\" fill=\"#d9e6ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"90\" r=\"62\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"85\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">铁丝环与肥皂膜</text><line x1=\"110\" y1=\"84\" x2=\"180\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"184\" y=\"64\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">松弛的棉线圈</text><line x1=\"88\" y1=\"90\" x2=\"180\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"184\" y=\"114\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">针刺破此处的膜</text><circle cx=\"88\" cy=\"90\" r=\"2.4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "explain": "圈内的膜破后，圈外的膜要收缩到面积最小，处处垂直于棉线向外拉它。周长一定时圆的面积最大，圈外膜面积就最小，所以棉线圈张成圆形。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）如图，两根内径不同的洁净玻璃管甲、乙插入同一水槽，稳定后的液面如图。下列说法正确的是",
+     "choices": [
+      "水能浸润这种玻璃",
+      "附着层内水分子间的作用表现为引力",
+      "若换用更细的玻璃管，管内液面会更高",
+      "若把水换成水银，管内液面会低于管外"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"50\" y=\"120\" width=\"220\" height=\"60\" fill=\"#d9e6ea\"/><path d=\"M50 90 L50 180 L270 180 L270 90\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"50\" y1=\"120\" x2=\"110\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"120\" x2=\"190\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"120\" x2=\"270\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"30\" width=\"8\" height=\"130\" fill=\"#fff\"/><rect x=\"190\" y=\"30\" width=\"22\" height=\"130\" fill=\"#fff\"/><rect x=\"110\" y=\"58\" width=\"8\" height=\"102\" fill=\"#d9e6ea\"/><path d=\"M110 55.2 Q114.0 60.8 118 55.2 L118 66 L110 66 Z\" fill=\"#d9e6ea\"/><path d=\"M110 55.2 Q114.0 60.8 118 55.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"25\" x2=\"118\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"190\" y=\"98\" width=\"22\" height=\"62\" fill=\"#d9e6ea\"/><path d=\"M190 90.3 Q201.0 105.7 212 90.3 L212 120 L190 120 Z\" fill=\"#d9e6ea\"/><path d=\"M190 90.3 Q201.0 105.7 212 90.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"25\" x2=\"190\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"212\" y1=\"25\" x2=\"212\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"114\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"201\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"75\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水</text></svg>",
+     "explain": "管内液面上升且呈凹形，说明水浸润玻璃，附着层分子比内部密，分子力表现为斥力。管越细上升越高。水银不浸润玻璃，管内液面下降。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "如图，U 形金属框上蒙着肥皂膜，右端是可以无摩擦滑动的细杆，框宽 $l=5.0\\ \\mathrm{cm}$。肥皂液每个表面上，单位长度的边界受到的表面张力为 $0.030\\ \\mathrm{N/m}$，肥皂膜有前、后两个表面。框水平放置，要使细杆静止，水平拉力 $F$ 应为 ____ $\\times10^{-3}\\ \\mathrm{N}$",
+     "answer": "3",
+     "verify": "2*0.030*0.05*10^3",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"80\" y=\"40\" width=\"100\" height=\"100\" fill=\"#d9e6ea\"/><path d=\"M200 40 L80 40 L80 140 L200 140\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"3.2\"/><line x1=\"180\" y1=\"90\" x2=\"240\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M240 90 L232 86.4 L232 93.6Z\" fill=\"#1d2320\"/><text x=\"246\" y=\"95\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F</text><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M60 140 L62.7 134 L57.3 134Z\" fill=\"#1d2320\"/><path d=\"M60 40 L57.3 46 L62.7 46Z\" fill=\"#1d2320\"/><text x=\"54\" y=\"95\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">l</text><text x=\"130\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">肥皂膜</text><text x=\"190\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">可滑动的细杆</text></svg>",
+     "explain": "膜的两个表面都向左拉细杆，$F=2\\sigma l=2\\times0.030\\times0.050\\ \\mathrm{N}=3.0\\times10^{-3}\\ \\mathrm{N}$。只算一个表面是常见错误。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "关于液晶，下列说法正确的是",
+     "choices": [
+      "液晶就是液态的晶体，具有确定的熔点",
+      "液晶分子的排列不受电场影响",
+      "液晶显示屏靠液晶自身发光成像",
+      "液晶分子排列有一定的方向性"
+     ],
+     "answer": 3,
+     "explain": "液晶分子沿某些方向的排列比较整齐，因而有光学各向异性。外加电压能改变排列，从而改变透光情况；液晶本身不发光，需要背光源或反射光。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "用“拉环法”测水的表面张力：把一个洁净的薄金属环水平挂在灵敏测力计下，环刚浸入水面后慢慢上提，环下拉起一圈水膜，水膜即将破裂时水面对环的拉力竖直向下。环在空中时测力计示数为 $0.0500\\ \\mathrm{N}$，水膜即将破裂时示数为 $0.0646\\ \\mathrm{N}$，环的内、外周长之和为 $0.200\\ \\mathrm{m}$，水膜的重力不计。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 向上提环时环下能拉起水膜，说明",
+       "choices": [
+        "水不浸润这个金属环",
+        "水浸润这个金属环",
+        "水的密度小于金属环",
+        "环受到的浮力竖直向下"
+       ],
+       "answer": 1,
+       "explain": "水附着在金属上不脱开，说明固体分子对附着层的吸引较强，水浸润这种金属。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 水膜即将破裂时，表面张力对环的作用力为 ____ $\\times10^{-2}\\ \\mathrm{N}$",
+       "answer": "1.46",
+       "verify": "(0.0646-0.0500)*10^2",
+       "explain": "环受力平衡，$F=G+f$，$f=(0.0646-0.0500)\\ \\mathrm{N}=1.46\\times10^{-2}\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 单位长度上的表面张力为 ____ $\\times10^{-2}\\ \\mathrm{N/m}$",
+       "answer": "7.3",
+       "verify": "(0.0646-0.0500)/0.200*10^2",
+       "explain": "水膜有内、外两个表面，总长为内外周长之和：$\\sigma=\\dfrac{f}{L}=\\dfrac{1.46\\times10^{-2}}{0.200}\\ \\mathrm{N/m}=7.3\\times10^{-2}\\ \\mathrm{N/m}$。"
+      }
+     ],
+     "explain": "环受重力、向上的拉力和向下的表面张力作用。薄环拉起的水膜有内外两个表面，所以边界总长是内、外周长之和。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "两分子间的作用力 $F$ 随距离 $r$ 变化的图线如图，$F>0$ 表示斥力。液体表面层中，相邻分子间距的平均情况最接近图中的",
+     "choices": [
+      "a 点",
+      "b 点",
+      "c 点",
+      "d 点"
+     ],
+     "answer": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"113.75\" x2=\"300\" y2=\"113.75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M300 113.75 L292 110.15 L292 117.35Z\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"174\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M50 10 L46.4 18 L53.6 18Z\" fill=\"#1d2320\"/><text x=\"298\" y=\"131.75\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">r</text><text x=\"44\" y=\"20\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">F</text><text x=\"44\" y=\"118.75\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><path d=\"M122.07 49.18 L123.6 77.04 L125.13 98.04 L126.67 113.75 L128.2 125.39 L129.73 133.89 L131.27 139.97 L132.8 144.18 L134.33 146.96 L135.87 148.65 L137.4 149.5 L138.93 149.72 L140.47 149.47 L142 148.86 L143.53 148 L145.07 146.96 L146.6 145.8 L148.13 144.57 L149.67 143.29 L151.2 141.99 L152.73 140.69 L154.27 139.42 L155.8 138.17 L157.33 136.96 L158.87 135.79 L160.4 134.67 L161.93 133.59 L163.47 132.56 L165 131.58 L166.53 130.65 L168.07 129.77 L169.6 128.93 L171.13 128.14 L172.67 127.39 L174.2 126.68 L175.73 126.01 L177.27 125.37 L178.8 124.78 L180.33 124.21 L181.87 123.68 L183.4 123.18 L184.93 122.7 L186.47 122.25 L188 121.83 L189.53 121.43 L191.07 121.05 L192.6 120.7 L194.13 120.36 L195.67 120.04 L197.2 119.74 L198.73 119.46 L200.27 119.19 L201.8 118.93 L203.33 118.69 L204.87 118.47 L206.4 118.25 L207.93 118.05 L209.47 117.85 L211 117.67 L212.53 117.5 L214.07 117.33 L215.6 117.17 L217.13 117.03 L218.67 116.88 L220.2 116.75 L221.73 116.62 L223.27 116.5 L224.8 116.39 L226.33 116.28 L227.87 116.17 L229.4 116.08 L230.93 115.98 L232.47 115.89 L234 115.81 L235.53 115.72 L237.07 115.65 L238.6 115.57 L240.13 115.5 L241.67 115.43 L243.2 115.37 L244.73 115.31 L246.27 115.25 L247.8 115.19 L249.33 115.14 L250.87 115.09 L252.4 115.04 L253.93 114.99 L255.47 114.95 L257 114.9 L258.53 114.86 L260.07 114.82 L261.6 114.79 L263.13 114.75 L264.67 114.71 L266.2 114.68 L267.73 114.65 L269.27 114.62 L270.8 114.59 L272.33 114.56 L273.87 114.53 L275.4 114.51 L276.93 114.48\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"122.07\" cy=\"49.18\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"130.07\" y=\"51.18\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">a</text><circle cx=\"126.67\" cy=\"113.75\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"134.67\" y=\"106.75\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">b</text><circle cx=\"142\" cy=\"148.86\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"146\" y=\"166.86\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">c</text><circle cx=\"241.67\" cy=\"115.43\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"241.67\" y=\"133.43\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">d</text><text x=\"58\" y=\"48\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\"></text></svg>",
+     "explain": "b 点是平衡位置 $r_0$。表面层分子比内部稀疏，间距略大于 $r_0$，分子力表现为引力，对应 c 点。d 点间距已是 $r_0$ 的两倍多，作用力很小；a 点表现为斥力。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "把内半径 $r=0.20\\ \\mathrm{mm}$ 的洁净细玻璃管竖直插入水中，管内水柱上升高度 $h$ 后静止。管壁边界每单位长度受到的表面张力为 $0.072\\ \\mathrm{N/m}$，方向可认为竖直向上；水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。$h=$ ____ cm",
+     "answer": "7.2",
+     "verify": "2*0.072/(1.0*10^3*10*0.20*10^-3)*100",
+     "explain": "水柱受力平衡：$2\\pi r\\sigma=\\rho g\\pi r^2h$，得 $h=\\dfrac{2\\sigma}{\\rho gr}=\\dfrac{2\\times0.072}{1.0\\times10^3\\times10\\times2.0\\times10^{-4}}\\ \\mathrm{m}=0.072\\ \\mathrm{m}$。$h$ 与半径成反比，管越细升得越高。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "矩形金属框上蒙有肥皂膜，一条可滑动的边长 ${l:d}\\ \\mathrm{cm}$。每个表面单位长度的表面张力为 ${s:d}\\ \\mathrm{N/m}$，膜有两个表面，膜对这条边的拉力为 ____ $\\times10^{-3}\\ \\mathrm{N}$",
+     "vars": {
+      "l": {
+       "choose": [
+        4,
+        5,
+        6,
+        8,
+        10
+       ]
+      },
+      "s": {
+       "choose": [
+        0.025,
+        0.03,
+        0.035,
+        0.04
+       ]
+      }
+     },
+     "let": {
+      "F": "20*s*l"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "两个表面都有拉力：$F=2\\sigma l=2\\times{s:d}\\times{l:d}\\times10^{-2}\\ \\mathrm{N}={F:d}\\times10^{-3}\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "同种洁净玻璃管插入水中，内径 ${d1:d}\\ \\mathrm{mm}$ 的管内水面比管外高 ${h1:d}\\ \\mathrm{mm}$。管内水面高度差与内径成反比，内径 ${d2:d}\\ \\mathrm{mm}$ 的管内水面比管外高 ____ mm",
+     "vars": {
+      "d1": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        2.5,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "h1": "29/d1",
+      "d2": "d1/k",
+      "h2": "h1*k"
+     },
+     "answer": "h2",
+     "difficulty": 2,
+     "explain": "高度差与内径成反比：$h_2=\\dfrac{d_1}{d_2}h_1={h2:d}\\ \\mathrm{mm}$。管越细，水升得越高。"
+    },
+    {
+     "id": "t3",
+     "stem": "用拉环法测某液体的表面张力，环的重力为 ${G:d}\\times10^{-3}\\ \\mathrm{N}$，液膜即将破裂时拉力为 ${F:d}\\times10^{-3}\\ \\mathrm{N}$，环的内、外周长之和为 ${L:d}\\ \\mathrm{cm}$，液膜重力不计。单位长度的表面张力为 ____ $\\times10^{-2}\\ \\mathrm{N/m}$",
+     "vars": {
+      "G": [
+       30,
+       60
+      ],
+      "s": {
+       "choose": [
+        2.2,
+        3,
+        4.5,
+        6,
+        7.2
+       ]
+      },
+      "L": {
+       "choose": [
+        10,
+        20,
+        25
+       ]
+      }
+     },
+     "let": {
+      "d": "s*L/10",
+      "F": "G+d"
+     },
+     "answer": "s",
+     "difficulty": 3,
+     "explain": "液膜拉力 $f=F-G={d:d}\\times10^{-3}\\ \\mathrm{N}$，$\\sigma=\\dfrac fL={s:d}\\times10^{-2}\\ \\mathrm{N/m}$。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phcc02t01",
+   "title": "液柱与活塞：求压强再列方程",
+   "band": 1,
+   "prereq": [
+    "phcc02p02",
+    "phcc02p03"
+   ],
+   "keywords": [
+    "玻璃管液柱 封闭气体压强",
+    "汽缸活塞 气体实验定律"
+   ],
+   "method": {
+    "name": "先由平衡求压强，再对同一份气体列状态方程",
+    "steps": [
+     "选定一份质量不变的气体，写出初态的 $p_1$、$V_1$、$T_1$",
+     "对活塞或液柱列平衡方程求压强：活塞 $pS=p_0S\\pm mg$，竖直液柱 $p=p_0\\pm\\rho gh$",
+     "分析过程中哪个量不变：导热且缓慢则 $T$ 不变，活塞自由移动则 $p$ 不变，被卡住则 $V$ 不变",
+     "写出末态参量，代入 $p_1V_1=p_2V_2$、$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ 或 $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$",
+     "检验：液体有没有溢出、活塞有没有碰到卡环，不符合就重新分段"
+    ]
+   },
+   "norm": "写明研究对象（“对活塞”“对封闭气体”），平衡方程与气体方程分开写；温度先换成热力学温度；等温过程可以直接用 cmHg 作压强单位。",
+   "examples": [
+    {
+     "stem": "一端封闭的均匀玻璃管长 $50\\ \\mathrm{cm}$，开口向上竖直放置时如图甲，$15\\ \\mathrm{cm}$ 长的水银柱封住 $20\\ \\mathrm{cm}$ 长的空气柱，大气压为 $75\\ \\mathrm{cmHg}$。把管缓慢转到开口向下竖直放置，如图乙，温度不变。求此时空气柱的长度。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"85\" y=\"110\" width=\"16\" height=\"60\" fill=\"#eef3f0\"/><rect x=\"85\" y=\"65\" width=\"16\" height=\"45\" fill=\"#9aa3a0\"/><line x1=\"85\" y1=\"110\" x2=\"101\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"65\" x2=\"101\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M85 20 L85 170 L101 170 L101 20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"110\" x2=\"118\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M118 170 L120.7 164 L115.3 164Z\" fill=\"#1d2320\"/><path d=\"M118 110 L115.3 116 L120.7 116Z\" fill=\"#1d2320\"/><text x=\"124\" y=\"144\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">20 cm</text><line x1=\"118\" y1=\"65\" x2=\"118\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M118 110 L120.7 104 L115.3 104Z\" fill=\"#1d2320\"/><path d=\"M118 65 L115.3 71 L120.7 71Z\" fill=\"#1d2320\"/><text x=\"124\" y=\"92\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">15 cm</text><line x1=\"101\" y1=\"110\" x2=\"122\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"101\" y1=\"65\" x2=\"122\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"93\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"225\" y=\"20\" width=\"16\" height=\"90\" fill=\"#eef3f0\"/><rect x=\"225\" y=\"110\" width=\"16\" height=\"45\" fill=\"#9aa3a0\"/><line x1=\"225\" y1=\"110\" x2=\"241\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"155\" x2=\"241\" y2=\"155\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M225 170 L225 20 L241 20 L241 170\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"233\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"258\" y1=\"20\" x2=\"258\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M258 110 L260.7 104 L255.3 104Z\" fill=\"#1d2320\"/><path d=\"M258 20 L255.3 26 L260.7 26Z\" fill=\"#1d2320\"/><text x=\"264\" y=\"70\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">L₂</text><line x1=\"241\" y1=\"110\" x2=\"262\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "steps": [
+      "研究管内封闭空气。开口向上时，对水银柱：$p_1=(75+15)\\ \\mathrm{cmHg}=90\\ \\mathrm{cmHg}$，$L_1=20\\ \\mathrm{cm}$。",
+      "开口向下时，设水银没有溢出，$p_2=(75-15)\\ \\mathrm{cmHg}=60\\ \\mathrm{cmHg}$。",
+      "等温变化：$p_1L_1S=p_2L_2S$，$L_2=\\dfrac{90\\times20}{60}\\ \\mathrm{cm}=30\\ \\mathrm{cm}$。",
+      "检验：$L_2+15\\ \\mathrm{cm}=45\\ \\mathrm{cm}<50\\ \\mathrm{cm}$，水银没有溢出，结果成立。空气柱长 $30\\ \\mathrm{cm}$。"
+     ]
+    },
+    {
+     "stem": "如图，竖直汽缸内用质量 $10\\ \\mathrm{kg}$、面积 $1.0\\times10^{-2}\\ \\mathrm{m^2}$ 的活塞封住高 $20\\ \\mathrm{cm}$ 的气体，温度为 $300\\ \\mathrm{K}$。大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计摩擦。把气体缓慢加热到 $360\\ \\mathrm{K}$，同时不断往活塞上加砝码，使活塞位置始终不变。求加上的砝码总质量。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"100\" y=\"70\" width=\"100\" height=\"100\" fill=\"#eef3f0\"/><rect x=\"100\" y=\"60\" width=\"100\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M100 30 L100 170 L200 170 L200 30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"130\" y=\"48\" width=\"40\" height=\"12\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"54\" x2=\"215\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"219\" y=\"45\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">砝码</text><text x=\"150\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体</text><line x1=\"222\" y1=\"70\" x2=\"222\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M222 170 L224.7 164 L219.3 164Z\" fill=\"#1d2320\"/><path d=\"M222 70 L219.3 76 L224.7 76Z\" fill=\"#1d2320\"/><line x1=\"200\" y1=\"70\" x2=\"228\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"170\" x2=\"228\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"230\" y=\"124\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">20 cm</text></svg>",
+     "steps": [
+      "初态对活塞：$p_1S=p_0S+mg$，$p_1=1.0\\times10^5\\ \\mathrm{Pa}+\\dfrac{10\\times10}{1.0\\times10^{-2}}\\ \\mathrm{Pa}=1.1\\times10^5\\ \\mathrm{Pa}$。",
+      "活塞不动，气体等容变化：$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$，$p_2=\\dfrac{360}{300}\\times1.1\\times10^5\\ \\mathrm{Pa}=1.32\\times10^5\\ \\mathrm{Pa}$。",
+      "末态对活塞和砝码：$p_2S=p_0S+(m+M)g$，与初态相减得 $(p_2-p_1)S=Mg$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：加上的砝码总质量为 ____ kg",
+      "answer": "22",
+      "verify": "(1.32-1.1)*10^5*10^-2/10",
+      "explain": "$M=\\dfrac{(p_2-p_1)S}{g}=\\dfrac{0.22\\times10^5\\times1.0\\times10^{-2}}{10}\\ \\mathrm{kg}=22\\ \\mathrm{kg}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "如图，开口向下的汽缸固定不动，质量为 $m$、面积为 $S$ 的活塞封住一定质量的气体并保持静止。大气压为 $p_0$，重力加速度为 $g$，不计摩擦。缸内气体的压强为",
+     "choices": [
+      "$p_0$",
+      "$p_0+\\dfrac{mg}{S}$",
+      "$p_0-\\dfrac{mg}{S}$",
+      "$\\dfrac{mg}{S}$"
+     ],
+     "answer": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"70\" y1=\"24\" x2=\"250\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><path d=\"M110 24 L110 150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><path d=\"M210 24 L210 150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"111\" y=\"25\" width=\"98\" height=\"75\" fill=\"#eef3f0\"/><rect x=\"111\" y=\"100\" width=\"98\" height=\"12\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体 p</text><line x1=\"210\" y1=\"106\" x2=\"240\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"244\" y=\"111\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">活塞 m</text><text x=\"160\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">大气 p₀</text></svg>",
+     "explain": "活塞上方是缸内气体，向下压；下方是大气，向上顶。平衡时 $p_0S=pS+mg$，$p=p_0-\\dfrac{mg}{S}$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图，一端封闭的玻璃管与水平面成 $30^\\circ$ 角、开口斜向上放置，管内长 $10\\ \\mathrm{cm}$ 的水银柱封住一段空气。大气压为 $75\\ \\mathrm{cmHg}$，封闭空气的压强为",
+     "choices": [
+      "$85\\ \\mathrm{cmHg}$",
+      "$80\\ \\mathrm{cmHg}$",
+      "$75\\ \\mathrm{cmHg}$",
+      "$70\\ \\mathrm{cmHg}$"
+     ],
+     "answer": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"170\" x2=\"280\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><g transform=\"rotate(-30 70 165)\"><rect x=\"70\" y=\"151\" width=\"100\" height=\"14\" fill=\"#eef3f0\"/><rect x=\"170\" y=\"151\" width=\"50\" height=\"14\" fill=\"#9aa3a0\"/><line x1=\"170\" y1=\"151\" x2=\"170\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"151\" x2=\"220\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M262 151 L70 151 L70 165 L262 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></g><path d=\"M110 170 A40 40 0 0 0 104.64 150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"124\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">30°</text><text x=\"148\" y=\"66\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">水银柱</text><line x1=\"150\" y1=\"66\" x2=\"172\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "explain": "液柱产生的压强只看竖直高度：$h=10\\sin30^\\circ\\ \\mathrm{cm}=5\\ \\mathrm{cm}$。管口朝上，$p=p_0+5\\ \\mathrm{cmHg}=80\\ \\mathrm{cmHg}$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图甲，导热汽缸竖直放置，质量为 $m$ 的活塞封住长 $20\\ \\mathrm{cm}$ 的气体，$\\dfrac{mg}{S}=2.0\\times10^4\\ \\mathrm{Pa}$，温度为 $300\\ \\mathrm{K}$。大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$，不计摩擦，汽缸足够长。先把汽缸缓慢放平，如图乙；再缓慢加热到 $350\\ \\mathrm{K}$。下列说法正确的是",
+     "choices": [
+      "图甲中气体的压强为 $1.2\\times10^5\\ \\mathrm{Pa}$",
+      "放平后气柱长度变为 $24\\ \\mathrm{cm}$",
+      "加热过程中气体的压强逐渐增大",
+      "加热后气柱长度变为 $28\\ \\mathrm{cm}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"45\" y=\"90\" width=\"56\" height=\"80\" fill=\"#eef3f0\"/><rect x=\"45\" y=\"80\" width=\"56\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M45 40 L45 170 L101 170 L101 40\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><text x=\"73\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体</text><text x=\"73\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><line x1=\"122\" y1=\"105\" x2=\"152\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M152 105 L144 101.4 L144 108.6Z\" fill=\"#1d2320\"/><rect x=\"170\" y=\"77\" width=\"96\" height=\"56\" fill=\"#eef3f0\"/><path d=\"M300 77 L170 77 L170 133 L300 133\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"266\" y=\"77\" width=\"10\" height=\"56\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"218\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体</text><text x=\"235\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>",
+     "explain": "竖直时 $p_1=p_0+\\dfrac{mg}{S}=1.2\\times10^5\\ \\mathrm{Pa}$；放平后 $p_2=p_0$，等温变化得 $L_2=1.2\\times20\\ \\mathrm{cm}=24\\ \\mathrm{cm}$。加热时活塞自由移动，是等压过程，$L_3=\\dfrac{350}{300}\\times24\\ \\mathrm{cm}=28\\ \\mathrm{cm}$。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图，粗细均匀的 U 形管左端封闭、右端开口，管内水银封住左管一段长 $20\\ \\mathrm{cm}$ 的空气柱，左管水银面比右管高 $15\\ \\mathrm{cm}$。大气压为 $75\\ \\mathrm{cmHg}$。现从右管管口缓慢注入水银，直到两管水银面相平，温度不变，水银没有溢出。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 注入前，左管空气柱的压强为 ____ cmHg",
+       "answer": "60",
+       "verify": "75-15",
+       "score": 3,
+       "explain": "取右管液面所在的水平面：$p_1+15\\ \\mathrm{cmHg}=75\\ \\mathrm{cmHg}$，$p_1=60\\ \\mathrm{cmHg}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 两管水银面相平时，左管空气柱长 ____ cm",
+       "answer": "16",
+       "verify": "60*20/75",
+       "score": 3,
+       "explain": "相平时 $p_2=75\\ \\mathrm{cmHg}$，$p_1L_1=p_2L_2$，$L_2=\\dfrac{60\\times20}{75}\\ \\mathrm{cm}=16\\ \\mathrm{cm}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 注入的水银在管中的长度为 ____ cm",
+       "answer": "23",
+       "verify": "(20-16)*2+15",
+       "score": 4,
+       "explain": "左管液面上升 $4\\ \\mathrm{cm}$，右管液面上升 $(15+4)\\ \\mathrm{cm}=19\\ \\mathrm{cm}$，共 $23\\ \\mathrm{cm}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"30\" width=\"16\" height=\"60\" fill=\"#eef3f0\"/><rect x=\"110\" y=\"90\" width=\"16\" height=\"75\" fill=\"#9aa3a0\"/><rect x=\"190\" y=\"135\" width=\"16\" height=\"30\" fill=\"#9aa3a0\"/><rect x=\"110\" y=\"151\" width=\"96\" height=\"14\" fill=\"#9aa3a0\"/><path d=\"M110 30 L110 165 L206 165 L206 20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M110 30 L126 30 L126 151 L190 151 L190 20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"90\" x2=\"126\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"135\" x2=\"206\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M90 90 L92.7 84 L87.3 84Z\" fill=\"#1d2320\"/><path d=\"M90 30 L87.3 36 L92.7 36Z\" fill=\"#1d2320\"/><line x1=\"84\" y1=\"30\" x2=\"110\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"84\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"80\" y=\"64\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">20 cm</text><line x1=\"126\" y1=\"90\" x2=\"236\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"206\" y1=\"135\" x2=\"236\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"228\" y1=\"90\" x2=\"228\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M228 135 L230.7 129 L225.3 129Z\" fill=\"#1d2320\"/><path d=\"M228 90 L225.3 96 L230.7 96Z\" fill=\"#1d2320\"/><text x=\"236\" y=\"117\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">15 cm</text><text x=\"106\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">左</text><text x=\"200\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">右</text></svg>",
+     "explain": "同一种连续液体中等高处压强相等，由此写出封闭气体压强。注入的水银体积等于两管液面上升的体积之和。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图，竖直汽缸内有面积 $S=50\\ \\mathrm{cm^2}$ 的轻活塞，用劲度系数 $k=2.5\\times10^3\\ \\mathrm{N/m}$ 的轻弹簧连在固定顶板上。气体温度为 $300\\ \\mathrm{K}$ 时气柱高 $10\\ \\mathrm{cm}$，弹簧恰为原长。大气压 $p_0=1.0\\times10^5\\ \\mathrm{Pa}$，活塞上方与大气相通，不计摩擦。缓慢加热气体，活塞上升 $2.0\\ \\mathrm{cm}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 此时气体的压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "1.1",
+       "verify": "1+2.5*10^3*0.02/(50*10^-4)/10^5",
+       "score": 4,
+       "explain": "对活塞：$p_2S=p_0S+kx$，$p_2=1.0\\times10^5\\ \\mathrm{Pa}+\\dfrac{2.5\\times10^3\\times0.020}{50\\times10^{-4}}\\ \\mathrm{Pa}=1.1\\times10^5\\ \\mathrm{Pa}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 此时气体的温度为 ____ K",
+       "answer": "396",
+       "verify": "300*1.1*12/10",
+       "score": 4,
+       "explain": "$\\dfrac{p_0h_1}{T_1}=\\dfrac{p_2h_2}{T_2}$，$T_2=\\dfrac{1.1\\times12}{1.0\\times10}\\times300\\ \\mathrm{K}=396\\ \\mathrm{K}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 保持该温度不变，撤去弹簧，稳定后气柱高 ____ cm",
+       "answer": "13.2",
+       "verify": "1.1*12",
+       "score": 4,
+       "explain": "撤去弹簧后气体压强回到 $p_0$，等温变化：$1.1p_0\\times12=p_0h_3$，$h_3=13.2\\ \\mathrm{cm}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"110\" y=\"99\" width=\"90\" height=\"75\" fill=\"#eef3f0\"/><rect x=\"110\" y=\"89\" width=\"90\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M110 34 L110 174 L200 174 L200 34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"90\" y1=\"12\" x2=\"220\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><path d=\"M155 12 L163 15.21 L147 21.62 L163 28.04 L147 34.46 L163 40.88 L147 47.29 L163 53.71 L147 60.12 L163 66.54 L147 72.96 L163 79.38 L147 85.79 L155 89\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"163\" y1=\"52\" x2=\"222\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"226\" y=\"51\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">轻弹簧</text><text x=\"155\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">气体</text><line x1=\"232\" y1=\"99\" x2=\"232\" y2=\"174\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M232 174 L234.7 168 L229.3 168Z\" fill=\"#1d2320\"/><path d=\"M232 99 L229.3 105 L234.7 105Z\" fill=\"#1d2320\"/><line x1=\"200\" y1=\"99\" x2=\"238\" y2=\"99\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"174\" x2=\"238\" y2=\"174\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"240\" y=\"140\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">10 cm</text></svg>",
+     "explain": "弹簧连接活塞时，气体的压强和体积同时变化，既不是等压也不是等容，要由平衡方程求压强，再用状态方程。",
+     "tier": "中档"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图，长 $100\\ \\mathrm{cm}$ 的均匀玻璃管竖直放置，下端封闭，上端开口。$25\\ \\mathrm{cm}$ 长的水银柱封住 $75\\ \\mathrm{cm}$ 长的空气柱，水银面恰好与管口相平，温度为 $300\\ \\mathrm{K}$。大气压为 $75\\ \\mathrm{cmHg}$。缓慢加热，水银逐渐溢出。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 加热前空气柱的压强为 ____ cmHg",
+       "answer": "100",
+       "verify": "75+25",
+       "score": 2,
+       "explain": "$p_1=p_0+h=(75+25)\\ \\mathrm{cmHg}=100\\ \\mathrm{cmHg}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 当管内剩余水银柱长为 $x$ 时，空气柱的压强（cmHg）与长度（cm）的乘积为 $(75+x)(100-x)$。该乘积最大时 $x=$ ____ cm",
+       "answer": "12.5",
+       "verify": "(100-75)/2",
+       "score": 5,
+       "explain": "$(75+x)$ 与 $(100-x)$ 之和恒为 175，两者相等时乘积最大：$75+x=100-x$，$x=12.5\\ \\mathrm{cm}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 要使水银全部溢出，气体温度至少要升到 ____ K（结果保留 3 位有效数字）",
+       "answer": "306",
+       "verify": "300*87.5*87.5/(100*75)",
+       "sig": 3,
+       "score": 5,
+       "explain": "$\\dfrac{pL}{T}$ 不变，乘积最大时温度最高：$T_m=\\dfrac{87.5\\times87.5}{100\\times75}\\times300\\ \\mathrm{K}\\approx306\\ \\mathrm{K}$。超过这一状态后，不再升温水银也会继续溢出。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"120\" y=\"57.5\" width=\"18\" height=\"112.5\" fill=\"#eef3f0\"/><rect x=\"120\" y=\"20\" width=\"18\" height=\"37.5\" fill=\"#9aa3a0\"/><line x1=\"120\" y1=\"57.5\" x2=\"138\" y2=\"57.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"20\" x2=\"138\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M120 20 L120 170 L138 170 L138 20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"158\" y1=\"57.5\" x2=\"158\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M158 170 L160.7 164 L155.3 164Z\" fill=\"#1d2320\"/><path d=\"M158 57.5 L155.3 63.5 L160.7 63.5Z\" fill=\"#1d2320\"/><line x1=\"138\" y1=\"57.5\" x2=\"164\" y2=\"57.5\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"138\" y1=\"170\" x2=\"164\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"166\" y=\"118\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">75 cm</text><line x1=\"158\" y1=\"20\" x2=\"158\" y2=\"57.5\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M158 57.5 L160.7 51.5 L155.3 51.5Z\" fill=\"#1d2320\"/><path d=\"M158 20 L155.3 26 L160.7 26Z\" fill=\"#1d2320\"/><line x1=\"138\" y1=\"20\" x2=\"164\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"166\" y=\"44\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">25 cm</text></svg>",
+     "explain": "溢出过程中压强减小、体积增大，温度并不是一直升高。用 $T\\propto pL$ 找到最高温度，它才是水银能全部溢出的临界温度。",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phcc02t02",
+   "title": "变质量气体：充气、抽气、漏气",
+   "band": 2,
+   "prereq": [
+    "phcc02p02",
+    "phcc02p03"
+   ],
+   "keywords": [
+    "变质量气体 充气 抽气",
+    "漏气 分装 气体问题"
+   ],
+   "method": {
+    "name": "把“变质量”化成“定质量”",
+    "steps": [
+     "圈定研究对象：充气时把将要充入的外界气体也圈进来，漏气时把漏出的气体也圈进来",
+     "写出这份气体的初态，各部分压强、温度相同才能直接把体积相加",
+     "写出末态，设想漏出或剩余的气体都处在同一压强、同一温度下",
+     "对这份定质量气体列玻意耳定律或状态方程；抽气要一次一次列，得到 $p_n=p_0\\left(\\dfrac{V}{V+V_0}\\right)^n$",
+     "求质量之比时，换到同温同压下比较体积，或用 $\\dfrac{m_1}{m_2}=\\dfrac{p_1V_1T_2}{p_2V_2T_1}$"
+    ]
+   },
+   "norm": "必须写清“以……气体为研究对象”，说明它的质量不变；压强计示数要先加上大气压；次数要取整数，并说明取舍理由。",
+   "examples": [
+    {
+     "stem": "如图，用打气筒给容积 $7.5\\ \\mathrm{L}$ 的篮球打气。打气前球内气体压强等于大气压 $1.0\\times10^5\\ \\mathrm{Pa}$，每次把 $0.25\\ \\mathrm{L}$、压强为 $1.0\\times10^5\\ \\mathrm{Pa}$ 的空气全部压入球内。不计温度变化和球的容积变化，要使球内压强达到 $1.6\\times10^5\\ \\mathrm{Pa}$，需打多少次？",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"210\" cy=\"100\" r=\"58\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"2\"/><rect x=\"140\" y=\"94\" width=\"18\" height=\"12\" fill=\"#fff\"/><path d=\"M153 94 L100 94\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M153 106 L100 106\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"82\" width=\"62\" height=\"36\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"66\" y=\"84\" width=\"9\" height=\"32\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"100\" x2=\"66\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"20\" y1=\"86\" x2=\"20\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"210\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">篮球</text><text x=\"76\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">打气筒</text></svg>",
+     "steps": [
+      "以球内原有气体和打入的 $n$ 次空气为研究对象，总质量不变。",
+      "初态：压强都是 $p_0=1.0\\times10^5\\ \\mathrm{Pa}$，总体积 $V_1=V+n\\Delta V=(7.5+0.25n)\\ \\mathrm{L}$。",
+      "末态：$p_2=1.6\\times10^5\\ \\mathrm{Pa}$，$V_2=V=7.5\\ \\mathrm{L}$。",
+      "等温变化：$p_0(V+n\\Delta V)=p_2V$，即 $7.5+0.25n=1.6\\times7.5=12$，解得 $n=18$。需要打 18 次。"
+     ]
+    },
+    {
+     "stem": "一间不密封的屋子，早晨室温为 $7\\ ^\\circ\\mathrm{C}$，供暖后升到 $27\\ ^\\circ\\mathrm{C}$，屋内气压始终等于大气压。求逸出屋子的空气质量占原来室内空气质量的百分比。（$0\\ ^\\circ\\mathrm{C}$ 取 273 K）",
+     "steps": [
+      "以早晨屋内的全部空气为研究对象，体积为 $V$，$T_1=280\\ \\mathrm{K}$。",
+      "设想逸出的空气仍与屋内空气同温同压，这份空气在 $T_2=300\\ \\mathrm{K}$ 时的总体积为 $V_2$。压强不变：$\\dfrac{V}{T_1}=\\dfrac{V_2}{T_2}$，$V_2=\\dfrac{300}{280}V=\\dfrac{15}{14}V$。",
+      "同温同压下质量与体积成正比，逸出部分的体积为 $V_2-V=\\dfrac1{14}V$，占总体积 $V_2$ 的比例就是质量的比例。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：逸出的空气质量占原来的 ____ %（结果保留 2 位有效数字）",
+      "answer": "6.7",
+      "verify": "(1-280/300)*100",
+      "sig": 2,
+      "explain": "$\\dfrac{V_2-V}{V_2}=\\dfrac{1/14}{15/14}=\\dfrac1{15}\\approx6.7\\%$。验算：$\\dfrac{m_2}{m_1}=\\dfrac{T_1}{T_2}=\\dfrac{280}{300}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "容积为 $40\\ \\mathrm{L}$ 的大氧气瓶内压强为 $12\\ \\mathrm{MPa}$。用它给容积均为 $5\\ \\mathrm{L}$ 的真空小瓶充气，每瓶充到 $1\\ \\mathrm{MPa}$，温度不变，氧气视为理想气体。最多能充满的小瓶数为",
+     "choices": [
+      "80",
+      "88",
+      "96",
+      "100"
+     ],
+     "answer": 1,
+     "explain": "大瓶压强降到 $1\\ \\mathrm{MPa}$ 时就不能再充。对全部氧气：$12\\times40=1\\times40+n\\times1\\times5$，$n=88$。忘记大瓶里还留有气体会得到 96。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "用抽气筒给容积为 $V$ 的容器抽气，抽气筒每次的工作容积为 $\\dfrac V4$，抽气前容器内压强为 $p_0$，温度不变。抽 2 次后容器内气体的压强为",
+     "choices": [
+      "$0.50p_0$",
+      "$0.56p_0$",
+      "$0.64p_0$",
+      "$0.80p_0$"
+     ],
+     "answer": 2,
+     "explain": "每抽一次，容器内气体等温膨胀到 $\\dfrac54V$，压强变为原来的 $\\dfrac45$。抽 2 次后 $p_2=\\left(\\dfrac45\\right)^2p_0=0.64p_0$。每次抽走的气体质量并不相同。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图，某农用喷雾器的容积为 $8.0\\ \\mathrm{L}$，装入 $6.0\\ \\mathrm{L}$ 药液后密封，上方空气的压强为 $1.0\\times10^5\\ \\mathrm{Pa}$。每次打气把 $0.20\\ \\mathrm{L}$、$1.0\\times10^5\\ \\mathrm{Pa}$ 的空气压入。外界大气压为 $1.0\\times10^5\\ \\mathrm{Pa}$，温度不变，忽略喷管内液体产生的压强。下列说法正确的是",
+     "choices": [
+      "打气 20 次后，内部空气的压强为 $3.0\\times10^5\\ \\mathrm{Pa}$",
+      "打气过程中，每次打气使压强增加的量相同",
+      "打气 20 次后停止打气，药液能全部喷出",
+      "要一次把药液全部喷出，至少打气 30 次"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M110 50 L110 170 L210 170 L210 50 L200 30 L130 30Z\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"111\" y=\"92\" width=\"98\" height=\"77\" fill=\"#d9e6ea\"/><line x1=\"110\" y1=\"92\" x2=\"210\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"142\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">空气</text><text x=\"142\" y=\"135\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">药液</text><path d=\"M188 160 L188 18 L250 18\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"256\" y=\"23\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">喷嘴</text><path d=\"M140 42 L70 42\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"30\" y=\"30\" width=\"40\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"50\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">打气筒</text></svg>",
+     "explain": "打 $n$ 次：$1.0\\times(2.0+0.20n)=p\\times2.0$，$p$ 每次增加 $0.10\\times10^5\\ \\mathrm{Pa}$，20 次后为 $3.0\\times10^5\\ \\mathrm{Pa}$。喷到内部压强降为大气压为止，空气体积为 $2.0+0.20n$，20 次时为 $6.0\\ \\mathrm{L}$，还剩 $2.0\\ \\mathrm{L}$ 药液；要达到 $8.0\\ \\mathrm{L}$ 需 30 次。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "潜水员出水后要进入减压舱。某减压舱容积为 $20\\ \\mathrm{m^3}$，关门时舱内空气压强为 $1.0\\times10^5\\ \\mathrm{Pa}$，温度为 $27\\ ^\\circ\\mathrm{C}$。先向舱内缓慢压入外界空气，外界空气的压强为 $1.0\\times10^5\\ \\mathrm{Pa}$、温度为 $27\\ ^\\circ\\mathrm{C}$，压入过程中舱内温度不变，直到舱内压强达到 $3.0\\times10^5\\ \\mathrm{Pa}$。不计人和设备的体积，$0\\ ^\\circ\\mathrm{C}$ 取 273 K。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 压入的外界空气在压入前的体积为 ____ $\\mathrm{m^3}$",
+       "answer": "40",
+       "verify": "(3.0*20-1.0*20)/1.0",
+       "score": 3,
+       "explain": "以舱内原有空气和压入的空气为研究对象：$p_0(V+V_x)=p_1V$，$V_x=\\left(\\dfrac{3.0}{1.0}-1\\right)\\times20\\ \\mathrm{m^3}=40\\ \\mathrm{m^3}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 关闭气阀后舱内温度升到 $37\\ ^\\circ\\mathrm{C}$，舱内压强变为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "3.1",
+       "verify": "3.0*310/300",
+       "score": 3,
+       "explain": "等容变化：$p_2=\\dfrac{310}{300}\\times3.0\\times10^5\\ \\mathrm{Pa}=3.1\\times10^5\\ \\mathrm{Pa}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 保持 $37\\ ^\\circ\\mathrm{C}$ 不变，缓慢放气使舱内压强降到 $1.24\\times10^5\\ \\mathrm{Pa}$，放出的空气质量占放气前舱内空气质量的 ____ %",
+       "answer": "60",
+       "verify": "(1-1.24/3.1)*100",
+       "score": 4,
+       "explain": "温度、容积相同时，舱内空气质量与压强成正比，剩余 $\\dfrac{1.24}{3.1}=40\\%$，放出 $60\\%$。"
+      }
+     ],
+     "explain": "充气时把外界空气圈进研究对象，放气时比较同温同体积下的压强。每一问都先说清研究对象，质量就不会乱。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "图为真空保鲜装置。保鲜盒容积为 $V$，盒内空气压强为 $p_0$。每次抽气时，活塞从抽气筒最下端缓慢提到最上端，盒内空气经阀门 K₁ 进入工作容积为 $V_0$ 的抽气筒，直到两边压强相等；随后 K₁ 关闭，活塞下压，筒内空气全部从 K₂ 排出。空气视为理想气体，温度不变，食物体积不计。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "p_0",
+        "V",
+        "V_0",
+        "n"
+       ],
+       "stem": "(1) 第 1 次抽气后，盒内空气的压强为 ____（用 $p_0$、$V$、$V_0$ 表示）",
+       "answer": "p_0*V/(V+V_0)",
+       "score": 4,
+       "explain": "以盒内原有空气为研究对象，等温膨胀到 $V+V_0$：$p_0V=p_1(V+V_0)$，$p_1=\\dfrac{V}{V+V_0}p_0$。"
+      },
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "p_0",
+        "V",
+        "V_0",
+        "n"
+       ],
+       "stem": "(2) 第 $n$ 次抽气后，盒内空气的压强为 ____（用 $p_0$、$V$、$V_0$、$n$ 表示）",
+       "answer": "p_0*(V/(V+V_0))^n",
+       "score": 4,
+       "explain": "每次都以盒内剩余空气为对象，同理有 $p_{n}=\\dfrac{V}{V+V_0}p_{n-1}$，连乘得 $p_n=\\left(\\dfrac{V}{V+V_0}\\right)^np_0$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若 $V_0=\\dfrac V4$，要使盒内压强不高于 $0.30p_0$，至少抽气 ____ 次",
+       "answer": "6",
+       "verify": "ceil(log(0.30)/log(0.8))",
+       "score": 4,
+       "explain": "$0.8^n\\le0.30$。$0.8^5\\approx0.328$，$0.8^6\\approx0.262$，所以至少抽 6 次。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"50\" y=\"60\" width=\"120\" height=\"90\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><text x=\"110\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">保鲜盒 V</text><rect x=\"230\" y=\"40\" width=\"44\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"232\" y=\"96\" width=\"40\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"252\" y1=\"96\" x2=\"252\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"238\" y1=\"22\" x2=\"266\" y2=\"22\" stroke=\"#1d2320\" stroke-width=\"3\"/><path d=\"M170 130 L229 130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M170 138 L229 138\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">K₁</text><line x1=\"196\" y1=\"130\" x2=\"203\" y2=\"138\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"134\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">K₂</text><line x1=\"275\" y1=\"128\" x2=\"282\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"250\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">抽气筒，工作容积 V₀</text></svg>",
+     "explain": "抽气是逐次的等温膨胀，每次的研究对象都是当时盒内剩下的空气，压强按同一比例递减，不能一次把 $nV_0$ 加上去。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "如图，容积分别为 $V$ 和 $2V$ 的刚性容器 A、B 用带阀门的细管相连，阀门关闭，两容器内装有同种理想气体，压强均为 $p$，热力学温度均为 $T$。打开阀门，并把 B 加热到 $2T$ 且保持不变，A 的温度仍保持为 $T$。稳定后，从 B 进入 A 的气体质量与 B 中原有气体质量之比为",
+     "choices": [
+      "1 : 2",
+      "1 : 3",
+      "1 : 4",
+      "1 : 6"
+     ],
+     "answer": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"60\" width=\"80\" height=\"80\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"190\" y=\"40\" width=\"110\" height=\"115\" fill=\"#eef3f0\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><path d=\"M120 96 L190 96\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M120 104 L190 104\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"155\" y1=\"86\" x2=\"155\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"155\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">阀门 K</text><text x=\"80\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"80\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">V</text><text x=\"245\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"245\" y=\"117\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2V</text></svg>",
+     "explain": "稳定后两边压强相等，设为 $p_x$。总质量不变，用 $\\dfrac{pV}{T}$ 表示气体的多少：$\\dfrac{pV}{T}+\\dfrac{2pV}{T}=\\dfrac{p_xV}{T}+\\dfrac{2p_xV}{2T}$，$p_x=1.5p$。A 中气体增加 $\\dfrac{0.5pV}{T}$，B 中原有 $\\dfrac{2pV}{T}$，比值为 $\\dfrac14$。",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phcc02t03",
+   "title": "两部分气体关联",
+   "band": 2,
+   "prereq": [
+    "phcc02p02",
+    "phcc02p03",
+    "phcc02t01"
+   ],
+   "keywords": [
+    "两部分气体 关联",
+    "活塞隔开两部分气体",
+    "水银柱移动 判断"
+   ],
+   "method": {
+    "name": "两份气体各列一个方程，再用压强关系和体积关系连起来",
+    "steps": [
+     "把两份气体分开，各自写出初态 $p$、$V$、$T$",
+     "对中间的活塞或液柱列平衡方程，得到末态的压强关系，如 $p_1=p_2$ 或 $p_{\\text{下}}=p_{\\text{上}}+\\dfrac{mg}{S}$",
+     "由总长度、总容积或连杆找出体积关系，如 $\\Delta V_1=-\\Delta V_2$",
+     "对两份气体分别列状态方程，联立求解",
+     "只问移动方向时，先假设不动，比较两边压强的增量 $\\Delta p=\\dfrac{\\Delta T}{T}p$"
+    ]
+   },
+   "norm": "两份气体的量用不同下标区分；先写压强关系和体积关系，再写气体方程；解出后检验长度、体积是否为正。",
+   "examples": [
+    {
+     "stem": "两端封闭的均匀玻璃管水平放置，中间一段 $15\\ \\mathrm{cm}$ 长的水银柱把空气分成 A、B 两段，长度均为 $20\\ \\mathrm{cm}$。把管缓慢转到竖直，A 在上方，A 段空气柱变为 $24\\ \\mathrm{cm}$，如图。温度不变，求水平放置时空气的压强。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"20\" y=\"90\" width=\"143\" height=\"14\" fill=\"#eef3f0\"/><rect x=\"72\" y=\"90\" width=\"39\" height=\"14\" fill=\"#9aa3a0\"/><line x1=\"72\" y1=\"90\" x2=\"72\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"111\" y1=\"90\" x2=\"111\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"20\" y=\"90\" width=\"143\" height=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"46\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 cm</text><text x=\"91.5\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">15 cm</text><text x=\"137\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 cm</text><text x=\"90\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水平</text><rect x=\"230\" y=\"25\" width=\"14\" height=\"143\" fill=\"#eef3f0\"/><rect x=\"230\" y=\"87.4\" width=\"14\" height=\"39\" fill=\"#9aa3a0\"/><line x1=\"230\" y1=\"87.4\" x2=\"244\" y2=\"87.4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"126.4\" x2=\"244\" y2=\"126.4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"230\" y=\"25\" width=\"14\" height=\"143\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"254\" y=\"60\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">A</text><text x=\"254\" y=\"155\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><text x=\"237\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">竖直</text></svg>",
+     "steps": [
+      "设水平时两段压强均为 $p$。总长度不变，竖直后 $L_A=24\\ \\mathrm{cm}$，则 $L_B=(40-24)\\ \\mathrm{cm}=16\\ \\mathrm{cm}$。",
+      "对 A：$20p=24p_A$，$p_A=\\dfrac56p$。对 B：$20p=16p_B$，$p_B=\\dfrac54p$。",
+      "竖直时水银柱平衡：$p_B=p_A+15\\ \\mathrm{cmHg}$。",
+      "代入：$\\dfrac54p-\\dfrac56p=\\dfrac5{12}p=15\\ \\mathrm{cmHg}$，解得 $p=36\\ \\mathrm{cmHg}$。"
+     ]
+    },
+    {
+     "stem": "如图，固定的封闭汽缸被可自由滑动的绝热活塞分成左、右两部分，体积相等，都装有压强为 $p_0$、温度为 $300\\ \\mathrm{K}$ 的理想气体。左侧缸壁绝热，右侧缸壁导热良好，环境温度保持 $300\\ \\mathrm{K}$。用电热丝缓慢加热左侧气体，稳定时右侧气体体积变为原来的 $\\dfrac34$。求左侧气体的温度。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"41\" y=\"61\" width=\"119\" height=\"80\" fill=\"#eef3f0\"/><rect x=\"165\" y=\"61\" width=\"114\" height=\"80\" fill=\"#eef3f0\"/><rect x=\"40\" y=\"60\" width=\"240\" height=\"82\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"155\" y=\"61\" width=\"10\" height=\"80\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"97\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">左</text><text x=\"222\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">右</text><path d=\"M60 125 L68 115 L76 135 L84 115 L92 135 L100 115 L108 125\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"125\" x2=\"60\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"108\" y1=\"125\" x2=\"108\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"84\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电热丝</text><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">绝热活塞</text></svg>",
+     "steps": [
+      "设两侧原体积均为 $V$。右侧气体等温变化：$p_0V=p\\cdot\\dfrac34V$，$p=\\dfrac43p_0$。",
+      "活塞平衡，左侧压强也是 $\\dfrac43p_0$。总容积不变，左侧体积为 $2V-\\dfrac34V=\\dfrac54V$。",
+      "对左侧气体列状态方程：$\\dfrac{p_0V}{300\\ \\mathrm{K}}=\\dfrac{\\frac43p_0\\cdot\\frac54V}{T}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：左侧气体的温度为 ____ K",
+      "answer": "500",
+      "verify": "300*4/3*5/4",
+      "explain": "$T=\\dfrac43\\times\\dfrac54\\times300\\ \\mathrm{K}=500\\ \\mathrm{K}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "如图，两端封闭的水平玻璃管中，一段水银柱把气体隔成左、右两部分，静止时左侧气体温度为 $280\\ \\mathrm{K}$，右侧气体温度为 $320\\ \\mathrm{K}$。使两侧气体都缓慢升高 $20\\ \\mathrm{K}$，水银柱将",
+     "choices": [
+      "向左移动",
+      "向右移动",
+      "保持不动",
+      "先向左再向右移动"
+     ],
+     "answer": 1,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"90\" width=\"240\" height=\"16\" fill=\"#eef3f0\"/><rect x=\"125\" y=\"90\" width=\"70\" height=\"16\" fill=\"#9aa3a0\"/><line x1=\"125\" y1=\"90\" x2=\"125\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"90\" x2=\"195\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"90\" width=\"240\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"82\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">左气体</text><text x=\"160\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水银</text><text x=\"238\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">右气体</text></svg>",
+     "explain": "初始两侧压强相等，设为 $p$。假设水银柱不动，两侧都是等容变化，$\\Delta p=\\dfrac{\\Delta T}{T}p$。左侧原来温度低，压强增加得多，水银柱被推向右侧。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图，导热汽缸被一个锁定的活塞分成 A、B 两部分，A 中气体压强为 $2.0\\times10^5\\ \\mathrm{Pa}$、体积为 $3.0\\ \\mathrm{L}$，B 中气体压强为 $1.0\\times10^5\\ \\mathrm{Pa}$、体积为 $2.0\\ \\mathrm{L}$。解除锁定，活塞可无摩擦滑动，稳定后环境温度未变。A 的体积为",
+     "choices": [
+      "$2.50\\ \\mathrm{L}$",
+      "$3.33\\ \\mathrm{L}$",
+      "$3.75\\ \\mathrm{L}$",
+      "$4.00\\ \\mathrm{L}$"
+     ],
+     "answer": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"41\" y=\"61\" width=\"238\" height=\"70\" fill=\"#eef3f0\"/><rect x=\"40\" y=\"60\" width=\"240\" height=\"72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"178\" y=\"61\" width=\"8\" height=\"70\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"232\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"182\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">活塞</text></svg>",
+     "explain": "稳定时两侧压强相等，设为 $p$。A：$2.0\\times3.0=pV_A$；B：$1.0\\times2.0=pV_B$，$V_A+V_B=5.0\\ \\mathrm{L}$。相加得 $p=1.6\\times10^5\\ \\mathrm{Pa}$，$V_A=3.75\\ \\mathrm{L}$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图，固定的绝热汽缸被可无摩擦滑动的绝热活塞分成 f、h 两部分，初始时两部分气体的压强、体积、温度都相同。用电热丝对 f 中气体缓慢加热一段时间后停止，稳定后",
+     "choices": [
+      "f 与 h 中气体的压强相等",
+      "h 中气体的温度保持不变",
+      "h 中气体的内能增加",
+      "f 中气体的温度高于 h 中气体的温度"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"41\" y=\"61\" width=\"238\" height=\"80\" fill=\"#eef3f0\"/><rect x=\"38\" y=\"58\" width=\"244\" height=\"86\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"155\" y=\"60\" width=\"10\" height=\"82\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"100\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">f</text><text x=\"222\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">h</text><path d=\"M60 125 L68 115 L76 135 L84 115 L92 135 L100 115 L108 125\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"125\" x2=\"60\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"108\" y1=\"125\" x2=\"108\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"84\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">电热丝</text><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">绝热活塞</text></svg>",
+     "explain": "活塞平衡，两侧压强相等。f 膨胀推动活塞压缩 h，h 绝热，外界对它做功，内能增加、温度升高。两份气体质量相同、压强相等，f 的体积大，所以 f 的温度更高。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图，竖直放置的密闭汽缸导热良好，质量 $m=10\\ \\mathrm{kg}$、面积 $S=20\\ \\mathrm{cm^2}$ 的活塞把气体分成 A、B 两部分，两部分气柱高都是 $20\\ \\mathrm{cm}$。环境温度为 $300\\ \\mathrm{K}$ 时，A 中气体压强为 $1.0\\times10^5\\ \\mathrm{Pa}$。$g$ 取 $10\\ \\mathrm{m/s^2}$，不计摩擦。缓慢升高环境温度，活塞上升了 $2.0\\ \\mathrm{cm}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 升温前 B 中气体的压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "1.5",
+       "verify": "1.0+10*10/(20*10^-4)/10^5",
+       "score": 3,
+       "explain": "对活塞：$p_BS=p_AS+mg$，$p_B=1.0\\times10^5\\ \\mathrm{Pa}+\\dfrac{100}{20\\times10^{-4}}\\ \\mathrm{Pa}=1.5\\times10^5\\ \\mathrm{Pa}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 升温后的环境温度为 ____ K",
+       "answer": "594",
+       "verify": "300*0.5/(1.5*20/22-1.0*20/18)",
+       "score": 6,
+       "explain": "设 $T=k\\times300\\ \\mathrm{K}$。A：$p_A=\\dfrac{20k}{18}\\times10^5\\ \\mathrm{Pa}$；B：$p_B=\\dfrac{1.5\\times20k}{22}\\times10^5\\ \\mathrm{Pa}$。压强差仍为 $0.5\\times10^5\\ \\mathrm{Pa}$：$\\dfrac{15k}{11}-\\dfrac{10k}{9}=0.5$，$k=1.98$，$T=594\\ \\mathrm{K}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 升温后 A 中气体的压强为 ____ $\\times10^5\\ \\mathrm{Pa}$",
+       "answer": "2.2",
+       "verify": "1.0*594/300*20/18",
+       "score": 3,
+       "explain": "$p_A=\\dfrac{20\\times1.98}{18}\\times10^5\\ \\mathrm{Pa}=2.2\\times10^5\\ \\mathrm{Pa}$，此时 $p_B=2.7\\times10^5\\ \\mathrm{Pa}$，差值仍为 $0.5\\times10^5\\ \\mathrm{Pa}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"111\" y=\"21\" width=\"88\" height=\"150\" fill=\"#eef3f0\"/><rect x=\"110\" y=\"20\" width=\"90\" height=\"152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"110\" y=\"91\" width=\"90\" height=\"10\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"155\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"200\" y1=\"96\" x2=\"226\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"230\" y=\"101\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">活塞</text><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"91\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M90 91 L92.7 85 L87.3 85Z\" fill=\"#1d2320\"/><path d=\"M90 20 L87.3 26 L92.7 26Z\" fill=\"#1d2320\"/><text x=\"82\" y=\"60\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">20 cm</text><line x1=\"90\" y1=\"101\" x2=\"90\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M90 172 L92.7 166 L87.3 166Z\" fill=\"#1d2320\"/><path d=\"M90 101 L87.3 107 L92.7 107Z\" fill=\"#1d2320\"/><text x=\"82\" y=\"142\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">20 cm</text></svg>",
+     "explain": "活塞的重力不变，两部分气体的压强差始终为 $\\dfrac{mg}{S}$；总高度不变，一边增高多少，另一边就减少多少。这两个关系把两份气体连起来。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图，两个固定的水平汽缸 A、B 开口相对，活塞面积分别为 $2S$ 和 $S$，用刚性轻杆相连，可无摩擦滑动。初始时两缸内气体压强都等于大气压 $p_0$，体积都是 $V_0$，温度都是 $300\\ \\mathrm{K}$。缓慢加热 A 中气体，B 中气体温度保持不变，稳定时 B 的体积变为 $0.80V_0$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 稳定时 B 中气体的压强为 ____ $p_0$（填倍数）",
+       "answer": "1.25",
+       "verify": "1/0.8",
+       "score": 3,
+       "explain": "B 等温变化：$p_0V_0=p_B\\times0.80V_0$，$p_B=1.25p_0$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 稳定时 A 中气体的压强为 ____ $p_0$（填倍数）",
+       "answer": "1.125",
+       "verify": "1+(1.25-1)*1/2",
+       "score": 4,
+       "explain": "对两活塞和杆整体：$(p_A-p_0)\\cdot2S=(p_B-p_0)S$，$p_A=p_0+\\dfrac{0.25p_0}{2}=1.125p_0$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 稳定时 A 中气体的温度为 ____ K",
+       "answer": "472.5",
+       "verify": "300*1.125*1.4",
+       "score": 5,
+       "explain": "活塞位移 $x=\\dfrac{0.20V_0}{S}$，A 的体积增大 $2Sx=0.40V_0$，$V_A=1.4V_0$。$T_A=1.125\\times1.4\\times300\\ \\mathrm{K}=472.5\\ \\mathrm{K}$。"
+      }
+     ],
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"31\" y=\"51\" width=\"78\" height=\"100\" fill=\"#eef3f0\"/><path d=\"M140 50 L30 50 L30 152 L140 152\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"109\" y=\"51\" width=\"9\" height=\"100\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"211\" y=\"76\" width=\"78\" height=\"50\" fill=\"#eef3f0\"/><path d=\"M180 75 L290 75 L290 127 L180 127\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"202\" y=\"76\" width=\"9\" height=\"50\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"118\" y=\"98\" width=\"84\" height=\"6\" fill=\"#fff\"/><rect x=\"118\" y=\"98\" width=\"84\" height=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"70\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"252\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"160\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">连杆</text><text x=\"70\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2S</text><text x=\"252\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text></svg>",
+     "explain": "连杆使两活塞位移相同，但面积不同，所以体积变化之比等于面积之比，压强增量之比等于面积的反比。",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "如图，竖直导热汽缸内，质量可忽略的上活塞和质量为 $M$ 的下活塞封住Ⅰ、Ⅱ两份气体，大气压为 $p_0$，$\\dfrac{Mg}{S}=p_0$，两份气柱高都是 $12\\ \\mathrm{cm}$。用竖直向下的力 $F$ 缓慢压上活塞，使Ⅱ的气柱高变为 $9\\ \\mathrm{cm}$，温度不变，不计摩擦。上活塞下降的距离为",
+     "choices": [
+      "$3.0\\ \\mathrm{cm}$",
+      "$4.8\\ \\mathrm{cm}$",
+      "$6.0\\ \\mathrm{cm}$",
+      "$7.8\\ \\mathrm{cm}$"
+     ],
+     "answer": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"111\" y=\"60\" width=\"88\" height=\"110\" fill=\"#eef3f0\"/><path d=\"M110 24 L110 172 L200 172 L200 24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><rect x=\"111\" y=\"56\" width=\"88\" height=\"5\" fill=\"#c9cfcb\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"111\" y=\"112\" width=\"88\" height=\"10\" fill=\"#9aa3a0\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Ⅰ</text><text x=\"155\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Ⅱ</text><line x1=\"200\" y1=\"58\" x2=\"226\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"230\" y=\"63\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">轻活塞</text><line x1=\"200\" y1=\"117\" x2=\"226\" y2=\"117\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"230\" y=\"122\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">重活塞</text><line x1=\"155\" y1=\"18\" x2=\"155\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M155 54 L158.6 46 L151.4 46Z\" fill=\"#1d2320\"/><text x=\"166\" y=\"30\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F</text></svg>",
+     "explain": "初态Ⅰ的压强为 $p_0$，Ⅱ为 $2p_0$。Ⅱ：$2p_0\\times12=p_2\\times9$，$p_2=\\dfrac83p_0$，则Ⅰ的压强为 $p_2-p_0=\\dfrac53p_0$，气柱高 $\\dfrac{12}{5/3}\\ \\mathrm{cm}=7.2\\ \\mathrm{cm}$。上活塞下降 $(12-9)+(12-7.2)=7.8\\ \\mathrm{cm}$。",
+     "tier": "压轴"
+    }
+   ]
+  }
+ ]
+}

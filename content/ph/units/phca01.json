@@ -1,0 +1,2842 @@
+{
+ "unit": "phca01",
+ "points": [
+  {
+   "id": "phca01p01",
+   "title": "动量",
+   "prereq": [],
+   "keywords": [
+    "动量 概念 高中物理",
+    "动量变化量 矢量",
+    "动量与动能的关系"
+   ],
+   "lesson": "动量描述物体“运动的量”有多大：质量越大、速度越大的物体越难停下来。碰撞、爆炸这类过程里力又大又短、说不清楚，但动量算得清，所以这一章的规律都用它来写。\n\n**定义**：物体质量与速度的乘积，$p=mv$。$m$ 的单位是 $\\mathrm{kg}$，$v$ 的单位是 $\\mathrm{m/s}$，$p$ 的单位是 $\\mathrm{kg\\cdot m/s}$。\n\n- 动量是**矢量**，方向与速度方向相同；它对应某一时刻，通常以地面为参考系。\n- **动量变化量** $\\Delta p=p'-p$，也是矢量，是“末减初”。在一条直线上运动时，先规定正方向，把速度带上正负号再相减。\n- 与动能的联系：$E_k=\\dfrac{p^2}{2m}$。动能是标量，只看速度大小；动量还看方向。速度大小不变、方向改变时，动能不变，动量变了。\n\n**例** 质量 $0.060\\ \\mathrm{kg}$ 的网球以 $30\\ \\mathrm{m/s}$ 的速度水平飞来，被球拍以 $40\\ \\mathrm{m/s}$ 的速度沿原路击回。求动量变化量。\n解：取飞来的方向为正方向，则 $v=30\\ \\mathrm{m/s}$，$v'=-40\\ \\mathrm{m/s}$。\n$\\Delta p=mv'-mv=0.060\\times(-40)\\ \\mathrm{kg\\cdot m/s}-0.060\\times30\\ \\mathrm{kg\\cdot m/s}=-4.2\\ \\mathrm{kg\\cdot m/s}$。\n负号说明动量变化量的方向与飞来的方向相反。它的大小是 $4.2\\ \\mathrm{kg\\cdot m/s}$，不是 $0.6\\ \\mathrm{kg\\cdot m/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：动量和动能谁涨得快",
+     "body": "先只看碰撞前的两根条。拖动 $v_1$，让它从 $2\\ \\mathrm{m/s}$ 变成 $4\\ \\mathrm{m/s}$：动量条变成 2 倍，动能条却变成 4 倍，因为 $p$ 与 $v$ 成正比，$E_k$ 与 $v^2$ 成正比。再把 $v_1$ 固定，拖动 $m_1$ 变成 2 倍：两根条都变成 2 倍。把 $v_1$ 拖成负值，动量条翻到另一侧，动能条仍是正的。结论：动量带方向，动能不带；速度翻倍时动能涨得更快。",
+     "explore": {
+      "kind": "collide",
+      "m1": 1,
+      "m2": 2,
+      "v1": 4,
+      "v2": 0,
+      "e": 1
+     },
+     "check": {
+      "type": "choice",
+      "stem": "一辆车的速度变为原来的 3 倍，质量不变。它的动量和动能分别变为原来的",
+      "choices": [
+       "9 倍、9 倍",
+       "9 倍、3 倍",
+       "3 倍、3 倍",
+       "3 倍、9 倍"
+      ],
+      "answer": 3,
+      "explain": "$p=mv$ 与速度成正比，变为 3 倍；$E_k=\\frac12mv^2$ 与速度的平方成正比，变为 9 倍。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：反弹的动量变化",
+     "body": "题目：质量 $0.5\\ \\mathrm{kg}$ 的球以 $6\\ \\mathrm{m/s}$ 撞墙，以 $4\\ \\mathrm{m/s}$ 弹回，求动量变化量的大小。\n有人这样写：$\\Delta p=0.5\\times6-0.5\\times4=1\\ \\mathrm{kg\\cdot m/s}$。\n错在哪？他把两个**大小**相减，丢了方向。球弹回后速度反向，取撞墙方向为正，末速度应写成 $-4\\ \\mathrm{m/s}$：\n$\\Delta p=0.5\\times(-4)-0.5\\times6=-5\\ \\mathrm{kg\\cdot m/s}$，大小是 $5\\ \\mathrm{kg\\cdot m/s}$。\n避免的办法：写式子之前先写一句“取……方向为正方向”，再把每个速度的正负号标好。只要是反弹，$\\Delta p$ 的大小就是两个动量大小**相加**。",
+     "check": {
+      "type": "fill",
+      "stem": "质量 $2\\ \\mathrm{kg}$ 的滑块以 $3\\ \\mathrm{m/s}$ 向右运动，被弹簧弹回后以 $2\\ \\mathrm{m/s}$ 向左运动，动量变化量的大小为 ____ kg·m/s",
+      "answer": "10",
+      "verify": "2*3+2*2",
+      "explain": "取向右为正，$\\Delta p=2\\times(-2)-2\\times3=-10\\ \\mathrm{kg\\cdot m/s}$，大小为 $10\\ \\mathrm{kg\\cdot m/s}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：动量和动能怎样互相换算",
+     "body": "由 $p=mv$ 得 $v=\\dfrac pm$，代入 $E_k=\\dfrac12mv^2$：\n$$E_k=\\frac12m\\left(\\frac pm\\right)^2=\\frac{p^2}{2m},\\qquad p=\\sqrt{2mE_k}$$\n两条式子能直接回答两类问题。\n动量大小相同：$E_k=\\dfrac{p^2}{2m}$，质量小的动能大。所以静止的炸弹炸成两块，轻的那块带走更多动能。\n动能相同：$p=\\sqrt{2mE_k}$，质量大的动量大。\n还有一个常用的推论：同一物体动能变化时动量一定变化；动量变化时动能不一定变化，匀速圆周运动就是例子。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "对于质量不变的物体，关于动量，下列说法正确的是",
+     "choices": [
+      "物体的动量改变，动能一定跟着改变",
+      "质量大的物体动量一定比质量小的大",
+      "物体的动量改变，速度一定改变",
+      "两物体动能相等，动量大小一定相等"
+     ],
+     "answer": 2,
+     "explain": "质量一定的物体，$p=mv$ 改变只能是速度改变（大小或方向）。若只是方向改变，动能不变。动量大小由质量和速度共同决定；动能相等时 $p=\\sqrt{2mE_k}$，质量不同则动量大小不同。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "质量为 $0.45\\ \\mathrm{kg}$ 的足球以 $20\\ \\mathrm{m/s}$ 的速度飞出，它的动量大小为 ____ kg·m/s",
+     "answer": "9",
+     "verify": "0.45*20",
+     "explain": "$p=mv=0.45\\times20\\ \\mathrm{kg\\cdot m/s}=9\\ \\mathrm{kg\\cdot m/s}$，方向与速度方向相同。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "动量是矢量，方向与物体的速度方向相同",
+      "做匀速圆周运动的物体，动量保持不变",
+      "$1\\ \\mathrm{kg\\cdot m/s}=1\\ \\mathrm{N\\cdot s}$"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "匀速圆周运动的速度方向时刻改变，动量也时刻改变。$1\\ \\mathrm{N\\cdot s}=1\\ \\mathrm{kg\\cdot m/s^2}\\times1\\ \\mathrm{s}=1\\ \\mathrm{kg\\cdot m/s}$，两个单位等价。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "质量为 $0.27\\ \\mathrm{kg}$ 的排球以 $10\\ \\mathrm{m/s}$ 的水平速度飞来，被拦网队员以 $15\\ \\mathrm{m/s}$ 的速度沿原路拦回。取排球飞来的方向为正方向，排球的动量变化量为 ____ kg·m/s",
+     "answer": "-6.75",
+     "verify": "0.27*(-15)-0.27*10",
+     "explain": "末速度为 $-15\\ \\mathrm{m/s}$，$\\Delta p=0.27\\times(-15)\\ \\mathrm{kg\\cdot m/s}-0.27\\times10\\ \\mathrm{kg\\cdot m/s}=-6.75\\ \\mathrm{kg\\cdot m/s}$，负号表示与飞来的方向相反。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "如图所示，质量为 $m$ 的小球以大小为 $v$ 的速度沿逆时针方向做匀速圆周运动，从 $A$ 点运动四分之一周到达 $B$ 点。此过程中小球动量变化量的大小为",
+     "choices": [
+      "$mv$",
+      "$0$",
+      "$2mv$",
+      "$\\sqrt2mv$"
+     ],
+     "answer": 3,
+     "explain": "$A$ 处速度竖直向上，$B$ 处速度水平向左，两个动量互相垂直，大小都是 $mv$。$\\Delta p$ 是这两个矢量的差，由勾股定理得大小为 $\\sqrt2mv$。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"150\" cy=\"105\" r=\"65\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"105\" r=\"5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"40\" r=\"5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"105\" x2=\"215\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"105\" x2=\"150\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"215\" y1=\"100\" x2=\"215\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"215,58 211.9,65.4 218.1,65.4\" fill=\"#1d2320\"/><line x1=\"145\" y1=\"40\" x2=\"103\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"103,40 110.4,43.1 110.4,36.9\" fill=\"#1d2320\"/><text x=\"140\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><text x=\"230\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"158\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"230\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v</text><text x=\"98\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "质量为 $m$ 的物体动能为 $E_k$，它的动量大小为 ____（用 $m$、$E_k$ 表示）",
+     "vars": [
+      "m",
+      "E_k"
+     ],
+     "answer": "sqrt(2*m*E_k)",
+     "explain": "由 $E_k=\\dfrac{p^2}{2m}$ 解得 $p=\\sqrt{2mE_k}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "质量为 $2\\ \\mathrm{kg}$ 的物体沿直线运动，$v-t$ 图像如图所示。$0\\sim5\\ \\mathrm{s}$ 内物体的动量变化量为",
+     "choices": [
+      "$20\\ \\mathrm{kg\\cdot m/s}$",
+      "$4\\ \\mathrm{kg\\cdot m/s}$",
+      "$-20\\ \\mathrm{kg\\cdot m/s}$",
+      "$-4\\ \\mathrm{kg\\cdot m/s}$"
+     ],
+     "answer": 2,
+     "explain": "初速度 $6\\ \\mathrm{m/s}$，末速度 $-4\\ \\mathrm{m/s}$，$\\Delta p=2\\times(-4)\\ \\mathrm{kg\\cdot m/s}-2\\times6\\ \\mathrm{kg\\cdot m/s}=-20\\ \\mathrm{kg\\cdot m/s}$。只把大小相减会得到错误的 $-4\\ \\mathrm{kg\\cdot m/s}$。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\"><line x1=\"50\" y1=\"100\" x2=\"290\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"290,100 282.6,96.9 282.6,103.1\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"185\" x2=\"50\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,12 46.9,19.4 53.1,19.4\" fill=\"#1d2320\"/><text x=\"290\" y=\"90\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/s</text><text x=\"58\" y=\"18\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"40\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"50\" y1=\"28\" x2=\"250\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"40\" y=\"33\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">6</text><line x1=\"250\" y1=\"148\" x2=\"250\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"250\" y1=\"148\" x2=\"50\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"36\" y=\"153\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">-4</text><text x=\"164\" y=\"95\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">3</text><text x=\"250\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">5</text></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "multi",
+     "stem": "（多选）甲、乙两物体的动量大小相等，甲的质量是乙的 4 倍。下列说法正确的是",
+     "choices": [
+      "甲的动能是乙的四分之一",
+      "甲的速度大小是乙的四分之一",
+      "甲的动能是乙的 4 倍",
+      "两物体的动量一定相同"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$p=mv$ 相等，质量为 4 倍则速度为 $\\frac14$；$E_k=\\frac{p^2}{2m}$，动能也为 $\\frac14$。只说大小相等，方向可能不同，动量不一定相同。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "质量为 $0.2\\ \\mathrm{kg}$ 的弹性球从离地 $1.8\\ \\mathrm{m}$ 高处由静止下落，与水平地面碰撞后竖直弹起，上升的最大高度为 $0.8\\ \\mathrm{m}$。不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 球落地前瞬间的动量大小为 ____ kg·m/s",
+       "answer": "1.2",
+       "verify": "0.2*sqrt(2*10*1.8)",
+       "explain": "落地速度 $v_1=\\sqrt{2gh_1}=6\\ \\mathrm{m/s}$，$p_1=0.2\\times6\\ \\mathrm{kg\\cdot m/s}=1.2\\ \\mathrm{kg\\cdot m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 球与地面碰撞过程中，动量变化量的大小为 ____ kg·m/s",
+       "answer": "2",
+       "verify": "0.2*(sqrt(2*10*0.8)+sqrt(2*10*1.8))",
+       "explain": "弹起速度 $v_2=\\sqrt{2gh_2}=4\\ \\mathrm{m/s}$，方向向上。取向上为正，$\\Delta p=0.2\\times4-0.2\\times(-6)=2\\ \\mathrm{kg\\cdot m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 碰撞过程中球损失的机械能为 ____ J",
+       "answer": "2",
+       "verify": "0.2*10*(1.8-0.8)",
+       "explain": "$\\Delta E=\\frac12mv_1^2-\\frac12mv_2^2=3.6\\ \\mathrm{J}-1.6\\ \\mathrm{J}=2\\ \\mathrm{J}$，也等于 $mg(h_1-h_2)$。"
+      }
+     ],
+     "explain": "动量相减要带方向，反弹时大小相加；动能相减只看大小。两种“变化”算法不同，不能混用。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "甲、乙两物体做直线运动，动能 $E_k$ 与动量平方 $p^2$ 的关系图线如图所示，则乙的质量为 ____ kg",
+     "answer": "4",
+     "verify": "16/(2*2)",
+     "explain": "$E_k=\\dfrac{1}{2m}p^2$，图线斜率为 $\\dfrac1{2m}$。乙的斜率为 $\\dfrac{2}{16}$，所以 $m=\\dfrac{16}{2\\times2}\\ \\mathrm{kg}=4\\ \\mathrm{kg}$；斜率越小，质量越大。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\"><line x1=\"45\" y1=\"170\" x2=\"305\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"305,170 297.6,166.9 297.6,173.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"170\" x2=\"45\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,12 41.9,19.4 48.1,19.4\" fill=\"#1d2320\"/><text x=\"303\" y=\"187\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\"></text><text x=\"53\" y=\"20\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">E<tspan dy=\"4\" font-size=\"10\">k</tspan><tspan dy=\"-4\">/J</tspan></text><text x=\"36\" y=\"184\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><text x=\"305\" y=\"206\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">p²/(kg²·m²·s⁻²)</text><line x1=\"45\" y1=\"170\" x2=\"261\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"170\" x2=\"285\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"237\" y1=\"50\" x2=\"237\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"237\" y1=\"50\" x2=\"45\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"237\" y1=\"110\" x2=\"45\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"35\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">4</text><text x=\"35\" y=\"115\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"237\" y=\"187\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">16</text><text x=\"268\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">甲</text><text x=\"296\" y=\"98\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">乙</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "质量为 {m:d} kg 的滑块沿直线运动，速度为 {v:d} m/s，它的动量大小为 ____ kg·m/s",
+     "vars": {
+      "m": {
+       "choose": [
+        0.2,
+        0.5,
+        1.5,
+        2,
+        4
+       ]
+      },
+      "v": [
+       2,
+       12
+      ]
+     },
+     "difficulty": 1,
+     "explain": "$p=mv={m:d}\\times{v:d}\\ \\mathrm{kg\\cdot m/s}$。",
+     "answer": "m*v"
+    },
+    {
+     "id": "t2",
+     "stem": "质量为 {m:d} kg 的小球以 {a:d} m/s 的速度水平撞向竖直墙壁，以 {b:d} m/s 的速度沿原路弹回，小球动量变化量的大小为 ____ kg·m/s",
+     "vars": {
+      "m": {
+       "choose": [
+        0.1,
+        0.2,
+        0.4,
+        0.5
+       ]
+      },
+      "a": [
+       5,
+       12
+      ],
+      "b": [
+       2,
+       11
+      ]
+     },
+     "difficulty": 2,
+     "explain": "取撞墙方向为正，末速度为负，$|\\Delta p|=m(v+v^\\prime)={m:d}\\times({a:d}+{b:d})\\ \\mathrm{kg\\cdot m/s}$。",
+     "answer": "m*(a+b)",
+     "where": "b<a"
+    },
+    {
+     "id": "t3",
+     "stem": "一个物体的动量大小为 {p:d} kg·m/s，质量为 {m:d} kg，它的动能为 ____ J",
+     "vars": {
+      "p": {
+       "choose": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        20
+       ]
+      },
+      "m": {
+       "choose": [
+        0.5,
+        1,
+        2,
+        4,
+        5
+       ]
+      }
+     },
+     "difficulty": 2,
+     "explain": "$E_k=\\dfrac{p^2}{2m}=\\dfrac{{p:d}^2}{2\\times{m:d}}\\ \\mathrm{J}$。",
+     "answer": "p^2/(2*m)"
+    }
+   ]
+  },
+  {
+   "id": "phca01p02",
+   "title": "动量定理",
+   "prereq": [
+    "phca01p01"
+   ],
+   "keywords": [
+    "动量定理 冲量",
+    "动量定理 缓冲",
+    "F-t 图像 冲量"
+   ],
+   "lesson": "力持续作用一段时间，会让动量改变。动量定理把“力和时间”与“动量变化”直接连起来，中间过程多复杂都不用管，特别适合求碰撞、缓冲中的平均力。\n\n**冲量**：$I=F\\Delta t$，单位 $\\mathrm{N\\cdot s}$，矢量，恒力的冲量与力同向。变力的冲量等于 $F-t$ 图线与时间轴围成的面积。\n\n**动量定理**：物体所受**合力**的冲量等于它的动量变化量，\n$$F_{合}\\Delta t=mv'-mv$$\n它来自牛顿第二定律 $F=m\\dfrac{v'-v}{\\Delta t}$，对变力、曲线运动也成立，变力时 $F$ 取平均值。$\\Delta p$ 一定时，作用时间越长，平均作用力越小，这就是缓冲。\n\n用法：选对象和过程 → 受力分析，写出每个力的冲量 → 规定正方向 → 列式。竖直方向的碰撞别漏了重力。\n\n**例** 质量 $60\\ \\mathrm{kg}$ 的跳高运动员越过横杆后，从比海绵垫高 $1.8\\ \\mathrm{m}$ 处自由下落（以重心计），接触海绵垫后经 $0.6\\ \\mathrm{s}$ 停下。$g$ 取 $10\\ \\mathrm{m/s^2}$，求海绵垫对运动员的平均作用力。\n解：触垫速度 $v=\\sqrt{2gh}=6\\ \\mathrm{m/s}$，方向向下。取向上为正，对触垫过程：\n$(F-mg)\\Delta t=0-(-mv)$。\n$F=\\dfrac{mv}{\\Delta t}+mg=\\dfrac{60\\times6}{0.6}\\ \\mathrm{N}+600\\ \\mathrm{N}=1200\\ \\mathrm{N}$，方向竖直向上。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：时间拉长，力就变小",
+     "body": "图中曲线表示“动量变化量一定时，平均合力与作用时间的关系”：横轴 $x$ 是作用时间，纵轴是平均合力，曲线是 $F=\\dfrac{\\Delta p}{\\Delta t}$，$P$ 就是 $\\Delta p$。沿曲线从 $x=1$ 看到 $x=3$，力降到原来的三分之一，但“力 × 时间”始终等于 $P$，因为冲量由动量变化决定。再拖动 $P$ 变大，整条曲线抬高：动量变化越大，同样时间内需要的力越大。结论：想减小冲击力，要么减小 $\\Delta p$，要么延长作用时间。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "P/x"
+       }
+      ],
+      "params": {
+       "P": [
+        2,
+        12,
+        1,
+        6
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       12
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "同一个鸡蛋从同一高度落下后停住，落在泡沫垫上的停止时间是落在瓷砖上的 20 倍。两种情况下鸡蛋所受合力的平均值之比（泡沫垫比瓷砖）为",
+      "choices": [
+       "$1:1$",
+       "$1:20$",
+       "$1:400$",
+       "$20:1$"
+      ],
+      "answer": 1,
+      "explain": "两次落地速度相同、末速度都是零，动量变化相同，平均合力与作用时间成反比。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：漏掉的重力",
+     "body": "题目：质量 $2\\ \\mathrm{kg}$ 的物体以 $5\\ \\mathrm{m/s}$ 竖直落到地面，$0.1\\ \\mathrm{s}$ 后停下，$g$ 取 $10\\ \\mathrm{m/s^2}$，求地面对它的平均作用力。\n有人写：$F\\Delta t=mv$，$F=\\dfrac{2\\times5}{0.1}=100\\ \\mathrm{N}$。\n错在哪？动量定理里的冲量是**合力**的冲量，这个 $100\\ \\mathrm{N}$ 是合力。物体还受向下的重力 $20\\ \\mathrm{N}$，所以 $F-mg=100\\ \\mathrm{N}$，$F=120\\ \\mathrm{N}$。\n避免的办法：先画受力图，再写 $(F-mg)\\Delta t$。什么时候能忽略重力？当作用时间极短、算出的力比重力大几十倍以上时才可以，而且要在解答里说明。",
+     "check": {
+      "type": "fill",
+      "stem": "质量 $1\\ \\mathrm{kg}$ 的物体以 $4\\ \\mathrm{m/s}$ 竖直落到沙坑里，经 $0.2\\ \\mathrm{s}$ 停下，$g$ 取 $10\\ \\mathrm{m/s^2}$，沙坑对物体的平均作用力为 ____ N",
+      "answer": "30",
+      "verify": "1*4/0.2+1*10",
+      "explain": "$(F-mg)\\Delta t=mv$，$F=\\dfrac{1\\times4}{0.2}\\ \\mathrm{N}+10\\ \\mathrm{N}=30\\ \\mathrm{N}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "安全气囊到底帮了多少忙",
+     "body": "一辆车以 $15\\ \\mathrm{m/s}$（约 $54\\ \\mathrm{km/h}$）的速度撞上障碍物后停下，车内乘员质量 $60\\ \\mathrm{kg}$，动量要从 $900\\ \\mathrm{kg\\cdot m/s}$ 减到零。这个变化躲不掉，能改变的只有时间。\n如果乘员撞上方向盘，大约 $0.01\\ \\mathrm{s}$ 就停住，平均作用力约 $\\dfrac{900}{0.01}\\ \\mathrm{N}=9\\times10^4\\ \\mathrm{N}$，相当于体重的 150 倍。\n有安全带和气囊时，停下来的时间延长到约 $0.1\\ \\mathrm{s}$，平均作用力降到 $9\\times10^3\\ \\mathrm{N}$，而且分散在更大的面积上。\n码头的旧轮胎、头盔里的泡沫、跳远的沙坑，做的都是同一件事：$\\Delta p$ 不变，把 $\\Delta t$ 拉长。反过来，钉钉子用铁锤不用橡皮锤，就是要让 $\\Delta t$ 变短。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "一本书静止在水平桌面上，关于一段时间内书所受各力的冲量，下列说法正确的是",
+     "choices": [
+      "合力的冲量不为零",
+      "重力的冲量不为零",
+      "重力不做功，所以重力的冲量为零",
+      "支持力的冲量为零"
+     ],
+     "answer": 1,
+     "explain": "冲量是力与时间的乘积，只要力作用了一段时间，冲量就不为零，与物体是否运动无关。重力与支持力的冲量等大反向，合冲量为零，所以书的动量不变。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "质量为 $0.4\\ \\mathrm{kg}$ 的足球原来静止，被踢出时的速度为 $25\\ \\mathrm{m/s}$，脚与球的作用时间为 $0.01\\ \\mathrm{s}$，则脚对球的平均作用力大小约为 ____ N（不计其他力）",
+     "answer": "1000",
+     "verify": "0.4*25/0.01",
+     "explain": "由 $F\\Delta t=mv-0$ 得 $F=\\dfrac{0.4\\times25}{0.01}\\ \\mathrm{N}=1000\\ \\mathrm{N}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "码头边沿挂旧轮胎，是为了延长船靠岸时的作用时间",
+      "物体的动量越大，它受到的冲量就越大",
+      "合力的冲量方向与动量变化量的方向相同"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "冲量等于动量的**变化量**，与动量本身的大小没有必然关系。轮胎形变使作用时间变长，$\\Delta p$ 一定时平均作用力减小。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "质量为 $4\\ \\mathrm{kg}$ 的物体静止在光滑水平面上，从 $t=0$ 起受到水平力 $F$ 的作用，$F$ 方向不变，大小随时间的变化如图所示。$t=4\\ \\mathrm{s}$ 时物体的速度大小为 ____ m/s",
+     "answer": "6",
+     "verify": "(0.5*2*8+8*2)/4",
+     "explain": "$F-t$ 图线与时间轴围成的面积表示冲量：$I=\\frac12\\times2\\times8\\ \\mathrm{N\\cdot s}+8\\times2\\ \\mathrm{N\\cdot s}=24\\ \\mathrm{N\\cdot s}$。由 $I=mv$ 得 $v=\\dfrac{24}{4}\\ \\mathrm{m/s}=6\\ \\mathrm{m/s}$。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\"><line x1=\"50\" y1=\"165\" x2=\"290\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"290,165 282.6,161.9 282.6,168.1\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,15 46.9,22.4 53.1,22.4\" fill=\"#1d2320\"/><text x=\"288\" y=\"182\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/s</text><text x=\"58\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">F/N</text><text x=\"41\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"50\" y1=\"165\" x2=\"150\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"45\" x2=\"250\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"45\" x2=\"150\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"40\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">8</text><text x=\"150\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"250\" y=\"182\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">4</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "如图所示，质量为 $m$ 的物块沿倾角为 $\\theta$ 的光滑固定斜面由静止下滑，重力加速度为 $g$。在下滑的时间 $t$ 内，下列说法正确的是",
+     "choices": [
+      "支持力的冲量为零",
+      "合力的冲量大小为 $mgt\\sin\\theta$",
+      "重力的冲量大小为 $mgt\\sin\\theta$",
+      "支持力的冲量大小为 $mgt\\sin\\theta$"
+     ],
+     "answer": 1,
+     "explain": "冲量用力乘时间，不用分解到运动方向：重力的冲量为 $mgt$，支持力的冲量为 $mgt\\cos\\theta$。合力 $mg\\sin\\theta$ 的冲量为 $mgt\\sin\\theta$，等于动量的增加量。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"40\" y1=\"170\" x2=\"290\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"170\" x2=\"42\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"170\" x2=\"54\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"72\" y1=\"170\" x2=\"66\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"84\" y1=\"170\" x2=\"78\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"96\" y1=\"170\" x2=\"90\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"108\" y1=\"170\" x2=\"102\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"120\" y1=\"170\" x2=\"114\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"132\" y1=\"170\" x2=\"126\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"144\" y1=\"170\" x2=\"138\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"156\" y1=\"170\" x2=\"150\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"168\" y1=\"170\" x2=\"162\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"180\" y1=\"170\" x2=\"174\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"192\" y1=\"170\" x2=\"186\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"170\" x2=\"198\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"216\" y1=\"170\" x2=\"210\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"228\" y1=\"170\" x2=\"222\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"240\" y1=\"170\" x2=\"234\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"252\" y1=\"170\" x2=\"246\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"264\" y1=\"170\" x2=\"258\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"276\" y1=\"170\" x2=\"270\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"288\" y1=\"170\" x2=\"282\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M60 170 L270 170 L270 60 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><g transform=\"rotate(-27.6 165 115)\"><rect x=\"148\" y=\"91\" width=\"34\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></g><text x=\"98\" y=\"165\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">θ</text><path d=\"M84 170 A24 24 0 0 0 81.3 158.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"150\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "从高处以水平速度 $v_0$ 抛出一个质量为 $m$ 的小球，不计空气阻力，重力加速度为 $g$。抛出后经过时间 $t$（未落地），小球动量变化量的大小为 ____（用 $m$、$g$、$v_0$、$t$ 中的字母表示）",
+     "vars": [
+      "m",
+      "g",
+      "v_0",
+      "t"
+     ],
+     "answer": "m*g*t",
+     "explain": "小球只受重力，由动量定理 $\\Delta p=mgt$，方向竖直向下。用末动量减初动量的矢量差也得到同样结果，但麻烦得多。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）同样的两只玻璃杯从同一高度由静止落下，一只落在水泥地上碎了，另一只落在厚地毯上没碎，最终都停在原地。不计空气阻力，下列说法正确的是",
+     "choices": [
+      "从触地到停下，两只杯子的动量变化量相同",
+      "落在地毯上的杯子动量变化较慢，受到的平均合力较小",
+      "两只杯子刚触地时的动量相同",
+      "落在水泥地上的杯子受到的合力冲量较大"
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ],
+     "explain": "高度相同，触地速度相同；末速度都为零，动量变化量相同，合力的冲量也相同。地毯使作用时间变长，动量变化率小，平均合力小。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "质量为 $50\\ \\mathrm{kg}$ 的蹦床运动员从离床面 $3.2\\ \\mathrm{m}$ 高处由静止下落，着网后沿竖直方向弹回到离床面 $5.0\\ \\mathrm{m}$ 高处。已知运动员与网接触的时间为 $0.8\\ \\mathrm{s}$，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 运动员着网时的速度大小为 ____ m/s",
+       "answer": "8",
+       "verify": "sqrt(2*10*3.2)",
+       "explain": "$v_1=\\sqrt{2gh_1}=8\\ \\mathrm{m/s}$，方向向下。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 与网接触过程中，运动员动量变化量的大小为 ____ kg·m/s",
+       "answer": "900",
+       "verify": "50*(sqrt(2*10*3.2)+sqrt(2*10*5))",
+       "explain": "离网速度 $v_2=\\sqrt{2gh_2}=10\\ \\mathrm{m/s}$，方向向上。取向上为正，$\\Delta p=50\\times10-50\\times(-8)=900\\ \\mathrm{kg\\cdot m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 网对运动员的平均作用力大小为 ____ N",
+       "answer": "1625",
+       "verify": "50*(sqrt(2*10*3.2)+sqrt(2*10*5))/0.8+50*10",
+       "explain": "$(F-mg)\\Delta t=\\Delta p$，$F=\\dfrac{900}{0.8}\\ \\mathrm{N}+500\\ \\mathrm{N}=1625\\ \\mathrm{N}$。"
+      }
+     ],
+     "explain": "两个关键：速度反向时动量变化量的大小是相加；竖直方向列动量定理时不能漏掉重力的冲量。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "（多选）质量为 $1\\ \\mathrm{kg}$ 的物块静止在水平地面上，与地面间的动摩擦因数为 $0.2$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$。从 $t=0$ 起，物块受到方向不变的水平力 $F$，$F$ 随时间 $t$ 变化的图像如图所示。下列说法正确的是",
+     "choices": [
+      "$t=2\\ \\mathrm{s}$ 时物块的速度大小为 $4\\ \\mathrm{m/s}$",
+      "$0\\sim4\\ \\mathrm{s}$ 内摩擦力的冲量大小为 $8\\ \\mathrm{N\\cdot s}$",
+      "$2\\ \\mathrm{s}$ 后物块做匀速直线运动",
+      "$0\\sim4\\ \\mathrm{s}$ 内合力的冲量大小为 $8\\ \\mathrm{N\\cdot s}$"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$F=4\\ \\mathrm{N}$ 大于最大静摩擦力 $2\\ \\mathrm{N}$，前 $2\\ \\mathrm{s}$ 有 $(4-2)\\times2=mv$，$v=4\\ \\mathrm{m/s}$。撤力后加速度大小为 $2\\ \\mathrm{m/s^2}$，恰好在 $t=4\\ \\mathrm{s}$ 停下。$0\\sim4\\ \\mathrm{s}$ 初末动量都为零，合冲量为零，摩擦力冲量大小等于拉力冲量 $8\\ \\mathrm{N\\cdot s}$。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 185\"><line x1=\"50\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,150 292.6,146.9 292.6,153.1\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"150\" x2=\"50\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,15 46.9,22.4 53.1,22.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"167\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/s</text><text x=\"58\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">F/N</text><text x=\"41\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"40\" y=\"55\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">4</text><text x=\"150\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"250\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">4</text><line x1=\"250\" y1=\"150\" x2=\"250\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "水平地面上的木箱在 $10\\ \\mathrm{N}$ 的水平推力作用下由静止开始运动，经 $3\\ \\mathrm{s}$ 撤去推力，又经 $2\\ \\mathrm{s}$ 木箱停下。整个过程中滑动摩擦力大小不变，则滑动摩擦力的大小为 ____ N",
+     "answer": "6",
+     "verify": "10*3/(3+2)",
+     "explain": "对全过程用动量定理，初末动量都为零：$Ft_1-f(t_1+t_2)=0$，$f=\\dfrac{10\\times3}{5}\\ \\mathrm{N}=6\\ \\mathrm{N}$。不需要知道质量，也不必分段求加速度。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "质量为 {m:d} kg 的球以 {v:d} m/s 的速度水平飞来，守门员用 {t:d} s 把它接住（末速度为零），水平方向上手对球的平均作用力大小为 ____ N",
+     "vars": {
+      "m": {
+       "choose": [
+        0.4,
+        0.5,
+        0.6
+       ]
+      },
+      "v": {
+       "choose": [
+        10,
+        15,
+        20,
+        25
+       ]
+      },
+      "t": {
+       "choose": [
+        0.1,
+        0.2,
+        0.05
+       ]
+      }
+     },
+     "difficulty": 1,
+     "explain": "$F=\\dfrac{mv}{\\Delta t}=\\dfrac{{m:d}\\times{v:d}}{{t:d}}\\ \\mathrm{N}$。",
+     "answer": "m*v/t"
+    },
+    {
+     "id": "t2",
+     "stem": "质量为 {m:d} kg 的重物以 {v:d} m/s 的速度竖直落到缓冲垫上，经 {t:d} s 停下，$g$ 取 $10\\ \\mathrm{m/s^2}$。缓冲垫对重物的平均作用力大小为 ____ N",
+     "vars": {
+      "m": [
+       2,
+       20
+      ],
+      "v": [
+       2,
+       8
+      ],
+      "t": {
+       "choose": [
+        0.1,
+        0.2,
+        0.4,
+        0.5
+       ]
+      }
+     },
+     "difficulty": 2,
+     "explain": "取向上为正，$(F-mg)\\Delta t=mv$，$F=\\dfrac{{m:d}\\times{v:d}}{{t:d}}\\ \\mathrm{N}+{m:d}\\times10\\ \\mathrm{N}$。",
+     "answer": "m*v/t+m*10"
+    },
+    {
+     "id": "t3",
+     "stem": "物体在 {F:d} N 的水平恒力作用下从静止开始沿水平地面运动，{a:d} s 后撤去该力，又经 {b:d} s 停下。滑动摩擦力大小为 ____ N",
+     "vars": {
+      "F": [
+       6,
+       40
+      ],
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ]
+     },
+     "difficulty": 3,
+     "explain": "全过程动量变化为零：$Ft_1=f(t_1+t_2)$，$f=\\dfrac{{F:d}\\times{a:d}}{{a:d}+{b:d}}\\ \\mathrm{N}$。",
+     "answer": "F*a/(a+b)",
+     "where": "mod(F*a*2,a+b)==0"
+    }
+   ]
+  },
+  {
+   "id": "phca01p03",
+   "title": "动量守恒定律",
+   "prereq": [
+    "phca01p01",
+    "phca01p02"
+   ],
+   "keywords": [
+    "动量守恒定律",
+    "动量守恒条件 系统 内力 外力",
+    "某一方向动量守恒"
+   ],
+   "lesson": "两个物体相互作用时，一个物体动量增加多少，另一个就减少多少，总动量不变。碰撞时的力很难测，用这条规律可以绕开力，直接比较前后的速度。\n\n**推导**：A、B 相互作用力 $F_{AB}=-F_{BA}$，作用时间相同，两者受到的冲量等大反向，所以 $\\Delta p_A=-\\Delta p_B$，总动量不变。\n\n**定律**：系统不受外力，或者所受外力的矢量和为零，系统的总动量保持不变：\n$$m_1v_1+m_2v_2=m_1v_1'+m_2v_2'$$\n各速度以地面为参考系，先规定正方向。\n\n**三种可以用的情况**：\n- 外力的合力为零。\n- 碰撞、爆炸：时间极短，内力远大于外力，近似守恒。\n- 某一方向外力的合力为零，这个方向的分动量守恒。\n\n注意：守恒看的是**系统**和**外力**。摩擦力如果是系统内物体之间的，不影响守恒；动量守恒时机械能不一定守恒。\n\n**例** 质量 $3\\times10^4\\ \\mathrm{kg}$ 的车厢以 $2\\ \\mathrm{m/s}$ 的速度在平直轨道上滑行，与前方质量 $5\\times10^4\\ \\mathrm{kg}$ 的静止车厢碰撞后挂接在一起。求挂接后的速度。\n解：碰撞时间极短，轨道的阻力远小于车厢间的作用力，两车厢组成的系统动量守恒。取原运动方向为正：\n$m_1v_1=(m_1+m_2)v$，\n$v=\\dfrac{3\\times10^4\\times2}{8\\times10^4}\\ \\mathrm{m/s}=0.75\\ \\mathrm{m/s}$，方向与原来相同。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：怎么改，总动量条都一样长",
+     "body": "图中给出两滑块碰前、碰后的动量条。拖动 $m_1$、$m_2$、$v_1$、$v_2$，你会看到每个滑块自己的动量在碰撞中都变了，但把两根动量条首尾相接，碰前碰后的总长总是相同，因为两滑块受到的冲量等大反向。再把碰撞系数 $e$ 从 1 拖到 0：碰后速度变了，动能条变短了，总动量条还是不动。结论：只要外力的合力为零，总动量守恒，与碰撞有没有能量损失无关。",
+     "explore": {
+      "kind": "collide",
+      "m1": 2,
+      "m2": 3,
+      "v1": 5,
+      "v2": -1,
+      "e": 0.5
+     },
+     "check": {
+      "type": "choice",
+      "stem": "两滑块在光滑水平面上碰撞，滑块甲的动量减少了 $3\\ \\mathrm{kg\\cdot m/s}$，则滑块乙的动量",
+      "choices": [
+       "变化量由碰撞时间决定",
+       "也减少了 $3\\ \\mathrm{kg\\cdot m/s}$",
+       "变化量由两者的质量比决定",
+       "增加了 $3\\ \\mathrm{kg\\cdot m/s}$"
+      ],
+      "answer": 3,
+      "explain": "系统所受外力的合力为零，总动量不变，甲减少多少乙就增加多少。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：方向写丢了",
+     "body": "题目：光滑水平面上，甲（$2\\ \\mathrm{kg}$）以 $5\\ \\mathrm{m/s}$ 向右运动，乙（$3\\ \\mathrm{kg}$）以 $4\\ \\mathrm{m/s}$ 向左运动，两者碰后粘在一起，求共同速度。\n有人写：$2\\times5+3\\times4=5v$，$v=4.4\\ \\mathrm{m/s}$，向右。\n错在哪？动量是矢量，向左的动量要取负号。取向右为正：\n$2\\times5+3\\times(-4)=5v$，$v=-0.4\\ \\mathrm{m/s}$，方向向左。\n检查：乙的动量 $12\\ \\mathrm{kg\\cdot m/s}$ 比甲的 $10\\ \\mathrm{kg\\cdot m/s}$ 大，合起来当然偏向乙原来的方向。\n避免的办法：第一行写“取向右为正方向”，已知速度带符号代入，未知速度先当成正的，算出负号再说明方向。",
+     "check": {
+      "type": "fill",
+      "stem": "取向右为正。质量 $1\\ \\mathrm{kg}$ 的甲以 $6\\ \\mathrm{m/s}$ 向右、质量 $2\\ \\mathrm{kg}$ 的乙以 $6\\ \\mathrm{m/s}$ 向左运动，碰后粘在一起，共同速度为 ____ m/s（向右为正）",
+      "answer": "-2",
+      "verify": "(1*6-2*6)/3",
+      "explain": "$1\\times6+2\\times(-6)=3v$，$v=-2\\ \\mathrm{m/s}$，方向向左。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "四步判断和列式",
+     "body": "**第一步，圈系统。** 把相互作用的物体圈在一起。例：人站在平板车上走动，圈“人 + 车”。\n**第二步，看外力。** 圈外物体施加的力才是外力。人对车的摩擦力是内力；若地面光滑，水平方向没有外力，水平方向动量守恒。\n**第三步，定初末。** 选两个时刻写出各物体的速度，都以地面为参考系。例：人和车原来静止，总动量为零。\n**第四步，带符号列式。** 人（$60\\ \\mathrm{kg}$）以 $1\\ \\mathrm{m/s}$ 向右走，车（$120\\ \\mathrm{kg}$）速度为 $v$：$0=60\\times1+120v$，$v=-0.5\\ \\mathrm{m/s}$，车向左运动。\n判断不守恒时也先走前两步：如果地面粗糙，再看作用时间是否极短、内力是否远大于摩擦力。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "关于动量守恒的条件，下列说法正确的是",
+     "choices": [
+      "系统的机械能守恒时，动量也一定守恒",
+      "系统所受外力的矢量和为零时，系统动量守恒",
+      "系统内有一个物体做加速运动，动量就不守恒",
+      "系统内物体之间有摩擦力时，动量一定不守恒"
+     ],
+     "answer": 1,
+     "explain": "内力（包括内部摩擦力）成对出现，不改变系统总动量，只看外力的矢量和。小球在固定光滑曲面上滑下时机械能守恒，动量却在变化。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "光滑冰面上，质量 $60\\ \\mathrm{kg}$ 的滑冰者以 $5\\ \\mathrm{m/s}$ 的速度滑向静止的同伴，同伴质量 $40\\ \\mathrm{kg}$，两人抱住后一起运动的速度大小为 ____ m/s",
+     "answer": "3",
+     "verify": "60*5/(60+40)",
+     "explain": "两人组成的系统水平方向不受外力，$60\\times5=(60+40)v$，$v=3\\ \\mathrm{m/s}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "手榴弹在空中爆炸的瞬间，可以认为弹片系统的动量守恒",
+      "相互作用的两个物体，动量变化量总是等大反向（不受外力时）",
+      "动量守恒定律只适用于宏观低速的物体"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "爆炸时内力远大于重力，时间极短，重力的冲量可以忽略。动量守恒定律对微观粒子和高速运动同样适用，比牛顿运动定律适用范围更广。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "multi",
+     "stem": "（多选）如图所示，带有四分之一光滑圆弧槽的滑块 $B$ 静止在光滑水平面上，小球 $A$ 从槽的顶端由静止滑下，直到离开滑块。对这一过程，下列说法正确的是",
+     "choices": [
+      "$A$、$B$ 组成的系统在水平方向动量守恒",
+      "小球 $A$ 的机械能守恒",
+      "$A$、$B$ 组成的系统动量守恒",
+      "$A$、$B$ 组成的系统机械能守恒"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "系统水平方向不受外力，水平方向动量守恒；竖直方向上重力与支持力不平衡，小球有竖直方向的加速度，总动量不守恒。各接触面光滑，系统机械能守恒，但 $B$ 获得了动能，所以 $A$ 自己的机械能减少。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"30\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"170\" x2=\"32\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"170\" x2=\"44\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"170\" x2=\"56\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"170\" x2=\"68\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"170\" x2=\"80\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"170\" x2=\"92\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"170\" x2=\"104\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"170\" x2=\"116\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"170\" x2=\"128\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"170\" x2=\"140\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"170\" x2=\"152\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"170\" x2=\"164\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"170\" x2=\"176\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"170\" x2=\"188\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"170\" x2=\"200\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"170\" x2=\"212\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"170\" x2=\"224\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"170\" x2=\"236\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"170\" x2=\"248\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"170\" x2=\"260\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"170\" x2=\"272\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"170\" x2=\"284\" y2=\"176\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M90 168 L90 70 L105 70 A85 85 0 0 0 190 155 L225 155 L225 168 Z\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"112\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"130\" y=\"66\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"205\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"160\" y=\"164\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\"></text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "如图所示，静止在光滑水平面上的平板小车 $C$ 上，放着质量不等的物块 $A$、$B$，两物块间有一根被压缩的轻弹簧（与物块不拴接），$A$、$B$ 与车面间有摩擦。突然释放弹簧，在弹簧弹开物块、物块在车面上滑动的过程中，动量一定守恒的系统是",
+     "choices": [
+      "$A$、$B$、$C$ 和弹簧",
+      "$A$、$B$ 和弹簧",
+      "$A$、$C$ 和弹簧",
+      "只有 $B$ 和 $C$"
+     ],
+     "answer": 0,
+     "explain": "把 $A$、$B$、$C$ 和弹簧看成系统时，水平方向不受外力，总动量始终为零。若只取 $A$、$B$，车面对两物块的摩擦力是外力，两者质量不等时摩擦力大小一般不同，不能保证守恒。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><line x1=\"30\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"160\" x2=\"32\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"160\" x2=\"44\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"160\" x2=\"56\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"160\" x2=\"68\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"160\" x2=\"80\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"160\" x2=\"92\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"160\" x2=\"104\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"160\" x2=\"116\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"160\" x2=\"128\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"160\" x2=\"140\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"160\" x2=\"152\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"160\" x2=\"164\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"160\" x2=\"176\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"160\" x2=\"188\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"160\" x2=\"200\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"160\" x2=\"212\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"160\" x2=\"224\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"160\" x2=\"236\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"160\" x2=\"248\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"160\" x2=\"260\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"160\" x2=\"272\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"160\" x2=\"284\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"60\" y=\"118\" width=\"200\" height=\"22\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"95\" cy=\"150\" r=\"10\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"225\" cy=\"150\" r=\"10\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"95\" y=\"90\" width=\"34\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"185\" y=\"90\" width=\"34\" height=\"28\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"129.0,104.0 134.6,104.0 137.4,98.0 143.0,110.0 148.6,98.0 154.2,110.0 159.8,98.0 165.4,110.0 171.0,98.0 176.6,110.0 179.4,104.0 185.0,104.0\"/><text x=\"112\" y=\"109\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"202\" y=\"109\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"160\" y=\"134\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">C</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "光滑水平面上，质量 $2\\ \\mathrm{kg}$ 的甲球以 $5\\ \\mathrm{m/s}$ 向右运动，质量 $3\\ \\mathrm{kg}$ 的乙球以 $4\\ \\mathrm{m/s}$ 向左运动，两球正碰后甲球以 $4\\ \\mathrm{m/s}$ 向左弹回，则碰后乙球的速度大小为 ____ m/s",
+     "answer": "2",
+     "verify": "(2*5-3*4+2*4)/3",
+     "explain": "取向右为正：$2\\times5+3\\times(-4)=2\\times(-4)+3v$，$v=2\\ \\mathrm{m/s}$，结果为正，方向向右。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "质量为 $M$ 的平板车以速度 $v_0$ 在光滑水平轨道上匀速行驶，一个质量为 $m$ 的沙袋从车的上方竖直落到车上并随车一起运动。车的速度变为 ____（用 $M$、$m$、$v_0$ 表示）",
+     "vars": [
+      "M",
+      "m",
+      "v_0"
+     ],
+     "answer": "M*v_0/(M+m)",
+     "explain": "系统水平方向不受外力，水平方向动量守恒。沙袋落下时没有水平速度，$Mv_0=(M+m)v$，$v=\\dfrac{Mv_0}{M+m}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图所示，甲、乙两人各乘一辆冰车在光滑水平冰面上相向滑行。甲和他的冰车总质量为 $45\\ \\mathrm{kg}$，还推着一个质量为 $15\\ \\mathrm{kg}$ 的箱子，一起以 $2\\ \\mathrm{m/s}$ 向右滑行；乙和他的冰车总质量为 $60\\ \\mathrm{kg}$，以 $1\\ \\mathrm{m/s}$ 向左滑行。为避免相撞，甲把箱子沿冰面推给乙，乙迅速抓住箱子。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 若推出箱子、乙接住后，两辆冰车恰好不相撞（速度相同），则最后共同速度的大小为 ____ m/s",
+       "answer": "0.5",
+       "verify": "((45+15)*2-60*1)/(45+15+60)",
+       "explain": "取向右为正，对甲、乙和箱子整体：$60\\times2-60\\times1=120v$，$v=0.5\\ \\mathrm{m/s}$，方向向右。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 这种情况下，箱子被推出时相对冰面的速度大小为 ____ m/s",
+       "answer": "6.5",
+       "verify": "(60*2-45*0.5)/15",
+       "explain": "对甲和箱子：$60\\times2=45\\times0.5+15u$，$u=6.5\\ \\mathrm{m/s}$。再用乙和箱子验算：$15\\times6.5-60\\times1=75\\times0.5$，成立。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要使两车不相撞，甲推出箱子的速度（相对冰面）应",
+       "choices": [
+        "恰好等于 $6.5\\ \\mathrm{m/s}$",
+        "取任意值都可以",
+        "不大于 $6.5\\ \\mathrm{m/s}$",
+        "不小于 $6.5\\ \\mathrm{m/s}$"
+       ],
+       "answer": 3,
+       "explain": "推出的速度越大，甲的速度越小，乙接箱后向右的速度越大，两车越不会相撞，所以 $6.5\\ \\mathrm{m/s}$ 是最小值。"
+      }
+     ],
+     "explain": "恰好不相撞的临界条件是最后速度相同。先对整体求共同速度，再对甲和箱子求箱子的速度，每次选系统都要重新写清楚。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"30\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"55\" y=\"120\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"68\" cy=\"146\" r=\"4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"102\" cy=\"146\" r=\"4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"116\" y=\"120\" width=\"24\" height=\"22\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"215\" y=\"120\" width=\"60\" height=\"22\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"228\" cy=\"146\" r=\"4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"262\" cy=\"146\" r=\"4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"82\" r=\"9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"91\" x2=\"80\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"100\" x2=\"114\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"245\" cy=\"82\" r=\"9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"245\" y1=\"91\" x2=\"245\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"245\" y1=\"100\" x2=\"215\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"128\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">箱</text><line x1=\"60\" y1=\"60\" x2=\"100\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"100,60 92.6,56.9 92.6,63.1\" fill=\"#1d2320\"/><line x1=\"265\" y1=\"60\" x2=\"235\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"235,60 242.4,63.1 242.4,56.9\" fill=\"#1d2320\"/><text x=\"80\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2 m/s</text><text x=\"250\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">1 m/s</text><text x=\"62\" y=\"86\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">甲</text><text x=\"268\" y=\"86\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "甲、乙两滑块在光滑水平轨道上发生碰撞，碰撞时间极短，两滑块碰撞前后的位置 $x$ 随时间 $t$ 变化的图像如图所示。已知甲的质量为 $1\\ \\mathrm{kg}$，则乙的质量为 ____ kg",
+     "answer": "3",
+     "verify": "(1*(8/2)-1*(11-8)/3)/((11-8)/3)",
+     "explain": "图线斜率表示速度：碰前甲为 $\\frac{8}{2}\\ \\mathrm{m/s}=4\\ \\mathrm{m/s}$，乙静止；碰后两者一起以 $\\frac{11-8}{5-2}\\ \\mathrm{m/s}=1\\ \\mathrm{m/s}$ 运动。由 $1\\times4=(1+m_乙)\\times1$ 得 $m_乙=3\\ \\mathrm{kg}$。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 310 200\"><line x1=\"45\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,170 292.6,166.9 292.6,173.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"170\" x2=\"45\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,15 41.9,22.4 48.1,22.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"187\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/s</text><text x=\"53\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">x/m</text><text x=\"36\" y=\"184\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"45\" y1=\"170\" x2=\"125\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"90\" x2=\"125\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"90\" x2=\"245\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"90\" x2=\"125\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"245\" y1=\"60\" x2=\"245\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"245\" y1=\"60\" x2=\"45\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"34\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">8</text><text x=\"30\" y=\"64\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">11</text><text x=\"125\" y=\"187\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"245\" y=\"187\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">5</text><text x=\"78\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">甲</text><text x=\"80\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "质量为 $4\\ \\mathrm{kg}$ 的沙车在光滑水平轨道上以 $2\\ \\mathrm{m/s}$ 的速度向左运动，一个质量为 $1\\ \\mathrm{kg}$ 的小球以 $10\\ \\mathrm{m/s}$ 的速度斜向右下方飞来，速度方向与水平方向成 $60^\\circ$ 角，落入沙中与车一起运动。之后沙车的速度大小为 ____ m/s",
+     "answer": "0.6",
+     "verify": "(4*2-1*10*0.5)/5",
+     "explain": "竖直方向有轨道的支持力，总动量不守恒，但水平方向守恒。取向左为正：$4\\times2-1\\times10\\cos60^\\circ=(4+1)v$，$v=0.6\\ \\mathrm{m/s}$，仍向左。用全部速度 $10\\ \\mathrm{m/s}$ 代入会得到错误结果。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "光滑水平面上，质量为 {a:d} kg 的滑块以 {v:d} m/s 的速度撞上质量为 {b:d} kg 的静止滑块，碰后两者粘在一起，共同速度大小为 ____ m/s",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       9
+      ],
+      "v": [
+       2,
+       12
+      ]
+     },
+     "difficulty": 1,
+     "explain": "$m_1v_1=(m_1+m_2)v$，$v=\\dfrac{{a:d}\\times{v:d}}{{a:d}+{b:d}}\\ \\mathrm{m/s}$。",
+     "answer": "a*v/(a+b)",
+     "where": "mod(a*v*2,a+b)==0"
+    },
+    {
+     "id": "t2",
+     "stem": "光滑水平面上，质量 {a:d} kg 的甲以 {u:d} m/s 向右运动，与质量 {b:d} kg 的静止滑块乙正碰，碰后甲以 {w:d} m/s 向左弹回。乙碰后的速度大小为 ____ m/s",
+     "vars": {
+      "a": [
+       1,
+       3
+      ],
+      "b": {
+       "choose": [
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "u": [
+       4,
+       10
+      ],
+      "w": [
+       1,
+       4
+      ]
+     },
+     "difficulty": 2,
+     "explain": "取向右为正，$m_1v_1=-m_1v_1^\\prime+m_2v_2^\\prime$，$v_2^\\prime=\\dfrac{{a:d}\\times({u:d}+{w:d})}{{b:d}}\\ \\mathrm{m/s}$。",
+     "answer": "a*(u+w)/b",
+     "where": "a*(u^2-w^2)>=a^2*(u+w)^2/b"
+    },
+    {
+     "id": "t3",
+     "stem": "一辆质量为 {M:d} kg 的小车以 {v:d} m/s 的速度在光滑水平轨道上滑行，质量为 {m:d} kg 的重物竖直落到车上，不久与车一起运动。此过程中小车动量减少了 ____ kg·m/s",
+     "vars": {
+      "M": [
+       4,
+       20
+      ],
+      "m": [
+       1,
+       6
+      ],
+      "v": [
+       1,
+       6
+      ]
+     },
+     "difficulty": 3,
+     "explain": "水平方向动量守恒，共同速度 $v^\\prime=\\dfrac{Mv}{M+m}={u:d}\\ \\mathrm{m/s}$；小车减少的动量等于重物增加的水平动量 $mv^\\prime$。",
+     "answer": "M*v-M*M*v/(M+m)",
+     "let": {
+      "u": "M*v/(M+m)"
+     },
+     "where": "mod(M*v*10,M+m)==0"
+    }
+   ]
+  },
+  {
+   "id": "phca01p04",
+   "title": "实验：验证动量守恒定律",
+   "prereq": [
+    "phca01p03"
+   ],
+   "keywords": [
+    "验证动量守恒定律 实验",
+    "验证动量守恒 斜槽 平抛",
+    "气垫导轨 光电门 碰撞"
+   ],
+   "lesson": "要验证 $m_1v_1+m_2v_2=m_1v_1'+m_2v_2'$，质量用天平测，难点在于测**碰撞前后瞬间的速度**。两种常用方案，区别就在测速度的办法。\n\n**方案一：气垫导轨 + 光电门。** 先调导轨水平：滑块自由滑过两个光电门的挡光时间相等。速度 $v=\\dfrac{d}{\\Delta t}$，$d$ 是遮光条宽度。两滑块的 $d$ 相同时，可以约掉不测。\n\n**方案二：斜槽 + 平抛。** 小球离开槽口后做平抛运动，下落高度相同，时间相同，水平射程与水平速度成正比，用射程代替速度。入射球单独落在 $P$，碰后入射球落在 $M$、被碰球落在 $N$，要验证\n$$m_1\\cdot OP=m_1\\cdot OM+m_2\\cdot ON$$\n要求：槽末端水平；入射球每次从同一高度静止释放；$m_1>m_2$（不被弹回）；两球半径相同（对心碰撞）。斜槽**不必**光滑，下落高度和时间**不必**测。\n\n**例** 用方案二，$m_1=45.0\\ \\mathrm{g}$，$m_2=15.0\\ \\mathrm{g}$，测得 $OP=40.0\\ \\mathrm{cm}$，$OM=20.5\\ \\mathrm{cm}$，$ON=58.0\\ \\mathrm{cm}$。判断动量是否守恒。\n解：碰前 $m_1\\cdot OP=1800\\ \\mathrm{g\\cdot cm}$。\n碰后 $m_1\\cdot OM+m_2\\cdot ON=922.5\\ \\mathrm{g\\cdot cm}+870.0\\ \\mathrm{g\\cdot cm}=1792.5\\ \\mathrm{g\\cdot cm}$。\n相对误差约 $0.4\\%$，在误差允许范围内，碰撞前后总动量不变。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：射程为什么能代替速度",
+     "body": "图中是从同一高度水平抛出的小球。拖动 $v_0$，从 $5\\ \\mathrm{m/s}$ 变到 $10\\ \\mathrm{m/s}$：落地点的水平距离变成 2 倍，而频闪点的个数（下落时间）没有变，因为下落时间只由高度决定，$t=\\sqrt{\\dfrac{2h}{g}}$。所以 $x=v_0t$ 中 $t$ 是常数，$x$ 与 $v_0$ 成正比。再改变高度 $h$，时间变了，但只要两球的 $h$ 相同，正比关系仍成立。结论：碰撞后两球从同一高度平抛，比较射程就等于比较速度。",
+     "explore": {
+      "kind": "projectile",
+      "v0": 5,
+      "deg": 0,
+      "h": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用斜槽装置验证动量守恒时，不测槽口离地面的高度也能验证，原因是",
+      "choices": [
+       "空气阻力可以忽略",
+       "斜槽轨道是光滑的",
+       "两球的质量相差不大",
+       "两球平抛的时间相同"
+      ],
+      "answer": 3,
+      "explain": "等式两边每一项都含有同一个下落时间，约去后只剩质量与水平射程。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：P、M、N 谁是谁",
+     "body": "有人把关系式写成 $m_1\\cdot OM=m_1\\cdot OP+m_2\\cdot ON$，还说“斜槽有摩擦，所以误差很大”。两处都错了。\n**落点**：$P$ 是入射球**单独**滚下的落点，代表碰前速度。碰撞后入射球变慢，落在更近的 $M$；被碰球获得较大速度，落在最远的 $N$。所以从近到远是 $M$、$P$、$N$，碰前的量是 $m_1\\cdot OP$。\n**摩擦**：每次从同一位置静止释放，摩擦的影响每次相同，到槽口的速度就相同。需要保证的是“每次一样”，不是“没有摩擦”。\n避免的办法：先问“这个点对应哪个球、碰前还是碰后”，再写式子。",
+     "check": {
+      "type": "choice",
+      "stem": "斜槽实验中，入射球碰撞后的速度与下列哪段距离成正比",
+      "choices": [
+       "$MN$",
+       "$OM$",
+       "$OP$",
+       "$ON$"
+      ],
+      "answer": 1,
+      "explain": "入射球把一部分动量传给被碰球，碰后变慢，落在离 $O$ 最近的 $M$ 点。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "把一次测量拆成四步",
+     "body": "**第一步，测质量。** 天平称 $m_1$、$m_2$，确认 $m_1>m_2$。\n**第二步，找碰前速度。** 不放被碰球，入射球从固定位置静止释放，重复 10 次，用尽量小的圆圈住所有落点，圆心就是平均落点 $P$。这样减小偶然误差。\n**第三步，找碰后速度。** 把被碰球放在槽口，入射球从**同一位置**释放，重复 10 次，同样方法得到 $M$、$N$。\n**第四步，比较。** 量 $OM$、$OP$、$ON$（$O$ 是槽口在地面的投影，用重垂线确定），看 $m_1\\cdot OP$ 与 $m_1\\cdot OM+m_2\\cdot ON$ 是否在误差范围内相等。\n如果还满足 $OP+OM=ON$，说明碰撞是弹性的。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "用斜槽和两个小球验证动量守恒定律时，对两球的要求是",
+     "choices": [
+      "入射球质量大，被碰球半径小",
+      "入射球质量大，两球半径相同",
+      "两球质量相等，入射球半径大",
+      "入射球质量小，两球半径相同"
+     ],
+     "answer": 1,
+     "explain": "入射球质量大于被碰球，碰后才不会反弹回斜槽；半径相同保证对心碰撞，碰后速度都沿水平方向。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "入射小球每次都要从同一位置由静止释放",
+      "斜槽轨道的末端必须调到水平",
+      "斜槽轨道必须光滑，否则实验无法进行"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "只要每次释放位置相同，到达槽口的速度就相同，轨道有摩擦也不影响。末端水平才能保证小球做平抛运动。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "fill",
+     "stem": "气垫导轨实验中，滑块上遮光条的宽度为 $1.00\\ \\mathrm{cm}$，通过光电门的挡光时间为 $20.0\\ \\mathrm{ms}$，则滑块通过光电门的速度大小为 ____ m/s",
+     "answer": "0.5",
+     "verify": "0.01/0.02",
+     "explain": "$v=\\dfrac{d}{\\Delta t}=\\dfrac{1.00\\times10^{-2}}{20.0\\times10^{-3}}\\ \\mathrm{m/s}=0.500\\ \\mathrm{m/s}$。注意把 cm 和 ms 都换成国际单位。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "order",
+     "stem": "用斜槽验证动量守恒定律，把下列操作按正确顺序排列（有一项是错误操作，不要选入）",
+     "steps": [
+      "在槽口放上被碰球，把入射球释放位置提高再滚下",
+      "在槽口放上被碰球，入射球从原位置滚下多次，圈出落点 $M$、$N$",
+      "只让入射球从固定位置滚下多次，圈出落点 $P$",
+      "测量 $OM$、$OP$、$ON$，代入关系式检验",
+      "测出两小球质量，安装斜槽并调末端水平，记下重垂线所指的 $O$ 点"
+     ],
+     "answer": [
+      4,
+      2,
+      1,
+      3
+     ],
+     "explain": "先准备器材，再测碰前，最后测碰后。两次释放位置必须相同，否则碰前速度不同，$OP$ 就不能代表碰前速度。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）用如图所示的装置验证动量守恒定律，$O$ 是槽口在水平地面上的投影，$M$、$P$、$N$ 是各次的平均落点。下列各量中必须测量的是",
+     "choices": [
+      "$OM$、$OP$、$ON$ 的长度",
+      "两小球的质量",
+      "入射球释放点离槽口的高度",
+      "槽口离地面的高度"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "两球下落高度相同，时间相同，要检验的式子里时间可以约去，只剩质量和水平射程。释放高度只需每次相同，不必测出数值。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M35 25 C48 62 70 70 110 70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"78\" x2=\"110\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"78\" x2=\"66\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"42\" cy=\"28\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"104\" cy=\"64\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"175\" x2=\"305\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"175\" x2=\"22\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"175\" x2=\"34\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"175\" x2=\"46\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"175\" x2=\"58\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"175\" x2=\"70\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"175\" x2=\"82\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"175\" x2=\"94\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"175\" x2=\"106\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"175\" x2=\"118\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"175\" x2=\"130\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"175\" x2=\"142\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"175\" x2=\"154\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"175\" x2=\"166\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"175\" x2=\"178\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"175\" x2=\"190\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"175\" x2=\"202\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"175\" x2=\"214\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"175\" x2=\"226\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"175\" x2=\"238\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"175\" x2=\"250\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"175\" x2=\"262\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"175\" x2=\"274\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"175\" x2=\"286\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"175\" x2=\"298\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"82\" x2=\"110\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M110 64 Q139 64 168 175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M110 64 Q165 64 220 175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M110 64 Q192 64 274 175\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"110\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><text x=\"168\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">M</text><text x=\"220\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">P</text><text x=\"274\" y=\"194\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">N</text><text x=\"42\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"96\" y=\"52\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "斜槽实验中，入射球和被碰球质量分别为 $m_1$、$m_2$。入射球单独滚下时的水平射程为 $x_0$，碰后入射球和被碰球的水平射程分别为 $x_1$、$x_2$。若动量守恒，应有 $m_1x_0=$ ____（用 $m_1$、$m_2$、$x_0$、$x_1$、$x_2$ 中的字母表示）",
+     "vars": [
+      "m_1",
+      "m_2",
+      "x_0",
+      "x_1",
+      "x_2"
+     ],
+     "answer": "m_1*x_1+m_2*x_2",
+     "explain": "两球平抛时间 $t$ 相同，$v=\\dfrac xt$，代入 $m_1v_0=m_1v_1+m_2v_2$ 后约去 $t$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "如图所示，在气垫导轨上轻推滑块使它从左向右自由滑行，先后通过光电门 $G_1$、$G_2$，挡光时间分别为 $20.0\\ \\mathrm{ms}$、$18.2\\ \\mathrm{ms}$。为使导轨水平，应",
+     "choices": [
+      "换用更窄的遮光条",
+      "适当增大气泵的气流",
+      "适当调高导轨左端",
+      "适当调高导轨右端"
+     ],
+     "answer": 3,
+     "explain": "挡光时间变短，说明滑块在加速，向右是下坡，左端偏高。应调高右端（或调低左端），直到两次挡光时间相等。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><line x1=\"30\" y1=\"120\" x2=\"290\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"126\" x2=\"290\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"120\" x2=\"30\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"126\" x2=\"62\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"126\" x2=\"78\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"126\" x2=\"242\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"126\" x2=\"258\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"150\" x2=\"290\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"46\" y=\"104\" width=\"44\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"65\" y=\"84\" width=\"6\" height=\"20\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"54\" y1=\"72\" x2=\"90\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"90,72 82.6,68.9 82.6,75.1\" fill=\"#1d2320\"/><text x=\"60\" y=\"64\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v</text><path d=\"M118 120 L118 60 L132 60 L132 120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M232 120 L232 60 L246 60 L246 120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"125\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">G<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"239\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">G<tspan dy=\"4\" font-size=\"10\">2</tspan></text><text x=\"50\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">左</text><text x=\"272\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">右</text></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "小车甲前端粘有橡皮泥，拖着纸带沿已平衡阻力的长木板匀速运动，与静止的小车乙碰撞后粘在一起继续匀速运动。甲的质量为 $0.40\\ \\mathrm{kg}$，乙的质量为 $0.20\\ \\mathrm{kg}$。打出的纸带如图所示，$O$、$A$、$B$、$C$、$D$ 为计数点，$O$ 点附近是推小车的加速阶段，相邻计数点间的时间间隔为 $0.10\\ \\mathrm{s}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 计算甲碰撞前的速度，应选用纸带的",
+       "choices": [
+        "$AB$ 段",
+        "$BC$ 段",
+        "$OA$ 段",
+        "$CD$ 段"
+       ],
+       "answer": 0,
+       "explain": "$OA$ 段在加速，$BC$ 段包含碰撞过程，速度在变化。$AB$ 段是碰前的匀速段，$CD$ 段是碰后的匀速段。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 碰撞前两车的总动量为 ____ kg·m/s（结果保留三位有效数字）",
+       "answer": "0.432",
+       "verify": "0.4*0.108/0.1",
+       "explain": "$v=\\dfrac{0.1080}{0.10}\\ \\mathrm{m/s}=1.08\\ \\mathrm{m/s}$，$p=0.40\\times1.08\\ \\mathrm{kg\\cdot m/s}=0.432\\ \\mathrm{kg\\cdot m/s}$。",
+       "sig": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 碰撞后两车的总动量为 ____ kg·m/s（结果保留三位有效数字）",
+       "answer": "0.432",
+       "verify": "0.6*0.072/0.1",
+       "explain": "$v'=\\dfrac{0.0720}{0.10}\\ \\mathrm{m/s}=0.720\\ \\mathrm{m/s}$，$p'=0.60\\times0.720\\ \\mathrm{kg\\cdot m/s}=0.432\\ \\mathrm{kg\\cdot m/s}$。",
+       "sig": 3
+      }
+     ],
+     "explain": "先从点距判断哪一段匀速，再算速度。碰后是两车一起运动，质量要用总质量。本次测量中碰撞前后总动量相等。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\"><rect x=\"8\" y=\"50\" width=\"304\" height=\"44\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"22\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"74\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"240\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"300\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"22\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><text x=\"74\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"164\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"240\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">C</text><text x=\"300\" y=\"45\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">D</text><line x1=\"22\" y1=\"98\" x2=\"22\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"98\" x2=\"74\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"98\" x2=\"164\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"240\" y1=\"98\" x2=\"240\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"98\" x2=\"300\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"48\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">6.20</text><text x=\"119\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">10.80</text><text x=\"202\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">9.10</text><text x=\"270\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">7.20</text><line x1=\"24\" y1=\"110\" x2=\"72\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"110\" x2=\"162\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"166\" y1=\"110\" x2=\"238\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"110\" x2=\"298\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"160\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">单位：cm</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "用如图所示的气垫导轨验证动量守恒定律。滑块 $A$、$B$ 的质量（含遮光条）分别为 $0.200\\ \\mathrm{kg}$、$0.300\\ \\mathrm{kg}$，遮光条宽度均为 $1.00\\ \\mathrm{cm}$。导轨已调水平，$B$ 静止在两光电门之间，$A$ 从左侧通过 $G_1$ 后与 $B$ 碰撞。$A$ 第一次通过 $G_1$ 的挡光时间为 $10.0\\ \\mathrm{ms}$；碰后 $A$ 返回，再次通过 $G_1$ 的挡光时间为 $52.1\\ \\mathrm{ms}$，$B$ 通过 $G_2$ 的挡光时间为 $12.6\\ \\mathrm{ms}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 碰撞前系统的总动量为 ____ kg·m/s（取向右为正，结果保留三位有效数字）",
+       "answer": "0.2",
+       "verify": "0.2*0.01/0.01",
+       "explain": "$v_A=\\dfrac{1.00\\times10^{-2}}{10.0\\times10^{-3}}\\ \\mathrm{m/s}=1.00\\ \\mathrm{m/s}$，$p=0.200\\times1.00\\ \\mathrm{kg\\cdot m/s}=0.200\\ \\mathrm{kg\\cdot m/s}$。",
+       "sig": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 碰撞后滑块 $A$ 的动量为 ____ kg·m/s（取向右为正，结果保留三位有效数字）",
+       "answer": "-0.0384",
+       "verify": "-0.2*0.01/0.0521",
+       "explain": "$v_A'=-\\dfrac{1.00\\times10^{-2}}{52.1\\times10^{-3}}\\ \\mathrm{m/s}=-0.192\\ \\mathrm{m/s}$，$p_A'=-0.0384\\ \\mathrm{kg\\cdot m/s}$，负号表示向左。",
+       "sig": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 碰撞后系统的总动量为 ____ kg·m/s（取向右为正，结果保留两位有效数字）",
+       "answer": "0.2",
+       "verify": "-0.2*0.01/0.0521+0.3*0.01/0.0126",
+       "explain": "$v_B'=0.794\\ \\mathrm{m/s}$，$p_B'=0.238\\ \\mathrm{kg\\cdot m/s}$，总动量 $0.238\\ \\mathrm{kg\\cdot m/s}-0.038\\ \\mathrm{kg\\cdot m/s}=0.20\\ \\mathrm{kg\\cdot m/s}$，与碰前相等（误差范围内）。",
+       "sig": 2
+      }
+     ],
+     "explain": "滑块反弹时动量为负，相加时要带符号。如果把 $A$ 的动量当成正的，碰后总动量会变成 $0.28\\ \\mathrm{kg\\cdot m/s}$，得出错误结论。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"30\" y1=\"120\" x2=\"290\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"126\" x2=\"290\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"120\" x2=\"30\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"126\" x2=\"62\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"126\" x2=\"78\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"126\" x2=\"242\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"126\" x2=\"258\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"150\" x2=\"290\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"56\" y=\"104\" width=\"44\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"84\" width=\"6\" height=\"20\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"62\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><rect x=\"168\" y=\"104\" width=\"44\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"187\" y=\"84\" width=\"6\" height=\"20\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"204\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><path d=\"M122 120 L122 60 L136 60 L136 120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M232 120 L232 60 L246 60 L246 120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"129\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">G<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"239\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">G<tspan dy=\"4\" font-size=\"10\">2</tspan></text></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "用斜槽装置做实验，入射球质量是被碰球质量的 2 倍。测得入射球单独滚下时的水平射程为 $30.0\\ \\mathrm{cm}$，碰后入射球的水平射程为 $10.2\\ \\mathrm{cm}$。如果碰撞中动量守恒，被碰球的水平射程应为 ____ cm（结果保留三位有效数字）",
+     "answer": "39.6",
+     "verify": "2*(30-10.2)",
+     "explain": "$m_1\\cdot OP=m_1\\cdot OM+m_2\\cdot ON$，$ON=\\dfrac{m_1}{m_2}(OP-OM)=2\\times(30.0-10.2)\\ \\mathrm{cm}=39.6\\ \\mathrm{cm}$。它小于 $OP+OM=40.2\\ \\mathrm{cm}$，说明碰撞略有动能损失，合理。",
+     "difficulty": 3,
+     "sig": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "气垫导轨上，质量为 {m:d} kg 的滑块上装有宽 {d:d} cm 的遮光条，通过光电门的挡光时间为 {t:d} ms，滑块的动量大小为 ____ kg·m/s",
+     "vars": {
+      "m": {
+       "choose": [
+        0.2,
+        0.3,
+        0.4,
+        0.5
+       ]
+      },
+      "d": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "t": {
+       "choose": [
+        10,
+        20,
+        25,
+        40,
+        50
+       ]
+      }
+     },
+     "difficulty": 1,
+     "explain": "$v=\\dfrac{d}{\\Delta t}={v:d}\\ \\mathrm{m/s}$，$p=mv={m:d}\\times{v:d}\\ \\mathrm{kg\\cdot m/s}$。",
+     "answer": "m*d*10/t",
+     "let": {
+      "v": "d*10/t"
+     }
+    },
+    {
+     "id": "t2",
+     "stem": "斜槽实验中，入射球质量 {a:d} g，被碰球质量 {b:d} g，入射球单独滚下的射程为 {P:d} cm，碰后入射球的射程为 {M:d} cm。若动量守恒，被碰球的射程应为 ____ cm",
+     "vars": {
+      "a": {
+       "choose": [
+        20,
+        30,
+        40,
+        45
+       ]
+      },
+      "b": {
+       "choose": [
+        10,
+        15,
+        20
+       ]
+      },
+      "P": [
+       30,
+       50
+      ],
+      "M": [
+       8,
+       30
+      ]
+     },
+     "difficulty": 2,
+     "explain": "$ON=\\dfrac{m_1(OP-OM)}{m_2}=\\dfrac{{a:d}\\times({P:d}-{M:d})}{{b:d}}\\ \\mathrm{cm}$。",
+     "answer": "a*(P-M)/b",
+     "where": "a>b and a*(P-M)/b<=P+M and a*(P-M)/b>=M and mod(a*(P-M)*2,b)==0"
+    },
+    {
+     "id": "t3",
+     "stem": "气垫导轨调平时，滑块由光电门 1 滑向光电门 2，挡光时间依次为 {a:d} ms 和 {b:d} ms，这说明导轨靠近光电门 2 的一端偏高。",
+     "vars": {
+      "a": [
+       15,
+       25
+      ],
+      "b": [
+       15,
+       25
+      ]
+     },
+     "difficulty": 2,
+     "explain": "挡光时间变长说明滑块减速、在上坡，光电门 2 一端偏高；变短则相反。先后为 {a:d} ms、{b:d} ms。",
+     "type": "judge",
+     "truth": "b>a",
+     "where": "a!=b"
+    }
+   ]
+  },
+  {
+   "id": "phca01p05",
+   "title": "弹性碰撞和非弹性碰撞",
+   "prereq": [
+    "phca01p03"
+   ],
+   "keywords": [
+    "弹性碰撞 非弹性碰撞",
+    "完全非弹性碰撞 能量损失",
+    "弹性碰撞 速度公式"
+   ],
+   "lesson": "碰撞都满足动量守恒，但动能可能损失。按动能变化分类，才能算出碰后各自的速度。\n\n- **弹性碰撞**：碰撞前后总动能不变。钢球、玻璃球的碰撞接近弹性。\n- **非弹性碰撞**：总动能减少，损失的动能转化为内能等。\n- **完全非弹性碰撞**：碰后粘在一起、速度相同，动能损失**最大**。\n\n质量 $m_1$ 的物体以 $v_1$ 正碰静止的 $m_2$，若为弹性碰撞，联立\n$$m_1v_1=m_1v_1'+m_2v_2',\\quad \\frac12m_1v_1^2=\\frac12m_1v_1'^2+\\frac12m_2v_2'^2$$\n解得 $v_1'=\\dfrac{m_1-m_2}{m_1+m_2}v_1$，$v_2'=\\dfrac{2m_1}{m_1+m_2}v_1$。\n$m_1=m_2$ 时交换速度；$m_1>m_2$ 时都向前；$m_1<m_2$ 时 $m_1$ 反弹。公式只适用于 $m_2$ 原来静止的情形。\n\n**例** 质量 $3\\ \\mathrm{kg}$ 的滑块以 $4\\ \\mathrm{m/s}$ 与质量 $1\\ \\mathrm{kg}$ 的静止滑块发生弹性正碰，求碰后速度。\n解：取原方向为正。动量守恒：$3\\times4=3v_1'+v_2'$，动能守恒：$\\frac12\\times3\\times4^2=\\frac12\\times3v_1'^2+\\frac12v_2'^2$。\n由第一式 $v_2'=12-3v_1'$，代入第二式得 $v_1'^2-6v_1'+8=0$，解得 $v_1'=2\\ \\mathrm{m/s}$ 或 $4\\ \\mathrm{m/s}$（舍去，对应没有碰撞）。\n所以 $v_1'=2\\ \\mathrm{m/s}$，$v_2'=6\\ \\mathrm{m/s}$，都沿原方向。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：从弹性到粘在一起",
+     "body": "先把 $e$ 放在 1：碰后动能条总长与碰前相同，这是弹性碰撞。慢慢把 $e$ 拖到 0：总动量条始终不变，动能条越来越短，两滑块碰后的速度越来越接近，$e=0$ 时速度相同，动能条最短。再把 $e$ 调回 1，拖动 $m_1$ 和 $m_2$：$m_1=m_2$ 时滑块 1 停下、滑块 2 以原速离开；$m_1<m_2$ 时滑块 1 被弹回。结论：动量守恒是碰撞的共同点，动能损失多少决定碰撞的种类。",
+     "explore": {
+      "kind": "collide",
+      "m1": 1,
+      "m2": 1,
+      "v1": 4,
+      "v2": 0,
+      "e": 1
+     },
+     "check": {
+      "type": "choice",
+      "stem": "两个质量相等的小球发生弹性正碰，其中一个原来静止。碰撞后",
+      "choices": [
+       "两球速度相同",
+       "两球交换速度",
+       "入射球被弹回",
+       "两球都向前运动"
+      ],
+      "answer": 1,
+      "explain": "$m_1=m_2$ 代入 $v_1'=\\dfrac{m_1-m_2}{m_1+m_2}v_1=0$，$v_2'=v_1$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：粘在一起也用机械能守恒",
+     "body": "题目：质量 $m$ 的物块以 $v_0$ 撞上质量 $m$ 的静止物块并粘在一起，求共同速度。\n有人写：$\\frac12mv_0^2=\\frac12\\cdot2mv^2$，得 $v=\\dfrac{v_0}{\\sqrt2}$。\n错在哪？粘在一起是完全非弹性碰撞，动能损失最大，不能用动能不变列式。正确做法是动量守恒：$mv_0=2mv$，$v=\\dfrac{v_0}2$。\n验算：碰后动能 $\\frac12\\cdot2m\\cdot\\dfrac{v_0^2}4=\\frac14mv_0^2$，只剩一半，另一半变成了内能。\n避免的办法：碰撞瞬间只先写动量守恒；题目出现“弹性”或“没有机械能损失”，才能再加动能方程。",
+     "check": {
+      "type": "fill",
+      "stem": "质量 $2\\ \\mathrm{kg}$ 的滑块以 $6\\ \\mathrm{m/s}$ 撞上质量 $1\\ \\mathrm{kg}$ 的静止滑块并粘在一起，碰撞中损失的动能为 ____ J",
+      "answer": "12",
+      "verify": "0.5*2*36-0.5*3*16",
+      "explain": "共同速度 $v=4\\ \\mathrm{m/s}$，$\\Delta E_k=36\\ \\mathrm{J}-24\\ \\mathrm{J}=12\\ \\mathrm{J}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：两个方程怎样变简单",
+     "body": "动量方程移项：$m_1(v_1-v_1')=m_2v_2'$ ①\n动能方程移项：$m_1(v_1^2-v_1'^2)=m_2v_2'^2$，左边用平方差公式分解：$m_1(v_1-v_1')(v_1+v_1')=m_2v_2'^2$ ②\n发生了碰撞，$v_1\\ne v_1'$，用 ② 除以 ①：\n$$v_1+v_1'=v_2'\\quad\\text{即}\\quad v_2'-v_1'=v_1$$\n意思是：弹性碰撞后两物体**分离的速度**等于碰前**接近的速度**。二次方程变成一次方程，再与 ① 联立，两步就解出碰后速度。\n若 $m_2$ 原来也在运动，同样推导得到 $v_2'-v_1'=v_1-v_2$，这个关系比背公式更可靠。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "关于碰撞，下列说法正确的是",
+     "choices": [
+      "碰后两物体分开的一定是弹性碰撞",
+      "非弹性碰撞中系统的动量不守恒",
+      "弹性碰撞中每个物体的动能都不变",
+      "完全非弹性碰撞中动能损失最大"
+     ],
+     "answer": 3,
+     "explain": "碰撞时间极短，内力远大于外力，各种碰撞动量都守恒。弹性碰撞是总动能不变，单个物体的动能会改变；分开但动能有损失的是非弹性碰撞。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "台球桌上，白球以 $3\\ \\mathrm{m/s}$ 的速度正碰质量相同的静止红球，碰撞可视为弹性碰撞，不计摩擦。碰后红球的速度大小为 ____ m/s",
+     "answer": "3",
+     "verify": "3",
+     "explain": "质量相等的两球发生弹性正碰，交换速度：白球停下，红球以原来白球的速度运动。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "stem": "把过程和它的能量特点连起来",
+     "left": [
+      "弹性碰撞",
+      "一般的非弹性碰撞",
+      "完全非弹性碰撞",
+      "爆炸"
+     ],
+     "right": [
+      "总动能不变",
+      "总动能减少最多，碰后速度相同",
+      "总动能减少，碰后仍分开",
+      "总动能增加"
+     ],
+     "answer": [
+      0,
+      2,
+      1,
+      3
+     ],
+     "explain": "四种过程都满足（或近似满足）动量守恒，区别在动能：爆炸时化学能转化为动能，总动能增加。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "answerKind": "tuple",
+     "stem": "光滑水平面上，质量 $1\\ \\mathrm{kg}$ 的滑块以 $8\\ \\mathrm{m/s}$ 与质量 $3\\ \\mathrm{kg}$ 的静止滑块发生弹性正碰。取初速度方向为正方向，碰后 $1\\ \\mathrm{kg}$ 滑块的速度为 ____ m/s，$3\\ \\mathrm{kg}$ 滑块的速度为 ____ m/s",
+     "answer": "-4,4",
+     "verify": [
+      "(1-3)/(1+3)*8",
+      "2*1/(1+3)*8"
+     ],
+     "explain": "动量守恒 $8=v_1'+3v_2'$，弹性碰撞 $v_2'-v_1'=8$，解得 $v_1'=-4\\ \\mathrm{m/s}$，$v_2'=4\\ \\mathrm{m/s}$。负号表示被弹回。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "光滑水平面上，物块 $A$ 与静止的物块 $B$ 正碰，两者的 $v-t$ 图像如图所示。由图可知",
+     "choices": [
+      "$A$ 的质量是 $B$ 的 2 倍，是非弹性碰撞",
+      "$A$ 的质量是 $B$ 的 2 倍，是弹性碰撞",
+      "$B$ 的质量是 $A$ 的 2 倍，是非弹性碰撞",
+      "$B$ 的质量是 $A$ 的 2 倍，是弹性碰撞"
+     ],
+     "answer": 1,
+     "explain": "由动量守恒 $6m_A=2m_A+8m_B$ 得 $m_A=2m_B$。设 $m_B=m$，碰前动能 $\\frac12\\cdot2m\\cdot36=36m$，碰后 $\\frac12\\cdot2m\\cdot4+\\frac12m\\cdot64=36m$，动能不变，是弹性碰撞。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"45\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,165 292.6,161.9 292.6,168.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"165\" x2=\"45\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,15 41.9,22.4 48.1,22.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"182\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t</text><text x=\"53\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"36\" y=\"179\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"45\" y1=\"75\" x2=\"150\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"75\" x2=\"165\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"135\" x2=\"280\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"165\" x2=\"150\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"150\" y1=\"165\" x2=\"165\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"45\" x2=\"280\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"135\" x2=\"165\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"45\" x2=\"165\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"35\" y=\"80\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">6</text><text x=\"35\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"35\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">8</text><text x=\"95\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"225\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"225\" y=\"38\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"95\" y=\"158\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "光滑水平面上，质量为 $m$ 的物块以速度 $v_0$ 与质量为 $2m$ 的静止物块碰撞后粘在一起，碰撞过程中系统损失的动能为 ____（用 $m$、$v_0$ 表示）",
+     "vars": [
+      "m",
+      "v_0"
+     ],
+     "answer": "m*v_0^2/3",
+     "explain": "共同速度 $v=\\dfrac{v_0}3$，$\\Delta E_k=\\frac12mv_0^2-\\frac12\\cdot3m\\cdot\\dfrac{v_0^2}9=\\dfrac13mv_0^2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "核反应堆里常用石墨使快中子减速。设中子与静止的碳核发生弹性正碰，碳核质量是中子质量的 12 倍。碰撞一次后，中子的速度大小变为原来的 ____ 倍（写成分数）",
+     "answer": "11/13",
+     "verify": "11/13",
+     "explain": "$v_1'=\\dfrac{m-12m}{m+12m}v=-\\dfrac{11}{13}v$，大小变为原来的 $\\dfrac{11}{13}$，方向反向。多次碰撞后中子就慢下来了。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图所示，质量为 $1\\ \\mathrm{kg}$ 的物块 $A$ 从光滑圆弧轨道上高 $h=0.8\\ \\mathrm{m}$ 处由静止滑下，进入光滑水平段后与静止在末端的物块 $B$ 发生弹性正碰。$B$ 的质量为 $3\\ \\mathrm{kg}$，碰后滑上足够长的粗糙水平面，动摩擦因数为 $0.2$，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $A$ 碰撞前的速度大小为 ____ m/s",
+       "answer": "4",
+       "verify": "sqrt(2*10*0.8)",
+       "explain": "机械能守恒：$mgh=\\frac12mv^2$，$v=\\sqrt{2gh}=4\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $B$ 在粗糙面上滑行的距离为 ____ m",
+       "answer": "1",
+       "verify": "(2*1/4*4)^2/(2*0.2*10)",
+       "explain": "弹性碰撞后 $v_B=\\dfrac{2m_A}{m_A+m_B}v=2\\ \\mathrm{m/s}$，加速度大小 $\\mu g=2\\ \\mathrm{m/s^2}$，$x=\\dfrac{v_B^2}{2\\mu g}=1\\ \\mathrm{m}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 碰后 $A$ 沿圆弧轨道上升的最大高度为 ____ m",
+       "answer": "0.2",
+       "verify": "((1-3)/4*4)^2/20",
+       "explain": "$v_A=\\dfrac{m_A-m_B}{m_A+m_B}v=-2\\ \\mathrm{m/s}$，返回圆弧，$h^\\prime=\\dfrac{v_A^2}{2g}=0.2\\ \\mathrm{m}$。"
+      }
+     ],
+     "explain": "三个过程用三条规律：下滑用机械能守恒，碰撞用动量守恒加动能不变，减速用牛顿定律或动能定理。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\"><path d=\"M40 60 L40 90 A60 60 0 0 0 100 150\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"150\" x2=\"200\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"208\" y1=\"150\" x2=\"202\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"150\" x2=\"214\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"150\" x2=\"226\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"150\" x2=\"250\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"150\" x2=\"274\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"150\" x2=\"286\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"150\" x2=\"298\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"46\" cy=\"63\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"172\" y=\"134\" width=\"20\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"60\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"182\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"20\" y1=\"63\" x2=\"38\" y2=\"63\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"20\" y1=\"150\" x2=\"100\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"26\" y1=\"100\" x2=\"26\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"26,65 22.9,72.4 29.1,72.4\" fill=\"#1d2320\"/><line x1=\"26\" y1=\"114\" x2=\"26\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"26,148 29.1,140.6 22.9,140.6\" fill=\"#1d2320\"/><text x=\"26\" y=\"112\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">h</text><text x=\"140\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">光滑</text><text x=\"258\" y=\"176\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">粗糙</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "（多选）光滑水平面上依次静止放着小球 $B$、$C$，小球 $A$ 沿三球球心的连线以速度 $v_0$ 撞向 $B$，随后 $B$ 再撞 $C$。$A$、$B$、$C$ 的质量分别为 $m$、$2m$、$4m$，所有碰撞都是弹性正碰。下列说法正确的是",
+     "choices": [
+      "$B$ 与 $C$ 碰后，会追上 $A$ 再次碰撞",
+      "$C$ 获得的速度大小为 $\\dfrac49v_0$",
+      "$C$ 的动能是 $A$ 初动能的 $\\dfrac{64}{81}$",
+      "$B$ 与 $C$ 碰后静止"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "$A$ 碰 $B$：$v_A=-\\frac13v_0$，$v_B=\\frac23v_0$。$B$ 碰 $C$：$v_C=\\frac23v_B=\\frac49v_0$，$v_B^\\prime=-\\frac13v_B=-\\frac29v_0$。$B$ 反向的速度小于 $A$ 的 $\\frac13v_0$，追不上。$C$ 的动能为 $\\frac12\\cdot4m\\cdot\\frac{16}{81}v_0^2$，是 $\\frac12mv_0^2$ 的 $\\frac{64}{81}$。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "为检测一种吸能材料，把它贴在小车 1 的前端，让小车 1 在水平气垫导轨上撞向质量相同的静止小车 2。两车遮光条宽度都是 $1.00\\ \\mathrm{cm}$，小车 1 碰前通过光电门的时间为 $10.0\\ \\mathrm{ms}$，碰后小车 2、小车 1 先后通过另一光电门的时间分别为 $12.5\\ \\mathrm{ms}$、$50.0\\ \\mathrm{ms}$。碰撞中损失的动能占碰前动能的 ____ %",
+     "answer": "32",
+     "verify": "(1-(1/1.25)^2-(1/5)^2)*100",
+     "explain": "速度分别为 $1.00\\ \\mathrm{m/s}$、$0.80\\ \\mathrm{m/s}$、$0.20\\ \\mathrm{m/s}$，动量守恒成立。损失比例为 $1-\\dfrac{0.80^2+0.20^2}{1.00^2}=0.32$，即 $32\\%$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "光滑水平面上，质量 {a:d} kg 的滑块以 {v:d} m/s 与质量 {b:d} kg 的静止滑块发生弹性正碰，碰后被碰滑块的速度大小为 ____ m/s",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "v": [
+       2,
+       12
+      ]
+     },
+     "difficulty": 1,
+     "explain": "$v_2^\\prime=\\dfrac{2m_1v_1}{m_1+m_2}=\\dfrac{2\\times{a:d}\\times{v:d}}{{a:d}+{b:d}}\\ \\mathrm{m/s}$。",
+     "answer": "2*a*v/(a+b)",
+     "where": "mod(4*a*v,a+b)==0"
+    },
+    {
+     "id": "t2",
+     "stem": "质量 {a:d} kg 的滑块以 {v:d} m/s 撞上质量 {b:d} kg 的静止滑块，碰后粘在一起，碰撞中损失的动能为 ____ J",
+     "vars": {
+      "a": [
+       1,
+       4
+      ],
+      "b": [
+       1,
+       4
+      ],
+      "v": [
+       2,
+       10
+      ]
+     },
+     "difficulty": 2,
+     "explain": "共同速度 $v^\\prime={u:d}\\ \\mathrm{m/s}$，损失的动能为 $\\frac12\\times{a:d}\\times{v:d}^2\\ \\mathrm{J}-\\frac12\\times({a:d}+{b:d})\\times{u:d}^2\\ \\mathrm{J}$。",
+     "answer": "a*b*v*v/(2*(a+b))",
+     "let": {
+      "u": "a*v/(a+b)"
+     },
+     "where": "mod(2*a*v,a+b)==0"
+    },
+    {
+     "id": "t3",
+     "stem": "小球 A 从高 {h:d} m 的光滑轨道上由静止滑下，在最低点与静止的小球 B 碰撞并粘在一起，A、B 的质量之比为 {a:d} : {b:d}，之后两球沿轨道另一侧上升的最大高度为 ____ m",
+     "vars": {
+      "h": {
+       "choose": [
+        0.8,
+        1.6,
+        1.8,
+        3.2
+       ]
+      },
+      "a": [
+       1,
+       3
+      ],
+      "b": [
+       1,
+       3
+      ]
+     },
+     "difficulty": 3,
+     "explain": "碰前 $v=\\sqrt{2gh}$，碰后 $v^\\prime=\\dfrac{m_1}{m_1+m_2}v$，上升高度 $h^\\prime=\\dfrac{v^{\\prime2}}{2g}=\\left(\\dfrac{{a:d}}{{a:d}+{b:d}}\\right)^2\\times{h:d}\\ \\mathrm{m}$。",
+     "answer": "h*(a/(a+b))^2",
+     "where": "mod(a+b,3)!=0 and a+b<5"
+    }
+   ]
+  },
+  {
+   "id": "phca01p06",
+   "title": "反冲现象 火箭",
+   "prereq": [
+    "phca01p03"
+   ],
+   "keywords": [
+    "反冲运动 火箭",
+    "人船模型",
+    "火箭 喷气速度 质量比"
+   ],
+   "lesson": "一个静止的物体在内力作用下分成两部分，一部分向某个方向运动，另一部分必然向相反方向运动，这叫**反冲**。火箭、喷气式飞机、灌溉喷水器都靠它工作。\n\n**规律**：系统不受外力或内力远大于外力，总动量守恒。原来静止时\n$$0=m_1v_1+m_2v_2,\\qquad \\frac{v_1}{v_2}=-\\frac{m_2}{m_1}$$\n质量大的一部分速度小。反冲时有其他形式的能转化为动能，系统总动能增加。\n\n**火箭**：向后喷出高速燃气，燃气对火箭的反作用力使火箭加速，不需要“推空气”，在真空中照样工作。火箭最后获得的速度取决于两点：\n- 燃气相对火箭的**喷射速度**越大越好；\n- **质量比**（起飞质量与燃料燃尽后的质量之比）越大越好，所以采用多级火箭，用完的壳体及时抛掉。\n\n**例** 一枚静止的模型火箭总质量 $0.20\\ \\mathrm{kg}$，在极短时间内以相对地面 $60\\ \\mathrm{m/s}$ 的速度向下喷出 $0.05\\ \\mathrm{kg}$ 燃气。求火箭获得的速度。\n解：喷气时间极短，内力远大于重力，动量近似守恒。取向上为正：\n$0=(0.20-0.05)v-0.05\\times60$，\n$v=\\dfrac{0.05\\times60}{0.15}\\ \\mathrm{m/s}=20\\ \\mathrm{m/s}$，方向向上。\n注意火箭的质量要减去喷出的燃气。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：质量比怎样影响末速度",
+     "body": "把火箭喷气看成一份一份连续喷出，累加后得到末速度 $v=u\\ln x$（从静止开始，不计重力），曲线的横轴 $x$ 是质量比，$u$ 是燃气相对火箭的喷射速度，单位是 $\\mathrm{km/s}$。拖动 $u$ 变大，整条曲线成比例抬高。再沿曲线看：质量比从 1 增到 4，速度涨得很快；从 12 增到 16，只多一点点，因为要多带的燃料自己也要被加速。单级火箭 $u=3$、质量比 10，也只有约 $6.9\\ \\mathrm{km/s}$，不到第一宇宙速度 $7.9\\ \\mathrm{km/s}$。结论：提高喷射速度最直接，质量比越往上越难见效，所以要用多级火箭。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "u*log(x)"
+       }
+      ],
+      "params": {
+       "u": [
+        1,
+        5,
+        0.5,
+        3
+       ]
+      },
+      "x": [
+       0,
+       16
+      ],
+      "y": [
+       0,
+       14
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "不计重力和阻力，下列做法中能提高火箭最终速度的是",
+      "choices": [
+       "降低燃气的喷射速度",
+       "把用完的燃料箱一直带着",
+       "减轻火箭箭体结构的质量",
+       "让火箭尾部对准空气更稠密处"
+      ],
+      "answer": 2,
+      "explain": "箭体变轻，燃尽后的质量变小，质量比增大。火箭靠燃气的反作用力加速，与周围空气无关。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：速度是相对谁的",
+     "body": "题目：总质量 $M$（含燃气）的火箭静止在太空，一次喷出质量 $m$ 的燃气，燃气相对**喷气后的火箭**的速度大小为 $u$，求火箭的速度。\n有人写：$0=(M-m)v-mu$。\n错在哪？动量守恒里的速度都要相对同一个惯性参考系，$u$ 是相对火箭的。火箭以 $v$ 向前，燃气相对地面的速度大小是 $u-v$，方向向后：\n$0=(M-m)v-m(u-v)$，解得 $v=\\dfrac{mu}{M}$。\n避免的办法：看到速度先问“相对谁”。题目说“相对地面”，直接用；说“相对火箭（船、车）”，先换算成对地速度再列式。",
+     "check": {
+      "type": "fill",
+      "stem": "总质量 $100\\ \\mathrm{kg}$ 的火箭静止在太空，一次喷出 $10\\ \\mathrm{kg}$ 燃气，燃气相对喷气后火箭的速度大小为 $500\\ \\mathrm{m/s}$，火箭获得的速度大小为 ____ m/s",
+      "answer": "50",
+      "verify": "10*500/100",
+      "explain": "$0=90v-10(500-v)$，$100v=5000\\ \\mathrm{m/s}$，$v=50\\ \\mathrm{m/s}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "人在船上走，船为什么后退",
+     "body": "在平静的湖面上，人从船尾走到船头，船会向后退。水的阻力很小时，人和船组成的系统水平方向动量守恒：任何时刻 $mv_人=Mv_船$。\n速度始终成这个比例，走过的路程也成这个比例：$mx_人=Mx_船$。人相对船走了船长 $L$，而船在后退，所以 $x_人+x_船=L$。解得\n$$x_船=\\frac{m}{M+m}L,\\qquad x_人=\\frac{M}{M+m}L$$\n用一个数感受一下：$60\\ \\mathrm{kg}$ 的人在 $240\\ \\mathrm{kg}$、长 $3\\ \\mathrm{m}$ 的小船上从头走到尾，船后退 $\\dfrac{60}{300}\\times3\\ \\mathrm{m}=0.6\\ \\mathrm{m}$。所以下船前要先拴好缆绳。\n结果与人走得快慢无关，人停下时船也停下。前提是系统原来静止、水平方向不受外力。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列现象中，不属于反冲现象的是",
+     "choices": [
+      "点燃的冲天炮向下喷气而升空",
+      "园林里的喷水器边喷水边旋转",
+      "章鱼向后喷水使身体前进",
+      "乒乓球撞到球台后弹起"
+     ],
+     "answer": 3,
+     "explain": "反冲是物体靠内力向一个方向抛出自身的一部分、其余部分向反方向运动。乒乓球弹起是球台对它的作用力造成的，没有分成两部分。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "一门静止的火炮，炮身质量为 $1000\\ \\mathrm{kg}$，水平射出一枚质量为 $10\\ \\mathrm{kg}$ 的炮弹，炮弹出膛时相对地面的速度为 $600\\ \\mathrm{m/s}$。不计地面摩擦，炮身后退的速度大小为 ____ m/s",
+     "answer": "6",
+     "verify": "10*600/1000",
+     "explain": "$0=10\\times600-1000v$，$v=6\\ \\mathrm{m/s}$，方向与炮弹射出方向相反。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "判断下列说法是否正确",
+     "statements": [
+      "火箭加速是因为喷出的气体推动了周围的空气",
+      "火箭在真空中也能加速",
+      "反冲过程中系统的总动能增加"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "火箭受到的推力来自它自己喷出的燃气，不需要空气。反冲时化学能等转化为动能，所以总动能增加。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "multi",
+     "stem": "（多选）为了提高火箭燃料燃尽时获得的速度，可行的措施有",
+     "choices": [
+      "提高燃气相对火箭的喷射速度",
+      "让火箭在空气稠密的地方喷气，得到更大的反作用力",
+      "增大火箭起飞质量与燃尽质量之比",
+      "保持总喷气量不变，在重力场中延长竖直上升时的喷气时间"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "末速度由喷射速度和质量比决定。竖直上升时喷气拖得越久，重力的冲量越大，末速度反而越小；空气只会带来阻力。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "answerKind": "expr",
+     "stem": "质量为 $m$ 的礼花弹在最高点时速度为 $v_0$，方向水平。此时炸成质量相等的两块，其中一块的速度恰好变为零。爆炸使系统增加的动能为 ____（用 $m$、$v_0$ 表示）",
+     "vars": [
+      "m",
+      "v_0"
+     ],
+     "answer": "m*v_0^2/2",
+     "explain": "水平方向动量守恒：$mv_0=\\dfrac m2v$，$v=2v_0$。增加的动能为 $\\frac12\\cdot\\frac m2\\cdot(2v_0)^2-\\frac12mv_0^2=\\frac12mv_0^2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "如图所示，质量为 $60\\ \\mathrm{kg}$ 的人站在静止小船的左端，船的质量为 $140\\ \\mathrm{kg}$，长 $L=4\\ \\mathrm{m}$。不计水的阻力，人从左端走到右端的过程中，船相对岸后退的距离为 ____ m",
+     "answer": "1.2",
+     "verify": "60*4/200",
+     "explain": "人船系统水平方向动量守恒：$mx_人=Mx_船$，又 $x_人+x_船=L$，$x_船=\\dfrac{60}{200}\\times4\\ \\mathrm{m}=1.2\\ \\mathrm{m}$。",
+     "difficulty": 2,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\"><path d=\"M50 110 L270 110 L248 145 L72 145 Z\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"132\" x2=\"60\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"132\" x2=\"305\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"66\" cy=\"66\" r=\"8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"74\" x2=\"66\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"95\" x2=\"58\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"95\" x2=\"74\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"80\" x2=\"78\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"80\" x2=\"130\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"130,80 122.6,76.9 122.6,83.1\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"160\" x2=\"270\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"154\" x2=\"50\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"270\" y1=\"154\" x2=\"270\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"160\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">L</text><text x=\"160\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">船</text></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "静止在太空中的探测器总质量为 $M$（含燃气），一次向后喷出质量为 $m$ 的燃气。喷出的燃气相对喷气后探测器的速度大小为 $u$，则探测器获得的速度大小为",
+     "choices": [
+      "$\\dfrac{mu}{M+m}$",
+      "$\\dfrac{mu}{M-m}$",
+      "$\\dfrac{(M-m)u}{M}$",
+      "$\\dfrac{mu}{M}$"
+     ],
+     "answer": 3,
+     "explain": "燃气对地速度大小为 $u-v$，$0=(M-m)v-m(u-v)$，得 $v=\\dfrac{mu}{M}$。选 $\\dfrac{mu}{M-m}$ 是把相对速度当成了对地速度。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "空间站外，一名航天员连同装备（含一个 $2\\ \\mathrm{kg}$ 的工具）总质量为 $102\\ \\mathrm{kg}$，相对空间站静止，距离舱门 $30\\ \\mathrm{m}$。为了返回，航天员把工具沿背离舱门的方向抛出，工具相对空间站的速度大小为 $10\\ \\mathrm{m/s}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 抛出工具后，航天员向舱门运动的速度大小为 ____ m/s",
+       "answer": "0.2",
+       "verify": "2*10/100",
+       "explain": "$0=100v-2\\times10$，$v=0.2\\ \\mathrm{m/s}$。航天员的质量要减去工具的质量。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 航天员回到舱门需要的时间为 ____ s",
+       "answer": "150",
+       "verify": "30/(2*10/100)",
+       "explain": "抛出后做匀速直线运动，$t=\\dfrac{30}{0.2}\\ \\mathrm{s}=150\\ \\mathrm{s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 抛出工具的过程中，航天员消耗的体能至少为 ____ J",
+       "answer": "102",
+       "verify": "0.5*2*100+0.5*100*0.04",
+       "explain": "体能转化为工具和航天员的动能：$\\frac12\\times2\\times10^2\\ \\mathrm{J}+\\frac12\\times100\\times0.2^2\\ \\mathrm{J}=102\\ \\mathrm{J}$，绝大部分给了质量小的工具。"
+      }
+     ],
+     "explain": "静止系统分成两部分，动量大小相等，质量小的部分分得大部分动能。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "（多选）如图所示，一枚质量为 $2\\ \\mathrm{kg}$ 的弹丸在离水平地面 $H=20\\ \\mathrm{m}$ 的最高点时，速度为 $v_0=10\\ \\mathrm{m/s}$，方向水平向右。此时弹丸炸成 $A$、$B$ 两块，$A$ 的质量为 $1.5\\ \\mathrm{kg}$，以 $20\\ \\mathrm{m/s}$ 的速度水平向右飞出。火药质量和空气阻力不计，$g$ 取 $10\\ \\mathrm{m/s^2}$。下列说法正确的是",
+     "choices": [
+      "爆炸使系统动能增加 $300\\ \\mathrm{J}$",
+      "$B$ 爆炸后先向左运动",
+      "$A$ 比 $B$ 先落到地面",
+      "两块落地点相距 $80\\ \\mathrm{m}$"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "$2\\times10=1.5\\times20+0.5v_B$，$v_B=-20\\ \\mathrm{m/s}$，方向向左。两块都做平抛运动，落地时间都是 $2\\ \\mathrm{s}$，相距 $(20+20)\\times2\\ \\mathrm{m}=80\\ \\mathrm{m}$。动能由 $100\\ \\mathrm{J}$ 变为 $300\\ \\mathrm{J}+100\\ \\mathrm{J}=400\\ \\mathrm{J}$，增加 $300\\ \\mathrm{J}$。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><circle cx=\"110\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"40\" x2=\"160\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,40 152.6,36.9 152.6,43.1\" fill=\"#1d2320\"/><text x=\"150\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><path d=\"M110 40 L110 165\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"100\" y=\"105\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">H</text><line x1=\"20\" y1=\"165\" x2=\"305\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"165\" x2=\"22\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"165\" x2=\"34\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"165\" x2=\"46\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"165\" x2=\"58\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"165\" x2=\"70\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"165\" x2=\"82\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"165\" x2=\"94\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"165\" x2=\"106\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"165\" x2=\"118\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"165\" x2=\"130\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"165\" x2=\"142\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"165\" x2=\"154\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"165\" x2=\"166\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"165\" x2=\"178\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"165\" x2=\"190\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"165\" x2=\"202\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"165\" x2=\"214\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"165\" x2=\"226\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"165\" x2=\"238\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"165\" x2=\"250\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"165\" x2=\"262\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"165\" x2=\"274\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"165\" x2=\"286\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"165\" x2=\"298\" y2=\"171\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"110\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">最高点</text></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "如图所示，载人气球静止在空中，人离地面的高度 $h=4\\ \\mathrm{m}$。人的质量为 $50\\ \\mathrm{kg}$，气球（不含人）的质量为 $40\\ \\mathrm{kg}$。人沿轻绳缓慢下滑，要能安全到达地面，绳长至少为 ____ m（不计人的身高和空气阻力）",
+     "answer": "9",
+     "verify": "(40+50)*4/40",
+     "explain": "气球与人原来静止，所受合外力为零，动量守恒：$m_人h=m_球H$，气球上升 $H=\\dfrac{50\\times4}{40}\\ \\mathrm{m}=5\\ \\mathrm{m}$，绳长至少为 $h+H=9\\ \\mathrm{m}$。",
+     "difficulty": 3,
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><circle cx=\"160\" cy=\"45\" r=\"30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M148 73 L152 92 L168 92 L172 73\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"92\" x2=\"160\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"105\" x2=\"160\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"160\" y1=\"118\" x2=\"154\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"118\" x2=\"166\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"180\" x2=\"260\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"180\" x2=\"62\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"80\" y1=\"180\" x2=\"74\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"92\" y1=\"180\" x2=\"86\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"104\" y1=\"180\" x2=\"98\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"116\" y1=\"180\" x2=\"110\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"128\" y1=\"180\" x2=\"122\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"180\" x2=\"134\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"152\" y1=\"180\" x2=\"146\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"180\" x2=\"158\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"176\" y1=\"180\" x2=\"170\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"188\" y1=\"180\" x2=\"182\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"200\" y1=\"180\" x2=\"194\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"212\" y1=\"180\" x2=\"206\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"224\" y1=\"180\" x2=\"218\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"236\" y1=\"180\" x2=\"230\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"248\" y1=\"180\" x2=\"242\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"180\" x2=\"254\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"210\" y1=\"104\" x2=\"222\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"210\" y1=\"180\" x2=\"222\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"216\" y1=\"104\" x2=\"216\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"228\" y=\"146\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">h</text><text x=\"140\" y=\"108\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">人</text><text x=\"118\" y=\"30\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">气球</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "静止在光滑冰面上、质量为 {M:d} kg 的人，把质量为 {m:d} kg 的球以 {v:d} m/s 的速度（相对冰面）水平抛出，人后退的速度大小为 ____ m/s",
+     "vars": {
+      "M": {
+       "choose": [
+        40,
+        50,
+        60,
+        80
+       ]
+      },
+      "m": [
+       1,
+       6
+      ],
+      "v": [
+       4,
+       12
+      ]
+     },
+     "difficulty": 1,
+     "explain": "总动量始终为零：$mv=Mv^\\prime$，$v^\\prime=\\dfrac{{m:d}\\times{v:d}}{{M:d}}\\ \\mathrm{m/s}$。",
+     "answer": "m*v/M",
+     "tol": 0.01
+    },
+    {
+     "id": "t2",
+     "stem": "质量为 {m:d} kg 的人从长 {L:d} m、质量为 {M:d} kg 的静止小船的一端走到另一端，不计水的阻力，小船后退的距离为 ____ m",
+     "vars": {
+      "m": {
+       "choose": [
+        40,
+        50,
+        60
+       ]
+      },
+      "M": {
+       "choose": [
+        100,
+        140,
+        150,
+        160,
+        190,
+        200,
+        240
+       ]
+      },
+      "L": [
+       2,
+       6
+      ]
+     },
+     "difficulty": 2,
+     "explain": "$mx_人=Mx_船$，$x_人+x_船=L$，$x_船=\\dfrac{{m:d}\\times{L:d}}{{M:d}+{m:d}}\\ \\mathrm{m}$。",
+     "answer": "m*L/(M+m)",
+     "tol": 0.01
+    },
+    {
+     "id": "t3",
+     "stem": "静止的物体炸裂成 A、B 两块，质量分别为 {a:d} kg 和 {b:d} kg，A 的动能为 {E:d} J，则 B 的动能为 ____ J",
+     "vars": {
+      "a": [
+       1,
+       6
+      ],
+      "b": [
+       1,
+       6
+      ],
+      "E": {
+       "choose": [
+        12,
+        24,
+        30,
+        36,
+        60,
+        120
+       ]
+      }
+     },
+     "difficulty": 3,
+     "explain": "两块动量大小相等，$E_k=\\dfrac{p^2}{2m}$ 与质量成反比，$E_B=\\dfrac{m_A}{m_B}E_A=\\dfrac{{a:d}}{{b:d}}\\times{E:d}\\ \\mathrm{J}$。",
+     "answer": "E*a/b",
+     "where": "a!=b"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phca01t01",
+   "title": "流体与连续作用的冲力",
+   "band": 2,
+   "prereq": [
+    "phca01p02"
+   ],
+   "keywords": [
+    "动量定理 流体 冲击力",
+    "微元法 连续流体 柱状模型"
+   ],
+   "method": {
+    "name": "取极短时间内的一小段流体为对象，对它用动量定理",
+    "steps": [
+     "选 $\\Delta t$ 时间内到达作用面的流体，画成长 $v\\Delta t$、截面积 $S$ 的柱体",
+     "写出这部分流体的质量 $\\Delta m=\\rho Sv\\Delta t$（微粒流先求每秒到达的个数）",
+     "规定正方向，写出这部分流体作用前后的速度",
+     "对它列动量定理 $F\\Delta t=\\Delta m(v_末-v_初)$，消去 $\\Delta t$",
+     "用牛顿第三定律转成流体对物体的作用力，再接物体的平衡或运动"
+    ]
+   },
+   "norm": "先写“取 Δt 时间内……的水为研究对象”，规定正方向，列动量定理，最后写“由牛顿第三定律可知”。",
+   "examples": [
+    {
+     "stem": "高压水枪的喷口截面积为 $2.0\\times10^{-4}\\ \\mathrm{m^2}$，水以 $30\\ \\mathrm{m/s}$ 的速度水平喷出，垂直打在竖直墙面上，冲击后沿墙面散开，水平速度变为零。水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，求水对墙面的平均冲击力。",
+     "steps": [
+      "取 $\\Delta t$ 时间内打到墙面的水为研究对象，它原来占据长 $v\\Delta t$、截面积 $S$ 的水柱，质量 $\\Delta m=\\rho Sv\\Delta t$。",
+      "取水流方向为正，设墙对水的平均作用力大小为 $F$，由动量定理：$-F\\Delta t=0-\\Delta m\\,v$。",
+      "代入 $\\Delta m$，$\\Delta t$ 消去：$F=\\rho Sv^2=1.0\\times10^3\\times2.0\\times10^{-4}\\times30^2\\ \\mathrm{N}=180\\ \\mathrm{N}$。",
+      "由牛顿第三定律，水对墙面的平均冲击力大小为 $180\\ \\mathrm{N}$，方向垂直墙面向里。"
+     ]
+    },
+    {
+     "stem": "一架质量为 $2.4\\ \\mathrm{kg}$ 的无人机悬停在空中，旋翼把上方静止的空气向下推出，旋翼下方气流的总截面积为 $0.20\\ \\mathrm{m^2}$，空气密度为 $1.2\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。求推出的气流速度大小。",
+     "steps": [
+      "悬停时空气对无人机的作用力 $F=mg=24\\ \\mathrm{N}$。由牛顿第三定律，无人机对空气的作用力大小也是 $24\\ \\mathrm{N}$，方向向下。",
+      "取 $\\Delta t$ 时间内被推出的空气为研究对象，质量 $\\Delta m=\\rho Sv\\Delta t$，速度由 $0$ 变为 $v$。",
+      "由动量定理：$F\\Delta t=\\Delta m\\,v$，得 $F=\\rho Sv^2$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：$v=\\sqrt{\\dfrac{mg}{\\rho S}}=$ ____ m/s",
+      "answer": "10",
+      "verify": "sqrt(24/(1.2*0.2))",
+      "explain": "$v=\\sqrt{\\dfrac{24}{1.2\\times0.20}}\\ \\mathrm{m/s}=10\\ \\mathrm{m/s}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "水流垂直射向竖直墙面，冲击后水平速度变为零。若只把水流的速度增大为原来的 2 倍，墙面受到的平均冲击力变为原来的",
+     "choices": [
+      "4 倍",
+      "8 倍",
+      "$\\sqrt2$ 倍",
+      "2 倍"
+     ],
+     "answer": 0,
+     "explain": "$F=\\rho Sv^2$。速度加倍，每秒到达墙面的水量加倍，每份水的动量变化也加倍，所以力变为 4 倍。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "multi",
+     "stem": "（多选）用水枪清洗汽车，水流垂直射到车身上。关于车身受到的平均冲击力，下列说法正确的是",
+     "choices": [
+      "水枪离车身越近，每秒打到车身的水量越大",
+      "冲击力与水流速度成正比，与喷口面积无关",
+      "若水被反向弹回，冲击力比水沿车身散开时大",
+      "喷口流量（每秒喷水质量）一定时，换用更细的喷口可以增大冲击力"
+     ],
+     "answer": [
+      2,
+      3
+     ],
+     "explain": "反弹时动量变化更大，力更大。流量 $Q$ 一定时 $F=Qv$，喷口变细则 $v$ 变大，力变大。$F=\\rho Sv^2$ 与 $v^2$、$S$ 都成正比；稳定喷射时，每秒打到车身的水量等于每秒喷出的水量，与远近无关。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）如图所示，水平传送带以 $v=2\\ \\mathrm{m/s}$ 的恒定速度运行，料斗中的煤粉以每秒 $20\\ \\mathrm{kg}$ 的流量竖直落到传送带上，很快随带一起运动。与空载相比，下列说法正确的是",
+     "choices": [
+      "煤粉与传送带摩擦，每秒产生内能 $40\\ \\mathrm{J}$",
+      "煤粉每秒获得的动能为 $80\\ \\mathrm{J}$",
+      "电动机的输出功率要增大 $80\\ \\mathrm{W}$",
+      "传送带受到的牵引力要增大 $40\\ \\mathrm{N}$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "每秒 $20\\ \\mathrm{kg}$ 煤粉的水平速度由 $0$ 变为 $2\\ \\mathrm{m/s}$，$F=\\dfrac{\\Delta m}{\\Delta t}v=40\\ \\mathrm{N}$，功率增加 $Fv=80\\ \\mathrm{W}$。煤粉每秒获得动能 $\\frac12\\times20\\times2^2\\ \\mathrm{J}=40\\ \\mathrm{J}$，另外 $40\\ \\mathrm{J}$ 因相对滑动变成内能。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\"><circle cx=\"70\" cy=\"130\" r=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"250\" cy=\"130\" r=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"114\" x2=\"250\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"146\" x2=\"250\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M85 40 L135 40 L118 70 L102 70 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"106\" y1=\"74\" x2=\"106\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"114\" y1=\"74\" x2=\"114\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"100\" x2=\"215\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"215,100 207.6,96.9 207.6,103.1\" fill=\"#1d2320\"/><text x=\"192\" y=\"92\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v</text><text x=\"150\" y=\"52\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">料斗</text><path d=\"M108 113 L118 106 L150 106 L150 113\" fill=\"#e6e4dc\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "一场暴雨在 $1$ 小时内的降雨量为 $72\\ \\mathrm{mm}$（即地面积水若不流走，深度为 $72\\ \\mathrm{mm}$）。雨滴竖直下落，落地前的速度为 $10\\ \\mathrm{m/s}$，落到水平屋顶后不弹起，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$。不计雨滴接触屋顶过程中自身的重力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 每秒落到 $1\\ \\mathrm{m^2}$ 屋顶上的雨水质量为 ____ kg",
+       "answer": "0.02",
+       "verify": "1000*0.072/3600",
+       "explain": "每秒增加的水深为 $\\dfrac{72\\times10^{-3}}{3600}\\ \\mathrm{m}=2\\times10^{-5}\\ \\mathrm{m}$，质量为 $1.0\\times10^3\\times1\\times2\\times10^{-5}\\ \\mathrm{kg}=0.02\\ \\mathrm{kg}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 雨滴撞击对屋顶产生的平均压强为 ____ Pa",
+       "answer": "0.2",
+       "verify": "1000*0.072/3600*10",
+       "explain": "取 $1\\ \\mathrm{m^2}$、$1\\ \\mathrm{s}$ 内的雨水，$F\\Delta t=\\Delta m\\,v$，$F=0.02\\times10\\ \\mathrm{N}=0.2\\ \\mathrm{N}$，压强为 $0.2\\ \\mathrm{Pa}$。",
+       "score": 5
+      }
+     ],
+     "explain": "微粒流也能用“柱体”办法：先求单位时间落到单位面积上的质量，再用动量定理。",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "离子推进器先把氙原子电离，再用电压 $U$ 加速离子并喷出，离子的反作用力推动航天器。已知加速电压 $U=1100\\ \\mathrm{V}$，每个氙离子的质量为 $2.2\\times10^{-25}\\ \\mathrm{kg}$，电荷量为 $1.6\\times10^{-19}\\ \\mathrm{C}$，喷出的离子形成的等效电流为 $2.0\\ \\mathrm{A}$，离子加速前的速度不计。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 离子喷出的速度大小为 ____ m/s",
+       "answer": "4*10^4",
+       "verify": "sqrt(2*1.6*10^-19*1100/(2.2*10^-25))",
+       "explain": "$qU=\\frac12mv^2$，$v=\\sqrt{\\dfrac{2qU}{m}}=\\sqrt{1.6\\times10^9}\\ \\mathrm{m/s}=4\\times10^4\\ \\mathrm{m/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 每秒喷出的离子总质量为 ____ kg",
+       "answer": "2.75*10^-6",
+       "verify": "2/(1.6*10^-19)*2.2*10^-25",
+       "explain": "每秒喷出的个数 $n=\\dfrac{I}{q}=1.25\\times10^{19}$，总质量 $nm=2.75\\times10^{-6}\\ \\mathrm{kg}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 推进器获得的推力大小为 ____ N",
+       "answer": "0.11",
+       "verify": "2/(1.6*10^-19)*2.2*10^-25*sqrt(2*1.6*10^-19*1100/(2.2*10^-25))",
+       "explain": "对 $1\\ \\mathrm{s}$ 内喷出的离子用动量定理，$F=nmv=2.75\\times10^{-6}\\times4\\times10^4\\ \\mathrm{N}=0.11\\ \\mathrm{N}$，由牛顿第三定律，推力大小相等。",
+       "score": 4
+      }
+     ],
+     "explain": "粒子束的处理：由电流求每秒粒子数，由电场做功求速度，再用动量定理求力。推力虽小，但能长时间持续。",
+     "tier": "中档"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图所示，喷泉的喷口截面积 $S=1.0\\times10^{-4}\\ \\mathrm{m^2}$，水以 $v_0=10\\ \\mathrm{m/s}$ 的速度竖直向上持续喷出，冲击一块质量为 $0.8\\ \\mathrm{kg}$ 的水平薄板，使薄板静止悬在空中。水冲击薄板后竖直方向速度变为零，向四周散开。水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计空气阻力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 喷口每秒喷出的水的质量为 ____ kg",
+       "answer": "1",
+       "verify": "1000*1e-4*10",
+       "explain": "$\\dfrac{\\Delta m}{\\Delta t}=\\rho Sv_0=1.0\\times10^3\\times1.0\\times10^{-4}\\times10\\ \\mathrm{kg/s}=1\\ \\mathrm{kg/s}$。稳定时每秒到达薄板的水量与它相同。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 水到达薄板时的速度大小为 ____ m/s",
+       "answer": "8",
+       "verify": "0.8*10/1",
+       "explain": "薄板平衡，水对板的作用力 $F=mg=8\\ \\mathrm{N}$。对 $\\Delta t$ 内到达的水，冲击时间极短，不计其重力：$F\\Delta t=\\Delta m\\,v$，$v=\\dfrac{8}{1}\\ \\mathrm{m/s}=8\\ \\mathrm{m/s}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 薄板离喷口的高度 $h$ 为 ____ m",
+       "answer": "1.8",
+       "verify": "(100-64)/20",
+       "explain": "水上升过程只受重力：$v^2=v_0^2-2gh$，$h=\\dfrac{10^2-8^2}{2\\times10}\\ \\mathrm{m}=1.8\\ \\mathrm{m}$。",
+       "score": 4
+      }
+     ],
+     "explain": "易错点：上升中水速变小、水柱变粗，但每秒通过的质量不变，所以流量要在喷口处算；速度要用到达薄板处的 $v$，不能用 $v_0$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><rect x=\"120\" y=\"40\" width=\"80\" height=\"12\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">薄板</text><path d=\"M154 165 L150 52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M166 165 L170 52\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"160\" x2=\"160\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,112 156.9,119.4 163.1,119.4\" fill=\"#1d2320\"/><text x=\"172\" y=\"136\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><rect x=\"146\" y=\"165\" width=\"28\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"188\" y=\"178\" text-anchor=\"start\" font-size=\"12\" fill=\"#1d2320\">喷口</text><line x1=\"80\" y1=\"52\" x2=\"112\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"80\" y1=\"165\" x2=\"140\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"92\" y1=\"98\" x2=\"92\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"92,54 88.9,61.4 95.1,61.4\" fill=\"#1d2320\"/><line x1=\"92\" y1=\"118\" x2=\"92\" y2=\"163\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"92,163 95.1,155.6 88.9,155.6\" fill=\"#1d2320\"/><text x=\"92\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">h</text><line x1=\"60\" y1=\"181\" x2=\"270\" y2=\"181\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"181\" x2=\"62\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"80\" y1=\"181\" x2=\"74\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"92\" y1=\"181\" x2=\"86\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"104\" y1=\"181\" x2=\"98\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"116\" y1=\"181\" x2=\"110\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"128\" y1=\"181\" x2=\"122\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"181\" x2=\"134\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"152\" y1=\"181\" x2=\"146\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"181\" x2=\"158\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"176\" y1=\"181\" x2=\"170\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"188\" y1=\"181\" x2=\"182\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"200\" y1=\"181\" x2=\"194\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"212\" y1=\"181\" x2=\"206\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"224\" y1=\"181\" x2=\"218\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"236\" y1=\"181\" x2=\"230\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"248\" y1=\"181\" x2=\"242\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"181\" x2=\"254\" y2=\"187\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phca01t02",
+   "title": "碰撞的可能性与临界",
+   "band": 2,
+   "prereq": [
+    "phca01p05"
+   ],
+   "keywords": [
+    "碰撞可能性 三个条件",
+    "碰撞后速度范围",
+    "碰撞 临界 多次碰撞"
+   ],
+   "method": {
+    "name": "三条一起查：动量守恒、动能不增加、速度合乎情理",
+    "steps": [
+     "规定正方向，写出碰前总动量和总动能",
+     "查动量：碰后总动量等于碰前总动量",
+     "查动能：$E_{k1}^\\prime+E_{k2}^\\prime\\le E_{k1}+E_{k2}$，用动量时写成 $\\dfrac{p^2}{2m}$",
+     "查速度：碰前后面的必须快；碰后若同向，前面的速度不小于后面的",
+     "求范围时算两个端点：完全非弹性（共速）和弹性碰撞",
+     "能否再次碰撞：比较两物体的速度大小和方向"
+    ]
+   },
+   "norm": "范围题要分别写出“当发生弹性碰撞时”“当发生完全非弹性碰撞时”，各列完整方程，再写出范围。",
+   "examples": [
+    {
+     "stem": "光滑水平面上，质量 $2\\ \\mathrm{kg}$ 的 $A$ 球以 $5\\ \\mathrm{m/s}$ 与质量 $3\\ \\mathrm{kg}$ 的静止 $B$ 球正碰。求碰后 $B$ 球速度大小的取值范围。",
+     "steps": [
+      "取 $A$ 的初速度方向为正。两球碰撞动量守恒：$m_Av_0=m_Av_A+m_Bv_B$。",
+      "若为完全非弹性碰撞，$B$ 的速度最小：$2\\times5=(2+3)v$，$v_{B\\min}=2\\ \\mathrm{m/s}$。",
+      "若为弹性碰撞，$B$ 的速度最大：再列 $\\frac12m_Av_0^2=\\frac12m_Av_A^2+\\frac12m_Bv_B^2$，解得 $v_{B\\max}=\\dfrac{2m_A}{m_A+m_B}v_0=4\\ \\mathrm{m/s}$，此时 $v_A=-1\\ \\mathrm{m/s}$。",
+      "所以 $2\\ \\mathrm{m/s}\\le v_B\\le4\\ \\mathrm{m/s}$。"
+     ]
+    },
+    {
+     "stem": "光滑水平面上，$A$、$B$ 两球同向运动，$A$ 在后。碰前动量分别为 $p_A=6\\ \\mathrm{kg\\cdot m/s}$、$p_B=4\\ \\mathrm{kg\\cdot m/s}$，碰后 $B$ 的动量变为 $8\\ \\mathrm{kg\\cdot m/s}$，方向不变。求两球质量之比 $\\dfrac{m_A}{m_B}$ 的取值范围。",
+     "steps": [
+      "动量守恒：$p_A'=6+4-8=2\\ \\mathrm{kg\\cdot m/s}$。",
+      "碰前 $A$ 能追上 $B$：$\\dfrac{6}{m_A}>\\dfrac{4}{m_B}$，得 $\\dfrac{m_A}{m_B}<\\dfrac32$。",
+      "碰后 $A$ 在后，不能比 $B$ 快：$\\dfrac{2}{m_A}\\le\\dfrac{8}{m_B}$，得 $\\dfrac{m_A}{m_B}\\ge\\dfrac14$。",
+      "动能不增加：$\\dfrac{6^2}{2m_A}+\\dfrac{4^2}{2m_B}\\ge\\dfrac{2^2}{2m_A}+\\dfrac{8^2}{2m_B}$，即 $\\dfrac{32}{m_A}\\ge\\dfrac{48}{m_B}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：三个条件取交集，$\\dfrac{m_A}{m_B}$ 的最大值为 ____（写成分数）",
+      "answer": "2/3",
+      "verify": "32/48",
+      "explain": "由动能条件 $\\dfrac{m_A}{m_B}\\le\\dfrac{32}{48}=\\dfrac23$，比 $\\dfrac32$ 更严格，所以 $\\dfrac14\\le\\dfrac{m_A}{m_B}\\le\\dfrac23$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "质量 $m_A=1\\ \\mathrm{kg}$ 的 $A$ 球以 $9\\ \\mathrm{m/s}$ 与质量 $m_B=2\\ \\mathrm{kg}$ 的静止 $B$ 球正碰，取 $A$ 的初速度方向为正。碰后两球的速度可能是",
+     "choices": [
+      "$v_A'=2\\ \\mathrm{m/s}$，$v_B'=3\\ \\mathrm{m/s}$",
+      "$v_A'=-5\\ \\mathrm{m/s}$，$v_B'=7\\ \\mathrm{m/s}$",
+      "$v_A'=5\\ \\mathrm{m/s}$，$v_B'=2\\ \\mathrm{m/s}$",
+      "$v_A'=1\\ \\mathrm{m/s}$，$v_B'=4\\ \\mathrm{m/s}$"
+     ],
+     "answer": 3,
+     "explain": "总动量 $9\\ \\mathrm{kg\\cdot m/s}$，总动能 $40.5\\ \\mathrm{J}$。$(5,2)$ 中后面的 $A$ 比 $B$ 快，要穿过去，不可能；$(-5,7)$ 动能为 $61.5\\ \\mathrm{J}$，增加了；$(2,3)$ 动量为 $8\\ \\mathrm{kg\\cdot m/s}$，不守恒。$(1,4)$ 三条都满足。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "multi",
+     "stem": "（多选）质量相等的 $A$、$B$ 两球在光滑水平面上沿同一直线同向运动，$A$ 在后，动量分别为 $p_A=8\\ \\mathrm{kg\\cdot m/s}$、$p_B=4\\ \\mathrm{kg\\cdot m/s}$。两球碰撞后的动量可能是",
+     "choices": [
+      "$p_A'=7\\ \\mathrm{kg\\cdot m/s}$，$p_B'=5\\ \\mathrm{kg\\cdot m/s}$",
+      "$p_A'=4\\ \\mathrm{kg\\cdot m/s}$，$p_B'=8\\ \\mathrm{kg\\cdot m/s}$",
+      "$p_A'=3\\ \\mathrm{kg\\cdot m/s}$，$p_B'=9\\ \\mathrm{kg\\cdot m/s}$",
+      "$p_A'=5\\ \\mathrm{kg\\cdot m/s}$，$p_B'=7\\ \\mathrm{kg\\cdot m/s}$"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "质量相等，动能大小看 $p^2$ 之和：碰前 $64+16=80$。$(5,7)$ 为 $74$，可以；$(4,8)$ 为 $80$，是弹性碰撞；$(3,9)$ 为 $90$，动能增加，不可能；$(7,5)$ 碰后 $A$ 仍比 $B$ 快，不可能。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "光滑水平面上，质量为 $m$ 的物块以速度 $v$ 与质量为 $3m$ 的静止物块正碰。碰后质量为 $3m$ 的物块的速度大小可能是",
+     "choices": [
+      "$0.2v$",
+      "$0.6v$",
+      "$0.4v$",
+      "$0.8v$"
+     ],
+     "answer": 2,
+     "explain": "完全非弹性碰撞时速度最小，为 $\\dfrac{m}{4m}v=0.25v$；弹性碰撞时最大，为 $\\dfrac{2m}{4m}v=0.5v$。只有 $0.4v$ 在 $0.25v\\sim0.5v$ 之间。",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图所示，光滑水平面右侧有一竖直固定挡板。质量 $m_A=2\\ \\mathrm{kg}$ 的 $A$ 球以 $v_0=5\\ \\mathrm{m/s}$ 向右与静止的 $B$ 球发生弹性正碰，$B$ 球与挡板碰撞后以原速率弹回。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "tuple",
+       "stem": "(1) 若 $m_B=3\\ \\mathrm{kg}$，取向右为正，第一次碰后 $A$ 的速度为 ____ m/s，$B$ 的速度为 ____ m/s",
+       "answer": "-1,4",
+       "verify": [
+        "(2-3)/5*5",
+        "4/5*5"
+       ],
+       "explain": "$2\\times5=2v_A+3v_B$，$v_B-v_A=5\\ \\mathrm{m/s}$，解得 $v_A=-1\\ \\mathrm{m/s}$，$v_B=4\\ \\mathrm{m/s}$。",
+       "score": 5
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 在 (1) 的情况下，$B$ 被挡板弹回后",
+       "choices": [
+        "追不上 $A$，不会再碰",
+        "与 $A$ 保持距离不变",
+        "能追上 $A$，发生第二次碰撞",
+        "与静止的 $A$ 相碰"
+       ],
+       "answer": 2,
+       "explain": "$B$ 弹回后以 $4\\ \\mathrm{m/s}$ 向左，$A$ 以 $1\\ \\mathrm{m/s}$ 向左，$B$ 更快，能追上。",
+       "score": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 要使两球能发生第二次碰撞，$B$ 的质量必须小于 ____ kg",
+       "answer": "6",
+       "verify": "3*2",
+       "explain": "临界情况是 $B$ 弹回后与 $A$ 等速：$\\dfrac{m_B-m_A}{m_A+m_B}v_0=\\dfrac{2m_A}{m_A+m_B}v_0$，得 $m_B=3m_A=6\\ \\mathrm{kg}$。$m_B$ 更小时 $B$ 更快，能追上。",
+       "score": 5
+      }
+     ],
+     "explain": "求临界质量的关键：两次碰撞之间只比较速度大小，把“恰好追不上”写成两速度相等。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 165\"><line x1=\"20\" y1=\"140\" x2=\"290\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"140\" x2=\"22\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"140\" x2=\"34\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"140\" x2=\"46\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"140\" x2=\"58\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"140\" x2=\"70\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"140\" x2=\"82\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"140\" x2=\"94\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"140\" x2=\"106\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"140\" x2=\"118\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"140\" x2=\"130\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"140\" x2=\"142\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"140\" x2=\"154\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"140\" x2=\"166\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"140\" x2=\"178\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"140\" x2=\"190\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"140\" x2=\"202\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"140\" x2=\"214\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"140\" x2=\"226\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"140\" x2=\"238\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"140\" x2=\"250\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"140\" x2=\"262\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"140\" x2=\"274\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"60\" x2=\"290\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"60\" x2=\"296\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"70\" x2=\"296\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"80\" x2=\"296\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"90\" x2=\"296\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"100\" x2=\"296\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"110\" x2=\"296\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"120\" x2=\"296\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"130\" x2=\"296\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"60\" cy=\"128\" r=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"125\" r=\"15\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"60\" y=\"106\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"170\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"78\" y1=\"128\" x2=\"118\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"118,128 110.6,124.9 110.6,131.1\" fill=\"#1d2320\"/><text x=\"98\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图所示，光滑水平面右端与光滑曲面平滑连接。质量为 $2\\ \\mathrm{kg}$ 的物块 $A$ 以 $v_0=6\\ \\mathrm{m/s}$ 与质量为 $1\\ \\mathrm{kg}$ 的静止物块 $B$ 正碰，$g$ 取 $10\\ \\mathrm{m/s^2}$，不计 $A$、$B$ 的大小。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $B$ 沿曲面上升的最大高度的最大可能值为 ____ m（曲面足够高）",
+       "answer": "3.2",
+       "verify": "8^2/20",
+       "explain": "弹性碰撞时 $B$ 的速度最大：$v_B=\\dfrac{2m_A}{m_A+m_B}v_0=8\\ \\mathrm{m/s}$，$h=\\dfrac{v_B^2}{2g}=3.2\\ \\mathrm{m}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若碰后 $B$ 沿曲面上升的最大高度为 $1.8\\ \\mathrm{m}$（$A$ 未与 $B$ 粘连），则碰后瞬间 $A$ 的速度大小为 ____ m/s",
+       "answer": "3",
+       "verify": "(2*6-1*sqrt(2*10*1.8))/2",
+       "explain": "$v_B=\\sqrt{2gh}=6\\ \\mathrm{m/s}$，由 $2\\times6=2v_A+1\\times6$ 得 $v_A=3\\ \\mathrm{m/s}$，小于 $v_B$，合理。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 在 (2) 的情况下，碰撞中损失的动能为 ____ J",
+       "answer": "9",
+       "verify": "36-9-18",
+       "explain": "$\\Delta E_k=\\frac12\\times2\\times6^2\\ \\mathrm{J}-\\frac12\\times2\\times3^2\\ \\mathrm{J}-\\frac12\\times1\\times6^2\\ \\mathrm{J}=9\\ \\mathrm{J}$，大于零，符合能量条件。",
+       "score": 4
+      }
+     ],
+     "explain": "碰撞结果不确定时，用两个极端定范围：$B$ 的速度在 $4\\ \\mathrm{m/s}$（共速）到 $8\\ \\mathrm{m/s}$（弹性）之间，$6\\ \\mathrm{m/s}$ 在范围内。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"20\" y1=\"150\" x2=\"200\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M200 150 Q240 150 255 110 T300 60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"50\" y=\"130\" width=\"28\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"150\" y=\"134\" width=\"18\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"64\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"159\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"82\" y1=\"140\" x2=\"118\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"118,140 110.6,136.9 110.6,143.1\" fill=\"#1d2320\"/><text x=\"100\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"262\" y=\"88\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">曲面</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图所示，质量为 $50\\ \\mathrm{kg}$ 的滑冰者静止在光滑冰面上，把一个质量为 $4\\ \\mathrm{kg}$ 的滑块以 $5\\ \\mathrm{m/s}$ 的速度（相对冰面）推向固定挡板，滑块与挡板碰撞后以原速率返回。滑冰者接住滑块后，再次以 $5\\ \\mathrm{m/s}$ 的速度把它推向挡板，如此反复。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 第一次推出滑块后，滑冰者的速度大小为 ____ m/s",
+       "answer": "0.4",
+       "verify": "4*5/50",
+       "explain": "$0=4\\times5-50v_1$，$v_1=0.4\\ \\mathrm{m/s}$，方向背离挡板。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 第二次推出滑块后，滑冰者的速度大小为 ____ m/s",
+       "answer": "1.2",
+       "verify": "3*4*5/50",
+       "explain": "取背离挡板方向为正。接住返回的滑块并再次推出，滑块的动量由 $+20$ 变为 $-20\\ \\mathrm{kg\\cdot m/s}$，滑冰者的动量增加 $40\\ \\mathrm{kg\\cdot m/s}$：$50v_2=50v_1+40$，$v_2=1.2\\ \\mathrm{m/s}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 滑冰者推出滑块 ____ 次后，不能再接到滑块",
+       "answer": "7",
+       "verify": "7",
+       "explain": "推出 $n$ 次后 $50v_n=(2n-1)\\times20$，$v_n=0.4(2n-1)\\ \\mathrm{m/s}$。当 $v_n\\ge5\\ \\mathrm{m/s}$ 时滑块追不上，$2n-1\\ge12.5$，$n\\ge6.75$，取 $n=7$。此时 $v_7=5.2\\ \\mathrm{m/s}$。",
+       "score": 6
+      }
+     ],
+     "explain": "多次作用类问题：先写第一次、第二次，找出每次动量增加相同的量，再写第 $n$ 次的通式，最后按临界条件取整数。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"150\" x2=\"22\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"150\" x2=\"34\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"150\" x2=\"46\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"150\" x2=\"58\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"150\" x2=\"70\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"150\" x2=\"82\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"150\" x2=\"94\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"150\" x2=\"106\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"150\" x2=\"118\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"150\" x2=\"130\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"150\" x2=\"142\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"150\" x2=\"154\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"150\" x2=\"166\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"150\" x2=\"178\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"150\" x2=\"190\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"150\" x2=\"202\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"150\" x2=\"214\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"150\" x2=\"226\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"150\" x2=\"250\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"150\" x2=\"274\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"150\" x2=\"286\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"80\" cy=\"80\" r=\"9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"89\" x2=\"80\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"122\" x2=\"70\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"122\" x2=\"90\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"98\" x2=\"108\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"108\" y=\"130\" width=\"26\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"142\" y1=\"140\" x2=\"190\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"190,140 182.6,136.9 182.6,143.1\" fill=\"#1d2320\"/><text x=\"166\" y=\"130\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v</text><line x1=\"300\" y1=\"90\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"90\" x2=\"306\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"100\" x2=\"306\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"110\" x2=\"306\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"120\" x2=\"306\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"130\" x2=\"306\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"300\" y1=\"140\" x2=\"306\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"272\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">挡板</text><text x=\"56\" y=\"84\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">人</text><text x=\"121\" y=\"123\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\"></text></svg>",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phca01t03",
+   "title": "子弹打木块与滑块木板",
+   "band": 2,
+   "prereq": [
+    "phca01p03",
+    "phca01p05"
+   ],
+   "keywords": [
+    "子弹打木块 模型",
+    "滑块木板 动量 能量",
+    "摩擦生热 相对位移"
+   ],
+   "method": {
+    "name": "动量守恒求共同速度，能量守恒求相对位移",
+    "steps": [
+     "判断：地面光滑，系统水平方向动量守恒",
+     "写临界状态：不穿出、不滑落都对应末速度相同，$mv_0=(m+M)v$",
+     "写能量：$Q=f\\cdot s_{相对}=\\frac12mv_0^2-\\frac12(m+M)v^2$",
+     "求时间或某个物体的位移，单独对这个物体用动量定理或动能定理",
+     "方向反复变化时，$s_{相对}$ 是相对**路程**"
+    ]
+   },
+   "norm": "动量式要写清研究对象和正方向；摩擦生热要写成“由能量守恒定律”，用相对位移乘摩擦力，不能用对地位移。",
+   "examples": [
+    {
+     "stem": "如图所示，质量 $m=0.010\\ \\mathrm{kg}$ 的子弹以 $v_0=400\\ \\mathrm{m/s}$ 水平射入静止在光滑水平面上、质量 $M=0.99\\ \\mathrm{kg}$ 的木块，没有穿出。子弹受到的平均阻力为 $7920\\ \\mathrm{N}$，求子弹射入木块的深度。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"140\" x2=\"22\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"140\" x2=\"34\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"140\" x2=\"46\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"140\" x2=\"58\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"140\" x2=\"70\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"140\" x2=\"82\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"140\" x2=\"94\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"140\" x2=\"106\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"140\" x2=\"118\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"140\" x2=\"130\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"140\" x2=\"142\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"140\" x2=\"154\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"140\" x2=\"166\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"140\" x2=\"178\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"140\" x2=\"190\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"140\" x2=\"202\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"140\" x2=\"214\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"140\" x2=\"226\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"140\" x2=\"238\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"140\" x2=\"250\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"140\" x2=\"262\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"140\" x2=\"274\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"140\" x2=\"286\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"140\" y=\"90\" width=\"80\" height=\"50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">M</text><path d=\"M60 111 L82 111 L90 115 L82 119 L60 119 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"96\" y1=\"115\" x2=\"132\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"132,115 124.6,111.9 124.6,118.1\" fill=\"#1d2320\"/><text x=\"74\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text><text x=\"112\" y=\"106\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text></svg>",
+     "steps": [
+      "子弹与木块组成的系统水平方向不受外力，动量守恒：$mv_0=(m+M)v$，$v=\\dfrac{0.010\\times400}{1.00}\\ \\mathrm{m/s}=4\\ \\mathrm{m/s}$。",
+      "系统损失的动能：$\\Delta E_k=\\frac12mv_0^2-\\frac12(m+M)v^2=800\\ \\mathrm{J}-8\\ \\mathrm{J}=792\\ \\mathrm{J}$。",
+      "由能量守恒定律，$fd=\\Delta E_k$，$d=\\dfrac{792}{7920}\\ \\mathrm{m}=0.1\\ \\mathrm{m}$。",
+      "注意 $d$ 是相对位移。木块自己的对地位移 $x=\\dfrac{Mv^2}{2f}=0.001\\ \\mathrm{m}$，远小于 $d$。"
+     ]
+    },
+    {
+     "stem": "质量 $M=3\\ \\mathrm{kg}$ 的长木板静止在光滑水平面上，质量 $m=1\\ \\mathrm{kg}$ 的小物块以 $v_0=4\\ \\mathrm{m/s}$ 滑上木板左端，动摩擦因数 $\\mu=0.3$，$g$ 取 $10\\ \\mathrm{m/s^2}$。要使物块不滑离木板，求木板的最小长度。",
+     "steps": [
+      "恰好不滑离：物块到木板右端时两者速度相同。由动量守恒 $mv_0=(m+M)v$，$v=1\\ \\mathrm{m/s}$。",
+      "系统损失的动能 $\\Delta E_k=\\frac12\\times1\\times4^2\\ \\mathrm{J}-\\frac12\\times4\\times1^2\\ \\mathrm{J}=6\\ \\mathrm{J}$。",
+      "由能量守恒定律 $\\mu mgL=\\Delta E_k$，其中 $\\mu mg=3\\ \\mathrm{N}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：木板的最小长度 $L=$ ____ m",
+      "answer": "2",
+      "verify": "6/(0.3*1*10)",
+      "explain": "$L=\\dfrac{6}{3}\\ \\mathrm{m}=2\\ \\mathrm{m}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "同样的子弹以相同的速度射入同一木块，阻力大小恒定。第一次木块固定，第二次木块放在光滑水平面上，两次子弹都留在木块中。与第一次相比，第二次",
+     "choices": [
+      "产生的热量较多",
+      "子弹射入得较深",
+      "子弹射入得较浅",
+      "两次射入深度相同"
+     ],
+     "answer": 2,
+     "explain": "固定时子弹的动能全部变成热量，$fd_1=\\frac12mv_0^2$；光滑时系统最后还有动能，$fd_2=\\frac12mv_0^2-\\frac12(m+M)v^2$，所以 $d_2<d_1$，热量也较少。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "multi",
+     "stem": "（多选）子弹水平射穿静止在光滑水平面上的木块，不计子弹的重力。在射穿的过程中，下列说法正确的是",
+     "choices": [
+      "子弹减少的动能等于木块增加的动能",
+      "子弹对木块的冲量与木块对子弹的冲量大小相等",
+      "子弹与木块组成的系统动量守恒",
+      "摩擦产生的热量等于阻力与木块对地位移的乘积"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "系统水平方向不受外力，动量守恒；相互作用力等大、时间相同，冲量大小相等。子弹减少的动能一部分给木块，一部分变成热量；热量等于阻力乘以**相对**位移。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）长木板乙静止在光滑水平面上，小物块甲以某一初速度滑上乙的左端，两者运动的 $v-t$ 图像如图所示，最终甲没有滑离乙。由图可知",
+     "choices": [
+      "木板的长度至少为 $2.5\\ \\mathrm{m}$",
+      "$0\\sim1\\ \\mathrm{s}$ 内乙的位移为 $2\\ \\mathrm{m}$",
+      "系统损失的动能是甲初动能的五分之二",
+      "甲、乙的质量之比为 $2:3$"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "甲速度由 $5\\ \\mathrm{m/s}$ 减到 $2\\ \\mathrm{m/s}$，乙由 $0$ 增到 $2\\ \\mathrm{m/s}$，$3m_甲=2m_乙$，质量比 $2:3$。相对位移为两图线间的面积 $\\frac12\\times5\\times1\\ \\mathrm{m}=2.5\\ \\mathrm{m}$。乙的位移是 $\\frac12\\times2\\times1\\ \\mathrm{m}=1\\ \\mathrm{m}$。损失的动能占 $\\dfrac{m_乙}{m_甲+m_乙}=\\dfrac35$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\"><line x1=\"45\" y1=\"160\" x2=\"290\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"290,160 282.6,156.9 282.6,163.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"160\" x2=\"45\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,15 41.9,22.4 48.1,22.4\" fill=\"#1d2320\"/><text x=\"288\" y=\"177\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t/s</text><text x=\"53\" y=\"23\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"36\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"45\" y1=\"35\" x2=\"165\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"160\" x2=\"165\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"110\" x2=\"265\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"110\" x2=\"165\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"165\" y1=\"110\" x2=\"165\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"34\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">5</text><text x=\"34\" y=\"115\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"165\" y=\"177\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">1</text><text x=\"110\" y=\"62\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">甲</text><text x=\"108\" y=\"152\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">乙</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "stem": "如图所示，质量 $M=4\\ \\mathrm{kg}$ 的长木板静止在光滑水平面上，质量 $m=2\\ \\mathrm{kg}$ 的物块以 $v_0=6\\ \\mathrm{m/s}$ 的速度滑上木板左端，物块与木板间的动摩擦因数为 $0.4$，物块始终没有滑离木板，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 物块与木板最终的共同速度大小为 ____ m/s",
+       "answer": "2",
+       "verify": "2*6/(2+4)",
+       "explain": "动量守恒：$2\\times6=(2+4)v$，$v=2\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 从滑上木板到共速，经历的时间为 ____ s",
+       "answer": "1",
+       "verify": "(6-2)/(0.4*10)",
+       "explain": "对物块用动量定理：$-\\mu mgt=mv-mv_0$，$t=\\dfrac{v_0-v}{\\mu g}=1\\ \\mathrm{s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 物块在木板上滑行的距离为 ____ m",
+       "answer": "3",
+       "verify": "(0.5*2*36-0.5*6*4)/(0.4*2*10)",
+       "explain": "由能量守恒定律：$\\mu mgs=\\frac12mv_0^2-\\frac12(m+M)v^2=36\\ \\mathrm{J}-12\\ \\mathrm{J}=24\\ \\mathrm{J}$，$s=\\dfrac{24}{8}\\ \\mathrm{m}=3\\ \\mathrm{m}$。",
+       "score": 4
+      }
+     ],
+     "explain": "也可用运动学验算：物块位移 $\\dfrac{6+2}2\\times1\\ \\mathrm{m}=4\\ \\mathrm{m}$，木板位移 $1\\ \\mathrm{m}$，差 $3\\ \\mathrm{m}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"150\" x2=\"22\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"150\" x2=\"34\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"150\" x2=\"46\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"150\" x2=\"58\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"150\" x2=\"70\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"150\" x2=\"82\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"150\" x2=\"94\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"150\" x2=\"106\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"150\" x2=\"118\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"150\" x2=\"130\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"150\" x2=\"142\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"150\" x2=\"154\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"150\" x2=\"166\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"150\" x2=\"178\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"150\" x2=\"190\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"150\" x2=\"202\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"150\" x2=\"214\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"150\" x2=\"226\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"150\" x2=\"250\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"150\" x2=\"274\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"150\" x2=\"286\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"60\" y=\"134\" width=\"200\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"60\" y=\"110\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"94\" y1=\"122\" x2=\"136\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"136,122 128.6,118.9 128.6,125.1\" fill=\"#1d2320\"/><text x=\"116\" y=\"113\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"75\" y=\"102\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text><text x=\"230\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">M</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）如图所示，木块静止在光滑水平面上，两颗子弹 $A$、$B$ 从两侧同时水平射入，最终都停在木块里，木块始终保持静止。子弹射入的深度 $d_A>d_B$，两子弹受到的阻力恒定。下列说法正确的是",
+     "choices": [
+      "入射时 $A$ 的动能大于 $B$ 的动能",
+      "两子弹受到的阻力大小相等",
+      "$A$ 的质量大于 $B$ 的质量",
+      "入射时 $A$ 的动量大于 $B$ 的动量"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "木块始终静止，两侧阻力大小相等，且两子弹运动时间相同，否则木块会动。总动量为零，$p_A=p_B$。$E_k=fd$，$d_A>d_B$，所以 $E_{kA}>E_{kB}$。由 $E_k=\\dfrac{p^2}{2m}$，动能大的质量小，$m_A<m_B$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"140\" x2=\"22\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"140\" x2=\"34\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"140\" x2=\"46\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"140\" x2=\"58\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"140\" x2=\"70\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"140\" x2=\"82\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"140\" x2=\"94\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"140\" x2=\"106\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"140\" x2=\"118\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"140\" x2=\"130\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"140\" x2=\"142\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"140\" x2=\"154\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"140\" x2=\"166\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"140\" x2=\"178\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"140\" x2=\"190\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"140\" x2=\"202\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"140\" x2=\"214\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"140\" x2=\"226\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"140\" x2=\"238\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"140\" x2=\"250\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"140\" x2=\"262\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"140\" x2=\"274\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"140\" x2=\"286\" y2=\"146\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"100\" y=\"80\" width=\"120\" height=\"60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M28 106 L46 106 L54 110 L46 114 L28 114 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M292 106 L274 106 L266 110 L274 114 L292 114 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"40\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"282\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"60\" y1=\"110\" x2=\"92\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"92,110 84.6,106.9 84.6,113.1\" fill=\"#1d2320\"/><line x1=\"260\" y1=\"110\" x2=\"228\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"228,110 235.4,113.1 235.4,106.9\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"110\" x2=\"165\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"220\" y1=\"110\" x2=\"190\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"132\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">d<tspan dy=\"4\" font-size=\"10\">A</tspan></text><text x=\"206\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">d<tspan dy=\"4\" font-size=\"10\">B</tspan></text><text x=\"160\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">木块</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图所示，质量 $M=3\\ \\mathrm{kg}$ 的木板静止在光滑水平面上，板右端固定一个竖直挡板，板面左端到挡板的距离 $L=2\\ \\mathrm{m}$。质量 $m=1\\ \\mathrm{kg}$ 的小物块（可视为质点）从木板左端以 $v_0=4\\ \\mathrm{m/s}$ 滑上木板，与挡板发生弹性碰撞后，最终停在木板上某处与木板一起运动。物块与板面间的动摩擦因数为 $0.2$，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 物块与木板最终的共同速度大小为 ____ m/s",
+       "answer": "1",
+       "verify": "1*4/(1+3)",
+       "explain": "全过程（包括碰撞）系统动量守恒：$1\\times4=(1+3)v$，$v=1\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 物块在木板上相对滑动的总路程为 ____ m",
+       "answer": "3",
+       "verify": "(8-2)/(0.2*10)",
+       "explain": "弹性碰撞不损失动能，动能只因摩擦损失：$\\mu mgs=8\\ \\mathrm{J}-2\\ \\mathrm{J}=6\\ \\mathrm{J}$，$s=\\dfrac{6}{2}\\ \\mathrm{m}=3\\ \\mathrm{m}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 物块最终停在木板上离挡板 ____ m 处",
+       "answer": "1",
+       "verify": "(8-2)/(0.2*10)-2",
+       "explain": "先向右相对滑动 $2\\ \\mathrm{m}$ 碰到挡板，再相对木板向左滑动 $3\\ \\mathrm{m}-2\\ \\mathrm{m}=1\\ \\mathrm{m}$ 后停下。",
+       "score": 4
+      }
+     ],
+     "explain": "有往返时，摩擦生热用相对路程；最后位置再按“总路程减去单程”判断。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"150\" x2=\"22\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"150\" x2=\"34\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"150\" x2=\"46\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"150\" x2=\"58\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"150\" x2=\"70\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"150\" x2=\"82\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"150\" x2=\"94\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"150\" x2=\"106\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"150\" x2=\"118\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"150\" x2=\"130\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"150\" x2=\"142\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"150\" x2=\"154\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"150\" x2=\"166\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"150\" x2=\"178\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"150\" x2=\"190\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"150\" x2=\"202\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"150\" x2=\"214\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"150\" x2=\"226\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"150\" x2=\"250\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"150\" x2=\"274\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"150\" x2=\"286\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"60\" y=\"134\" width=\"200\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"252\" y=\"100\" width=\"8\" height=\"34\" fill=\"#e6e4dc\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"60\" y=\"112\" width=\"26\" height=\"22\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"123\" x2=\"130\" y2=\"123\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"130,123 122.6,119.9 122.6,126.1\" fill=\"#1d2320\"/><text x=\"110\" y=\"114\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"73\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text><text x=\"150\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">M</text><line x1=\"60\" y1=\"92\" x2=\"252\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"86\" x2=\"60\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"252\" y1=\"86\" x2=\"252\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"156\" y=\"86\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">L</text></svg>",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phca01t04",
+   "title": "弹簧连接的碰撞",
+   "band": 2,
+   "prereq": [
+    "phca01p05"
+   ],
+   "keywords": [
+    "弹簧 动量守恒 共速",
+    "弹簧连接体 最大弹性势能",
+    "弹簧 碰撞 v-t 图像"
+   ],
+   "method": {
+    "name": "抓两个时刻：弹簧最短（最长）时共速，恢复原长时按弹性碰撞算",
+    "steps": [
+     "分段：先看有没有瞬间的碰撞或粘连，单独用动量守恒处理，算出剩余动能",
+     "弹簧最短或最长：两物体速度相同，$m_1v_1+m_2v_2=(m_1+m_2)v_共$",
+     "能量守恒求最大弹性势能：$E_{pm}=\\frac12m_1v_1^2+\\frac12m_2v_2^2-\\frac12(m_1+m_2)v_共^2$",
+     "恢复原长：动量守恒加总动能不变，与弹性碰撞的式子相同",
+     "有墙时，靠墙阶段墙有冲量，动量不守恒；离开墙的瞬间弹簧恰好恢复原长"
+    ]
+   },
+   "norm": "要写明“当弹簧压缩到最短时，两物体速度相等”这句临界说明，再列动量守恒和能量守恒。",
+   "examples": [
+    {
+     "stem": "光滑水平面上，质量 $m_A=2\\ \\mathrm{kg}$ 的滑块 $A$ 以 $6\\ \\mathrm{m/s}$ 向右运动，与左端固定有轻弹簧的静止滑块 $B$（$m_B=1\\ \\mathrm{kg}$）相互作用。求：(1) 弹簧的最大弹性势能；(2) 弹簧恢复原长时两滑块的速度。",
+     "steps": [
+      "弹簧压缩到最短时两滑块速度相等，动量守恒：$2\\times6=(2+1)v$，$v=4\\ \\mathrm{m/s}$。",
+      "由能量守恒定律：$E_{pm}=\\frac12\\times2\\times6^2\\ \\mathrm{J}-\\frac12\\times3\\times4^2\\ \\mathrm{J}=12\\ \\mathrm{J}$。",
+      "弹簧恢复原长时弹性势能为零：$2\\times6=2v_A+v_B$，$\\frac12\\times2\\times6^2=\\frac12\\times2v_A^2+\\frac12v_B^2$。",
+      "解得 $v_A=2\\ \\mathrm{m/s}$，$v_B=8\\ \\mathrm{m/s}$（另一组解 $v_A=6\\ \\mathrm{m/s}$、$v_B=0$ 对应弹簧开始压缩的时刻，舍去）。"
+     ]
+    },
+    {
+     "stem": "光滑水平面上，$B$、$C$ 用轻弹簧相连并静止，弹簧处于原长。$A$ 以 $6\\ \\mathrm{m/s}$ 与 $B$ 碰撞后立即粘在一起。$m_A=m_B=1\\ \\mathrm{kg}$，$m_C=2\\ \\mathrm{kg}$，求弹簧的最大弹性势能。",
+     "steps": [
+      "$A$ 碰 $B$ 时间极短，弹簧来不及形变，$C$ 不参与：$m_Av_0=(m_A+m_B)v_1$，$v_1=3\\ \\mathrm{m/s}$。这一步有动能损失。",
+      "弹簧最短时三者共速：$(m_A+m_B)v_1=(m_A+m_B+m_C)v_2$，$v_2=1.5\\ \\mathrm{m/s}$。",
+      "从粘连后开始用能量守恒：$E_{pm}=\\frac12(m_A+m_B)v_1^2-\\frac12(m_A+m_B+m_C)v_2^2$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：$E_{pm}=$ ____ J",
+      "answer": "4.5",
+      "verify": "0.5*2*9-0.5*4*1.5^2",
+      "explain": "$E_{pm}=9\\ \\mathrm{J}-4.5\\ \\mathrm{J}=4.5\\ \\mathrm{J}$。不能从 $A$ 的初动能 $18\\ \\mathrm{J}$ 开始算，粘连时已损失 $9\\ \\mathrm{J}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "如图所示，光滑水平面上滑块 $A$、$B$ 用轻弹簧相连，弹簧处于原长，$B$ 静止。给 $A$ 一个向右的初速度 $v_0$。从开始到弹簧第一次压缩到最短的过程中",
+     "choices": [
+      "$A$ 减速、$B$ 加速，最短时速度相等",
+      "$A$ 减速、$B$ 加速，最短时 $A$ 静止",
+      "$A$ 加速、$B$ 减速，最短时速度相等",
+      "$A$ 减速、$B$ 静止，最短时 $A$ 静止"
+     ],
+     "answer": 0,
+     "explain": "弹簧被压缩时对 $A$ 的弹力向左、对 $B$ 的弹力向右。只要 $A$ 比 $B$ 快，弹簧就继续变短；速度相等时最短。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\"><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"130\" x2=\"22\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"130\" x2=\"34\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"130\" x2=\"46\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"130\" x2=\"58\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"130\" x2=\"70\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"130\" x2=\"82\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"130\" x2=\"94\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"130\" x2=\"106\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"130\" x2=\"118\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"130\" x2=\"130\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"130\" x2=\"142\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"130\" x2=\"154\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"130\" x2=\"166\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"130\" x2=\"178\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"130\" x2=\"190\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"130\" x2=\"202\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"130\" x2=\"214\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"130\" x2=\"226\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"130\" x2=\"238\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"130\" x2=\"250\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"130\" x2=\"262\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"130\" x2=\"274\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"130\" x2=\"286\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"70\" y=\"96\" width=\"40\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"210\" y=\"96\" width=\"40\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"110.0,113.0 118.3,113.0 122.5,107.0 130.8,119.0 139.2,107.0 147.5,119.0 155.8,107.0 164.2,119.0 172.5,107.0 180.8,119.0 189.2,107.0 197.5,119.0 201.7,113.0 210.0,113.0\"/><text x=\"90\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"230\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"72\" y1=\"82\" x2=\"112\" y2=\"82\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"112,82 104.6,78.9 104.6,85.1\" fill=\"#1d2320\"/><text x=\"92\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text></svg>",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "multi",
+     "stem": "（多选）光滑水平面上，滑块 $A$ 以一定速度撞向左端带轻弹簧的静止滑块 $B$，两滑块质量相等。从接触弹簧到离开弹簧的过程中，下列说法正确的是",
+     "choices": [
+      "弹簧最短时，弹性势能等于系统初动能的一半",
+      "$A$ 离开弹簧时，$B$ 的速度等于 $A$ 初速度的一半",
+      "弹簧最短时，$A$ 的动能为零",
+      "$A$、$B$ 和弹簧组成的系统动量守恒"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "系统水平方向不受外力，动量守恒。最短时共速 $\\dfrac{v_0}2$，剩余动能为 $\\frac12\\cdot2m\\cdot\\dfrac{v_0^2}4=\\frac14mv_0^2$，弹性势能也为 $\\frac14mv_0^2$，占初动能的一半。离开时相当于弹性碰撞，交换速度，$B$ 的速度为 $v_0$。",
+     "tier": "基础"
+    },
+    {
+     "id": "q3",
+     "type": "multi",
+     "stem": "（多选）光滑水平面上，物块 $A$、$B$ 与一根轻弹簧的两端拴接，开始时弹簧处于原长，$A$ 静止，$B$ 以 $4\\ \\mathrm{m/s}$ 向着 $A$ 运动。两物块的速度随时间变化的图像如图所示，则",
+     "choices": [
+      "$t_1$ 时刻弹簧的形变量最大",
+      "$t_1$、$t_3$ 两时刻弹簧都处于压缩状态",
+      "$A$、$B$ 的质量之比为 $3:1$",
+      "$t_2$ 时刻弹簧的弹性势能最大"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$t_1$、$t_3$ 时两物块共速，形变量都最大，$t_1$ 时弹簧最短，$t_3$ 时最长。由 $m_B\\times4=(m_A+m_B)\\times1$ 得 $m_A=3m_B$。$t_2$ 时动能总和 $\\frac12\\cdot3m\\cdot2^2+\\frac12m\\cdot2^2=8m$，等于初动能 $\\frac12m\\cdot4^2=8m$，弹簧处于原长，弹性势能为零。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"45\" y1=\"115\" x2=\"300\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,115 292.6,111.9 292.6,118.1\" fill=\"#1d2320\"/><line x1=\"45\" y1=\"190\" x2=\"45\" y2=\"8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"45,8 41.9,15.4 48.1,15.4\" fill=\"#1d2320\"/><text x=\"298\" y=\"107\" text-anchor=\"end\" font-size=\"14\" fill=\"#1d2320\">t</text><text x=\"53\" y=\"16\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">v/(m·s⁻¹)</text><text x=\"35\" y=\"120\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">O</text><path d=\"M45.0,19.0 L48.3,19.4 L51.7,20.6 L55.0,22.5 L58.3,25.2 L61.7,28.6 L65.0,32.8 L68.3,37.5 L71.7,42.8 L75.0,48.7 L78.3,55.0 L81.7,61.7 L85.0,68.8 L88.3,76.0 L91.7,83.5 L95.0,91.0 L98.3,98.5 L101.7,106.0 L105.0,113.2 L108.3,120.3 L111.7,127.0 L115.0,133.3 L118.3,139.2 L121.7,144.5 L125.0,149.2 L128.3,153.4 L131.7,156.8 L135.0,159.5 L138.3,161.4 L141.7,162.6 L145.0,163.0 L148.3,162.6 L151.7,161.4 L155.0,159.5 L158.3,156.8 L161.7,153.4 L165.0,149.2 L168.3,144.5 L171.7,139.2 L175.0,133.3 L178.3,127.0 L181.7,120.3 L185.0,113.2 L188.3,106.0 L191.7,98.5 L195.0,91.0 L198.3,83.5 L201.7,76.0 L205.0,68.8 L208.3,61.7 L211.7,55.0 L215.0,48.7 L218.3,42.8 L221.7,37.5 L225.0,32.8 L228.3,28.6 L231.7,25.2 L235.0,22.5 L238.3,20.6 L241.7,19.4 L245.0,19.0 L248.3,19.4 L251.7,20.6 L255.0,22.5 L258.3,25.2 L261.7,28.6 L265.0,32.8\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M45.0,115.0 L48.3,114.9 L51.7,114.5 L55.0,113.8 L58.3,112.9 L61.7,111.8 L65.0,110.4 L68.3,108.8 L71.7,107.1 L75.0,105.1 L78.3,103.0 L81.7,100.8 L85.0,98.4 L88.3,96.0 L91.7,93.5 L95.0,91.0 L98.3,88.5 L101.7,86.0 L105.0,83.6 L108.3,81.2 L111.7,79.0 L115.0,76.9 L118.3,74.9 L121.7,73.2 L125.0,71.6 L128.3,70.2 L131.7,69.1 L135.0,68.2 L138.3,67.5 L141.7,67.1 L145.0,67.0 L148.3,67.1 L151.7,67.5 L155.0,68.2 L158.3,69.1 L161.7,70.2 L165.0,71.6 L168.3,73.2 L171.7,74.9 L175.0,76.9 L178.3,79.0 L181.7,81.2 L185.0,83.6 L188.3,86.0 L191.7,88.5 L195.0,91.0 L198.3,93.5 L201.7,96.0 L205.0,98.4 L208.3,100.8 L211.7,103.0 L215.0,105.1 L218.3,107.1 L221.7,108.8 L225.0,110.4 L228.3,111.8 L231.7,112.9 L235.0,113.8 L238.3,114.5 L241.7,114.9 L245.0,115.0 L248.3,114.9 L251.7,114.5 L255.0,113.8 L258.3,112.9 L261.7,111.8 L265.0,110.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"35\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">4</text><text x=\"35\" y=\"72\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">2</text><text x=\"35\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">1</text><text x=\"33\" y=\"168\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">-2</text><line x1=\"45\" y1=\"67\" x2=\"145\" y2=\"67\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"91\" x2=\"195\" y2=\"91\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"163\" x2=\"145\" y2=\"163\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"95\" y1=\"91\" x2=\"95\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"145\" y1=\"67\" x2=\"145\" y2=\"163\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"195\" y1=\"91\" x2=\"195\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">t<tspan dy=\"4\" font-size=\"10\">1</tspan></text><text x=\"155\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">t<tspan dy=\"4\" font-size=\"10\">2</tspan></text><text x=\"195\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">t<tspan dy=\"4\" font-size=\"10\">3</tspan></text><text x=\"80\" y=\"40\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"128\" y=\"62\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图所示，质量为 $m$ 的 $A$ 靠在竖直墙上，质量为 $2m$ 的 $B$ 通过轻弹簧与 $A$ 相连，水平面光滑。用力向左推 $B$，使弹簧储存弹性势能 $E$ 后静止，再突然撤去推力。$A$ 离开墙壁以后，弹簧弹性势能的最大值为",
+     "choices": [
+      "$\\dfrac23E$",
+      "$\\dfrac13E$",
+      "$\\dfrac12E$",
+      "$E$"
+     ],
+     "answer": 1,
+     "explain": "弹簧恢复原长时 $A$ 将离开墙，此时 $E=\\frac12\\cdot2m\\cdot v_B^2$。之后动量守恒，弹簧最长时共速：$2mv_B=3mv$，$v=\\frac23v_B$。$E_{pm}=E-\\frac12\\cdot3m\\cdot\\frac49v_B^2=E-\\frac23E=\\frac13E$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\"><line x1=\"30\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"130\" x2=\"32\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"130\" x2=\"44\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"130\" x2=\"56\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"130\" x2=\"68\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"130\" x2=\"80\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"130\" x2=\"92\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"130\" x2=\"104\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"130\" x2=\"116\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"130\" x2=\"128\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"130\" x2=\"140\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"130\" x2=\"152\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"130\" x2=\"164\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"130\" x2=\"176\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"130\" x2=\"188\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"130\" x2=\"200\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"130\" x2=\"212\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"130\" x2=\"224\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"130\" x2=\"236\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"130\" x2=\"248\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"130\" x2=\"260\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"130\" x2=\"272\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"130\" x2=\"284\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"60\" x2=\"30\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"60\" x2=\"24\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"70\" x2=\"24\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"80\" x2=\"24\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"90\" x2=\"24\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"100\" x2=\"24\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"110\" x2=\"24\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"30\" y1=\"120\" x2=\"24\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"30\" y=\"96\" width=\"40\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"96\" width=\"40\" height=\"34\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"70.0,113.0 77.0,113.0 80.5,107.0 87.5,119.0 94.5,107.0 101.5,119.0 108.5,107.0 115.5,119.0 122.5,107.0 129.5,119.0 133.0,113.0 140.0,113.0\"/><text x=\"50\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><line x1=\"222\" y1=\"113\" x2=\"184\" y2=\"113\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"184,113 191.4,116.1 191.4,109.9\" fill=\"#1d2320\"/><text x=\"208\" y=\"104\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">F</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "光滑水平面上，质量 $m_A=1\\ \\mathrm{kg}$ 的滑块 $A$ 以 $5\\ \\mathrm{m/s}$ 向右运动，前方质量 $m_B=4\\ \\mathrm{kg}$ 的滑块 $B$ 静止，$B$ 的左侧固定有一根水平轻弹簧。$A$ 压缩弹簧后又被弹开。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 弹簧最短时，两滑块的速度大小为 ____ m/s",
+       "answer": "1",
+       "verify": "5/5",
+       "explain": "共速：$1\\times5=(1+4)v$，$v=1\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 弹簧的最大弹性势能为 ____ J",
+       "answer": "10",
+       "verify": "12.5-2.5",
+       "explain": "$E_{pm}=\\frac12\\times1\\times5^2\\ \\mathrm{J}-\\frac12\\times5\\times1^2\\ \\mathrm{J}=10\\ \\mathrm{J}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "answerKind": "tuple",
+       "stem": "(3) 取向右为正，$A$ 离开弹簧后，$A$ 的速度为 ____ m/s，$B$ 的速度为 ____ m/s",
+       "answer": "-3,2",
+       "verify": [
+        "(1-4)/5*5",
+        "2/5*5"
+       ],
+       "explain": "相当于弹性碰撞：$v_A+4v_B=5$，$v_B-v_A=5$，解得 $v_A=-3\\ \\mathrm{m/s}$，$v_B=2\\ \\mathrm{m/s}$。",
+       "score": 4
+      }
+     ],
+     "explain": "同一个过程的两个时刻要分开写：最短时共速，离开时动能恢复到初值。",
+     "tier": "中档"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图所示，光滑水平面上 $B$、$C$ 两滑块用轻弹簧拴接，静止，弹簧处于原长。滑块 $A$ 从光滑曲面上高 $h=1.8\\ \\mathrm{m}$ 处由静止滑下，与 $B$ 碰撞后立即粘在一起，碰撞时间极短。三滑块质量都是 $1\\ \\mathrm{kg}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) $A$ 与 $B$ 碰撞过程中损失的机械能为 ____ J",
+       "answer": "9",
+       "verify": "0.5*36-0.5*2*9",
+       "explain": "碰前 $v_0=\\sqrt{2gh}=6\\ \\mathrm{m/s}$，碰后 $v_1=3\\ \\mathrm{m/s}$，损失 $18\\ \\mathrm{J}-9\\ \\mathrm{J}=9\\ \\mathrm{J}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 此后弹簧的最大弹性势能为 ____ J",
+       "answer": "3",
+       "verify": "9-0.5*3*4",
+       "explain": "三者共速：$2\\times3=3v_2$，$v_2=2\\ \\mathrm{m/s}$，$E_{pm}=9\\ \\mathrm{J}-\\frac12\\times3\\times2^2\\ \\mathrm{J}=3\\ \\mathrm{J}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 此后滑块 $C$ 的最大速度为 ____ m/s",
+       "answer": "4",
+       "verify": "2*2/(2+1)*3",
+       "explain": "弹簧第一次恢复原长时 $C$ 的速度最大。相当于质量 $2\\ \\mathrm{kg}$、速度 $3\\ \\mathrm{m/s}$ 的物体与 $C$ 弹性碰撞：$2\\times3=2v+v_C$，$\\frac12\\times2\\times3^2=\\frac12\\times2v^2+\\frac12v_C^2$，得 $v_C=4\\ \\mathrm{m/s}$，$v=1\\ \\mathrm{m/s}$。",
+       "score": 5
+      }
+     ],
+     "explain": "弹簧从压缩恢复到原长的全过程都在推 $C$ 加速，所以原长时 $C$ 最快。粘连损失的机械能不能算进弹簧里。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 150\"><path d=\"M20 40 Q40 130 110 130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"122\" y=\"104\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"225\" y=\"104\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" points=\"148.0,117.0 155.7,117.0 159.6,111.0 167.2,123.0 174.9,111.0 182.7,123.0 190.3,111.0 198.1,123.0 205.8,111.0 213.4,123.0 217.3,117.0 225.0,117.0\"/><text x=\"135\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"238\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">C</text><circle cx=\"27\" cy=\"48\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"48\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">A</text><line x1=\"8\" y1=\"48\" x2=\"20\" y2=\"48\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"12\" y1=\"80\" x2=\"12\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"12,50 8.9,57.4 15.1,57.4\" fill=\"#1d2320\"/><line x1=\"12\" y1=\"98\" x2=\"12\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"12,128 15.1,120.6 8.9,120.6\" fill=\"#1d2320\"/><text x=\"12\" y=\"94\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">h</text><line x1=\"8\" y1=\"130\" x2=\"108\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/></svg>",
+     "tier": "压轴"
+    }
+   ]
+  },
+  {
+   "id": "phca01t05",
+   "title": "力学三大观点综合",
+   "band": 3,
+   "prereq": [
+    "phca01t02",
+    "phca01t03"
+   ],
+   "keywords": [
+    "力学三大观点 综合",
+    "动量 能量 多过程 计算题",
+    "碰撞 圆周 平抛 传送带 综合"
+   ],
+   "method": {
+    "name": "按碰撞时刻切段，每段挑一条规律，用速度把各段连起来",
+    "steps": [
+     "读题画过程图，以碰撞、离开轨道、共速为界把运动分段",
+     "涉及时间、加速度或相对运动细节：用牛顿定律加运动学（或动量定理）",
+     "涉及路程、高度、弹性势能：用动能定理、机械能守恒或能量守恒",
+     "碰撞、共速：用动量守恒，弹性碰撞再加动能不变",
+     "各段的末速度就是下一段的初速度；找出题中的临界条件（恰过最高点、恰不滑离）倒着推"
+    ]
+   },
+   "norm": "分段写，每段先写对象和过程，再写依据和原始公式，设未知量要交代符号；不同过程的速度用不同下标。",
+   "examples": [
+    {
+     "stem": "高 $H=0.8\\ \\mathrm{m}$ 的光滑水平桌面左侧连接光滑曲面，质量 $1\\ \\mathrm{kg}$ 的小球 $A$ 从曲面上高出桌面 $h=1.8\\ \\mathrm{m}$ 处由静止滑下，与静止在桌面右边缘、质量 $2\\ \\mathrm{kg}$ 的小球 $B$ 发生弹性正碰。$g$ 取 $10\\ \\mathrm{m/s^2}$，求 $B$ 落地点到桌边的水平距离。",
+     "steps": [
+      "$A$ 下滑，机械能守恒：$m_Agh=\\frac12m_Av_0^2$，$v_0=\\sqrt{2\\times10\\times1.8}\\ \\mathrm{m/s}=6\\ \\mathrm{m/s}$。",
+      "碰撞，动量守恒且动能不变：$m_Av_0=m_Av_A+m_Bv_B$，$\\frac12m_Av_0^2=\\frac12m_Av_A^2+\\frac12m_Bv_B^2$，解得 $v_B=4\\ \\mathrm{m/s}$，$v_A=-2\\ \\mathrm{m/s}$。",
+      "$B$ 离开桌面做平抛运动：$H=\\frac12gt^2$，$t=0.4\\ \\mathrm{s}$。",
+      "$x=v_Bt=4\\times0.4\\ \\mathrm{m}=1.6\\ \\mathrm{m}$。"
+     ]
+    },
+    {
+     "stem": "水平传送带以 $4\\ \\mathrm{m/s}$ 顺时针转动，两端相距 $3\\ \\mathrm{m}$。质量 $1\\ \\mathrm{kg}$ 的物块 $A$ 轻放在左端，与传送带间的动摩擦因数为 $0.4$。$A$ 从右端滑上水平台面后立即与静止的物块 $B$（质量 $3\\ \\mathrm{kg}$）碰撞并粘在一起，在台面上滑行，与台面间的动摩擦因数为 $0.1$，$g$ 取 $10\\ \\mathrm{m/s^2}$。求两物块在台面上滑行的距离。",
+     "steps": [
+      "$A$ 在传送带上加速：$a=\\mu_1g=4\\ \\mathrm{m/s^2}$，达到 $4\\ \\mathrm{m/s}$ 需要的位移 $\\dfrac{4^2}{2\\times4}\\ \\mathrm{m}=2\\ \\mathrm{m}<3\\ \\mathrm{m}$，之后匀速，以 $4\\ \\mathrm{m/s}$ 离开。",
+      "碰撞动量守恒：$1\\times4=(1+3)v$，$v=1\\ \\mathrm{m/s}$。",
+      "一起减速滑行，由动能定理：$-\\mu_2(m_A+m_B)gx=0-\\frac12(m_A+m_B)v^2$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：滑行距离 $x=\\dfrac{v^2}{2\\mu_2g}=$ ____ m",
+      "answer": "0.5",
+      "verify": "1/(2*0.1*10)",
+      "explain": "$x=\\dfrac{1^2}{2\\times0.1\\times10}\\ \\mathrm{m}=0.5\\ \\mathrm{m}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "木板静止在光滑水平面上，物块以一定初速度滑上木板并最终与它共速，两者质量、初速度和动摩擦因数已知。下列求解中，选用规律最合适的是",
+     "choices": [
+      "求相对滑动的距离，只用动量守恒定律",
+      "求共同速度，用动量守恒定律",
+      "求共同速度，用机械能守恒定律",
+      "求滑动时间，只用机械能守恒定律"
+     ],
+     "answer": 1,
+     "explain": "有摩擦生热，机械能不守恒；共同速度只需动量守恒。相对距离要用能量守恒定律（摩擦生热），时间要用动量定理或运动学公式。",
+     "tier": "基础"
+    },
+    {
+     "id": "q2",
+     "type": "multi",
+     "stem": "（多选）如图所示，质量为 $1\\ \\mathrm{kg}$ 的小球 $A$ 用长 $L=0.8\\ \\mathrm{m}$ 的轻绳悬挂，拉到绳水平伸直的位置由静止释放，在最低点与静止在光滑水平面上、质量为 $1\\ \\mathrm{kg}$ 的物块 $B$ 发生弹性正碰。$B$ 随后滑入动摩擦因数为 $0.4$ 的足够长粗糙区域，$g$ 取 $10\\ \\mathrm{m/s^2}$。下列说法正确的是",
+     "choices": [
+      "碰前瞬间绳的拉力大小为 $30\\ \\mathrm{N}$",
+      "$B$ 在粗糙区域滑行 $1\\ \\mathrm{m}$ 后停下",
+      "碰后瞬间 $B$ 的速度大小为 $4\\ \\mathrm{m/s}$",
+      "碰后 $A$ 向右摆到原来的高度"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$v=\\sqrt{2gL}=4\\ \\mathrm{m/s}$，拉力 $T=mg+\\dfrac{mv^2}L=10\\ \\mathrm{N}+20\\ \\mathrm{N}=30\\ \\mathrm{N}$。质量相等的弹性碰撞交换速度，$A$ 停下，$B$ 得到 $4\\ \\mathrm{m/s}$，滑行 $x=\\dfrac{4^2}{2\\times0.4\\times10}\\ \\mathrm{m}=2\\ \\mathrm{m}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 185\"><line x1=\"20\" y1=\"150\" x2=\"170\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"178\" y1=\"150\" x2=\"172\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190\" y1=\"150\" x2=\"184\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"202\" y1=\"150\" x2=\"196\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"150\" x2=\"208\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"226\" y1=\"150\" x2=\"220\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238\" y1=\"150\" x2=\"232\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"250\" y1=\"150\" x2=\"244\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"262\" y1=\"150\" x2=\"256\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"274\" y1=\"150\" x2=\"268\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"286\" y1=\"150\" x2=\"280\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"298\" y1=\"150\" x2=\"292\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"310\" y1=\"150\" x2=\"304\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><circle cx=\"120\" cy=\"30\" r=\"2.5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"132\" y=\"34\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">O</text><line x1=\"120\" y1=\"30\" x2=\"20\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"20\" cy=\"30\" r=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"20\" y=\"16\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">A</text><text x=\"72\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">L</text><path d=\"M20 40 A108 108 0 0 0 112 141\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><rect x=\"128\" y=\"134\" width=\"18\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"137\" y=\"126\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><text x=\"240\" y=\"174\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">粗糙</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q3",
+     "type": "steps",
+     "stem": "如图所示，质量 $M=3\\ \\mathrm{kg}$ 的滑块带有光滑的圆弧槽，静止在光滑水平面上，槽的下端与水平面平滑过渡。质量 $m=1\\ \\mathrm{kg}$ 的小物块以 $v_0=4\\ \\mathrm{m/s}$ 从左端滑上圆弧槽，没有从槽的上端冲出，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 物块上升到最高处时，滑块的速度大小为 ____ m/s",
+       "answer": "1",
+       "verify": "4/4",
+       "explain": "最高处两者水平速度相同，物块没有相对滑块的速度。水平方向动量守恒：$1\\times4=(1+3)v$，$v=1\\ \\mathrm{m/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 物块上升的最大高度为 ____ m",
+       "answer": "0.6",
+       "verify": "(8-2)/10",
+       "explain": "系统机械能守恒：$\\frac12\\times1\\times4^2=\\frac12\\times4\\times1^2+1\\times10h$，$h=0.6\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "answerKind": "tuple",
+       "stem": "(3) 取向右为正，物块滑回水平面离开滑块后，物块的速度为 ____ m/s，滑块的速度为 ____ m/s",
+       "answer": "-2,2",
+       "verify": [
+        "(1-3)/4*4",
+        "2/4*4"
+       ],
+       "explain": "从滑上到滑离，水平动量守恒、机械能守恒，式子与弹性碰撞相同：$v_m=-2\\ \\mathrm{m/s}$，$v_M=2\\ \\mathrm{m/s}$。",
+       "score": 6
+      }
+     ],
+     "explain": "滑块可以自由移动时，物块到最高处的速度不是零，而是等于滑块的速度；动量只在水平方向守恒。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><line x1=\"20\" y1=\"160\" x2=\"310\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"160\" x2=\"22\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"160\" x2=\"34\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"160\" x2=\"46\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"160\" x2=\"58\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"160\" x2=\"70\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"160\" x2=\"82\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"160\" x2=\"94\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"160\" x2=\"106\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"160\" x2=\"118\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"160\" x2=\"130\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"160\" x2=\"142\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"160\" x2=\"154\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"160\" x2=\"166\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"160\" x2=\"178\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"160\" x2=\"190\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"160\" x2=\"202\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"160\" x2=\"214\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"160\" x2=\"226\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"160\" x2=\"238\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"160\" x2=\"250\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"160\" x2=\"262\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"160\" x2=\"274\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"160\" x2=\"286\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"160\" x2=\"298\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M90 160 L90 157 L150 157 A85 85 0 0 0 235 72 L250 72 L250 160 Z\" fill=\"#f1f1ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"140\" width=\"24\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"148\" x2=\"88\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"88,148 80.6,144.9 80.6,151.1\" fill=\"#1d2320\"/><text x=\"52\" y=\"132\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">m</text><text x=\"76\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">v<tspan dy=\"4\" font-size=\"10\">0</tspan></text><text x=\"232\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">M</text></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图所示，水平固定的光滑细杆上套着质量为 $m$ 的圆环，圆环通过长为 $L$ 的轻绳与质量也为 $m$ 的小球相连。开始时绳水平伸直，环和球都静止。释放后，小球摆到最低点时的速度大小为（重力加速度为 $g$，不计空气阻力）",
+     "choices": [
+      "$\\sqrt{2gL}$",
+      "$\\sqrt{gL}$",
+      "$2\\sqrt{gL}$",
+      "$\\sqrt{\\dfrac{gL}2}$"
+     ],
+     "answer": 1,
+     "explain": "系统水平方向动量守恒：$0=mv_1-mv_2$，环与球速度大小相等。系统机械能守恒：$mgL=\\frac12mv_1^2+\\frac12mv_2^2$，得 $v_1=\\sqrt{gL}$。若圆环固定才是 $\\sqrt{2gL}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 145\"><line x1=\"50\" y1=\"40\" x2=\"280\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"100\" y=\"32\" width=\"20\" height=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">圆环</text><line x1=\"120\" y1=\"40\" x2=\"220\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"225\" cy=\"40\" r=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"228\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">小球</text><text x=\"170\" y=\"58\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">L</text><path d=\"M225 46 Q222 105 172 128\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/></svg>",
+     "tier": "中档"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "stem": "如图所示，光滑曲面与光滑水平面平滑连接，水平面右端 $P$ 处连接半径 $R=0.32\\ \\mathrm{m}$ 的光滑竖直半圆轨道 $PQ$，$Q$ 为最高点。质量 $1\\ \\mathrm{kg}$ 的物块 $B$ 静止在水平面上，质量 $2\\ \\mathrm{kg}$ 的小球 $A$ 从曲面上高 $h$ 处由静止滑下，与 $B$ 发生弹性正碰，碰后 $B$ 恰好能通过 $Q$ 点。$g$ 取 $10\\ \\mathrm{m/s^2}$，$A$、$B$ 均视为质点。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 碰后瞬间 $B$ 的速度大小为 ____ m/s",
+       "answer": "4",
+       "verify": "sqrt(5*10*0.32)",
+       "explain": "恰好过 $Q$：$mg=\\dfrac{mv_Q^2}R$，$v_Q^2=gR=3.2\\ \\mathrm{m^2/s^2}$。由 $P$ 到 $Q$ 机械能守恒：$\\frac12mv_B^2=\\frac12mv_Q^2+2mgR$，$v_B=\\sqrt{5gR}=4\\ \\mathrm{m/s}$。",
+       "score": 6
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $A$ 释放时的高度 $h$ 为 ____ m",
+       "answer": "0.45",
+       "verify": "(4*3/4)^2/20",
+       "explain": "弹性碰撞 $v_B=\\dfrac{2m_A}{m_A+m_B}v_0=\\dfrac43v_0$，$v_0=3\\ \\mathrm{m/s}$。由 $m_Agh=\\frac12m_Av_0^2$ 得 $h=\\dfrac{v_0^2}{2g}=0.45\\ \\mathrm{m}$。",
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) $B$ 从 $Q$ 点飞出后，落到水平面上的位置到 $P$ 点的距离为 ____ m",
+       "answer": "0.64",
+       "verify": "sqrt(10*0.32)*sqrt(4*0.32/10)",
+       "explain": "平抛：$2R=\\frac12gt^2$，$t=2\\sqrt{\\dfrac Rg}$，$x=v_Qt=\\sqrt{gR}\\cdot2\\sqrt{\\dfrac Rg}=2R=0.64\\ \\mathrm{m}$。",
+       "score": 5
+      }
+     ],
+     "explain": "由末状态的临界条件倒推：$Q$ 点速度 → $B$ 碰后速度 → $A$ 碰前速度 → 高度。每一步对应一条规律。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M20 60 Q45 160 110 160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"160\" x2=\"230\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M230 160 A48 48 0 0 0 230 64\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"144\" width=\"18\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"129\" y=\"137\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><circle cx=\"37\" cy=\"93\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"48\" y=\"92\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">A</text><line x1=\"230\" y1=\"64\" x2=\"230\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"230\" y1=\"112\" x2=\"271\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"256\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">R</text><text x=\"230\" y=\"178\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">P</text><text x=\"222\" y=\"60\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">Q</text><line x1=\"110\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"160\" x2=\"112\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"130\" y1=\"160\" x2=\"124\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"142\" y1=\"160\" x2=\"136\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"154\" y1=\"160\" x2=\"148\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"166\" y1=\"160\" x2=\"160\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"178\" y1=\"160\" x2=\"172\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190\" y1=\"160\" x2=\"184\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"202\" y1=\"160\" x2=\"196\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"160\" x2=\"208\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"226\" y1=\"160\" x2=\"220\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"238\" y1=\"160\" x2=\"232\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"250\" y1=\"160\" x2=\"244\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"262\" y1=\"160\" x2=\"256\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"274\" y1=\"160\" x2=\"268\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"286\" y1=\"160\" x2=\"280\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"298\" y1=\"160\" x2=\"292\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"292\" y=\"135\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\"></text><line x1=\"4\" y1=\"93\" x2=\"30\" y2=\"93\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"12\" y1=\"114\" x2=\"12\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"12,95 8.9,102.4 15.1,102.4\" fill=\"#1d2320\"/><line x1=\"12\" y1=\"134\" x2=\"12\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"12,158 15.1,150.6 8.9,150.6\" fill=\"#1d2320\"/><text x=\"12\" y=\"129\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">h</text><line x1=\"4\" y1=\"160\" x2=\"100\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/></svg>",
+     "tier": "压轴"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "stem": "如图所示，光滑曲面末端水平，与长木板 $C$ 的上表面等高且靠近。质量 $1\\ \\mathrm{kg}$ 的物块 $B$ 静止在 $C$ 的左端，$C$ 的质量为 $1\\ \\mathrm{kg}$，静止在水平地面上。质量 $1\\ \\mathrm{kg}$ 的小球 $A$ 从比曲面末端高 $1.8\\ \\mathrm{m}$ 处由静止滑下，与 $B$ 发生弹性正碰。$B$ 与 $C$ 间的动摩擦因数为 $0.4$，$C$ 与地面间的动摩擦因数为 $0.1$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$，$B$ 始终没有滑离 $C$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 碰后经过 ____ s，$B$ 与 $C$ 速度相同",
+       "answer": "1",
+       "verify": "6/(4+2)",
+       "explain": "碰前 $v_0=\\sqrt{2gh}=6\\ \\mathrm{m/s}$，等质量弹性碰撞交换速度，$v_B=6\\ \\mathrm{m/s}$。$B$ 的加速度大小 $a_1=\\mu_1g=4\\ \\mathrm{m/s^2}$；$C$：$\\mu_1mg-\\mu_2\\cdot2mg=ma_2$，$a_2=2\\ \\mathrm{m/s^2}$。$6-4t=2t$，$t=1\\ \\mathrm{s}$，共速 $2\\ \\mathrm{m/s}$。",
+       "score": 6
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 木板 $C$ 的长度至少为 ____ m",
+       "answer": "3",
+       "verify": "(6+2)/2*1-2/2*1",
+       "explain": "$1\\ \\mathrm{s}$ 内 $B$ 位移 $\\dfrac{6+2}2\\times1\\ \\mathrm{m}=4\\ \\mathrm{m}$，$C$ 位移 $\\dfrac{0+2}2\\times1\\ \\mathrm{m}=1\\ \\mathrm{m}$，相对滑动 $3\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 从碰撞到最终停下，木板 $C$ 运动的总路程为 ____ m",
+       "answer": "3",
+       "verify": "1+2^2/(2*0.1*10)",
+       "explain": "共速后若一起减速，$a=\\mu_2g=1\\ \\mathrm{m/s^2}<\\mu_1g$，不会相对滑动。再滑行 $\\dfrac{2^2}{2\\times1}\\ \\mathrm{m}=2\\ \\mathrm{m}$，总路程 $1\\ \\mathrm{m}+2\\ \\mathrm{m}=3\\ \\mathrm{m}$。",
+       "score": 5
+      }
+     ],
+     "explain": "地面有摩擦，$B$、$C$ 系统动量不守恒，不能用动量守恒求共速，要用牛顿定律和运动学。共速后要先判断是否相对滑动，再算下一段。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><path d=\"M20 34 Q40 134 95 134\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"95\" y1=\"134\" x2=\"112\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"112\" y1=\"134\" x2=\"112\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"150\" x2=\"22\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"150\" x2=\"34\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"52\" y1=\"150\" x2=\"46\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"150\" x2=\"58\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"76\" y1=\"150\" x2=\"70\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"88\" y1=\"150\" x2=\"82\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"150\" x2=\"94\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"112\" y1=\"150\" x2=\"106\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"150\" x2=\"118\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"136\" y1=\"150\" x2=\"130\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"148\" y1=\"150\" x2=\"142\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"150\" x2=\"154\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"172\" y1=\"150\" x2=\"166\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"150\" x2=\"178\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"196\" y1=\"150\" x2=\"190\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"208\" y1=\"150\" x2=\"202\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"150\" x2=\"214\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"232\" y1=\"150\" x2=\"226\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"256\" y1=\"150\" x2=\"250\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"150\" x2=\"274\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"292\" y1=\"150\" x2=\"286\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"304\" y1=\"150\" x2=\"298\" y2=\"156\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"114\" y=\"134\" width=\"170\" height=\"16\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d2320\">C</text><rect x=\"116\" y=\"114\" width=\"22\" height=\"20\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"127\" y=\"108\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1d2320\">B</text><circle cx=\"28\" cy=\"44\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"46\" text-anchor=\"start\" font-size=\"14\" fill=\"#1d2320\">A</text></svg>",
+     "tier": "压轴"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,955 @@
+{
+ "unit": "ph8b07",
+ "points": [
+  {
+   "id": "ph8b07p01",
+   "title": "力：作用效果与示意图",
+   "prereq": [],
+   "keywords": [
+    "力的作用效果 力的三要素",
+    "力的示意图 画法",
+    "力的作用是相互的"
+   ],
+   "lesson": "力是物体对物体的作用。推、拉、提、压、吸引，都是力。要说清物体为什么变形、为什么改变运动，先得会认识力、画出力。\n\n**有力，就一定有两个物体。**施加力的叫施力物体，受到力的叫受力物体。力的作用是**相互的**：你推墙，墙同时推你。不接触也可以有力，磁铁隔空就能吸引铁钉。\n\n**力的作用效果有两种：**改变物体的形状（捏扁易拉罐）；改变物体的运动状态，也就是速度的大小或方向变了（足球被踢飞、被顶偏）。\n\n力用 $F$ 表示，单位是牛顿，简称牛（$\\mathrm{N}$）。托起两个鸡蛋大约用 $1\\ \\mathrm{N}$ 的力。\n\n力的**大小、方向、作用点**叫力的三要素，任何一个变了，效果都可能变。画力的示意图，就是用一条带箭头的线段把三要素表示出来：起点画在受力物体的作用点上，箭头指向力的方向，旁边标出符号和大小。\n\n**例** 小明用 $20\\ \\mathrm{N}$ 的力水平向右推桌子，说出施力物体、受力物体，并说明示意图怎么画。\n\n**解** 力是小明的手施加的，施力物体是手，受力物体是桌子。在桌子被推的位置点出作用点，从这一点水平向右画线段，末端加箭头，旁边标 $F=20\\ \\mathrm{N}$。桌子同时也推手，但那个力作用在手上，不能画在桌子上。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：箭头就是力",
+     "body": "拖动图中两个箭头的末端，把箭头拉长、缩短、转方向。你会看到：箭头变长，力的数值变大；箭头转向，力的方向就变。两个箭头都从同一点画起，这一点就是作用点。画面上还有一条表示两个力合起来效果的箭头：一个力只要大小或方向改了，这条箭头跟着变，因为作用效果由大小、方向共同决定。先把两个力拖成方向相同，再拖成方向相反，比较它们合起来的效果差多少。结论：一条带箭头的线段，正好能把力的大小、方向、作用点都表示出来。",
+     "explore": {
+      "kind": "forces",
+      "F1": [
+       3,
+       0
+      ],
+      "F2": [
+       2,
+       60
+      ],
+      "show": [
+       "sum"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "在同一幅图里，把箭头长短不变、只转了一个方向，表示这个力的什么变了？",
+      "choices": [
+       "大小",
+       "方向",
+       "作用点",
+       "单位"
+      ],
+      "answer": 1,
+      "explain": "箭头的指向表示力的方向，长短表示大小。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：先推的人才施力？",
+     "body": "有同学这样分析：“我用拳头打沙袋，拳头对沙袋施力；沙袋是被打的，它不会对拳头施力，等它弹回来时才对拳头有力。”\n\n先想一想：打沙袋的那一刻，拳头疼不疼？\n\n错在把“主动”当成了“施力”。力的作用是相互的，拳头挤压沙袋的同一瞬间，沙袋也在挤压拳头，两个力大小相等、方向相反，不分先后，所以拳头当时就会疼。\n\n避免的办法：每说一个力，就写成“甲对乙的力”，然后马上反过来说一遍“乙对甲的力”。两句话都要成立，而且它们作用在**不同的物体**上。",
+     "check": {
+      "type": "choice",
+      "stem": "划船时桨向后划水，船向前走。使船前进的力，施力物体是",
+      "choices": [
+       "桨",
+       "划船的人",
+       "船",
+       "水"
+      ],
+      "answer": 3,
+      "explain": "桨对水施加向后的力，水同时对桨施加向前的力，正是水给的这个力推动船前进。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步画好力的示意图",
+     "body": "**第一步，定受力物体。**问“谁受到这个力”。人提水桶的力，受力物体是水桶，就只在水桶上画。\n\n**第二步，定作用点和方向。**手提在桶的提手上，作用点就在提手上；方向竖直向上。\n\n**第三步，画线段、加箭头、写标注。**从作用点竖直向上画线段，末端画箭头，旁边写 $F=60\\ \\mathrm{N}$。同一幅图里，力越大，线段画得越长。\n\n最小的例子：用 $10\\ \\mathrm{N}$ 的力向左拉小车。受力物体是小车；作用点在拴绳处；箭头水平向左；标上 $F=10\\ \\mathrm{N}$。画完按“点、线、箭头、标注”的顺序查一遍，缺一样就补一样。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列现象中，力的作用效果主要是改变物体**运动状态**的是",
+     "choices": [
+      "用手捏扁空的易拉罐",
+      "守门员扑住飞来的足球",
+      "运动员把弓弦拉弯",
+      "手指按压海绵使它凹陷"
+     ],
+     "answer": 1,
+     "explain": "守门员的力使足球由运动变为静止，改变的是运动状态。其余三项都是物体的形状变了，属于力改变物体的形状。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "只有一个物体时，也能产生力的作用",
+      "两个物体没有接触，也可能有力的作用",
+      "力的大小、方向、作用点都会影响力的作用效果",
+      "一个物体对别的物体施力时，它自己不会受到力"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "力是物体对物体的作用，必须有两个物体，而且作用是相互的，施力的同时一定受力。磁铁隔着一段距离就能吸引铁钉，说明不接触也可以有力。力的三要素都会影响作用效果。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "托起两个鸡蛋所用的力大约是 $1\\ \\mathrm{N}$。照这样估计，托起一盒 20 个同样的鸡蛋（盒子很轻，不计）大约要用 ____ N 的力",
+     "answer": "10",
+     "verify": "20/2*1",
+     "explain": "每 2 个鸡蛋约需 1 N，20 个鸡蛋是 10 份，约需 10 N。记住“两个鸡蛋约 1 N”，就能估计生活里常见力的大小。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，小林先后在门上的 $A$、$B$、$C$ 三点，用同样大小、都垂直于门面的力推门，发现推 $C$ 点最容易把门推开，推 $A$ 点最难。这说明力的作用效果与力的什么有关？",
+     "choices": [
+      "大小",
+      "方向",
+      "施力物体",
+      "作用点"
+     ],
+     "answer": 3,
+     "explain": "三次推门，力的大小相同、方向相同，只有推的位置不同，效果却不同，说明力的作用效果与力的作用点有关。门把手装在远离门轴的一侧，就是这个道理。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"32\" x2=\"53\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"42\" x2=\"53\" y2=\"49\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"52\" x2=\"53\" y2=\"59\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"62\" x2=\"53\" y2=\"69\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"72\" x2=\"53\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"82\" x2=\"53\" y2=\"89\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"92\" x2=\"53\" y2=\"99\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"102\" x2=\"53\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"112\" x2=\"53\" y2=\"119\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"122\" x2=\"53\" y2=\"129\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"132\" x2=\"53\" y2=\"139\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"142\" x2=\"53\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"152\" x2=\"53\" y2=\"159\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"162\" x2=\"53\" y2=\"169\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"60\" y=\"36\" width=\"190\" height=\"126\" fill=\"#f3f1ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"85\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"155\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"235\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"85\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"155\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"235\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"40\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">门轴</text><text x=\"155\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">门（从正面看）</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "小车受到水平向右、大小为 $5\\ \\mathrm{N}$ 的拉力，下面四幅图是四位同学画的力的示意图。其中正确的是",
+     "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+     ],
+     "answer": 0,
+     "explain": "示意图要在受力物体上找到作用点，沿力的方向画线段，末端标箭头。①的作用点在小车上、方向水平向右，正确；②方向画反；③的作用点离开了小车；④方向画成了竖直向上。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"30\" y=\"38\" width=\"56\" height=\"24\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"44\" cy=\"68\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"72\" cy=\"68\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"74\" x2=\"106\" y2=\"74\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"24\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">①</text><line x1=\"86\" y1=\"50\" x2=\"119\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"128,50 119,54 119,46\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"122\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">F=5 N</text><rect x=\"200\" y=\"38\" width=\"56\" height=\"24\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"214\" cy=\"68\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"242\" cy=\"68\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"186\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"194\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">②</text><line x1=\"200\" y1=\"50\" x2=\"171\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"162,50 171,46 171,54\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"156\" y=\"68\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">F=5 N</text><rect x=\"30\" y=\"132\" width=\"56\" height=\"24\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"44\" cy=\"162\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"72\" cy=\"162\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"168\" x2=\"106\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"24\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">③</text><line x1=\"94\" y1=\"118\" x2=\"127\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"136,118 127,122 127,114\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"128\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">F=5 N</text><rect x=\"200\" y=\"132\" width=\"56\" height=\"24\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"214\" cy=\"162\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"242\" cy=\"162\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"186\" y1=\"168\" x2=\"276\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"194\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">④</text><line x1=\"256\" y1=\"144\" x2=\"256\" y2=\"113\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"256,104 260,113 252,113\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"262\" y=\"112\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">F=5 N</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）小雨穿着旱冰鞋站在墙边，用手推墙，自己却向后退去。下列说法正确的有",
+     "choices": [
+      "小雨推墙的同时，墙也在推小雨",
+      "小雨后退，是因为受到墙的推力",
+      "墙推小雨的力，比小雨推墙的力大",
+      "小雨的手离开墙后，墙仍在推小雨"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "物体间力的作用是相互的，小雨推墙，墙同时推小雨，正是墙的推力改变了小雨的运动状态。这两个力大小相等；手离开墙后两者不再相互挤压，墙的推力也就消失了。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "把每个现象和现象中那个力的**施力物体**连起来。",
+     "left": [
+      "苹果从树上落向地面",
+      "风筝被吹上天空",
+      "铁钉飞向磁铁",
+      "跳水运动员被高高弹起"
+     ],
+     "right": [
+      "磁铁",
+      "跳板",
+      "地球",
+      "空气"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "找施力物体，就问“这个力是谁给的”。苹果下落是受地球吸引；风就是流动的空气，它对风筝施力；吸引铁钉的是磁铁；把运动员弹起来的是发生弹性形变的跳板。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "足球比赛中，运动员跃起用头把球顶向球门。下列说法正确的是",
+     "choices": [
+      "头先对球施力，随后球才对头施力",
+      "球飞出去以后，仍受到头的作用力",
+      "头对球施力时，球也同时对头施力",
+      "球被顶得变形，说明只有球受到了力"
+     ],
+     "answer": 2,
+     "explain": "力的作用是相互的，头对球的力和球对头的力同时产生、同时消失，没有先后。球离开头以后两者不再接触挤压，头的作用力就消失了；头也会感到疼，说明头同样受到了力。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "把一根薄钢条的下端固定，用力推它，钢条会弯曲。如图是四次实验的情况（虚线是钢条原来的位置），推力大小标在图上，甲、乙、丙都推在钢条上端，丁推在中部。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 比较甲、乙两图，说明力的作用效果与力的什么有关？",
+       "choices": [
+        "大小",
+        "方向",
+        "作用点"
+       ],
+       "answer": 0,
+       "explain": "甲、乙的作用点、方向相同，力的大小不同，弯曲程度不同，说明与力的大小有关。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 要说明力的作用效果与力的**方向**有关，应比较哪两幅图？",
+       "choices": [
+        "甲和乙",
+        "甲和丙",
+        "甲和丁",
+        "乙和丁"
+       ],
+       "answer": 1,
+       "explain": "甲、丙的大小和作用点相同，只有方向不同。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 甲、丁两图的推力大小、方向都相同，弯曲程度却不同，说明作用效果与力的什么有关？",
+       "choices": [
+        "大小",
+        "方向",
+        "作用点"
+       ],
+       "answer": 2,
+       "explain": "两图只有推的位置不同，所以说明与作用点有关。"
+      }
+     ],
+     "explain": "这是控制变量法：每次只让一个要素不同，其余相同，才能把效果的差别归到这个要素上。甲、乙只差大小，甲、丙只差方向，甲、丁只差作用点。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"10\" y1=\"150\" x2=\"58\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"150\" x2=\"8\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"24\" y1=\"150\" x2=\"18\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"34\" y1=\"150\" x2=\"28\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"44\" y1=\"150\" x2=\"38\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"54\" y1=\"150\" x2=\"48\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"34\" y1=\"150\" x2=\"34\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M34 150 Q34 105.0 48 61.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"47.4\" y1=\"62\" x2=\"62.4\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"71.4,62 62.4,66 62.4,58\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"61.8\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1 N</text><text x=\"34\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><line x1=\"84\" y1=\"150\" x2=\"132\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"88\" y1=\"150\" x2=\"82\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"108\" y1=\"150\" x2=\"102\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"118\" y1=\"150\" x2=\"112\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"128\" y1=\"150\" x2=\"122\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"108\" y1=\"150\" x2=\"108\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M108 150 Q108 105.0 136 63.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"133.6\" y1=\"64\" x2=\"152.6\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"161.6,64 152.6,68 152.6,60\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"150.4\" y=\"56\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2 N</text><text x=\"108\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><line x1=\"200\" y1=\"150\" x2=\"248\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"204\" y1=\"150\" x2=\"198\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"150\" x2=\"208\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"224\" y1=\"150\" x2=\"218\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"150\" x2=\"228\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"150\" x2=\"238\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"224\" y1=\"150\" x2=\"224\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M224 150 Q224 105.0 210 61.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"210.6\" y1=\"62\" x2=\"195.6\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"186.6,62 195.6,58 195.6,66\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"196.2\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1 N</text><text x=\"224\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><line x1=\"254\" y1=\"150\" x2=\"302\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"258\" y1=\"150\" x2=\"252\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"268\" y1=\"150\" x2=\"262\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"288\" y1=\"150\" x2=\"282\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"298\" y1=\"150\" x2=\"292\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"278\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M278 150 Q278 105.0 283 60.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"279.2\" y1=\"106\" x2=\"294.2\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"303.2,106 294.2,110 294.2,102\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"293.6\" y=\"98\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1 N</text><text x=\"278\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丁</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "order",
+     "stem": "要画出“绳子斜向上拉木箱”的拉力示意图。选出需要的步骤，并按先后顺序排好（有一个步骤是错误的，不要选）。",
+     "steps": [
+      "确定受力物体是木箱",
+      "在木箱上找到拉力的作用点",
+      "从作用点起，沿绳子拉的方向画一条线段",
+      "在线段末端画出箭头",
+      "在箭头旁标出力的符号和大小",
+      "在绳子上另找一点，作为拉力的作用点"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "力的示意图画的是受力物体受到的力，作用点必须画在受力物体上。先定作用点，再沿力的方向画线段，末端加箭头表示方向，最后标出符号和大小。拉力作用在木箱上，不能把作用点画到绳子上。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "画力的图时规定：$1\\ \\mathrm{cm}$ 长的线段表示 {k:d} N 的力。要表示一个 {F:d} N 的力，线段应画 ____ cm 长",
+     "vars": {
+      "k": [
+       2,
+       10
+      ],
+      "n": [
+       2,
+       8
+      ]
+     },
+     "let": {
+      "F": "k*n"
+     },
+     "answer": "F/k",
+     "difficulty": 1,
+     "explain": "{F:d} N 里有 {n:d} 个 {k:d} N，所以线段长 {n:d} cm。线段的长短表示力的大小。"
+    },
+    {
+     "id": "t2",
+     "stem": "同一幅图中，用相同的标准画出两个力。$F_1$ 的线段长 {a:d} cm，大小为 {F:d} N；$F_2$ 的线段长 {b:d} cm。$F_2$ 的大小是 ____ N",
+     "vars": {
+      "a": [
+       2,
+       5
+      ],
+      "b": [
+       1,
+       8
+      ],
+      "k": [
+       2,
+       12
+      ]
+     },
+     "let": {
+      "F": "a*k"
+     },
+     "where": "a!=b",
+     "answer": "b*k",
+     "difficulty": 2,
+     "explain": "先求 1 cm 表示多大的力：{F:d}÷{a:d}={k:d} N。$F_2$ 长 {b:d} cm，大小是 {k:d} N 的 {b:d} 倍。标准相同，线段长短才能比较力的大小。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "甲同学用 {F:d} N 的力水平向右推乙同学。在这一瞬间，乙同学对甲同学的力",
+     "vars": {
+      "F": [
+       20,
+       90
+      ]
+     },
+     "choices": [
+      "大小是 {F:d} N，水平向左",
+      "大小是 {F:d} N，水平向右",
+      "小于 {F:d} N，水平向左",
+      "是 0，因为乙没有推甲"
+     ],
+     "answer": "0",
+     "difficulty": 2,
+     "explain": "力的作用是相互的，甲推乙的同时，乙也推甲。这两个力大小相等，都是 {F:d} N，方向相反，所以乙对甲的力水平向左。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b07p02",
+   "title": "弹力与弹簧测力计",
+   "prereq": [
+    "ph8b07p01"
+   ],
+   "keywords": [
+    "弹力 弹性形变",
+    "弹簧测力计 使用 读数",
+    "弹簧伸长量与拉力成正比"
+   ],
+   "lesson": "物体受力变形，又要恢复原状，就会对使它变形的物体施加力，这个力叫**弹力**。拉弓、坐沙发、书压桌面，都有弹力。会测弹力，才能把“用力大小”变成数字。\n\n撤去力后能恢复原状的形变叫**弹性形变**；不能恢复的叫塑性形变，如捏橡皮泥。产生弹力的条件是：两物体接触，并且发生弹性形变。压力、支持力、拉力都是弹力，支撑面的形变往往小得看不出来。每个弹性物体都有弹性限度，超过了就回不去。\n\n弹簧有一个好用的规律：**在弹性限度内，弹簧受到的拉力越大，伸长量越长，而且伸长量与拉力成正比。**弹簧测力计就是按这个原理做的，所以刻度是均匀的。注意是“伸长量”，等于现在的长度减去原长。\n\n使用弹簧测力计：先看量程和分度值；检查指针是否在零刻度线，不在就调零；拉力方向要和弹簧的轴线一致；静止时读数，视线与刻度面垂直；所测的力不能超过量程。\n\n**例** 一根弹簧原长 $8\\ \\mathrm{cm}$，受 $3\\ \\mathrm{N}$ 拉力时长 $9.5\\ \\mathrm{cm}$。在弹性限度内，受 $8\\ \\mathrm{N}$ 拉力时多长？\n\n**解** 受 $3\\ \\mathrm{N}$ 时伸长 $9.5-8=1.5\\ \\mathrm{cm}$，所以每 $1\\ \\mathrm{N}$ 使弹簧伸长 $1.5\\div3=0.5\\ \\mathrm{cm}$。受 $8\\ \\mathrm{N}$ 时伸长 $8\\times0.5=4\\ \\mathrm{cm}$，总长为 $8+4=12\\ \\mathrm{cm}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：钩码加倍，伸长加倍",
+     "body": "拖动弹簧下面的钩码，改变拉力，同时看旁边的 $F$ 与伸长量的图像。你会看到：拉力变成 2 倍，伸长量也变成 2 倍；图像上的点落在一条过原点的直线上。把拉力调到 0，伸长量回到 0，弹簧恢复原长。因为在弹性限度内，弹簧每多受同样大小的力，就多伸长同样的长度，所以测力计的刻度可以刻得均匀。结论：弹簧的伸长量与拉力成正比，看的是伸长量，不是总长度。",
+     "explore": {
+      "kind": "spring",
+      "mode": "hooke",
+      "k": 100
+     },
+     "check": {
+      "type": "fill",
+      "stem": "某弹簧受 $1\\ \\mathrm{N}$ 拉力时伸长 $1\\ \\mathrm{cm}$，在弹性限度内受 $3\\ \\mathrm{N}$ 拉力时伸长 ____ cm",
+      "answer": "3",
+      "verify": "3*1",
+      "explain": "伸长量与拉力成正比，拉力 3 倍，伸长量也是 3 倍，为 3 cm。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：长度也成正比吗？",
+     "body": "题目：弹簧原长 $6\\ \\mathrm{cm}$，受 $2\\ \\mathrm{N}$ 拉力时长 $8\\ \\mathrm{cm}$，受 $4\\ \\mathrm{N}$ 时长多少？\n\n有同学写：“拉力变成 2 倍，长度也变成 2 倍，$8\\times2=16\\ \\mathrm{cm}$。”\n\n哪里不对？拿 0 N 检验一下：按“长度和拉力成正比”，拉力为 0 时长度应该是 0，可弹簧明明有 $6\\ \\mathrm{cm}$。\n\n成正比的是**伸长量**。受 $2\\ \\mathrm{N}$ 时伸长 $8-6=2\\ \\mathrm{cm}$，受 $4\\ \\mathrm{N}$ 时伸长 $4\\ \\mathrm{cm}$，总长 $6+4=10\\ \\mathrm{cm}$。\n\n避免的办法：看到“长度”，先减去原长变成伸长量，算完再把原长加回来。",
+     "check": {
+      "type": "fill",
+      "stem": "弹簧原长 $5\\ \\mathrm{cm}$，受 $2\\ \\mathrm{N}$ 拉力时长 $6\\ \\mathrm{cm}$。在弹性限度内受 $6\\ \\mathrm{N}$ 拉力时长 ____ cm",
+      "answer": "8",
+      "verify": "5+6/2*1",
+      "explain": "受 2 N 伸长 1 cm，受 6 N 伸长 3 cm，总长 5＋3＝8 cm。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "跟着做一道：给测力计刻刻度",
+     "body": "用一根弹簧自制测力计。不挂重物时指针处标 0，挂 $2\\ \\mathrm{N}$ 钩码时，指针下移 $3\\ \\mathrm{cm}$，在那里标 2。\n\n**问一：1 N 应刻在哪里？**伸长量与拉力成正比，$1\\ \\mathrm{N}$ 是 $2\\ \\mathrm{N}$ 的一半，指针下移 $1.5\\ \\mathrm{cm}$，刻在 0 和 2 的正中间。\n\n**问二：想让每一小格表示 0.2 N，相邻两条刻度线相距多远？**$1\\ \\mathrm{N}$ 对应 $1.5\\ \\mathrm{cm}$，分成 5 格，每格 $1.5\\div5=0.3\\ \\mathrm{cm}$。\n\n**留给你：**挂上一个苹果，指针比 0 刻度低 $2.4\\ \\mathrm{cm}$，苹果多重？先算 $2.4\\ \\mathrm{cm}$ 里有几个 $1.5\\ \\mathrm{cm}$，就是几牛。（答案：$1.6\\ \\mathrm{N}$）"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列物体发生的形变，属于弹性形变的是",
+     "choices": [
+      "橡皮泥被捏成小碗",
+      "铁丝被折弯后不再变直",
+      "跳板被运动员压弯后弹回",
+      "面团被擀成薄饼"
+     ],
+     "answer": 2,
+     "explain": "撤去力以后能恢复原来形状的形变叫弹性形变。跳板弹回原状，是弹性形变；橡皮泥、折弯的铁丝、面团都不能自己恢复，是塑性形变。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "如图，弹簧测力计的示数是 ____ N",
+     "answer": "2.6",
+     "range": [
+      2.55,
+      2.65
+     ],
+     "explain": "量程是 0～5 N，1 N 分成 5 小格，分度值是 0.2 N。指针在 2 N 刻度下面第 3 小格，示数为 2 N＋3×0.2 N＝2.6 N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\"><circle cx=\"110\" cy=\"18\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"88\" y=\"24\" width=\"44\" height=\"141\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"122\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"110\" y1=\"40\" x2=\"101\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"43.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"110\" y1=\"44.6\" x2=\"105\" y2=\"44.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"49.2\" x2=\"105\" y2=\"49.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"53.8\" x2=\"105\" y2=\"53.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"58.4\" x2=\"105\" y2=\"58.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"63\" x2=\"101\" y2=\"63\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"66.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"110\" y1=\"67.6\" x2=\"105\" y2=\"67.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"72.2\" x2=\"105\" y2=\"72.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"76.8\" x2=\"105\" y2=\"76.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"81.4\" x2=\"105\" y2=\"81.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"86\" x2=\"101\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"89.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"110\" y1=\"90.6\" x2=\"105\" y2=\"90.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"95.2\" x2=\"105\" y2=\"95.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"99.8\" x2=\"105\" y2=\"99.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"104.4\" x2=\"105\" y2=\"104.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"109\" x2=\"101\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"112.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"110\" y1=\"113.6\" x2=\"105\" y2=\"113.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"118.2\" x2=\"105\" y2=\"118.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"122.8\" x2=\"105\" y2=\"122.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"127.4\" x2=\"105\" y2=\"127.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"132\" x2=\"101\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"135.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"110\" y1=\"136.6\" x2=\"105\" y2=\"136.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"141.2\" x2=\"105\" y2=\"141.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"145.8\" x2=\"105\" y2=\"145.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"150.4\" x2=\"105\" y2=\"150.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"110\" y1=\"155\" x2=\"101\" y2=\"155\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"99\" y=\"158.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"111\" y1=\"99.8\" x2=\"126\" y2=\"99.8\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"111,99.8 117,96.8 117,102.8\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"110\" y1=\"165\" x2=\"110\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M110 175 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "桌面被书压着时，桌面也发生了微小的形变",
+      "两个物体只要接触，就一定有弹力",
+      "弹簧被拉长或被压短，都会产生弹力",
+      "任何弹簧，拉力多大都能恢复原状"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "弹力是物体发生弹性形变时产生的，压力、支持力都是弹力，桌面的形变只是小到看不出。只接触而不挤压、不拉伸，没有形变就没有弹力。弹簧有弹性限度，拉力过大就不能恢复原状。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一根弹簧受 $2\\ \\mathrm{N}$ 的拉力时伸长 $1.5\\ \\mathrm{cm}$。在弹性限度内，拉力增大到 $6\\ \\mathrm{N}$ 时，它伸长 ____ cm",
+     "answer": "4.5",
+     "verify": "6/2*1.5",
+     "explain": "在弹性限度内，弹簧的伸长量与拉力成正比。拉力变为原来的 3 倍，伸长量也变为 3 倍，即 $3\\times1.5=4.5$ cm。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，弹簧不挂重物时长 $10\\ \\mathrm{cm}$，挂 $4\\ \\mathrm{N}$ 的重物时长 $12\\ \\mathrm{cm}$（弹簧自重不计）。在弹性限度内，要让弹簧的总长度变为 $15\\ \\mathrm{cm}$，应挂 ____ N 的重物",
+     "answer": "10",
+     "verify": "4/(12-10)*(15-10)",
+     "explain": "与拉力成正比的是**伸长量**，不是总长度。挂 4 N 时伸长 $12-10=2$ cm，每伸长 1 cm 要 2 N；总长 15 cm 时伸长 5 cm，需要 $5\\times2=10$ N。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"30\" y1=\"26\" x2=\"250\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"26\" x2=\"40\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"44\" y1=\"26\" x2=\"50\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"54\" y1=\"26\" x2=\"60\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"64\" y1=\"26\" x2=\"70\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"26\" x2=\"80\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"84\" y1=\"26\" x2=\"90\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"94\" y1=\"26\" x2=\"100\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"104\" y1=\"26\" x2=\"110\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"114\" y1=\"26\" x2=\"120\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"124\" y1=\"26\" x2=\"130\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"26\" x2=\"140\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"144\" y1=\"26\" x2=\"150\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"154\" y1=\"26\" x2=\"160\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"26\" x2=\"170\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"174\" y1=\"26\" x2=\"180\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"184\" y1=\"26\" x2=\"190\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"26\" x2=\"200\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"204\" y1=\"26\" x2=\"210\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"214\" y1=\"26\" x2=\"220\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"224\" y1=\"26\" x2=\"230\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"26\" x2=\"240\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"244\" y1=\"26\" x2=\"250\" y2=\"19\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"80,26 80,32 86,34.1 74,38.4 86,42.6 74,46.9 86,51.1 74,55.4 86,59.6 74,63.9 86,68.1 74,72.4 86,76.6 74,80.9 86,85.1 74,89.4 86,93.6 74,97.9 80,100 80,106\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"106\" x2=\"92\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"26\" x2=\"128\" y2=\"26\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"94\" y1=\"106\" x2=\"128\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"116\" y1=\"60\" x2=\"116\" y2=\"36\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"116,27 120,36 112,36\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"116\" y1=\"74\" x2=\"116\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"116,105 112,96 120,96\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"122\" y=\"70\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">10 cm</text><polyline points=\"200,26 200,32 206,34.6 194,39.9 206,45.1 194,50.4 206,55.6 194,60.9 206,66.1 194,71.4 206,76.6 194,81.9 206,87.1 194,92.4 206,97.6 194,102.9 206,108.1 194,113.4 200,116 200,122\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"188\" y=\"122\" width=\"24\" height=\"22\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4 N</text><line x1=\"214\" y1=\"122\" x2=\"250\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"66\" x2=\"236\" y2=\"36\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"236,27 240,36 232,36\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"236\" y1=\"80\" x2=\"236\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"236,121 232,112 240,112\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"242\" y=\"78\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">12 cm</text><text x=\"80\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">不挂重物</text><text x=\"200\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">挂 4 N 重物</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "order",
+     "stem": "用弹簧测力计竖直测量一个钩码的重力。选出正确的操作并按先后顺序排好（有一个操作是错误的，不要选）。",
+     "steps": [
+      "看清量程和分度值",
+      "轻轻来回拉动挂钩几次，防止弹簧卡住",
+      "竖直放置，检查指针是否指在零刻度线，不在就调零",
+      "把钩码挂在挂钩上，等它静止",
+      "视线与刻度面垂直，读出示数",
+      "手抓住钩码向上托一托，再读数"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "测量前先看量程和分度值，再拉动挂钩、调零，这样指针灵活而且起点准确。挂上钩码要等静止再读，读数时视线与刻度面垂直。手托钩码会使示数变小，不能这样做。",
+     "alternatives": [
+      [
+       1,
+       0,
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "把一个弹簧测力计水平放在光滑桌面上，两位同学沿水平方向分别拉它的挂钩和拉环，拉力都是 $5\\ \\mathrm{N}$，测力计静止不动。它的示数是",
+     "choices": [
+      "0",
+      "5 N",
+      "10 N",
+      "2.5 N"
+     ],
+     "answer": 1,
+     "explain": "测力计的示数等于作用在挂钩上的拉力，挂钩受到的拉力是 5 N，示数就是 5 N。另一端的 5 N 使测力计保持不动，和平时用手提着拉环的作用一样，不能把两个力相加，也不能相减。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）甲、乙两根弹簧的伸长量与拉力的关系如图（都在弹性限度内）。下列说法正确的有",
+     "choices": [
+      "拉力都是 2 N 时，甲伸长 2 cm",
+      "用同样大的力拉，甲比乙更容易伸长",
+      "要使乙伸长 2 cm，需要 4 N 的拉力",
+      "乙受 6 N 拉力时，弹簧的总长度是 3 cm"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "从图上读：拉力 4 N 时甲伸长 6 cm、乙伸长 2 cm，所以甲更容易伸长，乙伸长 2 cm 需要 4 N。拉力 2 N 时甲伸长 3 cm。乙受 6 N 时**伸长量**是 3 cm，总长度还要加上原长。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"82.7\" y1=\"160\" x2=\"82.7\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"82.7\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"119.3\" y1=\"160\" x2=\"119.3\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"119.3\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"156\" y1=\"160\" x2=\"156\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"156\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"192.7\" y1=\"160\" x2=\"192.7\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"192.7\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"229.3\" y1=\"160\" x2=\"229.3\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"229.3\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"266\" y1=\"160\" x2=\"266\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"266\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"46\" y1=\"120\" x2=\"266\" y2=\"120\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"124\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"46\" y1=\"80\" x2=\"266\" y2=\"80\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"84\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"46\" y1=\"40\" x2=\"266\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"41\" y=\"44\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">6</text><line x1=\"46\" y1=\"160\" x2=\"273\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"282,160 273,164 273,156\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"46\" y1=\"160\" x2=\"46\" y2=\"33\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"46,24 50,33 42,33\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"40\" y=\"173\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"284\" y=\"188\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">拉力 F/N</text><text x=\"54\" y=\"32\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">伸长量/cm</text><line x1=\"46\" y1=\"160\" x2=\"192.7\" y2=\"40\" stroke=\"#2f6fb0\" stroke-width=\"2.2\"/><line x1=\"46\" y1=\"160\" x2=\"266\" y2=\"100\" stroke=\"#0a7a5a\" stroke-width=\"2.2\"/><text x=\"204.7\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"276\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某小组研究弹簧的长度与所挂钩码的关系，数据如下表。\n\n| 拉力/N | 0 | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|---|\n| 弹簧长度/cm | 4.0 | 4.6 | 5.2 | 5.8 | 6.4 | 7.0 | 7.8 |",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 拉力从 0 增大到 5 N 的过程中，拉力每增加 1 N，弹簧伸长 ____ cm",
+       "answer": "0.6",
+       "verify": "4.6-4.0",
+       "explain": "相邻两次长度差都是 0.6 cm。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 如果用这根弹簧做测力计，量程最大应取",
+       "choices": [
+        "0～4 N",
+        "0～5 N",
+        "0～6 N",
+        "0～7 N"
+       ],
+       "answer": 1,
+       "explain": "5 N 以内伸长量与拉力成正比，从 5 N 到 6 N 伸长了 0.8 cm，不再成正比。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 用它拉一个木块，弹簧长 $5.5\\ \\mathrm{cm}$，拉力是 ____ N",
+       "answer": "2.5",
+       "verify": "(5.5-4.0)/0.6",
+       "explain": "伸长 5.5−4.0＝1.5 cm，1.5÷0.6＝2.5 N。"
+      }
+     ],
+     "explain": "先算每次的伸长量：0、0.6、1.2、1.8、2.4、3.0、3.8（cm）。前 5 N 伸长量与拉力成正比，6 N 时不再成正比，所以刻度只能均匀地刻到 5 N。求拉力要用伸长量去除以 0.6 cm，不能用总长度。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，小华用弹簧测力计测一个物体的重力。左图是测量前竖直放置、没挂物体时的情况，小华没有调零就挂上物体，静止时如右图。这个物体的重力是 ____ N",
+     "answer": "3",
+     "verify": "3.4-0.4",
+     "explain": "没挂物体时指针已在 0.4 N 处，说明每次读数都多了 0.4 N。右图示数为 3.4 N，真实值是 $3.4-0.4=3$ N。所以使用前一定要先调零。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 214\"><circle cx=\"90\" cy=\"12\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"68\" y=\"18\" width=\"44\" height=\"136\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"102\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"90\" y1=\"34\" x2=\"81\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"90\" y1=\"38.4\" x2=\"85\" y2=\"38.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"42.8\" x2=\"85\" y2=\"42.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"47.2\" x2=\"85\" y2=\"47.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"51.6\" x2=\"85\" y2=\"51.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"56\" x2=\"81\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"59.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"90\" y1=\"60.4\" x2=\"85\" y2=\"60.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"64.8\" x2=\"85\" y2=\"64.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"69.2\" x2=\"85\" y2=\"69.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"73.6\" x2=\"85\" y2=\"73.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"78\" x2=\"81\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"81.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"90\" y1=\"82.4\" x2=\"85\" y2=\"82.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"86.8\" x2=\"85\" y2=\"86.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"91.2\" x2=\"85\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"95.6\" x2=\"85\" y2=\"95.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"100\" x2=\"81\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"103.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"90\" y1=\"104.4\" x2=\"85\" y2=\"104.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"108.8\" x2=\"85\" y2=\"108.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"113.2\" x2=\"85\" y2=\"113.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"117.6\" x2=\"85\" y2=\"117.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"122\" x2=\"81\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"125.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"90\" y1=\"126.4\" x2=\"85\" y2=\"126.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"130.8\" x2=\"85\" y2=\"130.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"135.2\" x2=\"85\" y2=\"135.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"139.6\" x2=\"85\" y2=\"139.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"90\" y1=\"144\" x2=\"81\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"79\" y=\"147.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"91\" y1=\"42.8\" x2=\"106\" y2=\"42.8\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"91,42.8 97,39.8 97,45.8\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"90\" y1=\"154\" x2=\"90\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M90 164 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"230\" cy=\"12\" r=\"6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"208\" y=\"18\" width=\"44\" height=\"136\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\" rx=\"5\"/><text x=\"242\" y=\"29\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><line x1=\"230\" y1=\"34\" x2=\"221\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"37.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">0</text><line x1=\"230\" y1=\"38.4\" x2=\"225\" y2=\"38.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"42.8\" x2=\"225\" y2=\"42.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"47.2\" x2=\"225\" y2=\"47.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"51.6\" x2=\"225\" y2=\"51.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"56\" x2=\"221\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"59.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"230\" y1=\"60.4\" x2=\"225\" y2=\"60.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"64.8\" x2=\"225\" y2=\"64.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"69.2\" x2=\"225\" y2=\"69.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"73.6\" x2=\"225\" y2=\"73.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"78\" x2=\"221\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"81.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"230\" y1=\"82.4\" x2=\"225\" y2=\"82.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"86.8\" x2=\"225\" y2=\"86.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"91.2\" x2=\"225\" y2=\"91.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"95.6\" x2=\"225\" y2=\"95.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"100\" x2=\"221\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"103.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"230\" y1=\"104.4\" x2=\"225\" y2=\"104.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"108.8\" x2=\"225\" y2=\"108.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"113.2\" x2=\"225\" y2=\"113.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"117.6\" x2=\"225\" y2=\"117.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"122\" x2=\"221\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"125.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"230\" y1=\"126.4\" x2=\"225\" y2=\"126.4\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"130.8\" x2=\"225\" y2=\"130.8\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"135.2\" x2=\"225\" y2=\"135.2\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"139.6\" x2=\"225\" y2=\"139.6\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><line x1=\"230\" y1=\"144\" x2=\"221\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"0.9\"/><text x=\"219\" y=\"147.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"231\" y1=\"108.8\" x2=\"246\" y2=\"108.8\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"231,108.8 237,105.8 237,111.8\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"230\" y1=\"154\" x2=\"230\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M230 164 a4 4 0 1 1 -4 4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"230,171 230,178\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"217\" y=\"178\" width=\"26\" height=\"18\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"30\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">挂前</text><text x=\"172\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">挂后</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "弹簧受 {a:d} N 的拉力时伸长 {x:d} cm。在弹性限度内，拉力为 {b:d} N 时伸长 ____ cm",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "k": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      },
+      "b": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "x": "a*k"
+     },
+     "where": "a!=b",
+     "answer": "b*k",
+     "difficulty": 1,
+     "explain": "伸长量与拉力成正比。每 1 N 伸长 {x:d}÷{a:d}={k:d} cm，拉力 {b:d} N 时伸长 {b:d}×{k:d} cm。"
+    },
+    {
+     "id": "t2",
+     "stem": "弹簧原长 {L:d} cm，受 {a:d} N 拉力时长 {L1:d} cm。在弹性限度内，弹簧长 {L2:d} cm 时受到的拉力是 ____ N",
+     "vars": {
+      "L": [
+       6,
+       14
+      ],
+      "a": [
+       1,
+       4
+      ],
+      "k": {
+       "choose": [
+        0.5,
+        1,
+        2
+       ]
+      },
+      "b": [
+       3,
+       9
+      ]
+     },
+     "let": {
+      "L1": "L+a*k",
+      "L2": "L+b*k"
+     },
+     "where": "a!=b",
+     "answer": "b",
+     "difficulty": 2,
+     "explain": "先求伸长量：受 {a:d} N 时伸长 {L1:d}−{L:d} cm，每 1 N 伸长 {k:d} cm。现在伸长 {L2:d}−{L:d} cm，除以 {k:d} 就得到拉力 {b:d} N。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "两人沿一条直线，分别用 {F:d} N 的力向两边拉一个弹簧测力计的挂钩和拉环，测力计静止。它的示数是",
+     "vars": {
+      "F": [
+       2,
+       9
+      ]
+     },
+     "let": {
+      "D": "2*F",
+      "H": "F/2"
+     },
+     "choices": [
+      "{F:d} N",
+      "{D:d} N",
+      "0",
+      "{H:d} N"
+     ],
+     "answer": "0",
+     "difficulty": 2,
+     "explain": "测力计的示数等于挂钩受到的拉力，也就是 {F:d} N。另一端的力只是让测力计静止，不能相加或相减。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b07p03",
+   "title": "重力",
+   "prereq": [
+    "ph8b07p01",
+    "ph8b07p02"
+   ],
+   "keywords": [
+    "重力 G=mg",
+    "重力的方向 铅垂线 重心",
+    "探究重力大小与质量的关系"
+   ],
+   "lesson": "由于地球的吸引而使物体受到的力叫**重力**，用 $G$ 表示。地球附近的一切物体都受重力，苹果落地、水往低处流，都是它在起作用。\n\n**大小**：在同一地点，物体的重力与质量成正比：\n\n$$G=mg$$\n\n$G$ 的单位是牛（$\\mathrm{N}$），$m$ 的单位是千克（$\\mathrm{kg}$），$g=9.8\\ \\mathrm{N/kg}$，表示质量为 $1\\ \\mathrm{kg}$ 的物体受到的重力约是 $9.8\\ \\mathrm{N}$，粗略计算可取 $10\\ \\mathrm{N/kg}$。重力可用弹簧测力计测量。月球表面的 $g$ 约是地球表面的六分之一，所以同一个物体到了月球，**质量不变，重力变小**。\n\n**方向**：总是竖直向下。挂着重物的细线静止时沿竖直方向，工人用这种铅垂线检查墙砌得直不直。注意“竖直向下”和“垂直于接触面”是两回事。\n\n**作用点**：物体各部分都受重力，可以看成集中作用在一点，这一点叫**重心**。均匀的球，重心在球心；均匀的长方体，重心在几何中心。\n\n**例** 一箱苹果重 $147\\ \\mathrm{N}$，$g$ 取 $9.8\\ \\mathrm{N/kg}$。它的质量是多少？带到月球上，质量是多少？\n\n**解** 由 $G=mg$ 得 $m=\\dfrac{G}{g}=\\dfrac{147\\ \\mathrm{N}}{9.8\\ \\mathrm{N/kg}}=15\\ \\mathrm{kg}$。质量不随位置改变，在月球上仍是 $15\\ \\mathrm{kg}$，只是重力约变为原来的六分之一。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：换个星球称一称",
+     "body": "图像的横轴是质量（$\\mathrm{kg}$），纵轴是重力（$\\mathrm{N}$）。拖动滑块改变 $g$：地球表面约 $9.8$，火星表面约 $3.7$，月球表面约 $1.6$。你会看到：不管 $g$ 取多少，图线都是过原点的直线，$g$ 越小，直线越平缓。再点图线上横坐标为 5 的点，读出 $5\\ \\mathrm{kg}$ 物体在不同星球上的重力。因为 $G=mg$，质量没变，变的是每千克受到的吸引力。结论：同一地点重力与质量成正比，换了地点质量不变、重力改变。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "g*x"
+       }
+      ],
+      "params": {
+       "g": [
+        1.6,
+        12,
+        0.1,
+        9.8
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       60
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "火星表面 $g$ 约为 $3.7\\ \\mathrm{N/kg}$，质量 $5\\ \\mathrm{kg}$ 的物体在火星表面重约 ____ N",
+      "answer": "18.5",
+      "verify": "5*3.7",
+      "explain": "$G=mg=5\\times3.7=18.5$ N。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：箱子重 50 千克？",
+     "body": "题目：一只箱子的质量是 $500\\ \\mathrm{g}$，求重力（$g$ 取 $10\\ \\mathrm{N/kg}$）。\n\n有同学写：“$G=mg=500\\times10=5000\\ \\mathrm{N}$。”\n\n先估一估：$500\\ \\mathrm{g}$ 是一瓶矿泉水的样子，拿在手里会有 $5000\\ \\mathrm{N}$ 吗？那相当于十个 $50\\ \\mathrm{kg}$ 的人的总体重，显然不对。\n\n错在单位。$g$ 的单位是 $\\mathrm{N/kg}$，质量必须先换成 $\\mathrm{kg}$：$m=0.5\\ \\mathrm{kg}$，$G=0.5\\times10=5\\ \\mathrm{N}$。\n\n还有一种常见说法“箱子重 50 千克”，生活里可以这么说，物理里不行：千克是质量的单位，重力要用牛。避免的办法：代数之前先写单位，算完和“两个鸡蛋约 1 N”比一比。",
+     "check": {
+      "type": "fill",
+      "stem": "一瓶饮料的质量是 $600\\ \\mathrm{g}$，$g$ 取 $10\\ \\mathrm{N/kg}$，它受到的重力是 ____ N",
+      "answer": "6",
+      "verify": "0.6*10",
+      "explain": "先换算 600 g＝0.6 kg，再算 $G=0.6\\times10=6$ N。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "登月宇航员为什么走得很“飘”",
+     "body": "1969 年，宇航员第一次踏上月球。他们连同航天服和背包，总质量有一百多千克，在地球上走路十分吃力；到了月球表面，却能轻松跳着前进。\n\n质量没有少一克，少的是重力。月球对物体的吸引弱，表面 $g$ 只有约 $1.6\\ \\mathrm{N/kg}$。按总质量 $160\\ \\mathrm{kg}$ 算，在地球上重约 $1600\\ \\mathrm{N}$，在月球上重约 $256\\ \\mathrm{N}$，腿要支撑的力小多了。\n\n反过来，如果用天平去称，在地球和月球上结果一样，因为天平两边的物体同时变轻；用弹簧测力计去称，月球上的读数就小了。所以天平测的是质量，弹簧测力计测的是力。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一名同学的质量是 $52\\ \\mathrm{kg}$，$g$ 取 $10\\ \\mathrm{N/kg}$，他受到的重力是 ____ N",
+     "answer": "520",
+     "verify": "52*10",
+     "explain": "$G=mg=52\\ \\mathrm{kg}\\times10\\ \\mathrm{N/kg}=520\\ \\mathrm{N}$。质量的单位要用 kg。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "如图，小球正沿斜面滚下。图中四个箭头里，能正确表示小球所受重力方向的是",
+     "choices": [
+      "箭头 1",
+      "箭头 2",
+      "箭头 3",
+      "箭头 4"
+     ],
+     "answer": 1,
+     "explain": "重力的方向总是竖直向下，和物体是否在斜面上、怎样运动都没有关系。箭头 1 垂直于斜面，箭头 3 沿斜面向下，箭头 4 竖直向上，都不对。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><polygon points=\"40,170 270,170 40,50\" fill=\"#f3f1ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"139.3\" cy=\"79.2\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"139.3\" cy=\"79.2\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"139.3\" y1=\"79.2\" x2=\"117.5\" y2=\"120.9\" stroke=\"#2f6fb0\" stroke-width=\"2\"/><polygon points=\"113.3,128.9 114,119 121.1,122.7\" fill=\"#2f6fb0\" stroke=\"#2f6fb0\" stroke-width=\"0.5\"/><line x1=\"139.3\" y1=\"79.2\" x2=\"139.3\" y2=\"130.2\" stroke=\"#0a7a5a\" stroke-width=\"2\"/><polygon points=\"139.3,139.2 135.3,130.2 143.3,130.2\" fill=\"#0a7a5a\" stroke=\"#0a7a5a\" stroke-width=\"0.5\"/><line x1=\"139.3\" y1=\"79.2\" x2=\"184.5\" y2=\"102.8\" stroke=\"#b3261e\" stroke-width=\"2\"/><polygon points=\"192.4,107 182.6,106.4 186.3,99.3\" fill=\"#b3261e\" stroke=\"#b3261e\" stroke-width=\"0.5\"/><line x1=\"139.3\" y1=\"79.2\" x2=\"139.3\" y2=\"34.2\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"139.3,25.2 143.3,34.2 135.3,34.2\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"103.3\" y=\"132.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f6fb0\">1</text><text x=\"151.3\" y=\"141.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0a7a5a\">2</text><text x=\"200.4\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b3261e\">3</text><text x=\"151.3\" y=\"31.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">4</text></svg>"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "重力是由于地球的吸引而使物体受到的力",
+      "抛到空中的篮球，在上升过程中不受重力",
+      "重力的方向总是竖直向下",
+      "形状规则、质量均匀的物体，重心在它的几何中心"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "地球附近的物体，不论静止还是运动、上升还是下落，都受到重力，篮球上升时也不例外。重力方向竖直向下；质地均匀、外形规则的物体，重心就在几何中心。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一套登月设备的质量是 $120\\ \\mathrm{kg}$。月球表面的 $g$ 约是地球表面的 $\\dfrac{1}{6}$，地球表面 $g$ 取 $10\\ \\mathrm{N/kg}$。这套设备在月球表面受到的重力约是 ____ N",
+     "answer": "200",
+     "verify": "120*10/6",
+     "explain": "质量不随位置改变，到了月球仍是 120 kg。它在地球上重 $120\\times10=1200$ N，在月球上重力是地球上的六分之一，即 200 N。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一座桥的限重标志写着“20 t”（车和货物的总质量）。一辆空车质量为 $8\\ \\mathrm{t}$ 的货车要运送一批机器，每台机器重 $6\\times10^3\\ \\mathrm{N}$，$g$ 取 $10\\ \\mathrm{N/kg}$。它一次过桥最多装 ____ 台机器",
+     "answer": "20",
+     "verify": "(20-8)*1000/(6000/10)",
+     "explain": "先统一成质量再比较：每台机器质量 $m=G/g=6000\\div10=600$ kg。货物总质量不能超过 $20-8=12$ t，即 12000 kg，$12000\\div600=20$ 台。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，在挂好的画框旁边挂一条铅垂线，用来检查画框挂得正不正。这样做利用的是",
+     "choices": [
+      "力的作用是相互的",
+      "重力大小与质量成正比",
+      "重力的方向竖直向下",
+      "画框的重心在几何中心"
+     ],
+     "answer": 2,
+     "explain": "铅垂线下端的重物受重力，静止时把线拉成竖直方向，所以线的方向就是竖直方向。画框的边和铅垂线平行，就挂正了；图中画框的边和线不平行，说明挂歪了。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"20\" x2=\"300\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"20\" r=\"3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"73.4,52.5 105,20 122.8,44.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><g transform=\"rotate(-9 105 92)\"><rect x=\"65\" y=\"48\" width=\"80\" height=\"88\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"73\" y=\"56\" width=\"64\" height=\"72\" fill=\"#f3f1ea\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></g><circle cx=\"225\" cy=\"20\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"225\" y1=\"20\" x2=\"225\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"217,140 233,140 225,160\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"105\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">画框</text><text x=\"225\" y=\"184\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">铅垂线</text></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）关于重力和质量，下列说法正确的有",
+     "choices": [
+      "物体从地球带到月球，质量不变，重力变小",
+      "$g=9.8\\ \\mathrm{N/kg}$ 表示 1 kg 的物体受到的重力约是 9.8 N",
+      "质量 1 kg 就等于重力 9.8 N",
+      "在同一地点，物体的重力与它的质量成正比"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "质量是物体所含物质的多少，不随位置变；重力是地球（或月球）的吸引，随位置变。同一地点 $G=mg$，重力与质量成正比。质量和重力是两个不同的物理量，单位不同，不能说“1 kg 等于 9.8 N”。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "探究重力大小与质量的关系，用弹簧测力计依次测出质量不同的钩码受到的重力，画出的图像如图，各点落在一条过原点的直线上。",
+     "parts": [
+      {
+       "type": "order",
+       "stem": "(1) 把实验步骤按顺序排好",
+       "steps": [
+        "把弹簧测力计竖直放置并调零",
+        "在挂钩上挂 1 个钩码，静止后读数并记录",
+        "逐次增加钩码，重复测量",
+        "以质量为横轴、重力为纵轴，描点画图"
+       ],
+       "answer": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "explain": "先调零，再测量，多次测量后才能描点找规律。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 由图像可得，重力与质量的比值是 ____ N/kg",
+       "answer": "9.8",
+       "verify": "4.9/0.5",
+       "explain": "图上 0.5 kg 对应 4.9 N，4.9÷0.5＝9.8 N/kg。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 如果把这套器材带到月球上重做，得到的图线会",
+       "choices": [
+        "与原来重合",
+        "仍过原点，但更平缓",
+        "仍过原点，但更陡",
+        "变成一条水平线"
+       ],
+       "answer": 1,
+       "explain": "月球上每千克物体受到的重力更小，图线仍过原点但更平缓。"
+      }
+     ],
+     "explain": "图线过原点且是直线，说明重力与质量成正比，比值就是 $g=4.9\\div0.5=9.8$ N/kg。月球表面的 $g$ 约是地球表面的六分之一，相同质量的重力小，图线变平缓，但正比关系不变。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"85\" y1=\"158\" x2=\"85\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"85\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><line x1=\"120\" y1=\"158\" x2=\"120\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"120\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.2</text><line x1=\"155\" y1=\"158\" x2=\"155\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"155\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><line x1=\"190\" y1=\"158\" x2=\"190\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"190\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.4</text><line x1=\"225\" y1=\"158\" x2=\"225\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"225\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.5</text><line x1=\"260\" y1=\"158\" x2=\"260\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"260\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0.6</text><line x1=\"50\" y1=\"138.3\" x2=\"260\" y2=\"138.3\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"142.3\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"50\" y1=\"118.7\" x2=\"260\" y2=\"118.7\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"122.7\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"50\" y1=\"99\" x2=\"260\" y2=\"99\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"103\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"50\" y1=\"79.3\" x2=\"260\" y2=\"79.3\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"83.3\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"50\" y1=\"59.7\" x2=\"260\" y2=\"59.7\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"63.7\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"50\" y1=\"40\" x2=\"260\" y2=\"40\" stroke=\"#c9cec9\" stroke-width=\"0.6\"/><text x=\"45\" y=\"44\" font-size=\"11\" text-anchor=\"end\" fill=\"#1d2320\">6</text><line x1=\"50\" y1=\"158\" x2=\"267\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"276,158 267,162 267,154\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"50\" y1=\"158\" x2=\"50\" y2=\"33\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,24 54,33 46,33\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"44\" y=\"171\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"278\" y=\"186\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">质量 m/kg</text><text x=\"58\" y=\"32\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">重力 G/N</text><line x1=\"50\" y1=\"158\" x2=\"260\" y2=\"42.4\" stroke=\"#0a7a5a\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"138.7\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"120\" cy=\"119.5\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"155\" cy=\"100.2\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"190\" cy=\"80.9\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><circle cx=\"225\" cy=\"61.6\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"225\" y1=\"158\" x2=\"225\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"61.6\" x2=\"225\" y2=\"61.6\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"217\" y=\"53.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4.9 N</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一桶纯净水标着“净含量 18.9 L”，空桶质量为 $0.7\\ \\mathrm{kg}$。水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。把装满水的桶匀速提起来，手要克服的总重力是 ____ N",
+     "answer": "196",
+     "verify": "(18.9+0.7)*10",
+     "explain": "$18.9\\ \\mathrm{L}=18.9\\times10^{-3}\\ \\mathrm{m^3}$，水的质量 $m=\\rho V=18.9$ kg。水和桶总质量 $18.9+0.7=19.6$ kg，总重力 $G=19.6\\times10=196$ N。不要漏掉桶的重力。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "关于重心，下列说法正确的是",
+     "choices": [
+      "物体的重心一定在物体上",
+      "把物体的重心降低，物体更稳定",
+      "只有物体的重心处才受重力",
+      "物体放倒以后，它的重力变小"
+     ],
+     "answer": 1,
+     "explain": "重心是把物体各部分所受重力看成集中作用的那一点，其实物体每一部分都受重力。均匀圆环的重心在圆心，不在环上。重心越低物体越稳，所以赛车底盘很低、落地灯底座很重。放倒物体不改变质量，重力不变。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个物体的质量是 {m:d} g，$g$ 取 $10\\ \\mathrm{N/kg}$，它受到的重力是 ____ N",
+     "vars": {
+      "k": [
+       2,
+       95
+      ]
+     },
+     "let": {
+      "m": "k*50",
+      "M": "k/20",
+      "G": "k/2"
+     },
+     "answer": "G",
+     "difficulty": 1,
+     "explain": "先换算单位：{m:d} g＝{M:d} kg，再由 $G=mg$ 得 {M:d}×10＝{G:d} N。"
+    },
+    {
+     "id": "t2",
+     "stem": "用弹簧测力计测得一个物体重 {G:d} N，$g$ 取 $9.8\\ \\mathrm{N/kg}$，它的质量是 ____ kg",
+     "vars": {
+      "k": [
+       1,
+       30
+      ]
+     },
+     "let": {
+      "m": "k/2",
+      "G": "k*4.9"
+     },
+     "answer": "m",
+     "difficulty": 2,
+     "explain": "由 $G=mg$ 得 $m=\\dfrac{ G}{ g}$，{G:d}÷9.8＝{m:d} kg。"
+    },
+    {
+     "id": "t3",
+     "stem": "某星球表面的 $g$ 是地球表面的 {r:d} 倍。一个物体在地球表面重 {G:d} N，带到该星球表面后，重力是 ____ N",
+     "vars": {
+      "r": {
+       "choose": [
+        0.2,
+        0.4,
+        0.5,
+        0.9,
+        1.2,
+        2.5
+       ]
+      },
+      "m": [
+       2,
+       40
+      ]
+     },
+     "let": {
+      "G": "10*m"
+     },
+     "answer": "G*r",
+     "difficulty": 2,
+     "explain": "质量不变，$G=mg$，$g$ 变为 {r:d} 倍，重力也变为 {r:d} 倍，即 {G:d}×{r:d} N。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

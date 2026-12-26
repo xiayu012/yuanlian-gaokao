@@ -1,0 +1,1077 @@
+{
+ "unit": "ph9a13",
+ "points": [
+  {
+   "id": "ph9a13p01",
+   "title": "分子热运动",
+   "prereq": [],
+   "keywords": [
+    "分子热运动 扩散现象",
+    "分子间的引力和斥力"
+   ],
+   "lesson": "打开一瓶香水，很快满屋都能闻到。没有风吹，香味是怎么走过来的？\n\n物质由大量**分子、原子**构成。它们极小，直径大约只有 $10^{-10}\\ \\mathrm{m}$，用普通光学显微镜也看不见。\n\n分子在永不停息地做**无规则运动**。不同物质互相接触时，彼此进入对方的现象叫**扩散**，气体、液体、固体之间都能发生。温度越高，分子运动越剧烈，扩散越快，所以这种运动叫分子的**热运动**。\n\n分子间同时存在**引力**和**斥力**。压缩固体很费力，说明有斥力；两段削平的铅柱压紧后能粘在一起，下面挂重物也拉不开，说明有引力。固体分子间作用力大，有固定的形状；液体的较小，能流动；气体分子相距很远，作用力几乎可以忽略，容易被压缩。\n\n**例** 分别向一杯冷水和一杯热水中同时滴入一滴墨水，都不搅动。哪一杯先均匀变色？这说明什么？如果看到空气中灰尘在飞舞，能不能也说明分子在运动？\n\n解：热水先均匀变色。墨水和水的分子都在做无规则运动，温度越高，运动越剧烈，扩散越快。灰尘不能说明：灰尘是肉眼可见的颗粒，由大量分子组成，它的飞舞是被气流带动的机械运动，不是分子热运动。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：温度升高，分子跑得更快",
+     "body": "图中是关在容器里的气体分子，体积固定不变。拖动温度，从低往高调：你会看到分子运动得越来越快，撞到器壁也越来越频繁、越来越猛。再盯住其中一个分子看，它一会儿向左一会儿向右，碰一下就改变方向，路线毫无规律；温度再低，它也没有停下来。因为温度反映的正是大量分子无规则运动的剧烈程度，温度越高，运动越剧烈。这也解释了为什么热水里墨水散得快、夏天花香飘得快。结论：分子永不停息地做无规则运动，温度越高，热运动越剧烈。",
+     "explore": {
+      "kind": "gas",
+      "mode": "V",
+      "T": 300
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把一小块糖分别放进热水和冷水中，都不搅动，热水先变甜，是因为",
+      "choices": [
+       "热水的分子比较小",
+       "温度越高，分子运动越剧烈",
+       "热水的分子间没有引力",
+       "只有热水的分子在运动"
+      ],
+      "answer": 1,
+      "explain": "糖分子和水分子都在不停运动，温度高，分子运动剧烈，扩散快，所以热水先变甜。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：看见在飞的，就是分子在运动？",
+     "body": "有人把“柳絮飞舞”“沙尘漫天”“炒菜时油烟上升”都当成分子热运动的证据。判断方法很简单：**你能用眼睛看见它吗？**能看见单个的，就不是分子。柳絮、沙粒、烟尘再小，也由数以亿计的分子组成，它们是被风和气流推着走的，属于机械运动，风停了就会落下来。分子热运动的证据是**扩散**：闻到花香、墨水在静水里散开、长期堆煤的墙角变黑，都是一种物质的分子自己跑进了另一种物质里，不需要搅拌，也不需要风。再检查一遍：这个过程没有外力帮忙，还会自己发生吗？会，才说明分子在运动。",
+     "check": {
+      "type": "choice",
+      "stem": "下列现象中，能说明分子在不停地做无规则运动的是",
+      "choices": [
+       "秋风吹得落叶飞舞",
+       "扫地时灰尘飞扬",
+       "腌鸭蛋时蛋黄慢慢变咸",
+       "大雪在空中飘落"
+      ],
+      "answer": 2,
+      "explain": "盐的粒子扩散进了鸭蛋里，是扩散现象。落叶、灰尘、雪花都是肉眼可见的物体，做的是机械运动。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "贴在一起五年的铅片和金片",
+     "body": "科学家做过一个实验：把磨得很光滑的铅片和金片紧紧压在一起，在室温下放置五年，再把它们切开，发现两种金属互相渗入了约 $1\\ \\mathrm{mm}$ 深。固体看上去纹丝不动，里面的粒子却一直在悄悄地“串门”，只是固体里粒子间作用力大，动作慢得多。如果把温度提高，渗入会快得多。工厂就利用了这一点：给钢制齿轮的表面渗碳时，要把零件放在含碳的环境里加热到 $900\\ ^\\circ\\mathrm{C}$ 左右，几个小时就能让碳渗进表层，使表面更硬、更耐磨。快和慢的差别，就来自温度。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列现象中，属于扩散现象的是",
+     "choices": [
+      "春天柳絮随风飘舞",
+      "打开酒精瓶后闻到酒精味",
+      "大风天里沙尘漫天",
+      "厨房里油烟向上升腾"
+     ],
+     "answer": 1,
+     "explain": "闻到酒精味，是酒精分子运动到了空气中。柳絮、沙尘、油烟里的颗粒是由大量分子组成的宏观物体，它们的运动不是分子热运动。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "水分子的直径约为 $4\\times10^{-10}\\ \\mathrm{m}$。把 $1\\times10^7$ 个水分子一个紧挨一个排成一行，总长约为 ____ mm",
+     "answer": "4",
+     "verify": "4*10^-10*10^7*1000",
+     "explain": "$4\\times10^{-10}\\ \\mathrm{m}\\times10^7=4\\times10^{-3}\\ \\mathrm{m}=4\\ \\mathrm{mm}$。一千万个分子才排出 4 毫米，可见分子有多小。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面的说法",
+     "statements": [
+      "扩散只能在气体和液体中发生，固体之间不能扩散",
+      "温度越高，分子的无规则运动越剧烈",
+      "分子间只有引力，没有斥力",
+      "气温降到 $0\\ ^\\circ\\mathrm{C}$ 以下时，分子停止运动"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      false
+     ],
+     "explain": "固体之间也能扩散，只是较慢。分子间同时存在引力和斥力。分子的运动永不停息，温度低只是运动得慢一些。"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "如图，用玻璃板隔开口对口的两个玻璃瓶，一瓶装空气，一瓶装红棕色的二氧化氮气体。二氧化氮的密度比空气大。抽掉玻璃板，观察两瓶气体的颜色。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 二氧化氮应装在哪个瓶里？",
+       "choices": [
+        "甲瓶，便于看清它向下流动",
+        "乙瓶，避免它因重力而下沉",
+        "甲瓶，因为它的密度比较大",
+        "哪个瓶都行，不影响结论"
+       ],
+       "answer": 1,
+       "explain": "二氧化氮密度大，若放在上面，会因重力下沉与空气混合，就不能证明是分子自己在运动。放在下面仍能进入上瓶，才有说服力。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 抽掉玻璃板一段时间后，会看到",
+       "choices": [
+        "两瓶气体颜色逐渐变均匀",
+        "甲瓶颜色变深，乙瓶变成无色",
+        "乙瓶颜色变深，甲瓶仍是无色",
+        "两瓶的颜色都保持不变"
+       ],
+       "answer": 0,
+       "explain": "两种气体的分子都在做无规则运动，彼此进入对方，最后混合均匀，颜色一致。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要使混合得更快，可以",
+       "choices": [
+        "把整个装置放到冰水中",
+        "适当提高气体的温度",
+        "把玻璃板只抽开一半",
+        "换用更厚的玻璃瓶"
+       ],
+       "answer": 1,
+       "explain": "温度越高，分子运动越剧烈，扩散越快。"
+      }
+     ],
+     "explain": "要证明现象是分子运动引起的，就必须排除重力的影响，所以密度大的气体放在下面。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M145 98 L145 84 L125 76 L125 20 L195 20 L195 76 L175 84 L175 98\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M145 102 L145 116 L125 124 L125 180 L195 180 L195 124 L175 116 L175 102\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"100\" x2=\"235\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"243\" y=\"104\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">玻璃板</text><text x=\"160\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲瓶</text><text x=\"160\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙瓶</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "把两滴相同的红墨水同时滴入等量的冷水和热水中，不搅动。几秒后热水颜色较均匀，冷水中墨水仍成丝状。这个实验说明",
+     "choices": [
+      "分子间存在引力",
+      "热水的密度比冷水大",
+      "分子运动的剧烈程度与温度有关",
+      "只有热水中的分子才运动"
+     ],
+     "answer": 2,
+     "explain": "两杯水只有温度不同，热水中扩散快，说明温度越高，分子运动越剧烈。冷水中的分子也在运动，只是慢一些。"
+    },
+    {
+     "id": "q6",
+     "type": "match",
+     "difficulty": 2,
+     "stem": "把现象和它最能说明的道理连起来",
+     "left": [
+      "一升酒精和一升水混合后，总体积小于两升",
+      "铁块很难被压缩",
+      "用力才能把钢丝拉断",
+      "在花园里能闻到花香"
+     ],
+     "right": [
+      "分子间存在引力",
+      "分子在不停地运动",
+      "分子间存在间隙",
+      "分子间存在斥力"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "混合后体积变小，是分子互相挤进了间隙；难压缩说明有斥力；难拉断说明有引力；闻到花香说明分子在运动。"
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "difficulty": 2,
+     "stem": "（多选）如图，把两块铅柱的底面削平、削干净，紧紧压在一起，下面吊一个重物也没有把它们拉开。下列说法正确的是",
+     "choices": [
+      "实验说明铅的分子之间存在引力",
+      "削平削干净，是为了让分子间距离足够小",
+      "实验说明分子之间没有间隙",
+      "两块铅柱间的分子引力只在有重物时才有"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "分子间的引力只有在距离很小时才明显，所以要削平、削净再压紧。引力一直存在，不是挂上重物才有；这个实验也不能说明分子间没有间隙。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"110\" y1=\"20\" x2=\"210\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"116\" y1=\"20\" x2=\"110\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"128\" y1=\"20\" x2=\"122\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"134\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"152\" y1=\"20\" x2=\"146\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"20\" x2=\"158\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"176\" y1=\"20\" x2=\"170\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"188\" y1=\"20\" x2=\"182\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"200\" y1=\"20\" x2=\"194\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"135\" y=\"34\" width=\"50\" height=\"42\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">铅柱</text><rect x=\"135\" y=\"77\" width=\"50\" height=\"42\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">铅柱</text><line x1=\"160\" y1=\"119\" x2=\"160\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"143\" y=\"136\" width=\"34\" height=\"26\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">重物</text><line x1=\"236\" y1=\"77\" x2=\"199\" y2=\"77\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"190.0,77.0 199.0,73.4 199.0,80.6\" fill=\"#1d2320\"/><text x=\"242\" y=\"81\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">接触面</text></svg>"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "把体积为 $1\\ \\mathrm{cm^3}$ 的油倒在平静的水面上，油最终铺成面积约 $2000\\ \\mathrm{m^2}$ 的一层。假设油膜的厚度就是一个分子的直径，油分子的直径约为 ____ m",
+     "answer": "5*10^-10",
+     "verify": "1*10^-6/2000",
+     "explain": "油的体积不变，$V=Sd$，$d=\\dfrac{V}{S}=\\dfrac{1\\times10^{-6}\\ \\mathrm{m^3}}{2000\\ \\mathrm{m^2}}=5\\times10^{-10}\\ \\mathrm{m}$，数量级正是 $10^{-10}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图是固体、液体、气体的分子排列模型，每个小圆代表一个分子。下列判断正确的是",
+     "choices": [
+      "甲是固体，分子间作用力最大",
+      "乙是气体，具有流动性",
+      "丙是液体，没有固定的形状",
+      "三种状态中，乙最容易被压缩"
+     ],
+     "answer": 0,
+     "explain": "甲排列整齐、紧密，是固体；乙紧密但无序，是液体；丙分子相距很远，是气体。气体分子间距离大，最容易被压缩的是丙。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect x=\"15\" y=\"30\" width=\"86\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"58\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"117\" y=\"30\" width=\"86\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><rect x=\"219\" y=\"30\" width=\"86\" height=\"110\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"262\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><circle cx=\"28\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"72\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"84\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"96\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"108\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"120\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"28\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"52\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"64\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"76\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"88\" cy=\"132\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"140.732\" cy=\"80.1384\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"152.412\" cy=\"83.2209\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"128.356\" cy=\"97.8947\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"190.511\" cy=\"121.627\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"179.357\" cy=\"87.2047\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"162.678\" cy=\"90.4626\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"139.151\" cy=\"129.185\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"146.119\" cy=\"111.305\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"176.928\" cy=\"124.852\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"187.744\" cy=\"79.1597\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"167.727\" cy=\"113.966\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"189.848\" cy=\"108.056\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"126.882\" cy=\"111.268\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"196.301\" cy=\"85.6366\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"179.357\" cy=\"110.618\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"140.831\" cy=\"93.6985\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"153.461\" cy=\"130.127\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"126.77\" cy=\"84.0892\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"179.987\" cy=\"98.3546\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"195.812\" cy=\"97.9762\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"172.29\" cy=\"76.6504\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"157.92\" cy=\"105.321\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"124.27\" cy=\"123.842\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"165.392\" cy=\"129.806\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"160.679\" cy=\"74.0536\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"136.587\" cy=\"116.738\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"155.727\" cy=\"117.564\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"187.822\" cy=\"132.31\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"152.537\" cy=\"95.8125\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"169.607\" cy=\"101.909\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"235\" cy=\"50\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"268\" cy=\"62\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"290\" cy=\"44\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"246\" cy=\"92\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"281\" cy=\"100\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"236\" cy=\"126\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><circle cx=\"292\" cy=\"130\" r=\"5\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.1\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "下列对现象的解释，正确的是",
+     "choices": [
+      "用力挤压海绵，海绵体积变小，说明分子间有间隙",
+      "破镜子拼在一起不能复原，说明分子间只有斥力",
+      "两滴水银靠近时能合成一滴，说明分子间存在引力",
+      "气体充满整个容器，说明气体分子间斥力很大"
+     ],
+     "answer": 2,
+     "explain": "水银滴靠近到分子引力起作用的距离就能合并。海绵里的是看得见的孔洞，不是分子间隙；破镜断面间绝大多数分子距离太大，引力不起作用；气体分子间作用力几乎可以忽略，靠无规则运动充满容器。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某种分子的直径约为 ${d:d}\\times10^{-10}\\ \\mathrm{m}$，把 ${k:d}\\times10^{6}$ 个这样的分子紧挨着排成一行，长约 ____ mm",
+     "vars": {
+      "d": [
+       2,
+       6
+      ],
+      "k": {
+       "choose": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+       ]
+      }
+     },
+     "let": {
+      "L": "d*k/10"
+     },
+     "answer": "L",
+     "difficulty": 1,
+     "explain": "${d:d}\\times10^{-10}\\ \\mathrm{m}\\times{k:d}\\times10^6={L:d}\\times10^{-3}\\ \\mathrm{m}={L:d}\\ \\mathrm{mm}$。"
+    },
+    {
+     "id": "t2",
+     "type": "judge",
+     "stem": "把相同的墨水同时滴入等量的 {a:d} ℃ 的水和 {b:d} ℃ 的水中，都不搅动，{a:d} ℃ 的水先均匀变色。",
+     "vars": {
+      "a": {
+       "choose": [
+        5,
+        10,
+        20,
+        30,
+        40,
+        60,
+        80
+       ]
+      },
+      "b": {
+       "choose": [
+        5,
+        10,
+        20,
+        30,
+        40,
+        60,
+        80
+       ]
+      }
+     },
+     "where": "a!=b",
+     "truth": "a>b",
+     "difficulty": 1,
+     "explain": "温度越高，分子无规则运动越剧烈，扩散越快，温度高的那杯先均匀变色。"
+    },
+    {
+     "id": "t3",
+     "stem": "把 {V:d} cm³ 的油滴在水面上，铺成面积为 {S:d} m² 的单分子油膜，油分子的直径约为 ____ $\\times10^{-10}\\ \\mathrm{m}$",
+     "vars": {
+      "V": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      },
+      "d": {
+       "choose": [
+        4,
+        5,
+        8,
+        10
+       ]
+      }
+     },
+     "let": {
+      "S": "V*10000/d"
+     },
+     "answer": "d",
+     "difficulty": 3,
+     "explain": "$d=\\dfrac{ V }{ S }=\\dfrac{{V:d}\\times10^{-6}\\ \\mathrm{m^3}}{{S:d}\\ \\mathrm{m^2}}={d:d}\\times10^{-10}\\ \\mathrm{m}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph9a13p02",
+   "title": "内能",
+   "prereq": [
+    "ph9a13p01"
+   ],
+   "keywords": [
+    "内能 热传递 做功",
+    "温度 热量 内能的区别"
+   ],
+   "lesson": "分子在不停运动，分子之间又有相互作用，所以物体内部也藏着能量。\n\n物体内所有分子热运动的动能与分子势能的总和，叫物体的**内能**，单位是 $\\mathrm{J}$。分子永不停息地运动，所以**一切物体都有内能**，$0\\ ^\\circ\\mathrm{C}$ 的冰也有。同一物体，温度升高，内能增大。但内能还和质量、状态有关，不能只看温度：一座冰山的内能比一杯开水大得多。\n\n改变内能有两种方式。\n\n**热传递**：温度不同的物体接触，能量从高温物体传到低温物体，直到温度相同。传递能量的多少叫**热量** $Q$，单位 $\\mathrm{J}$。热量是过程量，只能说“吸收”“放出”，不能说“含有”。\n\n**做功**：外界对物体做功，物体内能增大，如搓手发热、打气筒压缩空气；物体对外做功，自身内能减小，如高压气体冲开瓶塞后温度下降。\n\n**例** 一根铁丝变热了，能判断它是吸了热还是被弯折过吗？$0\\ ^\\circ\\mathrm{C}$ 的冰熔化成 $0\\ ^\\circ\\mathrm{C}$ 的水，内能怎样变？\n\n解：不能判断。在火上烤是热传递，反复弯折是做功，都能使铁丝温度升高，结果完全一样。冰熔化要持续吸热，温度虽然不变，内能却增大了，增加的主要是分子势能。可见温度不变，内能也可以变。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：快速压缩，气体为什么变热",
+     "body": "图中活塞封住一些气体，和外界没有热传递。向下压活塞，你会看到气体体积变小，温度升高，分子运动变快——没有任何东西给它加热，变热是因为活塞对气体**做了功**，机械能转化成了气体的内能。再把活塞往回拉，让气体膨胀：气体推着活塞对外做功，自己的内能减少，温度降低，分子慢了下来。打气筒用一会儿筒壁发热，前一种过程就是原因之一。结论：外界对气体做功，气体内能增大；气体对外做功，内能减小。改变内能不一定要靠加热。",
+     "explore": {
+      "kind": "gas",
+      "mode": "Q"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用打气筒给自行车胎打气时，筒内空气温度升高，主要是因为",
+      "choices": [
+       "空气从外界吸收了热量",
+       "活塞压缩空气，对空气做功",
+       "空气对活塞做功",
+       "空气的质量增加了"
+      ],
+      "answer": 1,
+      "explain": "活塞压缩筒内空气，对空气做功，机械能转化为内能，空气温度升高。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：温度、热量、内能混着说",
+     "body": "下面三句话都是常见的错误。“开水含有的热量多”：热量是热传递过程中转移的能量，没有传递就谈不上热量，应该说开水内能大。“温度高的物体内能一定大”：内能还看质量和状态，一根烧红的针，温度比一桶温水高得多，内能却小得多。“物体吸热，温度一定升高”：冰熔化、水沸腾时都在吸热，温度却保持不变，内能增大。记法：**温度**是状态，说“是多少、升高、降低”；**内能**是状态，说“具有、增大、减小”；**热量**是过程，说“吸收、放出”。可以确定的只有一句：同一物体状态不变时，温度升高，内能增大。",
+     "check": {
+      "type": "judge",
+      "stem": "判断下面的说法",
+      "statements": [
+       "物体吸收热量，温度不一定升高",
+       "温度高的物体，含有的热量多",
+       "温度降低，同一个铁块的内能减小"
+      ],
+      "answer": [
+       true,
+       false,
+       true
+      ],
+      "explain": "晶体熔化、液体沸腾时吸热而温度不变；热量不能说“含有”；同一铁块状态不变，温度降低，内能减小。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "返回舱为什么要“烧掉”一层外壳",
+     "body": "飞船返回舱以每秒约 $7.9\\ \\mathrm{km}$ 的速度冲进大气层，前方空气被急剧压缩，舱体又与空气剧烈摩擦，外界对空气和舱体表面做功，巨大的机械能转化为内能，舱外温度能超过 $1000\\ ^\\circ\\mathrm{C}$。舱内却要保持人能待的温度，靠的是外面一层防热材料：它受热后熔化、分解、汽化，这些过程都要大量吸热，热量随着脱落的材料一起被带走。前一步，是**做功**使内能增大；后一步，是**热传递**加上物态变化把热量带走。同一段旅程，改变内能的两种方式都用上了。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列过程中，通过做功使物体内能增大的是",
+     "choices": [
+      "用热水袋暖手，手变热",
+      "冬天两手相互摩擦，手变热",
+      "阳光照射，湖水变热",
+      "把勺子放进热汤，勺子变热"
+     ],
+     "answer": 1,
+     "explain": "两手摩擦时克服摩擦做功，机械能转化为内能。其余三个都是热传递。"
+    },
+    {
+     "id": "q2",
+     "type": "match",
+     "difficulty": 1,
+     "stem": "把现象和内能改变的情况连起来",
+     "left": [
+      "锯木头时，锯条变烫",
+      "牛奶放进冰箱后变凉",
+      "用燃气灶把水烧热",
+      "高压气体冲出喷嘴，喷嘴变冷"
+     ],
+     "right": [
+      "热传递，内能增大",
+      "气体对外做功，气体内能减小",
+      "做功，机械能转化为内能",
+      "热传递，内能减小"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "先看有没有温度差造成的热传递，再看有没有做功；最后看物体温度是升还是降。锯木头是克服摩擦做功；气体膨胀对外做功，内能减小，温度降低，喷嘴随之变冷。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于内能的说法",
+     "statements": [
+      "$0\\ ^\\circ\\mathrm{C}$ 的冰没有内能",
+      "静止在桌面上的水杯没有动能，但有内能",
+      "热量总是从内能大的物体传到内能小的物体",
+      "同一杯水，温度降低，内能减小"
+     ],
+     "answer": [
+      false,
+      true,
+      false,
+      true
+     ],
+     "explain": "一切物体都有内能。机械能可以为零，内能不会为零。热传递的方向由温度决定，从高温物体到低温物体，与谁的内能大无关。"
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，在厚玻璃筒底部放一小团硝化棉，迅速压下活塞，硝化棉燃烧起来。这个实验说明",
+     "choices": [
+      "活塞把热量传给了硝化棉",
+      "压缩空气做功，能使空气内能增大",
+      "空气对活塞做功，空气温度升高",
+      "硝化棉与筒壁摩擦产生了火花"
+     ],
+     "answer": 1,
+     "explain": "活塞快速压缩筒内空气，对空气做功，机械能转化为空气的内能，温度升高到硝化棉的着火点。动作要快，是为了减少散热。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"130\" y=\"60\" width=\"60\" height=\"125\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><rect x=\"132\" y=\"95\" width=\"56\" height=\"14\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"154\" y=\"30\" width=\"12\" height=\"65\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"30\" x2=\"185\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"5\"/><line x1=\"215\" y1=\"40\" x2=\"215\" y2=\"76\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"215.0,85.0 211.4,76.0 218.6,76.0\" fill=\"#1d2320\"/><text x=\"224\" y=\"68\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">快速下压</text><path d=\"M145 182 q8 -8 16 0 q8 -8 16 0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><text x=\"204\" y=\"172\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">硝化棉</text><line x1=\"202\" y1=\"167\" x2=\"188.05\" y2=\"173.975\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"180.0,178.0 186.4,170.8 189.7,177.2\" fill=\"#1d2320\"/><text x=\"120\" y=\"82\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">活塞</text><line x1=\"122\" y1=\"80\" x2=\"134\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "如图，瓶内装有少量水，水面上方是空气和水蒸气，用打气筒不断向瓶内打气，直到瓶塞跳起，此时瓶口出现白雾。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 瓶塞跳起的过程中，瓶内气体",
+       "choices": [
+        "对瓶塞做功，内能减小",
+        "对瓶塞做功，内能增大",
+        "从外界吸热，内能增大",
+        "向外界放热，内能不变"
+       ],
+       "answer": 0,
+       "explain": "气体膨胀推动瓶塞，对外做功，自身的一部分内能转化为瓶塞的机械能，内能减小。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 瓶口出现的白雾是",
+       "choices": [
+        "瓶内的水沸腾产生的水蒸气",
+        "瓶内喷出来的高压空气",
+        "水蒸气遇冷液化成的小水滴",
+        "瓶塞与瓶口摩擦产生的烟"
+       ],
+       "answer": 2,
+       "explain": "气体内能减小，温度降低，其中的水蒸气液化成小水滴，看上去是白雾。水蒸气本身是看不见的。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 与这个过程能量转化相同的是",
+       "choices": [
+        "压缩弹簧时，弹簧的势能增大",
+        "水烧开后，水蒸气顶起壶盖",
+        "钻木取火时，木头温度升高",
+        "太阳能热水器使水温升高"
+       ],
+       "answer": 1,
+       "explain": "水蒸气膨胀推动壶盖做功，内能转化为机械能，和瓶塞跳起一样。钻木取火正好相反。"
+      }
+     ],
+     "explain": "抓住“气体对外做功，内能减小，温度降低”这条线，白雾的成因就清楚了。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M110 185 L110 95 Q110 80 128 74 L128 50 L172 50 L172 74 Q190 80 190 95 L190 185 Z\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><rect x=\"131\" y=\"40\" width=\"38\" height=\"18\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"164\" x2=\"190\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"150\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">水</text><line x1=\"190\" y1=\"140\" x2=\"255\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"5\"/><line x1=\"292\" y1=\"122\" x2=\"241\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"232.0,122.0 241.0,118.4 241.0,125.6\" fill=\"#1d2320\"/><text x=\"262\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">打入空气</text><text x=\"180\" y=\"42\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">瓶塞</text><text x=\"150\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">空气</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "difficulty": 2,
+     "stem": "（多选）关于温度、热量和内能，下列说法正确的是",
+     "choices": [
+      "物体的内能增大，可能是吸收了热量，也可能是外界对它做了功",
+      "温度相同的两杯水，质量大的内能大",
+      "物体的温度越高，它含有的热量越多",
+      "物体放出热量，温度不一定降低"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "做功和热传递都能改变内能；同种物质、同样状态、同样温度时，质量大的分子多，内能大；晶体凝固时放热但温度不变。热量不能说“含有”。"
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "把一块 $20\\ ^\\circ\\mathrm{C}$ 的铁块投入一杯 $60\\ ^\\circ\\mathrm{C}$ 的水中，过一段时间不再有热传递，是因为此时铁块和水的",
+     "choices": [
+      "内能相同",
+      "温度相同",
+      "质量相同",
+      "分子数目相同"
+     ],
+     "answer": 1,
+     "explain": "热传递的条件是有温度差。当两者温度相同时，热传递停止，它们的内能一般并不相同。"
+    },
+    {
+     "id": "q8",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "如图是某晶体加热时温度随时间变化的图像，它的熔点是 48 ℃，加热过程中质量不变。下列说法正确的是",
+     "choices": [
+      "AB 段内能增大，BC 段内能不变",
+      "BC 段吸收热量，内能增大",
+      "B 点和 C 点的内能相等",
+      "CD 段温度升高，分子运动变慢"
+     ],
+     "answer": 1,
+     "explain": "整个过程一直在吸热，内能一直增大。BC 段是熔化过程，温度不变，但吸热使内能增大，所以 C 点的内能大于 B 点。CD 段温度升高，分子运动更剧烈。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"170\" x2=\"286\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"295.0,170.0 286.0,173.6 286.0,166.4\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"170\" x2=\"55\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"55.0,15.0 58.6,24.0 51.4,24.0\" fill=\"#1d2320\"/><text x=\"47\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"295\" y=\"162\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/min</text><text x=\"61\" y=\"19\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">温度/℃</text><line x1=\"115\" y1=\"170\" x2=\"115\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"115\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"205\" y1=\"170\" x2=\"205\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"205\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"255\" y1=\"170\" x2=\"255\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"255\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">13</text><line x1=\"55\" y1=\"140\" x2=\"59\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"145\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"55\" y1=\"98\" x2=\"59\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"103\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">48</text><line x1=\"55\" y1=\"140\" x2=\"115\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"115\" y1=\"98\" x2=\"205\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"205\" y1=\"98\" x2=\"255\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"98\" x2=\"115\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"115\" y1=\"98\" x2=\"115\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"98\" x2=\"205\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"62\" x2=\"255\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"66\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"112\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"204\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"262\" y=\"58\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">D</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 3,
+     "stem": "活塞压缩汽缸内的气体，对气体做功 $300\\ \\mathrm{J}$。若过程极快，气体来不及散热，气体的内能增加 ____ J；若压缩较慢，气体同时向外放出热量 $120\\ \\mathrm{J}$，气体的内能增加 ____ J",
+     "answer": "300,180",
+     "verify": "300,300-120",
+     "explain": "做功使内能增加 $300\\ \\mathrm{J}$，放热使内能减少 $120\\ \\mathrm{J}$，所以慢压时内能只增加 $300-120=180\\ \\mathrm{J}$。要让气体温度升得高，压缩就要快。"
+    },
+    {
+     "id": "q10",
+     "type": "order",
+     "difficulty": 3,
+     "stem": "下面各物质的质量都是 $1\\ \\mathrm{kg}$，把它们按内能从小到大排序",
+     "steps": [
+      "$100\\ ^\\circ\\mathrm{C}$ 的水",
+      "$0\\ ^\\circ\\mathrm{C}$ 的冰",
+      "$100\\ ^\\circ\\mathrm{C}$ 的水蒸气",
+      "$0\\ ^\\circ\\mathrm{C}$ 的水"
+     ],
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "explain": "冰熔化成水要吸热，同温度下水的内能大于冰；水升温要吸热，内能增大；水汽化成水蒸气还要吸热，所以同温度下水蒸气内能最大。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "压缩气体时，活塞对气体做功 {W:d} J，气体同时向外放热 {Q:d} J，气体的内能增加 ____ J",
+     "vars": {
+      "W": {
+       "choose": [
+        200,
+        250,
+        300,
+        400,
+        500
+       ]
+      },
+      "Q": {
+       "choose": [
+        20,
+        50,
+        80,
+        100,
+        150
+       ]
+      }
+     },
+     "let": {
+      "U": "W-Q"
+     },
+     "answer": "U",
+     "difficulty": 2,
+     "explain": "做功使内能增加，放热使内能减少：${W:d}-{Q:d}={U:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "type": "judge",
+     "stem": "{a:d} ℃ 的铁块和 {b:d} ℃ 的铜块接触后，热量从铁块传给铜块。",
+     "vars": {
+      "a": {
+       "choose": [
+        10,
+        20,
+        30,
+        50,
+        70,
+        90
+       ]
+      },
+      "b": {
+       "choose": [
+        15,
+        25,
+        40,
+        60,
+        80,
+        100
+       ]
+      }
+     },
+     "truth": "a>b",
+     "difficulty": 1,
+     "explain": "热传递的方向只由温度决定：热量从温度高的物体传到温度低的物体，与质量、材料和内能大小无关。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "同一个铜块，温度从 {a:d} ℃ 变为 {b:d} ℃，质量和状态都没有变，它的内能增大。",
+     "vars": {
+      "a": {
+       "choose": [
+        20,
+        35,
+        50,
+        80,
+        110
+       ]
+      },
+      "b": {
+       "choose": [
+        10,
+        30,
+        60,
+        75,
+        90,
+        120
+       ]
+      }
+     },
+     "truth": "b>a",
+     "difficulty": 1,
+     "explain": "同一物体质量、状态不变时，温度升高，分子热运动加剧，内能增大；温度降低，内能减小。"
+    }
+   ]
+  },
+  {
+   "id": "ph9a13p03",
+   "title": "比热容",
+   "prereq": [
+    "ph9a13p02"
+   ],
+   "keywords": [
+    "比热容 Q=cmΔt",
+    "探究不同物质吸热能力",
+    "海陆风 比热容"
+   ],
+   "lesson": "夏天中午的海边，沙子烫脚，海水却凉。同样的太阳晒了同样久，升温为什么差这么多？这和物质本身的一种特性有关：**比热容**。\n\n一定质量的某种物质，温度升高时吸收的热量，与质量和升高的温度之积的比，叫这种物质的比热容，用 $c$ 表示，单位是 $\\mathrm{J/(kg\\cdot{}^\\circ C)}$。它在数值上等于 $1\\ \\mathrm{kg}$ 的物质温度升高 $1\\ ^\\circ\\mathrm{C}$ 所吸收的热量。比热容由物质种类和状态决定，与质量、温度变化、吸热多少都无关。\n\n水的比热容是 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，在常见物质中很大。同样吸热，水升温慢；降同样的温度，水放热多，所以常用水来取暖和冷却。\n\n温度变化时吸收或放出的热量：\n\n$$Q=cm\\Delta t$$\n\n$m$ 的单位是 $\\mathrm{kg}$，$\\Delta t$ 是温度的**变化量**，吸热时 $\\Delta t=t-t_0$，放热时 $\\Delta t=t_0-t$。这个公式只用于没有物态变化的过程。\n\n**例** 太阳能热水器中有 $50\\ \\mathrm{kg}$ 水，温度从 $20\\ ^\\circ\\mathrm{C}$ 升高到 $60\\ ^\\circ\\mathrm{C}$，水吸收了多少热量？\n\n解：$\\Delta t=60\\ ^\\circ\\mathrm{C}-20\\ ^\\circ\\mathrm{C}=40\\ ^\\circ\\mathrm{C}$，$Q=cm\\Delta t=4.2\\times10^3\\times50\\times40\\ \\mathrm{J}=8.4\\times10^6\\ \\mathrm{J}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：吸同样的热，谁升温慢",
+     "body": "横轴是物质吸收的热量 $x$（$\\mathrm{kJ}$），纵轴是温度（℃），都从 $20\\ ^\\circ\\mathrm{C}$ 开始，没有物态变化。滑块 $c$ 是比热容，单位 $\\mathrm{kJ/(kg\\cdot{}^\\circ C)}$，水是 $4.2$，沙石约 $0.9$；滑块 $m$ 是质量（$\\mathrm{kg}$）。先把 $c$ 从 $4.2$ 拖到 $0.9$，直线一下子变陡：吸收同样的热量，比热容小的物质升温多得多。再固定 $c$、增大 $m$，直线变平，因为热量要分给更多的物质。拖图上的点可以读出某个热量对应的温度。结论：$\\Delta t=\\dfrac{Q}{cm}$，质量和吸热都相同时，比热容越大，温度变化越小。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "20+x/(c*m)"
+       }
+      ],
+      "params": {
+       "c": [
+        0.3,
+        4.2,
+        0.1,
+        4.2
+       ],
+       "m": [
+        0.5,
+        3,
+        0.5,
+        1
+       ]
+      },
+      "x": [
+       0,
+       300
+      ],
+      "y": [
+       0,
+       100
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "质量相等、初温相同的水和沙子，吸收相同的热量后",
+      "choices": [
+       "水的温度高",
+       "沙子的温度高",
+       "两者温度相同",
+       "无法比较温度"
+      ],
+      "answer": 1,
+      "explain": "水的比热容比沙子大，质量和吸热都相同时，水升温少，沙子升温多，沙子的温度高。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：“升高了”和“升高到”",
+     "body": "题目：把 $2\\ \\mathrm{kg}$、初温 $20\\ ^\\circ\\mathrm{C}$ 的水加热，使温度升高到 $70\\ ^\\circ\\mathrm{C}$，求水吸收的热量。有人算 $Q=4.2\\times10^3\\times2\\times70=5.88\\times10^5\\ \\mathrm{J}$。错在把末温当成了变化量。$\\Delta t$ 是**变化了多少**：$70\\ ^\\circ\\mathrm{C}-20\\ ^\\circ\\mathrm{C}=50\\ ^\\circ\\mathrm{C}$，正确结果是 $4.2\\times10^5\\ \\mathrm{J}$。读题时圈出那个字：“升高**到**”“降低**到**”给的是末温，要减初温；“升高**了**”“降低**了**”给的就是 $\\Delta t$，直接代。还要留意标准大气压下水最高到 $100\\ ^\\circ\\mathrm{C}$，算出末温超过 $100\\ ^\\circ\\mathrm{C}$ 时，应取 $100\\ ^\\circ\\mathrm{C}$。",
+     "check": {
+      "type": "fill",
+      "stem": "质量为 $1\\ \\mathrm{kg}$、初温 $25\\ ^\\circ\\mathrm{C}$ 的水，温度升高了 $40\\ ^\\circ\\mathrm{C}$，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，吸收热量 ____ J",
+      "answer": "1.68*10^5",
+      "verify": "4.2*10^3*1*40",
+      "explain": "“升高了”给的就是 $\\Delta t=40\\ ^\\circ\\mathrm{C}$，$Q=4.2\\times10^3\\times1\\times40=1.68\\times10^5\\ \\mathrm{J}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "海边的风为什么白天和晚上方向相反",
+     "body": "在海边住过的人会发现，晴天的白天，风常从海上吹来；到了夜里，风又从陆地吹向大海。原因就在比热容。海水的比热容约为砂石的四五倍，白天同样受太阳照射，陆地升温快，陆地上方的空气受热膨胀上升，海面上较冷的空气就流过来补充，形成**海风**。夜里没有太阳，陆地降温快，海水降温慢，海面上方的空气反而更暖，它上升后，陆地上的冷空气流向海面，形成**陆风**。同样的道理，沿海城市的昼夜温差比内陆沙漠小得多：大海像一个巨大的“热量仓库”，白天存，晚上放。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "一瓶矿泉水喝掉一半后，剩下的水的比热容",
+     "choices": [
+      "变为原来的一半",
+      "变为原来的两倍",
+      "不变",
+      "无法判断"
+     ],
+     "answer": 2,
+     "explain": "比热容是物质的特性，由物质种类和状态决定，与质量无关。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "质量为 $5\\ \\mathrm{kg}$ 的水，温度从 $20\\ ^\\circ\\mathrm{C}$ 升高到 $80\\ ^\\circ\\mathrm{C}$，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，水吸收的热量为 ____ J",
+     "answer": "1.26*10^6",
+     "verify": "4.2*10^3*5*(80-20)",
+     "explain": "$Q=cm(t-t_0)=4.2\\times10^3\\times5\\times(80-20)=1.26\\times10^6\\ \\mathrm{J}$。公式里代入的是温度的变化量，不是末温。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于比热容的说法",
+     "statements": [
+      "物质吸收的热量越多，它的比热容越大",
+      "水和冰的比热容不同，说明比热容与物质的状态有关",
+      "汽车发动机用水冷却，是因为水的比热容大",
+      "比热容大的物质，吸收的热量一定多"
+     ],
+     "answer": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "explain": "比热容是物质自身的特性，不随吸热多少改变。吸热多少由比热容、质量、温度变化三者共同决定。"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "用相同的电加热器分别给质量相等、初温都为 $20\\ ^\\circ\\mathrm{C}$ 的水和液体乙加热，画出温度随时间变化的图像。不计热量损失，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验中，两种液体吸收热量的多少是通过什么来比较的？",
+       "choices": [
+        "温度计的示数",
+        "加热时间的长短",
+        "液体质量的多少",
+        "液体体积的大小"
+       ],
+       "answer": 1,
+       "explain": "加热器相同，每分钟放出的热量相同，加热时间越长，液体吸收的热量越多。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 由图可知，比热容较大的是",
+       "choices": [
+        "水",
+        "液体乙",
+        "一样大",
+        "无法比较"
+       ],
+       "answer": 0,
+       "explain": "加热相同时间，吸热相同，水升温慢，比热容大。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 液体乙的比热容为 ____ $\\mathrm{J/(kg\\cdot{}^\\circ C)}$",
+       "answer": "2100",
+       "verify": "4.2*10^3*(50-20)/(80-20)",
+       "explain": "$10\\ \\mathrm{min}$ 内两者吸热相同、质量相同，水升高 $30\\ ^\\circ\\mathrm{C}$，乙升高 $60\\ ^\\circ\\mathrm{C}$，$c_{乙}=\\dfrac{c_{水}\\Delta t_{水}}{\\Delta t_{乙}}=\\dfrac{4.2\\times10^3\\times30}{60}=2.1\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$。"
+      }
+     ],
+     "explain": "质量和吸热都相同时，比热容与升高的温度成反比，升温快的比热容小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"170\" x2=\"286\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"295.0,170.0 286.0,173.6 286.0,166.4\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"170\" x2=\"55\" y2=\"24\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"55.0,15.0 58.6,24.0 51.4,24.0\" fill=\"#1d2320\"/><text x=\"47\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><text x=\"295\" y=\"162\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">t/min</text><text x=\"61\" y=\"19\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">温度/℃</text><line x1=\"155\" y1=\"170\" x2=\"155\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"155\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"255\" y1=\"170\" x2=\"255\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"255\" y=\"186\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">10</text><line x1=\"55\" y1=\"140\" x2=\"59\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"145\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">20</text><line x1=\"55\" y1=\"95\" x2=\"59\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"100\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">50</text><line x1=\"55\" y1=\"50\" x2=\"59\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"49\" y=\"55\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">80</text><line x1=\"55\" y1=\"140\" x2=\"255\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"140\" x2=\"255\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"50\" x2=\"255\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"95\" x2=\"255\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"50\" x2=\"255\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"264\" y=\"50\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">乙</text><text x=\"264\" y=\"99\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">甲（水）</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "晴朗的夜晚，海边的风通常从陆地吹向大海。主要原因是",
+     "choices": [
+      "海水比热容大，夜晚降温慢，海面上空气较热上升",
+      "砂石比热容大，夜晚降温慢，陆地上空气较热上升",
+      "海水比热容小，夜晚降温快，海面上空气较冷下沉",
+      "海水和砂石夜晚降温一样快，风向与比热容无关"
+     ],
+     "answer": 0,
+     "explain": "海水比热容大，夜晚放出同样热量时降温少，海面上方空气较暖而上升，陆地上的冷空气流过来补充，形成陆风。"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "初温为 $20\\ ^\\circ\\mathrm{C}$、质量为 $5\\ \\mathrm{kg}$ 的水吸收了 $1.05\\times10^6\\ \\mathrm{J}$ 的热量，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，水温升高到 ____ ℃",
+     "answer": "70",
+     "verify": "20+1.05*10^6/(4.2*10^3*5)",
+     "explain": "$\\Delta t=\\dfrac{Q}{cm}=\\dfrac{1.05\\times10^6}{4.2\\times10^3\\times5}=50\\ ^\\circ\\mathrm{C}$，末温 $t=20+50=70\\ ^\\circ\\mathrm{C}$。求出的是升高的温度，还要加上初温；末温没有超过水的沸点，结果合理。"
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "比较水和食用油吸热本领的实验，按“先准备液体，再测初温，后加热”的顺序，选出需要的步骤并排好顺序（有一步是多余的）",
+     "steps": [
+      "用温度计测出两种液体的初温并记录",
+      "同时用相同的电加热器加热，每隔 1 min 记录一次温度",
+      "用天平称取质量相等的水和食用油，分别倒入相同的烧杯",
+      "用刻度尺测出烧杯的高度",
+      "比较加热相同时间时两种液体升高的温度，得出结论"
+     ],
+     "answer": [
+      2,
+      0,
+      1,
+      4
+     ],
+     "explain": "要控制质量相同、加热器相同，比较相同时间内升高的温度。烧杯的高度和吸热本领无关，不必测量。"
+    },
+    {
+     "id": "q8",
+     "type": "choice",
+     "difficulty": 3,
+     "stem": "甲、乙两物体的质量之比为 $2:3$，吸收相同的热量后，升高的温度之比为 $1:2$，都没有物态变化。它们的比热容之比为",
+     "choices": [
+      "$3:1$",
+      "$1:3$",
+      "$3:4$",
+      "$4:3$"
+     ],
+     "answer": 0,
+     "explain": "由 $c=\\dfrac{Q}{m\\Delta t}$，$\\dfrac{c_{甲}}{c_{乙}}=\\dfrac{m_{乙}\\Delta t_{乙}}{m_{甲}\\Delta t_{甲}}=\\dfrac{3\\times2}{2\\times1}=3$。吸热相同时，比热容与质量和温度变化的乘积成反比。"
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "把质量为 $0.3\\ \\mathrm{kg}$ 的金属块在沸水中加热到 $100\\ ^\\circ\\mathrm{C}$，迅速取出后放入质量为 $0.23\\ \\mathrm{kg}$、温度为 $20\\ ^\\circ\\mathrm{C}$ 的水中，最后水和金属块的温度都是 $30\\ ^\\circ\\mathrm{C}$。水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，不计热量损失。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 水吸收的热量为 ____ J",
+       "answer": "9660",
+       "verify": "4.2*10^3*0.23*(30-20)",
+       "explain": "$Q_{吸}=4.2\\times10^3\\times0.23\\times(30-20)=9660\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 金属的比热容为 ____ $\\mathrm{J/(kg\\cdot{}^\\circ C)}$",
+       "answer": "460",
+       "verify": "4.2*10^3*0.23*(30-20)/(0.3*(100-30))",
+       "explain": "不计热损失，$Q_{放}=Q_{吸}=9660\\ \\mathrm{J}$，$c=\\dfrac{9660}{0.3\\times(100-30)}=460\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，与铁的比热容相同。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若取出金属块时带出了一些热水，测得的金属比热容将",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不受影响",
+        "无法判断"
+       ],
+       "answer": 0,
+       "explain": "带入的热水也放热，使冷水末温更高，却把这部分热量算成了金属放出的，金属的比热容就算大了。"
+      }
+     ],
+     "explain": "混合时，高温物体放出的热量等于低温物体吸收的热量。两边的温度变化不一样，要分别计算。"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）几种物质的比热容如表。根据表中数据，下列判断正确的是",
+     "choices": [
+      "质量相等的铝块和铜块放出相同热量，铜块温度降低得多",
+      "同种物质在不同状态下，比热容可以不同",
+      "固体的比热容一定比液体的比热容小",
+      "质量相等的水和煤油升高相同的温度，水吸收的热量是煤油的 2 倍"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "铜的比热容小，放出同样热量降温多；水和冰是同种物质的不同状态，比热容不同；冰与煤油的比热容相等，所以“固体一定小”不成立；$Q=cm\\Delta t$，水的 $c$ 是煤油的 $2$ 倍，吸热也是 $2$ 倍。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 276 180\"><line x1=\"8\" y1=\"12\" x2=\"268\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"38\" x2=\"268\" y2=\"38\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"64\" x2=\"268\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"90\" x2=\"268\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"116\" x2=\"268\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"142\" x2=\"268\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"168\" x2=\"268\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"12\" x2=\"8\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"53\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">物质</text><text x=\"53\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">水</text><text x=\"53\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">煤油</text><text x=\"53\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">冰</text><text x=\"53\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">铝</text><text x=\"53\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">铜</text><line x1=\"98\" y1=\"12\" x2=\"98\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"183\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">比热容/[J/(kg·℃)]</text><text x=\"183\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4.2×10³</text><text x=\"183\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2.1×10³</text><text x=\"183\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">2.1×10³</text><text x=\"183\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.88×10³</text><text x=\"183\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.39×10³</text><line x1=\"268\" y1=\"12\" x2=\"268\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "把 {m:d} kg 的水从 {a:d} ℃ 加热到 {b:d} ℃，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，水吸收的热量为 ____ $\\times10^5$ J",
+     "vars": {
+      "m": {
+       "choose": [
+        1,
+        2,
+        3,
+        5,
+        10
+       ]
+      },
+      "a": {
+       "choose": [
+        10,
+        15,
+        20,
+        25
+       ]
+      },
+      "k": {
+       "choose": [
+        20,
+        30,
+        40,
+        50,
+        60
+       ]
+      }
+     },
+     "let": {
+      "b": "a+k",
+      "Q": "4.2*m*k/100"
+     },
+     "answer": "Q",
+     "difficulty": 1,
+     "explain": "$Q=cm\\Delta t=4.2\\times10^3\\times{m:d}\\times({b:d}-{a:d})={Q:d}\\times10^5\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "质量为 {m:d} kg、温度为 {a:d} ℃ 的水放出 ${Q:d}\\times10^5\\ \\mathrm{J}$ 的热量，水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，水温降低到 ____ ℃",
+     "vars": {
+      "m": {
+       "choose": [
+        1,
+        2,
+        5,
+        10
+       ]
+      },
+      "a": {
+       "choose": [
+        70,
+        75,
+        80,
+        90
+       ]
+      },
+      "k": {
+       "choose": [
+        10,
+        20,
+        30,
+        40,
+        50
+       ]
+      }
+     },
+     "let": {
+      "Q": "4.2*m*k/100",
+      "t": "a-k"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$\\Delta t=\\dfrac{ Q }{cm}={k:d}\\ ^\\circ\\mathrm{C}$，末温 ${a:d}-{k:d}={t:d}\\ ^\\circ\\mathrm{C}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "质量相等的水和某种液体，用相同的加热器加热相同时间，水温升高 {a:d} ℃，液体温度升高 {b:d} ℃。水的比热容取 $4.2\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$，不计热损失，这种液体的比热容为 ____ $\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$",
+     "vars": {
+      "a": {
+       "choose": [
+        10,
+        15,
+        20,
+        25,
+        30
+       ]
+      },
+      "r": {
+       "choose": [
+        1.5,
+        2,
+        2.4,
+        3
+       ]
+      }
+     },
+     "let": {
+      "b": "a*r",
+      "c": "4.2/r"
+     },
+     "answer": "c",
+     "difficulty": 3,
+     "explain": "吸热相同、质量相同，$c\\Delta t$ 相等：$c=\\dfrac{4.2\\times10^3\\times{a:d}}{{b:d}}={c:d}\\times10^3\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

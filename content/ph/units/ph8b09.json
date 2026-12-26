@@ -1,0 +1,1256 @@
+{
+ "unit": "ph8b09",
+ "points": [
+  {
+   "id": "ph8b09p01",
+   "title": "压强",
+   "prereq": [],
+   "keywords": [
+    "压力的作用效果 实验",
+    "压强 p=F/S 计算",
+    "增大和减小压强的方法"
+   ],
+   "lesson": "同样的力，用手掌推木板什么事也没有，用图钉一按就扎进去了。压力的作用效果不只看压力多大，还要看压在多大的面积上。把两者合起来的物理量就是**压强**。\n\n**压力**是垂直作用在物体表面上的力。物体自由放在水平面上时，压力大小等于重力；其他情况不一定相等。\n\n**压强**等于压力与受力面积之比：\n\n$$p=\\dfrac{F}{S}$$\n\n$F$ 是压力，单位 $\\mathrm{N}$；$S$ 是**实际接触**的受力面积，单位必须用 $\\mathrm{m^2}$；$p$ 的单位是帕斯卡（$\\mathrm{Pa}$），$1\\ \\mathrm{Pa}=1\\ \\mathrm{N/m^2}$。一张报纸平放时，对桌面的压强大约只有 $0.5\\ \\mathrm{Pa}$；人站立时对地面的压强约 $10^4\\ \\mathrm{Pa}$。\n\n**改变压强**：压力一定时，减小受力面积能增大压强（刀刃、针尖）；增大受力面积能减小压强（滑雪板、枕木）。受力面积一定时，改变压力也能改变压强。\n\n面积换算：$1\\ \\mathrm{cm^2}=10^{-4}\\ \\mathrm{m^2}$，$1\\ \\mathrm{mm^2}=10^{-6}\\ \\mathrm{m^2}$。\n\n**例** 一本书重 $6\\ \\mathrm{N}$，平放在水平桌面中央，与桌面的接触面积是 $300\\ \\mathrm{cm^2}$，书对桌面的压强多大？\n\n**解** 书对桌面的压力 $F=G=6\\ \\mathrm{N}$，受力面积 $S=300\\times10^{-4}\\ \\mathrm{m^2}=0.03\\ \\mathrm{m^2}$。$p=\\dfrac{F}{S}=\\dfrac{6\\ \\mathrm{N}}{0.03\\ \\mathrm{m^2}}=200\\ \\mathrm{Pa}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：压力和面积谁说了算",
+     "body": "先不动受力面积，拖动压力变大，你会看到压强跟着变大。再固定压力，把受力面积拖小，压强同样变大；面积减为一半，压强变为 2 倍。最后试着让压力和面积同时变为 2 倍，压强不变。因为压强是压力分摊到每一平方米上的多少，由两者的比值决定。结论：$p=F/S$，只说“压力大所以压强大”是不完整的，必须同时看受力面积。",
+     "explore": {
+      "kind": "pressure",
+      "mode": "solid",
+      "F": 10,
+      "S": 4
+     },
+     "check": {
+      "type": "choice",
+      "stem": "压力变为原来的 2 倍，受力面积变为原来的 4 倍，压强变为原来的",
+      "choices": [
+       "8 倍",
+       "2 倍",
+       "一半",
+       "四分之一"
+      ],
+      "answer": 2,
+      "explain": "$p=F/S$，2÷4＝0.5，压强变为原来的一半。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：桌面有多大，就用多大",
+     "body": "题目：边长 $0.1\\ \\mathrm{m}$、重 $20\\ \\mathrm{N}$ 的正方体，放在面积为 $1\\ \\mathrm{m^2}$ 的水平桌面中央，求对桌面的压强。\n\n有同学写：“$p=F/S=20\\div1=20\\ \\mathrm{Pa}$。”\n\n错在面积。压力只作用在两个物体**真正接触**的地方，桌面没有被压到的部分不算。接触面积是正方体的一个面：$S=0.1\\times0.1=0.01\\ \\mathrm{m^2}$，$p=20\\div0.01=2000\\ \\mathrm{Pa}$。\n\n另一个常见错误是忘记换单位，把 $100\\ \\mathrm{cm^2}$ 直接代进去，算出 $0.2\\ \\mathrm{Pa}$，比一张报纸的压强还小，明显不对。\n\n避免的办法：代数之前先圈出“谁和谁接触、接触多大”，再把面积写成 $\\mathrm{m^2}$。",
+     "check": {
+      "type": "fill",
+      "stem": "一个重 $30\\ \\mathrm{N}$ 的箱子放在面积为 $2\\ \\mathrm{m^2}$ 的水平桌面中央，箱底面积是 $500\\ \\mathrm{cm^2}$。箱子对桌面的压强是 ____ Pa",
+      "answer": "600",
+      "verify": "30/(500*10^-4)",
+      "explain": "受力面积是接触面积 $500\\ \\mathrm{cm^2}=0.05\\ \\mathrm{m^2}$，$p=30\\div0.05=600$ Pa。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "沼泽里怎么走才不陷下去",
+     "body": "人站在松软的泥地上，压强一万多帕，泥地承受不住就会下陷。救援人员通过这种地方时，会在地上铺长木板，趴着前进。\n\n算一算：人重 $600\\ \\mathrm{N}$，两只脚的面积约 $0.04\\ \\mathrm{m^2}$，压强是 $15000\\ \\mathrm{Pa}$。铺一块面积 $0.6\\ \\mathrm{m^2}$ 的轻木板再趴上去，压力没有变，压强降到 $600\\div0.6=1000\\ \\mathrm{Pa}$，只有原来的十五分之一。\n\n骆驼的宽脚掌、雪地车的履带、挖掘机的履带，用的都是这个办法。反过来，啄木鸟的尖喙、注射器的针头，是把面积做小，让不大的力产生很大的压强。\n\n看到“宽、大、厚垫”想到减小压强；看到“尖、薄、细”想到增大压强。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列做法中，目的是**增大**压强的是",
+     "choices": [
+      "书包带做得宽而软",
+      "菜刀用久了要磨一磨",
+      "铁轨铺在一根根枕木上",
+      "载重汽车装有很多车轮"
+     ],
+     "answer": 1,
+     "explain": "磨刀使刀刃变薄，减小受力面积，在压力一定时增大压强，切菜更省力。其余三项都是增大受力面积来减小压强。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一名重 $500\\ \\mathrm{N}$ 的同学双脚站在水平地面上，两只鞋底与地面的总接触面积是 $0.04\\ \\mathrm{m^2}$，他对地面的压强是 ____ Pa",
+     "answer": "12500",
+     "verify": "500/0.04",
+     "explain": "站在水平地面上时，压力等于重力。$p=\\dfrac{F}{S}=\\dfrac{500\\ \\mathrm{N}}{0.04\\ \\mathrm{m^2}}$，算得 12500 Pa，意思是每平方米受到 12500 N 的压力。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "压力的方向垂直于受力面",
+      "压力的大小总等于物体的重力",
+      "受力面积相同时，压力越大压强越大",
+      "$1\\ \\mathrm{Pa}$ 表示 $1\\ \\mathrm{m^2}$ 面积上受到 $1\\ \\mathrm{N}$ 的压力"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "压力垂直作用在接触面上。只有物体自由放在水平面上、不受其他竖直方向的力时，压力才等于重力；用手把图钉按进墙里，压力与图钉的重力无关。压强由压力和受力面积共同决定。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，手指用 $20\\ \\mathrm{N}$ 的力压图钉，钉尖的面积是 $0.1\\ \\mathrm{mm^2}$，图钉自重不计。钉尖对木板的压强是 ____ Pa",
+     "answer": "2*10^8",
+     "verify": "20/(0.1*10^-6)",
+     "explain": "钉尖对木板的压力也是 20 N。面积要换算：$0.1\\ \\mathrm{mm^2}=0.1\\times10^{-6}\\ \\mathrm{m^2}=1\\times10^{-7}\\ \\mathrm{m^2}$。$p=\\dfrac{20}{1\\times10^{-7}}=2\\times10^{8}$ Pa，所以很容易扎进木板。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"60\" y=\"120\" width=\"200\" height=\"50\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"120\" y=\"62\" width=\"80\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"156,74 164,74 160,120\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"16\" x2=\"160\" y2=\"51\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"160,60 156,51 164,51\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"196\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">20 N</text><text x=\"222\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">钉帽</text><text x=\"186\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">钉尖</text><text x=\"160\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">木板</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，三块完全相同的砖分别平放、侧放、立放在同样的水平海绵上。对海绵的压强最大的是",
+     "choices": [
+      "甲",
+      "乙",
+      "丙",
+      "三块一样大"
+     ],
+     "answer": 2,
+     "explain": "三块砖的重力相同，对海绵的压力相同。丙的受力面积最小，由 $p=F/S$，压强最大，海绵陷得最深。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"8\" y1=\"140\" x2=\"312\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"14\" y=\"120\" width=\"80\" height=\"20\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"14,120 44,102 124,102 94,120\" fill=\"#f6f4ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,120 124,102 124,122 94,140\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"58\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><rect x=\"136\" y=\"98\" width=\"80\" height=\"42\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"136,98 152,88.4 232,88.4 216,98\" fill=\"#f6f4ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"216,98 232,88.4 232,130.4 216,140\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"180\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><rect x=\"250\" y=\"54\" width=\"36\" height=\"86\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"250,54 268,43.2 304,43.2 286,54\" fill=\"#f6f4ee\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"286,54 304,43.2 304,129.2 286,140\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"272\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）用 $30\\ \\mathrm{N}$ 的力把一个重 $5\\ \\mathrm{N}$ 的木块**水平**压在竖直墙面上，木块静止，接触面积为 $0.01\\ \\mathrm{m^2}$。下列说法正确的有",
+     "choices": [
+      "木块对墙面的压力是 30 N",
+      "木块对墙面的压力是 5 N",
+      "木块对墙面的压强是 3000 Pa",
+      "木块对墙面的压强是 500 Pa"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "压力是垂直作用在墙面上的力，由水平的推力产生，大小是 30 N，与重力无关（重力竖直向下，与摩擦力平衡）。压强 $p=30\\div0.01=3000$ Pa。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "一名同学双脚站立时对水平地面的压强约为 $1.2\\times10^4\\ \\mathrm{Pa}$。他行走时单脚着地，对地面的压强约为",
+     "choices": [
+      "$0.6\\times10^4\\ \\mathrm{Pa}$",
+      "$1.2\\times10^4\\ \\mathrm{Pa}$",
+      "$4.8\\times10^4\\ \\mathrm{Pa}$",
+      "$2.4\\times10^4\\ \\mathrm{Pa}$"
+     ],
+     "answer": 3,
+     "explain": "行走时单脚着地，压力仍约等于重力，受力面积变为原来的一半，所以压强约变为 2 倍，是 $2.4\\times10^4\\ \\mathrm{Pa}$。选 $0.6\\times10^4\\ \\mathrm{Pa}$ 是把面积和压强的关系弄反了。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用小桌、砝码和海绵探究压力的作用效果，三次实验如图：甲只放小桌，乙在桌上加一个砝码，丙把同一小桌翻过来，放同样的砝码。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验通过什么来显示压力的作用效果？",
+       "choices": [
+        "小桌的重力",
+        "砝码的质量",
+        "海绵的凹陷程度",
+        "海绵的厚度"
+       ],
+       "answer": 2,
+       "explain": "凹陷越深，说明压力的作用效果越明显，这是转换法。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 比较甲、乙，可以得出：受力面积一定时",
+       "choices": [
+        "压力越大，作用效果越明显",
+        "压力越小，作用效果越明显",
+        "作用效果与压力无关"
+       ],
+       "answer": 0,
+       "explain": "甲、乙桌腿面积相同，乙压力大、凹陷深。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要得出“压力一定时，受力面积越小，作用效果越明显”，应比较",
+       "choices": [
+        "甲和乙",
+        "乙和丙",
+        "甲和丙"
+       ],
+       "answer": 1,
+       "explain": "乙、丙压力相同，受力面积不同。"
+      }
+     ],
+     "explain": "甲、乙受力面积相同，压力不同；乙、丙压力相同，受力面积不同，正好各控制一个变量。甲、丙两个量都不同，不能直接比较。物理学用压强 $p=F/S$ 来综合表示压力的作用效果。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 40 320 150\"><polyline points=\"10,118 10,158 102,158 102,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"10,118 30,118 34,126 38,126 42,118 70,118 74,126 78,126 82,118 102,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"126\" x2=\"36\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"76\" y1=\"126\" x2=\"76\" y2=\"92\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"29\" y=\"86\" width=\"54\" height=\"6\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"56\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"56\" y=\"151\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">海绵</text><polyline points=\"114,118 114,158 206,158 206,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"114,118 134,118 138,136 142,136 146,118 174,118 178,136 182,136 186,118 206,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"136\" x2=\"140\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"180\" y1=\"136\" x2=\"180\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"133\" y=\"96\" width=\"54\" height=\"6\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"149\" y=\"74\" width=\"22\" height=\"22\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"160\" y=\"151\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">海绵</text><polyline points=\"218,118 218,158 310,158 310,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"218,118 234,118 236,122 292,122 294,118 310,118\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"237\" y=\"116\" width=\"54\" height=\"6\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"244\" y1=\"116\" x2=\"244\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"284\" y1=\"116\" x2=\"284\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"3\"/><rect x=\"253\" y=\"94\" width=\"22\" height=\"22\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"264\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">丙</text><text x=\"264\" y=\"151\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">海绵</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "某雪地能承受的最大压强是 $3\\times10^4\\ \\mathrm{Pa}$。一辆总质量为 $3.6\\ \\mathrm{t}$ 的雪地车要在上面安全行驶，$g$ 取 $10\\ \\mathrm{N/kg}$，它的履带与雪地的总接触面积至少是 ____ m²",
+     "answer": "1.2",
+     "verify": "3600*10/(3*10^4)",
+     "explain": "雪地车对水平雪地的压力 $F=G=mg=3600\\times10=3.6\\times10^4$ N。由 $p=F/S$ 得 $S=\\dfrac{F}{p}=\\dfrac{3.6\\times10^4}{3\\times10^4}=1.2\\ \\mathrm{m^2}$。面积再小，压强就超过雪地的承受能力。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，一块质量均匀的长方体豆腐放在水平案板上，沿竖直虚线从正中间切开，拿走右边一半。左边豆腐对案板的压力和压强，与原来整块豆腐相比",
+     "choices": [
+      "压力减半，压强减半",
+      "压力减半，压强不变",
+      "压力不变，压强加倍",
+      "压力和压强都不变"
+     ],
+     "answer": 1,
+     "explain": "切去一半后，重力减半，压力减半；受力面积也减半，由 $p=F/S$，两者的比值不变，压强不变。均匀柱体对水平面的压强 $p=\\rho gh$，只看密度和高度，竖着切不改变高度。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 22 320 150\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"100\" y=\"60\" width=\"120\" height=\"90\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"48\" x2=\"160\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">左</text><text x=\"190\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">右</text><text x=\"160\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">沿虚线竖直切开</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个重 {G:d} N 的物体放在水平地面上，接触面积是 {S:d} m²，它对地面的压强是 ____ Pa",
+     "vars": {
+      "S": {
+       "choose": [
+        0.01,
+        0.02,
+        0.04,
+        0.05,
+        0.1
+       ]
+      },
+      "k": [
+       2,
+       40
+      ]
+     },
+     "let": {
+      "p": "k*100",
+      "G": "p*S"
+     },
+     "answer": "p",
+     "difficulty": 1,
+     "explain": "放在水平地面上，压力等于重力。$p=\\dfrac{ F}{ S}$，{G:d}÷{S:d}＝{p:d} Pa。"
+    },
+    {
+     "id": "t2",
+     "stem": "某地面能承受的最大压强是 {p:d} Pa。要在上面放一台重 {G:d} N 的机器，机器底座与地面的接触面积至少是 ____ m²",
+     "vars": {
+      "k": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "S": {
+       "choose": [
+        0.2,
+        0.25,
+        0.4,
+        0.5,
+        0.8,
+        1.2,
+        1.5
+       ]
+      }
+     },
+     "let": {
+      "p": "k*10000",
+      "G": "p*S"
+     },
+     "answer": "S",
+     "difficulty": 2,
+     "explain": "压力等于重力 {G:d} N。由 $p=\\dfrac{ F}{ S}$ 得 $S=\\dfrac{ F}{ p}$，{G:d}÷{p:d}＝{S:d} m²。"
+    },
+    {
+     "id": "t3",
+     "stem": "一个底面积为 {c:d} cm² 的花盆放在水平桌面上，总质量是 {m:d} kg，$g$ 取 $10\\ \\mathrm{N/kg}$。它对桌面的压强是 ____ Pa",
+     "vars": {
+      "c": {
+       "choose": [
+        100,
+        200,
+        250,
+        400,
+        500
+       ]
+      },
+      "m": [
+       1,
+       9
+      ]
+     },
+     "let": {
+      "S": "c/10000",
+      "G": "m*10",
+      "p": "G/S"
+     },
+     "answer": "p",
+     "difficulty": 2,
+     "explain": "压力 $F=mg$＝{G:d} N，面积 {c:d} cm²＝{S:d} m²，$p=\\dfrac{ F}{ S}$＝{p:d} Pa。面积一定要换成平方米。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b09p02",
+   "title": "液体的压强",
+   "prereq": [
+    "ph8b09p01"
+   ],
+   "keywords": [
+    "液体内部压强 特点 实验",
+    "液体压强 p=ρgh 计算",
+    "连通器 船闸"
+   ],
+   "lesson": "潜得越深，耳朵越疼；水坝总是修得上窄下宽。原因是液体内部有压强，而且越深越大。液体受重力又能流动，所以它对容器底、侧壁以及浸在里面的物体都有压强。\n\n用压强计可以找到规律：液体内部向各个方向都有压强；**同一深度处，向各个方向的压强相等**；深度越大，压强越大；同一深度处，密度大的液体压强大。\n\n计算公式是\n\n$$p=\\rho gh$$\n\n$\\rho$ 是液体密度（$\\mathrm{kg/m^3}$），$g$ 取 $9.8$ 或 $10\\ \\mathrm{N/kg}$，$h$ 是**深度**，指从自由液面竖直向下到该点的距离（$\\mathrm{m}$）。压强只由密度和深度决定，与液体有多重、容器什么形状无关。\n\n上端开口、下端连通的容器叫**连通器**。装同种液体且液体不流动时，各部分的液面总是相平的。茶壶、船闸、锅炉水位计都是连通器。\n\n**例** 水池深 $3\\ \\mathrm{m}$，池壁上有一点离池底 $1\\ \\mathrm{m}$，池水是满的。水对该点的压强多大？（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）\n\n**解** 深度要从水面往下量：$h=3\\ \\mathrm{m}-1\\ \\mathrm{m}=2\\ \\mathrm{m}$，不能用 $1\\ \\mathrm{m}$。$p=\\rho gh=1.0\\times10^3\\times10\\times2=2\\times10^4\\ \\mathrm{Pa}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：越深，压强越大",
+     "body": "拖动液体中的测量点上下移动，看压强的数值。你会看到：越往下，压强越大；深度变成 2 倍，压强也变成 2 倍；停在水面处，液体压强为零。再把液体密度调大，同一深度处的压强也变大。因为 $p=\\rho gh$，只有密度和深度两个量在起作用。结论：判断液体压强，只问两件事，是什么液体，离液面有多深。",
+     "explore": {
+      "kind": "pressure",
+      "mode": "liquid",
+      "rho": 1.0,
+      "h": 20
+     },
+     "check": {
+      "type": "choice",
+      "stem": "细试管和大水桶里都装了 $20\\ \\mathrm{cm}$ 深的水，水对它们底部的压强",
+      "choices": [
+       "水桶大",
+       "试管大",
+       "一样大",
+       "看谁的水多"
+      ],
+      "answer": 2,
+      "explain": "同种液体、相同深度，压强相等，与水的多少无关。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：深度从哪里量起",
+     "body": "题目：一口竖直的水井，水面到井底 $5\\ \\mathrm{m}$，在离井底 $2\\ \\mathrm{m}$ 处有一个传感器，求它受到水的压强。\n\n有同学写：“$h=2\\ \\mathrm{m}$，$p=\\rho gh=2\\times10^4\\ \\mathrm{Pa}$。”\n\n错在把“离井底的高度”当成深度。压强来自这一点**上方**液体的压力，所以深度要从液面往下量：$h=5-2=3\\ \\mathrm{m}$，$p=1.0\\times10^3\\times10\\times3=3\\times10^4\\ \\mathrm{Pa}$。\n\n类似的错误还有倾斜的管子：应该量**竖直**高度，不是沿管子的长度。\n\n避免的办法：先在图上找到自由液面，从该点竖直向上画到液面所在的水平线，这一段的长度才是 $h$。",
+     "check": {
+      "type": "fill",
+      "stem": "水箱中水深 $0.8\\ \\mathrm{m}$，侧壁上一个小孔离箱底 $0.3\\ \\mathrm{m}$。小孔处水的压强是 ____ Pa（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+      "answer": "5000",
+      "verify": "1.0*10^3*10*(0.8-0.3)",
+      "explain": "深度 $h=0.8-0.3=0.5$ m，$p=\\rho gh=5000$ Pa。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "公式 $p=\\rho gh$ 是怎么来的",
+     "body": "想知道水面下深度 $h$ 处的压强，就设想那里有一个水平放置、面积为 $S$ 的小平面，看它上方的液柱压得有多重。\n\n液柱体积：$V=Sh$。\n\n液柱质量：$m=\\rho V=\\rho Sh$。\n\n液柱对平面的压力等于它的重力：$F=mg=\\rho gSh$。\n\n平面受到的压强：$p=\\dfrac{F}{S}=\\dfrac{\\rho gSh}{S}=\\rho gh$。\n\n最后一步 $S$ 被约去了，所以压强与面积无关：粗的液柱虽然重，但分摊的面积也大。又因为同一深度处各个方向压强相等，这个结果对朝任何方向的面都成立。\n\n推导时设想的是直的液柱，但结果可以用于任何形状的容器，只要液体静止，深度按竖直方向量。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一名潜水员潜到湖面下 $20\\ \\mathrm{m}$ 深处，水对他的压强是 ____ Pa（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+     "answer": "200000",
+     "verify": "1.0*10^3*10*20",
+     "explain": "$p=\\rho gh=1.0\\times10^3\\times10\\times20=2\\times10^5$ Pa，即 200000 Pa。$h$ 是从液面竖直向下量的深度。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "把压强计的金属盒放在水中某一深度，只改变橡皮膜的朝向（上、下、侧面），U 形管两边的液面高度差不变。这说明",
+     "choices": [
+      "水的压强随深度增加而增大",
+      "水的密度越大，压强越大",
+      "只有朝下的橡皮膜受到压强",
+      "同一深度处，水向各个方向的压强相等"
+     ],
+     "answer": 3,
+     "explain": "深度和液体都没变，只改变了橡皮膜的朝向，高度差不变，说明在同一深度处，液体向各个方向的压强都相等。高度差反映的正是橡皮膜受到的压强。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "液体内部的压强随深度的增加而增大",
+      "液体只对容器底有压强，对容器侧壁没有压强",
+      "同一深度处，盐水产生的压强比水大",
+      "容器越粗、水越多，同一深度处水的压强越大"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "由 $p=\\rho gh$，液体压强只由液体密度和深度决定，与液体的多少、容器的粗细无关。液体有流动性，对侧壁也有压强，侧壁开孔水会喷出来就是证明。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，容器里装有水，$B$、$C$ 两点在同一水平线上。三点处水的压强的大小关系是",
+     "choices": [
+      "$p_A>p_B>p_C$",
+      "$p_A<p_B=p_C$",
+      "$p_A<p_C<p_B$",
+      "$p_A=p_B>p_C$"
+     ],
+     "answer": 1,
+     "explain": "深度是从**自由液面**竖直向下量到该点的距离。B、C 在同一水平线上，深度相同，压强相等；A 离液面最近，压强最小。C 点上方虽有容器壁，深度仍要算到左侧的液面。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><polygon points=\"60,70 110,70 110,130 250,130 250,172 60,172\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"60,24 60,172 250,172 250,130 110,130 110,24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"40\" x2=\"110\" y2=\"40\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><rect x=\"60\" y=\"40\" width=\"50\" height=\"30\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"60\" y1=\"40\" x2=\"110\" y2=\"40\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"84\" cy=\"78\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"96\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><circle cx=\"84\" cy=\"150\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"96\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><circle cx=\"220\" cy=\"150\" r=\"2.6\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"232\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"150\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水</text><line x1=\"142\" y1=\"56\" x2=\"112\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"0.8\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，水塔内水面比楼内某水龙头高 $18\\ \\mathrm{m}$。龙头关闭时，水对龙头处的压强是 ____ Pa（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+     "answer": "180000",
+     "verify": "1.0*10^3*10*18",
+     "explain": "水塔和水管连通，深度就是水面到龙头的竖直高度 18 m，与管子怎样拐弯无关。$p=\\rho gh=1.0\\times10^3\\times10\\times18=1.8\\times10^5$ Pa，即 180000 Pa。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"16\" y1=\"180\" x2=\"304\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"28\" width=\"50\" height=\"36\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"40\" width=\"50\" height=\"24\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"40\" y1=\"40\" x2=\"90\" y2=\"40\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><rect x=\"40\" y=\"28\" width=\"50\" height=\"36\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"48\" y1=\"64\" x2=\"40\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"64\" x2=\"90\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"65,64 65,190 190,190 190,145 206,145 206,151\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><rect x=\"180\" y=\"75\" width=\"80\" height=\"105\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"110\" x2=\"260\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"232\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">龙头</text><line x1=\"94\" y1=\"40\" x2=\"296\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"210\" y1=\"145\" x2=\"300\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"284\" y1=\"76\" x2=\"284\" y2=\"51\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"284,42 288,51 280,51\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"284\" y1=\"106\" x2=\"284\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"284,143 280,134 288,134\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"286\" y=\"96\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">18 m</text><text x=\"65\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">水塔</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列设备中，利用**连通器**原理工作的有",
+     "choices": [
+      "注射器",
+      "带壶嘴的茶壶",
+      "三峡船闸",
+      "锅炉的水位计"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ],
+     "explain": "上端开口、下端连通的容器叫连通器，里面装同种液体且液体不流动时，各部分液面相平。茶壶的壶嘴与壶身、船闸的闸室与上下游、水位计与锅炉都是连通器。注射器靠活塞改变内部气压来工作。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "载人深潜器下潜到 $1.0\\times10^4\\ \\mathrm{m}$ 深处，海水密度取 $1.03\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。海水对外壳每 $1\\ \\mathrm{cm^2}$ 面积的压力是 ____ N",
+     "answer": "10300",
+     "verify": "1.03*10^3*10*1.0*10^4*10^-4",
+     "explain": "先求压强：$p=\\rho gh=1.03\\times10^3\\times10\\times10^4=1.03\\times10^8$ Pa。再求压力：$F=pS=1.03\\times10^8\\times10^{-4}=10300$ N，相当于一平方厘米上压着约 1 吨的物体。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用压强计探究液体内部的压强，三次实验情况如图（乙、丙的金属盒深度相同）。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验前用手轻按橡皮膜，发现 U 形管两边液面高度差几乎不变，原因可能是",
+       "choices": [
+        "U 形管里的水太多",
+        "橡皮膜太薄",
+        "橡皮管或接口处漏气",
+        "金属盒太重"
+       ],
+       "answer": 2,
+       "explain": "按压时管内气体被压缩，液面应有明显变化；几乎不变说明装置漏气。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 比较甲、乙，可得：同种液体中，液体压强随深度的增加而",
+       "choices": [
+        "增大",
+        "减小",
+        "不变"
+       ],
+       "answer": 0,
+       "explain": "乙更深，高度差更大。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要研究液体压强与液体密度的关系，应比较",
+       "choices": [
+        "甲和乙",
+        "甲和丙",
+        "乙和丙"
+       ],
+       "answer": 2,
+       "explain": "乙、丙深度相同，液体不同。"
+      }
+     ],
+     "explain": "U 形管两边液面的高度差反映橡皮膜受到的压强大小。甲、乙液体相同、深度不同；乙、丙深度相同、液体不同，盐水密度大，压强也大。甲、丙两个量都不同，不能直接比较。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 24 320 170\"><rect x=\"8\" y=\"88\" width=\"62\" height=\"74\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"8\" y1=\"88\" x2=\"70\" y2=\"88\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"4,72 8,76 8,162 70,162 70,76 74,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"32\" y1=\"106\" x2=\"48\" y2=\"106\" stroke=\"#1d2320\" stroke-width=\"3\"/><polyline points=\"40,106 40,40 82,40 82,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M82 60 V139 a7 7 0 0 0 14 0 V60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M82 118 V139 a7 7 0 0 0 14 0 V102\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"3.4\"/><text x=\"39\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">甲：水</text><rect x=\"112\" y=\"88\" width=\"62\" height=\"74\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"112\" y1=\"88\" x2=\"174\" y2=\"88\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"108,72 112,76 112,162 174,162 174,76 178,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"136\" y1=\"136\" x2=\"152\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"3\"/><polyline points=\"144,136 144,40 186,40 186,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M186 60 V139 a7 7 0 0 0 14 0 V60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M186 131 V139 a7 7 0 0 0 14 0 V89\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"3.4\"/><text x=\"143\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">乙：水</text><rect x=\"216\" y=\"88\" width=\"62\" height=\"74\" fill=\"#e8dcc0\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"216\" y1=\"88\" x2=\"278\" y2=\"88\" stroke=\"#2f6fb0\" stroke-width=\"1.2\"/><polyline points=\"212,72 216,76 216,162 278,162 278,76 282,72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"136\" x2=\"256\" y2=\"136\" stroke=\"#1d2320\" stroke-width=\"3\"/><polyline points=\"248,136 248,40 290,40 290,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M290 60 V139 a7 7 0 0 0 14 0 V60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\"/><path d=\"M290 135 V139 a7 7 0 0 0 14 0 V85\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"3.4\"/><text x=\"247\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">丙：盐水</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，一个重 $2\\ \\mathrm{N}$、底面积为 $100\\ \\mathrm{cm^2}$ 的敞口容器放在水平桌面上，内装 $3\\ \\mathrm{kg}$ 水，水深 $20\\ \\mathrm{cm}$（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 水对容器底的压力是 ____ N",
+       "answer": "20",
+       "verify": "1.0*10^3*10*0.2*0.01",
+       "explain": "先用 $p=\\rho gh$ 求压强 2000 Pa，再用 $F=pS$ 得 20 N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 容器对桌面的压强是 ____ Pa",
+       "answer": "3200",
+       "verify": "(3*10+2)/0.01",
+       "explain": "压力等于水和容器的总重力 32 N，除以 $0.01\\ \\mathrm{m^2}$ 得 3200 Pa。"
+      }
+     ],
+     "explain": "液体对容器底：先算压强 $p=\\rho gh=2000$ Pa，再算压力 $F=pS=20$ N，它小于水重 30 N，因为一部分水压在了倾斜的侧壁上。容器对桌面：先算压力 $F=G_{总}=32$ N，再算压强 3200 Pa。两种问题的顺序相反，不能混用。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><polygon points=\"139.6,60 220.4,60 208,160 152,160\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"139.6\" y1=\"60\" x2=\"220.4\" y2=\"60\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><polyline points=\"136,30 152,160 208,160 224,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"162\" x2=\"300\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"60\" x2=\"137\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"78\" y1=\"100\" x2=\"78\" y2=\"71\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"78,62 82,71 74,71\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"78\" y1=\"122\" x2=\"78\" y2=\"151\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"78,160 74,151 82,151\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"74\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">20 cm</text><text x=\"180\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">水3 kg</text><text x=\"180\" y=\"182\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">底面积 100 cm²</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图，容器用隔板分成两部分，隔板下部有一个用橡皮膜封住的圆孔。左侧装水，右侧装液体乙，两侧液面相平时，橡皮膜向左凸出。由此可知液体乙的密度",
+     "choices": [
+      "大于水的密度",
+      "小于水的密度",
+      "等于水的密度",
+      "条件不足，无法判断"
+     ],
+     "answer": 0,
+     "explain": "橡皮膜向左凸，说明右侧液体乙对它的压强大于左侧的水。两侧液面相平，橡皮膜处的深度相同，由 $p=\\rho gh$，压强大的一侧密度大，所以乙的密度大于水。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 150\"><rect x=\"60\" y=\"56\" width=\"99\" height=\"104\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"159\" y=\"56\" width=\"101\" height=\"104\" fill=\"#e8dcc0\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"60\" y1=\"56\" x2=\"158\" y2=\"56\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><line x1=\"162\" y1=\"56\" x2=\"260\" y2=\"56\" stroke=\"#8a6d1f\" stroke-width=\"1.4\"/><polyline points=\"60,30 60,160 260,160 260,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"116\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"3\"/><path d=\"M160 116 Q142 128 160 140\" fill=\"#e8dcc0\" stroke=\"#b3261e\" stroke-width=\"1.8\"/><text x=\"106\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水</text><text x=\"212\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">液体乙</text><text x=\"226\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">橡皮膜</text><line x1=\"202\" y1=\"130\" x2=\"156\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"0.8\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。水面下 {h:d} m 深处，水的压强是 ____ Pa",
+     "vars": {
+      "k": [
+       2,
+       60
+      ]
+     },
+     "let": {
+      "h": "k/10",
+      "p": "k*1000"
+     },
+     "answer": "p",
+     "difficulty": 1,
+     "explain": "$p=\\rho gh$，1000×10×{h:d}＝{p:d} Pa。"
+    },
+    {
+     "id": "t2",
+     "stem": "测得某处水的压强是 {p:d} Pa，水的密度是 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$，该处的深度是 ____ m",
+     "vars": {
+      "k": [
+       3,
+       80
+      ]
+     },
+     "let": {
+      "h": "k/2",
+      "p": "k*5000"
+     },
+     "answer": "h",
+     "difficulty": 2,
+     "explain": "由 $p=\\rho gh$ 得 $h=\\dfrac{ p}{\\rho g}$，{p:d}÷10000＝{h:d} m。"
+    },
+    {
+     "id": "t3",
+     "stem": "水箱里水深 {H:d} cm，侧壁上有一个面积为 {S:d} cm² 的塞子，塞子中心离箱底 {a:d} cm。按塞子中心处的压强计算，水对塞子的压力约是 ____ N（水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$）",
+     "vars": {
+      "b": [
+       2,
+       9
+      ],
+      "a": [
+       5,
+       30
+      ],
+      "S": {
+       "choose": [
+        2,
+        4,
+        5,
+        10
+       ]
+      }
+     },
+     "let": {
+      "h": "b*10",
+      "H": "h+a",
+      "p": "h*100",
+      "F": "p*S/10000"
+     },
+     "answer": "F",
+     "difficulty": 3,
+     "explain": "深度从水面往下量：{H:d}−{a:d}＝{h:d} cm。$p=\\rho gh$＝{p:d} Pa，$F=pS$，面积 {S:d} cm² 要换成平方米，得 {F:d} N。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b09p03",
+   "title": "大气压强",
+   "prereq": [
+    "ph8b09p01",
+    "ph8b09p02"
+   ],
+   "keywords": [
+    "大气压强 马德堡半球 覆杯实验",
+    "托里拆利实验 标准大气压",
+    "大气压与海拔 沸点"
+   ],
+   "lesson": "我们生活在厚厚的大气层底部。空气受重力、能流动，所以对浸在其中的物体有压强，叫**大气压强**，简称大气压。它向各个方向都有。\n\n**证明它存在**：马德堡半球实验中，抽去空气的两个半球要用十六匹马才能拉开；杯子装满水、盖上纸片倒过来，纸片不掉。\n\n**测出它的大小**：托里拆利把一端封闭、灌满水银的玻璃管倒立在水银槽里，管内水银面降到比槽内水银面高约 $760\\ \\mathrm{mm}$ 处就不再下降。管内上方是真空，是大气压托住了这段水银柱，所以两者压强相等：\n\n$$p_0=\\rho gh=13.6\\times10^3\\times9.8\\times0.76\\ \\mathrm{Pa}\\approx1.013\\times10^5\\ \\mathrm{Pa}$$\n\n这叫**标准大气压**，粗略计算取 $10^5\\ \\mathrm{Pa}$。$h$ 指管内外水银面的**竖直高度差**，与管的粗细、倾斜都无关。\n\n**变化规律**：海拔越高，大气压越小；气压越低，水的沸点越低，所以高原上要用高压锅。\n\n**例** 一个吸盘压紧在光滑的竖直玻璃上，内部可看成真空，有效面积是 $20\\ \\mathrm{cm^2}$，大气压取 $1.0\\times10^5\\ \\mathrm{Pa}$。大气对它的压力多大？\n\n**解** $S=20\\ \\mathrm{cm^2}=2\\times10^{-3}\\ \\mathrm{m^2}$，$F=pS=1.0\\times10^5\\times2\\times10^{-3}=200\\ \\mathrm{N}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：越往高处，气压越低",
+     "body": "图像的横轴是海拔（$\\mathrm{km}$），纵轴是大气压（$\\mathrm{kPa}$）。沿着图线移动，读几个位置：海平面约 $101\\ \\mathrm{kPa}$，海拔 $3\\ \\mathrm{km}$ 处约 $70\\ \\mathrm{kPa}$，接近 $9\\ \\mathrm{km}$ 的高峰上只剩约三分之一。你会看到图线一直下降，但越往高处降得越慢。再拖动滑块 $p$ 改变海平面的气压，模拟阴晴天气变化，整条线会一起升降一点。因为大气压来自上方空气的重力，爬得越高，头顶的空气越少，也越稀薄。结论：大气压随海拔的升高而减小。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "p*0.885^x"
+       }
+      ],
+      "params": {
+       "p": [
+        98,
+        104,
+        1,
+        101
+       ]
+      },
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       110
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把一包密封的薯片从平原带到高原，包装袋鼓了起来，这是因为",
+      "choices": [
+       "袋内空气变多了",
+       "外界气压变小了",
+       "袋内温度升高了",
+       "袋内气压变为零"
+      ],
+      "answer": 1,
+      "explain": "高原外界气压小，袋内气压大于外界气压，袋子就向外鼓。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：饮料是“吸”上来的？",
+     "body": "有同学解释用吸管喝饮料：“嘴有吸力，把饮料吸上来了。”\n\n如果真是嘴的吸力，那么把瓶口密封、只留一根吸管穿过，应该照样能一直喝。试一试就知道，喝几口就再也喝不上来了。\n\n错在没有找到施力物体。嘴做的事，只是把管内的空气吸走一些，使管内气压变小。饮料瓶里液面上方的大气压没有变，它大于管内的气压，就把饮料**压**进了管子。瓶口密封以后，瓶内气压越来越低，压不动了，自然喝不到。\n\n避免的办法：凡是说到“吸”，就改成“哪里气压变小了，外面的大气压把什么压了过去”。",
+     "check": {
+      "type": "choice",
+      "stem": "用吸尘器清扫地面，灰尘进入吸尘器的直接原因是",
+      "choices": [
+       "机器对灰尘有吸引力",
+       "机器内部气压比外面大",
+       "灰尘受到的重力变小",
+       "外面的大气压比机器内部大"
+      ],
+      "answer": 3,
+      "explain": "风机使机器内部气压变小，外界大气压较大，把空气连同灰尘压进机器。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "为什么水银柱停在 760 mm",
+     "body": "玻璃管灌满水银倒立在槽中，松开手指，水银面下降到一定高度就停住。取与槽内水银面**同一高度**的管内那一层来分析。\n\n从上面看，这一层受到管内水银柱的压强 $p_1=\\rho gh$（水银柱上方是真空，没有气压）。\n\n从下面看，大气压 $p_0$ 压在槽内水银面上，通过水银传到管口，向上托住这一层。\n\n水银静止时，两边相等：$p_0=\\rho gh$。\n\n把水银的密度 $13.6\\times10^3\\ \\mathrm{kg/m^3}$、$h=0.76\\ \\mathrm{m}$ 代入，得约 $1.013\\times10^5\\ \\mathrm{Pa}$。\n\n式子里没有管的横截面积，所以粗管细管结果一样。换成水，密度小到约十三分之一，水柱要高约 $10.3\\ \\mathrm{m}$，相当于三层楼，所以实验用水银而不用水。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "历史上第一次比较准确地**测出**大气压强数值的实验是",
+     "choices": [
+      "马德堡半球实验",
+      "帕斯卡裂桶实验",
+      "托里拆利实验",
+      "覆杯实验"
+     ],
+     "answer": 2,
+     "explain": "托里拆利用水银柱测出了大气压的数值。马德堡半球实验和覆杯实验证明大气压存在，但没有测出准确数值；裂桶实验说明液体压强与深度有关。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "大气压是由于空气受重力且有流动性而产生的",
+      "大气压只向下压，不会向上压",
+      "海拔越高，大气压越小",
+      "用吸管喝饮料，是大气压把饮料压进嘴里的"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "空气能流动，所以大气向各个方向都有压强，覆杯实验中就是大气向上托住了纸片。越高处空气越稀薄，气压越小。吸管里气压减小后，外界大气压把饮料压上来。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "大气压取 $1.0\\times10^5\\ \\mathrm{Pa}$，一张面积为 $0.5\\ \\mathrm{m^2}$ 的课桌，桌面上表面受到的大气压力是 ____ N",
+     "answer": "50000",
+     "verify": "1.0*10^5*0.5",
+     "explain": "$F=pS=1.0\\times10^5\\times0.5=5\\times10^4$ N，即 50000 N。桌子没有被压垮，是因为桌面下表面也受到几乎同样大的向上的大气压力。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "做托里拆利实验时玻璃管放斜了，测量情况如图，管内水银面上方是真空。当时的大气压等于 ____ mm 高水银柱产生的压强",
+     "answer": "750",
+     "verify": "750",
+     "explain": "大气压支持的是管内外水银面的**竖直高度差**，图中是 750 mm。820 mm 是沿管子量的长度，管子倾斜时它会变长，但竖直高度差不变。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><rect x=\"60\" y=\"160\" width=\"130\" height=\"26\" fill=\"#c9ccd0\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"60\" y1=\"160\" x2=\"190\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polyline points=\"60,146 60,186 190,186 190,146\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"108.9,170.4 159.9,55 173,55 119.8,175.2\" fill=\"#c9ccd0\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><polyline points=\"108.9,170.4 173.1,25.1 184,30 119.8,175.2\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"180.4\" y1=\"55\" x2=\"286\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"192\" y1=\"160\" x2=\"286\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\"/><line x1=\"256\" y1=\"96\" x2=\"256\" y2=\"66\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"256,57 260,66 252,66\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"256\" y1=\"116\" x2=\"256\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"256,158 252,149 260,149\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"258\" y=\"111\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">750 mm</text><line x1=\"107.2\" y1=\"154.3\" x2=\"96.2\" y2=\"149.5\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><line x1=\"157.3\" y1=\"51\" x2=\"142.6\" y2=\"44.5\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><line x1=\"126.5\" y1=\"95.8\" x2=\"144.5\" y2=\"55.1\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"148.1,46.9 148.1,56.8 140.8,53.5\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"123.3\" y1=\"103.1\" x2=\"105.3\" y2=\"143.7\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"101.7,151.9 101.7,142.1 109,145.3\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"86\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">820 mm</text><text x=\"212\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">真空</text><line x1=\"196\" y1=\"32\" x2=\"176.7\" y2=\"38.5\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><text x=\"166\" y=\"179\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">水银</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "大气压取 $1.0\\times10^5\\ \\mathrm{Pa}$，水的密度为 $1.0\\times10^3\\ \\mathrm{kg/m^3}$，$g$ 取 $10\\ \\mathrm{N/kg}$。靠大气压把水从井里压上来的抽水机，最多能把水提升 ____ m",
+     "answer": "10",
+     "verify": "1.0*10^5/(1.0*10^3*10)",
+     "explain": "水柱产生的压强最多等于大气压：$\\rho gh=p_0$，$h=\\dfrac{p_0}{\\rho g}=\\dfrac{1.0\\times10^5}{1.0\\times10^3\\times10}=10$ m。超过 10 m 的深井，要把水泵放到井下，用压水的办法。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列现象中，利用大气压工作或由大气压造成的有",
+     "choices": [
+      "吸盘紧贴在光滑瓷砖上",
+      "钢笔吸墨水",
+      "用注射器把药液推入肌肉",
+      "把真空包装袋剪开后，袋子鼓起来变松"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "吸盘和真空袋内气压很小，外界大气压把它们压紧，剪开后空气进入，内外气压相等，袋子就松了。钢笔吸墨水是大气压把墨水压进笔囊。推注射器是靠手的推力，不是靠大气压。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "在海拔约 $4500\\ \\mathrm{m}$ 的高原上，用普通敞口锅煮面条，水沸腾了很久面条仍不熟。主要原因是",
+     "choices": [
+      "高原气温低，水烧不开",
+      "高原气压低，水的沸点低",
+      "高原气压高，水的沸点高",
+      "高原空气稀薄，火焰温度高"
+     ],
+     "answer": 1,
+     "explain": "液体的沸点随气压减小而降低。海拔高的地方气压低，水在八十多摄氏度就沸腾，继续加热温度也不再升高，所以食物不易煮熟。高压锅密封加热，增大锅内气压，提高沸点。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用注射器估测大气压：把活塞推到底端排尽空气，用橡皮帽封住小孔，水平缓慢地拉活塞，刚拉动时拉力为 $4.9\\ \\mathrm{N}$。注射器的刻度如图，$2\\ \\mathrm{mL}$ 刻度部分的长度是 $4\\ \\mathrm{cm}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 活塞的横截面积是 ____ cm²",
+       "answer": "0.5",
+       "verify": "2/4",
+       "explain": "$S=V/L=2\\ \\mathrm{cm^3}\\div4\\ \\mathrm{cm}=0.5\\ \\mathrm{cm^2}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 不计活塞与筒壁的摩擦，测得的大气压是 ____ Pa",
+       "answer": "98000",
+       "verify": "4.9/(0.5*10^-4)",
+       "explain": "$p=F/S=4.9\\div(0.5\\times10^{-4})=9.8\\times10^4$ Pa，即 98000 Pa。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 如果筒内的空气没有排尽，测得的大气压会",
+       "choices": [
+        "偏大",
+        "偏小",
+        "不变"
+       ],
+       "answer": 1,
+       "explain": "筒内残留空气也会向外推活塞，拉动所需的拉力变小，测量值偏小。"
+      }
+     ],
+     "explain": "活塞刚拉动时，拉力与大气压力平衡，$F=pS$。面积由容积除以长度得到，$1\\ \\mathrm{mL}=1\\ \\mathrm{cm^3}$。没排尽空气使拉力偏小、结果偏小；活塞与筒壁的摩擦则会使拉力偏大、结果偏大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 24 320 130\"><rect x=\"90\" y=\"50\" width=\"130\" height=\"68\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"78\" y=\"79\" width=\"12\" height=\"12\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"70\" y=\"77\" width=\"8\" height=\"16\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"50\" x2=\"110\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"130\" y1=\"50\" x2=\"130\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"50\" x2=\"140\" y2=\"61\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"50\" x2=\"160\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190\" y1=\"50\" x2=\"190\" y2=\"61\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"140\" y=\"73\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"190\" y=\"73\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1d2320\">2 mL</text><rect x=\"91\" y=\"52\" width=\"10\" height=\"64\" fill=\"#d9d9d2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"101\" y1=\"88\" x2=\"252\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"4\"/><line x1=\"252\" y1=\"72\" x2=\"252\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"4\"/><line x1=\"254\" y1=\"88\" x2=\"295\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"304,88 295,92 295,84\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"284\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">拉力</text><text x=\"52\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">橡皮帽</text><text x=\"112\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">活塞</text><line x1=\"108\" y1=\"134\" x2=\"98\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"34\" x2=\"90\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><line x1=\"190\" y1=\"34\" x2=\"190\" y2=\"46\" stroke=\"#1d2320\" stroke-width=\"0.8\"/><line x1=\"158\" y1=\"40\" x2=\"179\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"188,40 179,44 179,36\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"122\" y1=\"40\" x2=\"101\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><polygon points=\"92,40 101,36 101,44\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"140\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">4 cm</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "在海拔 $2000\\ \\mathrm{m}$ 以内，大约每升高 $12\\ \\mathrm{m}$，大气压减小 $1\\ \\mathrm{mm}$ 高水银柱。登山者在山脚测得气压为 $755\\ \\mathrm{mm}$ 高水银柱，到山顶时是 $680\\ \\mathrm{mm}$ 高水银柱。山顶比山脚高约 ____ m",
+     "answer": "900",
+     "verify": "(755-680)*12",
+     "explain": "气压减小了 $755-680=75$ mm 高水银柱，每减小 1 mm 对应升高 12 m，所以高度差约 $75\\times12=900$ m。登山表里的高度计就是这样由气压换算出高度的。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "做托里拆利实验时，下列哪种情况会使测得的大气压**偏小**？",
+     "choices": [
+      "换用更粗的玻璃管",
+      "玻璃管上端混进了少量空气",
+      "往水银槽里再加一些水银",
+      "把玻璃管再向上提一点，管口不离开水银"
+     ],
+     "answer": 1,
+     "explain": "混进管内的空气也有压强，会把水银柱向下压，使水银柱高度偏小。管的粗细、槽中水银多少、管子稍微上提，都不影响管内外水银面的竖直高度差。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "大气压取 $1.0\\times10^5\\ \\mathrm{Pa}$，一块面积为 {S:d} m² 的玻璃，它的一个表面受到的大气压力是 ____ N",
+     "vars": {
+      "k": [
+       2,
+       40
+      ]
+     },
+     "let": {
+      "S": "k/20",
+      "F": "k*5000"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "$F=pS$，100000×{S:d}＝{F:d} N。另一面也受到几乎同样大的压力，所以玻璃不会被压破。"
+    },
+    {
+     "id": "t2",
+     "stem": "一个吸盘内部可看成真空，大气压取 $1.0\\times10^5\\ \\mathrm{Pa}$。要在水平天花板上吸住总重 {F:d} N 的物体，吸盘的有效面积至少是 ____ cm²",
+     "vars": {
+      "k": [
+       2,
+       40
+      ]
+     },
+     "let": {
+      "F": "k*10"
+     },
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "大气压力至少等于物重：$S=\\dfrac{ F}{ p}$，{F:d}÷100000 得到以 m² 为单位的面积，再乘 10000 换成 cm²，是 {k:d} cm²。"
+    },
+    {
+     "id": "t3",
+     "stem": "在海拔不太高的地方，大约每升高 12 m，大气压减小 1 mm 高水银柱。山脚气压是 {a:d} mm 高水银柱，某处比山脚高 {h:d} m，该处气压约是 ____ mm 高水银柱",
+     "vars": {
+      "a": [
+       740,
+       760
+      ],
+      "k": [
+       5,
+       90
+      ]
+     },
+     "let": {
+      "h": "12*k",
+      "r": "a-k"
+     },
+     "answer": "r",
+     "difficulty": 2,
+     "explain": "升高 {h:d} m，气压减小 {h:d}÷12＝{k:d} mm 高水银柱，所以是 {a:d}−{k:d}＝{r:d} mm 高水银柱。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b09p04",
+   "title": "流体压强与流速",
+   "prereq": [
+    "ph8b09p01",
+    "ph8b09p03"
+   ],
+   "keywords": [
+    "流体压强与流速的关系",
+    "飞机升力 机翼",
+    "流速大压强小 现象解释"
+   ],
+   "lesson": "几十吨重的飞机为什么能停在空中不掉？候车时为什么要站在安全线外？答案是同一条规律。\n\n液体和气体都能流动，统称**流体**。实验表明：**流体在流速大的位置压强小，在流速小的位置压强大。**\n\n用它解释现象，关键是找出两侧的流速差别，步骤是：哪一侧流速大 → 这一侧压强小 → 两侧有压强差 → 物体被推向压强小的一侧。\n\n**机翼的升力**：机翼上方气流的流速大、压强小，下方流速小、压强大，上下表面的压力差就是升力。若压强差为 $\\Delta p$，有效面积为 $S$，升力 $F=\\Delta p\\,S$。\n\n**怎样判断哪里流速大**：通道窄的地方流速大；水管细处流速大；风吹过凸起的表面时，凸起处流速大；快速运动的物体旁边，空气被带动，流速大。\n\n生活中的例子很多：两船不能近距离并行；大风能掀起屋顶；向两张纸中间吹气，纸反而靠拢。\n\n**例** 一架飞机水平匀速飞行，总重 $6\\times10^5\\ \\mathrm{N}$，机翼有效面积 $120\\ \\mathrm{m^2}$。机翼上下表面的压强差多大？\n\n**解** 水平匀速飞行时竖直方向受力平衡，升力 $F=G=6\\times10^5\\ \\mathrm{N}$。由 $F=\\Delta p\\,S$ 得 $\\Delta p=\\dfrac{F}{S}=\\dfrac{6\\times10^5}{120}=5000\\ \\mathrm{Pa}$，不过是大气压的二十分之一。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：风速越大，压强降得越多",
+     "body": "图像的横轴是空气流速（$\\mathrm{m/s}$），纵轴是这里的压强比静止空气低多少（$\\mathrm{Pa}$，用负数表示降低）。沿图线向右移动，你会看到：流速 $10\\ \\mathrm{m/s}$ 时只低约 $60\\ \\mathrm{Pa}$，$20\\ \\mathrm{m/s}$ 时低约 $240\\ \\mathrm{Pa}$，流速越大，降得越快。再拖动滑块减小空气密度 $r$，模拟高空，降低的幅度变小。因为流速变大时，这里的压强就变小，流速差越大，两侧的压强差越大。结论：流速大的位置压强小。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "-0.5*r*x^2"
+       }
+      ],
+      "params": {
+       "r": [
+        0.6,
+        1.2,
+        0.1,
+        1.2
+       ]
+      },
+      "x": [
+       0,
+       40
+      ],
+      "y": [
+       -1000,
+       100
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "台风吹过屋顶时，屋顶上方的压强比室内",
+      "choices": [
+       "大",
+       "小",
+       "一样大",
+       "时大时小"
+      ],
+      "answer": 1,
+      "explain": "屋顶上方空气流速大、压强小，室内空气几乎不动、压强大，屋顶可能被向上掀起。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：吹气能把纸吹开？",
+     "body": "题目：两张纸平行下垂，向中间吹气，纸怎样运动？\n\n有同学答：“气往中间冲，把纸向两边推开。”\n\n拿两张纸试一下，结果正相反，它们会贴到一起。\n\n错在只想到“气有冲力”，却没有看气流的方向。气流是**沿着**纸面流过去的，不是正对着纸面冲。中间的空气流速大，压强变小；两张纸外侧的空气几乎不动，压强较大，就把纸向中间压。\n\n什么时候风能推开东西？风**正对**着表面吹的时候，比如吹动风车、推开门，那是空气撞击表面的作用。\n\n避免的办法：先画出气流方向。平行于表面流过，用“流速大压强小”；垂直吹向表面，才说“推”。",
+     "check": {
+      "type": "choice",
+      "stem": "把纸条的一端贴在下唇下方，纸条自然下垂。沿水平方向从纸条**上方**用力吹气，纸条会",
+      "choices": [
+       "被吹得更低",
+       "向上飘起",
+       "保持不动",
+       "左右摆动"
+      ],
+      "answer": 1,
+      "explain": "纸条上方空气流速大、压强小，下方压强大，把纸条向上托起。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "四步解释流体现象",
+     "body": "**第一步，找两侧。**先说清比较的是哪两个位置，例如人的前侧（靠近列车）和后侧。\n\n**第二步，比流速。**通道窄处、管子细处、凸起处、快速运动的物体旁边，流速大。列车带动空气，前侧流速大。\n\n**第三步，比压强。**流速大的压强小，所以前侧压强小，后侧压强大。\n\n**第四步，说结果。**压强差把物体推向压强小的一侧，人会被推向列车。\n\n最小的例子：汽车高速行驶，开着天窗，车内空气会怎样流动？比较车顶外和车内，车顶外流速大、压强小，车内压强大，所以空气从天窗向外流，这就是天窗换气的道理。\n\n答题时四步都写出来，不能只写“因为流速大压强小”。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "在气体和液体中，流速与压强的关系是",
+     "choices": [
+      "流速越大的位置，压强越大",
+      "流速与压强没有关系",
+      "流速越小的位置，压强越小",
+      "流速越大的位置，压强越小"
+     ],
+     "answer": 3,
+     "explain": "液体和气体统称流体。大量实验表明，流体中流速越大的位置压强越小，流速越小的位置压强越大。这条规律对气体和液体都成立。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "高铁站台上画有安全线，要求候车的人站在线外。这是因为列车驶过时，车身附近的空气",
+     "choices": [
+      "流速大，压强小",
+      "流速大，压强大",
+      "流速小，压强小",
+      "流速小，压强大"
+     ],
+     "answer": 0,
+     "explain": "列车带动附近空气快速流动，靠近列车的一侧流速大、压强小，人身后的空气流速小、压强大，压强差会把人推向列车，非常危险。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "空气和水都是流体",
+      "两张平行下垂的纸，向中间吹气，纸会向两边分开",
+      "大风平行吹过开着的窗户时，窗帘会被压向窗外",
+      "同一根水管中，水流过细处时流速比粗处大"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      true
+     ],
+     "explain": "向两张纸中间吹气，中间空气流速大、压强小，外侧大气压把两张纸压得靠拢。窗外的风平行吹过，流速大、压强小，室内空气把窗帘压向窗外。水管各处流量相同，细的地方流得更快。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "飞机机翼的横截面如图，上表面凸、下表面较平，气流从前方吹来。机翼获得升力的原因是",
+     "choices": [
+      "上方空气流速小、压强大",
+      "空气对机翼有浮力作用",
+      "上方空气流速大、压强小",
+      "下方空气流速大、压强大"
+     ],
+     "answer": 2,
+     "explain": "气流经过机翼上方时流速较大，压强较小；下方流速较小，压强较大。上下表面的压强差产生向上的压力差，这就是升力。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 140\"><path d=\"M70 112 C74 78 130 66 176 78 C216 88 246 102 264 112 Z\" fill=\"#eceae2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M24 96 C60 90 74 58 130 52 C190 48 240 78 304 92\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"296\" y1=\"90\" x2=\"297.3\" y2=\"90.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"306,92.5 296.3,94.2 298.2,86.4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"24\" y1=\"128\" x2=\"298\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"290\" y1=\"128\" x2=\"297\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"306,128 297,132 297,124\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><path d=\"M24 74 C70 68 90 38 140 34 C196 32 244 58 304 70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"296\" y1=\"68\" x2=\"297.3\" y2=\"68.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"306,70.5 296.3,72.2 298.2,64.4\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"24\" y1=\"144\" x2=\"298\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"290\" y1=\"144\" x2=\"297\" y2=\"144\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"306,144 297,148 297,140\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"160\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">机翼</text><text x=\"38\" y=\"114\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">气流</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，水在粗细不同的水平管中稳定地向右流动，$A$ 处粗、$B$ 处细，两处上方各接一根竖直细管。乙管中水面比甲管低，说明",
+     "choices": [
+      "$B$ 处流速大，压强小",
+      "$B$ 处流速大，压强大",
+      "$B$ 处流速小，压强小",
+      "$B$ 处流速小，压强大"
+     ],
+     "answer": 0,
+     "explain": "相同时间内流过 A、B 两处的水一样多，B 处细，所以流速大。竖直管中水面的高低反映下方水的压强大小，乙管水面低，说明 B 处压强小。流速大处压强小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 20 320 170\"><polygon points=\"30,120 120,120 150,134 210,134 240,120 300,120 300,176 240,176 210,162 150,162 120,176 30,176\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"71\" y=\"58\" width=\"12\" height=\"63\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><rect x=\"174\" y=\"96\" width=\"12\" height=\"39\" fill=\"#cfe3f2\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"30,120 71,120 71,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"83,30 83,120 120,120 150,134 174,134 174,30\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"186,30 186,134 210,134 240,120 300,120\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"30,176 120,176 150,162 210,162 240,176 300,176\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"71\" y1=\"58\" x2=\"83\" y2=\"58\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><line x1=\"174\" y1=\"96\" x2=\"186\" y2=\"96\" stroke=\"#2f6fb0\" stroke-width=\"1.4\"/><line x1=\"36\" y1=\"148\" x2=\"55\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"64,148 55,152 55,144\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"78\" y=\"153\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"180\" y=\"153\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"256\" y1=\"148\" x2=\"279\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"288,148 279,152 279,144\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"56\" y=\"76\" font-size=\"13\" text-anchor=\"end\" fill=\"#1d2320\">甲管</text><text x=\"194\" y=\"76\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">乙管</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）下列现象中，主要由“流速大的位置压强小”引起的有",
+     "choices": [
+      "足球运动员踢出的旋转球在空中拐弯",
+      "大风从屋顶掠过，把屋顶的瓦片掀起",
+      "用抽气机抽气后，马德堡半球很难拉开",
+      "乒乓球放在倒扣的漏斗里，从管口用力向下吹气，球不掉下来"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "旋转的球两侧空气流速不同，产生压强差，使球拐弯；大风吹过屋顶，上方流速大、压强小，室内气压把瓦片向上顶；向漏斗中吹气，球上方流速大、压强小，下方气压把球托住。马德堡半球是静止的大气压造成的。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一架小型飞机水平飞行时，机翼下表面受到的压强比上表面大 $600\\ \\mathrm{Pa}$，机翼的有效面积是 $20\\ \\mathrm{m^2}$。机翼获得的升力约为 ____ N",
+     "answer": "12000",
+     "verify": "600*20",
+     "explain": "升力就是上下表面的压力差：$F=\\Delta p\\,S=600\\times20=12000$ N。流速越大，压强差越大，升力也越大，所以飞机要滑跑加速后才能起飞。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "草原犬鼠的洞穴有两个洞口，甲洞口平坦，乙洞口在隆起的土堆上，如图。不论风从哪边水平吹来，洞内都会通风，空气流动的方向是",
+     "choices": [
+      "从甲进、从乙出",
+      "从乙进、从甲出",
+      "两洞口同时进气",
+      "随风向改变而改变"
+     ],
+     "answer": 0,
+     "explain": "地面的风吹过隆起的乙洞口时，流速比平坦的甲洞口处大，乙处压强小，甲处压强大，空气就从甲洞口进入、从乙洞口流出。这个关系只取决于洞口高低，与风从左吹还是从右吹无关。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 22 320 172\"><polygon points=\"16,100 50,100 64,100 64,176 276,176 276,62 304,100 312,100 312,190 16,190\" fill=\"#eee6d3\" stroke=\"none\" stroke-width=\"0\"/><polygon points=\"92,100 194,100 250,62 250,150 92,150\" fill=\"#eee6d3\" stroke=\"none\" stroke-width=\"0\"/><polyline points=\"16,100 64,100 64,176 276,176 276,62 304,100 312,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polyline points=\"92,100 194,100 250,62 250,150 92,150 92,100\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"40\" x2=\"63\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"72,40 63,44 63,36\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"130\" y1=\"40\" x2=\"173\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"182,40 173,44 173,36\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><line x1=\"222\" y1=\"34\" x2=\"291\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"2\"/><polygon points=\"300,34 291,38 291,30\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"0.5\"/><text x=\"100\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">风</text><text x=\"78\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"263\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text><text x=\"150\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">土</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "一架无人运输机总质量为 $1.5\\ \\mathrm{t}$，机翼有效面积为 $25\\ \\mathrm{m^2}$，$g$ 取 $10\\ \\mathrm{N/kg}$，只考虑机翼上下表面压强差产生的升力。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 它在空中水平匀速飞行时，升力是 ____ N",
+       "answer": "15000",
+       "verify": "1.5*1000*10",
+       "explain": "水平匀速直线飞行时竖直方向平衡，升力等于重力 15000 N。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 此时机翼下表面受到的压强比上表面大 ____ Pa",
+       "answer": "600",
+       "verify": "1.5*1000*10/25",
+       "explain": "$\\Delta p=F/S=15000\\div25=600$ Pa。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 如果飞行速度增大，其他条件不变，升力将",
+       "choices": [
+        "变大",
+        "变小",
+        "不变"
+       ],
+       "answer": 0,
+       "explain": "速度越大，上下表面的流速差、压强差越大，升力变大。"
+      }
+     ],
+     "explain": "水平匀速直线飞行是平衡状态，升力与重力平衡，由此反推压强差：$F=\\Delta p\\,S$。压强差来自机翼上下方气流速度不同，飞得越快，差别越大，升力越大。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "order",
+     "stem": "两艘大船如果近距离并排向前行驶，容易相撞。把解释这一现象的句子按因果顺序排好（有一句是错误的，不要选）。",
+     "steps": [
+      "两船并排行驶，中间的水道变窄",
+      "两船之间水的流速大于外侧水的流速",
+      "两船之间水的压强小于外侧水的压强",
+      "外侧的水把两船向中间推，使它们靠拢",
+      "两船之间的水压强变大，把两船吸到一起"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "按“通道窄→流速大→压强小→产生压强差→向压强小的一侧运动”来说。起作用的是外侧压强较大的水向里推，不是中间的水“吸”。所以船只航行要保持足够的横向距离。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "飞机机翼的有效面积是 {S:d} m²，下表面受到的压强比上表面大 {d:d} Pa，机翼获得的升力是 ____ N",
+     "vars": {
+      "S": [
+       10,
+       120
+      ],
+      "k": [
+       5,
+       40
+      ]
+     },
+     "let": {
+      "d": "k*100",
+      "F": "S*d"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "升力等于上下表面的压力差，$F=\\Delta p\\,S$，{d:d}×{S:d}＝{F:d} N。"
+    },
+    {
+     "id": "t2",
+     "stem": "一架质量为 {m:d} t 的飞机水平匀速飞行，机翼有效面积是 {S:d} m²，$g$ 取 $10\\ \\mathrm{N/kg}$，升力全部由机翼提供。机翼上下表面的压强差是 ____ Pa",
+     "vars": {
+      "S": {
+       "choose": [
+        20,
+        25,
+        40,
+        50,
+        80,
+        100
+       ]
+      },
+      "k": [
+       5,
+       40
+      ]
+     },
+     "let": {
+      "d": "k*100",
+      "G": "S*d",
+      "m": "G/10000"
+     },
+     "answer": "d",
+     "difficulty": 2,
+     "explain": "水平匀速飞行时升力等于重力，{m:d} t 的飞机重 {G:d} N。$\\Delta p=\\dfrac{ F}{ S}$，{G:d}÷{S:d}＝{d:d} Pa。"
+    },
+    {
+     "id": "t3",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "水在水平管道中稳定流动，粗处流速是 {a:d} m/s，细处流速是 {b:d} m/s。关于两处水的压强，说法正确的是",
+     "vars": {
+      "a": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      },
+      "n": {
+       "choose": [
+        2,
+        3,
+        4
+       ]
+      }
+     },
+     "let": {
+      "b": "a*n"
+     },
+     "choices": [
+      "细处压强较小",
+      "细处压强较大",
+      "两处压强相等",
+      "细处压强为零"
+     ],
+     "answer": "0",
+     "difficulty": 1,
+     "explain": "细处流速 {b:d} m/s，大于粗处的 {a:d} m/s。流体中流速大的位置压强小，所以细处压强较小。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

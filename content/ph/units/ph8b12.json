@@ -1,0 +1,1103 @@
+{
+ "unit": "ph8b12",
+ "points": [
+  {
+   "id": "ph8b12p01",
+   "title": "杠杆",
+   "prereq": [],
+   "keywords": [
+    "杠杆 五要素 力臂",
+    "杠杆的平衡条件"
+   ],
+   "lesson": "一根硬棒，在力的作用下能绕着固定点转动，这根棒就是**杠杆**。剪刀、瓶盖起子、钓鱼竿、人的前臂都是杠杆。用好它，几十牛的力能撬动上千牛的石头。\n\n认识杠杆先找五个要素：固定不动的点叫支点 $O$；使杠杆转动的力叫动力 $F_1$，阻碍转动的力叫阻力 $F_2$；从支点到**力的作用线**的垂直距离叫力臂，对应动力臂 $L_1$、阻力臂 $L_2$。\n\n杠杆静止或匀速转动时，处于平衡，满足\n\n$$F_1L_1=F_2L_2$$\n\n力的单位用 $\\mathrm{N}$，两个力臂用同一个长度单位即可。由它分出三类：$L_1>L_2$ 是省力杠杆，费距离，如撬棒、羊角锤；$L_1<L_2$ 是费力杠杆，省距离，如镊子、钓鱼竿；$L_1=L_2$ 是等臂杠杆，如天平。没有既省力又省距离的杠杆。\n\n**例** 用撬棒撬一块石头，石头对棒的阻力为 $900\\ \\mathrm{N}$，阻力臂 $0.2\\ \\mathrm{m}$，动力臂 $1.2\\ \\mathrm{m}$，至少要用多大的力？手向下压 $30\\ \\mathrm{cm}$，石头升高多少？\n\n解：由 $F_1L_1=F_2L_2$，$F_1=\\dfrac{F_2L_2}{L_1}=\\dfrac{900\\ \\mathrm{N}\\times0.2\\ \\mathrm{m}}{1.2\\ \\mathrm{m}}=150\\ \\mathrm{N}$。动力臂是阻力臂的 $6$ 倍，手移动的距离也是石头的 $6$ 倍，所以石头升高 $30\\ \\mathrm{cm}\\div6=5\\ \\mathrm{cm}$。省了力，就费了距离。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：力臂变长，力就变小",
+     "body": "图中杠杆已经平衡。慢慢拖长动力臂，看动力的大小怎样变：动力臂变成 $2$ 倍，需要的动力变成一半；动力臂变成 $3$ 倍，动力只剩三分之一。再把动力臂拖到比阻力臂还短，动力就超过了阻力，成了费力杠杆。同时留意两边“力 $\\times$ 力臂”的乘积，它们始终相等，因为杠杆平衡时，两个力使杠杆转动的效果刚好抵消，而转动效果由力和力臂共同决定。结论：$F_1L_1=F_2L_2$，阻力和阻力臂不变时，动力臂越长越省力。",
+     "explore": {
+      "kind": "lever",
+      "mode": "lever",
+      "F1": 2,
+      "L1": 3,
+      "L2": 2
+     },
+     "check": {
+      "type": "fill",
+      "stem": "杠杆平衡时，阻力为 $60\\ \\mathrm{N}$，阻力臂为 $0.1\\ \\mathrm{m}$，动力臂为 $0.3\\ \\mathrm{m}$，动力为 ____ N",
+      "answer": "20",
+      "verify": "60*0.1/0.3",
+      "explain": "$F_1=\\dfrac{F_2L_2}{L_1}=\\dfrac{60\\times0.1}{0.3}=20\\ \\mathrm{N}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：支点到作用点的距离就是力臂？",
+     "body": "题目：杠杆水平平衡，$O$ 为支点，在距 $O$ 点 $0.5\\ \\mathrm{m}$ 的 $B$ 端斜向上拉，拉力与杠杆成 $30^\\circ$ 角。有人直接写 $L_1=OB=0.5\\ \\mathrm{m}$。错在把“支点到作用点的连线”当成了力臂。力臂是支点到**力的作用线**的垂直距离：沿拉力方向画出整条直线，再从 $O$ 向它作垂线，垂线段才是力臂。这里垂线段是直角三角形中 $30^\\circ$ 角所对的边，长 $0.25\\ \\mathrm{m}$，只有 $OB$ 的一半，所以拉力要比竖直拉时大一倍。只有力与杠杆垂直时，力臂才恰好等于支点到作用点的距离。",
+     "check": {
+      "type": "choice",
+      "stem": "关于力臂，下列说法正确的是",
+      "choices": [
+       "力臂是支点到力的作用点的距离",
+       "力臂是支点到力的作用线的距离",
+       "力臂一定在杠杆上",
+       "力的作用线过支点时力臂最长"
+      ],
+      "answer": 1,
+      "explain": "力臂是支点到力的作用线的垂直距离，不一定落在杠杆上。作用线通过支点时，力臂为零。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步画出力臂",
+     "body": "第一步，找支点。杠杆绕哪个点转，那个点就是 $O$。撬棒的支点在垫石处，瓶盖起子的支点在起子顶住瓶盖中间的地方。第二步，沿着力的方向画力的作用线。图中力 $F$ 斜向上，就把它向两头延长成一条直线，延长的部分用虚线。第三步，从 $O$ 点向这条直线作垂线，标出直角符号，垂线段的长度就是力臂 $L$。注意垂足常常落在杠杆外面，这很正常。画完检查一遍：垂线是从**支点**出发的吗？是垂直于**力的作用线**，而不是垂直于杠杆吗？",
+     "explore": {
+      "kind": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 222\"><line x1=\"60\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"5\"/><polygon points=\"60,113 50,131 70,131\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"46\" y=\"106\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><line x1=\"240\" y1=\"110\" x2=\"274.98\" y2=\"54.0322\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"279.7,46.4 278.0,55.9 271.9,52.1\" fill=\"#1d2320\"/><text x=\"287.75\" y=\"52.4003\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F</text><line x1=\"240\" y1=\"110\" x2=\"180.958\" y2=\"204.466\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"110\" x2=\"189.438\" y2=\"190.899\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><line x1=\"181.806\" y1=\"186.129\" x2=\"186.576\" y2=\"178.497\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><line x1=\"186.576\" y1=\"178.497\" x2=\"194.208\" y2=\"183.267\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><text x=\"116.719\" y=\"166.449\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">L</text><text x=\"248\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">力的作用线</text></svg>"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "下列工具正常使用时，属于省力杠杆的是",
+     "choices": [
+      "夹取砝码的镊子",
+      "拔钉子的羊角锤",
+      "钓鱼用的钓鱼竿",
+      "吃饭用的筷子"
+     ],
+     "answer": 1,
+     "explain": "羊角锤拔钉时，手柄处的动力臂远大于钉子处的阻力臂，省力。镊子、钓鱼竿、筷子的动力臂都小于阻力臂，费力但省距离。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "如图，轻质杠杆在水平位置平衡，重物的重力 $G=60\\ \\mathrm{N}$，拉力 $F$ 竖直向下，$F$ 的大小为 ____ N",
+     "answer": "20",
+     "verify": "60*0.2/0.6",
+     "explain": "$FL_1=GL_2$，$F=\\dfrac{60\\ \\mathrm{N}\\times0.2\\ \\mathrm{m}}{0.6\\ \\mathrm{m}}=20\\ \\mathrm{N}$。动力臂是阻力臂的 3 倍，所以动力是阻力的三分之一。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"50\" y=\"88\" width=\"220\" height=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"110,94 100,112 120,112\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"110\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"60\" y1=\"94\" x2=\"60\" y2=\"131\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"60.0,140.0 56.4,131.0 63.6,131.0\" fill=\"#1d2320\"/><text x=\"50\" y=\"136\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">G</text><line x1=\"260\" y1=\"94\" x2=\"260\" y2=\"121\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"260.0,130.0 256.4,121.0 263.6,121.0\" fill=\"#1d2320\"/><text x=\"270\" y=\"126\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"260\" y1=\"60\" x2=\"260\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"85\" y1=\"68\" x2=\"69\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"60.0,68.0 69.0,64.4 69.0,71.6\" fill=\"#1d2320\"/><line x1=\"85\" y1=\"68\" x2=\"101\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"110.0,68.0 101.0,71.6 101.0,64.4\" fill=\"#1d2320\"/><text x=\"85\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.2 m</text><line x1=\"185\" y1=\"68\" x2=\"119\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"110.0,68.0 119.0,64.4 119.0,71.6\" fill=\"#1d2320\"/><line x1=\"185\" y1=\"68\" x2=\"251\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"260.0,68.0 251.0,71.6 251.0,64.4\" fill=\"#1d2320\"/><text x=\"185\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">0.6 m</text></svg>"
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "difficulty": 1,
+     "stem": "把工具和它的特点连起来",
+     "left": [
+      "瓶盖起子",
+      "理发剪刀（刀刃长、手柄短）",
+      "托盘天平"
+     ],
+     "right": [
+      "等臂，两边力相等时平衡",
+      "动力臂大于阻力臂，省力",
+      "动力臂小于阻力臂，省距离"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "比较动力臂和阻力臂：起子手柄长，省力；理发剪刀手柄短，手稍动一点，刀尖就能剪开较大的距离；天平两臂相等。"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "用杠杆尺、支架和若干个相同的钩码探究杠杆的平衡条件，杠杆上相邻刻线间的距离都相等。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 挂钩码前，发现杠杆左端下沉，应把杠杆两端的平衡螺母",
+       "choices": [
+        "都向左调",
+        "都向右调",
+        "一个向左，一个向右",
+        "保持不动，在右端挂钩码"
+       ],
+       "answer": 1,
+       "explain": "左端下沉说明左边偏重，平衡螺母向高的一端，也就是右端调，直到杠杆在水平位置平衡。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 杠杆在水平位置平衡后，如图，在左边第 2 格处挂 3 个钩码，要使杠杆仍水平平衡，应在右边第 3 格处挂 ____ 个钩码",
+       "answer": "2",
+       "verify": "3*2/3",
+       "explain": "设一个钩码重 $G$，一格长 $l$：$3G\\times2l=nG\\times3l$，$n=2$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 让杠杆在水平位置平衡，这样做主要是为了",
+       "choices": [
+        "减小杠杆的重力",
+        "增大拉力的大小",
+        "方便直接读出力臂",
+        "使杠杆的转动更快"
+       ],
+       "answer": 2,
+       "explain": "杠杆水平时，钩码的拉力竖直向下，正好与杠杆垂直，力臂就等于支点到悬挂点的距离，可以从刻度上直接读出。"
+      },
+      {
+       "type": "choice",
+       "stem": "(4) 改变钩码的数量和位置，测出多组数据，目的是",
+       "choices": [
+        "减小测量误差",
+        "找到普遍适用的规律",
+        "使杠杆更容易平衡",
+        "减小摩擦的影响"
+       ],
+       "answer": 1,
+       "explain": "只凭一组数据得到的关系可能是巧合，多次改变条件，才能总结出普遍规律。这里不是对同一个量取平均值。"
+      }
+     ],
+     "explain": "先调水平，再挂钩码，用“力乘力臂”两边相等来算。注意调平衡螺母只能在挂钩码之前进行。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"25\" y=\"46\" width=\"270\" height=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"54\" x2=\"160\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"130\" y1=\"180\" x2=\"190\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"50\" r=\"4\" fill=\"#1d2320\"/><text x=\"160\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"135\" y1=\"46\" x2=\"135\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"185\" y1=\"46\" x2=\"185\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"210\" y1=\"46\" x2=\"210\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"85\" y1=\"46\" x2=\"85\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"235\" y1=\"46\" x2=\"235\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"46\" x2=\"60\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"35\" y1=\"46\" x2=\"35\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"285\" y1=\"46\" x2=\"285\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"54\" x2=\"110\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"103\" y=\"68\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"110\" y1=\"81\" x2=\"110\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"103\" y=\"86\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"110\" y1=\"99\" x2=\"110\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"103\" y=\"104\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "如图，杠杆左侧挂着钩码，在右侧 $C$ 点用弹簧测力计拉，使杠杆始终在水平位置平衡。拉力方向由竖直向下（甲）转到斜向左下（乙），测力计的示数将",
+     "choices": [
+      "变小，因为动力臂变长",
+      "变大，因为动力臂变短",
+      "不变，因为作用点没有变",
+      "不变，因为杠杆仍然平衡"
+     ],
+     "answer": 1,
+     "explain": "竖直向下拉时，力臂等于 OC。斜着拉时，支点到拉力作用线的垂直距离小于 OC，力臂变短。左侧的力与力臂的乘积不变，所以拉力变大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"35\" y=\"56\" width=\"250\" height=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"60\" r=\"4\" fill=\"#1d2320\"/><text x=\"160\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"130\" y1=\"56\" x2=\"130\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"190\" y1=\"56\" x2=\"190\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"56\" x2=\"100\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"220\" y1=\"56\" x2=\"220\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70\" y1=\"56\" x2=\"70\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"250\" y1=\"56\" x2=\"250\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"40\" y1=\"56\" x2=\"40\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"280\" y1=\"56\" x2=\"280\" y2=\"64\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"135\" y1=\"190\" x2=\"185\" y2=\"190\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"70\" y1=\"64\" x2=\"70\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"63\" y=\"78\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"91\" x2=\"70\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"63\" y=\"96\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"109\" x2=\"70\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"63\" y=\"114\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><text x=\"262\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><line x1=\"250\" y1=\"64\" x2=\"250\" y2=\"141\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"250.0,150.0 246.4,141.0 253.6,141.0\" fill=\"#1d2320\"/><text x=\"258\" y=\"150\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">甲</text><line x1=\"250\" y1=\"64\" x2=\"190.364\" y2=\"127.442\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"184.2,134.0 187.7,125.0 193.0,129.9\" fill=\"#1d2320\"/><text x=\"176\" y=\"148\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "G",
+      "a",
+      "b"
+     ],
+     "difficulty": 2,
+     "stem": "如图，轻质撬棒的支点在左端 $O$，重物对棒的压力大小为 $G$，作用在 $A$ 点，在右端 $B$ 用竖直向上的力 $F$ 使撬棒水平平衡，$OA=a$，$AB=b$。用 $G$、$a$、$b$ 表示 $F=$ ____",
+     "answer": "G*a/(a+b)",
+     "explain": "动力臂是支点到 $B$ 的距离 $OB=a+b$，不是 $AB$。由 $F(a+b)=Ga$，得 $F=\\dfrac{Ga}{a+b}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"97\" width=\"240\" height=\"6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"48,103 38,121 58,121\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"48\" y=\"141\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"120\" y1=\"103\" x2=\"120\" y2=\"151\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"120.0,160.0 116.4,151.0 123.6,151.0\" fill=\"#1d2320\"/><text x=\"130\" y=\"158\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">G</text><text x=\"120\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><line x1=\"270\" y1=\"97\" x2=\"270\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"270.0,45.0 273.6,54.0 266.4,54.0\" fill=\"#1d2320\"/><text x=\"260\" y=\"58\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">F</text><text x=\"270\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><line x1=\"84\" y1=\"78\" x2=\"57\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"48.0,78.0 57.0,74.4 57.0,81.6\" fill=\"#1d2320\"/><line x1=\"84\" y1=\"78\" x2=\"111\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"120.0,78.0 111.0,81.6 111.0,74.4\" fill=\"#1d2320\"/><text x=\"84\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><line x1=\"195\" y1=\"78\" x2=\"129\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"120.0,78.0 129.0,74.4 129.0,81.6\" fill=\"#1d2320\"/><line x1=\"195\" y1=\"78\" x2=\"261\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.1\"/><polygon points=\"270.0,78.0 261.0,81.6 261.0,74.4\" fill=\"#1d2320\"/><text x=\"195\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><line x1=\"48\" y1=\"70\" x2=\"48\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"0\" y=\"0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "手托 $20\\ \\mathrm{N}$ 的铅球静止，前臂水平，以肘关节为支点。铅球对手的压力作用线到肘关节的距离为 $30\\ \\mathrm{cm}$，肱二头肌的拉力竖直向上，到肘关节的距离为 $4\\ \\mathrm{cm}$。不计前臂的重力，肱二头肌的拉力为 ____ N",
+     "answer": "150",
+     "verify": "20*30/4",
+     "explain": "$F_1L_1=F_2L_2$，$F_1=\\dfrac{20\\ \\mathrm{N}\\times30\\ \\mathrm{cm}}{4\\ \\mathrm{cm}}=150\\ \\mathrm{N}$。前臂是费力杠杆，肌肉只收缩一点，手就能移动较大的距离。"
+    },
+    {
+     "id": "q8",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "如图，轻质直角杠杆 $OAB$ 可绕 $O$ 点转动，$OA$ 水平，长 $40\\ \\mathrm{cm}$，$AB$ 竖直，长 $30\\ \\mathrm{cm}$，在 $OA$ 的中点 $C$ 挂着重 $100\\ \\mathrm{N}$ 的物体。要在 $B$ 点施加一个力使杠杆保持图示位置平衡，这个力最小为 ____ N",
+     "answer": "40",
+     "verify": "100*20/50",
+     "explain": "力臂最长时力最小。作用在 $B$ 点的力，最长的力臂就是 $OB=\\sqrt{40^2+30^2}=50\\ \\mathrm{cm}$，此时力垂直于 $OB$。阻力臂 $OC=20\\ \\mathrm{cm}$，$F=\\dfrac{100\\times20}{50}=40\\ \\mathrm{N}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"60\" y1=\"150\" x2=\"220\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"5\"/><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"150\" r=\"5\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"155\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">O</text><text x=\"230\" y=\"168\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">A</text><text x=\"230\" y=\"36\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">B</text><circle cx=\"140\" cy=\"150\" r=\"3.5\" fill=\"#1d2320\"/><text x=\"140\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><line x1=\"140\" y1=\"153\" x2=\"140\" y2=\"183\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"140.0,192.0 136.4,183.0 143.6,183.0\" fill=\"#1d2320\"/><text x=\"150\" y=\"190\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">G=100 N</text><text x=\"180\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\"></text><text x=\"100\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">OA=40 cm</text><text x=\"228\" y=\"98\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">AB=30 cm</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）如图，杠杆在水平位置平衡，每个钩码都相同，相邻刻线间距离相等。下列操作后，杠杆右端会下沉的是",
+     "choices": [
+      "两侧各取下 1 个钩码",
+      "两侧各增加 1 个钩码",
+      "两侧钩码都向远离支点方向移动 1 格",
+      "两侧钩码都向靠近支点方向移动 1 格"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "原来 $2\\times3=3\\times2$。各取下一个：左 $1\\times3=3$，右 $2\\times2=4$，右端下沉。各加一个：左 $9$，右 $8$，左端下沉。各外移一格：左 $2\\times4=8$，右 $3\\times3=9$，右端下沉。各内移一格：左 $2\\times2=4$，右 $3\\times1=3$，左端下沉。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"25\" y=\"46\" width=\"270\" height=\"8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"54\" x2=\"160\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"130\" y1=\"180\" x2=\"190\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"50\" r=\"4\" fill=\"#1d2320\"/><text x=\"160\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><line x1=\"135\" y1=\"46\" x2=\"135\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"185\" y1=\"46\" x2=\"185\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"210\" y1=\"46\" x2=\"210\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"85\" y1=\"46\" x2=\"85\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"235\" y1=\"46\" x2=\"235\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"46\" x2=\"60\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"260\" y1=\"46\" x2=\"260\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"35\" y1=\"46\" x2=\"35\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"285\" y1=\"46\" x2=\"285\" y2=\"54\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"85\" y1=\"54\" x2=\"85\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"78\" y=\"68\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"85\" y1=\"81\" x2=\"85\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"78\" y=\"86\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"210\" y1=\"54\" x2=\"210\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"203\" y=\"68\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"210\" y1=\"81\" x2=\"210\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"203\" y=\"86\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><line x1=\"210\" y1=\"99\" x2=\"210\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"203\" y=\"104\" width=\"14\" height=\"13\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.3\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "一根粗细不均匀的原木 $AB$ 长 $4\\ \\mathrm{m}$，平放在水平地面上。用竖直向上的力把 $A$ 端刚好抬离地面，需要 $300\\ \\mathrm{N}$；用竖直向上的力把 $B$ 端刚好抬离地面，需要 $200\\ \\mathrm{N}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 抬起 $A$ 端时，支点在",
+       "choices": [
+        "$A$ 端",
+        "$B$ 端",
+        "原木的中点",
+        "原木的重心"
+       ],
+       "answer": 1,
+       "explain": "抬 A 端时，原木绕着仍贴在地面上的 B 端转动，支点是 B 端。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 原木受到的重力为 ____ N",
+       "answer": "500",
+       "verify": "(300*4+200*4)/4",
+       "explain": "设重心到 $B$ 端距离为 $x$：抬 $A$ 端时 $300\\times4=Gx$；抬 $B$ 端时 $200\\times4=G(4-x)$。两式相加，$4G=500\\times4$，$G=500\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 重心到 $A$ 端的距离为 ____ m",
+       "answer": "1.6",
+       "verify": "200*4/500",
+       "explain": "由 $200\\times4=G(4-x)$，重心到 $A$ 端的距离 $4-x=\\dfrac{800}{500}=1.6\\ \\mathrm{m}$，离 $A$ 端更近，$A$ 端是较粗的一端。"
+      }
+     ],
+     "explain": "同一根原木分别抬两端，支点不同，但重力和重心位置不变，列两个平衡方程就能求出两个未知量。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "杠杆平衡时，阻力为 {F:d} N，阻力臂为 {b:d} cm，动力臂为 {a:d} cm，动力为 ____ N",
+     "vars": {
+      "F": {
+       "choose": [
+        60,
+        80,
+        100,
+        120,
+        150,
+        200,
+        300
+       ]
+      },
+      "b": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "k": {
+       "choose": [
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     },
+     "let": {
+      "a": "b*k",
+      "x": "F/k"
+     },
+     "where": "mod(x,1)==0",
+     "answer": "x",
+     "difficulty": 1,
+     "explain": "$F_1=\\dfrac{F_2L_2}{L_1}=\\dfrac{{F:d}\\times{b:d}}{{a:d}}={x:d}\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "t2",
+     "type": "judge",
+     "stem": "杠杆尺每格长度相等，左侧第 {a:d} 格挂 {m:d} 个相同钩码，右侧第 {b:d} 格挂 {n:d} 个同样的钩码。放手后，杠杆左端下沉。",
+     "vars": {
+      "a": [
+       1,
+       5
+      ],
+      "m": [
+       1,
+       4
+      ],
+      "b": [
+       1,
+       5
+      ],
+      "n": [
+       1,
+       4
+      ]
+     },
+     "truth": "a*m>b*n",
+     "difficulty": 2,
+     "explain": "比较两侧“个数 $\\times$ 格数”：左 ${m:d}\\times{a:d}$，右 ${n:d}\\times{b:d}$。左侧大，左端下沉；相等，保持平衡；右侧大，右端下沉。"
+    },
+    {
+     "id": "t3",
+     "stem": "扁担长 {L:d} m，两端分别挂着 {p:d} N 和 {q:d} N 的货物，不计扁担重力。肩膀应放在离 {p:d} N 货物 ____ m 处，扁担才能水平平衡",
+     "vars": {
+      "L": {
+       "choose": [
+        1.2,
+        1.5,
+        1.6,
+        1.8,
+        2
+       ]
+      },
+      "p": {
+       "choose": [
+        100,
+        150,
+        200,
+        250,
+        300
+       ]
+      },
+      "q": {
+       "choose": [
+        100,
+        150,
+        200,
+        250,
+        300
+       ]
+      }
+     },
+     "let": {
+      "x": "q*L/(p+q)"
+     },
+     "where": "p!=q and mod(x*100,1)==0",
+     "answer": "x",
+     "difficulty": 3,
+     "explain": "设到 ${p:d}\\ \\mathrm{N}$ 货物的距离为 $x$，${p:d}x={q:d}({L:d}-x)$，解得 $x={x:d}\\ \\mathrm{m}$。肩膀要靠近重的一边。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b12p02",
+   "title": "滑轮",
+   "prereq": [
+    "ph8b12p01"
+   ],
+   "keywords": [
+    "定滑轮 动滑轮",
+    "滑轮组 绳子段数 拉力"
+   ],
+   "lesson": "升国旗时，人站在地上往下拉绳，旗子却往上走；工地上，一个人能把几百牛的材料吊上楼。靠的都是**滑轮**：边缘有槽、能绕轴转动的轮子。\n\n**定滑轮**：轴固定不动。它相当于等臂杠杆，不省力，$F=G$，但能改变力的方向。\n\n**动滑轮**：轴随物体一起移动。动力作用线到支点的距离是直径，阻力作用线到支点的距离是半径，所以能省一半力，代价是绳端要多走一倍距离：$s=2h$。\n\n**滑轮组**：定滑轮和动滑轮组合。设有 $n$ 段绳子承担动滑轮和重物的总重，不计绳重和摩擦时\n\n$$F=\\dfrac{G+G_{动}}{n},\\qquad s=nh$$\n\n$G$ 是物重，$G_{动}$ 是动滑轮重，单位都是 $\\mathrm{N}$；$h$ 是物体上升的高度，$s$ 是绳子自由端移动的距离，单位 $\\mathrm{m}$。绳端速度也是物体速度的 $n$ 倍。数 $n$ 时，只数**直接连在动滑轮上**的绳子段数，包括自由端从动滑轮引出的那一段。\n\n**例** 用 $n=3$ 的滑轮组把重 $540\\ \\mathrm{N}$ 的材料匀速吊高 $2\\ \\mathrm{m}$，动滑轮重 $60\\ \\mathrm{N}$，不计绳重和摩擦。求拉力和绳端移动的距离。\n\n解：$3$ 段绳子共同承担总重，$F=\\dfrac{G+G_{动}}{n}=\\dfrac{540\\ \\mathrm{N}+60\\ \\mathrm{N}}{3}=200\\ \\mathrm{N}$。绳端移动 $s=nh=3\\times2\\ \\mathrm{m}=6\\ \\mathrm{m}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "选一选：绳子段数越多，力越小、路越长",
+     "body": "图中是一个滑轮组，可以选择承担重物的绳子段数 $n$。从 $n=2$ 换到 $n=3$、$n=4$，看两个数：拉力越来越小，绳端拉过的距离越来越长。因为重物和动滑轮由 $n$ 段绳子一起吊着，同一根绳子上各处拉力相等，每段分担 $\\dfrac{1}{n}$；而重物每升高 $1\\ \\mathrm{m}$，这 $n$ 段绳子每段都要缩短 $1\\ \\mathrm{m}$，绳端就得拉出 $n\\ \\mathrm{m}$。把力和距离乘起来，会发现乘积并没有变小。结论：滑轮组省力就一定费距离，$F=\\dfrac{G_{总}}{n}$，$s=nh$。",
+     "explore": {
+      "kind": "lever",
+      "mode": "pulley",
+      "n": 2
+     },
+     "check": {
+      "type": "fill",
+      "answerKind": "tuple",
+      "stem": "滑轮组由 $4$ 段绳子承担重物，不计动滑轮重、绳重和摩擦。提起重 $400\\ \\mathrm{N}$ 的物体需要拉力 ____ N；物体升高 $1\\ \\mathrm{m}$，绳端移动 ____ m",
+      "answer": "100,4",
+      "verify": "400/4,4*1",
+      "explain": "$F=\\dfrac{G}{n}=\\dfrac{400}{4}=100\\ \\mathrm{N}$，$s=nh=4\\times1=4\\ \\mathrm{m}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：动滑轮的重力忘了除以 n",
+     "body": "题目：用动滑轮匀速提起重 $200\\ \\mathrm{N}$ 的货物，动滑轮重 $20\\ \\mathrm{N}$，不计绳重和摩擦，求拉力。有人这样算：动滑轮省一半力，$F=\\dfrac{200}{2}=100\\ \\mathrm{N}$，再加上动滑轮的 $20\\ \\mathrm{N}$，得 $120\\ \\mathrm{N}$。错在后一步：绳子吊起的是货物**和**动滑轮这个整体，总重 $220\\ \\mathrm{N}$ 由两段绳子一起分担，所以 $F=\\dfrac{200+20}{2}=110\\ \\mathrm{N}$。避免的办法：把货物和动滑轮圈在一起当成一个物体，向下的是两个重力，向上的是 $n$ 段绳子的拉力，列平衡方程 $nF=G+G_{动}$，就不会漏，也不会重复。",
+     "check": {
+      "type": "fill",
+      "stem": "用一个重 $30\\ \\mathrm{N}$ 的动滑轮匀速竖直提起重 $250\\ \\mathrm{N}$ 的物体，不计绳重和摩擦，拉力为 ____ N",
+      "answer": "140",
+      "verify": "(250+30)/2",
+      "explain": "两段绳子承担总重，$F=\\dfrac{250+30}{2}=140\\ \\mathrm{N}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "数清绳子段数的办法",
+     "body": "第一步，找到动滑轮：会跟着重物一起上下移动的那个就是。第二步，在动滑轮和定滑轮之间画一条横线，把上下隔开。第三步，横线截断的绳子里，**拉着动滑轮的**有几段，$n$ 就是几。绳子末端如果是从动滑轮向上引出来的，也要算进去；如果是绕过定滑轮后垂下来的，它拉的是人手，不算。最小的例子：一个定滑轮和一个动滑轮，绳子一端系在定滑轮下面，人往下拉，$n=2$；绳子一端系在动滑轮上面，人往上拉，$n=3$。规律是：起点在动滑轮上，$n$ 为奇数；起点在定滑轮上，$n$ 为偶数。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "旗杆顶端装有一个定滑轮，它的主要作用是",
+     "choices": [
+      "省力，使人拉得更轻松",
+      "省距离，使旗升得更快",
+      "改变力的方向，向下拉旗就上升",
+      "减小旗子受到的重力"
+     ],
+     "answer": 2,
+     "explain": "定滑轮相当于等臂杠杆，不省力也不省距离，但能把向下的拉力变成对旗子向上的拉力。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "answerKind": "tuple",
+     "difficulty": 1,
+     "stem": "如图，用动滑轮匀速提起重 $80\\ \\mathrm{N}$ 的物体，不计动滑轮重、绳重和摩擦，拉力 $F=$ ____ N；物体升高 $2\\ \\mathrm{m}$，绳子自由端移动 ____ m",
+     "answer": "40,4",
+     "verify": "80/2,2*2",
+     "explain": "两段绳子承担物重，$F=\\dfrac{80}{2}=40\\ \\mathrm{N}$，绳端移动 $s=2h=4\\ \\mathrm{m}$。省一半力，就要多走一倍的距离。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"110\" y1=\"20\" x2=\"180\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"116\" y1=\"20\" x2=\"110\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"128\" y1=\"20\" x2=\"122\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"134\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"152\" y1=\"20\" x2=\"146\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"164\" y1=\"20\" x2=\"158\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"176\" y1=\"20\" x2=\"170\" y2=\"13\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"100\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"180\" y1=\"100\" x2=\"180\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"49\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"180.0,40.0 183.6,49.0 176.4,49.0\" fill=\"#1d2320\"/><text x=\"188\" y=\"50\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F</text><line x1=\"160\" y1=\"100\" x2=\"160\" y2=\"134\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"142\" y=\"134\" width=\"36\" height=\"30\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"154\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text></svg>"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面关于滑轮的说法（不计绳重和摩擦）",
+     "statements": [
+      "使用定滑轮不省力，但可以改变力的方向",
+      "使用动滑轮能省力，同时也能省距离",
+      "用滑轮组提升重物时，绳端移动得比物体快",
+      "动滑轮的轴在使用时固定不动"
+     ],
+     "answer": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "explain": "动滑轮的轴随物体移动，省力但费距离。滑轮组至少有 2 段绳子承担重物，绳端速度是物体速度的 n 倍，所以比物体快。"
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "difficulty": 2,
+     "stem": "用如图的滑轮组匀速提起重 $500\\ \\mathrm{N}$ 的物体，动滑轮重 $40\\ \\mathrm{N}$，不计绳重和摩擦，拉力 $F$ 为 ____ N",
+     "answer": "180",
+     "verify": "(500+40)/3",
+     "explain": "绳子起点在动滑轮上，与动滑轮相连的绳子有 $3$ 段，$F=\\dfrac{G+G_{动}}{3}=\\dfrac{540}{3}=180\\ \\mathrm{N}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"105\" y1=\"14\" x2=\"225\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"111\" y1=\"14\" x2=\"105\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"123\" y1=\"14\" x2=\"117\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"135\" y1=\"14\" x2=\"129\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"147\" y1=\"14\" x2=\"141\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"159\" y1=\"14\" x2=\"153\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"171\" y1=\"14\" x2=\"165\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"183\" y1=\"14\" x2=\"177\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"195\" y1=\"14\" x2=\"189\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"207\" y1=\"14\" x2=\"201\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"219\" y1=\"14\" x2=\"213\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"14\" x2=\"160\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><circle cx=\"160\" cy=\"50\" r=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"50\" r=\"2.5\" fill=\"#1d2320\"/><circle cx=\"154\" cy=\"132\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"132\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"154\" y1=\"132\" x2=\"154\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"154\" y1=\"105\" x2=\"146\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"174\" y1=\"50\" x2=\"174\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"132\" x2=\"134\" y2=\"44\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"50\" x2=\"134\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"134.0,30.0 137.6,39.0 130.4,39.0\" fill=\"#1d2320\"/><text x=\"126\" y=\"40\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">F</text><line x1=\"154\" y1=\"132\" x2=\"154\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"162\" width=\"34\" height=\"28\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"154\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "滑轮组中有 $3$ 段绳子承担重物，物体以 $0.2\\ \\mathrm{m/s}$ 的速度匀速上升，绳子自由端的速度为",
+     "choices": [
+      "$0.2\\ \\mathrm{m/s}$",
+      "$0.4\\ \\mathrm{m/s}$",
+      "$0.6\\ \\mathrm{m/s}$",
+      "$0.8\\ \\mathrm{m/s}$"
+     ],
+     "answer": 2,
+     "explain": "相同时间里 $s=nh$，所以 $v_{绳}=nv_{物}=3\\times0.2=0.6\\ \\mathrm{m/s}$。重物每升高一段，三段绳子都要缩短同样长，绳端就要走三倍的距离。"
+    },
+    {
+     "id": "q6",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "用一个定滑轮、一个动滑轮和一根绳组装滑轮组，要求最省力。选出绕绳的步骤并排好顺序（有一步是多余的）",
+     "steps": [
+      "让绳子绕过下方的动滑轮",
+      "把绳子的一端系在定滑轮下方的挂钩上",
+      "把绳子的一端系在动滑轮上方的挂钩上",
+      "让绳子绕过上方的定滑轮",
+      "把绳子的自由端向上拉"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      4
+     ],
+     "explain": "最省力是 3 段绳子承担重物，绳子要从动滑轮的挂钩开始，先绕定滑轮，再绕动滑轮，自由端向上拉。从定滑轮的挂钩开始只能得到 2 段。"
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "F",
+      "G"
+     ],
+     "difficulty": 2,
+     "stem": "用 $3$ 段绳子承担重物的滑轮组匀速提起重为 $G$ 的物体，绳端拉力为 $F$，不计绳重和摩擦。用 $F$、$G$ 表示动滑轮的重力 $G_{动}=$ ____",
+     "answer": "3*F-G",
+     "explain": "把物体和动滑轮看作整体，$3F=G+G_{动}$，所以 $G_{动}=3F-G$。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，工人站在地面上用滑轮组把重 $300\\ \\mathrm{N}$ 的材料匀速提升 $3\\ \\mathrm{m}$，用时 $6\\ \\mathrm{s}$，拉力 $F$ 为 $180\\ \\mathrm{N}$，不计绳重和摩擦。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 绳子自由端移动的速度为 ____ m/s",
+       "answer": "1",
+       "verify": "2*3/6",
+       "explain": "$n=2$，$s=2h=6\\ \\mathrm{m}$，$v=\\dfrac{6\\ \\mathrm{m}}{6\\ \\mathrm{s}}=1\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 动滑轮的重力为 ____ N",
+       "answer": "60",
+       "verify": "2*180-300",
+       "explain": "$2F=G+G_{动}$，$G_{动}=2\\times180-300=60\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若工人重 $600\\ \\mathrm{N}$，绳子能承受的最大拉力为 $400\\ \\mathrm{N}$，用这个滑轮组最多能匀速提起重 ____ N 的材料",
+       "answer": "740",
+       "verify": "2*400-60",
+       "explain": "向下拉绳时，拉力不能超过人的重力 $600\\ \\mathrm{N}$，也不能超过绳子的 $400\\ \\mathrm{N}$，取较小的 $400\\ \\mathrm{N}$。$G_{max}=2\\times400-60=740\\ \\mathrm{N}$。"
+      }
+     ],
+     "explain": "先数出承担重物的绳子段数，再对“物体加动滑轮”列平衡方程；求最大物重时，要比较绳子和人两个限制，取较小的拉力。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"95\" y1=\"14\" x2=\"215\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"101\" y1=\"14\" x2=\"95\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"113\" y1=\"14\" x2=\"107\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"125\" y1=\"14\" x2=\"119\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"137\" y1=\"14\" x2=\"131\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"149\" y1=\"14\" x2=\"143\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"161\" y1=\"14\" x2=\"155\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"173\" y1=\"14\" x2=\"167\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"185\" y1=\"14\" x2=\"179\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"197\" y1=\"14\" x2=\"191\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"209\" y1=\"14\" x2=\"203\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"14\" x2=\"150\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><circle cx=\"150\" cy=\"50\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"50\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"78\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"78\" x2=\"142\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M142 135 A14 14 0 0 0 170 135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"135\" r=\"14\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"135\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"135\" x2=\"170\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"50\" x2=\"130\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"112\" x2=\"130\" y2=\"121\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"130.0,130.0 126.4,121.0 133.6,121.0\" fill=\"#1d2320\"/><text x=\"122\" y=\"128\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">F</text><line x1=\"156\" y1=\"135\" x2=\"156\" y2=\"159\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"139\" y=\"159\" width=\"34\" height=\"28\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"156\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "difficulty": 3,
+     "stem": "如图，用滑轮拉着重 $200\\ \\mathrm{N}$ 的物体在水平地面上向右匀速运动，地面对物体的摩擦力为 $60\\ \\mathrm{N}$，不计滑轮重、绳重以及绳与滑轮间的摩擦，拉力 $F$ 为 ____ N",
+     "answer": "30",
+     "verify": "60/2",
+     "explain": "滑轮随物体一起运动，是动滑轮，有两段绳子向右拉。水平方向 $2F=f$，$F=\\dfrac{60}{2}=30\\ \\mathrm{N}$。这里要平衡的是摩擦力，不是重力。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"15\" y1=\"160\" x2=\"275\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"21\" y1=\"160\" x2=\"15\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"33\" y1=\"160\" x2=\"27\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"45\" y1=\"160\" x2=\"39\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"57\" y1=\"160\" x2=\"51\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"69\" y1=\"160\" x2=\"63\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"81\" y1=\"160\" x2=\"75\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"93\" y1=\"160\" x2=\"87\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"105\" y1=\"160\" x2=\"99\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"117\" y1=\"160\" x2=\"111\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"129\" y1=\"160\" x2=\"123\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"141\" y1=\"160\" x2=\"135\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"153\" y1=\"160\" x2=\"147\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"165\" y1=\"160\" x2=\"159\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"177\" y1=\"160\" x2=\"171\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"189\" y1=\"160\" x2=\"183\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"201\" y1=\"160\" x2=\"195\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"213\" y1=\"160\" x2=\"207\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"225\" y1=\"160\" x2=\"219\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"237\" y1=\"160\" x2=\"231\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"249\" y1=\"160\" x2=\"243\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"261\" y1=\"160\" x2=\"255\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"273\" y1=\"160\" x2=\"267\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"275\" y=\"60\" width=\"12\" height=\"100\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"115\" width=\"80\" height=\"45\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"80\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">物体</text><line x1=\"120\" y1=\"137\" x2=\"160\" y2=\"137\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><circle cx=\"165\" cy=\"137\" r=\"16\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"165\" cy=\"137\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"165\" y1=\"121\" x2=\"275\" y2=\"121\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"153\" x2=\"225\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"218\" y1=\"153\" x2=\"239\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"248.0,153.0 239.0,156.6 239.0,149.4\" fill=\"#1d2320\"/><text x=\"238\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text><line x1=\"55\" y1=\"88\" x2=\"96\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.3\"/><polygon points=\"105.0,88.0 96.0,91.6 96.0,84.4\" fill=\"#1d2320\"/><text x=\"80\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">运动方向</text><text x=\"281\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">墙</text></svg>"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）关于使用滑轮时拉力方向的影响，下列说法正确的是（不计绳重和摩擦，物体匀速上升）",
+     "choices": [
+      "用定滑轮提物体，斜着拉和竖直拉，拉力一样大",
+      "用定滑轮提物体，斜着拉比竖直拉更省力",
+      "用动滑轮提物体，竖直向上拉时拉力最小",
+      "用动滑轮提物体，斜着拉比竖直拉费力"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "定滑轮的动力臂总等于半径，拉力方向改变不影响大小。动滑轮在竖直向上拉时动力臂最长，等于直径；斜着拉时力臂变短，拉力变大。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "用 {n:d} 段绳子承担重物的滑轮组，匀速提起重 {G:d} N 的物体，动滑轮重 {g:d} N，不计绳重和摩擦，拉力为 ____ N",
+     "vars": {
+      "n": [
+       2,
+       5
+      ],
+      "F": {
+       "choose": [
+        50,
+        60,
+        80,
+        100,
+        120,
+        150
+       ]
+      },
+      "g": {
+       "choose": [
+        10,
+        20,
+        30,
+        40
+       ]
+      }
+     },
+     "let": {
+      "G": "n*F-g"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "$F=\\dfrac{G+G_{动}}{ n }=\\dfrac{{G:d}+{g:d}}{{n:d}}={F:d}\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "用 {n:d} 段绳子承担重物的滑轮组提升物体，绳子自由端以 {v:d} m/s 的速度匀速移动，经过 {t:d} s，物体上升 ____ m",
+     "vars": {
+      "n": [
+       2,
+       5
+      ],
+      "u": {
+       "choose": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+       ]
+      },
+      "t": [
+       3,
+       12
+      ]
+     },
+     "let": {
+      "v": "n*u",
+      "h": "u*t"
+     },
+     "answer": "h",
+     "difficulty": 2,
+     "explain": "绳端移动 $s=vt={v:d}\\times{t:d}\\ \\mathrm{m}$，物体上升 $h=\\dfrac{s}{{n:d}}={h:d}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "用动滑轮匀速竖直提起重 {G:d} N 的物体，绳端拉力为 {F:d} N，不计绳重和摩擦。换成重 {H:d} N 的物体，拉力应为 ____ N",
+     "vars": {
+      "G": {
+       "choose": [
+        100,
+        120,
+        160,
+        200
+       ]
+      },
+      "g": {
+       "choose": [
+        10,
+        20,
+        30,
+        40
+       ]
+      },
+      "H": {
+       "choose": [
+        240,
+        260,
+        300,
+        360,
+        400
+       ]
+      }
+     },
+     "let": {
+      "F": "(G+g)/2",
+      "x": "(H+g)/2"
+     },
+     "answer": "x",
+     "difficulty": 3,
+     "explain": "动滑轮重 $G_{动}=2\\times{F:d}-{G:d}={g:d}\\ \\mathrm{N}$，换物体后动滑轮重不变，$F'=\\dfrac{{H:d}+{g:d}}{2}={x:d}\\ \\mathrm{N}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph8b12p03",
+   "title": "机械效率",
+   "prereq": [
+    "ph8b12p02"
+   ],
+   "keywords": [
+    "机械效率 有用功 额外功",
+    "测量滑轮组的机械效率"
+   ],
+   "lesson": "用滑轮组吊沙子，真正想做的只是把沙子提上去，可动滑轮、绳子也跟着上去了，轴上还有摩擦，这些功不想做也得做。用任何机械都**不能省功**，实际上还要多做一些。\n\n为达到目的必须做的功叫**有用功** $W_{有}$；并非需要但又不得不做的功叫**额外功** $W_{额}$；动力做的全部功叫**总功** $W_{总}$，$W_{总}=W_{有}+W_{额}$。有用功占总功的比例叫**机械效率**：\n\n$$\\eta=\\dfrac{W_{有}}{W_{总}}\\times100\\%$$\n\n$\\eta$ 是比值，没有单位，用百分数表示。因为总有额外功，实际机械的 $\\eta$ 总小于 $1$。竖直提物体时，$W_{有}=Gh$，$W_{总}=Fs$。\n\n提高滑轮组效率的办法：每次多提一些重物，让额外功占的比例变小；减轻动滑轮；给轴加润滑油。提得高低不影响效率，因为有用功和额外功会按同样倍数变化。\n\n**例** 用 $n=3$ 的滑轮组把重 $600\\ \\mathrm{N}$ 的沙子匀速提高 $3\\ \\mathrm{m}$，拉力为 $250\\ \\mathrm{N}$，求机械效率。\n\n解：$W_{有}=Gh=600\\ \\mathrm{N}\\times3\\ \\mathrm{m}=1800\\ \\mathrm{J}$。绳端移动 $s=nh=9\\ \\mathrm{m}$，$W_{总}=Fs=250\\ \\mathrm{N}\\times9\\ \\mathrm{m}=2250\\ \\mathrm{J}$。$\\eta=\\dfrac{1800\\ \\mathrm{J}}{2250\\ \\mathrm{J}}\\times100\\%=80\\%$。剩下的 $450\\ \\mathrm{J}$ 就是额外功。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：为什么多提一点更划算",
+     "body": "横轴是被提起的物重 $x$（N），纵轴是滑轮组的机械效率（%），滑块 $g$ 是动滑轮的重力（N），这里不计绳重和摩擦。拖图上的点从左往右走：物重很小时效率很低，因为力气几乎都花在提动滑轮上；物重越大，效率越高，但上升得越来越慢，始终到不了 $100\\%$，因为动滑轮每次都得跟着上去。再把 $g$ 调小，整条曲线往上抬：同样的物重，动滑轮越轻，效率越高。结论：增大物重、减轻动滑轮，都能让有用功占的比例变大，机械效率随之提高。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "100*x/(x+g)"
+       }
+      ],
+      "params": {
+       "g": [
+        5,
+        50,
+        5,
+        20
+       ]
+      },
+      "x": [
+       0,
+       200
+      ],
+      "y": [
+       0,
+       100
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用同一个滑轮组分别提起不同的重物，不计绳重和摩擦，物重增大时，机械效率",
+      "choices": [
+       "变大",
+       "变小",
+       "不变",
+       "无法判断"
+      ],
+      "answer": 0,
+      "explain": "动滑轮重不变，提升相同高度的额外功不变；物重增大，有用功增大，有用功占总功的比例变大，效率变大。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "错在哪：总功用物体上升的高度去算",
+     "body": "题目：用 $n=2$ 的滑轮组把 $160\\ \\mathrm{N}$ 的物体提高 $1\\ \\mathrm{m}$，拉力 $100\\ \\mathrm{N}$，求效率。有人算：$W_{有}=160\\times1=160\\ \\mathrm{J}$，$W_{总}=100\\times1=100\\ \\mathrm{J}$，$\\eta=160\\%$。效率超过 $100\\%$，说明一定有错。错在算总功时，拉力乘了物体上升的高度。拉力作用在绳端，绳端移动的距离是 $s=nh=2\\ \\mathrm{m}$，所以 $W_{总}=100\\times2=200\\ \\mathrm{J}$，$\\eta=\\dfrac{160}{200}=80\\%$。避免的办法：每个力配它自己的距离——物重配物体上升的高度，拉力配绳端移动的距离；算完看一眼，$\\eta$ 必须小于 $100\\%$。",
+     "check": {
+      "type": "fill",
+      "stem": "用动滑轮把重 $90\\ \\mathrm{N}$ 的物体匀速提升 $1\\ \\mathrm{m}$，竖直向上的拉力为 $60\\ \\mathrm{N}$，动滑轮的机械效率为 ____ %",
+      "answer": "75",
+      "verify": "90*1/(60*2)*100",
+      "explain": "绳端移动 $2\\ \\mathrm{m}$，$W_{总}=60\\times2=120\\ \\mathrm{J}$，$W_{有}=90\\ \\mathrm{J}$，$\\eta=\\dfrac{90}{120}=75\\%$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "用斜面装车：完整做一遍，再留一步",
+     "body": "把重 $800\\ \\mathrm{N}$ 的油桶沿长 $4\\ \\mathrm{m}$ 的斜面匀速推上 $1\\ \\mathrm{m}$ 高的车厢，沿斜面的推力为 $250\\ \\mathrm{N}$。目的是升高油桶，$W_{有}=Gh=800\\times1=800\\ \\mathrm{J}$；推力走的是斜面长，$W_{总}=Fs=250\\times4=1000\\ \\mathrm{J}$；$\\eta=\\dfrac{800}{1000}=80\\%$。额外功 $200\\ \\mathrm{J}$ 用来克服摩擦，所以摩擦力 $f=\\dfrac{W_{额}}{s}=\\dfrac{200}{4}=50\\ \\mathrm{N}$。换你来：同样的油桶和车厢，改用长 $5\\ \\mathrm{m}$ 的斜面，推力为 $200\\ \\mathrm{N}$。已算出 $W_{有}=800\\ \\mathrm{J}$，$W_{总}=200\\times5=1000\\ \\mathrm{J}$，剩最后一步：效率是多少？和刚才比，力小了，效率变了吗？",
+     "check": {
+      "type": "fill",
+      "stem": "接着算最后一步：$W_{有}=800\\ \\mathrm{J}$，$W_{总}=1000\\ \\mathrm{J}$，斜面的机械效率为 ____ %",
+      "answer": "80",
+      "verify": "800/1000*100",
+      "explain": "$\\eta=\\dfrac{800}{1000}=80\\%$。推力变小了，但效率没有变，省力多少和效率高低是两回事。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "difficulty": 1,
+     "stem": "关于机械效率，下列说法正确的是",
+     "choices": [
+      "做的有用功越多，机械效率越高",
+      "做的额外功越少，机械效率越高",
+      "有用功占总功的比例越大，机械效率越高",
+      "使用的机械越省力，机械效率越高"
+     ],
+     "answer": 2,
+     "explain": "机械效率是有用功与总功的比值，只看有用功或额外功的多少都不能判断，省力多少也和效率无关。"
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "difficulty": 1,
+     "stem": "某机械工作时做的总功为 $600\\ \\mathrm{J}$，其中额外功为 $120\\ \\mathrm{J}$，它的机械效率为 ____ %",
+     "answer": "80",
+     "verify": "(600-120)/600*100",
+     "explain": "有用功 $600-120=480\\ \\mathrm{J}$，$\\eta=\\dfrac{480}{600}=80\\%$。机械效率是有用功占总功的比例，不是额外功占的比例。"
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "difficulty": 1,
+     "stem": "判断下面的说法",
+     "statements": [
+      "使用任何机械都不能省功",
+      "机械效率可以大于 100%",
+      "两台机械中，功率大的机械效率一定高",
+      "给滑轮的轴加润滑油可以提高机械效率"
+     ],
+     "answer": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "explain": "功率表示做功快慢，机械效率表示有用功占的比例，二者没有必然联系。减小摩擦就减小了额外功，效率提高。"
+    },
+    {
+     "id": "q4",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "如图，用滑轮组把重 $240\\ \\mathrm{N}$ 的物体匀速提升 $2\\ \\mathrm{m}$，拉力 $F=100\\ \\mathrm{N}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 有用功为 ____ J",
+       "answer": "480",
+       "verify": "240*2",
+       "explain": "$W_{有}=Gh=240\\times2=480\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 总功为 ____ J",
+       "answer": "600",
+       "verify": "100*3*2",
+       "explain": "$n=3$，$s=3\\times2=6\\ \\mathrm{m}$，$W_{总}=Fs=100\\times6=600\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 滑轮组的机械效率为 ____ %",
+       "answer": "80",
+       "verify": "240*2/(100*3*2)*100",
+       "explain": "$\\eta=\\dfrac{480}{600}=80\\%$。"
+      }
+     ],
+     "explain": "先数绳子段数，再求绳端移动的距离；有用功用物重乘高度，总功用拉力乘绳端移动的距离。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"105\" y1=\"14\" x2=\"225\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"111\" y1=\"14\" x2=\"105\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"123\" y1=\"14\" x2=\"117\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"135\" y1=\"14\" x2=\"129\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"147\" y1=\"14\" x2=\"141\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"159\" y1=\"14\" x2=\"153\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"171\" y1=\"14\" x2=\"165\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"183\" y1=\"14\" x2=\"177\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"195\" y1=\"14\" x2=\"189\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"207\" y1=\"14\" x2=\"201\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"219\" y1=\"14\" x2=\"213\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"160\" y1=\"14\" x2=\"160\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><circle cx=\"160\" cy=\"50\" r=\"14\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"50\" r=\"2.5\" fill=\"#1d2320\"/><circle cx=\"154\" cy=\"132\" r=\"20\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"154\" cy=\"132\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"154\" y1=\"132\" x2=\"154\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"154\" y1=\"105\" x2=\"146\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"174\" y1=\"50\" x2=\"174\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"132\" x2=\"134\" y2=\"44\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"134\" y1=\"50\" x2=\"134\" y2=\"39\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"134.0,30.0 137.6,39.0 130.4,39.0\" fill=\"#1d2320\"/><text x=\"126\" y=\"40\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">F</text><line x1=\"154\" y1=\"132\" x2=\"154\" y2=\"162\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"137\" y=\"162\" width=\"34\" height=\"28\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"154\" y=\"181\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text></svg>"
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "difficulty": 2,
+     "stem": "用滑轮组提升重物，下列做法能提高它的机械效率的是",
+     "choices": [
+      "增大重物上升的高度",
+      "加快重物上升的速度",
+      "增加每次提升的物重",
+      "把动滑轮换成更重的"
+     ],
+     "answer": 2,
+     "explain": "增加物重，有用功增大，而动滑轮重等引起的额外功几乎不变，效率提高。高度和速度不影响效率，动滑轮变重会使额外功变大，效率降低。"
+    },
+    {
+     "id": "q6",
+     "type": "steps",
+     "difficulty": 2,
+     "stem": "某小组用同一个滑轮组做“测量滑轮组机械效率”的实验，数据如表。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 实验中，应怎样拉弹簧测力计？",
+       "choices": [
+        "竖直向上加速拉动",
+        "竖直向上匀速缓慢拉动",
+        "静止时读数，不必拉动",
+        "沿任意方向拉动"
+       ],
+       "answer": 1,
+       "explain": "匀速拉动时，拉力大小稳定，测力计示数才等于拉力。静止时读数没有计入滑轮转动时的摩擦，测得的结果偏大。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 第 3 次实验的机械效率为 ____ %（结果保留 3 位有效数字）",
+       "answer": "83.3",
+       "verify": "6.0*0.1/(2.4*0.3)*100",
+       "explain": "$\\eta=\\dfrac{Gh}{Fs}=\\dfrac{6.0\\times0.1}{2.4\\times0.3}\\approx83.3\\%$。",
+       "sig": 3
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 比较三次数据，可以得出的结论是",
+       "choices": [
+        "同一滑轮组，物重越大，机械效率越高",
+        "同一滑轮组，拉力越小，机械效率越高",
+        "滑轮组的机械效率与动滑轮重无关",
+        "滑轮组的机械效率与物重无关"
+       ],
+       "answer": 0,
+       "explain": "三次用的是同一个滑轮组，提升高度也相同，只有物重不同。物重增大，效率从 66.7% 升到 83.3%。"
+      }
+     ],
+     "explain": "这个实验要测物重、拉力和两个距离。控制滑轮组不变，只改变物重，就能看出物重对效率的影响。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 136\"><line x1=\"8\" y1=\"12\" x2=\"414\" y2=\"12\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"40\" x2=\"414\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"68\" x2=\"414\" y2=\"68\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"96\" x2=\"414\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"124\" x2=\"414\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"8\" y1=\"12\" x2=\"8\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"28\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">次数</text><text x=\"28\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><text x=\"28\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><text x=\"28\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"48\" y1=\"12\" x2=\"48\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"81\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">物重 G/N</text><text x=\"81\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2.0</text><text x=\"81\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4.0</text><text x=\"81\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6.0</text><line x1=\"114\" y1=\"12\" x2=\"114\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"158\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">上升高度 h/m</text><text x=\"158\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"158\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><text x=\"158\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.1</text><line x1=\"202\" y1=\"12\" x2=\"202\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"235\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">拉力 F/N</text><text x=\"235\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1.0</text><text x=\"235\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1.7</text><text x=\"235\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2.4</text><line x1=\"268\" y1=\"12\" x2=\"268\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"314\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">绳端移动 s/m</text><text x=\"314\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><text x=\"314\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><text x=\"314\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0.3</text><line x1=\"360\" y1=\"12\" x2=\"360\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"387\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">效率</text><text x=\"387\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">66.7%</text><text x=\"387\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">78.4%</text><text x=\"387\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\"></text><line x1=\"414\" y1=\"12\" x2=\"414\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "difficulty": 2,
+     "stem": "“测量滑轮组机械效率”实验，按“先测物重，再组装，后拉动”的思路，选出需要的步骤并排好顺序（有一步是多余的）",
+     "steps": [
+      "匀速竖直拉动测力计，读出拉力 $F$",
+      "用刻度尺测出钩码上升高度 $h$ 和绳端移动距离 $s$",
+      "用弹簧测力计测出钩码的重力 $G$",
+      "用停表测出拉动所用的时间 $t$",
+      "组装滑轮组，在绳端挂上测力计，记下钩码和绳端的初始位置",
+      "由 $\\eta=\\dfrac{Gh}{Fs}$ 算出机械效率"
+     ],
+     "answer": [
+      2,
+      4,
+      0,
+      1,
+      5
+     ],
+     "explain": "机械效率只需要 G、h、F、s 四个量，与时间无关，所以不用停表。拉动前要标好起始位置，拉动后才能量出两段距离。"
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "difficulty": 3,
+     "stem": "如图，工人用平行于斜面的推力 $F=250\\ \\mathrm{N}$，把重 $1000\\ \\mathrm{N}$ 的箱子沿斜面从底端匀速推到顶端，用时 $10\\ \\mathrm{s}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 斜面的机械效率为 ____ %",
+       "answer": "80",
+       "verify": "1000*1/(250*5)*100",
+       "explain": "$W_{有}=Gh=1000\\times1=1000\\ \\mathrm{J}$，$W_{总}=Fs=250\\times5=1250\\ \\mathrm{J}$，$\\eta=\\dfrac{1000}{1250}=80\\%$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 箱子受到斜面的摩擦力为 ____ N",
+       "answer": "50",
+       "verify": "(250*5-1000*1)/5",
+       "explain": "额外功全部用来克服摩擦：$W_{额}=1250-1000=250\\ \\mathrm{J}$，$f=\\dfrac{W_{额}}{s}=\\dfrac{250}{5}=50\\ \\mathrm{N}$。摩擦力不等于推力 $250\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 推力做功的功率为 ____ W",
+       "answer": "125",
+       "verify": "250*5/10",
+       "explain": "$P=\\dfrac{W_{总}}{t}=\\dfrac{1250}{10}=125\\ \\mathrm{W}$。"
+      }
+     ],
+     "explain": "斜面上，推力配斜面长，重力配高度；两者之差就是克服摩擦做的额外功。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"150\" x2=\"20\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"35\" y1=\"150\" x2=\"280\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"280\" y1=\"100\" x2=\"280\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><g transform=\"translate(150 126.5) rotate(-11.5)\"><rect x=\"-20\" y=\"-26\" width=\"40\" height=\"26\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></g><line x1=\"166\" y1=\"108\" x2=\"205.182\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"214.0,98.2 205.9,103.5 204.5,96.5\" fill=\"#1d2320\"/><text x=\"196\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text><text x=\"120\" y=\"120\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\"></text><text x=\"150\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">斜面长 5 m</text><text x=\"286\" y=\"130\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">1 m</text></svg>"
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "G",
+      "G_0"
+     ],
+     "difficulty": 3,
+     "stem": "用滑轮组匀速竖直提起重为 $G$ 的物体，动滑轮的重力为 $G_0$，不计绳重和摩擦。用 $G$、$G_0$ 表示滑轮组的机械效率 $\\eta=$ ____（写成比值，不用化成百分数）",
+     "answer": "G/(G+G_0)",
+     "explain": "提升高度 $h$ 时，有用功 $Gh$，额外功只有提动滑轮的 $G_0h$，$\\eta=\\dfrac{Gh}{Gh+G_0h}=\\dfrac{G}{G+G_0}$。高度约掉了，所以效率与提升高度、绳子段数都无关。"
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "difficulty": 3,
+     "stem": "（多选）如图，甲用定滑轮，乙用动滑轮，两个滑轮都重 $10\\ \\mathrm{N}$，分别把重 $100\\ \\mathrm{N}$ 的相同物体匀速提高 $2\\ \\mathrm{m}$，不计绳重和摩擦。下列说法正确的是",
+     "choices": [
+      "甲、乙做的有用功相等",
+      "乙的拉力 $F_2=50\\ \\mathrm{N}$",
+      "乙比甲省力，但机械效率比甲低",
+      "乙做的额外功为 $20\\ \\mathrm{J}$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "有用功都是 $100\\times2=200\\ \\mathrm{J}$。乙的拉力 $F_2=\\dfrac{100+10}{2}=55\\ \\mathrm{N}$，额外功 $10\\times2=20\\ \\mathrm{J}$，效率 $\\dfrac{200}{220}\\approx90.9\\%$。甲没有把滑轮提起来，不计摩擦时没有额外功，效率更高。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"30\" y1=\"14\" x2=\"130\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"36\" y1=\"14\" x2=\"30\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"48\" y1=\"14\" x2=\"42\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"60\" y1=\"14\" x2=\"54\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"72\" y1=\"14\" x2=\"66\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"84\" y1=\"14\" x2=\"78\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"96\" y1=\"14\" x2=\"90\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"108\" y1=\"14\" x2=\"102\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"120\" y1=\"14\" x2=\"114\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"80\" y1=\"14\" x2=\"80\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><circle cx=\"80\" cy=\"50\" r=\"18\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"80\" cy=\"50\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"62\" y1=\"50\" x2=\"62\" y2=\"120\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"45\" y=\"120\" width=\"34\" height=\"28\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"62\" y=\"139\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><line x1=\"98\" y1=\"50\" x2=\"98\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"98\" y1=\"88\" x2=\"98\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"98.0,112.0 94.4,103.0 101.6,103.0\" fill=\"#1d2320\"/><text x=\"108\" y=\"108\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F₁</text><text x=\"80\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><line x1=\"200\" y1=\"14\" x2=\"262\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"14\" x2=\"200\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"218\" y1=\"14\" x2=\"212\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"230\" y1=\"14\" x2=\"224\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"242\" y1=\"14\" x2=\"236\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254\" y1=\"14\" x2=\"248\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"212\" y1=\"14\" x2=\"212\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"230\" cy=\"90\" r=\"18\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"230\" cy=\"90\" r=\"2.5\" fill=\"#1d2320\"/><line x1=\"248\" y1=\"90\" x2=\"248\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"60\" x2=\"248\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><polygon points=\"248.0,36.0 251.6,45.0 244.4,45.0\" fill=\"#1d2320\"/><text x=\"256\" y=\"46\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">F₂</text><line x1=\"230\" y1=\"90\" x2=\"230\" y2=\"122\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"213\" y=\"122\" width=\"34\" height=\"28\" fill=\"#dfe5e2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"230\" y=\"141\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">G</text><text x=\"230\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "用 {n:d} 段绳子承担重物的滑轮组匀速提起重 {G:d} N 的物体，拉力为 {F:d} N，机械效率为 ____ %",
+     "vars": {
+      "n": [
+       2,
+       4
+      ],
+      "F": {
+       "choose": [
+        50,
+        100,
+        150,
+        200,
+        250
+       ]
+      },
+      "k": {
+       "choose": [
+        60,
+        70,
+        75,
+        80,
+        90
+       ]
+      }
+     },
+     "let": {
+      "G": "n*F*k/100"
+     },
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "$\\eta=\\dfrac{Gh}{Fnh}=\\dfrac{ G }{nF}=\\dfrac{{G:d}}{{n:d}\\times{F:d}}={k:d}\\%$。"
+    },
+    {
+     "id": "t2",
+     "stem": "用机械效率为 {k:d}% 的起重机，把重 {G:d} N 的货物提高 {h:d} m，起重机做的总功为 ____ J",
+     "vars": {
+      "k": {
+       "choose": [
+        50,
+        60,
+        75,
+        80
+       ]
+      },
+      "q": {
+       "choose": [
+        1000,
+        2000,
+        4000,
+        5000
+       ]
+      },
+      "h": [
+       2,
+       6
+      ]
+     },
+     "let": {
+      "G": "q*k/100",
+      "W": "q*h"
+     },
+     "answer": "W",
+     "difficulty": 2,
+     "explain": "有用功 ${G:d}\\times{h:d}\\ \\mathrm{J}$，$W_{总}=\\dfrac{W_{有}}{\\eta}={W:d}\\ \\mathrm{J}$。总功一定比有用功大。"
+    },
+    {
+     "id": "t3",
+     "stem": "沿长 {s:d} m、高 {h:d} m 的斜面，用 {F:d} N 的推力把重 {G:d} N 的箱子匀速推到顶端，箱子受到的摩擦力为 ____ N",
+     "vars": {
+      "s": {
+       "choose": [
+        4,
+        5,
+        8
+       ]
+      },
+      "h": {
+       "choose": [
+        1,
+        2
+       ]
+      },
+      "G": {
+       "choose": [
+        400,
+        800,
+        1200
+       ]
+      },
+      "f": {
+       "choose": [
+        20,
+        30,
+        40,
+        50,
+        60
+       ]
+      }
+     },
+     "let": {
+      "F": "G*h/s+f"
+     },
+     "answer": "f",
+     "difficulty": 3,
+     "explain": "总功 ${F:d}\\times{s:d}\\ \\mathrm{J}$，有用功 ${G:d}\\times{h:d}\\ \\mathrm{J}$，相差的额外功除以斜面长，$f={f:d}\\ \\mathrm{N}$。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

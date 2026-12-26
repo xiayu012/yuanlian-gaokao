@@ -1,0 +1,1379 @@
+{
+ "unit": "ph9a18",
+ "points": [
+  {
+   "id": "ph9a18p01",
+   "title": "电能 电功",
+   "prereq": [],
+   "keywords": [
+    "电能 电功 初中物理",
+    "电能表 读数",
+    "W=UIt 电功计算"
+   ],
+   "lesson": "用电器工作的过程，就是电流做功、把电能变成其他形式的能的过程：电风扇得到机械能，电饭煲得到内能，充电的电池得到化学能。**电流做了多少功，就消耗了多少电能**，电费就是按它来算的。\n\n实验和推理都表明，电功与电压、电流、通电时间都成正比：$$W=UIt$$ 其中 $U$ 用伏（V），$I$ 用安（A），$t$ 用秒（s），算出的 $W$ 是焦耳（J）。三个量必须属于**同一个用电器、同一段时间**。\n\n焦耳太小，生活中用千瓦时（度）：$1\\ \\mathrm{kW\\cdot h}=3.6\\times10^{6}\\ \\mathrm{J}$。电能表就是测它的，最后一格是小数位，**两次读数之差**才是这段时间消耗的电能。表上“$3000\\ \\mathrm{imp/(kW\\cdot h)}$”的意思是：每消耗 1 度电，指示灯闪 3000 次。\n\n**例** 电热水壶接在 $220\\ \\mathrm{V}$ 电路中，电流为 $5\\ \\mathrm{A}$，工作 $6\\ \\mathrm{min}$。消耗多少电能？合多少度？\n\n解：$t=6\\times60\\ \\mathrm{s}=360\\ \\mathrm{s}$，\n$W=UIt=220\\ \\mathrm{V}\\times5\\ \\mathrm{A}\\times360\\ \\mathrm{s}=3.96\\times10^{5}\\ \\mathrm{J}$。\n换算：$\\dfrac{3.96\\times10^{5}}{3.6\\times10^{6}}\\ \\mathrm{kW\\cdot h}=0.11\\ \\mathrm{kW\\cdot h}$，也就是 0.11 度。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：电能随时间怎么涨",
+     "body": "横轴 $x$ 是通电时间（h），纵轴 $y$ 是消耗的电能（kW·h）。参数 $P$ 表示这个用电器每小时用掉多少度电。拖动图上的点让时间变长，你会看到电能均匀地增加，图线是一条过原点的直线：电压、电流不变时，时间加倍，电能也加倍，因为 $W=UIt$ 中 $W$ 与 $t$ 成正比。再把 $P$ 调大，直线变陡，同样的时间里用的电更多，这对应电流更大的用电器。结论：用电多少由电压、电流、时间三个因素一起决定，只看其中一个是不够的。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "P*x"
+       }
+      ],
+      "params": {
+       "P": [
+        0.1,
+        2,
+        0.1,
+        0.5
+       ]
+      },
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       10
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "把 $P$ 调到 $0.5$，让时间到 $6\\ \\mathrm{h}$，消耗的电能是 ____ $\\mathrm{kW\\cdot h}$",
+      "answer": "3",
+      "verify": "0.5*6",
+      "explain": "每小时 0.5 度，6 小时就是 $0.5\\times6=3$ 度。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：单位没有配套",
+     "body": "一只充电器输出电压 $5\\ \\mathrm{V}$、电流 $2\\ \\mathrm{A}$，充电 $30\\ \\mathrm{min}$，求输出的电能。有同学写：$W=5\\times2\\times30=300\\ \\mathrm{J}$。先找一找错在哪里。问题出在时间：$W=UIt$ 要得到焦耳，$t$ 必须用秒，$30\\ \\mathrm{min}=1800\\ \\mathrm{s}$，正确结果是 $W=5\\times2\\times1800\\ \\mathrm{J}=1.8\\times10^{4}\\ \\mathrm{J}$，相差 60 倍。避免的办法：代入前先把每个量写上单位，V、A、s 对应 J；想得到度，就把功率用 kW、时间用 h。两套单位不能混着用。",
+     "check": {
+      "type": "choice",
+      "stem": "下面哪一组单位代入 $W=UIt$，直接得到的是焦耳？",
+      "choices": [
+       "V、A、min",
+       "V、mA、s",
+       "V、A、s",
+       "kV、A、h"
+      ],
+      "answer": 2,
+      "explain": "$1\\ \\mathrm{J}=1\\ \\mathrm{V}\\times1\\ \\mathrm{A}\\times1\\ \\mathrm{s}$，其他几组都要先换算。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步用电能表测一个用电器",
+     "body": "想知道家里某个用电器用电快不快，不用拆开它，靠电能表就行。**第一步**：关掉其他用电器，只让它工作。**第二步**：数指示灯在一段时间内闪了多少次，比如 $4\\ \\mathrm{min}$ 闪了 60 次。**第三步**：用表上的标注换算。标着 $3000\\ \\mathrm{imp/(kW\\cdot h)}$，闪 60 次就是 $\\dfrac{60}{3000}\\ \\mathrm{kW\\cdot h}=0.02\\ \\mathrm{kW\\cdot h}$，合 $0.02\\times3.6\\times10^{6}\\ \\mathrm{J}=7.2\\times10^{4}\\ \\mathrm{J}$。要是时间很长，就不数闪烁，直接用两次读数相减。留意最右边一格是小数位。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列用电器正常工作时，主要把电能转化为机械能的是",
+     "choices": [
+      "电饭煲",
+      "电风扇",
+      "台灯",
+      "电热毯"
+     ],
+     "answer": 1,
+     "explain": "电风扇的电动机带动扇叶转动，得到机械能；电饭煲、电热毯主要得到内能，台灯得到光能。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "家里电能表本月初的示数是 $0432.6\\ \\mathrm{kW\\cdot h}$，月底的示数如图所示。这个月消耗的电能是 ____ $\\mathrm{kW\\cdot h}$",
+     "answer": "30.2",
+     "verify": "462.8-432.6",
+     "explain": "最右边一格是小数位，月底示数为 $462.8\\ \\mathrm{kW\\cdot h}$，相减得 $30.2\\ \\mathrm{kW\\cdot h}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"14\" width=\"180\" height=\"172\" rx=\"8\" fill=\"#fff\"/><text x=\"160\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">电能表</text><text x=\"118\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">kW·h</text><rect x=\"92\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"103.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0</text><rect x=\"119\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"130.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">4</text><rect x=\"146\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"157.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">6</text><rect x=\"173\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"184.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><rect x=\"200\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#f3c9c4\"/><text x=\"211.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">8</text><circle cx=\"198\" cy=\"106\" r=\"2\" fill=\"#1d2320\"/><text x=\"160\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">220 V  10(40) A  50 Hz</text><text x=\"160\" y=\"158\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3000 imp/(kW·h)</text><circle cx=\"222\" cy=\"62\" r=\"4\" fill=\"#c0392b\"/><text x=\"209\" y=\"66\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\"></text></g></svg>",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "关于电能和电功，判断下列说法。",
+     "statements": [
+      "千瓦时是电能的单位",
+      "用电器两端电压越大，消耗的电能一定越多",
+      "给手机充电时，电能转化为化学能储存在电池里"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "由 $W=UIt$，电能还与电流和时间有关，只看电压下不了结论。充电时电能转化为化学能，放电时再反过来。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "手机快充时，充电器的输出电压为 $9\\ \\mathrm{V}$，输出电流为 $2\\ \\mathrm{A}$，保持这个状态 $30\\ \\mathrm{min}$，输出的电能是 ____ $\\mathrm{J}$",
+     "answer": "32400",
+     "verify": "9*2*30*60",
+     "explain": "$t=1800\\ \\mathrm{s}$，$W=UIt=9\\times2\\times1800\\ \\mathrm{J}=3.24\\times10^{4}\\ \\mathrm{J}$。时间要化成秒。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "电能表上标着“$3000\\ \\mathrm{imp/(kW\\cdot h)}$”。只让一台除湿机工作一段时间，指示灯闪了 60 次，除湿机消耗的电能是",
+     "choices": [
+      "$2\\times10^{-2}\\ \\mathrm{J}$",
+      "$50\\ \\mathrm{kW\\cdot h}$",
+      "$1.8\\times10^{5}\\ \\mathrm{J}$",
+      "$7.2\\times10^{4}\\ \\mathrm{J}$"
+     ],
+     "answer": 3,
+     "explain": "$W=\\dfrac{60}{3000}\\ \\mathrm{kW\\cdot h}=0.02\\ \\mathrm{kW\\cdot h}=0.02\\times3.6\\times10^{6}\\ \\mathrm{J}=7.2\\times10^{4}\\ \\mathrm{J}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "match",
+     "stem": "把装置或过程和它的能量转化连起来。",
+     "left": [
+      "电动自行车充电",
+      "水电站的发电机发电",
+      "太阳能电池板供电",
+      "电烙铁工作"
+     ],
+     "right": [
+      "太阳能转化为电能",
+      "电能转化为内能",
+      "电能转化为化学能",
+      "机械能转化为电能"
+     ],
+     "answer": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "explain": "看清消耗的是什么能、得到的是什么能。充电是把电能存成化学能；水轮机带动发电机，是机械能变成电能。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "一段阻值为 $48.4\\ \\Omega$ 的电热丝接在 $220\\ \\mathrm{V}$ 的电压下，通电 $100\\ \\mathrm{s}$，电流做功 ____ $\\mathrm{J}$",
+     "answer": "1*10^5",
+     "verify": "220^2/48.4*100",
+     "explain": "先由欧姆定律得 $I=\\dfrac{U}{R}=\\dfrac{220}{48.4}\\ \\mathrm{A}$，再代入 $W=UIt=\\dfrac{U^{2}}{R}t=\\dfrac{220^{2}}{48.4}\\times100\\ \\mathrm{J}=1\\times10^{5}\\ \\mathrm{J}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "小林想知道家里电热水器的工作电流。他关掉其他用电器，只让电热水器工作 $3\\ \\mathrm{min}$，看到如图所示的电能表指示灯闪了 165 次。电热水器两端的电压按 $220\\ \\mathrm{V}$ 计算。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 这段时间消耗的电能为 ____ $\\mathrm{kW\\cdot h}$",
+       "answer": "0.055",
+       "verify": "165/3000",
+       "explain": "每闪 3000 次是 $1\\ \\mathrm{kW\\cdot h}$，$165\\div3000=0.055$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 合 ____ $\\mathrm{J}$",
+       "answer": "1.98*10^5",
+       "verify": "165/3000*3.6*10^6",
+       "explain": "$0.055\\times3.6\\times10^{6}\\ \\mathrm{J}=1.98\\times10^{5}\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 电热水器的工作电流为 ____ $\\mathrm{A}$",
+       "answer": "5",
+       "verify": "165/3000*3.6*10^6/(220*180)",
+       "explain": "$I=\\dfrac{W}{Ut}=\\dfrac{1.98\\times10^{5}}{220\\times180}\\ \\mathrm{A}=5\\ \\mathrm{A}$。"
+      }
+     ],
+     "explain": "先用闪烁次数求电能，再统一成焦耳和秒，由 $W=UIt$ 反推电流。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"14\" width=\"180\" height=\"172\" rx=\"8\" fill=\"#fff\"/><text x=\"160\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">电能表</text><text x=\"118\" y=\"66\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">kW·h</text><rect x=\"92\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"103.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1</text><rect x=\"119\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"130.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><rect x=\"146\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"157.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0</text><rect x=\"173\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#fff\"/><text x=\"184.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">7</text><rect x=\"200\" y=\"76\" width=\"23\" height=\"30\" rx=\"0\" fill=\"#f3c9c4\"/><text x=\"211.5\" y=\"97\" font-size=\"17\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">5</text><circle cx=\"198\" cy=\"106\" r=\"2\" fill=\"#1d2320\"/><text x=\"160\" y=\"134\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">220 V  10(40) A  50 Hz</text><text x=\"160\" y=\"158\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3000 imp/(kW·h)</text><circle cx=\"222\" cy=\"62\" r=\"4\" fill=\"#c0392b\"/><text x=\"209\" y=\"66\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\"></text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "multi",
+     "stem": "（多选）如图所示，电源电压为 $6\\ \\mathrm{V}$，$R_1=10\\ \\Omega$，$R_2=20\\ \\Omega$。闭合开关，通电 $10\\ \\mathrm{s}$。下列说法正确的是",
+     "choices": [
+      "通过两个电阻的电流之比为 $1:2$",
+      "电流通过两个电阻做功之比为 $1:2$",
+      "整个电路消耗的电能是 $12\\ \\mathrm{J}$",
+      "若改为并联，相同时间做功之比仍为 $1:2$"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "串联电路电流处处相等，$I=\\dfrac{6}{30}\\ \\mathrm{A}=0.2\\ \\mathrm{A}$，$W_1:W_2=U_1:U_2=R_1:R_2=1:2$，总电能 $W=UIt=6\\times0.2\\times10\\ \\mathrm{J}=12\\ \\mathrm{J}$。并联时电压相等，阻值小的电流大，做功之比变成 $2:1$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"50,60 270,60\"/><polyline points=\"50,60 50,150 270,150 270,60\"/><rect x=\"88\" y=\"52.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><rect x=\"188\" y=\"52.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"110\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₁</text><text x=\"210\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₂</text><rect x=\"121\" y=\"138\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"121,144 121,156\" stroke-width=\"3\"/><polyline points=\"127,139 127,161\" stroke-width=\"1.6\"/><polyline points=\"133,144 133,156\" stroke-width=\"3\"/><polyline points=\"139,139 139,161\" stroke-width=\"1.6\"/><rect x=\"187\" y=\"145\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"185,150 215,150\"/><circle cx=\"185\" cy=\"150\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"215\" cy=\"150\" r=\"2.6\" fill=\"#fff\"/><text x=\"130\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">6 V</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "图书馆把 5 盏工作电流为 $0.2\\ \\mathrm{A}$ 的旧灯换成 5 盏工作电流为 $0.05\\ \\mathrm{A}$ 的 LED 灯，亮度不变，灯两端电压都是 $220\\ \\mathrm{V}$。按每天开灯 $5\\ \\mathrm{h}$、一个月 30 天计算，每月可以节约电能 ____ $\\mathrm{kW\\cdot h}$",
+     "answer": "24.75",
+     "verify": "220*(0.2-0.05)*5*5*30/1000",
+     "explain": "5 盏灯总电流减少 $5\\times0.15\\ \\mathrm{A}=0.75\\ \\mathrm{A}$，每小时少用 $220\\times0.75\\ \\mathrm{W\\cdot h}=165\\ \\mathrm{W\\cdot h}=0.165\\ \\mathrm{kW\\cdot h}$，共 $150\\ \\mathrm{h}$，节约 $24.75\\ \\mathrm{kW\\cdot h}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "小电动机两端电压为 ${UU:d}\\ \\mathrm{V}$，电流为 ${II:d}\\ \\mathrm{A}$，工作 ${t:d}\\ \\mathrm{min}$，消耗的电能是 ____ $\\mathrm{J}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        3,
+        6,
+        9,
+        12
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.3,
+        0.5,
+        1
+       ]
+      },
+      "t": [
+       1,
+       10
+      ]
+     },
+     "let": {
+      "WW": "UU*II*t*60"
+     },
+     "answer": "WW",
+     "difficulty": 1,
+     "explain": "时间化成秒，$W=UIt={UU:d}\\times{II:d}\\times{t:d}\\times60\\ \\mathrm{J}={WW:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "电能表标有“${NN:d}\\ \\mathrm{imp/(kW\\cdot h)}$”，只让一个用电器工作，指示灯闪了 {k:d} 次，它消耗的电能是 ____ $\\mathrm{J}$",
+     "vars": {
+      "NN": {
+       "choose": [
+        1200,
+        1600,
+        3000,
+        3600
+       ]
+      },
+      "k": {
+       "choose": [
+        24,
+        30,
+        36,
+        48,
+        60,
+        90,
+        120
+       ]
+      }
+     },
+     "let": {
+      "WW": "k*3600000/NN"
+     },
+     "answer": "WW",
+     "difficulty": 2,
+     "explain": "$W=\\dfrac{{k:d}}{{NN:d}}\\ \\mathrm{kW\\cdot h}$，再乘 $3.6\\times10^{6}$，得 ${WW:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "一个用电器在 ${UU:d}\\ \\mathrm{V}$ 的电压下工作 ${t:d}\\ \\mathrm{s}$，消耗了 ${WW:d}\\ \\mathrm{J}$ 的电能，通过它的电流是 ____ $\\mathrm{A}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        6,
+        12,
+        24,
+        36,
+        220
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      },
+      "t": {
+       "choose": [
+        10,
+        20,
+        50,
+        100
+       ]
+      }
+     },
+     "let": {
+      "WW": "UU*II*t"
+     },
+     "answer": "WW/(UU*t)",
+     "difficulty": 2,
+     "explain": "由 $W=UIt$ 得 $I=\\dfrac{W}{Ut}=\\dfrac{{WW:d}}{{UU:d}\\times{t:d}}\\ \\mathrm{A}={II:d}\\ \\mathrm{A}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph9a18p02",
+   "title": "电功率",
+   "prereq": [
+    "ph9a18p01"
+   ],
+   "keywords": [
+    "电功率 P=UI",
+    "额定功率 实际功率",
+    "电功率 计算 初中物理"
+   ],
+   "lesson": "两台水泵抽完同一池水，一台用 1 小时，一台用 10 分钟，做的功一样，快慢不同。**电功率**就是表示电流做功快慢的物理量，用 $P$ 表示：$$P=\\frac{W}{t}=UI$$ $W$ 用 J、$t$ 用 s，或 $U$ 用 V、$I$ 用 A，得到的 $P$ 都是瓦（W），$1\\ \\mathrm{kW}=10^{3}\\ \\mathrm{W}$。如果 $P$ 用 kW、$t$ 用 h，$W=Pt$ 得到的就是千瓦时。\n\n铭牌上写着“$220\\ \\mathrm{V}\\ \\ 40\\ \\mathrm{W}$”：额定电压 220 V，在这个电压下的功率（额定功率）是 40 W。电压变了，**实际功率**也跟着变，灯的亮度由实际功率决定。\n\n对电灯丝、电热丝这类用电器，把 $I=\\dfrac{U}{R}$ 代入，还能得到 $P=\\dfrac{U^{2}}{R}$ 和 $P=I^{2}R$。并联比功率用前一个（$U$ 相同），串联用后一个（$I$ 相同）。\n\n**例** 一只灯泡标有“$220\\ \\mathrm{V}\\ \\ 40\\ \\mathrm{W}$”，不计灯丝电阻的变化，它接在 $110\\ \\mathrm{V}$ 电压下的实际功率是多少？\n\n解：灯丝电阻 $R=\\dfrac{U_{额}^{2}}{P_{额}}=\\dfrac{220^{2}}{40}\\ \\Omega=1210\\ \\Omega$。\n实际功率 $P=\\dfrac{U^{2}}{R}=\\dfrac{110^{2}}{1210}\\ \\mathrm{W}=10\\ \\mathrm{W}$，\n只有额定功率的 $\\dfrac14$，不是 $\\dfrac12$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：滑动变阻器让功率怎么变",
+     "body": "$10\\ \\Omega$ 的定值电阻和滑动变阻器串联，接在 $6\\ \\mathrm{V}$ 电源上。拖动滑片让变阻器阻值变大，你会看到电流减小，定值电阻两端的电压也减小，它的功率降得更快：变阻器为 0 时，功率是 $6\\ \\mathrm{V}\\times0.6\\ \\mathrm{A}=3.6\\ \\mathrm{W}$；变阻器为 $10\\ \\Omega$ 时电流减半，功率只剩 $0.9\\ \\mathrm{W}$，是原来的四分之一。因为 $P=UI$，对同一个电阻，电压和电流同时减半，乘积就变成四分之一。结论：同一个电阻的功率与电流的平方成正比。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "r": 0,
+      "R1": 10,
+      "R2": 20,
+      "show": [
+       "power"
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "变阻器调到 $20\\ \\Omega$ 时，$10\\ \\Omega$ 定值电阻的功率是 ____ $\\mathrm{W}$",
+      "answer": "0.4",
+      "verify": "(6/30)^2*10",
+      "explain": "$I=\\dfrac{6}{10+20}\\ \\mathrm{A}=0.2\\ \\mathrm{A}$，$P=I^{2}R=0.2^{2}\\times10\\ \\mathrm{W}=0.4\\ \\mathrm{W}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：电压减半，功率也减半？",
+     "body": "灯泡标有“$12\\ \\mathrm{V}\\ \\ 24\\ \\mathrm{W}$”，接到 $6\\ \\mathrm{V}$ 电源上。有同学说：$24\\ \\mathrm{W}$ 时电流是 $2\\ \\mathrm{A}$，所以现在功率是 $6\\ \\mathrm{V}\\times2\\ \\mathrm{A}=12\\ \\mathrm{W}$。先想想哪里不对。$2\\ \\mathrm{A}$ 是电压为 $12\\ \\mathrm{V}$ 时的电流，电压降到 $6\\ \\mathrm{V}$ 后电流也变小了，不能继续用。若不计电阻变化，$R=\\dfrac{12^{2}}{24}\\ \\Omega=6\\ \\Omega$，此时电流 $1\\ \\mathrm{A}$，功率 $6\\ \\mathrm{W}$。避免的办法：换了工作状态，只有电阻（近似）不变，先求 $R$，再求新的电流和功率。",
+     "check": {
+      "type": "judge",
+      "stem": "一只标有“$12\\ \\mathrm{V}\\ \\ 24\\ \\mathrm{W}$”的灯泡，不管接在多大的电压下，通过它的电流都是 $2\\ \\mathrm{A}$。",
+      "answer": false,
+      "explain": "$2\\ \\mathrm{A}$ 只是额定电压下的电流，电压变了，电流也变。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "三个公式从哪里来，什么时候能用",
+     "body": "出发点只有一个：$W=UIt$。两边除以 $t$，得到 $P=UI$，它对任何用电器都成立，电动机、手机、灯都能用。如果用电器只是一段电阻，欧姆定律 $I=\\dfrac{U}{R}$ 成立，代入得 $P=U\\cdot\\dfrac{U}{R}=\\dfrac{U^{2}}{R}$；或者把 $U=IR$ 代入，得 $P=I^{2}R$。这两个式子多用了欧姆定律，所以不能拿来算正在转动的电动机消耗的功率。看上去一个说“$R$ 越大功率越小”，一个说“$R$ 越大功率越大”，其实不矛盾：前者要求 $U$ 不变（并联），后者要求 $I$ 不变（串联）。先看清哪个量相同，再选公式。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "judge",
+     "stem": "关于电功率，判断下列说法。",
+     "statements": [
+      "电功率大的用电器，消耗的电能一定多",
+      "用电器的实际功率可以大于额定功率",
+      "同一只灯泡，实际功率越大就越亮"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "消耗的电能 $W=Pt$ 还要看时间。电压高于额定电压时，实际功率就超过额定功率，用电器容易损坏。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "电饭煲接在 $220\\ \\mathrm{V}$ 电路中正常煮饭，电流为 $5\\ \\mathrm{A}$，它的电功率是 ____ $\\mathrm{W}$",
+     "answer": "1100",
+     "verify": "220*5",
+     "explain": "$P=UI=220\\ \\mathrm{V}\\times5\\ \\mathrm{A}=1100\\ \\mathrm{W}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "下列对用电器正常工作时电功率的估计，最合理的是",
+     "choices": [
+      "卧室空调约 $1000\\ \\mathrm{W}$",
+      "学生计算器约 $100\\ \\mathrm{W}$",
+      "LED 台灯约 $500\\ \\mathrm{W}$",
+      "电子手表约 $10\\ \\mathrm{W}$"
+     ],
+     "answer": 0,
+     "explain": "家用空调在千瓦左右；计算器不到 $1$ mW，LED 台灯约十瓦，电子手表只有几微瓦。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "甲、乙两个用电器消耗的电能随时间变化的图像如图所示。它们的电功率之比 $P_{甲}:P_{乙}$ 是",
+     "choices": [
+      "$2:1$",
+      "$1:3$",
+      "$3:1$",
+      "$3:2$"
+     ],
+     "answer": 2,
+     "explain": "图线上取整点：甲 $4\\ \\mathrm{s}$ 消耗 $24\\ \\mathrm{J}$，功率 $6\\ \\mathrm{W}$；乙 $6\\ \\mathrm{s}$ 消耗 $12\\ \\mathrm{J}$，功率 $2\\ \\mathrm{W}$。功率之比为 $3:1$，也就是图线的倾斜程度之比。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"#d5dbd8\" stroke-width=\"1\"><polyline points=\"116.67,160 116.67,40\"/><polyline points=\"183.33,160 183.33,40\"/><polyline points=\"250,160 250,40\"/><polyline points=\"50,130 250,130\"/><polyline points=\"50,100 250,100\"/><polyline points=\"50,70 250,70\"/><polyline points=\"50,40 250,40\"/></g><polyline points=\"50,160 266,160\"/><path d=\"M266 160 L259.67 162.99 L259.67 157.01 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"50,160 50,24\"/><path d=\"M50 24 L52.99 30.33 L47.01 30.33 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"116.67\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><text x=\"183.33\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">4</text><text x=\"250\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">6</text><text x=\"44\" y=\"134\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">6</text><text x=\"44\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">12</text><text x=\"44\" y=\"74\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">18</text><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">24</text><text x=\"44\" y=\"174\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"270\" y=\"165\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">t/s</text><text x=\"58\" y=\"32\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">W/J</text><polyline points=\"50,160 183.33,40\"/><polyline points=\"50,160 250,100\"/><text x=\"136.67\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><text x=\"260\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "电热水壶标有“$220\\ \\mathrm{V}\\ \\ 1210\\ \\mathrm{W}$”，它正常工作时电热丝的电阻是 ____ $\\Omega$",
+     "answer": "40",
+     "verify": "220^2/1210",
+     "explain": "由 $P=\\dfrac{U^{2}}{R}$ 得 $R=\\dfrac{U^{2}}{P}=\\dfrac{220^{2}}{1210}\\ \\Omega=40\\ \\Omega$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "汽车灯泡标有“$24\\ \\mathrm{V}\\ \\ 48\\ \\mathrm{W}$”。把它接到 $12\\ \\mathrm{V}$ 的电源上，不计灯丝电阻的变化，它的实际功率是 ____ $\\mathrm{W}$",
+     "answer": "12",
+     "verify": "12^2/(24^2/48)",
+     "explain": "$R=\\dfrac{24^{2}}{48}\\ \\Omega=12\\ \\Omega$，$P=\\dfrac{12^{2}}{12}\\ \\mathrm{W}=12\\ \\mathrm{W}$。电压减半，功率变为四分之一。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）甲灯标有“$220\\ \\mathrm{V}\\ \\ 100\\ \\mathrm{W}$”，乙灯标有“$220\\ \\mathrm{V}\\ \\ 25\\ \\mathrm{W}$”，按图串联在 $220\\ \\mathrm{V}$ 的电路中。不计灯丝电阻的变化，下列说法正确的是",
+     "choices": [
+      "甲灯能够正常发光",
+      "通过两灯的电流相等",
+      "乙灯比甲灯更亮",
+      "两灯的总功率为 $20\\ \\mathrm{W}$"
+     ],
+     "answer": [
+      1,
+      2,
+      3
+     ],
+     "explain": "$R_{甲}=484\\ \\Omega$，$R_{乙}=1936\\ \\Omega$。串联电流相等，由 $P=I^{2}R$，阻值大的乙灯实际功率大、更亮。总功率 $\\dfrac{220^{2}}{484+1936}\\ \\mathrm{W}=20\\ \\mathrm{W}$。甲灯分到的电压不足 $220\\ \\mathrm{V}$，不能正常发光。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"50,60 270,60 270,150 50,150 50,60\"/><circle cx=\"110\" cy=\"60\" r=\"11\" fill=\"#fff\"/><polyline points=\"102.22,52.22 117.78,67.78\"/><polyline points=\"102.22,67.78 117.78,52.22\"/><circle cx=\"210\" cy=\"60\" r=\"11\" fill=\"#fff\"/><polyline points=\"202.22,52.22 217.78,67.78\"/><polyline points=\"202.22,67.78 217.78,52.22\"/><text x=\"110\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲 220 V 100 W</text><text x=\"214\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙 220 V 25 W</text><rect x=\"145\" y=\"146\" width=\"30\" height=\"8\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"145\" cy=\"150\" r=\"3\" fill=\"#fff\"/><circle cx=\"175\" cy=\"150\" r=\"3\" fill=\"#fff\"/><text x=\"160\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">220 V</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "图是一款双挡电暖器的简化电路，电源电压为 $220\\ \\mathrm{V}$，$R_1=44\\ \\Omega$，$R_2=176\\ \\Omega$，$S$ 是换挡开关。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 高温挡对应的状态是",
+       "choices": [
+        "S 闭合，只有 $R_1$ 工作",
+        "S 断开，两个电阻串联",
+        "S 闭合，只有 $R_2$ 工作",
+        "S 断开，两个电阻并联"
+       ],
+       "answer": 0,
+       "explain": "总电压不变，$P=\\dfrac{U^{2}}{R}$，总电阻最小时功率最大。S 闭合把 $R_2$ 短路，只剩 $R_1$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 高温挡的电功率为 ____ $\\mathrm{W}$",
+       "answer": "1100",
+       "verify": "220^2/44",
+       "explain": "$P=\\dfrac{220^{2}}{44}\\ \\mathrm{W}=1100\\ \\mathrm{W}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 低温挡工作 $0.5\\ \\mathrm{h}$ 消耗的电能为 ____ $\\mathrm{kW\\cdot h}$",
+       "answer": "0.11",
+       "verify": "220^2/(44+176)/1000*0.5",
+       "explain": "$P=\\dfrac{220^{2}}{44+176}\\ \\mathrm{W}=220\\ \\mathrm{W}=0.22\\ \\mathrm{kW}$，$W=Pt=0.22\\times0.5\\ \\mathrm{kW\\cdot h}=0.11\\ \\mathrm{kW\\cdot h}$。"
+      }
+     ],
+     "explain": "多挡位问题先判断每种状态的总电阻：电压一定，总电阻小的是高温挡。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"40,50 280,50 280,150 40,150\"/><circle cx=\"40\" cy=\"50\" r=\"3\" fill=\"#fff\"/><circle cx=\"40\" cy=\"150\" r=\"3\" fill=\"#fff\"/><text x=\"40\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">220 V</text><polyline points=\"140,50 140,95 230,95 230,50\"/><rect x=\"172\" y=\"90\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"170,95 195,80\"/><circle cx=\"170\" cy=\"95\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"200\" cy=\"95\" r=\"2.6\" fill=\"#fff\"/><rect x=\"68\" y=\"42.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><rect x=\"163\" y=\"42.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"90\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₁</text><text x=\"185\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₂</text><text x=\"210\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><circle cx=\"140\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"230\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "小灯泡和一个定值电阻的 $I-U$ 图像如图所示，直线是定值电阻，曲线是灯。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 把它们并联接在 $2\\ \\mathrm{V}$ 的电源上，干路电流为 ____ $\\mathrm{A}$",
+       "answer": "0.6",
+       "verify": "0.2+0.4",
+       "explain": "并联时两者电压都是 $2\\ \\mathrm{V}$，读图得电阻中电流 $0.2\\ \\mathrm{A}$，灯中电流 $0.4\\ \\mathrm{A}$，相加得 $0.6\\ \\mathrm{A}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 改为串联，电路中电流为 $0.4\\ \\mathrm{A}$，电源电压为 ____ $\\mathrm{V}$",
+       "answer": "6",
+       "verify": "4+2",
+       "explain": "串联时电流都是 $0.4\\ \\mathrm{A}$，读图得电阻两端 $4\\ \\mathrm{V}$、灯两端 $2\\ \\mathrm{V}$，电源电压 $6\\ \\mathrm{V}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 第 (2) 问中电路的总功率为 ____ $\\mathrm{W}$",
+       "answer": "2.4",
+       "verify": "6*0.4",
+       "explain": "$P=UI=6\\ \\mathrm{V}\\times0.4\\ \\mathrm{A}=2.4\\ \\mathrm{W}$。"
+      }
+     ],
+     "explain": "灯丝电阻随温度变化，不能用一个固定阻值计算。并联就在图上找同一个电压，串联就找同一个电流。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"#d5dbd8\" stroke-width=\"1\"><polyline points=\"120,160 120,40\"/><polyline points=\"190,160 190,40\"/><polyline points=\"260,160 260,40\"/><polyline points=\"50,120 260,120\"/><polyline points=\"50,80 260,80\"/><polyline points=\"50,40 260,40\"/></g><polyline points=\"50,160 276,160\"/><path d=\"M276 160 L269.67 162.99 L269.67 157.01 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"50,160 50,24\"/><path d=\"M50 24 L52.99 30.33 L47.01 30.33 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"120\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><text x=\"190\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">4</text><text x=\"260\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">6</text><text x=\"44\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.2</text><text x=\"44\" y=\"84\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.4</text><text x=\"44\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.6</text><text x=\"44\" y=\"174\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"280\" y=\"165\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">U/V</text><text x=\"58\" y=\"32\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">I/A</text><polyline points=\"50,160 260,40\"/><path d=\"M50 160 C54.67 152 66.33 125.33 78 112 C89.67 98.67 101.33 89.33 120 80 C138.67 70.67 166.67 62.67 190 56 C213.33 49.33 248.33 42.67 260 40\" fill=\"none\"/><text x=\"214.5\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">定值电阻</text><text x=\"155\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">灯</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "fill",
+     "stem": "傍晚用电高峰，小周让标有“$220\\ \\mathrm{V}\\ \\ 1210\\ \\mathrm{W}$”的电热水壶单独工作，$1\\ \\mathrm{min}$ 内标有“$3000\\ \\mathrm{imp/(kW\\cdot h)}$”的电能表指示灯闪了 50 次。不计电热丝电阻的变化，此时水壶两端的实际电压是 ____ $\\mathrm{V}$",
+     "answer": "200",
+     "verify": "sqrt(50/3000*3.6*10^6/60*220^2/1210)",
+     "explain": "$W=\\dfrac{50}{3000}\\ \\mathrm{kW\\cdot h}=6\\times10^{4}\\ \\mathrm{J}$，实际功率 $P=\\dfrac{6\\times10^{4}}{60}\\ \\mathrm{W}=1000\\ \\mathrm{W}$。电阻 $R=\\dfrac{220^{2}}{1210}\\ \\Omega=40\\ \\Omega$，由 $P=\\dfrac{U^{2}}{R}$ 得 $U=\\sqrt{PR}=\\sqrt{1000\\times40}\\ \\mathrm{V}=200\\ \\mathrm{V}$。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "一个用电器两端电压为 ${UU:d}\\ \\mathrm{V}$，通过的电流为 ${II:d}\\ \\mathrm{A}$，它的电功率是 ____ $\\mathrm{W}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        3,
+        6,
+        12,
+        24,
+        36,
+        220
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.5,
+        1.5,
+        2,
+        4
+       ]
+      }
+     },
+     "let": {
+      "PP": "UU*II"
+     },
+     "answer": "PP",
+     "difficulty": 1,
+     "explain": "$P=UI={UU:d}\\times{II:d}\\ \\mathrm{W}={PP:d}\\ \\mathrm{W}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "电热器标有“${UU:d}\\ \\mathrm{V}\\ \\ {PP:d}\\ \\mathrm{W}$”，不计电阻变化，接在 ${VV:d}\\ \\mathrm{V}$ 的电压下，实际功率是 ____ $\\mathrm{W}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        12,
+        24,
+        36
+       ]
+      },
+      "RR": {
+       "choose": [
+        4,
+        6,
+        9,
+        12,
+        18
+       ]
+      },
+      "VV": {
+       "choose": [
+        6,
+        12,
+        18,
+        24
+       ]
+      }
+     },
+     "let": {
+      "PP": "UU^2/RR",
+      "QQ": "VV^2/RR"
+     },
+     "where": "VV<UU",
+     "answer": "QQ",
+     "difficulty": 2,
+     "explain": "$R=\\dfrac{U_{额}^{2}}{P_{额}}={RR:d}\\ \\Omega$，$P=\\dfrac{{VV:d}^{2}}{{RR:d}}\\ \\mathrm{W}={QQ:d}\\ \\mathrm{W}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "功率为 ${PP:d}\\ \\mathrm{W}$ 的用电器，正常工作消耗 $1\\ \\mathrm{kW\\cdot h}$ 电能，可以工作 ____ $\\mathrm{h}$",
+     "vars": {
+      "PP": {
+       "choose": [
+        5,
+        8,
+        10,
+        20,
+        25,
+        40,
+        50,
+        80,
+        100,
+        200,
+        250,
+        500
+       ]
+      }
+     },
+     "let": {
+      "t": "1000/PP"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "$t=\\dfrac{W}{P}=\\dfrac{1\\ \\mathrm{kW\\cdot h}}{{PP:d}\\ \\mathrm{W}}={t:d}\\ \\mathrm{h}$，注意先把瓦化成千瓦。"
+    }
+   ]
+  },
+  {
+   "id": "ph9a18p03",
+   "title": "测量小灯泡的电功率",
+   "prereq": [
+    "ph9a18p02"
+   ],
+   "keywords": [
+    "测量小灯泡的电功率 实验",
+    "伏安法测电功率",
+    "小灯泡 额定功率 实验"
+   ],
+   "lesson": "铭牌说灯泡“$2.5\\ \\mathrm{V}\\ \\ 0.3\\ \\mathrm{A}$”，它真的是这样吗？接低一点或高一点的电压，功率又是多少？这个实验就是回答这些问题。\n\n**原理**是 $P=UI$：用电压表测灯两端电压，用电流表测通过灯的电流，相乘得到功率。滑动变阻器和灯串联，任务有两个：改变灯两端的电压；闭合开关前滑到阻值最大处，保护电路。\n\n**操作要点**：连线时开关断开；调滑片时眼睛盯住**电压表**，先调到额定电压，测出额定功率；再调到比额定电压低一些、高出约五分之一，各测一次。三次结果**不能求平均**，因为电压不同，实际功率本来就不同，取平均没有意义。数据还说明：电压升高，灯丝温度升高，电阻变大。\n\n**例** 电源电压 $4.5\\ \\mathrm{V}$，灯泡额定电压 $2.5\\ \\mathrm{V}$。电压表示数为 $2.5\\ \\mathrm{V}$ 时，电流表示数为 $0.28\\ \\mathrm{A}$。求灯泡的额定功率和这时变阻器接入的阻值。\n\n解：$P=UI=2.5\\ \\mathrm{V}\\times0.28\\ \\mathrm{A}=0.7\\ \\mathrm{W}$。\n变阻器两端电压 $U_{滑}=4.5\\ \\mathrm{V}-2.5\\ \\mathrm{V}=2\\ \\mathrm{V}$，\n$R_{滑}=\\dfrac{U_{滑}}{I}=\\dfrac{2\\ \\mathrm{V}}{0.28\\ \\mathrm{A}}\\approx7.1\\ \\Omega$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：滑片怎样控制电压和功率",
+     "body": "把图中 $10\\ \\Omega$ 的定值电阻当成被测的灯（真灯的电阻会随温度变，这里先不管）。滑片从阻值最大处开始拖动，你会看到变阻器接入的阻值越小，电流越大，被测电阻分到的电压越高，功率 $P=UI$ 随之增大。因为串联电路总电压不变，变阻器少分一些，灯就多分一些。实验时正是这样把灯两端的电压准确调到额定值，读出电流，再相乘。结论：变阻器既能保护电路，又能让灯处在不同的电压下，从而测出不同的实际功率。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "r": 0,
+      "R1": 10,
+      "R2": 20,
+      "show": [
+       "power"
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "要让灯两端的电压增大一些，应当让变阻器接入电路的阻值",
+      "choices": [
+       "变大",
+       "变小",
+       "保持不变",
+       "变大变小都行"
+      ],
+      "answer": 1,
+      "explain": "接入阻值变小，它分到的电压减小，灯两端的电压就升高。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：把三次功率取平均",
+     "body": "某同学测出灯泡在 $2.0\\ \\mathrm{V}$、$2.5\\ \\mathrm{V}$、$3.0\\ \\mathrm{V}$ 下的功率分别是 $0.48\\ \\mathrm{W}$、$0.70\\ \\mathrm{W}$、$0.90\\ \\mathrm{W}$，又写“额定功率为平均值 $0.69\\ \\mathrm{W}$”。先想想错在哪里。测定值电阻时多次测量取平均，是因为每次测的都是同一个量，平均能减小误差；这里三次电压不同，测的是三个不同的实际功率，不是同一个量。额定功率只有一个，就是额定电压 $2.5\\ \\mathrm{V}$ 下的 $0.70\\ \\mathrm{W}$。避免的办法：先问自己“这几次测的是不是同一个量”。",
+     "check": {
+      "type": "judge",
+      "stem": "测小灯泡电功率时改变电压多次测量，目的是求平均值减小误差。",
+      "answer": false,
+      "explain": "目的是比较不同电压下的实际功率，不能求平均。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "灯不亮时怎样找故障",
+     "body": "先看两只电表，再下结论。**第一步，看电流表**：示数几乎为零，说明电路某处断开；有明显示数，说明电路是通的。**第二步，看电压表**：电流为零而电压表示数接近电源电压，说明电压表两端经导线和电源连通，断点就在灯这里，多半是灯丝断了或灯座接触不良；电流有示数而电压为零，说明灯被短路。**第三步，都有较小示数**，说明电路没坏，只是变阻器接入阻值太大，灯的实际功率太小，移动滑片就行。例如电源 $3\\ \\mathrm{V}$，电流表无示数，电压表示数约 $3\\ \\mathrm{V}$，就检查灯泡和灯座。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "测量小灯泡电功率的实验中，移动滑动变阻器滑片，直接目的是",
+     "choices": [
+      "改变电源的电压",
+      "保持灯的电阻不变",
+      "改变灯两端的电压",
+      "保持电路电流不变"
+     ],
+     "answer": 2,
+     "explain": "变阻器与灯串联，接入阻值改变，灯分到的电压跟着改变，从而测出不同电压下的功率。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "order",
+     "stem": "把测量小灯泡额定功率的操作按正确顺序排列。",
+     "steps": [
+      "断开开关，按电路图连接电路",
+      "把滑片移到变阻器阻值最大处",
+      "闭合开关，移动滑片，使电压表示数等于额定电压",
+      "读出此时电流表的示数",
+      "用 $P=UI$ 算出额定功率"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "连线时开关断开，闭合开关前变阻器调到最大阻值；先调准额定电压再读电流，最后计算。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "judge",
+     "stem": "关于测量小灯泡电功率的实验，判断下列说法。",
+     "statements": [
+      "电压表应并联在小灯泡两端",
+      "调到额定电压时，眼睛应主要看电流表",
+      "灯两端电压不同，测得的功率也不同"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "额定状态以电压为准，移动滑片时应盯住电压表，等示数达到额定电压再读电流。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "fill",
+     "stem": "实验中，电压表示数为 $2.5\\ \\mathrm{V}$，电流表用 $0\\sim0.6\\ \\mathrm{A}$ 量程，指针位置如图所示。小灯泡此时的电功率是 ____ $\\mathrm{W}$",
+     "answer": "0.7",
+     "verify": "2.5*0.28",
+     "explain": "分度值为 $0.02\\ \\mathrm{A}$，指针在 $0.2$ 右边第 4 小格，电流为 $0.28\\ \\mathrm{A}$，$P=2.5\\times0.28\\ \\mathrm{W}=0.7\\ \\mathrm{W}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M64.24 84.65 A125 125 0 0 1 255.76 84.65\" fill=\"none\"/><polyline points=\"64.24,84.65 73.44,92.37\" stroke-width=\"1.4\"/><polyline points=\"69.08,79.22 72.72,82.65\" stroke-width=\"1\"/><polyline points=\"74.22,74.08 77.65,77.72\" stroke-width=\"1\"/><polyline points=\"79.65,69.24 82.87,73.07\" stroke-width=\"1\"/><polyline points=\"85.36,64.73 88.34,68.75\" stroke-width=\"1\"/><polyline points=\"91.31,60.56 95.71,67.25\" stroke-width=\"1\"/><polyline points=\"97.5,56.75 100,61.08\" stroke-width=\"1\"/><polyline points=\"103.9,53.3 106.14,57.76\" stroke-width=\"1\"/><polyline points=\"110.49,50.22 112.47,54.81\" stroke-width=\"1\"/><polyline points=\"117.25,47.54 118.96,52.24\" stroke-width=\"1\"/><polyline points=\"124.15,45.25 127.59,56.75\" stroke-width=\"1.4\"/><polyline points=\"131.17,43.37 132.33,48.23\" stroke-width=\"1\"/><polyline points=\"138.29,41.9 139.16,46.82\" stroke-width=\"1\"/><polyline points=\"145.49,40.85 146.07,45.81\" stroke-width=\"1\"/><polyline points=\"152.73,40.21 153.02,45.2\" stroke-width=\"1\"/><polyline points=\"160,40 160,48\" stroke-width=\"1\"/><polyline points=\"167.27,40.21 166.98,45.2\" stroke-width=\"1\"/><polyline points=\"174.51,40.85 173.93,45.81\" stroke-width=\"1\"/><polyline points=\"181.71,41.9 180.84,46.82\" stroke-width=\"1\"/><polyline points=\"188.83,43.37 187.67,48.23\" stroke-width=\"1\"/><polyline points=\"195.85,45.25 192.41,56.75\" stroke-width=\"1.4\"/><polyline points=\"202.75,47.54 201.04,52.24\" stroke-width=\"1\"/><polyline points=\"209.51,50.22 207.53,54.81\" stroke-width=\"1\"/><polyline points=\"216.1,53.3 213.86,57.76\" stroke-width=\"1\"/><polyline points=\"222.5,56.75 220,61.08\" stroke-width=\"1\"/><polyline points=\"228.69,60.56 224.29,67.25\" stroke-width=\"1\"/><polyline points=\"234.64,64.73 231.66,68.75\" stroke-width=\"1\"/><polyline points=\"240.35,69.24 237.13,73.07\" stroke-width=\"1\"/><polyline points=\"245.78,74.08 242.35,77.72\" stroke-width=\"1\"/><polyline points=\"250.92,79.22 247.28,82.65\" stroke-width=\"1\"/><polyline points=\"255.76,84.65 246.56,92.37\" stroke-width=\"1.4\"/><text x=\"55.82\" y=\"81.58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"120.99\" y=\"38.71\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0.2</text><text x=\"199.01\" y=\"38.71\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0.4</text><text x=\"264.18\" y=\"81.58\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0.6</text><polyline points=\"160,165 152.91,43.21\" stroke-width=\"1.8\"/><circle cx=\"160\" cy=\"165\" r=\"4\" fill=\"#1d2320\"/><text x=\"160\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "按图连好电路，闭合开关、移动滑片，灯始终不亮，电流表几乎没有示数，电压表示数接近电源电压。故障可能是",
+     "choices": [
+      "变阻器断路",
+      "小灯泡短路",
+      "电流表断路",
+      "小灯泡断路"
+     ],
+     "answer": 3,
+     "explain": "电流表几乎无示数，说明有断路；电压表有示数，说明从电压表两端到电源是连通的，断开处只能在电压表所并联的灯这一段。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"40,50 290,50 290,118\"/><polyline points=\"40,50 40,175 190,175\"/><circle cx=\"110\" cy=\"50\" r=\"11\" fill=\"#fff\"/><polyline points=\"102.22,42.22 117.78,57.78\"/><polyline points=\"102.22,57.78 117.78,42.22\"/><circle cx=\"215\" cy=\"50\" r=\"13\" fill=\"#fff\"/><text x=\"215\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"110\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><polyline points=\"75,50 75,18 145,18 145,50\"/><circle cx=\"110\" cy=\"18\" r=\"13\" fill=\"#fff\"/><text x=\"110\" y=\"23\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">V</text><circle cx=\"75\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"145\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"290,118 230,118\"/><polyline points=\"230,118 230,142\"/><path d=\"M230 142 L227.01 135.67 L232.99 135.67 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"198\" y=\"143\" width=\"64\" height=\"14\" rx=\"0\" fill=\"#fff\"/><text x=\"242\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><polyline points=\"198,150 190,150 190,175\"/><text x=\"190\" y=\"139\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"272\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><rect x=\"60\" y=\"163\" width=\"30\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"60,169 60,181\" stroke-width=\"3\"/><polyline points=\"66,164 66,186\" stroke-width=\"1.6\"/><polyline points=\"72,169 72,181\" stroke-width=\"3\"/><polyline points=\"78,164 78,186\" stroke-width=\"1.6\"/><polyline points=\"84,169 84,181\" stroke-width=\"3\"/><polyline points=\"90,164 90,186\" stroke-width=\"1.6\"/><rect x=\"127\" y=\"170\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"125,175 150,160\"/><circle cx=\"125\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"155\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><text x=\"140\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "小灯泡的额定电压为 $2.5\\ \\mathrm{V}$。闭合图中的开关，电压表示数为 $1.8\\ \\mathrm{V}$。要测额定功率，下一步应当",
+     "choices": [
+      "把滑片 P 向 A 端移动，盯住电压表",
+      "把滑片 P 向 A 端移动，盯住电流表",
+      "把滑片 P 向 B 端移动，盯住电压表",
+      "把滑片 P 向 B 端移动，盯住电流表"
+     ],
+     "answer": 0,
+     "explain": "图中变阻器接入的是 A 端到 P 的一段。灯的电压偏低，要减小接入阻值，滑片应向 A 端移，直到电压表示数为 $2.5\\ \\mathrm{V}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"40,50 290,50 290,118\"/><polyline points=\"40,50 40,175 190,175\"/><circle cx=\"110\" cy=\"50\" r=\"11\" fill=\"#fff\"/><polyline points=\"102.22,42.22 117.78,57.78\"/><polyline points=\"102.22,57.78 117.78,42.22\"/><circle cx=\"215\" cy=\"50\" r=\"13\" fill=\"#fff\"/><text x=\"215\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"110\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><polyline points=\"75,50 75,18 145,18 145,50\"/><circle cx=\"110\" cy=\"18\" r=\"13\" fill=\"#fff\"/><text x=\"110\" y=\"23\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">V</text><circle cx=\"75\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"145\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"290,118 236.4,118\"/><polyline points=\"236.4,118 236.4,142\"/><path d=\"M236.4 142 L233.41 135.67 L239.39 135.67 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><rect x=\"198\" y=\"143\" width=\"64\" height=\"14\" rx=\"0\" fill=\"#fff\"/><text x=\"248.4\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><polyline points=\"198,150 190,150 190,175\"/><text x=\"190\" y=\"139\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text><text x=\"272\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">B</text><rect x=\"60\" y=\"163\" width=\"30\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"60,169 60,181\" stroke-width=\"3\"/><polyline points=\"66,164 66,186\" stroke-width=\"1.6\"/><polyline points=\"72,169 72,181\" stroke-width=\"3\"/><polyline points=\"78,164 78,186\" stroke-width=\"1.6\"/><polyline points=\"84,169 84,181\" stroke-width=\"3\"/><polyline points=\"90,164 90,186\" stroke-width=\"1.6\"/><rect x=\"127\" y=\"170\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"125,175 150,160\"/><circle cx=\"125\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"155\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><text x=\"140\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）额定电压 $2.5\\ \\mathrm{V}$ 的小灯泡，三次测量数据为：① $2.0\\ \\mathrm{V}$、$0.24\\ \\mathrm{A}$；② $2.5\\ \\mathrm{V}$、$0.28\\ \\mathrm{A}$；③ $3.0\\ \\mathrm{V}$、$0.30\\ \\mathrm{A}$。下列分析正确的是",
+     "choices": [
+      "小灯泡的额定功率为 $0.70\\ \\mathrm{W}$",
+      "额定功率应取三次功率的平均值",
+      "电压升高时灯丝的电阻变大",
+      "第③次测量时小灯泡最亮"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "额定功率是 $2.5\\times0.28\\ \\mathrm{W}=0.70\\ \\mathrm{W}$，不能取平均。三次电阻约为 $8.3\\ \\Omega$、$8.9\\ \\Omega$、$10\\ \\Omega$，温度升高，电阻变大。第③次实际功率 $0.90\\ \\mathrm{W}$ 最大，灯最亮。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "用 $4.5\\ \\mathrm{V}$ 的电源、滑动变阻器和额定电压为 $2.5\\ \\mathrm{V}$ 的小灯泡做实验，变阻器与灯串联，测得灯的 $I-U$ 图像如图所示。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 小灯泡的额定功率为 ____ $\\mathrm{W}$",
+       "answer": "0.625",
+       "verify": "2.5*0.25",
+       "explain": "图中 $U=2.5\\ \\mathrm{V}$ 时 $I=0.25\\ \\mathrm{A}$，$P=UI=0.625\\ \\mathrm{W}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 小灯泡正常发光时，变阻器接入的阻值为 ____ $\\Omega$",
+       "answer": "8",
+       "verify": "(4.5-2.5)/0.25",
+       "explain": "变阻器分到 $2\\ \\mathrm{V}$，电流 $0.25\\ \\mathrm{A}$，$R=\\dfrac{2}{0.25}\\ \\Omega=8\\ \\Omega$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 图线是曲线而不是直线，原因是",
+       "choices": [
+        "灯两端电压测得不准",
+        "灯丝电阻随温度升高而变大",
+        "电流表的量程选得太大",
+        "滑动变阻器的阻值在变化"
+       ],
+       "answer": 1,
+       "explain": "电压越高，灯丝温度越高、电阻越大，电流增加得越来越慢，图线逐渐变平。"
+      }
+     ],
+     "explain": "额定状态对应图线上电压为额定值的那一点，其余量由串联电路的规律求出。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"#d5dbd8\" stroke-width=\"1\"><polyline points=\"88.33,160 88.33,35\"/><polyline points=\"121.67,160 121.67,35\"/><polyline points=\"155,160 155,35\"/><polyline points=\"188.33,160 188.33,35\"/><polyline points=\"221.67,160 221.67,35\"/><polyline points=\"255,160 255,35\"/><polyline points=\"55,139.17 255,139.17\"/><polyline points=\"55,118.33 255,118.33\"/><polyline points=\"55,97.5 255,97.5\"/><polyline points=\"55,76.67 255,76.67\"/><polyline points=\"55,55.83 255,55.83\"/><polyline points=\"55,35 255,35\"/></g><polyline points=\"55,160 271,160\"/><path d=\"M271 160 L264.67 162.99 L264.67 157.01 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"55,160 55,19\"/><path d=\"M55 19 L57.99 25.33 L52.01 25.33 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"88.33\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">0.5</text><text x=\"121.67\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1</text><text x=\"155\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">1.5</text><text x=\"188.33\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2</text><text x=\"221.67\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">2.5</text><text x=\"255\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">3</text><text x=\"49\" y=\"143.17\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.05</text><text x=\"49\" y=\"122.33\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.1</text><text x=\"49\" y=\"101.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.15</text><text x=\"49\" y=\"80.67\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.2</text><text x=\"49\" y=\"59.83\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.25</text><text x=\"49\" y=\"39\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0.3</text><text x=\"49\" y=\"174\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"275\" y=\"165\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">U/V</text><text x=\"63\" y=\"27\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">I/A</text><path d=\"M55 160 C60.56 153.06 77.22 129.1 88.33 118.33 C99.44 107.57 110.56 102.36 121.67 95.42 C132.78 88.47 143.89 81.87 155 76.67 C166.11 71.46 177.22 67.64 188.33 64.17 C199.44 60.69 210.56 58.26 221.67 55.83 C232.78 53.4 249.44 50.62 255 49.58\" fill=\"none\"/><circle cx=\"221.67\" cy=\"55.83\" r=\"2.6\" fill=\"#1d2320\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "没有电压表时，也能测额定电压为 $2.5\\ \\mathrm{V}$ 的小灯泡 $L$ 的额定功率。如图所示，$R_0=10\\ \\Omega$，电流表 $\\mathrm{A_1}$ 与 $R_0$ 串联，$\\mathrm{A_2}$ 测干路电流，$R$ 是滑动变阻器。电流表的电阻不计。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 要使小灯泡正常发光，应移动滑片使 $\\mathrm{A_1}$ 的示数为 ____ $\\mathrm{A}$",
+       "answer": "0.25",
+       "verify": "2.5/10",
+       "explain": "灯与 $R_0$ 所在支路并联，电压相等。$R_0$ 两端为 $2.5\\ \\mathrm{V}$ 时，$I_1=\\dfrac{2.5}{10}\\ \\mathrm{A}=0.25\\ \\mathrm{A}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 此时 $\\mathrm{A_2}$ 的示数为 $0.53\\ \\mathrm{A}$，通过小灯泡的电流为 ____ $\\mathrm{A}$",
+       "answer": "0.28",
+       "verify": "0.53-0.25",
+       "explain": "干路电流减去 $R_0$ 支路电流：$0.53\\ \\mathrm{A}-0.25\\ \\mathrm{A}=0.28\\ \\mathrm{A}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 小灯泡的额定功率为 ____ $\\mathrm{W}$",
+       "answer": "0.7",
+       "verify": "2.5*0.28",
+       "explain": "$P=2.5\\ \\mathrm{V}\\times0.28\\ \\mathrm{A}=0.7\\ \\mathrm{W}$。"
+      }
+     ],
+     "explain": "缺电压表时，用已知电阻和电流表代替它：并联电压相等，$U=I_1R_0$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"70,50 70,20 190,20\"/><polyline points=\"250,20 290,20\"/><polyline points=\"40,50 130,50\"/><polyline points=\"130,50 290,50\"/><polyline points=\"190,20 250,20\"/><polyline points=\"290,20 290,175 40,175 40,50\"/><circle cx=\"70\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"290\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"200\" cy=\"50\" r=\"11\" fill=\"#fff\"/><polyline points=\"192.22,42.22 207.78,57.78\"/><polyline points=\"192.22,57.78 207.78,42.22\"/><text x=\"200\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">L</text><rect x=\"108\" y=\"12.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"130\" y=\"44\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₀</text><circle cx=\"225\" cy=\"20\" r=\"13\" fill=\"#fff\"/><text x=\"225\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A<tspan font-size=\"10\" dy=\"3\">1</tspan></text><circle cx=\"40\" cy=\"110\" r=\"13\" fill=\"#fff\"/><text x=\"40\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A<tspan font-size=\"10\" dy=\"3\">2</tspan></text><rect x=\"75\" y=\"163\" width=\"30\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"75,169 75,181\" stroke-width=\"3\"/><polyline points=\"81,164 81,186\" stroke-width=\"1.6\"/><polyline points=\"87,169 87,181\" stroke-width=\"3\"/><polyline points=\"93,164 93,186\" stroke-width=\"1.6\"/><polyline points=\"99,169 99,181\" stroke-width=\"3\"/><polyline points=\"105,164 105,186\" stroke-width=\"1.6\"/><rect x=\"137\" y=\"170\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"135,175 160,160\"/><circle cx=\"135\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"165\" cy=\"175\" r=\"2.6\" fill=\"#fff\"/><text x=\"150\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><rect x=\"202\" y=\"167.5\" width=\"56\" height=\"15\" rx=\"0\" fill=\"#fff\"/><polyline points=\"222,148 222,166\"/><path d=\"M222 166 L219.01 159.67 L224.99 159.67 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"222,148 270,148 270,175\"/><circle cx=\"270\" cy=\"175\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"236\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "stem": "要测量标有“$3.8\\ \\mathrm{V}\\ \\ 0.3\\ \\mathrm{A}$”的小灯泡的额定功率，电源电压恒为 $6\\ \\mathrm{V}$。下列滑动变阻器中最合适的是",
+     "choices": [
+      "“$5\\ \\Omega\\ \\ 2\\ \\mathrm{A}$”",
+      "“$20\\ \\Omega\\ \\ 0.1\\ \\mathrm{A}$”",
+      "“$20\\ \\Omega\\ \\ 1\\ \\mathrm{A}$”",
+      "“$2000\\ \\Omega\\ \\ 1\\ \\mathrm{A}$”"
+     ],
+     "answer": 2,
+     "explain": "灯正常发光时变阻器接入阻值为 $\\dfrac{6-3.8}{0.3}\\ \\Omega\\approx7.3\\ \\Omega$，$5\\ \\Omega$ 不够；允许电流要大于 $0.3\\ \\mathrm{A}$，$0.1\\ \\mathrm{A}$ 会烧坏；$2000\\ \\Omega$ 太大，滑片稍动电流就突变，难以调节。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "测小灯泡电功率时，电压表示数为 ${UU:d}\\ \\mathrm{V}$，电流表示数为 ${II:d}\\ \\mathrm{A}$，小灯泡的实际功率是 ____ $\\mathrm{W}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+       ]
+      },
+      "II": {
+       "choose": [
+        0.16,
+        0.2,
+        0.24,
+        0.26,
+        0.28,
+        0.3
+       ]
+      }
+     },
+     "let": {
+      "PP": "UU*II"
+     },
+     "answer": "PP",
+     "difficulty": 1,
+     "explain": "$P=UI={UU:d}\\times{II:d}\\ \\mathrm{W}={PP:d}\\ \\mathrm{W}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "电源电压为 ${EE:d}\\ \\mathrm{V}$，额定电压为 ${UU:d}\\ \\mathrm{V}$ 的小灯泡与变阻器串联，正常发光时电流为 ${II:d}\\ \\mathrm{A}$，此时变阻器接入的阻值是 ____ $\\Omega$",
+     "vars": {
+      "EE": {
+       "choose": [
+        4.5,
+        6,
+        9
+       ]
+      },
+      "UU": {
+       "choose": [
+        2.5,
+        3.5,
+        4
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.25,
+        0.5
+       ]
+      }
+     },
+     "let": {
+      "VV": "EE-UU",
+      "RR": "VV/II"
+     },
+     "answer": "RR",
+     "difficulty": 2,
+     "explain": "变阻器两端电压为 ${EE:d}-{UU:d}={VV:d}\\ \\mathrm{V}$，$R=\\dfrac{{VV:d}}{{II:d}}\\ \\Omega={RR:d}\\ \\Omega$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "小灯泡的额定电压为 $2.5\\ \\mathrm{V}$。实验中电压表示数为 ${UU:d}\\ \\mathrm{V}$，此时小灯泡的实际功率小于额定功率。",
+     "vars": {
+      "UU": {
+       "choose": [
+        1.8,
+        2,
+        2.2,
+        2.4,
+        2.6,
+        2.8,
+        3
+       ]
+      }
+     },
+     "truth": "UU<2.5",
+     "difficulty": 1,
+     "explain": "实际电压低于额定电压时，电流也小于额定电流，实际功率小于额定功率；高于额定电压时相反。这里 $U={UU:d}\\ \\mathrm{V}$。"
+    }
+   ]
+  },
+  {
+   "id": "ph9a18p04",
+   "title": "焦耳定律",
+   "prereq": [
+    "ph9a18p02"
+   ],
+   "keywords": [
+    "焦耳定律 Q=I²Rt",
+    "电流的热效应 实验",
+    "电动机 焦耳热 纯电阻"
+   ],
+   "lesson": "电流通过导体时，电能变成内能，导体会发热，这叫**电流的热效应**。电烙铁、电热毯利用它，手机、电动机则要想办法把热散掉。\n\n焦耳用大量实验得出：电流产生的热量，与电流的二次方成正比，与电阻成正比，与通电时间成正比。$$Q=I^{2}Rt$$ $I$ 用 A，$R$ 用 $\\Omega$，$t$ 用 s，$Q$ 的单位是 J。这叫**焦耳定律**，对所有通电导体都适用。\n\n$Q$ 和 $W$ 是什么关系？电热器把电能全部变成内能，$Q=W=UIt$。电动机转动时，电能大部分变成机械能，只有线圈的电阻发热，所以 $Q=I^{2}Rt$ **小于** $W=UIt$，两者之差就是得到的机械能（忽略其他损失）。\n\n**例** 一台小电动机线圈电阻为 $1\\ \\Omega$，接 $12\\ \\mathrm{V}$ 电源正常转动时电流为 $2\\ \\mathrm{A}$。工作 $1\\ \\mathrm{min}$，消耗多少电能？线圈产生多少热量？\n\n解：$W=UIt=12\\times2\\times60\\ \\mathrm{J}=1440\\ \\mathrm{J}$，\n$Q=I^{2}Rt=2^{2}\\times1\\times60\\ \\mathrm{J}=240\\ \\mathrm{J}$。\n其余 $1440\\ \\mathrm{J}-240\\ \\mathrm{J}=1200\\ \\mathrm{J}$ 转化为机械能。这时 $I\\ne\\dfrac{U}{R}$，欧姆定律不能用在转动的电动机上。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：热量随电流怎么涨",
+     "body": "横轴 $x$ 是电流（A），纵轴 $y$ 是导体每秒产生的热量（J），参数 $R$ 是电阻（Ω）。拖动图上的点让电流从 $1\\ \\mathrm{A}$ 变到 $2\\ \\mathrm{A}$，你会看到热量不是变成 2 倍，而是 4 倍；到 $3\\ \\mathrm{A}$ 就是 9 倍，图线越来越陡。因为 $Q=I^{2}Rt$，电流以二次方的方式影响发热。再调 $R$，同一电流下热量只是按比例变化。结论：电流对发热的影响最大，导线中电流一大，温度就会很快升高。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "R*x^2"
+       }
+      ],
+      "params": {
+       "R": [
+        1,
+        10,
+        1,
+        2
+       ]
+      },
+      "x": [
+       0,
+       4
+      ],
+      "y": [
+       0,
+       40
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "$R=2\\ \\Omega$ 时，电流从 $1\\ \\mathrm{A}$ 增大到 $3\\ \\mathrm{A}$，每秒产生的热量变为原来的 ____ 倍",
+      "answer": "9",
+      "verify": "3^2",
+      "explain": "电阻和时间不变，热量与电流的二次方成正比，$3^{2}=9$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：用欧姆定律算电动机",
+     "body": "玩具电动机线圈电阻为 $2\\ \\Omega$，接 $6\\ \\mathrm{V}$ 电源正常转动，电流为 $0.5\\ \\mathrm{A}$，求 $10\\ \\mathrm{s}$ 内线圈产生的热量。有同学写：$Q=\\dfrac{U^{2}}{R}t=\\dfrac{36}{2}\\times10\\ \\mathrm{J}=180\\ \\mathrm{J}$。找一找问题：$\\dfrac{U}{R}=3\\ \\mathrm{A}$，和实际电流 $0.5\\ \\mathrm{A}$ 对不上，说明欧姆定律在这里不成立。正确做法是 $Q=I^{2}Rt=0.5^{2}\\times2\\times10\\ \\mathrm{J}=5\\ \\mathrm{J}$，而消耗的电能 $W=UIt=30\\ \\mathrm{J}$，多出的 $25\\ \\mathrm{J}$ 变成了机械能。避免的办法：见到电动机，电能只用 $UIt$，热量只用 $I^{2}Rt$。",
+     "check": {
+      "type": "choice",
+      "stem": "电风扇正常转动时，消耗的电能 $W$ 和线圈产生的热量 $Q$ 的关系是",
+      "choices": [
+       "$W=Q$",
+       "$W<Q$",
+       "$W>Q$",
+       "无法比较"
+      ],
+      "answer": 2,
+      "explain": "电能大部分转化为机械能，只有一部分转化为内能，所以 $W>Q$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "电炉丝红了，导线为什么不烫",
+     "body": "电炉工作时，炉丝热得发红，和它相连的导线却几乎不热。两者串联，电流 $I$ 相同，通电时间 $t$ 也相同，差别只在电阻。炉丝用电阻率大的合金做成，电阻约几十欧；那一小段铜导线的电阻不到 $0.1\\ \\Omega$。由 $Q=I^{2}Rt$，电流和时间一样时，热量与电阻成正比。假设炉丝电阻为 $50\\ \\Omega$、导线为 $0.05\\ \\Omega$，炉丝放出的热量就是导线的 1000 倍。可要是导线接头松动、接触处电阻变大，热量会集中在那里，插头发烫往往就是这个原因。所以插头发烫不是小事，应当断电检查。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "下列用电器中，利用电流的热效应来工作的是",
+     "choices": [
+      "电熨斗",
+      "电风扇",
+      "电视机",
+      "洗衣机"
+     ],
+     "answer": 0,
+     "explain": "电熨斗把电能转化为内能；风扇、洗衣机主要得到机械能，电视机主要得到光和声，它们的发热是不需要的。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "fill",
+     "stem": "电阻为 $20\\ \\Omega$ 的电热丝，通过的电流为 $0.5\\ \\mathrm{A}$，$1\\ \\mathrm{min}$ 内产生的热量是 ____ $\\mathrm{J}$",
+     "answer": "300",
+     "verify": "0.5^2*20*60",
+     "explain": "$Q=I^{2}Rt=0.5^{2}\\times20\\times60\\ \\mathrm{J}=300\\ \\mathrm{J}$。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "如图所示，两个相同的密闭容器中装有等量空气，电阻丝分别为 $5\\ \\Omega$ 和 $10\\ \\Omega$，把它们串联后通电。这样连接是为了控制两段电阻丝的",
+     "choices": [
+      "电压和电阻相同",
+      "电流和通电时间相同",
+      "电压和通电时间相同",
+      "电流和产生的热量相同"
+     ],
+     "answer": 1,
+     "explain": "串联电路电流处处相等，又同时通断电，电流和通电时间都相同，只有电阻不同，就能研究热量与电阻的关系。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"45\" y=\"92\" width=\"70\" height=\"62\" rx=\"4\" fill=\"#fff\"/><rect x=\"63\" y=\"126\" width=\"34\" height=\"12\" rx=\"0\" fill=\"#fff\"/><polyline points=\"63,132 53,132 53,178\"/><polyline points=\"97,132 107,132 107,178\"/><text x=\"80\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">5 Ω</text><polyline points=\"80,92 80,80\"/><path d=\"M80 80 L80 24 L96 24 L96 70 A9 9 0 0 0 114 70 L114 24\" fill=\"none\"/><path d=\"M96 50 L96 70 A9 9 0 0 0 114 70 L114 50\" stroke=\"#2b6cb0\" stroke-width=\"5\" stroke-linecap=\"butt\"/><rect x=\"190\" y=\"92\" width=\"70\" height=\"62\" rx=\"4\" fill=\"#fff\"/><rect x=\"208\" y=\"126\" width=\"34\" height=\"12\" rx=\"0\" fill=\"#fff\"/><polyline points=\"208,132 198,132 198,178\"/><polyline points=\"242,132 252,132 252,178\"/><text x=\"225\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">10 Ω</text><polyline points=\"225,92 225,80\"/><path d=\"M225 80 L225 24 L241 24 L241 70 A9 9 0 0 0 259 70 L259 24\" fill=\"none\"/><path d=\"M241 50 L241 70 A9 9 0 0 0 259 70 L259 50\" stroke=\"#2b6cb0\" stroke-width=\"5\" stroke-linecap=\"butt\"/><polyline points=\"107,178 198,178\"/><polyline points=\"53,178 20,178\"/><polyline points=\"252,178 300,178\"/><circle cx=\"18\" cy=\"178\" r=\"3\" fill=\"#fff\"/><circle cx=\"302\" cy=\"178\" r=\"3\" fill=\"#fff\"/></g></svg>",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "把电热丝换成阻值为原来一半的，同时使通过它的电流变为原来的 2 倍，相同时间内产生的热量是原来的",
+     "choices": [
+      "二分之一",
+      "四分之一",
+      "4 倍",
+      "2 倍"
+     ],
+     "answer": 3,
+     "explain": "$Q=I^{2}Rt$，电流的二次方变为 4 倍，电阻变为 $\\dfrac12$，$4\\times\\dfrac12=2$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "额定电压为 $220\\ \\mathrm{V}$ 的电烤箱，正常工作时电流为 $5\\ \\mathrm{A}$。把它看成纯粹发热的用电器，工作 $10\\ \\mathrm{min}$ 产生的热量是 ____ $\\mathrm{J}$",
+     "answer": "6.6*10^5",
+     "verify": "220*5*600",
+     "explain": "电能全部转化为内能，$Q=W=UIt=220\\times5\\times600\\ \\mathrm{J}=6.6\\times10^{5}\\ \\mathrm{J}$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "judge",
+     "stem": "关于电流产生的热量，判断下列说法。",
+     "statements": [
+      "电流通过导体产生的热量，与电流成正比",
+      "电动机转动时，线圈产生的热量仍可用 $Q=I^{2}Rt$ 计算",
+      "笔记本电脑底部留散热孔，是为了防止温度过高"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "热量与电流的**二次方**成正比。$Q=I^{2}Rt$ 适用于任何通电导体，包括电动机的线圈。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "answerKind": "tuple",
+     "stem": "如图所示，$R_1=10\\ \\Omega$ 与 $R_2=30\\ \\Omega$ 并联接在电源两端。相同时间内，它们产生的热量之比 $Q_1:Q_2=$ ____ $:$ ____ （填最简整数比）",
+     "answer": "3,1",
+     "verify": [
+      "30/10",
+      "1"
+     ],
+     "explain": "并联电压相等，对电阻有 $Q=W=\\dfrac{U^{2}}{R}t$，热量与电阻成反比，$Q_1:Q_2=R_2:R_1=3:1$。也可以用 $I_1:I_2=3:1$ 代入 $I^{2}R$ 验证。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"60,50 240,50 240,150 60,150 60,50\"/><polyline points=\"60,100 240,100\"/><circle cx=\"60\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"240\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\"/><rect x=\"128\" y=\"42.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><rect x=\"128\" y=\"92.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"150\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₁ = 10 Ω</text><text x=\"150\" y=\"88\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₂ = 30 Ω</text><rect x=\"111\" y=\"138\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"111,144 111,156\" stroke-width=\"3\"/><polyline points=\"117,139 117,161\" stroke-width=\"1.6\"/><polyline points=\"123,144 123,156\" stroke-width=\"3\"/><polyline points=\"129,139 129,161\" stroke-width=\"1.6\"/><rect x=\"177\" y=\"145\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"175,150 205,150\"/><circle cx=\"175\" cy=\"150\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"205\" cy=\"150\" r=\"2.6\" fill=\"#fff\"/></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "小组研究一台额定电压为 $6\\ \\mathrm{V}$ 的小电动机。先加 $0.5\\ \\mathrm{V}$ 的电压，电动机不转，电流为 $0.5\\ \\mathrm{A}$；再加 $6\\ \\mathrm{V}$ 电压，电动机正常转动，电流为 $1\\ \\mathrm{A}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 电动机线圈的电阻为 ____ $\\Omega$",
+       "answer": "1",
+       "verify": "0.5/0.5",
+       "explain": "不转时电能全部变成内能，相当于一个电阻，$R=\\dfrac{0.5}{0.5}\\ \\Omega=1\\ \\Omega$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 正常转动 $1\\ \\mathrm{min}$，线圈产生的热量为 ____ $\\mathrm{J}$",
+       "answer": "60",
+       "verify": "1^2*1*60",
+       "explain": "$Q=I^{2}Rt=1^{2}\\times1\\times60\\ \\mathrm{J}=60\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 这 $1\\ \\mathrm{min}$ 内转化为机械能的电能为 ____ $\\mathrm{J}$",
+       "answer": "300",
+       "verify": "6*1*60-60",
+       "explain": "$W=UIt=6\\times1\\times60\\ \\mathrm{J}=360\\ \\mathrm{J}$，$360\\ \\mathrm{J}-60\\ \\mathrm{J}=300\\ \\mathrm{J}$。"
+      }
+     ],
+     "explain": "不转时可以用欧姆定律求线圈电阻；转动后电能用 $UIt$，热量用 $I^{2}Rt$，差值是机械能。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "额定电压为 $220\\ \\mathrm{V}$ 的电热水壶，电热丝电阻为 $48.4\\ \\Omega$。在额定电压下把 $1\\ \\mathrm{kg}$、$20\\ ^\\circ\\mathrm{C}$ 的水加热到 $100\\ ^\\circ\\mathrm{C}$，用了 $420\\ \\mathrm{s}$。水的比热容为 $4.2\\times10^{3}\\ \\mathrm{J/(kg\\cdot{}^\\circ C)}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 水吸收的热量为 ____ $\\mathrm{J}$",
+       "answer": "3.36*10^5",
+       "verify": "4.2*10^3*1*(100-20)",
+       "explain": "$Q_{吸}=cm\\Delta t=4.2\\times10^{3}\\times1\\times80\\ \\mathrm{J}=3.36\\times10^{5}\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 电热丝产生的热量为 ____ $\\mathrm{J}$",
+       "answer": "4.2*10^5",
+       "verify": "220^2/48.4*420",
+       "explain": "$I=\\dfrac{220}{48.4}\\ \\mathrm{A}$，$Q=I^{2}Rt=\\dfrac{U^{2}}{R}t=1000\\times420\\ \\mathrm{J}=4.2\\times10^{5}\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 电热水壶的加热效率为 ____ %",
+       "answer": "80",
+       "verify": "3.36*10^5/(4.2*10^5)*100",
+       "explain": "$\\eta=\\dfrac{Q_{吸}}{Q}=\\dfrac{3.36\\times10^{5}}{4.2\\times10^{5}}=80\\%$，其余热量散失到壶体和空气中。"
+      }
+     ],
+     "explain": "先分别求有用的热量和总热量，再求比值。",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "multi",
+     "stem": "（多选）如图所示，三段电阻丝的阻值 $R_1=R_2=R_3=10\\ \\Omega$，电源电压不变，$S$ 闭合。下列说法正确的是",
+     "choices": [
+      "相同时间内，$R_1$ 产生的热量是 $R_2$ 的 4 倍",
+      "比较 $R_1$、$R_2$ 可研究热量与电流的关系",
+      "相同时间内，$R_2$、$R_3$ 产生的总热量等于 $R_1$",
+      "去掉 $R_3$ 后，通过 $R_1$ 的电流会变大"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "$R_2$、$R_3$ 并联后与 $R_1$ 串联，$I_1=2I_2$，电阻相同，所以 $Q_1=4Q_2$，正好用来研究热量与电流的关系。$R_2$、$R_3$ 总热量只是 $R_1$ 的一半。去掉 $R_3$，总电阻由 $15\\ \\Omega$ 变为 $20\\ \\Omega$，电流变小。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"40,60 280,60 280,165 40,165 40,60\"/><rect x=\"73\" y=\"52.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"95\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₁</text><circle cx=\"150\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"255\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"150,60 150,105 255,105 255,60\"/><rect x=\"180\" y=\"52.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><rect x=\"180\" y=\"97.5\" width=\"44\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"202\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₂</text><text x=\"202\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">R₃</text><rect x=\"105\" y=\"153\" width=\"30\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"105,159 105,171\" stroke-width=\"3\"/><polyline points=\"111,154 111,176\" stroke-width=\"1.6\"/><polyline points=\"117,159 117,171\" stroke-width=\"3\"/><polyline points=\"123,154 123,176\" stroke-width=\"1.6\"/><polyline points=\"129,159 129,171\" stroke-width=\"3\"/><polyline points=\"135,154 135,176\" stroke-width=\"1.6\"/><rect x=\"187\" y=\"160\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"185,165 215,165\"/><circle cx=\"185\" cy=\"165\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"215\" cy=\"165\" r=\"2.6\" fill=\"#fff\"/><text x=\"200\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text></g></svg>",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "阻值为 ${RR:d}\\ \\Omega$ 的电阻丝通过 ${II:d}\\ \\mathrm{A}$ 的电流，${t:d}\\ \\mathrm{s}$ 内产生的热量是 ____ $\\mathrm{J}$",
+     "vars": {
+      "RR": {
+       "choose": [
+        5,
+        10,
+        20,
+        50
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.5,
+        1,
+        2,
+        3
+       ]
+      },
+      "t": {
+       "choose": [
+        10,
+        20,
+        60,
+        100
+       ]
+      }
+     },
+     "let": {
+      "QQ": "II^2*RR*t"
+     },
+     "answer": "QQ",
+     "difficulty": 1,
+     "explain": "$Q=I^{2}Rt={II:d}^{2}\\times{RR:d}\\times{t:d}\\ \\mathrm{J}={QQ:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "电动机两端电压为 ${UU:d}\\ \\mathrm{V}$，正常转动时电流为 ${II:d}\\ \\mathrm{A}$，线圈电阻为 ${RR:d}\\ \\Omega$。只考虑线圈发热，${t:d}\\ \\mathrm{s}$ 内转化为机械能的电能是 ____ $\\mathrm{J}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        6,
+        12,
+        24
+       ]
+      },
+      "II": {
+       "choose": [
+        0.5,
+        1,
+        2
+       ]
+      },
+      "RR": {
+       "choose": [
+        0.5,
+        1,
+        2
+       ]
+      },
+      "t": {
+       "choose": [
+        10,
+        20,
+        60
+       ]
+      }
+     },
+     "let": {
+      "WW": "UU*II*t",
+      "QQ": "II^2*RR*t",
+      "EE": "WW-QQ"
+     },
+     "where": "II*RR<UU/2",
+     "answer": "EE",
+     "difficulty": 3,
+     "explain": "$W=UIt={WW:d}\\ \\mathrm{J}$，$Q=I^{2}Rt={QQ:d}\\ \\mathrm{J}$，机械能为 ${WW:d}-{QQ:d}={EE:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "$R_1={a:d}\\ \\Omega$ 与 $R_2={b:d}\\ \\Omega$ 串联。通电一段时间，$R_1$ 产生的热量为 ${QQ:d}\\ \\mathrm{J}$，同一时间内 $R_2$ 产生的热量是 ____ $\\mathrm{J}$",
+     "vars": {
+      "a": {
+       "choose": [
+        5,
+        10,
+        20
+       ]
+      },
+      "b": {
+       "choose": [
+        5,
+        10,
+        15,
+        20,
+        30,
+        40
+       ]
+      },
+      "QQ": {
+       "choose": [
+        100,
+        200,
+        300,
+        400,
+        600
+       ]
+      }
+     },
+     "let": {
+      "q": "QQ*b/a"
+     },
+     "where": "a!=b",
+     "answer": "q",
+     "difficulty": 2,
+     "explain": "串联时电流、时间相同，热量与电阻成正比，$Q_2=Q_1\\times\\dfrac{R_2}{R_1}={q:d}\\ \\mathrm{J}$。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

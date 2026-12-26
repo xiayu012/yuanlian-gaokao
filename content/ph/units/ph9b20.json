@@ -1,0 +1,1648 @@
+{
+ "unit": "ph9b20",
+ "points": [
+  {
+   "id": "ph9b20p01",
+   "title": "磁现象 磁场",
+   "prereq": [],
+   "keywords": [
+    "磁现象 磁场",
+    "磁感线 磁极",
+    "地磁场 指南针"
+   ],
+   "lesson": "冰箱门贴、手机扬声器、指南针里都有磁体。磁体不接触铁钉就能把它吸过来，靠的是它周围的**磁场**。\n\n**磁极**：磁体上磁性最强的部位叫磁极，每个磁体都有 N 极和 S 极，掰断后每一段仍有两个极。**同名磁极相互排斥，异名磁极相互吸引**。铁、钴、镍等原来没有磁性的物体，在磁体附近会获得磁性，这叫磁化。\n\n**磁场**看不见，但真实存在。把小磁针放进磁场，它静止时 **N 极所指的方向**就是该点的磁场方向。为了形象地描述磁场，人们画出带箭头的曲线，叫**磁感线**：在磁体外部，它从 N 极出发回到 S 极；越密的地方磁场越强；任意两条不相交。磁感线是画出来的，实际并不存在。\n\n**地磁场**：地球周围也有磁场，地磁北极在地理南极附近，地磁南极在地理北极附近，所以小磁针的 N 极指向北方。\n\n**例** 一根条形磁体水平放置，左端为 N 极。在它的正上方中点处放一个小磁针，静止时小磁针的 N 极指向哪边？\n\n解：磁体外部的磁感线从左端 N 极出发，回到右端 S 极，经过正上方中点时方向向右。小磁针 N 极所指方向与该点磁场方向一致，所以指向**右**。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：小磁针指出磁场方向",
+     "body": "图中是一根条形磁体和它的磁感线。拖动小磁针在磁体周围走一圈，你会看到它的 N 极总是沿着磁感线箭头的方向：在 N 极附近指向外面，在 S 极附近指向磁体，在磁体侧面中间则从 N 极一侧指向 S 极一侧。因为每一点的磁场对小磁针的 N 极和 S 极施加方向相反的力，小磁针会转到与磁场一致的方向才停下来。磁极附近线条最密，说明那里磁场最强。结论：小磁针静止时 N 极的指向，就是那一点的磁场方向，也是磁感线在那里的方向。",
+     "explore": {
+      "kind": "magnet",
+      "mode": "bar"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把小磁针放在条形磁体 S 极的正外侧，静止时它的 N 极",
+      "choices": [
+       "指向磁体",
+       "背离磁体",
+       "垂直于磁体",
+       "指向任意方向"
+      ],
+      "answer": 0,
+      "explain": "外部磁感线在 S 极处进入磁体，方向指向磁体，小磁针 N 极的指向与它一致。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：互相吸引，就都是磁体",
+     "body": "小程用一根条形磁体的 N 极靠近悬挂着的钢棒，钢棒被吸过来，他写道：“钢棒靠近的那一端是 S 极。”先想想还有没有别的可能。磁体能吸引没有磁性的铁、钢，所以“相互吸引”有两种情况：对方是磁体，而且是异名磁极；或者对方根本没有磁性，只是铁磁性材料。要确定钢棒有磁性，得看**排斥**：把磁体的另一极也靠近同一端，如果出现排斥，才说明钢棒是磁体。避免的办法记一句话：排斥一定都是磁体，吸引只能说明至少有一个是磁体。",
+     "check": {
+      "type": "judge",
+      "stem": "两根钢棒靠近时相互吸引，说明两根钢棒都有磁性。",
+      "answer": false,
+      "explain": "一根有磁性、另一根没有磁性时，也会相互吸引；只有相互排斥才能说明两根都有磁性。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "判断磁极和磁场方向的四步",
+     "body": "**第一步，找已知的极**：题目给了某个磁体的 N、S 极，或者给了小磁针的指向、磁感线的箭头。**第二步，画磁感线方向**：在磁体外部，从 N 极出来，回到 S 极。**第三步，定小磁针**：某点磁感线朝哪边，小磁针的 N 极就指哪边。**第四步，用相互作用检查**：同名排斥、异名吸引。例如两块磁体之间的磁感线从左向右，左边磁体靠近中间的一端就是 N 极，右边磁体靠近中间的一端就是 S 极，它们相互吸引。反过来已知两极时，也可以推出中间小磁针的指向。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "judge",
+     "stem": "关于磁现象，判断下列说法。",
+     "statements": [
+      "同名磁极相互排斥",
+      "磁感线是真实存在的曲线",
+      "把条形磁体从中间断开，每段都有 N、S 两极"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "磁场真实存在，磁感线是为了描述磁场画出来的。磁体不论断成几段，每段都有两个磁极。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "如图所示，条形磁体左端为 N 极。把小磁针放在磁感线上的 A 点，静止时它的 N 极指向",
+     "choices": [
+      "左方",
+      "上方",
+      "下方",
+      "右方"
+     ],
+     "answer": 3,
+     "explain": "磁体外部的磁感线从 N 极到 S 极，在 A 点向右，小磁针 N 极的指向与磁场方向相同。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"100\" y=\"110\" width=\"120\" height=\"30\" rx=\"0\" fill=\"#fff\"/><polyline points=\"160,110 160,140\"/><text x=\"119.8\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><text x=\"200.2\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><path d=\"M108 106 C90 40 230 40 212 106\" fill=\"none\"/><circle cx=\"160\" cy=\"56.5\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">A</text></g></svg>",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "stem": "把概念和正确的说明连起来。",
+     "left": [
+      "磁极",
+      "磁化",
+      "磁场",
+      "磁感线"
+     ],
+     "right": [
+      "磁体周围客观存在的物质",
+      "使原来没有磁性的物体获得磁性",
+      "磁体上磁性最强的部位",
+      "为描述磁场而画的曲线"
+     ],
+     "answer": [
+      2,
+      1,
+      0,
+      3
+     ],
+     "explain": "磁场是客观存在的，磁感线是人画的模型，不要混淆。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "用磁体的一端分别靠近三根外形相同的金属棒 A、B、C 的同一端：A 被排斥，B 被吸引，C 没有反应。可以确定有磁性的是",
+     "choices": [
+      "只有 A",
+      "A 和 B",
+      "只有 B",
+      "A、B 和 C"
+     ],
+     "answer": 0,
+     "explain": "排斥只发生在两个磁体的同名磁极之间，A 一定有磁性。B 可能是异名磁极，也可能只是没有磁性的铁棒。C 不是铁磁性材料，比如铜棒。",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "甲、乙两块磁体相对的两端之间，磁感线分布和方向如图所示。下列判断正确的是",
+     "choices": [
+      "甲右端是 S 极，乙左端是 N 极",
+      "甲右端是 N 极，乙左端是 S 极",
+      "两端都是 N 极，相互排斥",
+      "两端都是 S 极，相互排斥"
+     ],
+     "answer": 1,
+     "explain": "磁感线从 N 极出发、进入 S 极。线从甲的右端指向乙的左端，所以甲右端为 N 极，乙左端为 S 极，两者相互吸引。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"70\" width=\"80\" height=\"50\" rx=\"0\" fill=\"#fff\"/><polyline points=\"60,70 60,120\"/><text x=\"82\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><rect x=\"220\" y=\"70\" width=\"80\" height=\"50\" rx=\"0\" fill=\"#fff\"/><polyline points=\"260,70 260,120\"/><text x=\"238\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text><polyline points=\"102,82 166,82\"/><path d=\"M166 82 L158.77 85.42 L158.77 78.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166,82 218,82\"/><polyline points=\"102,95 166,95\"/><path d=\"M166 95 L158.77 98.42 L158.77 91.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166,95 218,95\"/><polyline points=\"102,108 166,108\"/><path d=\"M166 108 L158.77 111.42 L158.77 104.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"166,108 218,108\"/><text x=\"40\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\"></text><text x=\"280\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\"></text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "fill",
+     "stem": "把一根条形磁体截成 4 段，这 4 段磁体一共有 ____ 个磁极",
+     "answer": "8",
+     "verify": "4*2",
+     "explain": "每一段都是完整的磁体，各有一个 N 极和一个 S 极，$4\\times2=8$ 个。磁极总是成对出现。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）关于地磁场，下列说法正确的是",
+     "choices": [
+      "指南针能够指方向，是受到地磁场的作用",
+      "地磁北极在地理北极附近",
+      "地球表面的磁场方向大体由南指向北",
+      "指南针的 N 极永远精确地指向地理正北"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "小磁针 N 极大体指北，说明地面附近磁场方向大体由南向北，地磁南极在地理北极附近。地磁两极与地理两极不重合，存在磁偏角，所以指向略有偏离。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "choice",
+     "stem": "两根外形相同的钢棒，只有一根有磁性。用甲的一端去接触乙的中部，如图所示，发现吸引力很明显。由此判断",
+     "choices": [
+      "甲有磁性，乙没有磁性",
+      "乙有磁性，甲没有磁性",
+      "两根钢棒都有磁性",
+      "无法判断哪根有磁性"
+     ],
+     "answer": 0,
+     "explain": "条形磁体的两端磁性最强，中间几乎没有磁性。如果乙是磁体，甲碰它的中部几乎不会被吸引；现在吸引明显，说明起作用的是甲的端部，甲有磁性。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"85\" width=\"110\" height=\"22\" rx=\"0\" fill=\"#fff\"/><text x=\"105\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><rect x=\"162\" y=\"40\" width=\"22\" height=\"112\" rx=\"0\" fill=\"#fff\"/><text x=\"173\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "steps",
+     "stem": "两个磁环套在光滑的竖直木杆上，如图所示。甲磁环重 $1.2\\ \\mathrm{N}$，乙磁环重 $1.5\\ \\mathrm{N}$，甲悬空静止在乙的上方，甲的上表面是 N 极。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 乙对甲的磁力大小为 ____ $\\mathrm{N}$",
+       "answer": "1.2",
+       "verify": "1.2",
+       "explain": "甲静止，受到的重力和向上的磁力是一对平衡力，磁力等于 $1.2\\ \\mathrm{N}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 乙的上表面是",
+       "choices": [
+        "N 极",
+        "S 极",
+        "没有磁性",
+        "无法确定"
+       ],
+       "answer": 1,
+       "explain": "甲的上表面是 N 极，下表面就是 S 极。甲被向上推，说明相对的两面是同名磁极，乙的上表面也是 S 极。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 乙对桌面的压力大小为 ____ $\\mathrm{N}$",
+       "answer": "2.7",
+       "verify": "1.2+1.5",
+       "explain": "乙受重力 $1.5\\ \\mathrm{N}$ 和甲向下的斥力 $1.2\\ \\mathrm{N}$，桌面支持力为 $2.7\\ \\mathrm{N}$，压力与它大小相等。"
+      }
+     ],
+     "explain": "把甲、乙看成整体，桌面托住的就是两个磁环的总重力，可以检验第 (3) 问。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"160,14 160,150\" stroke-width=\"5\"/><rect x=\"118\" y=\"132\" width=\"84\" height=\"20\" rx=\"0\" fill=\"#fff\"/><text x=\"160\" y=\"147\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text><rect x=\"118\" y=\"70\" width=\"84\" height=\"20\" rx=\"0\" fill=\"#fff\"/><text x=\"160\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><polyline points=\"60,154 260,154\"/><polyline points=\"74,154 66,162\" stroke-width=\"1\"/><polyline points=\"88,154 80,162\" stroke-width=\"1\"/><polyline points=\"102,154 94,162\" stroke-width=\"1\"/><polyline points=\"116,154 108,162\" stroke-width=\"1\"/><polyline points=\"130,154 122,162\" stroke-width=\"1\"/><polyline points=\"144,154 136,162\" stroke-width=\"1\"/><polyline points=\"158,154 150,162\" stroke-width=\"1\"/><polyline points=\"172,154 164,162\" stroke-width=\"1\"/><polyline points=\"186,154 178,162\" stroke-width=\"1\"/><polyline points=\"200,154 192,162\" stroke-width=\"1\"/><polyline points=\"214,154 206,162\" stroke-width=\"1\"/><polyline points=\"228,154 220,162\" stroke-width=\"1\"/><polyline points=\"242,154 234,162\" stroke-width=\"1\"/><polyline points=\"256,154 248,162\" stroke-width=\"1\"/><polyline points=\"214,72 240,60\"/><text x=\"262\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N 极</text><polyline points=\"212,90 212,132\" stroke-dasharray=\"4 3\"/><text x=\"228\" y=\"116\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">悬空</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "stem": "如图所示，测力计下挂一个铁块，从条形磁体的左端正上方开始，在同一高度水平移动到右端正上方。测力计的示数",
+     "choices": [
+      "一直变大",
+      "一直变小",
+      "先变小后变大",
+      "先变大后变小"
+     ],
+     "answer": 2,
+     "explain": "条形磁体两端磁性强，中间弱。铁块从左端移到中间，向下的吸引力变小，示数变小；再移到右端，吸引力又变大，示数变大。铁块没有固定磁极，在两端都受到吸引。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"140\" width=\"220\" height=\"30\" rx=\"0\" fill=\"#fff\"/><polyline points=\"160,140 160,170\"/><text x=\"83.8\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><text x=\"236.2\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><rect x=\"76\" y=\"20\" width=\"18\" height=\"46\" rx=\"3\" fill=\"#fff\"/><text x=\"100\" y=\"48\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">测力计</text><polyline points=\"85,66 85,92\"/><rect x=\"75\" y=\"92\" width=\"20\" height=\"18\" rx=\"0\" fill=\"#fff\"/><text x=\"112\" y=\"106\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">铁块</text><polyline points=\"85,20 85,8\"/><polyline points=\"180,72 250,72\"/><path d=\"M250 72 L242.77 75.42 L242.77 68.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"215\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">水平移动</text></g></svg>",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "把一根条形磁体截成 {n:d} 段，这些磁体一共有 ____ 个磁极",
+     "vars": {
+      "n": [
+       2,
+       12
+      ]
+     },
+     "let": {
+      "m": "2*n"
+     },
+     "answer": "m",
+     "difficulty": 1,
+     "explain": "每段都有 N 极和 S 极，共 {m:d} 个。"
+    },
+    {
+     "id": "t2",
+     "stem": "两个磁环套在光滑的竖直木杆上，上面的磁环重 ${a:d}\\ \\mathrm{N}$，悬空静止；下面的磁环重 ${b:d}\\ \\mathrm{N}$，放在桌面上。下面的磁环对桌面的压力是 ____ $\\mathrm{N}$",
+     "vars": {
+      "a": {
+       "choose": [
+        0.8,
+        1,
+        1.2,
+        1.5,
+        2
+       ]
+      },
+      "b": {
+       "choose": [
+        0.9,
+        1.1,
+        1.6,
+        1.8,
+        2.5
+       ]
+      }
+     },
+     "let": {
+      "FF": "a+b"
+     },
+     "answer": "FF",
+     "difficulty": 2,
+     "explain": "上面磁环受到的斥力等于它的重力 ${a:d}\\ \\mathrm{N}$，下面磁环受到同样大小、向下的斥力，压力为 ${a:d}+{b:d}={FF:d}\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "把一个磁体的 {a} 极和另一个磁体的 {b} 极靠近，它们会相互吸引。",
+     "vars": {
+      "a": {
+       "choose": [
+        "N",
+        "S"
+       ]
+      },
+      "b": {
+       "choose": [
+        "N",
+        "S"
+       ]
+      }
+     },
+     "truth": "not equalText(a,b)",
+     "difficulty": 1,
+     "explain": "同名磁极相互排斥，异名磁极相互吸引。这里是 {a} 极和 {b} 极。"
+    }
+   ]
+  },
+  {
+   "id": "ph9b20p02",
+   "title": "电生磁",
+   "prereq": [
+    "ph9b20p01"
+   ],
+   "keywords": [
+    "电生磁 奥斯特实验",
+    "通电螺线管 磁场",
+    "安培定则 右手"
+   ],
+   "lesson": "很长时间里，人们以为电和磁互不相干。1820 年，丹麦物理学家奥斯特发现，导线通电时，旁边的小磁针偏转了，断电后又回到原位；电流反向，偏转方向也反过来。这说明：**通电导线周围存在磁场，磁场方向与电流方向有关**，这就是电流的磁效应。\n\n一根直导线的磁场很弱。把导线绕成螺线管，各圈的磁场叠加起来，磁性就强得多。**通电螺线管外部的磁场和条形磁体相似**，两端相当于 N 极和 S 极，极性由电流的环绕方向决定。\n\n判断极性用**安培定则**：用右手握住螺线管，让四指指向螺线管中电流的环绕方向，大拇指所指的那一端就是 N 极。\n\n**例** 水平放置的螺线管，看得见的正面导线中电流方向向上。哪一端是 N 极？把电源正负极对调后呢？\n\n解：右手握住螺线管，手指贴着正面并指向上方，经过顶部绕到背面。这时大拇指指向左，所以**左端**是 N 极。\n对调正负极后，正面导线中电流向下，四指要反过来，大拇指指向右，**右端**变成 N 极。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：螺线管外的磁场像条形磁体",
+     "body": "图中是一个通电螺线管。拖动小磁针绕它走一圈，你会看到指向的变化和条形磁体周围一模一样：一端向外，另一端向内，侧面平行。再按一下切换电流方向，小磁针立刻掉头，两端的极性互换。因为磁场是电流产生的，电流反向，每一圈导线的磁场都反向，叠加起来的方向也就反了。对照图中导线的绕向，用右手握一握：四指顺着电流，大拇指指的那端就是小磁针判断出的 N 极。结论：通电螺线管相当于条形磁体，它的极性由电流的环绕方向决定。",
+     "explore": {
+      "kind": "magnet",
+      "mode": "solenoid",
+      "I": 1
+     },
+     "check": {
+      "type": "choice",
+      "stem": "只改变螺线管中的电流方向，它的",
+      "choices": [
+       "磁性消失",
+       "两端极性互换",
+       "磁性变得更强",
+       "磁场方向不变"
+      ],
+      "answer": 1,
+      "explain": "电流大小不变，磁性强弱不变；电流反向，磁场方向反向，两端极性互换。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：把电源正极那一端当成 N 极",
+     "body": "有同学判断螺线管极性时说：“左边引线接电源正极，所以左端是 N 极。”先想想哪里不可靠。极性取决于电流在线圈里**怎样环绕**，不取决于哪一端接正极。同样是左边接正极，如果导线换一种绕法，正面电流就从向上变成向下，N 极就从左端变到右端。正确步骤是：从正极出发，沿导线走到螺线管，看清第一圈是从正面往上绕还是从背面往上绕，在正面每根导线上标出电流箭头，再用右手，四指顺着箭头。避免的办法：先标箭头，再伸手，而且一定用**右手**。",
+     "check": {
+      "type": "judge",
+      "stem": "两个螺线管都是左端引线接电源正极，它们的左端一定都是 N 极。",
+      "answer": false,
+      "explain": "还要看导线的绕向。绕向相反时，电流环绕方向相反，极性也相反。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "一次课堂上的偏转",
+     "body": "奥斯特相信自然界的各种力之间有联系，一直想找电与磁的关系。1820 年，他在一次讲课时接通电路，注意到导线附近的小磁针动了一下。偏转很小，听众没有在意，他却反复试验了几个月：把导线放在磁针上方、下方，换不同的金属丝，改变电流方向，发现磁针总是受到影响，而且作用能穿过木板和玻璃。他发表的论文只有几页，却让整个欧洲的物理学家行动起来，安培很快就找到了判断方向的规则。拖动图中的小磁针围绕导线转一圈，可以看到直导线的磁感线是一圈圈的同心圆，这正是当时最让人惊讶的地方。",
+     "explore": {
+      "kind": "magnet",
+      "mode": "wire",
+      "I": 1
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "最早通过实验发现通电导线周围存在磁场的物理学家是",
+     "choices": [
+      "焦耳",
+      "法拉第",
+      "奥斯特",
+      "欧姆"
+     ],
+     "answer": 2,
+     "explain": "1820 年奥斯特发现电流的磁效应。法拉第发现的是电磁感应，焦耳研究电流产生的热量，欧姆研究电流与电压、电阻的关系。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "关于电流的磁场，判断下列说法。",
+     "statements": [
+      "通电螺线管外部的磁场与条形磁体的磁场相似",
+      "只有放了小磁针，通电导线周围才有磁场",
+      "断电后，通电导线周围的磁场随之消失"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "磁场由电流产生，不论有没有小磁针都存在，小磁针只是用来检验它。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "如图所示，把一段南北方向的导线放在小磁针正上方（俯视，涂黑的一端是 N 极）。比较乙、丙两图，可以得出的结论是",
+     "choices": [
+      "通电导线周围存在磁场",
+      "电流越大，磁场就越强",
+      "导线电阻影响磁场强弱",
+      "磁场方向与电流方向有关"
+     ],
+     "answer": 3,
+     "explain": "乙、丙两图只有电流方向不同，小磁针偏转方向相反，说明磁场方向与电流方向有关。要说明电流周围有磁场，应比较甲、乙两图。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"85\" r=\"26\" fill=\"#fff\"/><path d=\"M60 64.2 L63.6 85 L56.4 85 Z\" fill=\"#1d2320\"/><path d=\"M60 105.8 L63.6 85 L56.4 85 Z\" fill=\"#fff\"/><polyline points=\"60,20 60,150\" stroke-width=\"2.4\"/><text x=\"60\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲 断电</text><circle cx=\"165\" cy=\"85\" r=\"26\" fill=\"#fff\"/><path d=\"M151.63 69.07 L167.76 82.69 L162.24 87.31 Z\" fill=\"#1d2320\"/><path d=\"M178.37 100.93 L167.76 82.69 L162.24 87.31 Z\" fill=\"#fff\"/><polyline points=\"165,20 165,150\" stroke-width=\"2.4\"/><polyline points=\"165,60 165,30\"/><path d=\"M165 30 L169.27 39.04 L160.73 39.04 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"165\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙 通电</text><circle cx=\"265\" cy=\"85\" r=\"26\" fill=\"#fff\"/><path d=\"M278.37 69.07 L267.76 87.31 L262.24 82.69 Z\" fill=\"#1d2320\"/><path d=\"M251.63 100.93 L267.76 87.31 L262.24 82.69 Z\" fill=\"#fff\"/><polyline points=\"265,20 265,150\" stroke-width=\"2.4\"/><polyline points=\"265,112 265,142\"/><path d=\"M265 142 L260.73 132.96 L269.27 132.96 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"265\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">丙 电流反向</text><text x=\"14\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">北</text><polyline points=\"14,62 14,36\"/><path d=\"M14 36 L16.56 41.42 L11.44 41.42 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/></g></svg>",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "螺线管与电源的连接如图所示，开关已闭合。下列判断正确的是",
+     "choices": [
+      "正面导线中电流向上，左端是 N 极",
+      "正面导线中电流向上，右端是 N 极",
+      "正面导线中电流向下，左端是 N 极",
+      "正面导线中电流向下，右端是 N 极"
+     ],
+     "answer": 0,
+     "explain": "电池长线一端是正极，在左边。电流从左引线流入，沿正面导线向上。右手四指在正面指向上，大拇指指向左，左端是 N 极。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"60\" width=\"140\" height=\"40\" rx=\"0\" fill=\"#fff\"/><polyline points=\"102,100 110.12,60\" stroke-width=\"2.2\"/><polyline points=\"125.2,100 133.32,60\" stroke-width=\"2.2\"/><polyline points=\"148.4,100 156.52,60\" stroke-width=\"2.2\"/><polyline points=\"171.6,100 179.72,60\" stroke-width=\"2.2\"/><polyline points=\"194.8,100 202.92,60\" stroke-width=\"2.2\"/><polyline points=\"102,100 102,168 218,168 218,100\"/><rect x=\"131\" y=\"156\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"131,157 131,179\" stroke-width=\"1.6\"/><polyline points=\"137,162 137,174\" stroke-width=\"3\"/><polyline points=\"143,157 143,179\" stroke-width=\"1.6\"/><polyline points=\"149,162 149,174\" stroke-width=\"3\"/><rect x=\"172\" y=\"163\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"170,168 200,168\"/><circle cx=\"170\" cy=\"168\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"200\" cy=\"168\" r=\"2.6\" fill=\"#fff\"/><text x=\"74\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">左</text><text x=\"248\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">右</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "choice",
+     "stem": "如图所示，闭合电路后，螺线管左侧的小磁针静止时涂黑的 N 极指向螺线管。由此判断",
+     "choices": [
+      "左端为 N 极，电源 a 端是正极",
+      "左端为 S 极，电源 a 端是正极",
+      "左端为 N 极，电源 b 端是正极",
+      "左端为 S 极，电源 b 端是正极"
+     ],
+     "answer": 3,
+     "explain": "小磁针 N 极指向螺线管左端，说明左端是 S 极，右端是 N 极。右手大拇指指向右时，四指在正面向下，电流从右引线流入，所以 b 端是正极。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"60\" width=\"140\" height=\"40\" rx=\"0\" fill=\"#fff\"/><polyline points=\"102,100 110.12,60\" stroke-width=\"2.2\"/><polyline points=\"125.2,100 133.32,60\" stroke-width=\"2.2\"/><polyline points=\"148.4,100 156.52,60\" stroke-width=\"2.2\"/><polyline points=\"171.6,100 179.72,60\" stroke-width=\"2.2\"/><polyline points=\"194.8,100 202.92,60\" stroke-width=\"2.2\"/><polyline points=\"102,100 102,168 218,168 218,100\"/><rect x=\"134\" y=\"163\" width=\"52\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"134\" cy=\"168\" r=\"3\" fill=\"#fff\"/><circle cx=\"186\" cy=\"168\" r=\"3\" fill=\"#fff\"/><text x=\"134\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">a</text><text x=\"186\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text><text x=\"160\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">电源</text><circle cx=\"42\" cy=\"80\" r=\"13\" fill=\"#fff\"/><path d=\"M52.4 80 L42 83.6 L42 76.4 Z\" fill=\"#1d2320\"/><path d=\"M31.6 80 L42 83.6 L42 76.4 Z\" fill=\"#fff\"/><text x=\"42\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">小磁针</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）下列关于通电螺线管的说法正确的是",
+     "choices": [
+      "电流方向改变，两端极性互换",
+      "两端的磁性比中部外侧强",
+      "断电后仍保持原来的磁性",
+      "各圈导线产生的磁场互相叠加"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "螺线管的磁场由各圈电流的磁场叠加而成，与条形磁体相似，两端最强。没有铁芯时，断电后磁性立即消失。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "order",
+     "stem": "用安培定则判断通电螺线管的 N 极，把步骤按正确顺序排列。",
+     "steps": [
+      "找到电源正极，看清电流从哪根引线流入",
+      "沿导线绕向，标出正面导线中的电流方向",
+      "右手握住螺线管，四指顺着电流环绕方向",
+      "大拇指所指的一端就是 N 极"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "先由电源定电流，再由绕向定环绕方向，最后用右手判断。顺序不能省，尤其不能跳过绕向。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "如图所示，重 $2\\ \\mathrm{N}$ 的条形磁体挂在测力计下，下端为 N 极，位于螺线管正上方。开关闭合后，测力计的示数为 $1.4\\ \\mathrm{N}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 螺线管的上端是",
+       "choices": [
+        "N 极，与磁体相互排斥",
+        "N 极，与磁体相互吸引",
+        "S 极，与磁体相互排斥",
+        "S 极，与磁体相互吸引"
+       ],
+       "answer": 0,
+       "explain": "电池正极在上，电流从上方引线流入，沿正面导线绕行，由安培定则得上端为 N 极。磁体下端也是 N 极，同名相斥，示数小于重力，结果吻合。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 螺线管对磁体的作用力大小为 ____ $\\mathrm{N}$",
+       "answer": "0.6",
+       "verify": "2-1.4",
+       "explain": "磁体静止，向上的拉力与斥力之和等于重力：$F=2\\ \\mathrm{N}-1.4\\ \\mathrm{N}=0.6\\ \\mathrm{N}$，方向竖直向上。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 将滑片 P 向左移动，测力计的示数将",
+       "choices": [
+        "变大",
+        "不变",
+        "变小",
+        "先变大后变小"
+       ],
+       "answer": 2,
+       "explain": "图中变阻器接入的是 P 左侧的一段。P 向左移，接入阻值变小，电流变大，螺线管磁性变强，斥力变大，示数变小。"
+      }
+     ],
+     "explain": "先用示数与重力比较，判断是吸引还是排斥，再与安培定则的结果互相检验。",
+     "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"150,14 270,14\"/><polyline points=\"232,14 232,20\"/><rect x=\"223\" y=\"20\" width=\"18\" height=\"34\" rx=\"3\" fill=\"#fff\"/><polyline points=\"232,54 232,60\"/><rect x=\"222\" y=\"60\" width=\"20\" height=\"32\" rx=\"0\" fill=\"#fff\"/><polyline points=\"222,76 242,76\"/><text x=\"252\" y=\"73\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><text x=\"252\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><g transform=\"translate(232 140) rotate(90)\"><rect x=\"-44\" y=\"-18\" width=\"88\" height=\"36\" rx=\"0\" fill=\"#fff\"/><polyline points=\"-32,18 -27.52,-18\" stroke-width=\"2.2\"/><polyline points=\"-19.2,18 -14.72,-18\" stroke-width=\"2.2\"/><polyline points=\"-6.4,18 -1.92,-18\" stroke-width=\"2.2\"/><polyline points=\"6.4,18 10.88,-18\" stroke-width=\"2.2\"/><polyline points=\"19.2,18 23.68,-18\" stroke-width=\"2.2\"/></g><text x=\"248\" y=\"42\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">测力计</text><polyline points=\"214,108 40,108 40,192 100,192\"/><polyline points=\"156,192 190,192 190,172 214,172\"/><rect x=\"28\" y=\"133\" width=\"24\" height=\"18\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"29,133 51,133\" stroke-width=\"1.6\"/><polyline points=\"34,139 46,139\" stroke-width=\"3\"/><polyline points=\"29,145 51,145\" stroke-width=\"1.6\"/><polyline points=\"34,151 46,151\" stroke-width=\"3\"/><rect x=\"98\" y=\"185\" width=\"60\" height=\"14\" rx=\"0\" fill=\"#fff\"/><polyline points=\"128,160 128,183\"/><path d=\"M128 183 L125.01 176.67 L130.99 176.67 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"128,160 176,160 176,192\"/><circle cx=\"176\" cy=\"192\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"140\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">P</text><rect x=\"62\" y=\"103\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"60,108 90,108\"/><circle cx=\"60\" cy=\"108\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"90\" cy=\"108\" r=\"2.6\" fill=\"#fff\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "如图所示，条形磁体放在光滑水平面上，右端为 N 极，靠近螺线管左端。闭合开关后，磁体将",
+     "choices": [
+      "静止不动",
+      "向右运动",
+      "向左运动",
+      "左右来回振动"
+     ],
+     "answer": 1,
+     "explain": "电池正极在右，电流从右引线流入，正面导线中电流向下，由安培定则，螺线管右端为 N 极，左端为 S 极，与磁体的 N 极相互吸引，磁体向右运动。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"60\" width=\"140\" height=\"40\" rx=\"0\" fill=\"#fff\"/><polyline points=\"102,100 110.12,60\" stroke-width=\"2.2\"/><polyline points=\"125.2,100 133.32,60\" stroke-width=\"2.2\"/><polyline points=\"148.4,100 156.52,60\" stroke-width=\"2.2\"/><polyline points=\"171.6,100 179.72,60\" stroke-width=\"2.2\"/><polyline points=\"194.8,100 202.92,60\" stroke-width=\"2.2\"/><polyline points=\"102,100 102,168 218,168 218,100\"/><rect x=\"131\" y=\"156\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"131,162 131,174\" stroke-width=\"3\"/><polyline points=\"137,157 137,179\" stroke-width=\"1.6\"/><polyline points=\"143,162 143,174\" stroke-width=\"3\"/><polyline points=\"149,157 149,179\" stroke-width=\"1.6\"/><rect x=\"172\" y=\"163\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"170,168 195,153\"/><circle cx=\"170\" cy=\"168\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"200\" cy=\"168\" r=\"2.6\" fill=\"#fff\"/><rect x=\"10\" y=\"68\" width=\"56\" height=\"26\" rx=\"0\" fill=\"#fff\"/><polyline points=\"38,68 38,94\"/><text x=\"20.84\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><text x=\"55.16\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><text x=\"38\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">磁体</text><polyline points=\"0,95 72,95\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "stem": "南北方向的水平导线通电后，放在导线正下方的小磁针 N 极向西偏转。保持电流不变，把小磁针移到导线正上方，它的 N 极将",
+     "choices": [
+      "仍向西偏转",
+      "不发生偏转",
+      "向东偏转",
+      "转向正南不动"
+     ],
+     "answer": 2,
+     "explain": "直导线的磁感线是围绕导线的同心圆，导线上方和下方的磁场方向相反，所以小磁针偏转方向相反，向东偏。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "重 ${GG:d}\\ \\mathrm{N}$ 的铁块挂在测力计下，位于通电螺线管正上方，静止时测力计示数为 ${FF:d}\\ \\mathrm{N}$。螺线管对铁块的吸引力是 ____ $\\mathrm{N}$",
+     "vars": {
+      "GG": {
+       "choose": [
+        1,
+        1.5,
+        2,
+        2.4,
+        3
+       ]
+      },
+      "f": {
+       "choose": [
+        0.2,
+        0.4,
+        0.5,
+        0.6,
+        0.8
+       ]
+      }
+     },
+     "let": {
+      "FF": "GG+f"
+     },
+     "answer": "f",
+     "difficulty": 1,
+     "explain": "铁块静止，拉力等于重力加上向下的吸引力，$F_{吸}={FF:d}-{GG:d}={f:d}\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "t2",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "水平放置的通电螺线管，看得见的正面导线中电流方向{a}。用安培定则判断，它的 N 极在",
+     "vars": {
+      "a": {
+       "choose": [
+        "向上",
+        "向下"
+       ]
+      },
+      "z": {
+       "choose": [
+        1,
+        2,
+        3
+       ]
+      }
+     },
+     "let": {
+      "p": "equalText(a,\"向上\") ? \"左端\" : \"右端\"",
+      "q": "equalText(a,\"向上\") ? \"右端\" : \"左端\""
+     },
+     "choices": [
+      "{p}",
+      "{q}",
+      "正面",
+      "背面"
+     ],
+     "difficulty": 2,
+     "explain": "右手握住螺线管，四指在正面{a}，大拇指指向{p}，这一端是 N 极。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "通电螺线管左端原来是 N 极。把电源正负极对调 {k:d} 次后，左端仍是 N 极。",
+     "vars": {
+      "k": [
+       1,
+       9
+      ]
+     },
+     "truth": "mod(k,2)==0",
+     "difficulty": 1,
+     "explain": "每对调一次，电流反向一次，两端极性互换一次。对调 {k:d} 次，偶数次恢复原状，奇数次相反。"
+    }
+   ]
+  },
+  {
+   "id": "ph9b20p03",
+   "title": "电磁铁 电磁继电器",
+   "prereq": [
+    "ph9b20p02"
+   ],
+   "keywords": [
+    "电磁铁 磁性强弱 实验",
+    "电磁继电器 工作原理",
+    "继电器 控制电路 工作电路"
+   ],
+   "lesson": "在螺线管里插入一根铁芯，铁芯被磁化后也产生磁场，两者叠加，磁性大大增强，这就是**电磁铁**。\n\n和永磁体相比，它有三个好处：**有无磁性由通断电控制；磁性强弱由电流和匝数控制；磁极由电流方向控制**。铁芯要用软铁，断电后磁性立即消失；用钢会留下磁性。实验表明：匝数一定时，电流越大磁性越强；电流一定时，匝数越多磁性越强。\n\n**电磁继电器**是用电磁铁控制的开关。电磁铁所在的低压电路叫控制电路，触点所在的电路叫工作电路。控制电路一通电，电磁铁吸下衔铁，触点跟着接通或断开。这样就能用低电压、小电流去控制高电压、大电流，也能实现自动控制。\n\n**例** 某继电器线圈电阻为 $20\\ \\Omega$，电流达到 $0.1\\ \\mathrm{A}$ 时衔铁被吸下。控制电路电源电压为 $6\\ \\mathrm{V}$，与线圈串联的光敏电阻 $R_G$ 随光照增强而减小。$R_G$ 减小到多大时衔铁被吸下？\n\n解：衔铁刚被吸下时，总电阻 $R=\\dfrac{U}{I}=\\dfrac{6\\ \\mathrm{V}}{0.1\\ \\mathrm{A}}=60\\ \\Omega$，\n$R_G=60\\ \\Omega-20\\ \\Omega=40\\ \\Omega$。\n光照再强一些，$R_G<40\\ \\Omega$，电流更大，衔铁保持吸下。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：控制电路里的电流怎样变",
+     "body": "把图中 $10\\ \\Omega$ 的电阻看成继电器的线圈，滑动变阻器看成一只会随温度或光照变化的电阻。拖动滑片让它的阻值变小，你会看到电路中的电流变大。假设这只继电器在电流达到 $0.4\\ \\mathrm{A}$ 时吸下衔铁，电源为 $6\\ \\mathrm{V}$，那么总电阻降到 $15\\ \\Omega$，也就是可变电阻降到 $5\\ \\Omega$ 时，衔铁动作。因为线圈匝数不变时，电流越大，电磁铁磁性越强。结论：外界条件改变电阻，电阻改变电流，电流达到某个值就让触点动作，自动控制就是这样实现的。",
+     "explore": {
+      "kind": "circuit",
+      "mode": "single",
+      "E": 6,
+      "r": 0,
+      "R1": 10,
+      "R2": 20
+     },
+     "check": {
+      "type": "fill",
+      "stem": "若这只继电器在电流达到 $0.3\\ \\mathrm{A}$ 时就吸下衔铁，可变电阻应减小到 ____ $\\Omega$",
+      "answer": "10",
+      "verify": "6/0.3-10",
+      "explain": "总电阻 $\\dfrac{6}{0.3}\\ \\Omega=20\\ \\Omega$，减去线圈的 $10\\ \\Omega$，得 $10\\ \\Omega$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：换了电流方向，衔铁就吸不住了",
+     "body": "有同学说：“把控制电路的电源正负极接反，电磁铁的 N、S 极对调，原来吸引衔铁，现在就会排斥。”先想想衔铁是什么。衔铁是软铁做的，本来没有磁性。电磁铁上端不管是 N 极还是 S 极，都会把靠近的衔铁磁化，靠近的一面总是出现异名磁极，所以总是吸引。电流反向只改变磁极，不影响能不能吸引铁。只有对方是永磁体时，磁极对调才会从吸引变成排斥。避免的办法：先看被吸的物体是铁还是磁体，再决定要不要考虑极性。",
+     "check": {
+      "type": "judge",
+      "stem": "把电磁继电器控制电路的电源正负极对调，衔铁会被电磁铁推开。",
+      "answer": false,
+      "explain": "衔铁是软铁，会被任一磁极磁化并吸引，与电流方向无关。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "读懂继电器电路的四步",
+     "body": "**第一步，分电路**：含电磁铁的是控制电路，含触点和用电器的是工作电路，两者之间没有导线相连。**第二步，看没电时**：弹簧把衔铁拉起，动触点碰着哪个静触点，哪条支路就在工作。**第三步，看吸合时**：衔铁被吸下，动触点换到另一个静触点，原来工作的停下，另一条接通。**第四步，找条件**：什么情况下控制电路的电流增大到吸合值。例如用热敏电阻的恒温箱，温度升高，热敏电阻变小，电流变大，衔铁吸下，加热器断开；温度下降，过程反过来，加热器又接通。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "要增强一个电磁铁的磁性，下列做法可行的是",
+     "choices": [
+      "改变电流的方向",
+      "把铁芯换成铜芯",
+      "减少线圈的匝数",
+      "增大通过的电流"
+     ],
+     "answer": 3,
+     "explain": "匝数和铁芯一定时，电流越大，磁性越强。改变电流方向只改变磁极；铜不能被磁化；减少匝数会减弱磁性。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "关于电磁铁，判断下列说法。",
+     "statements": [
+      "电磁铁断电后，磁性基本消失",
+      "电磁铁的铁芯最好用钢制成",
+      "电流一定时，外形相同的线圈匝数越多，磁性越强"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "铁芯用软铁，断电后磁性很快消失；钢被磁化后能长期保持磁性，就不能用通断电来控制了。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "stem": "把电磁继电器的部件或电路与它的作用连起来。",
+     "left": [
+      "电磁铁",
+      "弹簧",
+      "控制电路",
+      "工作电路"
+     ],
+     "right": [
+      "断电后把衔铁拉回原位",
+      "通电时吸引衔铁",
+      "高电压、大电流通过的部分",
+      "低电压、小电流通过的部分"
+     ],
+     "answer": [
+      1,
+      0,
+      3,
+      2
+     ],
+     "explain": "继电器用低压弱电流的控制电路，去控制高压强电流的工作电路，人不必接触高压部分。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图所示，把外形相同、匝数不同的电磁铁甲、乙串联，通电后甲吸引的大头针比乙多。这个实验说明",
+     "choices": [
+      "电流越大，电磁铁的磁性越强",
+      "电流相同时，匝数越多磁性越强",
+      "电压相同时，匝数越少磁性越强",
+      "铁芯越长，电磁铁的磁性越强"
+     ],
+     "answer": 1,
+     "explain": "两个电磁铁串联，电流相等，不同的只有匝数。甲匝数多，吸引的大头针多，说明磁性更强。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(110 88) rotate(90)\"><rect x=\"-36\" y=\"-9\" width=\"72\" height=\"18\" rx=\"0\" fill=\"#fff\"/><polyline points=\"-24,9 -21.9,-9\" stroke-width=\"2.2\"/><polyline points=\"-18,9 -15.9,-9\" stroke-width=\"2.2\"/><polyline points=\"-12,9 -9.9,-9\" stroke-width=\"2.2\"/><polyline points=\"-6,9 -3.9,-9\" stroke-width=\"2.2\"/><polyline points=\"0,9 2.1,-9\" stroke-width=\"2.2\"/><polyline points=\"6,9 8.1,-9\" stroke-width=\"2.2\"/><polyline points=\"12,9 14.1,-9\" stroke-width=\"2.2\"/><polyline points=\"18,9 20.1,-9\" stroke-width=\"2.2\"/></g><g transform=\"translate(230 88) rotate(90)\"><rect x=\"-36\" y=\"-9\" width=\"72\" height=\"18\" rx=\"0\" fill=\"#fff\"/><polyline points=\"-24,9 -19.8,-9\" stroke-width=\"2.2\"/><polyline points=\"-12,9 -7.8,-9\" stroke-width=\"2.2\"/><polyline points=\"0,9 4.2,-9\" stroke-width=\"2.2\"/><polyline points=\"12,9 16.2,-9\" stroke-width=\"2.2\"/></g><polyline points=\"89.2,125 85.6,146\" stroke-width=\"1.4\"/><polyline points=\"94.4,125 91.7,146\" stroke-width=\"1.4\"/><polyline points=\"99.6,125 97.8,146\" stroke-width=\"1.4\"/><polyline points=\"104.8,125 103.9,146\" stroke-width=\"1.4\"/><polyline points=\"110,125 110,146\" stroke-width=\"1.4\"/><polyline points=\"115.2,125 116.1,146\" stroke-width=\"1.4\"/><polyline points=\"120.4,125 122.2,146\" stroke-width=\"1.4\"/><polyline points=\"125.6,125 128.3,146\" stroke-width=\"1.4\"/><polyline points=\"130.8,125 134.4,146\" stroke-width=\"1.4\"/><polyline points=\"222.2,125 220.85,146\" stroke-width=\"1.4\"/><polyline points=\"227.4,125 226.95,146\" stroke-width=\"1.4\"/><polyline points=\"232.6,125 233.05,146\" stroke-width=\"1.4\"/><polyline points=\"237.8,125 239.15,146\" stroke-width=\"1.4\"/><polyline points=\"101,64 75,64 75,18 185,18 185,64 221,64\"/><polyline points=\"221,112 185,112 185,176 30,176 30,112 101,112\"/><rect x=\"101\" y=\"164\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"101,165 101,187\" stroke-width=\"1.6\"/><polyline points=\"107,170 107,182\" stroke-width=\"3\"/><polyline points=\"113,165 113,187\" stroke-width=\"1.6\"/><polyline points=\"119,170 119,182\" stroke-width=\"3\"/><text x=\"142\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><text x=\"262\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text><text x=\"262\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">大头针</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "继电器线圈电阻为 $20\\ \\Omega$，与一只热敏电阻串联在 $6\\ \\mathrm{V}$ 的电源上。电流达到 $50\\ \\mathrm{mA}$ 时衔铁被吸下，此时热敏电阻的阻值为 ____ $\\Omega$",
+     "answer": "100",
+     "verify": "6/0.05-20",
+     "explain": "$50\\ \\mathrm{mA}=0.05\\ \\mathrm{A}$，总电阻 $\\dfrac{6}{0.05}\\ \\Omega=120\\ \\Omega$，热敏电阻 $120\\ \\Omega-20\\ \\Omega=100\\ \\Omega$。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "图为水位自动报警装置的电路，控制电路的两根金属棒悬在水箱中。普通的水能够导电。下列说法正确的是",
+     "choices": [
+      "水位正常时，红灯亮",
+      "水位正常时，电磁铁有磁性",
+      "水位升到金属棒后，红灯亮",
+      "水位升到金属棒后，绿灯亮"
+     ],
+     "answer": 2,
+     "explain": "水位正常时，两金属棒之间断开，电磁铁无磁性，弹簧拉起衔铁，与上触点接触，绿灯亮。水碰到两根金属棒后控制电路接通，衔铁被吸下，与下触点接触，红灯亮。",
+     "svg": "<svg viewBox=\"0 0 320 256\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(120 140) rotate(90)\"><rect x=\"-36\" y=\"-13\" width=\"72\" height=\"26\" rx=\"0\" fill=\"#fff\"/><polyline points=\"-24,13 -20.64,-13\" stroke-width=\"2.2\"/><polyline points=\"-14.4,13 -11.04,-13\" stroke-width=\"2.2\"/><polyline points=\"-4.8,13 -1.44,-13\" stroke-width=\"2.2\"/><polyline points=\"4.8,13 8.16,-13\" stroke-width=\"2.2\"/><polyline points=\"14.4,13 17.76,-13\" stroke-width=\"2.2\"/></g><polyline points=\"60,86 232,86\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"86\" r=\"4\" fill=\"#fff\"/><polyline points=\"52,98 60,90 68,98\"/><polyline points=\"176,84 171,80 181,76 171,72 181,68 171,64 181,60 171,56 176,52 176,46\"/><polyline points=\"166,46 186,46\"/><polyline points=\"232,72 232,84\" stroke-width=\"3\"/><polyline points=\"232,102 232,108\" stroke-width=\"3\"/><polyline points=\"232,72 232,62 258,62\"/><polyline points=\"232,106 232,116 258,116\"/><circle cx=\"272\" cy=\"62\" r=\"12\" fill=\"#fff\"/><polyline points=\"263.51,53.51 280.49,70.49\"/><polyline points=\"263.51,70.49 280.49,53.51\"/><text x=\"272\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">绿灯</text><circle cx=\"272\" cy=\"116\" r=\"12\" fill=\"#fff\"/><polyline points=\"263.51,107.51 280.49,124.49\"/><polyline points=\"263.51,124.49 280.49,107.51\"/><text x=\"272\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">红灯</text><polyline points=\"286,62 306,62 306,20\"/><polyline points=\"286,116 306,116 306,62\"/><circle cx=\"306\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"306,20 30,20 30,86 56,86\"/><circle cx=\"120\" cy=\"20\" r=\"3\" fill=\"#fff\"/><circle cx=\"150\" cy=\"20\" r=\"3\" fill=\"#fff\"/><rect x=\"123\" y=\"16\" width=\"24\" height=\"8\" fill=\"#fff\" stroke=\"none\"/><text x=\"135\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">工作电源</text><text x=\"146\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">衔铁</text><polyline points=\"107,116 24,116 24,210 250,210 250,188 92,188 92,164 107,164\"/><rect x=\"51\" y=\"198\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"51,199 51,221\" stroke-width=\"1.6\"/><polyline points=\"57,204 57,216\" stroke-width=\"3\"/><polyline points=\"63,199 63,221\" stroke-width=\"1.6\"/><polyline points=\"69,204 69,216\" stroke-width=\"3\"/><rect x=\"183\" y=\"206\" width=\"34\" height=\"8\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"183,210 183,226\"/><polyline points=\"217,210 217,226\"/><circle cx=\"183\" cy=\"226\" r=\"2\" fill=\"#1d2320\"/><circle cx=\"217\" cy=\"226\" r=\"2\" fill=\"#1d2320\"/><polyline points=\"150,216 150,250 250,250 250,216\"/><polyline points=\"150,240 250,240\" stroke-dasharray=\"4 3\" stroke=\"#2b6cb0\"/><text x=\"268\" y=\"246\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">水</text><text x=\"134\" y=\"230\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">水箱</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "multi",
+     "stem": "（多选）下列装置中，用到电磁铁的是",
+     "choices": [
+      "电铃",
+      "磁悬浮列车",
+      "指南针",
+      "电磁起重机"
+     ],
+     "answer": [
+      0,
+      1,
+      3
+     ],
+     "explain": "电铃靠电磁铁的磁性时有时无带动小锤；磁悬浮列车用电磁铁产生磁力；电磁起重机通电吸起钢铁，断电放下。指南针用的是永磁体。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "图是恒温箱的温度控制电路，$R$ 是热敏电阻，阻值随温度升高而减小。控制电路的电源电压为 $6\\ \\mathrm{V}$，电磁铁线圈电阻为 $20\\ \\Omega$，电流达到 $0.1\\ \\mathrm{A}$ 时衔铁被吸下。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 某时刻热敏电阻的阻值为 $80\\ \\Omega$，控制电路的电流为 ____ $\\mathrm{A}$",
+       "answer": "0.06",
+       "verify": "6/(20+80)",
+       "explain": "$I=\\dfrac{6}{20+80}\\ \\mathrm{A}=0.06\\ \\mathrm{A}$，小于 $0.1\\ \\mathrm{A}$，衔铁没有吸下，加热器在工作。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 温度升高到使热敏电阻减小为 ____ $\\Omega$ 时，加热器断开",
+       "answer": "40",
+       "verify": "6/0.1-20",
+       "explain": "总电阻 $\\dfrac{6}{0.1}\\ \\Omega=60\\ \\Omega$，$R=60\\ \\Omega-20\\ \\Omega=40\\ \\Omega$，衔铁被吸下，加热器断开，指示灯亮。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 要让恒温箱在更高的温度才停止加热，可以在控制电路中",
+       "choices": [
+        "串联一个定值电阻",
+        "减少一个串联的线圈",
+        "提高控制电源的电压",
+        "把电源正负极对调"
+       ],
+       "answer": 0,
+       "explain": "温度更高时热敏电阻更小。要让这时的电流才达到 $0.1\\ \\mathrm{A}$，总电阻仍需 $60\\ \\Omega$，差的部分由串联电阻补上。提高电源电压会使它更早断开；对调正负极不影响吸合。"
+      }
+     ],
+     "explain": "控制电路吸合时的总电阻是定值，热敏电阻的动作阻值等于总电阻减去其余串联电阻。",
+     "svg": "<svg viewBox=\"0 0 320 240\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(120 140) rotate(90)\"><rect x=\"-36\" y=\"-13\" width=\"72\" height=\"26\" rx=\"0\" fill=\"#fff\"/><polyline points=\"-24,13 -20.64,-13\" stroke-width=\"2.2\"/><polyline points=\"-14.4,13 -11.04,-13\" stroke-width=\"2.2\"/><polyline points=\"-4.8,13 -1.44,-13\" stroke-width=\"2.2\"/><polyline points=\"4.8,13 8.16,-13\" stroke-width=\"2.2\"/><polyline points=\"14.4,13 17.76,-13\" stroke-width=\"2.2\"/></g><polyline points=\"60,86 232,86\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"86\" r=\"4\" fill=\"#fff\"/><polyline points=\"52,98 60,90 68,98\"/><polyline points=\"176,84 171,80 181,76 171,72 181,68 171,64 181,60 171,56 176,52 176,46\"/><polyline points=\"166,46 186,46\"/><polyline points=\"232,72 232,84\" stroke-width=\"3\"/><polyline points=\"232,102 232,108\" stroke-width=\"3\"/><polyline points=\"232,72 232,62 258,62\"/><polyline points=\"232,106 232,116 258,116\"/><rect x=\"258\" y=\"54\" width=\"28\" height=\"16\" rx=\"0\" fill=\"#fff\"/><text x=\"272\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">加热器</text><circle cx=\"272\" cy=\"116\" r=\"12\" fill=\"#fff\"/><polyline points=\"263.51,107.51 280.49,124.49\"/><polyline points=\"263.51,124.49 280.49,107.51\"/><text x=\"272\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">指示灯</text><polyline points=\"286,62 306,62 306,20\"/><polyline points=\"286,116 306,116 306,62\"/><circle cx=\"306\" cy=\"62\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"306,20 30,20 30,86 56,86\"/><circle cx=\"120\" cy=\"20\" r=\"3\" fill=\"#fff\"/><circle cx=\"150\" cy=\"20\" r=\"3\" fill=\"#fff\"/><rect x=\"123\" y=\"16\" width=\"24\" height=\"8\" fill=\"#fff\" stroke=\"none\"/><text x=\"135\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">工作电源</text><text x=\"146\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">衔铁</text><polyline points=\"107,116 24,116 24,210 250,210 250,188 92,188 92,164 107,164\"/><rect x=\"51\" y=\"198\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"51,199 51,221\" stroke-width=\"1.6\"/><polyline points=\"57,204 57,216\" stroke-width=\"3\"/><polyline points=\"63,199 63,221\" stroke-width=\"1.6\"/><polyline points=\"69,204 69,216\" stroke-width=\"3\"/><rect x=\"160\" y=\"202.5\" width=\"40\" height=\"15\" rx=\"0\" fill=\"#fff\"/><text x=\"180\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">热敏电阻 R</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "fill",
+     "stem": "某大桥的超载报警装置中，压敏电阻 $R$ 与所受压力 $F$ 的关系如图所示。它与线圈电阻为 $20\\ \\Omega$ 的继电器、一只滑动变阻器串联，接在 $12\\ \\mathrm{V}$ 电源上，电流达到 $0.15\\ \\mathrm{A}$ 时报警。要使压力达到 $10\\ \\mathrm{kN}$ 时开始报警，变阻器接入的阻值应为 ____ $\\Omega$",
+     "answer": "20",
+     "verify": "12/0.15-20-40",
+     "explain": "总电阻 $\\dfrac{12}{0.15}\\ \\Omega=80\\ \\Omega$。由图，$10\\ \\mathrm{kN}$ 时 $R=40\\ \\Omega$，变阻器为 $80-20-40=20\\ \\Omega$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g stroke=\"#d5dbd8\" stroke-width=\"1\"><polyline points=\"102.5,165 102.5,35\"/><polyline points=\"155,165 155,35\"/><polyline points=\"207.5,165 207.5,35\"/><polyline points=\"260,165 260,35\"/><polyline points=\"50,143.33 260,143.33\"/><polyline points=\"50,121.67 260,121.67\"/><polyline points=\"50,100 260,100\"/><polyline points=\"50,78.33 260,78.33\"/><polyline points=\"50,56.67 260,56.67\"/><polyline points=\"50,35 260,35\"/></g><polyline points=\"50,165 276,165\"/><path d=\"M276 165 L269.67 167.99 L269.67 162.01 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"50,165 50,19\"/><path d=\"M50 19 L52.99 25.33 L47.01 25.33 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"102.5\" y=\"181\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">5</text><text x=\"155\" y=\"181\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">10</text><text x=\"207.5\" y=\"181\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">15</text><text x=\"260\" y=\"181\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">20</text><text x=\"44\" y=\"147.33\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">10</text><text x=\"44\" y=\"125.67\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">20</text><text x=\"44\" y=\"104\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">30</text><text x=\"44\" y=\"82.33\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">40</text><text x=\"44\" y=\"60.67\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">50</text><text x=\"44\" y=\"39\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">60</text><text x=\"44\" y=\"179\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\" stroke=\"none\">0</text><text x=\"280\" y=\"170\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">F/kN</text><text x=\"58\" y=\"27\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">R/Ω</text><polyline points=\"50,35 260,121.67\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "order",
+     "stem": "按下按钮后，电铃不断发声。把它的一次工作循环按顺序排列，从电路刚接通开始（有一步是错误的，不要选）。",
+     "steps": [
+      "电磁铁有电流通过，产生磁性",
+      "衔铁被吸引，小锤敲击铃碗",
+      "衔铁离开螺钉，电路断开，磁性消失",
+      "弹簧片把衔铁弹回，重新接触螺钉",
+      "电流方向反过来，衔铁被排斥"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "explain": "电铃的衔铁自己充当开关：一吸引就断电，一断电就弹回又通电，如此反复。过程中电流方向没有改变，软铁衔铁也不会被排斥。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "继电器线圈电阻为 ${a:d}\\ \\Omega$，与阻值为 ${b:d}\\ \\Omega$ 的光敏电阻串联，电源电压为 ${UU:d}\\ \\mathrm{V}$，控制电路的电流是 ____ $\\mathrm{A}$",
+     "vars": {
+      "a": {
+       "choose": [
+        10,
+        20,
+        30
+       ]
+      },
+      "r": {
+       "choose": [
+        40,
+        50,
+        60,
+        100,
+        120,
+        150
+       ]
+      },
+      "UU": {
+       "choose": [
+        3,
+        6,
+        9,
+        12
+       ]
+      }
+     },
+     "let": {
+      "b": "r-a",
+      "II": "UU/r"
+     },
+     "answer": "II",
+     "difficulty": 1,
+     "explain": "$I=\\dfrac{{UU:d}}{{a:d}+{b:d}}\\ \\mathrm{A}={II:d}\\ \\mathrm{A}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "控制电路电源电压为 ${UU:d}\\ \\mathrm{V}$，继电器线圈电阻为 ${a:d}\\ \\Omega$，电流达到 ${II:d}\\ \\mathrm{mA}$ 时衔铁被吸下。衔铁刚被吸下时，与线圈串联的热敏电阻阻值是 ____ $\\Omega$",
+     "vars": {
+      "UU": {
+       "choose": [
+        6,
+        9,
+        12
+       ]
+      },
+      "a": {
+       "choose": [
+        10,
+        15,
+        20,
+        25
+       ]
+      },
+      "II": {
+       "choose": [
+        50,
+        60,
+        100,
+        120,
+        150
+       ]
+      }
+     },
+     "let": {
+      "r": "UU*1000/II",
+      "x": "r-a"
+     },
+     "answer": "x",
+     "difficulty": 2,
+     "explain": "总电阻 $\\dfrac{{UU:d}}{{II:d}\\times10^{-3}}\\ \\Omega={r:d}\\ \\Omega$，减去线圈电阻，得 ${x:d}\\ \\Omega$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "继电器在电流达到 ${II:d}\\ \\mathrm{mA}$ 时吸下衔铁。控制电路电源电压为 $6\\ \\mathrm{V}$，线圈电阻为 $20\\ \\Omega$，串联的热敏电阻此刻为 ${b:d}\\ \\Omega$，衔铁已被吸下。",
+     "vars": {
+      "II": {
+       "choose": [
+        50,
+        80,
+        100
+       ]
+      },
+      "b": {
+       "choose": [
+        20,
+        30,
+        50,
+        60,
+        90,
+        130,
+        180
+       ]
+      }
+     },
+     "let": {
+      "i": "6000/(20+b)"
+     },
+     "truth": "i>=II",
+     "difficulty": 2,
+     "explain": "$I=\\dfrac{6}{20+{b:d}}\\ \\mathrm{A}\\approx{i:d}\\ \\mathrm{mA}$，与 ${II:d}\\ \\mathrm{mA}$ 比较即可。"
+    }
+   ]
+  },
+  {
+   "id": "ph9b20p04",
+   "title": "电动机",
+   "prereq": [
+    "ph9b20p02"
+   ],
+   "keywords": [
+    "电动机 工作原理",
+    "磁场对通电导线的作用",
+    "换向器 平衡位置"
+   ],
+   "lesson": "电动自行车、洗衣机、无人机里都有电动机。它为什么一通电就转？根源是：**通电导线在磁场中会受到力的作用**。\n\n力的方向与**电流方向**和**磁场方向**都有关：只把其中一个反过来，力的方向反过来；两个同时反过来，力的方向不变。\n\n把导线弯成线圈放进磁场，两条边中的电流方向相反，受力方向也相反，一条边被推向上，另一条被推向下，线圈就转起来。转到线圈平面与磁感线垂直的位置时，两个力在一条直线上，互相平衡，这叫**平衡位置**。靠惯性转过去后，如果电流方向不变，力就会把线圈往回推。**换向器**的作用，是在线圈刚转过平衡位置时，自动改变线圈中的电流方向，使它朝同一方向持续转动。\n\n电动机工作时，**电能转化为机械能**。增大电流、增强磁场、增加匝数，可以转得更快。\n\n**例** 一段水平导线放在磁场中，通电后向左运动。先把电源正负极对调，再把磁体的 N、S 极也对调，导线分别向哪边运动？\n\n解：对调电源，电流反向，磁场不变，受力反向，导线**向右**运动；再对调磁极，磁场也反向，力又反一次，导线重新**向左**运动。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：换向器让推动作用不反向",
+     "body": "横轴 $x$ 是线圈转过的角度（度，从平衡位置算起），纵轴 $y$ 的高低表示磁场推动线圈转动的作用，$y$ 为正表示朝前推，为负表示往回推。参数 $k$ 随电流增大。拖动第一条曲线上的点，过了 $180$ 度，你会看到 $y$ 变成负值，因为电流方向没变，线圈翻了面，力就把它往回推。第二条曲线是装了换向器的情形：每过一个平衡位置就改变一次线圈中的电流方向，$y$ 始终不小于零。结论：换向器使线圈受到的推动作用总朝同一方向，所以能持续转动。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "k*sin(x*pi/180)"
+       },
+       {
+        "f": "k*abs(sin(x*pi/180))"
+       }
+      ],
+      "params": {
+       "k": [
+        1,
+        3,
+        0.5,
+        2
+       ]
+      },
+      "x": [
+       0,
+       360
+      ],
+      "y": [
+       -3.5,
+       3.5
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "没有换向器的线圈，通电后最可能出现的现象是",
+      "choices": [
+       "一直朝同一方向转动",
+       "转速越来越快",
+       "完全不受磁场力",
+       "在平衡位置附近摆动后停下"
+      ],
+      "answer": 3,
+      "explain": "转过平衡位置后力把它往回推，线圈来回摆动，因摩擦逐渐停在平衡位置。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：电动机不转，就是坏了",
+     "body": "小组装好小电动机，接通电源，线圈一动不动，有同学断定“磁体没磁性，要换掉”。先想想别的可能。线圈如果恰好停在平衡位置，两边受到的力大小相等、方向相反，又在同一条直线上，当然转不起来，用手轻轻拨一下就能转。如果拨动后仍不转，再依次检查：电刷和换向器接触是否良好，电路是否接通，电压是否太低，磁体磁性是否太弱，摩擦是否太大。避免的办法：先做最简单、不拆东西的检查，再考虑换零件。顺便提醒，电动机卡住不转时电流很大，要尽快断电，否则线圈会烧坏。",
+     "check": {
+      "type": "choice",
+      "stem": "电动机通电后不转，用手轻轻拨动线圈后就正常转动，原因是",
+      "choices": [
+       "电路某处断路",
+       "线圈正好处在平衡位置",
+       "磁体完全没有磁性",
+       "电源电压太低"
+      ],
+      "answer": 1,
+      "explain": "拨动后能正常转，说明电路、磁体和电压都没有问题，只是启动时线圈处在平衡位置。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "为什么线圈两边受力方向相反",
+     "body": "一根导线受力的方向由电流方向和磁场方向共同决定。把矩形线圈 $abcd$ 放进磁场，电流从 $a$ 流到 $b$，再经 $bc$ 到 $c$，从 $c$ 流到 $d$。$ab$ 边和 $cd$ 边处在同一磁场中，磁场方向相同，但电流方向相反，根据“只改变电流方向，受力方向相反”，两边受的力必然相反。这一对力大小相等、方向相反，又不在同一条直线上，所以线圈不会整体移动，而是绕轴转动。当线圈平面转到与磁感线垂直时，两个力恰好落在同一条直线上，变成一对平衡力，转动作用消失，这就是平衡位置的由来。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "choice",
+     "stem": "电动机能够转动，依据的原理是",
+     "choices": [
+      "磁体能够吸引铁制的线圈",
+      "导体切割磁感线产生电流",
+      "通电导线在磁场中受到力",
+      "电流通过线圈时产生热量"
+     ],
+     "answer": 2,
+     "explain": "电动机把线圈放在磁场中，通电后受力转动。导体切割磁感线产生电流是发电机的原理。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "judge",
+     "stem": "关于电动机，判断下列说法。",
+     "statements": [
+      "电动机工作时主要把电能转化为机械能",
+      "磁场和电流方向同时改变，导线受力方向也改变",
+      "直流电动机的换向器能自动改变线圈中的电流方向"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "电流方向和磁场方向只改变一个，力才反向；两个同时改变，力反向两次，回到原来的方向。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "choice",
+     "stem": "图中圆圈表示垂直于纸面放置的导线，“·”表示电流从纸里流向纸外，“×”表示电流从纸外流向纸里。甲图中导线受力向右，乙图中导线受力",
+     "choices": [
+      "向左",
+      "向右",
+      "向上",
+      "为零"
+     ],
+     "answer": 0,
+     "explain": "两图磁场方向相同，电流方向相反，只改变一个因素，受力方向相反，所以乙图中导线受力向左。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"42\" y=\"29\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"42\" y=\"125\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><circle cx=\"80\" cy=\"90\" r=\"9\" fill=\"#fff\"/><circle cx=\"80\" cy=\"90\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"90,90 124,90\"/><path d=\"M124 90 L116.77 93.42 L116.77 86.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"120\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">F</text><text x=\"80\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><rect x=\"192\" y=\"29\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"230\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"192\" y=\"125\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"230\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><circle cx=\"230\" cy=\"90\" r=\"9\" fill=\"#fff\"/><polyline points=\"223.7,83.7 236.3,96.3\"/><polyline points=\"223.7,96.3 236.3,83.7\"/><text x=\"230\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text><polyline points=\"155,20 155,180\" stroke-dasharray=\"4 3\"/></g></svg>",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "图中圆圈表示垂直于纸面放置的导线，“·”表示电流从纸里流向纸外，“×”表示电流从纸外流向纸里。甲图中导线受力向右，丙图中导线受力",
+     "choices": [
+      "向左",
+      "向上",
+      "为零",
+      "向右"
+     ],
+     "answer": 3,
+     "explain": "丙图与甲图相比，磁极对调，电流也反向，两个因素同时改变，受力方向不变，仍然向右。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"42\" y=\"29\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"42\" y=\"125\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><circle cx=\"80\" cy=\"90\" r=\"9\" fill=\"#fff\"/><circle cx=\"80\" cy=\"90\" r=\"2.6\" fill=\"#1d2320\"/><polyline points=\"90,90 124,90\"/><path d=\"M124 90 L116.77 93.42 L116.77 86.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"120\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">F</text><text x=\"80\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><rect x=\"192\" y=\"29\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"230\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><rect x=\"192\" y=\"125\" width=\"76\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"230\" y=\"143\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><circle cx=\"230\" cy=\"90\" r=\"9\" fill=\"#fff\"/><polyline points=\"223.7,83.7 236.3,96.3\"/><polyline points=\"223.7,96.3 236.3,83.7\"/><text x=\"230\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">丙</text><polyline points=\"155,20 155,180\" stroke-dasharray=\"4 3\"/></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "multi",
+     "stem": "（多选）要让一台直流小电动机转得更快，可行的做法是",
+     "choices": [
+      "适当增大线圈中的电流",
+      "对调电源的正负极",
+      "换用磁性更强的磁体",
+      "把两个磁极对调位置"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "电流越大、磁场越强，线圈受力越大，转得越快。对调电源正负极或对调磁极，只改变转动方向。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "choice",
+     "stem": "直流电动机的线圈能够持续转动，换向器改变电流方向的时刻是",
+     "choices": [
+      "线圈刚转过平衡位置时",
+      "线圈平面与磁感线平行时",
+      "线圈转速达到最大时",
+      "线圈每转过一整圈时"
+     ],
+     "answer": 0,
+     "explain": "过了平衡位置，若电流方向不变，力会把线圈往回推。换向器在这一时刻改变电流方向，线圈每转一圈电流方向改变两次。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "fill",
+     "stem": "玩具小车的电动机两端电压为 $3\\ \\mathrm{V}$，正常转动时电流为 $0.4\\ \\mathrm{A}$，工作 $10\\ \\mathrm{s}$ 消耗的电能是 ____ $\\mathrm{J}$",
+     "answer": "12",
+     "verify": "3*0.4*10",
+     "explain": "$W=UIt=3\\times0.4\\times10\\ \\mathrm{J}=12\\ \\mathrm{J}$，其中大部分转化为机械能，小部分变成内能。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "电动自行车的电动机工作电压为 $48\\ \\mathrm{V}$，在平直路上以 $6\\ \\mathrm{m/s}$ 的速度匀速行驶时，工作电流为 $5\\ \\mathrm{A}$，电动机提供的牵引力为 $35\\ \\mathrm{N}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 电动机消耗的电功率为 ____ $\\mathrm{W}$",
+       "answer": "240",
+       "verify": "48*5",
+       "explain": "$P=UI=48\\times5\\ \\mathrm{W}=240\\ \\mathrm{W}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 牵引力做功的功率为 ____ $\\mathrm{W}$",
+       "answer": "210",
+       "verify": "35*6",
+       "explain": "$P=\\dfrac{W}{t}=\\dfrac{Fs}{t}=Fv=35\\times6\\ \\mathrm{W}=210\\ \\mathrm{W}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 电能转化为机械能的效率为 ____ %",
+       "answer": "87.5",
+       "verify": "35*6/(48*5)*100",
+       "explain": "$\\eta=\\dfrac{210}{240}=87.5\\%$，其余电能主要因线圈发热和摩擦转化为内能。"
+      }
+     ],
+     "explain": "电动机输入的是电能，输出的是机械能，效率等于输出功率与输入功率之比。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "图为从侧面看到的矩形线圈，ab 边中的电流从纸里流向纸外，受力向上；cd 边中的电流从纸外流向纸里。此刻 cd 边受力方向和线圈的转动方向分别为",
+     "choices": [
+      "向上，逆时针",
+      "向下，逆时针",
+      "向下，顺时针",
+      "向上，顺时针"
+     ],
+     "answer": 2,
+     "explain": "cd 边与 ab 边处在同一磁场中，电流方向相反，受力方向相反，所以向下。左边向上、右边向下，线圈顺时针转动。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"16\" y=\"55\" width=\"52\" height=\"90\" rx=\"0\" fill=\"#fff\"/><text x=\"42\" y=\"105\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"252\" y=\"55\" width=\"52\" height=\"90\" rx=\"0\" fill=\"#fff\"/><text x=\"278\" y=\"105\" font-size=\"18\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><polyline points=\"110,100 210,100\" stroke-width=\"2.4\"/><circle cx=\"110\" cy=\"100\" r=\"10\" fill=\"#fff\"/><circle cx=\"110\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"210\" cy=\"100\" r=\"10\" fill=\"#fff\"/><polyline points=\"203,93 217,107\"/><polyline points=\"203,107 217,93\"/><circle cx=\"160\" cy=\"100\" r=\"4\" fill=\"#1d2320\"/><text x=\"160\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">转轴</text><polyline points=\"110,88 110,50\"/><path d=\"M110 50 L113.85 58.14 L106.15 58.14 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"122\" y=\"56\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">F</text><text x=\"96\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">ab</text><text x=\"224\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">cd</text><polyline points=\"74,68 246,68\" stroke-dasharray=\"4 3\" stroke-width=\"0.8\"/><polyline points=\"74,132 246,132\" stroke-dasharray=\"4 3\" stroke-width=\"0.8\"/></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "stem": "用漆包线绕一个线圈，两端引线作转轴，架在金属支架上，下方放一块磁体。要让线圈通电后能持续转动，两端引线的漆应当",
+     "choices": [
+      "两端的漆都全部刮去",
+      "一端全部刮去，另一端刮去半周",
+      "两端的漆都不刮",
+      "两端都只刮去相对的半周"
+     ],
+     "answer": 1,
+     "explain": "一端只刮半周，线圈转过平衡位置后电流被切断，靠惯性转过半圈再重新通电，避免了反向的力。两端全刮，力会来回变向，不能持续转动；两端各刮相对的半周，任何时候都不能接通。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "电动机两端电压为 ${UU:d}\\ \\mathrm{V}$，通过的电流为 ${II:d}\\ \\mathrm{A}$，工作 ${t:d}\\ \\mathrm{s}$ 消耗的电能是 ____ $\\mathrm{J}$",
+     "vars": {
+      "UU": {
+       "choose": [
+        3,
+        6,
+        12,
+        24,
+        48
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.5,
+        1,
+        2,
+        5
+       ]
+      },
+      "t": {
+       "choose": [
+        5,
+        10,
+        20,
+        60
+       ]
+      }
+     },
+     "let": {
+      "WW": "UU*II*t"
+     },
+     "answer": "WW",
+     "difficulty": 1,
+     "explain": "$W=UIt={UU:d}\\times{II:d}\\times{t:d}\\ \\mathrm{J}={WW:d}\\ \\mathrm{J}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "电动机的输入电功率为 ${PP:d}\\ \\mathrm{W}$，用它匀速提升重 ${GG:d}\\ \\mathrm{N}$ 的物体，物体上升的速度为 ${v:d}\\ \\mathrm{m/s}$。电能转化为机械能的效率是 ____ %",
+     "vars": {
+      "PP": {
+       "choose": [
+        50,
+        100,
+        200
+       ]
+      },
+      "GG": {
+       "choose": [
+        60,
+        80,
+        100,
+        120,
+        150
+       ]
+      },
+      "v": {
+       "choose": [
+        0.2,
+        0.4,
+        0.5,
+        0.8
+       ]
+      }
+     },
+     "let": {
+      "QQ": "GG*v",
+      "e": "QQ/PP*100"
+     },
+     "where": "e<=90 and e>=30",
+     "answer": "e",
+     "difficulty": 3,
+     "explain": "提升重物的功率 $Gv={GG:d}\\times{v:d}\\ \\mathrm{W}={QQ:d}\\ \\mathrm{W}$，效率 $\\dfrac{{QQ:d}}{{PP:d}}\\times100\\%={e:d}\\%$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "通电导线在磁场中受力向左。先后把电流方向改变 {a:d} 次、把磁极对调 {b:d} 次之后，导线受力仍然向左。",
+     "vars": {
+      "a": [
+       0,
+       4
+      ],
+      "b": [
+       1,
+       4
+      ]
+     },
+     "truth": "mod(a+b,2)==0",
+     "difficulty": 2,
+     "explain": "每改变一次电流方向或磁场方向，受力方向反过来一次，一共改变了 {a:d} + {b:d} 次。偶数次与原来相同，奇数次相反。"
+    }
+   ]
+  },
+  {
+   "id": "ph9b20p05",
+   "title": "磁生电",
+   "prereq": [
+    "ph9b20p01",
+    "ph9b20p04"
+   ],
+   "keywords": [
+    "磁生电 电磁感应",
+    "发电机 原理 切割磁感线",
+    "交变电流 频率 50Hz"
+   ],
+   "lesson": "电能产生磁，磁能不能产生电？法拉第研究了十年，在 1831 年找到了答案，发电机由此诞生。\n\n**电磁感应**：闭合电路的**一部分导体**在磁场中做**切割磁感线**运动时，导体中就产生电流，这种电流叫感应电流。条件有两个，缺一不可：① 电路闭合；② 一部分导体切割磁感线，也就是不能顺着磁感线运动。电路不闭合时只有电压，没有电流。\n\n感应电流的**方向**与导体运动方向、磁场方向都有关，只改变其中一个，电流反向。切割得越快、磁场越强，电流越大。\n\n**发电机**就是让线圈在磁场中不停转动，把机械能转化为电能。线圈每转一圈，电流方向改变两次，这种电流叫交变电流。我国电网的频率是 $50\\ \\mathrm{Hz}$，即每秒完成 50 个周期，方向改变 100 次。\n\n**例** 一台小发电机给小灯供电，线圈每秒转 $50$ 圈。每秒内电流方向改变几次？$0.2\\ \\mathrm{s}$ 内线圈转几圈？灯发光的能量从哪里来？\n\n解：每转一圈改变 2 次，$50\\times2=100$ 次。\n$0.2\\ \\mathrm{s}$ 内转过 $50\\times0.2=10$ 圈。\n灯消耗的电能来自外力转动线圈时做的功，**机械能转化成了电能**，再转化为光能和内能。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：磁体插入和拔出线圈",
+     "body": "线圈和灵敏电流计组成闭合电路。拖动磁体向下插入线圈，你会看到指针偏向一侧；停住不动，指针立刻回到零；向上拔出，指针偏向另一侧。因为磁体运动时，线圈的导线和磁感线之间有相对运动，等于导线在切割磁感线，电路中就产生感应电流；磁体不动，虽然磁场很强，却没有切割，也就没有电流。动得越快，指针偏得越多。结论：产生感应电流的关键不是有没有磁场，而是闭合电路的导体与磁场之间有没有切割磁感线的相对运动。",
+     "explore": {
+      "kind": "flux",
+      "pole": "N"
+     },
+     "check": {
+      "type": "choice",
+      "stem": "磁体插入线圈后静止在里面，灵敏电流计的指针",
+      "choices": [
+       "停在零刻度",
+       "一直偏向左侧",
+       "一直偏向右侧",
+       "左右来回摆动"
+      ],
+      "answer": 0,
+      "explain": "磁体与线圈相对静止，没有切割磁感线，不产生感应电流。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错：导体在磁场里一动就有电流",
+     "body": "实验中，导体棒 $ab$ 放在竖直方向的磁场里，两端接灵敏电流计。小吴让 $ab$ 竖直上下运动，指针不动，他认为“电流计坏了”。先想想 $ab$ 有没有切割磁感线。磁场方向是竖直的，$ab$ 上下运动，正好顺着磁感线滑过去，一条也没有切断，自然没有感应电流。让它左右水平运动，指针立刻偏转。另一种常见疏忽是开关没有闭合，电路断开，即使切割也没有电流。避免的办法：先画出磁感线方向，再看运动方向是不是与它平行，最后检查电路是否闭合。",
+     "check": {
+      "type": "judge",
+      "stem": "闭合电路的一部分导体在磁场中沿着磁感线方向运动时，会产生感应电流。",
+      "answer": false,
+      "explain": "沿磁感线方向运动没有切割磁感线，不产生感应电流。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "从手摇手电筒到三峡水电站",
+     "body": "手摇手电筒里没有电池，摇动手柄，磁体在线圈旁转动，灯就亮了。三峡水电站的发电机转子直径约 $18\\ \\mathrm{m}$，靠江水推动，原理却和手电筒完全相同：线圈与磁场相对转动，切割磁感线，机械能变成电能。线圈每转过半圈，导线切割的方向就反一次，所以输出的是方向周期性变化的交变电流。拖动图中的线圈转一圈，可以看到电压先朝正方向增大、减小到零，再朝反方向变化。火电站、核电站、风电场也都是用不同的办法让发电机转起来，风力直接推动叶片，火电和核电则用蒸汽推动汽轮机。",
+     "explore": {
+      "kind": "ac",
+      "Em": 10,
+      "T": 0.02
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "type": "judge",
+     "stem": "关于电磁感应，判断下列说法。",
+     "statements": [
+      "法拉第发现了电磁感应现象",
+      "导体在磁场中运动，就一定有感应电流",
+      "发电机工作时，把机械能转化为电能"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "产生感应电流要满足电路闭合、一部分导体切割磁感线两个条件，仅仅运动不够。",
+     "difficulty": 1
+    },
+    {
+     "id": "q2",
+     "type": "choice",
+     "stem": "下列装置中，工作时利用了电磁感应原理的是",
+     "choices": [
+      "电磁起重机",
+      "电风扇",
+      "电烙铁",
+      "风力发电机"
+     ],
+     "answer": 3,
+     "explain": "风力发电机靠叶片带动线圈与磁场相对转动产生电流。电磁起重机利用电流的磁效应，电风扇利用磁场对通电导线的作用，电烙铁利用电流的热效应。",
+     "difficulty": 1
+    },
+    {
+     "id": "q3",
+     "type": "match",
+     "stem": "把现象或装置与依据的原理连起来。",
+     "left": [
+      "导线通电后小磁针偏转",
+      "电动机转动",
+      "发电机发电",
+      "电热水壶烧水"
+     ],
+     "right": [
+      "闭合电路的部分导体切割磁感线",
+      "电流的磁效应",
+      "电流的热效应",
+      "通电导线在磁场中受力"
+     ],
+     "answer": [
+      1,
+      3,
+      0,
+      2
+     ],
+     "explain": "看清因果：先有电流后有磁场，是电生磁；先通电后运动，是电动机；先运动后有电流，是发电机。",
+     "difficulty": 1
+    },
+    {
+     "id": "q4",
+     "type": "choice",
+     "stem": "如图所示，导体 ab 垂直于纸面放在磁场中，两端用导线与灵敏电流计连成闭合电路（导线未画出）。下列情况中指针会偏转的是",
+     "choices": [
+      "ab 沿①方向左右运动",
+      "ab 沿②方向上下运动",
+      "ab 静止，换用更强的磁体",
+      "ab 与磁体一起向右匀速运动"
+     ],
+     "answer": 0,
+     "explain": "两磁极间的磁感线是竖直的。沿①左右运动切割磁感线，产生感应电流；沿②运动与磁感线平行；静止或与磁体一起运动，都没有相对切割。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"65\" y=\"24\" width=\"130\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"130\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"65\" y=\"140\" width=\"130\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"130\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><circle cx=\"130\" cy=\"95\" r=\"7\" fill=\"#1d2320\"/><polyline points=\"142,95 178,95\"/><path d=\"M178 95 L170.77 98.42 L170.77 91.58 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"118,95 82,95\"/><path d=\"M82 95 L89.23 91.58 L89.23 98.42 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"163\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">①</text><polyline points=\"130,106 130,134\"/><path d=\"M130 134 L126.58 126.77 L133.42 126.77 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><polyline points=\"130,84 130,56\"/><path d=\"M130 56 L133.42 63.23 L126.58 63.23 Z\" fill=\"#1d2320\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"143\" y=\"68\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">②</text><text x=\"208\" y=\"80\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">黑点：导体 ab</text><text x=\"208\" y=\"100\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\" stroke=\"none\">（垂直于纸面）</text></g></svg>",
+     "difficulty": 2
+    },
+    {
+     "id": "q5",
+     "type": "fill",
+     "stem": "我国电网交变电流的频率为 $50\\ \\mathrm{Hz}$，$1\\ \\mathrm{min}$ 内电流方向改变 ____ 次",
+     "answer": "6000",
+     "verify": "50*2*60",
+     "explain": "每个周期方向改变 2 次，每秒 50 个周期，改变 100 次，$1\\ \\mathrm{min}$ 改变 $100\\times60=6000$ 次。",
+     "difficulty": 2
+    },
+    {
+     "id": "q6",
+     "type": "multi",
+     "stem": "（多选）在探究感应电流的实验中，导体 ab 向右切割磁感线时，灵敏电流计指针向左偏。下列操作能使指针向右偏的是",
+     "choices": [
+      "让 ab 向左切割磁感线",
+      "让 ab 向右运动得更快",
+      "对调磁极，ab 仍向右运动",
+      "对调磁极，ab 改为向左运动"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "感应电流的方向与导体运动方向、磁场方向有关，只改变一个，电流反向。只加快速度，指针向左偏得更多；两个同时改变，方向不变。",
+     "difficulty": 2
+    },
+    {
+     "id": "q7",
+     "type": "choice",
+     "stem": "动圈式话筒中，声音使膜片带动线圈在磁场中振动，线圈中产生随声音变化的电流。下列设备与动圈式话筒原理相同的是",
+     "choices": [
+      "扬声器",
+      "电吹风的电动机",
+      "手摇发电机",
+      "电磁继电器"
+     ],
+     "answer": 2,
+     "explain": "话筒是线圈在磁场中运动产生电流，属于电磁感应，与发电机相同。扬声器和电动机是通电线圈在磁场中受力运动，过程相反。",
+     "difficulty": 2
+    },
+    {
+     "id": "q8",
+     "type": "steps",
+     "stem": "手摇发电机给小灯泡供电。以稳定的速度摇动手柄时，小灯泡两端电压为 $6\\ \\mathrm{V}$，电流为 $0.3\\ \\mathrm{A}$，摇动 $10\\ \\mathrm{s}$，人克服手柄阻力做功 $30\\ \\mathrm{J}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 这 $10\\ \\mathrm{s}$ 内小灯泡消耗的电能为 ____ $\\mathrm{J}$",
+       "answer": "18",
+       "verify": "6*0.3*10",
+       "explain": "$W=UIt=6\\times0.3\\times10\\ \\mathrm{J}=18\\ \\mathrm{J}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 人做的功转化为小灯泡所得电能的效率为 ____ %",
+       "answer": "60",
+       "verify": "18/30*100",
+       "explain": "$\\eta=\\dfrac{18}{30}=60\\%$，其余能量主要因摩擦和线圈发热转化为内能。"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 加快摇动手柄，看到的现象是",
+       "choices": [
+        "小灯泡变暗",
+        "小灯泡变亮",
+        "小灯泡亮度不变",
+        "小灯泡立即熄灭"
+       ],
+       "answer": 1,
+       "explain": "线圈转得越快，切割磁感线越快，产生的感应电压和电流越大，灯越亮（注意不要超过灯的额定电压太多）。"
+      }
+     ],
+     "explain": "发电机输出的电能来自人做的功，能量总量守恒，效率小于 1。",
+     "difficulty": 3
+    },
+    {
+     "id": "q9",
+     "type": "choice",
+     "stem": "甲、乙两图中，磁体固定，导体 ab 可以在两磁极之间运动。下列说法正确的是",
+     "choices": [
+      "甲图是发电机的原理，电能转化为机械能",
+      "乙图是电动机的原理，机械能转化为电能",
+      "甲图中 ab 受力运动，与电动机原理相同",
+      "乙图中 ab 静止时，电流计指针也会偏转"
+     ],
+     "answer": 2,
+     "explain": "甲图有电源，ab 通电后受力运动，是电动机的原理，电能转化为机械能。乙图没有电源，ab 切割磁感线时产生电流，是发电机的原理。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"48\" y=\"28\" width=\"64\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"48\" y=\"92\" width=\"64\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"80\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><polyline points=\"24,73 136,73\" stroke-width=\"3.2\"/><polyline points=\"24,73 24,158 136,158 136,73\"/><rect x=\"53\" y=\"146\" width=\"18\" height=\"24\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"53,147 53,169\" stroke-width=\"1.6\"/><polyline points=\"59,152 59,164\" stroke-width=\"3\"/><polyline points=\"65,147 65,169\" stroke-width=\"1.6\"/><polyline points=\"71,152 71,164\" stroke-width=\"3\"/><rect x=\"91\" y=\"153\" width=\"26\" height=\"10\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"89,158 119,158\"/><circle cx=\"89\" cy=\"158\" r=\"2.6\" fill=\"#fff\"/><circle cx=\"119\" cy=\"158\" r=\"2.6\" fill=\"#fff\"/><text x=\"56\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">a</text><text x=\"106\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text><text x=\"80\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">甲</text><rect x=\"204\" y=\"28\" width=\"64\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"236\" y=\"46\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">N</text><rect x=\"204\" y=\"92\" width=\"64\" height=\"26\" rx=\"0\" fill=\"#fff\"/><text x=\"236\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">S</text><polyline points=\"180,73 292,73\" stroke-width=\"3.2\"/><polyline points=\"180,73 180,158 292,158 292,73\"/><circle cx=\"236\" cy=\"158\" r=\"13\" fill=\"#fff\"/><text x=\"236\" y=\"163\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">G</text><text x=\"212\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">a</text><text x=\"262\" y=\"68\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">b</text><text x=\"236\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" stroke=\"none\">乙</text></g></svg>",
+     "difficulty": 3
+    },
+    {
+     "id": "q10",
+     "type": "choice",
+     "stem": "小组猜想：感应电流的大小与导体切割磁感线的速度有关。要检验这个猜想，合理的做法是",
+     "choices": [
+      "换用强弱不同的磁体，让导体以相同速度切割",
+      "用同一磁体，让导体以不同速度切割，比较指针偏转幅度",
+      "用同一磁体，让导体向左、向右切割，比较指针偏转方向",
+      "换用匝数不同的线圈，以不同的速度切割，比较偏转幅度"
+     ],
+     "answer": 1,
+     "explain": "研究与速度的关系，要保持磁体、线圈匝数和运动方向不变，只改变速度，比较指针偏转幅度。同时改变两个因素，无法判断是谁引起的变化。",
+     "difficulty": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某交流发电机输出电流的频率为 ${f:d}\\ \\mathrm{Hz}$，${t:d}\\ \\mathrm{s}$ 内电流方向改变 ____ 次",
+     "vars": {
+      "f": {
+       "choose": [
+        20,
+        25,
+        40,
+        50,
+        60
+       ]
+      },
+      "t": {
+       "choose": [
+        2,
+        3,
+        5,
+        10,
+        30
+       ]
+      }
+     },
+     "let": {
+      "n": "2*f*t"
+     },
+     "answer": "n",
+     "difficulty": 1,
+     "explain": "每个周期方向改变 2 次，$2\\times{f:d}\\times{t:d}={n:d}$ 次。"
+    },
+    {
+     "id": "t2",
+     "stem": "手摇发电机给灯泡供电，灯泡两端电压为 ${UU:d}\\ \\mathrm{V}$，电流为 ${II:d}\\ \\mathrm{A}$。人每秒对手柄做功 ${WW:d}\\ \\mathrm{J}$，这台发电机把机械能转化为电能的效率是 ____ %",
+     "vars": {
+      "UU": {
+       "choose": [
+        3,
+        6,
+        12
+       ]
+      },
+      "II": {
+       "choose": [
+        0.2,
+        0.3,
+        0.5
+       ]
+      },
+      "WW": {
+       "choose": [
+        2,
+        4,
+        5,
+        8,
+        10
+       ]
+      }
+     },
+     "let": {
+      "PP": "UU*II",
+      "e": "PP/WW*100"
+     },
+     "where": "e<=85 and e>=20",
+     "answer": "e",
+     "difficulty": 3,
+     "explain": "每秒输出电能 $UI={UU:d}\\times{II:d}\\ \\mathrm{J}={PP:d}\\ \\mathrm{J}$，效率 $\\dfrac{{PP:d}}{{WW:d}}\\times100\\%={e:d}\\%$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "导体向右切割磁感线时，灵敏电流计指针向左偏。现在把导体改为{a}切割，磁极{b}，指针仍向左偏。",
+     "vars": {
+      "a": {
+       "choose": [
+        "向右",
+        "向左"
+       ]
+      },
+      "b": {
+       "choose": [
+        "保持不变",
+        "对调"
+       ]
+      }
+     },
+     "truth": "equalText(a,\"向右\") ? equalText(b,\"保持不变\") : equalText(b,\"对调\")",
+     "difficulty": 2,
+     "explain": "运动方向和磁场方向只改变一个，电流反向；都改变或都不改变，电流方向不变。这里导体{a}，磁极{b}。"
+    }
+   ]
+  }
+ ],
+ "types": []
+}

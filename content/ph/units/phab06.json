@@ -1,0 +1,1706 @@
+{
+ "unit": "phab06",
+ "points": [
+  {
+   "id": "phab06p01",
+   "title": "圆周运动的描述",
+   "prereq": [],
+   "keywords": [
+    "线速度 角速度 周期 转速",
+    "匀速圆周运动",
+    "皮带传动 同轴转动"
+   ],
+   "lesson": "车轮、硬盘、地球都在转。描述转动要回答两个问题：点跑得多快？转得多快？\n\n- **线速度**：$v=\\dfrac{\\Delta s}{\\Delta t}$，单位 $\\mathrm{m/s}$，方向沿圆周的切线；\n- **角速度**：$\\omega=\\dfrac{\\Delta\\theta}{\\Delta t}$，单位 $\\mathrm{rad/s}$，角度必须用弧度；\n- **周期** $T$ 是转一圈的时间，**转速** $n$ 是单位时间转过的圈数。$n$ 取 $\\mathrm{r/s}$ 时 $T=\\dfrac1n$。\n\n它们的关系：\n$$v=\\dfrac{2\\pi r}{T},\\quad \\omega=\\dfrac{2\\pi}{T}=2\\pi n,\\quad v=\\omega r$$\n\n匀速圆周运动的线速度**大小**不变、方向一直在变，所以“匀速”指匀速率，它是变速运动；角速度、周期不变。\n\n两个最常用的判断：**同轴转动**的各点角速度相同，线速度与半径成正比；**皮带、链条、齿轮**连接的轮子，边缘线速度大小相同，角速度与半径成反比。\n\n**例** 自行车脚踏板每秒转 1 圈，牙盘半径 $10\\ \\mathrm{cm}$，飞轮半径 $4\\ \\mathrm{cm}$，后轮半径 $33\\ \\mathrm{cm}$。求车速。\n\n解：链条连接，牙盘和飞轮边缘线速度相等：$n_1r_1=n_2r_2$，飞轮转速 $n_2=\\dfrac{1\\times10}{4}\\ \\mathrm{r/s}=2.5\\ \\mathrm{r/s}$。飞轮与后轮同轴，后轮转速也是 $2.5\\ \\mathrm{r/s}$。车速等于后轮边缘线速度：$v=2\\pi n_2R=2\\pi\\times2.5\\times0.33\\ \\mathrm{m/s}\\approx5.2\\ \\mathrm{m/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：线速度和角速度不是一回事",
+     "body": "俯视一个匀速转动的圆盘，物块随盘转动。点播放，先看盘上那条半径线：整条线一起转，线上各点在相同时间内转过的角度一样，这就是角速度相同；而越靠外的点要扫过更长的弧，线速度更大。再看物块的速度箭头：始终与半径垂直，沿着圆的切线，时时在转。从头播到底正好转两圈，记下用时；把 $v$ 从 $1\\ \\mathrm{m/s}$ 调到 $2\\ \\mathrm{m/s}$，用时缩短为一半，因为半径不变时 $\\omega=\\dfrac vr$ 与 $v$ 成正比。（$v$ 不要调得太大，超过临界速度物块会滑出去。）结论：线速度说跑得多快，角速度说转得多快，两者靠半径联系。",
+     "explore": {
+      "kind": "circular",
+      "mode": "flat",
+      "r": 1,
+      "v": 1,
+      "mu": 0.8
+     },
+     "check": {
+      "type": "choice",
+      "stem": "两辆车以相同的速率分别在半径为 $r$ 和 $2r$ 的圆形跑道上行驶，它们的角速度之比为",
+      "choices": [
+       "$1:1$",
+       "$1:2$",
+       "$2:1$",
+       "$4:1$"
+      ],
+      "answer": 2,
+      "explain": "$\\omega=\\dfrac vr$，$v$ 相同时与半径成反比，所以是 $2:1$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：半径大，角速度就小吗",
+     "body": "大轮和小轮装在**同一根轴**上，大轮半径是小轮的 2 倍。有同学写：“由 $\\omega=\\dfrac vr$，半径大的角速度小，所以大轮角速度是小轮的一半。”\n\n错在哪？这个推理偷偷假设了线速度相同。同轴的轮子固定在一起，转一圈的时间一样，相同的是**角速度**；线速度反而是大轮边缘的 2 倍。\n\n如果换成**皮带**连接两个轮子，皮带不打滑，单位时间经过两轮边缘的皮带长度一样，相同的才是边缘**线速度**，这时大轮角速度是小轮的一半。\n\n避免的办法：先写一行“同轴，$\\omega$ 相同”或“皮带传动，边缘 $v$ 相同”，再用 $v=\\omega r$ 比较。没有不变量，就不能谈正比反比。",
+     "check": {
+      "type": "judge",
+      "stem": "钟表的秒针转动时，针尖和针的中点角速度相同，针尖的线速度更大。",
+      "answer": true,
+      "explain": "同一根针上各点同轴转动，$\\omega$ 相同，$v=\\omega r$，离轴越远线速度越大。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "三步：理清一串轮子",
+     "body": "**第一步，标关系。** 把每两个轮子之间写成“同轴”或“同带（齿轮、链条）”。例：$A$、$B$ 两轮用皮带连接，$B$、$C$ 两轮同轴。\n\n**第二步，逐段传递。** 同带写 $v$ 相等，同轴写 $\\omega$ 相等。例：$r_A=2r_B$，则 $\\omega_A:\\omega_B=1:2$，而 $\\omega_B=\\omega_C$。\n\n**第三步，用 $v=\\omega r$ 补全。** 例：$r_C=3r_B$，则 $v_C=3v_B$，所以 $v_A:v_B:v_C=1:1:3$，$\\omega_A:\\omega_B:\\omega_C=1:2:2$。\n\n齿轮还可以直接数齿：相同时间内咬合过去的齿数相同，$n_1z_1=n_2z_2$，齿数就代替了半径。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "篮球在指尖上绕竖直轴匀速转动，球面上有 $P$、$Q$ 两点，$P$ 点离转轴更近。下列说法正确的是",
+     "choices": [
+      "$P$ 点的周期更大",
+      "$P$ 点的角速度更大",
+      "$Q$ 点的角速度更大",
+      "$Q$ 点的线速度更大"
+     ],
+     "answer": 3,
+     "explain": "两点绕同一根轴转动，周期和角速度都相同；$v=\\omega r$，$Q$ 离轴远，线速度大。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "洗衣机脱水时转速为 $1200\\ \\mathrm{r/min}$，内筒半径为 $0.20\\ \\mathrm{m}$。内筒的角速度为 ____ rad/s，筒壁上一点的线速度为 ____ m/s（$\\pi$ 取 $3.14$，结果都保留 3 位有效数字）",
+     "answerKind": "tuple",
+     "answer": "126,25.1",
+     "verify": [
+      "2*3.14*1200/60",
+      "2*3.14*1200/60*0.2"
+     ],
+     "explain": "$n=1200\\ \\mathrm{r/min}=20\\ \\mathrm{r/s}$，$\\omega=2\\pi n\\approx126\\ \\mathrm{rad/s}$，$v=\\omega r\\approx25.1\\ \\mathrm{m/s}$。转速必须先换算成每秒的圈数。",
+     "sig": 3
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列关于匀速圆周运动的说法。",
+     "statements": [
+      "匀速圆周运动是速度不变的运动",
+      "匀速圆周运动的角速度不变",
+      "周期越大，物体转动得越慢"
+     ],
+     "answer": [
+      false,
+      true,
+      true
+     ],
+     "explain": "速度方向时刻改变，是变速运动，不变的是速率。角速度恒定。$\\omega=\\dfrac{2\\pi}{T}$，周期大说明转一圈用时长，转得慢。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图所示，皮带传动装置中，大轮半径是小轮半径的 2 倍，$A$、$B$ 分别是大轮、小轮边缘上的点，$C$ 在大轮上，到轴心 $O_1$ 的距离等于小轮半径，皮带不打滑。$A$、$B$、$C$ 三点的线速度大小之比和角速度之比分别为",
+     "choices": [
+      "$2:2:1$ 和 $1:2:1$",
+      "$2:1:1$ 和 $1:1:1$",
+      "$1:1:1$ 和 $1:2:2$",
+      "$2:2:1$ 和 $2:1:2$"
+     ],
+     "answer": 0,
+     "explain": "$A$、$B$ 同带，$v_A=v_B$，$\\omega_A:\\omega_B=1:2$。$A$、$C$ 同轴，$\\omega_A=\\omega_C$，$v_A:v_C=2:1$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"100\" cy=\"100\" r=\"64\"/><circle cx=\"240\" cy=\"100\" r=\"32\"/><line x1=\"114.6\" y1=\"37.7\" x2=\"247.3\" y2=\"68.8\"/><line x1=\"114.6\" y1=\"162.3\" x2=\"247.3\" y2=\"131.2\"/><circle cx=\"100\" cy=\"100\" r=\"2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"240\" cy=\"100\" r=\"2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"36\" cy=\"100\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"28\" y=\"105\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">A</text><circle cx=\"272\" cy=\"100\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"280\" y=\"105\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">B</text><circle cx=\"100\" cy=\"68\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"108\" y=\"72\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">C</text><text x=\"100\" y=\"118\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">O<tspan font-size=\"10\" dy=\"4\">1</tspan><tspan dy=\"-4\">​</tspan></text><text x=\"240\" y=\"118\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">O<tspan font-size=\"10\" dy=\"4\">2</tspan><tspan dy=\"-4\">​</tspan></text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一辆自行车的牙盘有 $48$ 齿，飞轮有 $16$ 齿，后轮半径为 $0.35\\ \\mathrm{m}$，车轮不打滑。骑行者每秒使牙盘转 $1$ 圈，自行车的速度为 ____ m/s（结果保留 2 位有效数字）",
+     "answer": "6.6",
+     "verify": "2*pi*(48/16)*0.35",
+     "explain": "链条连接，$n_1z_1=n_2z_2$，飞轮每秒转 $3$ 圈，与后轮同轴。$v=2\\pi nR=2\\pi\\times3\\times0.35\\ \\mathrm{m/s}\\approx6.6\\ \\mathrm{m/s}$。",
+     "sig": 2
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）北京位于北纬约 $40^\\circ$，新加坡位于赤道附近。两地的建筑物随地球自转做匀速圆周运动，下列说法正确的是",
+     "choices": [
+      "两地建筑物的角速度相同",
+      "新加坡建筑物的线速度更大",
+      "北京建筑物的周期更短",
+      "两地建筑物的轨道圆心都在地心"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "随地球自转，角速度、周期都相同。轨道半径是到地轴的距离，赤道处最大，由 $v=\\omega r$，线速度也最大。纬度 $40^\\circ$ 处的轨道圆心在地轴上，不在地心。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "match",
+     "stem": "把转动的物体和它的角速度连起来。",
+     "left": [
+      "机械钟的秒针",
+      "机械钟的分针",
+      "机械钟的时针",
+      "地球自转"
+     ],
+     "right": [
+      "$\\dfrac{\\pi}{1800}\\ \\mathrm{rad/s}$",
+      "$\\dfrac{\\pi}{43200}\\ \\mathrm{rad/s}$",
+      "$\\dfrac{\\pi}{30}\\ \\mathrm{rad/s}$",
+      "$\\dfrac{\\pi}{21600}\\ \\mathrm{rad/s}$"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "周期依次为 $60\\ \\mathrm{s}$、$3600\\ \\mathrm{s}$、$43200\\ \\mathrm{s}$、$86400\\ \\mathrm{s}$，代入 $\\omega=\\dfrac{2\\pi}{T}$。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "测量子弹速度的装置如图所示：甲、乙两个薄纸盘固定在同一水平转轴上，相距 $2\\ \\mathrm{m}$，以 $1800\\ \\mathrm{r/min}$ 的转速匀速转动。子弹平行于转轴射穿两盘，两个弹孔所在半径的夹角为 $72^\\circ$，子弹穿过两盘之间时纸盘转动不足一圈。不计子弹速度的变化，子弹的速度为 ____ m/s",
+     "answer": "300",
+     "verify": "2/((72/360)/(1800/60))",
+     "explain": "转速 $30\\ \\mathrm{r/s}$，转过 $72^\\circ$ 即 $\\frac15$ 圈，用时 $t=\\dfrac{1/5}{30}\\ \\mathrm{s}=\\dfrac1{150}\\ \\mathrm{s}$，$v=\\dfrac{2}{t}=300\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"30\" y1=\"100\" x2=\"300\" y2=\"100\" stroke-dasharray=\"4 3\"/><ellipse cx=\"100\" cy=\"100\" rx=\"22\" ry=\"66\"/><ellipse cx=\"220\" cy=\"100\" rx=\"22\" ry=\"66\"/><line x1=\"106\" y1=\"184\" x2=\"214\" y2=\"184\" stroke-width=\"1.6\"/><polygon points=\"220,184 212,187.4 212,180.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"100,184 108,180.6 108,187.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"178\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">2 m</text><circle cx=\"100\" cy=\"58\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"233\" cy=\"87\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"88\" y=\"26\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">甲</text><text x=\"220\" y=\"26\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">乙</text><line x1=\"36\" y1=\"58\" x2=\"78\" y2=\"58\" stroke-width=\"1.6\"/><polygon points=\"84,58 76,61.4 76,54.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"58\" y=\"50\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">子弹</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图所示，半径为 $0.6\\ \\mathrm{m}$ 的水平圆盘绕过圆心 $O$ 的竖直轴匀速转动。在 $O$ 点正上方 $0.8\\ \\mathrm{m}$ 处，小球以 $v_0$ 水平抛出，抛出时圆盘边缘的 $A$ 点恰好位于 $v_0$ 的正前方。小球恰好落在 $A$ 点，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 小球抛出时的速度大小为 ____ m/s",
+       "answer": "1.5",
+       "verify": "0.6/sqrt(2*0.8/10)",
+       "explain": "$t=\\sqrt{\\dfrac{2h}{g}}=0.4\\ \\mathrm{s}$，$v_0=\\dfrac Rt=\\dfrac{0.6}{0.4}\\ \\mathrm{m/s}=1.5\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 圆盘的最小角速度为 ____ rad/s（保留 3 位有效数字）",
+       "answer": "15.7",
+       "verify": "2*pi/0.4",
+       "explain": "小球落下时 $A$ 必须转回原处，至少转一圈：$\\omega=\\dfrac{2\\pi}{t}=5\\pi\\ \\mathrm{rad/s}\\approx15.7\\ \\mathrm{rad/s}$。",
+       "sig": 3
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 下列圆盘转速中，也能使小球落在 $A$ 点的是",
+       "choices": [
+        "$4\\ \\mathrm{r/s}$",
+        "$5\\ \\mathrm{r/s}$",
+        "$6\\ \\mathrm{r/s}$",
+        "$8\\ \\mathrm{r/s}$"
+       ],
+       "answer": 1,
+       "explain": "$0.4\\ \\mathrm{s}$ 内必须转整数圈，$n\\times0.4$ 为整数，$n=2.5\\ \\mathrm{r/s}$、$5\\ \\mathrm{r/s}$、$7.5\\ \\mathrm{r/s}$……只有 $5\\ \\mathrm{r/s}$ 符合。"
+      }
+     ],
+     "explain": "两种运动用同一段时间联系；圆周运动有周期性，要考虑多转几圈。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><ellipse cx=\"160\" cy=\"150\" rx=\"100\" ry=\"26\"/><circle cx=\"160\" cy=\"150\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"152\" y=\"164\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"150\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"40\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"160\" y1=\"40\" x2=\"198\" y2=\"40\" stroke-width=\"1.6\"/><polygon points=\"204,40 196,43.4 196,36.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"208\" y=\"44\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">v<tspan font-size=\"10\" dy=\"4\">0</tspan><tspan dy=\"-4\">​</tspan></text><circle cx=\"260\" cy=\"150\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"268\" y=\"155\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">A</text><line x1=\"160\" y1=\"150\" x2=\"260\" y2=\"150\" stroke-dasharray=\"4 3\"/><line x1=\"140\" y1=\"48\" x2=\"140\" y2=\"142\" stroke-width=\"1.6\"/><polygon points=\"140,148 136.6,140 143.4,140\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"140,42 143.4,50 136.6,50\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"134\" y=\"98\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\">0.8 m</text><path d=\"M160,40 L164.2,40.2 L168.3,40.8 L172.5,41.7 L176.7,43.1 L180.8,44.8 L185,46.9 L189.2,49.4 L193.3,52.2 L197.5,55.5 L201.7,59.1 L205.8,63.1 L210,67.5 L214.2,72.3 L218.3,77.4 L222.5,83 L226.7,88.9 L230.8,95.2 L235,101.9 L239.2,108.9 L243.3,116.4 L247.5,124.2 L251.7,132.4 L255.8,141 L260,150\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"176\" x2=\"160\" y2=\"196\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "机械钟的时针和分针都做匀速圆周运动。从某次时针与分针重合开始，到下一次重合，经过的时间为",
+     "choices": [
+      "$1\\ \\mathrm{h}$",
+      "$\\dfrac{11}{12}\\ \\mathrm{h}$",
+      "$\\dfrac{13}{12}\\ \\mathrm{h}$",
+      "$\\dfrac{12}{11}\\ \\mathrm{h}$"
+     ],
+     "answer": 3,
+     "explain": "分针比时针多转一圈才再次重合：$\\left(\\dfrac{2\\pi}{1}-\\dfrac{2\\pi}{12}\\right)t=2\\pi$，$t=\\dfrac{12}{11}\\ \\mathrm{h}$，约 65 分 27 秒。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "两轮用皮带连接，皮带不打滑。主动轮半径为 {a:d} cm，角速度为 {w:d} rad/s，从动轮半径为 {b:d} cm。从动轮的角速度为 ____ rad/s",
+     "vars": {
+      "b": {
+       "choose": [
+        4,
+        5,
+        8,
+        10
+       ]
+      },
+      "k": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        2.5,
+        3
+       ]
+      },
+      "w": {
+       "choose": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ]
+      }
+     },
+     "let": {
+      "a": "b*k",
+      "u": "w*k"
+     },
+     "answer": "u",
+     "difficulty": 1,
+     "explain": "边缘线速度相等，$\\omega_1r_1=\\omega_2r_2$，$\\omega_2=\\dfrac{r_1}{r_2}\\omega_1={u:d}$ rad/s。"
+    },
+    {
+     "id": "t2",
+     "stem": "主动齿轮有 {z:d} 个齿，与有 {y:d} 个齿的从动齿轮啮合。要使从动齿轮的转速达到 {m:d} r/min，主动齿轮的转速应为 ____ r/min",
+     "vars": {
+      "z": {
+       "choose": [
+        20,
+        30,
+        40,
+        60
+       ]
+      },
+      "k": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        3
+       ]
+      },
+      "q": [
+       3,
+       12
+      ]
+     },
+     "let": {
+      "y": "z*k",
+      "n": "20*q*k",
+      "m": "n/k"
+     },
+     "answer": "n",
+     "difficulty": 2,
+     "explain": "相同时间咬合的齿数相同，$n_1z_1=n_2z_2$，$n_1=\\dfrac{z_2}{z_1}n_2={n:d}$ r/min。"
+    },
+    {
+     "id": "t3",
+     "stem": "一个质点沿半径为 {r:d} m 的圆周匀速运动，{t:d} s 内通过的弧长为 {s:d} m。质点的角速度为 ____ rad/s",
+     "vars": {
+      "r": {
+       "choose": [
+        0.5,
+        1,
+        2,
+        4,
+        5
+       ]
+      },
+      "w": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        4
+       ]
+      },
+      "t": [
+       2,
+       10
+      ]
+     },
+     "let": {
+      "v": "w*r",
+      "s": "v*t"
+     },
+     "answer": "w",
+     "difficulty": 1,
+     "explain": "$v=\\dfrac{\\Delta s}{\\Delta t}={v:d}$ m/s，$\\omega=\\dfrac vr={w:d}$ rad/s。"
+    }
+   ]
+  },
+  {
+   "id": "phab06p02",
+   "title": "向心力",
+   "prereq": [
+    "phab06p01"
+   ],
+   "keywords": [
+    "向心力 来源",
+    "向心力公式 圆锥摆",
+    "探究向心力大小的表达式 实验"
+   ],
+   "lesson": "物体做圆周运动，速度方向一直在变，必须有力把它往圆心拉。沿半径指向圆心的合力叫**向心力**。\n\n**向心力是按效果命名的**，不是一种新的力。它可以由拉力、支持力、摩擦力、重力提供，也可以是几个力的合力或某个力的分力。受力分析时只画真实的力，不能再多画一个“向心力”。\n\n大小：\n$$F_n=m\\dfrac{v^2}{r}=m\\omega^2r=m\\dfrac{4\\pi^2}{T^2}r$$\n$F_n$ 单位 N，$r$ 是物体到圆心的距离。\n\n- **匀速圆周**：合力全部用来改变方向，合力就是向心力，始终指向圆心；\n- **变速圆周**：合力不指向圆心，沿半径的分力是向心力，沿切线的分力改变快慢。\n\n实验用控制变量法探究：保持另外两个量不变，分别改变 $m$、$\\omega$、$r$，比较向心力。结果是 $F_n\\propto m$、$F_n\\propto\\omega^2$、$F_n\\propto r$。\n\n**例** 长 $L=0.5\\ \\mathrm{m}$ 的细绳一端固定，另一端系质量 $0.4\\ \\mathrm{kg}$ 的小球，小球在水平面内做匀速圆周运动，绳与竖直方向夹 $37^\\circ$，$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$。求绳的拉力和角速度。\n\n解：小球受重力和拉力，圆心在水平面内，竖直方向平衡：$F\\cos37^\\circ=mg$，$F=5\\ \\mathrm{N}$。水平方向 $F\\sin37^\\circ=m\\omega^2r$，$r=L\\sin37^\\circ=0.3\\ \\mathrm{m}$，得 $3=0.4\\times0.3\\,\\omega^2$，$\\omega=5\\ \\mathrm{rad/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：转得越快，摆角越大",
+     "body": "这是圆锥摆：小球在水平面内转圈，绳子扫出一个圆锥面。小球只受两个力：竖直向下的重力和沿绳的拉力。把速度调大，你会看到绳越张越开，拉力箭头越来越长，而拉力的竖直分量始终等于重力。这是因为转得快就需要更大的向心力，只有绳更斜，拉力的水平分量才够用。注意合力箭头：始终水平，指向圆心，而不是沿绳。结论：重力和拉力的合力提供向心力，$mg\\tan\\theta=m\\omega^2r$，向心力并不是额外多出来的力。",
+     "explore": {
+      "kind": "circular",
+      "mode": "cone",
+      "r": 1,
+      "m": 1,
+      "v": 3
+     },
+     "check": {
+      "type": "choice",
+      "stem": "圆锥摆的小球转速增大后稳定下来，与原来相比",
+      "choices": [
+       "绳的拉力变大，竖直分量不变",
+       "绳的拉力变大，竖直分量变大",
+       "绳的拉力不变，方向改变",
+       "绳的拉力变小，水平分量变大"
+      ],
+      "answer": 0,
+      "explain": "竖直方向始终平衡，拉力的竖直分量等于重力；水平分量随所需向心力增大，所以拉力变大。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：受力图上多了一个力",
+     "body": "水平转盘上的硬币随盘一起匀速转动。有同学画了四个力：重力、支持力、静摩擦力、向心力，还说“摩擦力向外，和向心力平衡”。\n\n先找错。第一处：向心力没有施力物体。每个真实的力都要能说出“谁施加的”，向心力说不出来，因为它只是合力的名字。第二处：如果几个力真的平衡，合力为零，硬币应该沿直线走，不会转圈。\n\n正确分析：硬币受三个力，重力与支持力抵消，静摩擦力指向圆心，它就是向心力，$F_f=m\\omega^2r$。\n\n避免的办法：先画受力图，再写“合力指向圆心，提供向心力”。等号左边写真实力的合力，右边写 $m\\omega^2r$，两边不要混。",
+     "check": {
+      "type": "judge",
+      "stem": "随转盘匀速转动的硬币受到重力、支持力、静摩擦力和向心力四个力。",
+      "answer": false,
+      "explain": "硬币只受重力、支持力和静摩擦力，静摩擦力提供向心力。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "四步：向心力问题的固定写法",
+     "body": "**第一步，定平面、找圆心、写半径。** 例：圆锥摆的圆心在小球所在水平面内，不在悬点，$r=L\\sin\\theta$。\n\n**第二步，画受力。** 只画重力、弹力、摩擦力等真实的力。例：重力 $mg$ 和拉力 $F$。\n\n**第三步，沿两个方向列式。** 沿半径方向：合力 $=m\\omega^2r$；垂直半径方向：平衡（匀速圆周时）。例：$F\\sin\\theta=m\\omega^2r$，$F\\cos\\theta=mg$。\n\n**第四步，选公式求解。** 题目给 $v$ 用 $m\\dfrac{v^2}{r}$，给 $\\omega$ 或转速用 $m\\omega^2r$，给周期用 $m\\dfrac{4\\pi^2}{T^2}r$。例：两式相除 $\\omega=\\sqrt{\\dfrac{g}{L\\cos\\theta}}$，与质量无关。\n\n丢分最多的是第一步，圆心和半径找错，后面全错。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "水平转盘匀速转动，盘上一枚硬币随盘一起转动。硬币受到的力有",
+     "choices": [
+      "重力、支持力",
+      "重力、支持力、向心力",
+      "重力、支持力、静摩擦力",
+      "重力、支持力、滑动摩擦力"
+     ],
+     "answer": 2,
+     "explain": "硬币相对转盘静止但有向外滑的趋势，受指向圆心的静摩擦力，它提供向心力。向心力不是另外的力。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "在光滑水平桌面上，用细绳拴住质量为 $0.5\\ \\mathrm{kg}$ 的小球，使它绕绳的固定端做半径 $0.8\\ \\mathrm{m}$ 的匀速圆周运动，角速度为 $5\\ \\mathrm{rad/s}$。细绳的拉力为 ____ N",
+     "answer": "10",
+     "verify": "0.5*5^2*0.8",
+     "explain": "水平方向只有拉力，提供向心力：$F=m\\omega^2r=0.5\\times25\\times0.8\\ \\mathrm{N}=10\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把做匀速圆周运动的物体和提供向心力的来源连起来。",
+     "left": [
+      "贴在旋转圆筒内壁上不下滑的衣物",
+      "随水平转盘转动的茶杯",
+      "用细绳悬挂做圆锥摆运动的小球",
+      "绕地球做圆周运动的卫星"
+     ],
+     "right": [
+      "地球的引力",
+      "静摩擦力",
+      "筒壁的支持力",
+      "重力与拉力的合力"
+     ],
+     "answer": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "explain": "沿半径方向找力：圆筒内壁的支持力水平指向轴心；转盘上靠静摩擦力；圆锥摆靠重力与拉力的合力；卫星只受地球引力。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用向心力演示仪做实验：把两个质量相同的钢球分别放在左、右两边半径相同的挡板处，传动皮带套在半径之比为 $2:1$ 的左、右两个塔轮上。匀速转动手柄，左、右标尺显示的向心力之比约为",
+     "choices": [
+      "$1:2$",
+      "$1:4$",
+      "$2:1$",
+      "$4:1$"
+     ],
+     "answer": 1,
+     "explain": "皮带传动，塔轮边缘线速度相等，角速度之比为 $1:2$。$m$、$r$ 相同时 $F\\propto\\omega^2$，向心力之比为 $1:4$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "“旋转飞椅”的顶盘半径为 $4.5\\ \\mathrm{m}$，悬绳长 $5\\ \\mathrm{m}$，一端固定在顶盘边缘。飞椅匀速转动时悬绳与竖直方向夹 $37^\\circ$，如图所示。不计绳重和空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。飞椅上的人（看成质点）的线速度大小为 ____ m/s",
+     "answer": "7.5",
+     "verify": "sqrt(10*0.75*(4.5+5*0.6))",
+     "explain": "圆周半径 $r=4.5\\ \\mathrm{m}+5\\sin37^\\circ\\ \\mathrm{m}=7.5\\ \\mathrm{m}$。$mg\\tan37^\\circ=m\\dfrac{v^2}{r}$，$v=\\sqrt{10\\times0.75\\times7.5}\\ \\mathrm{m/s}=7.5\\ \\mathrm{m/s}$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"100\" y1=\"16\" x2=\"100\" y2=\"185\"/><line x1=\"10\" y1=\"30\" x2=\"190\" y2=\"30\" stroke-width=\"3\"/><line x1=\"10\" y1=\"185\" x2=\"310\" y2=\"185\"/><g stroke-width=\"1\"><line x1=\"10\" y1=\"191\" x2=\"16\" y2=\"185\"/><line x1=\"20\" y1=\"191\" x2=\"26\" y2=\"185\"/><line x1=\"30\" y1=\"191\" x2=\"36\" y2=\"185\"/><line x1=\"40\" y1=\"191\" x2=\"46\" y2=\"185\"/><line x1=\"50\" y1=\"191\" x2=\"56\" y2=\"185\"/><line x1=\"60\" y1=\"191\" x2=\"66\" y2=\"185\"/><line x1=\"70\" y1=\"191\" x2=\"76\" y2=\"185\"/><line x1=\"80\" y1=\"191\" x2=\"86\" y2=\"185\"/><line x1=\"90\" y1=\"191\" x2=\"96\" y2=\"185\"/><line x1=\"100\" y1=\"191\" x2=\"106\" y2=\"185\"/><line x1=\"110\" y1=\"191\" x2=\"116\" y2=\"185\"/><line x1=\"120\" y1=\"191\" x2=\"126\" y2=\"185\"/><line x1=\"130\" y1=\"191\" x2=\"136\" y2=\"185\"/><line x1=\"140\" y1=\"191\" x2=\"146\" y2=\"185\"/><line x1=\"150\" y1=\"191\" x2=\"156\" y2=\"185\"/><line x1=\"160\" y1=\"191\" x2=\"166\" y2=\"185\"/><line x1=\"170\" y1=\"191\" x2=\"176\" y2=\"185\"/><line x1=\"180\" y1=\"191\" x2=\"186\" y2=\"185\"/><line x1=\"190\" y1=\"191\" x2=\"196\" y2=\"185\"/><line x1=\"200\" y1=\"191\" x2=\"206\" y2=\"185\"/><line x1=\"210\" y1=\"191\" x2=\"216\" y2=\"185\"/><line x1=\"220\" y1=\"191\" x2=\"226\" y2=\"185\"/><line x1=\"230\" y1=\"191\" x2=\"236\" y2=\"185\"/><line x1=\"240\" y1=\"191\" x2=\"246\" y2=\"185\"/><line x1=\"250\" y1=\"191\" x2=\"256\" y2=\"185\"/><line x1=\"260\" y1=\"191\" x2=\"266\" y2=\"185\"/><line x1=\"270\" y1=\"191\" x2=\"276\" y2=\"185\"/><line x1=\"280\" y1=\"191\" x2=\"286\" y2=\"185\"/><line x1=\"290\" y1=\"191\" x2=\"296\" y2=\"185\"/><line x1=\"300\" y1=\"191\" x2=\"306\" y2=\"185\"/></g><line x1=\"190\" y1=\"30\" x2=\"250\" y2=\"110\"/><circle cx=\"250\" cy=\"110\" r=\"5\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"150\" stroke-dasharray=\"4 3\"/><path d=\"M190,66 L192.6,65.9 L195.1,65.6 L197.7,65.2 L200.2,64.5 L202.6,63.7 L205,62.7 L207.3,61.6 L209.5,60.3 L211.6,58.8\"/><text x=\"196\" y=\"82\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">37°</text><line x1=\"106\" y1=\"150\" x2=\"244\" y2=\"150\" stroke-width=\"1.6\"/><polygon points=\"250,150 242,153.4 242,146.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"100,150 108,146.6 108,153.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"150\" y=\"144\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">r</text><line x1=\"250\" y1=\"116\" x2=\"250\" y2=\"156\" stroke-dasharray=\"4 3\"/><text x=\"228\" y=\"66\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">5 m</text><line x1=\"106\" y1=\"46\" x2=\"184\" y2=\"46\" stroke-width=\"1.6\"/><polygon points=\"190,46 182,49.4 182,42.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"100,46 108,42.6 108,49.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"145\" y=\"62\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">4.5 m</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图所示，内壁光滑的圆锥筒固定不动，轴线竖直。质量相同的甲、乙两个小球紧贴内壁分别在两个水平面内做匀速圆周运动，甲的位置较高。下列说法正确的是",
+     "choices": [
+      "甲的线速度更大",
+      "甲的角速度更大",
+      "甲受到的向心力更大",
+      "两球对筒壁的压力大小相等"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "两球都受重力和垂直筒壁的支持力，方向相同，竖直方向平衡，所以支持力相等，合力（向心力）也相等。由 $F=m\\dfrac{v^2}{r}=m\\omega^2r$，甲的 $r$ 大，$v$ 大、$\\omega$ 小。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><path d=\"M60,25 L160,185 L260,25\"/><ellipse cx=\"160\" cy=\"25\" rx=\"100\" ry=\"13\"/><line x1=\"160\" y1=\"25\" x2=\"160\" y2=\"185\" stroke-dasharray=\"4 3\"/><ellipse cx=\"160\" cy=\"73\" rx=\"70\" ry=\"9\" stroke-dasharray=\"4 3\"/><ellipse cx=\"160\" cy=\"121\" rx=\"40\" ry=\"6\" stroke-dasharray=\"4 3\"/><circle cx=\"222\" cy=\"73\" r=\"5\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"192\" cy=\"121\" r=\"5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"240\" y=\"82\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">甲</text><text x=\"208\" y=\"132\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">乙</text></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "半径为 $R$ 的光滑半球形碗固定不动，开口水平向上。质量为 $m$ 的小球在碗内某一水平面内做匀速圆周运动，小球与球心的连线和竖直方向的夹角为 $\\theta$，重力加速度为 $g$。小球的角速度为 ____（用 $m$、$g$、$R$、$\\theta$ 表示，可以不全用）",
+     "answerKind": "expr",
+     "vars": [
+      "m",
+      "g",
+      "R",
+      "θ"
+     ],
+     "answer": "sqrt(g/(R*cos(θ)))",
+     "explain": "支持力指向球心，$F_N\\cos\\theta=mg$，$F_N\\sin\\theta=m\\omega^2R\\sin\\theta$，两式相除得 $\\omega=\\sqrt{\\dfrac{g}{R\\cos\\theta}}$，与质量无关。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "用如下装置探究向心力大小：水平光滑横杆固定在竖直转轴上，质量为 $m$ 的滑块套在杆上，通过细绳与转轴上的力传感器相连，随杆一起转动时到轴的距离 $r=0.20\\ \\mathrm{m}$ 不变。滑块上固定一个宽 $d=4.0\\ \\mathrm{mm}$ 的挡光片，经过光电门时测出挡光时间 $\\Delta t$。挡光片到轴的距离也按 $r$ 计算。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 保持 $m$ 和 $r$ 不变，只改变角速度，研究拉力与角速度的关系，这种方法是",
+       "choices": [
+        "等效替代法",
+        "控制变量法",
+        "理想模型法",
+        "微小放大法"
+       ],
+       "answer": 1,
+       "explain": "几个因素同时影响时，每次只改变一个，其余保持不变，这是控制变量法。"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 某次测得 $\\Delta t=1.0\\ \\mathrm{ms}$，滑块的角速度为 ____ rad/s",
+       "answer": "20",
+       "verify": "0.004/0.001/0.2",
+       "explain": "$v=\\dfrac{d}{\\Delta t}=4\\ \\mathrm{m/s}$，$\\omega=\\dfrac vr=20\\ \\mathrm{rad/s}$。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 作出 $F-\\omega^2$ 图像，得到一条过原点的直线，斜率为 $0.040\\ \\mathrm{kg\\cdot m}$。滑块的质量为 ____ kg",
+       "answer": "0.2",
+       "verify": "0.04/0.2",
+       "explain": "$F=mr\\cdot\\omega^2$，斜率 $k=mr$，$m=\\dfrac{0.040}{0.20}\\ \\mathrm{kg}=0.20\\ \\mathrm{kg}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(4) 若横杆不光滑，重做实验得到的图线与原图线相比",
+       "choices": [
+        "斜率变小，仍过原点",
+        "斜率变大，仍过原点",
+        "斜率不变，与纵轴正半轴相交",
+        "斜率不变，与横轴正半轴相交"
+       ],
+       "answer": 3,
+       "explain": "摩擦力分担一部分向心力，$F+F_f=mr\\omega^2$，$F=mr\\omega^2-F_f$，斜率仍为 $mr$；角速度较小时拉力为零，图线与 $\\omega^2$ 轴正半轴相交。"
+      }
+     ],
+     "explain": "实验题先写出图像对应的函数式，再说斜率、截距的意义。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "如图所示，光滑水平面上，两根长度都为 $L$ 的轻绳把质量相等的小球 $A$、$B$ 与固定点 $O$ 依次连接，两球绕 $O$ 点以相同角速度匀速转动，$O$、$A$、$B$ 始终在一条直线上。$OA$ 绳与 $AB$ 绳的拉力之比为",
+     "choices": [
+      "$1:1$",
+      "$2:1$",
+      "$3:2$",
+      "$2:3$"
+     ],
+     "answer": 2,
+     "explain": "对 $B$：$F_{AB}=m\\omega^2\\cdot2L$。对 $A$：$F_{OA}-F_{AB}=m\\omega^2L$，$F_{OA}=3m\\omega^2L$。比值为 $3:2$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"50\" cy=\"100\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"50\" y=\"122\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">O</text><circle cx=\"150\" cy=\"100\" r=\"9\" fill=\"#fff\"/><circle cx=\"250\" cy=\"100\" r=\"9\" fill=\"#fff\"/><line x1=\"50\" y1=\"100\" x2=\"141\" y2=\"100\"/><line x1=\"159\" y1=\"100\" x2=\"241\" y2=\"100\"/><text x=\"150\" y=\"128\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"250\" y=\"128\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"96\" y=\"92\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">L</text><text x=\"200\" y=\"92\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">L</text><path d=\"M149.3,87.8 L148.2,80.9 L146.6,74.1 L144.6,67.4 L142.1,60.9 L139.1,54.6 L135.7,48.5 L131.9,42.6 L127.7,37.1 L123.1,31.8 L118.2,26.9 L112.9,22.3 L107.4,18.1\" stroke-dasharray=\"4 3\"/><path d=\"M249.5,86 L248.1,72.2 L245.6,58.4 L242.3,44.9 L237.9,31.6 L232.7,18.7 L226.6,6.1\" stroke-dasharray=\"4 3\"/><text x=\"270\" y=\"190\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\">俯视图</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "质量为 $1200\\ \\mathrm{kg}$ 的汽车在半径 $40\\ \\mathrm{m}$ 的水平弯道上加速行驶。当速度为 $12\\ \\mathrm{m/s}$ 时，速率正以 $2.7\\ \\mathrm{m/s^2}$ 的变化率增大。不计空气阻力，此时地面对汽车的摩擦力大小为 ____ N",
+     "answer": "5400",
+     "verify": "1200*sqrt((12^2/40)^2+2.7^2)",
+     "explain": "向心方向 $a_n=\\dfrac{v^2}{r}=3.6\\ \\mathrm{m/s^2}$，切线方向 $a_t=2.7\\ \\mathrm{m/s^2}$，两者垂直，合加速度 $4.5\\ \\mathrm{m/s^2}$。摩擦力是水平方向的合力，$F_f=1200\\times4.5\\ \\mathrm{N}=5400\\ \\mathrm{N}$，不指向圆心。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "质量为 {m:d} kg 的物体在水平面内做半径为 {r:d} m 的匀速圆周运动，角速度为 {w:d} rad/s。物体所需的向心力为 ____ N",
+     "vars": {
+      "m": {
+       "choose": [
+        0.1,
+        0.2,
+        0.5,
+        1,
+        2
+       ]
+      },
+      "r": {
+       "choose": [
+        0.2,
+        0.5,
+        1,
+        2
+       ]
+      },
+      "w": [
+       2,
+       10
+      ]
+     },
+     "let": {
+      "F": "m*w*w*r"
+     },
+     "answer": "F",
+     "difficulty": 1,
+     "explain": "$F_n=m\\omega^2r={F:d}$ N。"
+    },
+    {
+     "id": "t2",
+     "stem": "细绳一端固定，另一端系小球做圆锥摆运动。绳与竖直方向的夹角为 $37^\\circ$，小球做圆周运动的半径为 {r:d} m，$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\tan37^\\circ=0.75$。小球的线速度大小为 ____ m/s",
+     "vars": {
+      "v": {
+       "choose": [
+        0.75,
+        1.5,
+        2.25,
+        3,
+        4.5,
+        6
+       ]
+      }
+     },
+     "let": {
+      "r": "v*v/7.5"
+     },
+     "answer": "v",
+     "difficulty": 2,
+     "explain": "$mg\\tan37^\\circ=m\\dfrac{v^2}{ r}$，$v=\\sqrt{gr\\tan37^\\circ}={v:d}$ m/s。"
+    },
+    {
+     "id": "t3",
+     "stem": "用向心力演示仪比较两个小球的向心力。两球质量之比为 {a:d}:1，转动半径之比为 {b:d}:1，角速度之比为 {c:d}:1，向心力之比为 ____ :1",
+     "vars": {
+      "a": {
+       "choose": [
+        0.5,
+        1,
+        2,
+        3
+       ]
+      },
+      "b": {
+       "choose": [
+        0.5,
+        1,
+        2
+       ]
+      },
+      "c": {
+       "choose": [
+        0.5,
+        2,
+        3
+       ]
+      }
+     },
+     "let": {
+      "k": "a*b*c*c"
+     },
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "$F=m\\omega^2r$，比值为 ${a:d}\\times{c:d}^2\\times{b:d}={k:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phab06p03",
+   "title": "向心加速度",
+   "prereq": [
+    "phab06p01",
+    "phab06p02"
+   ],
+   "keywords": [
+    "向心加速度 公式",
+    "向心加速度 方向 推导",
+    "向心加速度 半径 图像"
+   ],
+   "lesson": "匀速圆周运动速率不变，为什么还有加速度？因为加速度描述的是**速度矢量**变化的快慢，方向变也算变。\n\n由牛顿第二定律，向心力产生的加速度叫**向心加速度**，方向始终指向圆心，与线速度垂直，只改变速度方向。大小：\n$$a_n=\\dfrac{v^2}{r}=\\omega^2r=\\omega v=\\dfrac{4\\pi^2}{T^2}r$$\n$a_n$ 单位 $\\mathrm{m/s^2}$，它反映速度**方向**变化的快慢。\n\n几点提醒：\n\n- 匀速圆周运动的加速度大小不变、方向时刻在变，所以它**不是**匀变速运动；\n- $a_n$ 与 $r$ 的关系要看条件：$v$ 相同时成反比，$\\omega$ 相同时成正比；\n- 变速圆周运动中，这个公式仍然成立，$v$ 取该时刻的速率，算出来的是沿半径的那部分加速度。\n\n**例** 训练航天员的载人离心机，座舱到转轴的距离为 $8\\ \\mathrm{m}$。要使座舱中的人获得 $80\\ \\mathrm{m/s^2}$ 的向心加速度，约为重力加速度的 8 倍，求离心机的角速度、座舱线速度和每分钟的转数。\n\n解：由 $a_n=\\omega^2r$，$\\omega=\\sqrt{\\dfrac{80}{8}}\\ \\mathrm{rad/s}\\approx3.16\\ \\mathrm{rad/s}$。线速度 $v=\\omega r\\approx25.3\\ \\mathrm{m/s}$。转速 $n=\\dfrac{\\omega}{2\\pi}\\approx0.503\\ \\mathrm{r/s}$，每分钟约 $30$ 转。转得不算快，却能让人承受 8 倍于重力的加速度，因为半径大。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：同一个半径，两条不同的线",
+     "body": "横轴是半径 $r$，纵轴是向心加速度 $a$。蓝线是 $a=\\dfrac{v^2}{r}$，表示线速度固定；橙线是 $a=\\omega^2r$，表示角速度固定。拖动参数 $v$，蓝线整体抬高或降低，但始终是双曲线，半径越大加速度越小；拖动参数 $w$（代表 $\\omega$），橙线绕原点转动，始终是直线，半径越大加速度越大。两条线的交点处 $v=\\omega r$，两个公式给出同一个值。因为它们描述的是同一件事，只是固定了不同的量。结论：说 $a$ 与 $r$ 成正比还是反比，必须先说清哪个量不变。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "v^2/x"
+       },
+       {
+        "f": "w^2*x"
+       }
+      ],
+      "params": {
+       "v": [
+        1,
+        4,
+        0.5,
+        2
+       ],
+       "w": [
+        0.5,
+        2,
+        0.25,
+        1
+       ]
+      },
+      "x": [
+       0,
+       6
+      ],
+      "y": [
+       0,
+       10
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "同一转盘上的两点到轴的距离之比为 $1:3$，它们的向心加速度之比为",
+      "choices": [
+       "$1:3$",
+       "$3:1$",
+       "$1:9$",
+       "$1:1$"
+      ],
+      "answer": 0,
+      "explain": "同轴转动角速度相同，$a=\\omega^2r$，与半径成正比。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：速率不变，加速度就恒定吗",
+     "body": "有同学这样说：“匀速圆周运动的速率 $v$ 和半径 $r$ 都不变，$a=\\dfrac{v^2}{r}$ 是定值，所以它是匀变速运动，可以用 $v=v_0+at$。”\n\n前半句对：加速度的**大小**确实不变。错在把“大小不变”当成“恒定”。加速度是矢量，它始终指向圆心，物体在圆的左侧时加速度向右，到了右侧就变成向左，方向一直在转。\n\n匀变速要求大小和方向都不变，平抛才是。所以匀速圆周是**变加速**曲线运动，$v=v_0+at$ 这类公式全都不能用。\n\n避免的办法：看到“恒定”“不变”，就分别检查大小和方向。匀速圆周里真正不变的是速率、角速度、周期、转速这些量。",
+     "check": {
+      "type": "judge",
+      "stem": "匀速圆周运动是加速度不变的曲线运动。",
+      "answer": false,
+      "explain": "加速度大小不变，但方向始终指向圆心，时刻改变。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "不用力，直接从速度变化推出来",
+     "body": "质点沿半径 $r$ 的圆以速率 $v$ 运动，在很短的时间 $\\Delta t$ 内从 $A$ 到 $B$，转过小角 $\\Delta\\theta$。速度从 $\\vec v_A$ 变成 $\\vec v_B$，大小相同，方向也转过 $\\Delta\\theta$。\n\n把两个速度平移到同一起点，它们和 $\\Delta\\vec v$ 组成等腰三角形，顶角为 $\\Delta\\theta$。圆心 $O$ 与 $A$、$B$ 组成的三角形也是等腰三角形，顶角也为 $\\Delta\\theta$，两者相似：\n$$\\dfrac{|\\Delta\\vec v|}{v}=\\dfrac{AB}{r}$$\n$\\Delta t$ 很小时，弦长 $AB$ 约等于弧长 $v\\Delta t$，所以\n$$a=\\dfrac{|\\Delta\\vec v|}{\\Delta t}=\\dfrac{v^2}{r}$$\n方向呢？$\\Delta\\theta\\to0$ 时等腰三角形的底边 $\\Delta\\vec v$ 垂直于 $\\vec v_A$，正好沿半径指向圆心。这个结果没有用到质量和力，所以任何圆周运动都适用。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列关于向心加速度的说法。",
+     "statements": [
+      "向心加速度的方向始终指向圆心",
+      "向心加速度描述线速度大小变化的快慢",
+      "匀速圆周运动是匀变速曲线运动"
+     ],
+     "answer": [
+      true,
+      false,
+      false
+     ],
+     "explain": "向心加速度沿半径指向圆心，与速度垂直，只反映速度方向变化的快慢。它的方向时刻改变，所以匀速圆周不是匀变速运动。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "高铁列车以 $360\\ \\mathrm{km/h}$ 的速度通过半径为 $8\\ \\mathrm{km}$ 的弯道，列车的向心加速度大小为 ____ $\\mathrm{m/s^2}$",
+     "answer": "1.25",
+     "verify": "(360/3.6)^2/8000",
+     "explain": "$360\\ \\mathrm{km/h}=100\\ \\mathrm{m/s}$，$a=\\dfrac{v^2}{r}=\\dfrac{100^2}{8000}\\ \\mathrm{m/s^2}=1.25\\ \\mathrm{m/s^2}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "$P$、$Q$ 两质点分别做匀速圆周运动，改变半径时，它们的向心加速度随半径变化的图像如图所示，$P$ 为双曲线的一支，$Q$ 为过原点的直线。由图像可知",
+     "choices": [
+      "$P$ 的角速度不变，$Q$ 的线速度不变",
+      "$P$ 的线速度不变，$Q$ 的角速度不变",
+      "$P$ 的周期不变，$Q$ 的线速度不变",
+      "$P$ 的转速不变，$Q$ 的周期不变"
+     ],
+     "answer": 1,
+     "explain": "$P$：$a\\propto\\dfrac1r$，对照 $a=\\dfrac{v^2}{r}$，线速度大小不变。$Q$：$a\\propto r$，对照 $a=\\omega^2r$，角速度不变。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"60\" y1=\"160\" x2=\"274\" y2=\"160\" stroke-width=\"1.6\"/><polygon points=\"280,160 272,163.4 272,156.6\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"60\" y1=\"160\" x2=\"60\" y2=\"31\" stroke-width=\"1.6\"/><polygon points=\"60,25 63.4,33 56.6,33\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"278\" y=\"177\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\">r</text><text x=\"66\" y=\"33\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">a</text><text x=\"55\" y=\"174\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text><path d=\"M92,47.5 L98,65.3 L104,78.2 L110,88 L116,95.7 L122,101.9 L128,107.1 L134,111.4 L140,115 L146,118.1 L152,120.9 L158,123.3 L164,125.4 L170,127.3 L176,129 L182,130.5 L188,131.9 L194,133.1 L200,134.3 L206,135.3 L212,136.3 L218,137.2 L224,138 L230,138.8 L236,139.5 L242,140.2 L248,140.9\"/><line x1=\"60\" y1=\"160\" x2=\"200\" y2=\"62\"/><text x=\"100\" y=\"50\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">P</text><text x=\"206\" y=\"62\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">Q</text></svg>"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图所示，左轮与右侧小轮用皮带连接，皮带不打滑，右侧大轮与小轮固定在同一根轴上。左轮、右侧小轮、右侧大轮的半径之比为 $3:1:2$，$A$、$B$、$C$ 分别是三个轮边缘上的点，三点的向心加速度之比为",
+     "choices": [
+      "$3:1:2$",
+      "$1:3:2$",
+      "$1:3:6$",
+      "$3:1:4$"
+     ],
+     "answer": 2,
+     "explain": "$v_A=v_B$，由 $a=\\dfrac{v^2}{r}$，$a_A:a_B=1:3$。$\\omega_B=\\omega_C$，由 $a=\\omega^2r$，$a_B:a_C=1:2$。所以 $a_A:a_B:a_C=1:3:6$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"90\" cy=\"100\" r=\"60\"/><circle cx=\"230\" cy=\"100\" r=\"20\"/><line x1=\"107.1\" y1=\"42.5\" x2=\"235.7\" y2=\"80.8\"/><line x1=\"107.1\" y1=\"157.5\" x2=\"235.7\" y2=\"119.2\"/><circle cx=\"90\" cy=\"100\" r=\"2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"230\" cy=\"100\" r=\"2\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"230\" cy=\"100\" r=\"40\"/><circle cx=\"30\" cy=\"100\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"22\" y=\"105\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">A</text><circle cx=\"250\" cy=\"100\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"255\" y=\"94\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\" font-size=\"13\">B</text><circle cx=\"270\" cy=\"100\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"278\" y=\"105\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">C</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "实验室离心机的转速为 $3000\\ \\mathrm{r/min}$，试管底部到转轴的距离为 $8.0\\ \\mathrm{cm}$，$g$ 取 $10\\ \\mathrm{m/s^2}$。试管底部的向心加速度是重力加速度的 ____ 倍（结果保留 2 位有效数字）",
+     "answer": "790",
+     "verify": "(2*pi*50)^2*0.08/10",
+     "explain": "$n=50\\ \\mathrm{r/s}$，$\\omega=2\\pi n\\approx314\\ \\mathrm{rad/s}$，$a=\\omega^2r\\approx7.9\\times10^3\\ \\mathrm{m/s^2}$，约为 $g$ 的 $7.9\\times10^2$ 倍。这就是离心机能快速分离悬浊液的原因。",
+     "sig": 2
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）物体 $A$ 静止在赤道的地面上，物体 $B$ 静止在北纬 $60^\\circ$ 的地面上，两者随地球自转做匀速圆周运动。下列说法正确的是",
+     "choices": [
+      "$A$、$B$ 的角速度之比为 $2:1$",
+      "$A$、$B$ 的线速度之比为 $2:1$",
+      "$A$、$B$ 的向心加速度之比为 $2:1$",
+      "$A$、$B$ 的向心加速度都指向地心"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "两者角速度相同。$B$ 的轨道半径为 $R\\cos60^\\circ=\\dfrac R2$，由 $v=\\omega r$、$a=\\omega^2r$，线速度和向心加速度之比都是 $2:1$。$B$ 的向心加速度指向地轴上的轨道圆心，不是地心。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "设想一个圆环形空间站绕中心轴自转，用来模拟重力：站在环内侧、离轴 $90\\ \\mathrm{m}$ 处的人，向心加速度应达到 $10\\ \\mathrm{m/s^2}$。空间站自转的周期为 ____ s（结果保留 3 位有效数字）",
+     "answer": "18.8",
+     "verify": "2*pi*sqrt(90/10)",
+     "explain": "$a=\\dfrac{4\\pi^2}{T^2}r$，$T=2\\pi\\sqrt{\\dfrac ra}=2\\pi\\times3\\ \\mathrm{s}\\approx18.8\\ \\mathrm{s}$。",
+     "sig": 3
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "质点做匀速圆周运动，在转过 $\\dfrac16$ 圆周的过程中，平均加速度的大小与向心加速度的大小之比为 ____（结果保留 3 位有效数字）",
+     "answer": "0.955",
+     "verify": "3/pi",
+     "explain": "速度方向转过 $60^\\circ$，$|\\Delta\\vec v|=v$。用时 $\\Delta t=\\dfrac{\\pi r}{3v}$，平均加速度 $\\dfrac{v}{\\Delta t}=\\dfrac{3v^2}{\\pi r}$，与 $\\dfrac{v^2}{r}$ 之比为 $\\dfrac3\\pi\\approx0.955$。时间取得越短，比值越接近 1。",
+     "sig": 3
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图所示，长 $0.9\\ \\mathrm{m}$ 的轻绳一端固定在 $O$ 点，另一端系质量为 $0.2\\ \\mathrm{kg}$ 的小球。$O$ 点正下方的 $P$ 点有一枚钉子，小球摆到最低点时与 $P$ 点相距 $0.3\\ \\mathrm{m}$。小球从一侧摆下，到最低点时速度为 $3\\ \\mathrm{m/s}$，绳碰到钉子的瞬间小球速度大小不变，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 绳碰钉子前的瞬间，小球的向心加速度大小为 ____ $\\mathrm{m/s^2}$",
+       "answer": "10",
+       "verify": "3^2/0.9",
+       "explain": "此时绕 $O$ 点转，$r=0.9\\ \\mathrm{m}$，$a=\\dfrac{v^2}{r}=10\\ \\mathrm{m/s^2}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 绳碰钉子的瞬间，小球的",
+       "choices": [
+        "线速度突然增大",
+        "角速度突然增大",
+        "向心加速度突然减小",
+        "所受的重力突然增大"
+       ],
+       "answer": 1,
+       "explain": "线速度大小不变，半径由 $0.9\\ \\mathrm{m}$ 变为 $0.3\\ \\mathrm{m}$，$\\omega=\\dfrac vr$ 变为原来的 3 倍，$a=\\dfrac{v^2}{r}$ 也变为 3 倍。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 绳碰钉子后的瞬间，绳的拉力大小为 ____ N",
+       "answer": "8",
+       "verify": "0.2*10+0.2*3^2/0.3",
+       "explain": "此时绕 $P$ 点转，$F-mg=m\\dfrac{v^2}{r}$，$F=2\\ \\mathrm{N}+0.2\\times30\\ \\mathrm{N}=8\\ \\mathrm{N}$，是碰前（$4\\ \\mathrm{N}$）的 2 倍。"
+      }
+     ],
+     "explain": "碰钉子的一瞬间，变的是圆心和半径，速度来不及变。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"60\" y1=\"20\" x2=\"260\" y2=\"20\"/><g stroke-width=\"1\"><line x1=\"60\" y1=\"20\" x2=\"66\" y2=\"14\"/><line x1=\"70\" y1=\"20\" x2=\"76\" y2=\"14\"/><line x1=\"80\" y1=\"20\" x2=\"86\" y2=\"14\"/><line x1=\"90\" y1=\"20\" x2=\"96\" y2=\"14\"/><line x1=\"100\" y1=\"20\" x2=\"106\" y2=\"14\"/><line x1=\"110\" y1=\"20\" x2=\"116\" y2=\"14\"/><line x1=\"120\" y1=\"20\" x2=\"126\" y2=\"14\"/><line x1=\"130\" y1=\"20\" x2=\"136\" y2=\"14\"/><line x1=\"140\" y1=\"20\" x2=\"146\" y2=\"14\"/><line x1=\"150\" y1=\"20\" x2=\"156\" y2=\"14\"/><line x1=\"160\" y1=\"20\" x2=\"166\" y2=\"14\"/><line x1=\"170\" y1=\"20\" x2=\"176\" y2=\"14\"/><line x1=\"180\" y1=\"20\" x2=\"186\" y2=\"14\"/><line x1=\"190\" y1=\"20\" x2=\"196\" y2=\"14\"/><line x1=\"200\" y1=\"20\" x2=\"206\" y2=\"14\"/><line x1=\"210\" y1=\"20\" x2=\"216\" y2=\"14\"/><line x1=\"220\" y1=\"20\" x2=\"226\" y2=\"14\"/><line x1=\"230\" y1=\"20\" x2=\"236\" y2=\"14\"/><line x1=\"240\" y1=\"20\" x2=\"246\" y2=\"14\"/><line x1=\"250\" y1=\"20\" x2=\"256\" y2=\"14\"/></g><circle cx=\"160\" cy=\"20\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"168\" y=\"36\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">O</text><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"167\"/><circle cx=\"160\" cy=\"173\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"160\" cy=\"120\" r=\"3.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"150\" y=\"125\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">P</text><line x1=\"160\" y1=\"20\" x2=\"67\" y2=\"134\" stroke-dasharray=\"4 3\"/><circle cx=\"63\" cy=\"139\" r=\"6\" stroke-dasharray=\"4 3\"/><path d=\"M63.7,138.9 L73,145.8 L82.7,152.1 L92.9,157.5 L103.5,162.2 L114.4,166.1 L125.6,169.1 L136.9,171.3 L148.4,172.6 L160,173\" stroke-dasharray=\"4 3\"/><line x1=\"168\" y1=\"173\" x2=\"206\" y2=\"173\" stroke-width=\"1.6\"/><polygon points=\"212,173 204,176.4 204,169.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"218\" y=\"178\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"250\" y1=\"26\" x2=\"250\" y2=\"167\" stroke-width=\"1.6\"/><polygon points=\"250,173 246.6,165 253.4,165\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"250,20 253.4,28 246.6,28\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"256\" y=\"86\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">0.9 m</text><line x1=\"196\" y1=\"126\" x2=\"196\" y2=\"162\" stroke-width=\"1.6\"/><polygon points=\"196,168 192.6,160 199.4,160\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"196,120 199.4,128 192.6,128\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"200\" y=\"150\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-size=\"12\">0.3 m</text></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）甲、乙两质点都做匀速圆周运动，在相同时间内通过的路程之比为 $4:3$，转过的角度之比为 $3:2$。下列说法正确的是",
+     "choices": [
+      "轨道半径之比为 $8:9$",
+      "周期之比为 $3:2$",
+      "转速之比为 $2:3$",
+      "向心加速度之比为 $2:1$"
+     ],
+     "answer": [
+      0,
+      3
+     ],
+     "explain": "$v$ 之比 $4:3$，$\\omega$ 之比 $3:2$。$r=\\dfrac v\\omega$，比为 $\\dfrac43:\\dfrac32=8:9$。$a=\\omega v$，比为 $\\dfrac43\\times\\dfrac32=2$。周期与 $\\omega$ 成反比，为 $2:3$；转速与 $\\omega$ 成正比，为 $3:2$。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "汽车以 {k:d} km/h 的速度通过半径为 {r:d} m 的圆弧弯道，向心加速度的大小为 ____ $\\mathrm{m/s^2}$",
+     "vars": {
+      "v": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "r": {
+       "choose": [
+        40,
+        50,
+        80,
+        100,
+        125,
+        200
+       ]
+      }
+     },
+     "let": {
+      "k": "v*3.6",
+      "a": "v*v/r"
+     },
+     "where": "a<=6",
+     "answer": "a",
+     "difficulty": 1,
+     "explain": "先换算 $v={v:d}$ m/s，$a=\\dfrac{v^2}{ r}={a:d}$ $\\mathrm{m/s^2}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "离心试验机的座舱到转轴的距离为 {r:d} m，座舱的向心加速度为 {a:d} $\\mathrm{m/s^2}$。座舱的角速度为 ____ rad/s，线速度为 ____ m/s",
+     "vars": {
+      "r": {
+       "choose": [
+        4,
+        5,
+        6,
+        8,
+        10
+       ]
+      },
+      "w": {
+       "choose": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+       ]
+      }
+     },
+     "let": {
+      "a": "w*w*r",
+      "v": "w*r"
+     },
+     "answer": [
+      "w",
+      "v"
+     ],
+     "answerKind": "tuple",
+     "difficulty": 2,
+     "explain": "$\\omega=\\sqrt{\\dfrac ar}={w:d}$ rad/s，$v=\\omega r={v:d}$ m/s。"
+    },
+    {
+     "id": "t3",
+     "stem": "甲、乙两质点做匀速圆周运动，相同时间内通过的路程之比为 {p:d}:1，转过的角度之比为 {q:d}:1。甲、乙的向心加速度之比为 ____ :1",
+     "vars": {
+      "p": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        3,
+        4
+       ]
+      },
+      "q": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        3
+       ]
+      }
+     },
+     "let": {
+      "k": "p*q"
+     },
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "路程比就是线速度比，角度比就是角速度比，$a=\\omega v$，比值为 ${p:d}\\times{q:d}={k:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phab06p04",
+   "title": "生活中的圆周运动",
+   "prereq": [
+    "phab06p02",
+    "phab06p03"
+   ],
+   "keywords": [
+    "火车转弯 向心力",
+    "汽车过拱形桥 凹形路面",
+    "离心运动 航天器失重"
+   ],
+   "lesson": "弯道、桥面、过山车、脱水桶，用的都是同一条思路：**找出谁提供向心力，再列合力 $=m\\dfrac{v^2}{r}$**。\n\n**弯道**：水平路面靠静摩擦力，最大安全速度 $v=\\sqrt{\\mu gr}$（最大静摩擦力按滑动摩擦力算）。火车弯道外轨略高，重力和支持力的合力指向圆心，$mg\\tan\\theta=m\\dfrac{v^2}{r}$，按 $v=\\sqrt{gr\\tan\\theta}$ 行驶时轮缘不挤压轨道；再快挤外轨，再慢挤内轨。\n\n**拱形桥与凹形路面**：最高点 $mg-F_N=m\\dfrac{v^2}{r}$，压力小于重力（失重），$v=\\sqrt{gr}$ 时压力为零，车将腾空；最低点 $F_N-mg=m\\dfrac{v^2}{r}$，压力大于重力（超重），容易爆胎。\n\n**航天器中的失重**：重力全部用来提供向心力，人对座舱没有压力，重力并没有消失。\n\n**离心运动**：提供的力小于所需的 $m\\omega^2r$ 时，物体逐渐远离圆心；力突然消失时，沿切线飞出。它不是受到了“离心力”。\n\n**例** 质量 $1200\\ \\mathrm{kg}$ 的汽车以 $10\\ \\mathrm{m/s}$ 驶过半径 $50\\ \\mathrm{m}$ 的拱形桥，$g$ 取 $10\\ \\mathrm{m/s^2}$。求车在桥顶时对桥的压力，以及车速多大时恰好对桥没有压力。\n\n解：桥顶处圆心在正下方，$mg-F_N=m\\dfrac{v^2}{r}$，$F_N=12000\\ \\mathrm{N}-1200\\times\\dfrac{100}{50}\\ \\mathrm{N}=9600\\ \\mathrm{N}$。由牛顿第三定律，车对桥的压力为 $9600\\ \\mathrm{N}$，竖直向下。$F_N=0$ 时 $v=\\sqrt{gr}\\approx22.4\\ \\mathrm{m/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：最高点和最低点，差别在哪",
+     "body": "小球用绳系着在竖直平面内转圈。拖动时间滑块让小球绕一圈，比较两个位置的受力箭头。最低点：圆心在上方，拉力要先抵消重力，再多出一份当向心力，所以拉力比重力大，这和汽车驶过凹形路面最低处一样。最高点：圆心在下方，重力本身就指向圆心，拉力可以很小，这和汽车过拱形桥顶一样。再把最高点的速度调小，你会看到那里的拉力越来越小，到 $v=\\sqrt{gr}$ 时为零。因为所需的向心力 $m\\dfrac{v^2}{r}$ 变小，重力一个就够了。结论：先看圆心在哪边，再决定重力是帮忙还是添负担。",
+     "explore": {
+      "kind": "circular",
+      "mode": "rope",
+      "r": 1,
+      "m": 1,
+      "v": 5
+     },
+     "check": {
+      "type": "choice",
+      "stem": "汽车以同样的速率先后驶过拱形桥最高点和凹形路面最低点，下列判断正确的是",
+      "choices": [
+       "两处压力都等于重力",
+       "两处压力都大于重力",
+       "桥顶压力小于重力，凹底压力大于重力",
+       "桥顶压力大于重力，凹底压力小于重力"
+      ],
+      "answer": 2,
+      "explain": "桥顶圆心在下方，重力大于支持力；凹底圆心在上方，支持力大于重力。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "找错：火车快了，挤的是哪根轨",
+     "body": "火车弯道外轨高、内轨低。有同学想：“车快了要往外甩，重心抬高，压力都转到内侧，所以挤内轨。”\n\n先别凭感觉，回到受力。设计速度下，重力与支持力的合力 $mg\\tan\\theta$ 正好等于所需的向心力。速度变大后，所需的 $m\\dfrac{v^2}{r}$ 变大，$mg\\tan\\theta$ 不够，差的那部分必须有**指向弯道内侧**的力来补。谁能向内侧推？只有外轨对外侧车轮轮缘的弹力。所以快了挤**外轨**。\n\n速度偏小时，$mg\\tan\\theta$ 多出来了，需要向外侧的力抵消一部分，只能由内轨提供，挤内轨。\n\n避免的办法：写“所需”和“提供”两个数，谁不够，缺的力朝哪边，再找施力物体。",
+     "check": {
+      "type": "choice",
+      "stem": "火车以小于设计速度的速率通过弯道时",
+      "choices": [
+       "外轨对轮缘有向内侧的弹力",
+       "内轨对轮缘有向外侧的弹力",
+       "两轨对轮缘都没有侧向弹力",
+       "两轨对轮缘都有向内侧的弹力"
+      ],
+      "answer": 1,
+      "explain": "所需向心力变小，重力与支持力的合力过剩，内轨对轮缘施加向外侧的弹力来抵消。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "甩出去的水滴和脱水桶",
+     "body": "雨伞转起来，伞边的水滴飞出去；洗衣机脱水，水从衣服里跑掉。常听人说“水受到了离心力”。\n\n换到地面上看。衣服贴着筒壁转，筒壁给它足够的支持力。水附着在纤维上，靠的是附着力。角速度为 $\\omega$ 时，质量 $m$ 的水滴需要向心力 $m\\omega^2r$，转速越高需要越大，而附着力有上限。一旦“能提供的”小于“所需要的”，水滴就跟不上圆周，逐渐离开圆心，穿过筒壁的小孔；离开孔之后不再受筒的力，便沿切线方向飞出。\n\n所以并没有一个向外的力在拉它，只是向里的力不够了。\n\n生产中利用它：离心分离血液、离心浇铸管道。交通中防止它：弯道限速、砂轮限速加罩。判断思路只有一句：比较提供的力 $F$ 和所需的 $m\\omega^2r$，相等做圆周，不够就远离，过剩就靠近圆心。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "汽车以一定速率通过拱形桥的最高点时，对桥面的压力",
+     "choices": [
+      "大于重力，速率越大压力越大",
+      "大于重力，速率越大压力越小",
+      "小于重力，速率越大压力越大",
+      "小于重力，速率越大压力越小"
+     ],
+     "answer": 3,
+     "explain": "圆心在下方，$mg-F_N=m\\dfrac{v^2}{r}$，$F_N=mg-m\\dfrac{v^2}{r}<mg$，速率越大压力越小。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列关于离心运动和失重的说法。",
+     "statements": [
+      "离心运动是物体受到离心力作用的结果",
+      "做圆周运动的物体，当合力突然消失时将沿切线方向飞出",
+      "绕地球运行的空间站中，航天员不受重力作用"
+     ],
+     "answer": [
+      false,
+      true,
+      false
+     ],
+     "explain": "离心运动是因为提供的力小于所需的向心力，没有“离心力”这个施力物体。合力消失后物体保持原速度，沿切线匀速运动。空间站中的航天员仍受地球引力，它全部用来提供向心力，所以处于完全失重状态。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "质量为 $1.5\\times10^3\\ \\mathrm{kg}$ 的汽车以 $10\\ \\mathrm{m/s}$ 的速度通过半径为 $50\\ \\mathrm{m}$ 的凹形路面最低点，$g$ 取 $10\\ \\mathrm{m/s^2}$。路面对汽车的支持力大小为 ____ N",
+     "answer": "18000",
+     "verify": "1500*10+1500*10^2/50",
+     "explain": "圆心在上方，$F_N-mg=m\\dfrac{v^2}{r}$，$F_N=15000\\ \\mathrm{N}+3000\\ \\mathrm{N}=1.8\\times10^4\\ \\mathrm{N}$，大于重力。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "火车在外高内低的弯道上转弯，轨道平面与水平面的夹角为 $\\theta$，弯道半径为 $r$，重力加速度为 $g$，如图所示。若火车的速度大于 $\\sqrt{gr\\tan\\theta}$，则",
+     "choices": [
+      "内轨挤压内侧车轮的轮缘",
+      "外轨挤压外侧车轮的轮缘",
+      "内、外轨对轮缘都没有挤压",
+      "火车一定会冲出轨道"
+     ],
+     "answer": 1,
+     "explain": "速度为 $\\sqrt{gr\\tan\\theta}$ 时重力与支持力的合力恰好等于向心力。速度更大时合力不足，需要外轨对轮缘施加指向内侧的弹力来补充。只要弹力足够，火车仍做圆周运动。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"40\" y1=\"177.5\" x2=\"250\" y2=\"177.5\" stroke-dasharray=\"4 3\"/><line x1=\"40\" y1=\"177.5\" x2=\"264.7\" y2=\"121.5\"/><path d=\"M110,177.5 L109.9,174.7 L109.8,171.8 L109.5,169 L109.1,166.1 L108.6,163.3 L107.9,160.6\"/><text x=\"116\" y=\"172\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">θ</text><path d=\"M107.5,160.6 L115.2,158.7 L112.3,147.1 L104.6,149Z\" fill=\"#cfd6cf\"/><path d=\"M198.7,137.9 L206.4,136 L203.5,124.3 L195.8,126.3Z\" fill=\"#cfd6cf\"/><path d=\"M102.6,149.5 L116.2,146.1 L110.9,124.8 L97.3,128.1Z\" fill=\"#fff\"/><path d=\"M191.9,127.2 L205.5,123.8 L200.2,102.5 L186.6,105.9Z\" fill=\"#fff\"/><path d=\"M117.7,151.9 L121.5,151 L114.8,123.8 L110.9,124.8Z\" fill=\"#fff\"/><path d=\"M189.5,134 L193.3,133.1 L186.6,105.9 L182.7,106.9Z\" fill=\"#fff\"/><path d=\"M93.4,129.1 L204,101.5 L188.1,37.5 L77.5,65.1Z\" fill=\"#fff\"/><text x=\"36\" y=\"140\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">内侧</text><text x=\"290\" y=\"124\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">外侧</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "某铁路弯道的轨距为 $1.4\\ \\mathrm{m}$，外轨比内轨高 $14\\ \\mathrm{cm}$，弯道半径为 $900\\ \\mathrm{m}$。倾角很小，取 $\\tan\\theta\\approx\\sin\\theta$，$g$ 取 $10\\ \\mathrm{m/s^2}$。要使轮缘与内、外轨都没有侧向挤压，火车通过弯道的速度应为 ____ m/s",
+     "answer": "30",
+     "verify": "sqrt(10*900*0.14/1.4)",
+     "explain": "$\\sin\\theta=\\dfrac{0.14}{1.4}=0.1$，$mg\\tan\\theta=m\\dfrac{v^2}{r}$，$v=\\sqrt{10\\times900\\times0.1}\\ \\mathrm{m/s}=30\\ \\mathrm{m/s}$，即 $108\\ \\mathrm{km/h}$。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）在绕地球做匀速圆周运动的空间站内，下列说法正确的是",
+     "choices": [
+      "水滴能漂浮，是因为它不受地球引力",
+      "不能用天平测量物体的质量",
+      "弹簧测力计仍能测量拉力的大小",
+      "航天员做匀速圆周运动，所受合力为零"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "空间站内物体受到的引力全部提供向心力，处于完全失重状态，物体对托盘没有压力，天平不能用；但弹簧仍遵守胡克定律，可以测拉力。航天员做圆周运动，合力不为零。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "汽车在半径为 $54\\ \\mathrm{m}$ 的水平弯道上匀速行驶，轮胎与路面间的动摩擦因数为 $0.6$，最大静摩擦力等于滑动摩擦力，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。汽车不发生侧滑的最大速度为 ____ m/s",
+     "answer": "18",
+     "verify": "sqrt(0.6*10*54)",
+     "explain": "静摩擦力提供向心力，达到最大时 $\\mu mg=m\\dfrac{v^2}{r}$，$v=\\sqrt{\\mu gr}=\\sqrt{324}\\ \\mathrm{m/s}=18\\ \\mathrm{m/s}$，与车的质量无关。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某赛车场的弯道做成倾斜路面，倾角为 $37^\\circ$，赛车过弯时在水平面内做半径为 $120\\ \\mathrm{m}$ 的匀速圆周运动，如图所示。赛车看成质点，最大静摩擦力等于滑动摩擦力，不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 要使赛车恰好不受沿路面的侧向摩擦力，车速应为 ____ m/s",
+       "answer": "30",
+       "verify": "sqrt(10*120*0.75)",
+       "explain": "重力与支持力的合力水平指向圆心：$mg\\tan37^\\circ=m\\dfrac{v^2}{r}$，$v=\\sqrt{10\\times120\\times0.75}\\ \\mathrm{m/s}=30\\ \\mathrm{m/s}$。"
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 当车速大于第 (1) 问的速度时，路面对赛车的侧向摩擦力方向",
+       "choices": [
+        "沿路面向上",
+        "沿路面向下",
+        "水平指向圆心",
+        "竖直向下"
+       ],
+       "answer": 1,
+       "explain": "车速大，有沿路面向上滑的趋势，静摩擦力沿路面向下，它的水平分量指向圆心，补充向心力。"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若轮胎与路面间的动摩擦因数为 $0.5$，赛车不侧滑的最大速度为 ____ m/s（保留 2 位有效数字）",
+       "answer": "49",
+       "verify": "sqrt(10*120*(0.6+0.5*0.8)/(0.8-0.5*0.6))",
+       "explain": "竖直：$F_N\\cos37^\\circ=mg+\\mu F_N\\sin37^\\circ$；水平：$F_N\\sin37^\\circ+\\mu F_N\\cos37^\\circ=m\\dfrac{v^2}{r}$。相除得 $v^2=gr\\dfrac{0.6+0.4}{0.8-0.3}=2400\\ \\mathrm{m^2/s^2}$，$v\\approx49\\ \\mathrm{m/s}$。",
+       "sig": 2
+      }
+     ],
+     "explain": "圆周轨道在水平面内，所以沿水平和竖直方向分解，不要沿斜面分解。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><path d=\"M60,170 L240,170 L240,35Z\"/><path d=\"M96,170 L95.9,167.4 L95.6,164.9 L95.2,162.3 L94.5,159.8 L93.7,157.4 L92.7,155 L91.6,152.7 L90.3,150.5 L88.8,148.4\"/><text x=\"102\" y=\"164\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">37°</text><path d=\"M140,110 L172,86 L160,70 L128,94Z\" fill=\"#fff\"/><text x=\"246\" y=\"100\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">外侧</text><text x=\"20\" y=\"140\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">内侧</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "汽车以 $10\\ \\mathrm{m/s}$ 的速度经过拱形桥最高点时，对桥面的压力为车重的 $\\dfrac34$。要使汽车经过桥顶时对桥面恰好没有压力，速度应为",
+     "choices": [
+      "$12.5\\ \\mathrm{m/s}$",
+      "$15\\ \\mathrm{m/s}$",
+      "$20\\ \\mathrm{m/s}$",
+      "$40\\ \\mathrm{m/s}$"
+     ],
+     "answer": 2,
+     "explain": "第一次 $mg-\\dfrac34mg=m\\dfrac{v_1^2}{r}$，向心力为 $\\dfrac14mg$。压力为零时向心力为 $mg$，是原来的 4 倍，速度应为 2 倍，即 $20\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "飞机俯冲后在竖直平面内沿圆弧拉起，经过最低点时速度为 $120\\ \\mathrm{m/s}$。飞行员在座椅支持力达到自身重力的 $5$ 倍时已接近承受极限，$g$ 取 $10\\ \\mathrm{m/s^2}$。为保证安全，圆弧的半径至少为 ____ m",
+     "answer": "360",
+     "verify": "120^2/((5-1)*10)",
+     "explain": "最低点 $F_N-mg=m\\dfrac{v^2}{r}$，$F_N\\le5mg$，所以 $\\dfrac{v^2}{r}\\le4g$，$r\\ge\\dfrac{120^2}{40}\\ \\mathrm{m}=360\\ \\mathrm{m}$。注意减去重力，直接用 $5g$ 会偏小。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "质量为 {m:d} kg 的汽车以 {v:d} m/s 的速度通过半径为 {r:d} m 的拱形桥最高点，$g$ 取 $10\\ \\mathrm{m/s^2}$。桥面对汽车的支持力大小为 ____ N",
+     "vars": {
+      "m": {
+       "choose": [
+        1000,
+        1200,
+        1500,
+        2000
+       ]
+      },
+      "v": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "r": {
+       "choose": [
+        50,
+        100,
+        125,
+        250
+       ]
+      }
+     },
+     "let": {
+      "a": "v*v/r",
+      "N": "m*(10-a)"
+     },
+     "where": "a<10",
+     "answer": "N",
+     "difficulty": 1,
+     "explain": "$mg-F_N=m\\dfrac{v^2}{ r}$，向心加速度为 ${a:d}$ $\\mathrm{m/s^2}$，$F_N={N:d}$ N。"
+    },
+    {
+     "id": "t2",
+     "stem": "汽车在半径为 {r:d} m 的水平弯道上行驶，要以 {v:d} m/s 的速度安全转弯而不侧滑，轮胎与路面间的动摩擦因数至少为 ____（最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$）",
+     "vars": {
+      "v": {
+       "choose": [
+        6,
+        8,
+        10,
+        12,
+        15,
+        20
+       ]
+      },
+      "r": {
+       "choose": [
+        40,
+        50,
+        80,
+        100,
+        125
+       ]
+      }
+     },
+     "let": {
+      "u": "v*v/(10*r)"
+     },
+     "where": "u<=0.9",
+     "answer": "u",
+     "difficulty": 2,
+     "explain": "$\\mu mg\\ge m\\dfrac{v^2}{ r}$，$\\mu\\ge\\dfrac{v^2}{gr}={u:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "汽车通过凹形路面最低点时的速度为 {v:d} m/s，路面对汽车的支持力是车重的 {k:d} 倍，$g$ 取 $10\\ \\mathrm{m/s^2}$。凹形路面的半径为 ____ m",
+     "vars": {
+      "v": {
+       "choose": [
+        5,
+        10,
+        15,
+        20
+       ]
+      },
+      "k": {
+       "choose": [
+        1.1,
+        1.2,
+        1.25,
+        1.5
+       ]
+      }
+     },
+     "let": {
+      "r": "v*v/(10*(k-1))"
+     },
+     "answer": "r",
+     "difficulty": 3,
+     "explain": "$F_N-mg=m\\dfrac{v^2}{ r}$，$({k:d}-1)g=\\dfrac{v^2}{ r}$，$r={r:d}$ m。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phab06t01",
+   "title": "水平面内圆周运动的临界",
+   "band": 2,
+   "prereq": [
+    "phab06p02",
+    "phab06p04"
+   ],
+   "keywords": [
+    "水平面圆周运动 临界问题",
+    "转盘 摩擦力 绳 临界角速度",
+    "圆锥摆 双绳 临界"
+   ],
+   "method": {
+    "name": "让角速度从零慢慢增大，找到某个力“恰好达到最大”或“恰好变为零”的时刻",
+    "steps": [
+     "确定轨道平面、圆心和半径，画出角速度较小时的受力图",
+     "设想角速度逐渐增大，判断哪个力先到极限：静摩擦力达到最大、绳由松变紧、支持力减为零",
+     "在临界状态列式：沿半径方向合力等于 $m\\omega^2r$，垂直方向平衡",
+     "解出临界角速度，把 $\\omega$ 分成几段",
+     "把题目给的 $\\omega$ 与临界值比较，确定处在哪一段，再列该段的方程求力"
+    ]
+   },
+   "norm": "每个临界点先用文字说明（“当 $B$ 所受静摩擦力恰达最大时”），再列方程。没有判断就直接代公式要扣分。",
+   "examples": [
+    {
+     "stem": "水平转盘可绕竖直轴转动，质量都为 $m$ 的物块 $A$、$B$ 放在盘上同一条半径上，到轴的距离分别为 $r$、$2r$，两者用刚好拉直的轻绳相连，如图所示。物块与盘间的动摩擦因数都为 $\\mu$，最大静摩擦力等于滑动摩擦力，重力加速度为 $g$。转盘角速度从零缓慢增大，求绳上刚要出现拉力时和两物块刚要滑动时的角速度。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"190\"/><path d=\"M40,110 L280,110 L280,120 L40,120Z\" fill=\"#fff\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"110\" stroke-dasharray=\"4 3\"/><path d=\"M142.3,57 L142,58 L142.3,59 L143.1,60.1 L144.4,61 L146.2,61.9 L148.4,62.6 L151,63.2 L153.8,63.6 L156.9,63.9 L160,64 L163.1,63.9 L166.2,63.6 L169,63.2 L171.6,62.6 L173.8,61.9 L175.6,61\"/><line x1=\"172\" y1=\"62.6\" x2=\"175.9\" y2=\"60.2\" stroke-width=\"1.6\"/><polygon points=\"181,57 176,64.1 172.4,58.3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"186\" y=\"64\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">ω</text><rect x=\"212\" y=\"94\" width=\"16\" height=\"16\" fill=\"#fff\"/><rect x=\"256\" y=\"94\" width=\"16\" height=\"16\" fill=\"#fff\"/><line x1=\"228\" y1=\"102\" x2=\"256\" y2=\"102\"/><text x=\"220\" y=\"86\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"264\" y=\"86\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"152\" y=\"106\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text></svg>",
+     "steps": [
+      "角速度较小时，绳没有拉力，两物块各由静摩擦力提供向心力 $F_f=m\\omega^2r$，$B$ 的半径大，$B$ 的摩擦力先达到最大。",
+      "对 $B$：$\\mu mg=m\\omega_1^2\\cdot2r$，得 $\\omega_1=\\sqrt{\\dfrac{\\mu g}{2r}}$。角速度超过 $\\omega_1$，绳上开始有拉力。",
+      "继续增大，$B$ 的摩擦力保持最大，绳的拉力增大，$A$ 的静摩擦力也增大，直到 $A$ 的摩擦力也达到最大，两物块刚要滑动。",
+      "对 $B$：$F+\\mu mg=m\\omega_2^2\\cdot2r$；对 $A$：$\\mu mg-F=m\\omega_2^2r$。",
+      "两式相加：$2\\mu mg=3m\\omega_2^2r$，得 $\\omega_2=\\sqrt{\\dfrac{2\\mu g}{3r}}$。"
+     ]
+    },
+    {
+     "stem": "母线与竖直轴线夹 $37^\\circ$ 的光滑圆锥体可绕轴线转动，长 $L=0.5\\ \\mathrm{m}$ 的轻绳一端固定在顶点，另一端系质量为 $m$ 的小球，小球靠在锥面上随圆锥一起匀速转动，如图所示。$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求小球刚要离开锥面时的角速度。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><path d=\"M160,30 L55,170 L265,170Z\"/><line x1=\"160\" y1=\"6\" x2=\"160\" y2=\"170\" stroke-dasharray=\"4 3\"/><line x1=\"160\" y1=\"30\" x2=\"222\" y2=\"104\"/><circle cx=\"225\" cy=\"107\" r=\"6\" fill=\"#1d2320\" stroke=\"none\"/><path d=\"M160,80 L163.6,79.9 L167.1,79.5 L170.7,78.9 L174.1,78 L177.5,76.8 L180.8,75.5 L184,73.9 L187.1,72 L190,70\"/><text x=\"166\" y=\"100\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">37°</text><text x=\"204\" y=\"66\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">L</text><text x=\"238\" y=\"108\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">m</text><path d=\"M142.3,17 L142,18 L142.3,19 L143.1,20.1 L144.4,21 L146.2,21.9 L148.4,22.6 L151,23.2 L153.8,23.6 L156.9,23.9 L160,24 L163.1,23.9 L166.2,23.6 L169,23.2 L171.6,22.6 L173.8,21.9 L175.6,21\"/><line x1=\"172\" y1=\"22.6\" x2=\"175.9\" y2=\"20.2\" stroke-width=\"1.6\"/><polygon points=\"181,17 176,24.1 172.4,18.3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"186\" y=\"24\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">ω</text></svg>",
+     "steps": [
+      "角速度较小时，小球受重力、绳的拉力 $F$ 和锥面的支持力 $F_N$。角速度增大，$F_N$ 减小。",
+      "刚要离开锥面时 $F_N=0$，只剩重力和拉力，绳与竖直方向仍为 $37^\\circ$，半径 $r=L\\sin37^\\circ$。",
+      "竖直方向 $F\\cos37^\\circ=mg$，水平方向 $F\\sin37^\\circ=m\\omega^2L\\sin37^\\circ$，相除得 $\\omega^2=\\dfrac{g}{L\\cos37^\\circ}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：小球刚要离开锥面时的角速度为 ____ rad/s",
+      "answer": "5",
+      "verify": "sqrt(10/(0.5*0.8))",
+      "explain": "$\\omega=\\sqrt{\\dfrac{10}{0.5\\times0.8}}\\ \\mathrm{rad/s}=5\\ \\mathrm{rad/s}$，与小球质量无关。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "水平转盘上放着物块 $A$ 和 $B$，质量分别为 $2m$ 和 $m$，到转轴的距离分别为 $r$ 和 $2r$，与盘面间的动摩擦因数相同，最大静摩擦力等于滑动摩擦力。转盘转速从零缓慢增大，则",
+     "choices": [
+      "$A$ 先滑动",
+      "$B$ 先滑动",
+      "$A$、$B$ 同时滑动",
+      "质量未知，无法判断"
+     ],
+     "answer": 1,
+     "explain": "临界时 $\\mu mg=m\\omega^2r$，$\\omega=\\sqrt{\\dfrac{\\mu g}{r}}$，与质量无关，半径大的临界角速度小，$B$ 先滑动。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）质量为 $0.2\\ \\mathrm{kg}$ 的物块放在水平转盘上，到转轴的距离为 $0.25\\ \\mathrm{m}$，与盘面间的动摩擦因数为 $0.4$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$。转盘的角速度从零缓慢增大，下列说法正确的是",
+     "choices": [
+      "角速度为 $3\\ \\mathrm{rad/s}$ 时，物块受到的摩擦力为 $0.8\\ \\mathrm{N}$",
+      "角速度为 $3\\ \\mathrm{rad/s}$ 时，物块受到的摩擦力为 $0.45\\ \\mathrm{N}$",
+      "物块不滑动的最大角速度为 $4\\ \\mathrm{rad/s}$",
+      "换用质量更大的同种材料物块，不滑动的最大角速度会变小"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "最大角速度 $\\sqrt{\\dfrac{\\mu g}{r}}=4\\ \\mathrm{rad/s}$，与质量无关。$3\\ \\mathrm{rad/s}$ 时未滑动，静摩擦力按需要取值：$m\\omega^2r=0.2\\times9\\times0.25\\ \\mathrm{N}=0.45\\ \\mathrm{N}$，不能直接代 $\\mu mg=0.8\\ \\mathrm{N}$。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "游乐场的“旋转圆筒”半径为 $2\\ \\mathrm{m}$，人背靠筒的竖直内壁站立，随筒绕竖直中心轴转动。转速足够大时，把脚下的踏板撤去，人也不会滑下。人与筒壁间的动摩擦因数为 $0.2$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$。圆筒的角速度至少为",
+     "choices": [
+      "$1\\ \\mathrm{rad/s}$",
+      "$2\\ \\mathrm{rad/s}$",
+      "$5\\ \\mathrm{rad/s}$",
+      "$25\\ \\mathrm{rad/s}$"
+     ],
+     "answer": 2,
+     "explain": "筒壁支持力提供向心力 $F_N=m\\omega^2r$，竖直方向静摩擦力平衡重力，$mg\\le\\mu F_N$。所以 $\\omega\\ge\\sqrt{\\dfrac{g}{\\mu r}}=\\sqrt{\\dfrac{10}{0.4}}\\ \\mathrm{rad/s}=5\\ \\mathrm{rad/s}$。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "如图所示，质量为 $0.4\\ \\mathrm{kg}$ 的小球 $C$ 用两根轻绳分别系在竖直杆的 $A$、$B$ 两点，$AC$ 长 $0.5\\ \\mathrm{m}$。小球随杆转动，两绳都拉直时，$AC$、$BC$ 与杆的夹角分别为 $37^\\circ$ 和 $53^\\circ$。$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 杆的角速度从零缓慢增大，绳 $BC$ 恰好拉直而没有拉力时，角速度为 ____ rad/s",
+       "answer": "5",
+       "verify": "sqrt(10*0.75/(0.5*0.6))",
+       "explain": "只有 $AC$ 有拉力：$mg\\tan37^\\circ=m\\omega^2r$，$r=0.5\\sin37^\\circ\\ \\mathrm{m}=0.3\\ \\mathrm{m}$，$\\omega=\\sqrt{\\dfrac{7.5}{0.3}}\\ \\mathrm{rad/s}=5\\ \\mathrm{rad/s}$。",
+       "score": 4
+      },
+      {
+       "type": "choice",
+       "stem": "(2) 当角速度为 $4.8\\ \\mathrm{rad/s}$ 并稳定转动时",
+       "choices": [
+        "$AC$ 与杆的夹角等于 $37^\\circ$，$BC$ 有拉力",
+        "$AC$ 与杆的夹角等于 $37^\\circ$，$BC$ 无拉力",
+        "$AC$ 与杆的夹角大于 $37^\\circ$，$BC$ 有拉力",
+        "$AC$ 与杆的夹角小于 $37^\\circ$，$BC$ 无拉力"
+       ],
+       "answer": 3,
+       "explain": "$4.8<5$，还没到临界，$BC$ 是松的。由 $\\cos\\theta=\\dfrac{g}{\\omega^2L}\\approx0.87$，夹角约 $30^\\circ$，小于 $37^\\circ$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 当角速度为 $10\\ \\mathrm{rad/s}$ 时，绳 $BC$ 的拉力为 ____ N",
+       "answer": "7.2",
+       "verify": "0.8*(0.4*10^2*0.3)-0.6*(0.4*10)",
+       "explain": "$10>5$，两绳都有拉力。竖直：$0.8F_1=mg+0.6F_2$；水平：$0.6F_1+0.8F_2=m\\omega^2r=12\\ \\mathrm{N}$。解得 $F_1=10.4\\ \\mathrm{N}$，$F_2=7.2\\ \\mathrm{N}$。",
+       "score": 5
+      }
+     ],
+     "explain": "先求临界角速度，再判断题目所给角速度落在哪一段，最后列方程。",
+     "svg": "<svg viewBox=\"0 0 320 210\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"80\" y1=\"12\" x2=\"80\" y2=\"200\"/><circle cx=\"80\" cy=\"25\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"80\" cy=\"187.5\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"80\" y1=\"25\" x2=\"158\" y2=\"129\"/><line x1=\"80\" y1=\"187.5\" x2=\"158\" y2=\"129\"/><circle cx=\"158\" cy=\"129\" r=\"5.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"72\" y=\"30\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">A</text><text x=\"72\" y=\"192\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">B</text><text x=\"168\" y=\"134\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">C</text><path d=\"M80,59 L82.4,58.9 L84.8,58.7 L87.2,58.2 L89.6,57.6 L91.9,56.8 L94.2,55.9 L96.3,54.8 L98.4,53.6 L100.4,52.2\"/><text x=\"86\" y=\"74\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">37°</text><path d=\"M100.8,171.9 L99.6,170.4 L98.4,169.1 L97,167.8 L95.6,166.7 L94,165.6 L92.4,164.7 L90.8,163.8 L89.1,163.1 L87.3,162.5 L85.5,162.1 L83.7,161.8 L81.9,161.6 L80,161.5\"/><text x=\"84\" y=\"156\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">53°</text><text x=\"126\" y=\"72\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">0.5 m</text><line x1=\"80\" y1=\"129\" x2=\"152\" y2=\"129\" stroke-dasharray=\"4 3\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图所示，物块 $A$、$B$ 放在水平转盘同一直径的两侧，质量都为 $1\\ \\mathrm{kg}$，到转轴 $O$ 的距离分别为 $0.15\\ \\mathrm{m}$ 和 $0.25\\ \\mathrm{m}$，用刚好拉直的轻绳沿直径相连。两物块与盘面间的动摩擦因数都为 $0.4$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$。转盘的角速度从零缓慢增大。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 绳上刚要出现拉力时，转盘的角速度为 ____ rad/s",
+       "answer": "4",
+       "verify": "sqrt(0.4*10/0.25)",
+       "explain": "$B$ 的半径大，静摩擦力先达到最大：$\\mu mg=m\\omega_1^2r_B$，$\\omega_1=\\sqrt{\\dfrac{4}{0.25}}\\ \\mathrm{rad/s}=4\\ \\mathrm{rad/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) $A$ 所受摩擦力恰好为零时，转盘的角速度为 ____ rad/s（可以用根号表示）",
+       "answer": "2*sqrt(10)",
+       "verify": "sqrt(0.4*10/(0.25-0.15))",
+       "explain": "此时 $A$ 只靠绳的拉力：$F=m\\omega_2^2r_A$；$B$：$F+\\mu mg=m\\omega_2^2r_B$。相减得 $\\omega_2^2=\\dfrac{\\mu g}{r_B-r_A}=40$，$\\omega_2=2\\sqrt{10}\\ \\mathrm{rad/s}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 两物块刚要相对转盘滑动时，转盘的角速度为 ____ rad/s（可以用根号表示）",
+       "answer": "4*sqrt(5)",
+       "verify": "sqrt(2*0.4*10/(0.25-0.15))",
+       "explain": "$B$ 要向外滑，拉着 $A$ 向轴靠近，所以 $A$ 所受摩擦力背向圆心并达到最大：$F-\\mu mg=m\\omega_3^2r_A$；$B$：$F+\\mu mg=m\\omega_3^2r_B$。相减得 $\\omega_3^2=\\dfrac{2\\mu g}{r_B-r_A}=80$，$\\omega_3=4\\sqrt5\\ \\mathrm{rad/s}$。",
+       "score": 5
+      }
+     ],
+     "explain": "$A$ 的摩擦力先指向圆心，减为零后反向，这是两物块分居轴两侧与同侧的区别。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"190\"/><path d=\"M40,110 L280,110 L280,120 L40,120Z\" fill=\"#fff\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"110\" stroke-dasharray=\"4 3\"/><path d=\"M142.3,57 L142,58 L142.3,59 L143.1,60.1 L144.4,61 L146.2,61.9 L148.4,62.6 L151,63.2 L153.8,63.6 L156.9,63.9 L160,64 L163.1,63.9 L166.2,63.6 L169,63.2 L171.6,62.6 L173.8,61.9 L175.6,61\"/><line x1=\"172\" y1=\"62.6\" x2=\"175.9\" y2=\"60.2\" stroke-width=\"1.6\"/><polygon points=\"181,57 176,64.1 172.4,58.3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"186\" y=\"64\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">ω</text><rect x=\"90\" y=\"94\" width=\"16\" height=\"16\" fill=\"#fff\"/><rect x=\"252\" y=\"94\" width=\"16\" height=\"16\" fill=\"#fff\"/><line x1=\"106\" y1=\"102\" x2=\"252\" y2=\"102\"/><text x=\"98\" y=\"86\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"260\" y=\"86\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">B</text><text x=\"152\" y=\"90\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text><line x1=\"104\" y1=\"140\" x2=\"154\" y2=\"140\" stroke-width=\"1.6\"/><polygon points=\"160,140 152,143.4 152,136.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"98,140 106,136.6 106,143.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"126\" y=\"158\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-size=\"12\">0.15 m</text><line x1=\"166\" y1=\"140\" x2=\"254\" y2=\"140\" stroke-width=\"1.6\"/><polygon points=\"260,140 252,143.4 252,136.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"160,140 168,136.6 168,143.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"214\" y=\"158\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-size=\"12\">0.25 m</text></svg>"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "如图所示，倾角为 $37^\\circ$ 的圆盘绕过盘心 $O$ 且垂直于盘面的轴匀速转动，小物块 $P$ 放在盘面上距 $O$ 点 $0.3\\ \\mathrm{m}$ 处，与盘面间的动摩擦因数为 $0.9$，最大静摩擦力等于滑动摩擦力，$g$ 取 $10\\ \\mathrm{m/s^2}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。要使物块始终随盘转动而不滑动，角速度最大为",
+     "choices": [
+      "$2\\ \\mathrm{rad/s}$",
+      "$2\\sqrt5\\ \\mathrm{rad/s}$",
+      "$2\\sqrt6\\ \\mathrm{rad/s}$",
+      "$2\\sqrt{11}\\ \\mathrm{rad/s}$"
+     ],
+     "answer": 0,
+     "explain": "最低点最容易滑动，此处圆心在沿盘面向上的方向：$\\mu mg\\cos37^\\circ-mg\\sin37^\\circ=m\\omega^2r$，即 $7.2-6=0.3\\omega^2$，$\\omega=2\\ \\mathrm{rad/s}$。最高点重力的分力指向圆心，反而有利于提供向心力。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"40\" y1=\"180\" x2=\"290\" y2=\"180\"/><path d=\"M80,180 L79.9,177.1 L79.6,174.3 L79.1,171.5 L78.4,168.7 L77.5,166 L76.4,163.3 L75.1,160.8 L73.6,158.3 L72,156\"/><text x=\"86\" y=\"174\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">37°</text><line x1=\"40\" y1=\"180\" x2=\"240\" y2=\"30\"/><path d=\"M220.4,44.7 L220,43.5 L218.9,42.9 L217,43 L214.3,43.6 L211,44.8 L207,46.6 L202.3,48.9 L197.1,51.8 L191.4,55.1 L185.2,59 L178.6,63.2 L171.8,67.9 L164.6,72.8 L157.4,78.1 L150,83.5 L142.6,89.1 L135.4,94.8 L128.2,100.5 L121.4,106.2 L114.8,111.8 L108.6,117.2 L102.9,122.4 L97.7,127.4 L93,132 L89,136.2 L85.7,140 L83,143.4 L81.1,146.2 L80,148.5 L79.6,150.3 L80,151.5 L81.1,152.1 L83,152 L85.7,151.4 L89,150.2 L93,148.4 L97.7,146.1 L102.9,143.2 L108.6,139.9 L114.8,136 L121.4,131.8 L128.2,127.1 L135.4,122.2 L142.6,116.9 L150,111.5 L157.4,105.9 L164.6,100.2 L171.8,94.5 L178.6,88.8 L185.2,83.2 L191.4,77.8 L197.1,72.6 L202.3,67.6 L207,63 L211,58.8 L214.3,55 L217,51.6 L218.9,48.8 L220,46.5Z\" fill=\"#fff\"/><circle cx=\"150\" cy=\"97.5\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"150\" y1=\"97.5\" x2=\"114\" y2=\"49.5\" stroke-dasharray=\"4 3\"/><text x=\"156\" y=\"92\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">O</text><circle cx=\"102\" cy=\"133.5\" r=\"4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"96\" y=\"124\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">P</text></svg>"
+    }
+   ]
+  },
+  {
+   "id": "phab06t02",
+   "title": "竖直面内圆周运动：绳和杆模型",
+   "band": 1,
+   "prereq": [
+    "phab06p04"
+   ],
+   "keywords": [
+    "竖直平面圆周运动 绳模型 杆模型",
+    "竖直面圆周 最高点 临界速度",
+    "圆周运动与平抛结合"
+   ],
+   "method": {
+    "name": "先分清最高点能不能提供向上的力，再在最高点、最低点沿半径方向列式",
+    "steps": [
+     "判断模型：绳、轨道内侧只能提供指向圆心的力；杆、圆管既能拉也能撑",
+     "写最高点临界条件：绳模型恰好通过时弹力为零，$mg=m\\dfrac{v^2}{r}$，$v=\\sqrt{gr}$；杆模型恰好通过时 $v=0$",
+     "最高点取竖直向下为正列式：$mg+F=m\\dfrac{v^2}{r}$，$F$ 为正说明弹力向下，为负说明弹力向上",
+     "最低点取竖直向上为正列式：$F-mg=m\\dfrac{v^2}{r}$",
+     "绳断或离开轨道后改用平抛规律，衔接的量是分离时的速度"
+    ]
+   },
+   "norm": "写明研究的是哪个位置（“在最高点，由牛顿第二定律”），设好弹力方向再列式；求对轨道或对绳的力时，最后要写“由牛顿第三定律”。",
+   "examples": [
+    {
+     "stem": "用长绳系着盛水的小桶，在竖直平面内做圆周运动，水的质量为 $0.2\\ \\mathrm{kg}$，水面到圆心的距离按 $0.9\\ \\mathrm{m}$ 计算，如图所示。$g$ 取 $10\\ \\mathrm{m/s^2}$。求水在最高点不流出的最小速度，以及桶在最高点速度为 $6\\ \\mathrm{m/s}$ 时水对桶底的压力。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"160\" cy=\"105\" r=\"78\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"105\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"170\" y=\"110\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">O</text><line x1=\"160\" y1=\"105\" x2=\"160\" y2=\"45\"/><path d=\"M146,45 L149,20 L171,20 L174,45\"/><line x1=\"178\" y1=\"30\" x2=\"216\" y2=\"30\" stroke-width=\"1.6\"/><polygon points=\"222,30 214,33.4 214,26.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"228\" y=\"34\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"147.8\" y1=\"30\" x2=\"172.2\" y2=\"30\"/></svg>",
+     "steps": [
+      "桶底只能对水施加向下（指向圆心）的力，不能向上托，属于绳模型。",
+      "恰好不流出时，桶底对水的力为零，重力提供向心力：$mg=m\\dfrac{v_0^2}{r}$，$v_0=\\sqrt{gr}=3\\ \\mathrm{m/s}$。",
+      "速度为 $6\\ \\mathrm{m/s}$ 时，$6>3$，桶底对水有向下的弹力：$mg+F_N=m\\dfrac{v^2}{r}$。",
+      "$F_N=0.2\\times\\dfrac{36}{0.9}\\ \\mathrm{N}-2\\ \\mathrm{N}=6\\ \\mathrm{N}$。由牛顿第三定律，水对桶底的压力为 $6\\ \\mathrm{N}$，竖直向上。"
+     ]
+    },
+    {
+     "stem": "长 $0.4\\ \\mathrm{m}$ 的轻杆一端固定在转轴 $O$ 上，另一端连着质量 $0.5\\ \\mathrm{kg}$ 的小球，在竖直平面内做圆周运动。小球通过最高点时速度为 $1\\ \\mathrm{m/s}$，如图所示，$g$ 取 $10\\ \\mathrm{m/s^2}$。求此时杆对小球的作用力。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"160\" cy=\"110\" r=\"80\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"110\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"170\" y=\"116\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">O</text><line x1=\"160\" y1=\"110\" x2=\"160\" y2=\"38\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"30\" r=\"8\" fill=\"#fff\"/><line x1=\"170\" y1=\"30\" x2=\"208\" y2=\"30\" stroke-width=\"1.6\"/><polygon points=\"214,30 206,33.4 206,26.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"220\" y=\"34\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"160\" y1=\"110\" x2=\"160\" y2=\"110\"/></svg>",
+     "steps": [
+      "先求弹力为零的速度：$\\sqrt{gr}=\\sqrt{10\\times0.4}\\ \\mathrm{m/s}=2\\ \\mathrm{m/s}$。",
+      "实际速度 $1\\ \\mathrm{m/s}<2\\ \\mathrm{m/s}$，重力大于所需的向心力，杆对球的力向上，设为 $F$。",
+      "在最高点，沿半径向下的合力提供向心力：$mg-F=m\\dfrac{v^2}{r}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：杆对小球竖直向上的支持力为 ____ N",
+      "answer": "3.75",
+      "verify": "0.5*10-0.5*1^2/0.4",
+      "explain": "$F=mg-m\\dfrac{v^2}{r}=5\\ \\mathrm{N}-1.25\\ \\mathrm{N}=3.75\\ \\mathrm{N}$。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "长 $0.4\\ \\mathrm{m}$ 的轻绳和轻杆各系一个小球，分别在竖直平面内绕另一端做完整的圆周运动，$g$ 取 $10\\ \\mathrm{m/s^2}$。绳系的球和杆连的球在最高点的最小速度分别为",
+     "choices": [
+      "$2\\ \\mathrm{m/s}$ 和 $2\\ \\mathrm{m/s}$",
+      "$0$ 和 $2\\ \\mathrm{m/s}$",
+      "$2\\ \\mathrm{m/s}$ 和 $0$",
+      "$0$ 和 $0$"
+     ],
+     "answer": 2,
+     "explain": "绳只能拉，最高点至少由重力提供向心力，$v=\\sqrt{gr}=2\\ \\mathrm{m/s}$。杆能向上支撑，速度可以减小到零。"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）内壁光滑的圆形细管固定在竖直平面内，圆心到管中心线的距离为 $R$，质量为 $m$ 的小球在管内做圆周运动，直径略小于管的内径，重力加速度为 $g$。下列说法正确的是",
+     "choices": [
+      "小球能通过最高点的最小速度为 $\\sqrt{gR}$",
+      "小球以 $\\sqrt{\\dfrac{gR}{2}}$ 通过最高点时，内侧管壁对它有向上的弹力",
+      "小球在圆心以下的管中运动时，外侧管壁对它一定有弹力",
+      "小球在圆心以上的管中运动时，内侧管壁对它一定有弹力"
+     ],
+     "answer": [
+      1,
+      2
+     ],
+     "explain": "管内侧能向上托，最小速度为零。速度为 $\\sqrt{gR/2}$ 时，$mg-F=\\dfrac12mg$，$F=\\dfrac12mg$ 向上，由内侧管壁提供。圆心以下重力有背离圆心的分量，必须由外侧管壁指向圆心的弹力提供向心力。圆心以上速度较大时，弹力来自外侧管壁。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "轻杆一端固定在 $O$ 点，另一端连着小球，小球在竖直平面内做圆周运动。小球通过最高点时，杆对小球弹力的大小 $F$ 与速度平方 $v^2$ 的关系如图所示，$g$ 取 $10\\ \\mathrm{m/s^2}$。当小球以 $v^2=10\\ \\mathrm{m^2/s^2}$ 通过最高点时，杆对小球的弹力",
+     "choices": [
+      "大小为 $4\\ \\mathrm{N}$，方向竖直向上",
+      "大小为 $4\\ \\mathrm{N}$，方向竖直向下",
+      "大小为 $8\\ \\mathrm{N}$，方向竖直向上",
+      "大小为 $8\\ \\mathrm{N}$，方向竖直向下"
+     ],
+     "answer": 1,
+     "explain": "$v=0$ 时 $F=mg=4\\ \\mathrm{N}$，$m=0.4\\ \\mathrm{kg}$。$F=0$ 时 $v^2=gr=5$，$r=0.5\\ \\mathrm{m}$。$v^2=10$ 时 $mg+F=m\\dfrac{v^2}{r}=8\\ \\mathrm{N}$，$F=4\\ \\mathrm{N}$，方向向下。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"50\" y1=\"165\" x2=\"274\" y2=\"165\" stroke-width=\"1.6\"/><polygon points=\"280,165 272,168.4 272,161.6\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"31\" stroke-width=\"1.6\"/><polygon points=\"50,25 53.4,33 46.6,33\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"278\" y=\"182\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\">v²/(m²·s⁻²)</text><text x=\"56\" y=\"33\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\">F/N</text><text x=\"45\" y=\"179\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text><line x1=\"50\" y1=\"65\" x2=\"150\" y2=\"165\"/><line x1=\"150\" y1=\"165\" x2=\"230\" y2=\"85\"/><text x=\"44\" y=\"70\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\">4</text><text x=\"150\" y=\"182\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\">5</text></svg>"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "手握轻绳的一端，使另一端质量为 $0.5\\ \\mathrm{kg}$ 的小球绕手（$O$ 点，位置不动）在竖直平面内做圆周运动，绳长 $0.8\\ \\mathrm{m}$。小球某次运动到最低点时速度为 $4\\ \\mathrm{m/s}$，绳恰好被拉断，此时小球离地 $1.25\\ \\mathrm{m}$，如图所示。不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 绳能承受的最大拉力为 ____ N",
+       "answer": "15",
+       "verify": "0.5*10+0.5*4^2/0.8",
+       "explain": "最低点 $F-mg=m\\dfrac{v^2}{L}$，$F=5\\ \\mathrm{N}+0.5\\times20\\ \\mathrm{N}=15\\ \\mathrm{N}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 小球落地点到 $O$ 点正下方的水平距离为 ____ m",
+       "answer": "2",
+       "verify": "4*sqrt(2*1.25/10)",
+       "explain": "绳断后平抛：$t=\\sqrt{\\dfrac{2\\times1.25}{10}}\\ \\mathrm{s}=0.5\\ \\mathrm{s}$，$x=4\\times0.5\\ \\mathrm{m}=2\\ \\mathrm{m}$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若换用同种材料、不同长度的绳，手的位置不变，每次都使绳在小球到最低点时恰好拉断。要使小球落地的水平距离最大，绳长应为 ____ m",
+       "answer": "1.025",
+       "verify": "(0.8+1.25)/2",
+       "explain": "最大拉力不变，$\\dfrac{v^2}{L}=20\\ \\mathrm{m/s^2}$，$v=\\sqrt{20L}$。手离地 $2.05\\ \\mathrm{m}$，下落 $2.05-L$，$x=vt=\\sqrt{20L}\\cdot\\sqrt{\\dfrac{2.05-L}{5}}=2\\sqrt{L(2.05-L)}$。两因子之和为定值，$L=\\dfrac{2.05}{2}\\ \\mathrm{m}=1.025\\ \\mathrm{m}$ 时最大。",
+       "score": 5
+      }
+     ],
+     "explain": "绳断的一瞬间，圆周运动结束、平抛开始，速度是连接两段的桥。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"20\" y1=\"185\" x2=\"310\" y2=\"185\"/><g stroke-width=\"1\"><line x1=\"20\" y1=\"191\" x2=\"26\" y2=\"185\"/><line x1=\"30\" y1=\"191\" x2=\"36\" y2=\"185\"/><line x1=\"40\" y1=\"191\" x2=\"46\" y2=\"185\"/><line x1=\"50\" y1=\"191\" x2=\"56\" y2=\"185\"/><line x1=\"60\" y1=\"191\" x2=\"66\" y2=\"185\"/><line x1=\"70\" y1=\"191\" x2=\"76\" y2=\"185\"/><line x1=\"80\" y1=\"191\" x2=\"86\" y2=\"185\"/><line x1=\"90\" y1=\"191\" x2=\"96\" y2=\"185\"/><line x1=\"100\" y1=\"191\" x2=\"106\" y2=\"185\"/><line x1=\"110\" y1=\"191\" x2=\"116\" y2=\"185\"/><line x1=\"120\" y1=\"191\" x2=\"126\" y2=\"185\"/><line x1=\"130\" y1=\"191\" x2=\"136\" y2=\"185\"/><line x1=\"140\" y1=\"191\" x2=\"146\" y2=\"185\"/><line x1=\"150\" y1=\"191\" x2=\"156\" y2=\"185\"/><line x1=\"160\" y1=\"191\" x2=\"166\" y2=\"185\"/><line x1=\"170\" y1=\"191\" x2=\"176\" y2=\"185\"/><line x1=\"180\" y1=\"191\" x2=\"186\" y2=\"185\"/><line x1=\"190\" y1=\"191\" x2=\"196\" y2=\"185\"/><line x1=\"200\" y1=\"191\" x2=\"206\" y2=\"185\"/><line x1=\"210\" y1=\"191\" x2=\"216\" y2=\"185\"/><line x1=\"220\" y1=\"191\" x2=\"226\" y2=\"185\"/><line x1=\"230\" y1=\"191\" x2=\"236\" y2=\"185\"/><line x1=\"240\" y1=\"191\" x2=\"246\" y2=\"185\"/><line x1=\"250\" y1=\"191\" x2=\"256\" y2=\"185\"/><line x1=\"260\" y1=\"191\" x2=\"266\" y2=\"185\"/><line x1=\"270\" y1=\"191\" x2=\"276\" y2=\"185\"/><line x1=\"280\" y1=\"191\" x2=\"286\" y2=\"185\"/><line x1=\"290\" y1=\"191\" x2=\"296\" y2=\"185\"/><line x1=\"300\" y1=\"191\" x2=\"306\" y2=\"185\"/></g><circle cx=\"90\" cy=\"21\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"82\" y=\"26\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">O</text><line x1=\"90\" y1=\"21\" x2=\"90\" y2=\"85\"/><circle cx=\"90\" cy=\"85\" r=\"4.5\" fill=\"#1d2320\" stroke=\"none\"/><path d=\"M26,21 L26.2,25.5 L26.6,30 L27.4,34.5 L28.5,38.8 L30,43.1 L31.7,47.3 L33.7,51.4 L36,55.3 L38.5,59 L41.3,62.5 L44.4,65.9 L47.7,69 L51.1,71.9 L54.8,74.5 L58.7,76.8 L62.7,78.9 L66.9,80.7 L71.1,82.2 L75.5,83.3 L79.9,84.2 L84.4,84.8 L88.9,85 L93.5,84.9 L98,84.5 L102.4,83.8 L106.8,82.7 L111.1,81.4 L115.3,79.8 L119.4,77.8 L123.4,75.6 L127.1,73.1 L130.7,70.4 L134.1,67.4 L137.3,64.1 L140.2,60.7 L142.9,57.1 L145.3,53.2 L147.4,49.2 L149.3,45.1 L150.8,40.9 L152.1,36.5 L153,32.1\" stroke-dasharray=\"4 3\"/><line x1=\"96\" y1=\"85\" x2=\"128\" y2=\"85\" stroke-width=\"1.6\"/><polygon points=\"134,85 126,88.4 126,81.6\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"138\" y=\"82\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">v</text><path d=\"M90,85 L96.7,85.2 L103.3,85.7 L110,86.6 L116.7,87.8 L123.3,89.3 L130,91.2 L136.7,93.5 L143.3,96.1 L150,99.1 L156.7,102.4 L163.3,106 L170,110 L176.7,114.3 L183.3,119 L190,124.1 L196.7,129.4 L203.3,135.2 L210,141.2 L216.7,147.7 L223.3,154.4 L230,161.6 L236.7,169 L243.3,176.8 L250,185\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"91\" x2=\"60\" y2=\"179\" stroke-width=\"1.6\"/><polygon points=\"60,185 56.6,177 63.4,177\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"60,85 63.4,93 56.6,93\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"66\" y=\"150\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-size=\"12\">1.25 m</text><line x1=\"56\" y1=\"85\" x2=\"84\" y2=\"85\" stroke-dasharray=\"4 3\"/><text x=\"98\" y=\"56\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-size=\"12\">0.8 m</text></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图所示，半径为 $0.4\\ \\mathrm{m}$ 的光滑半圆形轨道竖直固定，最低点 $B$ 与水平地面相切，$C$ 为最高点。小球从 $B$ 点进入轨道内侧，沿轨道运动到 $C$ 点后水平飞出，落在水平地面上。不计空气阻力，$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 小球能沿轨道通过 $C$ 点的最小速度为 ____ m/s",
+       "answer": "2",
+       "verify": "sqrt(10*0.4)",
+       "explain": "轨道只能对球施加指向圆心（向下）的力，恰好通过时 $mg=m\\dfrac{v^2}{R}$，$v=\\sqrt{gR}=2\\ \\mathrm{m/s}$。",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 小球从 $C$ 点飞出后，落地点到 $B$ 点的最小距离为 ____ m",
+       "answer": "0.8",
+       "verify": "sqrt(10*0.4)*sqrt(4*0.4/10)",
+       "explain": "下落高度 $2R=0.8\\ \\mathrm{m}$，$t=\\sqrt{\\dfrac{4R}{g}}=0.4\\ \\mathrm{s}$，$x=2\\times0.4\\ \\mathrm{m}=0.8\\ \\mathrm{m}$，正好等于 $2R$。",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若小球通过 $C$ 点时对轨道的压力等于自身重力的 $3$ 倍，落地点到 $B$ 点的距离为 ____ m",
+       "answer": "1.6",
+       "verify": "sqrt(4*10*0.4)*sqrt(4*0.4/10)",
+       "explain": "$mg+3mg=m\\dfrac{v^2}{R}$，$v=\\sqrt{4gR}=4\\ \\mathrm{m/s}$，下落时间不变，$x=4\\times0.4\\ \\mathrm{m}=1.6\\ \\mathrm{m}$。",
+       "score": 5
+      }
+     ],
+     "explain": "最高点用牛顿第二定律求速度，之后用平抛求落点，两段共用 $C$ 点的速度。",
+     "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"20\" y1=\"180\" x2=\"310\" y2=\"180\"/><g stroke-width=\"1\"><line x1=\"20\" y1=\"186\" x2=\"26\" y2=\"180\"/><line x1=\"30\" y1=\"186\" x2=\"36\" y2=\"180\"/><line x1=\"40\" y1=\"186\" x2=\"46\" y2=\"180\"/><line x1=\"50\" y1=\"186\" x2=\"56\" y2=\"180\"/><line x1=\"60\" y1=\"186\" x2=\"66\" y2=\"180\"/><line x1=\"70\" y1=\"186\" x2=\"76\" y2=\"180\"/><line x1=\"80\" y1=\"186\" x2=\"86\" y2=\"180\"/><line x1=\"90\" y1=\"186\" x2=\"96\" y2=\"180\"/><line x1=\"100\" y1=\"186\" x2=\"106\" y2=\"180\"/><line x1=\"110\" y1=\"186\" x2=\"116\" y2=\"180\"/><line x1=\"120\" y1=\"186\" x2=\"126\" y2=\"180\"/><line x1=\"130\" y1=\"186\" x2=\"136\" y2=\"180\"/><line x1=\"140\" y1=\"186\" x2=\"146\" y2=\"180\"/><line x1=\"150\" y1=\"186\" x2=\"156\" y2=\"180\"/><line x1=\"160\" y1=\"186\" x2=\"166\" y2=\"180\"/><line x1=\"170\" y1=\"186\" x2=\"176\" y2=\"180\"/><line x1=\"180\" y1=\"186\" x2=\"186\" y2=\"180\"/><line x1=\"190\" y1=\"186\" x2=\"196\" y2=\"180\"/><line x1=\"200\" y1=\"186\" x2=\"206\" y2=\"180\"/><line x1=\"210\" y1=\"186\" x2=\"216\" y2=\"180\"/><line x1=\"220\" y1=\"186\" x2=\"226\" y2=\"180\"/><line x1=\"230\" y1=\"186\" x2=\"236\" y2=\"180\"/><line x1=\"240\" y1=\"186\" x2=\"246\" y2=\"180\"/><line x1=\"250\" y1=\"186\" x2=\"256\" y2=\"180\"/><line x1=\"260\" y1=\"186\" x2=\"266\" y2=\"180\"/><line x1=\"270\" y1=\"186\" x2=\"276\" y2=\"180\"/><line x1=\"280\" y1=\"186\" x2=\"286\" y2=\"180\"/><line x1=\"290\" y1=\"186\" x2=\"296\" y2=\"180\"/><line x1=\"300\" y1=\"186\" x2=\"306\" y2=\"180\"/></g><path d=\"M230,180 L234.9,179.8 L239.7,179.3 L244.6,178.5 L249.3,177.3 L253.9,175.8 L258.5,173.9 L262.9,171.8 L267.1,169.4 L271.1,166.6 L275,163.6 L278.6,160.4 L282,156.8 L285.2,153.1 L288,149.1 L290.6,145 L292.9,140.7 L294.9,136.2 L296.6,131.6 L297.9,126.9 L298.9,122.2 L299.6,117.3 L300,112.4 L300,107.6 L299.6,102.7 L298.9,97.8 L297.9,93.1 L296.6,88.4 L294.9,83.8 L292.9,79.3 L290.6,75 L288,70.9 L285.2,66.9 L282,63.2 L278.6,59.6 L275,56.4 L271.1,53.4 L267.1,50.6 L262.9,48.2 L258.5,46.1 L253.9,44.2 L249.3,42.7 L244.6,41.5 L239.7,40.7 L234.9,40.2 L230,40\"/><circle cx=\"230\" cy=\"180\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"230\" y=\"197\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">B</text><circle cx=\"230\" cy=\"40\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"236\" y=\"32\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">C</text><circle cx=\"230\" cy=\"110\" r=\"2.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"238\" y=\"114\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">O</text><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"180\" stroke-dasharray=\"4 3\"/><path d=\"M230,40 L224.2,40.2 L218.3,41 L212.5,42.2 L206.7,43.9 L200.8,46.1 L195,48.8 L189.2,51.9 L183.3,55.6 L177.5,59.7 L171.7,64.3 L165.8,69.4 L160,75 L154.2,81.1 L148.3,87.6 L142.5,94.7 L136.7,102.2 L130.8,110.2 L125,118.8 L119.2,127.7 L113.3,137.2 L107.5,147.2 L101.7,157.6 L95.8,168.6 L90,180\" stroke-dasharray=\"4 3\"/><line x1=\"224\" y1=\"40\" x2=\"190\" y2=\"40\" stroke-width=\"1.6\"/><polygon points=\"184,40 192,36.6 192,43.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"176\" y=\"36\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">v</text></svg>"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "如图所示，质量为 $m$ 的小球用两根长都为 $5l$ 的轻绳系在水平轴上相距 $6l$ 的 $A$、$B$ 两点，两绳拉直，小球绕 $AB$ 轴在竖直平面内做圆周运动。小球以速率 $v$ 通过最高点时，两绳的拉力恰好都为零。重力加速度为 $g$。小球以速率 $3v$ 通过最高点时，每根绳的拉力大小为",
+     "choices": [
+      "$\\dfrac{5}{2}mg$",
+      "$4mg$",
+      "$5mg$",
+      "$8mg$"
+     ],
+     "answer": 2,
+     "explain": "圆周半径 $r=\\sqrt{(5l)^2-(3l)^2}=4l$，绳与半径方向夹角的余弦为 $\\dfrac45$。速率 $v$ 时 $mg=m\\dfrac{v^2}{r}$；速率 $3v$ 时 $2F\\cdot\\dfrac45+mg=9m\\dfrac{v^2}{r}=9mg$，解得 $F=5mg$。",
+     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\" font-size=\"14\"><line x1=\"60\" y1=\"150\" x2=\"260\" y2=\"150\" stroke-dasharray=\"4 3\"/><circle cx=\"100\" cy=\"150\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><circle cx=\"220\" cy=\"150\" r=\"3\" fill=\"#1d2320\" stroke=\"none\"/><line x1=\"100\" y1=\"150\" x2=\"160\" y2=\"70\"/><line x1=\"220\" y1=\"150\" x2=\"160\" y2=\"70\"/><circle cx=\"160\" cy=\"70\" r=\"5.5\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"96\" y=\"170\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">A</text><text x=\"224\" y=\"170\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">B</text><line x1=\"106\" y1=\"182\" x2=\"214\" y2=\"182\" stroke-width=\"1.6\"/><polygon points=\"220,182 212,185.4 212,178.6\" fill=\"#1d2320\" stroke=\"none\"/><polygon points=\"100,182 108,178.6 108,185.4\" fill=\"#1d2320\" stroke=\"none\"/><text x=\"160\" y=\"176\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"middle\" font-style=\"italic\">6l</text><text x=\"120\" y=\"104\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"end\" font-style=\"italic\">5l</text><text x=\"200\" y=\"104\" fill=\"#1d2320\" stroke=\"none\" text-anchor=\"start\" font-style=\"italic\">5l</text></svg>"
+    }
+   ]
+  }
+ ]
+}

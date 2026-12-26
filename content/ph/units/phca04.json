@@ -1,0 +1,2377 @@
+{
+ "unit": "phca04",
+ "points": [
+  {
+   "id": "phca04p01",
+   "title": "光的折射",
+   "prereq": [],
+   "keywords": [
+    "光的折射 折射定律",
+    "折射率 高中物理",
+    "折射率 光速 计算"
+   ],
+   "lesson": "光斜射到两种介质的界面上，一部分折回，一部分拐个弯进入另一种介质，这就是**折射**。水杯里的筷子像折断、池水看着浅，都是它造成的。\n\n**折射定律**：入射光线、折射光线和法线在同一平面内，两条光线分居法线两侧；入射角的正弦与折射角的正弦成正比。\n\n**折射率**：光从真空（空气）射入介质时\n$$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=\\dfrac{c}{v}$$\n$\\theta_1$ 是真空中光线与法线的夹角，$\\theta_2$ 是介质中的夹角，$c=3.0\\times10^8\\ \\mathrm{m/s}$，$v$ 是光在介质中的速度。$n$ 没有单位，总大于 1，由介质和光的颜色决定，与入射角无关。\n\n光进入介质后**频率不变**，速度变小，波长也变小：$\\lambda=\\dfrac{\\lambda_0}{n}$。光路是**可逆**的：反着射回去，走的还是原路。\n\n**例** 一束光从空气射入玻璃，入射角 $45^\\circ$，折射角 $30^\\circ$。求折射率和光在玻璃中的速度。\n解：$n=\\dfrac{\\sin45^\\circ}{\\sin30^\\circ}=\\sqrt2\\approx1.41$。\n$v=\\dfrac{c}{n}=\\dfrac{3.0\\times10^8}{1.41}\\ \\mathrm{m/s}\\approx2.1\\times10^8\\ \\mathrm{m/s}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：入射角变，比值不变",
+     "body": "拖动入射光线，改变入射角。你会看到折射光线也跟着转，但总比入射光线更靠近法线。记下几组角度：入射角 $30^\\circ$、$45^\\circ$、$60^\\circ$ 时，折射角约是 $19.5^\\circ$、$28.1^\\circ$、$35.3^\\circ$。角度之比一直在变，正弦之比却始终是 1.5，因为这个比值就是光在两种介质中的速度之比，只看介质，不看你怎么射。再把入射角拖到 $0$，光不拐弯，但速度照样变小。结论：$\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=n$ 是定值，折射率是介质的性质。",
+     "explore": {
+      "kind": "refract",
+      "n1": 1,
+      "n2": 1.5,
+      "deg": 40
+     },
+     "check": {
+      "type": "choice",
+      "stem": "把入射角从 $30^\\circ$ 增大到 $60^\\circ$，这块玻璃的折射率",
+      "choices": [
+       "不变",
+       "变大",
+       "变小",
+       "先变大后变小"
+      ],
+      "answer": 0,
+      "explain": "折射率由介质和光的颜色决定，与入射角无关。变的是折射角。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：谁除以谁",
+     "body": "题目：光从水射向空气，水中光线与法线成 $30^\\circ$，空气中光线与法线成 $42^\\circ$，求水的折射率。\n\n错误解法：“入射角的正弦除以折射角的正弦”，$n=\\dfrac{\\sin30^\\circ}{\\sin42^\\circ}\\approx0.75$。\n\n先找错：算出来小于 1，而任何介质的折射率都大于 1，一定反了。$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$ 里的 $\\theta_1$ 指的是**真空（空气）中**的那个角，不是“入射角”三个字。正确：$n=\\dfrac{\\sin42^\\circ}{\\sin30^\\circ}\\approx1.34$。\n\n避免办法：别管光往哪边走，永远用“空气中的角”除以“介质中的角”，空气中的角总是大的那个。",
+     "check": {
+      "type": "fill",
+      "stem": "光从某透明液体射向空气，液体中光线与法线成 $30^\\circ$，空气中光线与法线成 $45^\\circ$。液体的折射率为 ____（可保留根号）",
+      "answer": "sqrt(2)",
+      "verify": "sin(45 deg)/sin(30 deg)",
+      "explain": "空气中的角作分子：$n=\\dfrac{\\sin45^\\circ}{\\sin30^\\circ}=\\sqrt2$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：为什么是正弦之比",
+     "body": "光是波，波面与传播方向垂直。图中一束平行光斜射到界面，$AC$ 是到达界面时的波面（$AC\\perp CB$）：$A$ 端先碰到玻璃，$C$ 端还在空气里。\n\n再过时间 $t$，$C$ 端走了 $CB=v_1t$ 到达 $B$；同一段时间里 $A$ 端在玻璃中只走了 $AD=v_2t$。玻璃中光速小，$AD$ 比 $CB$ 短，新波面 $DB$ 就转了个角度，光线也就拐弯了。\n\n在两个直角三角形里，$CB=AB\\sin\\theta_1$，$AD=AB\\sin\\theta_2$。相除：$\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=\\dfrac{v_1}{v_2}$。上面是真空时 $v_1=c$，于是 $n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=\\dfrac{c}{v}$。折射的根本原因是光速变了。",
+     "explore": {
+      "kind": "svg",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"20\" y=\"100\" width=\"280\" height=\"80\" fill=\"#e6efec\"/><line x1=\"20\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"46.4\" y1=\"55\" x2=\"100\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"75.9,79.8 67.6,77.2 71.9,72\" fill=\"#1d2320\"/><line x1=\"134.3\" y1=\"28.1\" x2=\"220\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"164.3,53.2 156,50.7 160.3,45.5\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"100\" x2=\"149.6\" y2=\"40.9\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"220\" y1=\"100\" x2=\"131.3\" y2=\"152.7\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"100\" y1=\"100\" x2=\"140.9\" y2=\"168.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"120.4,134.4 113.5,129.2 119.2,125.8\" fill=\"#1d2320\"/><line x1=\"220\" y1=\"100\" x2=\"260.9\" y2=\"168.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"240.4,134.4 233.5,129.2 239.2,125.8\" fill=\"#1d2320\"/><text x=\"88\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"232\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"160\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"118\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><text x=\"284\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">空气</text><text x=\"280\" y=\"174\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">玻璃</text></svg>"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "关于介质的折射率，下列说法正确的是",
+     "choices": [
+      "入射角越大，介质的折射率就越大",
+      "折射角越大，介质的折射率就越小",
+      "折射率越大的介质，光在其中传播得越慢",
+      "光从空气进入介质，折射率越大频率越低"
+     ],
+     "answer": 2,
+     "explain": "由 $n=\\dfrac{c}{v}$，$n$ 越大 $v$ 越小。折射率由介质和光的颜色决定，与入射角、折射角的大小无关；光进入介质后频率不变。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "一束单色光从空气射入某种玻璃，入射角为 $60^\\circ$，折射角为 $30^\\circ$。玻璃对该光的折射率为 ____（可保留根号）",
+     "answer": "sqrt(3)",
+     "verify": "sin(60 deg)/sin(30 deg)",
+     "explain": "$n=\\dfrac{\\sin60^\\circ}{\\sin30^\\circ}=\\sqrt3\\approx1.73$。空气中的角作分子。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "光从空气斜射入水中，传播方向会向法线靠拢",
+      "光从水中垂直射向水面，进入空气后传播方向不变，速度也不变",
+      "光从空气进入玻璃，波长变短，频率不变"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "水的折射率大于空气，折射角小于入射角。垂直入射时方向不变，但光速由 $\\dfrac{c}{n}$ 变为约 $c$，速度变了。频率由光源决定，$\\lambda=\\dfrac{v}{f}$ 随 $v$ 变小。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，不透明的长方形水槽宽 $16\\ \\mathrm{cm}$、深 $12\\ \\mathrm{cm}$。空槽时，眼睛沿槽口边缘 $P$ 恰好看到槽底右端的 $A$ 点。眼睛不动，把槽中注满某种透明液体，恰好看到槽底的 $B$ 点，$B$ 到左侧槽壁的距离为 $9.0\\ \\mathrm{cm}$。液体的折射率为 ____（结果保留 3 位有效数字）",
+     "answer": "1.33",
+     "verify": "(16/sqrt(16^2+12^2))/(9/sqrt(9^2+12^2))",
+     "explain": "眼睛不动，空气中的光线仍沿 $AP$ 方向：$\\sin\\theta_1=\\dfrac{16}{20}=0.8$。液体中的光线是 $BP$：$\\sin\\theta_2=\\dfrac{9}{15}=0.6$。所以 $n=\\dfrac{0.8}{0.6}\\approx1.33$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"90\" y=\"60\" width=\"160\" height=\"120\" fill=\"#e6efec\"/><polyline points=\"90,60 90,180 250,180 250,60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"90\" y1=\"60\" x2=\"250\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"90\" y1=\"60\" x2=\"250\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"180\" x2=\"90\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"135,120 142.5,124.4 137.1,128.4\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"60\" x2=\"34\" y2=\"18\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"56.4,34.8 64.8,36.9 60.8,42.3\" fill=\"#1d2320\"/><circle cx=\"250\" cy=\"180\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"180\" cy=\"180\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"262\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"180\" y=\"197\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"28\" y=\"14\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">眼睛</text><text x=\"80\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"170\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">16 cm</text><text x=\"276\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">12 cm</text></svg>",
+     "sig": 3
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）一细束单色光以入射角 $\\theta$（$0<\\theta<90^\\circ$）从空气射到两面平行的玻璃砖上表面，再从下表面射出。下列说法正确的是",
+     "choices": [
+      "出射光线一定与入射光线平行",
+      "只增大玻璃砖的厚度，出射光线的侧移变大",
+      "只增大入射角，光可能在下表面发生全反射",
+      "只减小入射角，出射光线的侧移变大"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "上表面的折射角等于下表面的入射角，由光路可逆，出射角等于 $\\theta$，所以一定能射出且与入射光平行。侧移随厚度增大而增大，随入射角减小而减小（垂直入射时侧移为 0）。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "越靠近地面，大气越稠密，折射率越大。清晨，我们看到太阳刚好“露出”地平线时，太阳的实际位置",
+     "choices": [
+      "在地平线以下，阳光在大气中不断向法线偏折",
+      "在地平线以上，阳光在大气中不断向法线偏折",
+      "在地平线以下，阳光在大气中不断偏离法线",
+      "正好在地平线上，大气很薄，不影响光路"
+     ],
+     "answer": 0,
+     "explain": "阳光从稀薄处进入稠密处，折射率逐渐变大，折射角逐渐变小，光线向法线（竖直方向）弯折。人眼沿光线到达时的方向反向看去，看到的太阳比实际位置高，所以“刚露出”时它其实还在地平线以下。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "真空中波长为 $600\\ \\mathrm{nm}$ 的橙光射入折射率为 $1.5$ 的玻璃中。光在玻璃中的速度为 ____ $\\times10^8$ m/s，波长为 ____ nm（$c=3.0\\times10^8\\ \\mathrm{m/s}$）",
+     "answer": "2,400",
+     "verify": [
+      "3/1.5",
+      "600/1.5"
+     ],
+     "explain": "$v=\\dfrac{c}{n}=2.0\\times10^8\\ \\mathrm{m/s}$。频率不变，波长与速度成正比，$\\lambda=\\dfrac{\\lambda_0}{n}=400\\ \\mathrm{nm}$。颜色由频率决定，在玻璃中仍是橙光。",
+     "answerKind": "tuple"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，一根竖直木杆立在平底水池中，水深 $1.6\\ \\mathrm{m}$，杆露出水面的长度为 $0.60\\ \\mathrm{m}$。阳光与竖直方向成 $53^\\circ$ 角照射，水的折射率取 $\\dfrac43$，$\\sin53^\\circ=0.8$，$\\cos53^\\circ=0.6$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 光在水中的折射角的正弦值为 ____",
+       "answer": "0.6",
+       "verify": "0.8/(4/3)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 杆在池底的影子长 ____ m",
+       "answer": "2",
+       "verify": "0.6*0.8/0.6+1.6*0.6/0.8"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若往池中加水，使水面上升但仍未没过杆顶，池底影子的长度将",
+       "choices": [
+        "变长",
+        "变短",
+        "不变",
+        "先变长后变短"
+       ],
+       "answer": 1
+      }
+     ],
+     "explain": "(1) $\\sin\\theta_2=\\dfrac{\\sin53^\\circ}{n}=0.6$，折射角 $37^\\circ$。(2) 影子分两段：水面以上 $0.60\\tan53^\\circ=0.80\\ \\mathrm{m}$，水中 $1.6\\tan37^\\circ=1.2\\ \\mathrm{m}$，共 $2.0\\ \\mathrm{m}$。(3) 加水后，有一段光路由倾角 $53^\\circ$ 变成 $37^\\circ$，每米高度对应的水平距离由 $\\dfrac43\\ \\mathrm{m}$ 变成 $\\dfrac34\\ \\mathrm{m}$，影子变短。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"20\" y=\"84\" width=\"280\" height=\"96\" fill=\"#e6efec\"/><line x1=\"20\" y1=\"84\" x2=\"300\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"100\" y1=\"48\" x2=\"100\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"4\"/><line x1=\"52\" y1=\"12\" x2=\"100\" y2=\"48\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"76,30 67.6,27.9 71.6,22.5\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"48\" x2=\"148\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"148\" y1=\"84\" x2=\"220\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"184,132 176.5,127.6 181.9,123.6\" fill=\"#1d2320\"/><line x1=\"148\" y1=\"56\" x2=\"148\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"82\" y=\"70\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0.60 m</text><text x=\"82\" y=\"136\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1.6 m</text><text x=\"100\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"226\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">影子末端</text><text x=\"276\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">水</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "answerKind": "expr",
+     "vars": [
+      "θ",
+      "φ"
+     ],
+     "stem": "鉴定一块平整的透明晶体时，让激光从空气射到晶体表面，入射角为 $\\theta$，测得反射光线与折射光线之间的夹角为 $\\varphi$。用 $\\theta$、$\\varphi$ 表示晶体的折射率，$n=$ ____",
+     "answer": "sin(θ)/sin(θ+φ)",
+     "explain": "反射角为 $\\theta$。法线两端成平角，所以折射角 $\\theta_2=180^\\circ-\\theta-\\varphi$，$\\sin\\theta_2=\\sin(\\theta+\\varphi)$。于是 $n=\\dfrac{\\sin\\theta}{\\sin(\\theta+\\varphi)}$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，半径 $R=5.0\\ \\mathrm{cm}$ 的透明圆柱横截面中，$AB$ 是直径。一细束单色光平行于 $AB$ 从 $P$ 点射入，与 $AB$ 相距 $h=4.8\\ \\mathrm{cm}$，折射后恰好到达 $B$ 点。圆柱的折射率为 ____",
+     "answer": "1.6",
+     "verify": "0.96/sqrt((1-0.28)/2)",
+     "explain": "法线过圆心，入射角 $i=\\angle AOP$，$\\sin i=\\dfrac{h}{R}=0.96$，$\\cos i=0.28$。$OP=OB$，所以 $\\angle AOP=2r$，即 $i=2r$。由 $\\cos2r=1-2\\sin^2r=0.28$ 得 $\\sin r=0.6$，$n=\\dfrac{0.96}{0.6}=1.6$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><circle cx=\"160\" cy=\"100\" r=\"70\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"100\" x2=\"250\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"32.8\" x2=\"140.4\" y2=\"32.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"95.2,32.8 87.2,36.2 87.2,29.4\" fill=\"#1d2320\"/><line x1=\"140.4\" y1=\"32.8\" x2=\"230\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"185.2,66.4 176.8,64.3 180.8,58.9\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"100\" x2=\"140.4\" y2=\"32.8\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"82\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"240\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"140\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"56\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">h</text><line x1=\"66\" y1=\"60\" x2=\"66\" y2=\"34\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"66,34 69.4,42 62.6,42\" fill=\"#1d2320\"/><line x1=\"66\" y1=\"72\" x2=\"66\" y2=\"99\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"66,99 62.6,91 69.4,91\" fill=\"#1d2320\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某种透明材料对一单色光的折射率为 {n:d}。该光在材料中的传播速度为 ____ $\\times10^8$ m/s（$c=3.0\\times10^8\\ \\mathrm{m/s}$，结果保留 3 位有效数字）",
+     "vars": {
+      "n": {
+       "choose": [
+        1.2,
+        1.25,
+        1.33,
+        1.5,
+        1.6,
+        1.65,
+        2,
+        2.4
+       ]
+      }
+     },
+     "let": {
+      "v": "3/n"
+     },
+     "answer": "v",
+     "sig": 3,
+     "difficulty": 1,
+     "explain": "$v=\\dfrac cn=\\dfrac{3.0\\times10^8}{ {n:d} }\\ \\mathrm{m/s}\\approx{v:d}\\times10^8\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "一束光从某液体射向空气，液体中光线与法线夹角的正弦值为 {s:d}，空气中光线与法线夹角的正弦值为 {b:d}。液体的折射率为 ____",
+     "vars": {
+      "n": {
+       "choose": [
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.5
+       ]
+      },
+      "s": {
+       "choose": [
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6
+       ]
+      }
+     },
+     "let": {
+      "b": "n*s"
+     },
+     "where": "b<0.95",
+     "answer": "n",
+     "difficulty": 2,
+     "explain": "空气中的角作分子：$n=\\dfrac{ {b:d} }{ {s:d} }={n:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "平静水面上方 {a:d} m 处有一束激光斜射向水面，光线与竖直方向成 $53^\\circ$ 角。水深 {h:d} m，水的折射率取 $\\dfrac43$，$\\sin53^\\circ=0.8$，$\\sin37^\\circ=0.6$。激光打在水底的位置与光源的水平距离为 ____ m",
+     "vars": {
+      "a": {
+       "choose": [
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5
+       ]
+      },
+      "h": {
+       "choose": [
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2,
+        2.4
+       ]
+      }
+     },
+     "let": {
+      "u": "a*4/3",
+      "w": "h*3/4",
+      "x": "u+w"
+     },
+     "answer": "x",
+     "difficulty": 3,
+     "explain": "$\\sin\\theta_2=\\dfrac{0.8}{4/3}=0.6$，折射角 $37^\\circ$。空气中水平走 $ {a:d}\\times\\dfrac43={u:d}\\ \\mathrm{m}$，水中水平走 $ {h:d}\\times\\dfrac34={w:d}\\ \\mathrm{m}$，共 ${x:d}\\ \\mathrm{m}$。"
+    }
+   ]
+  },
+  {
+   "id": "phca04p02",
+   "title": "实验：测量玻璃的折射率",
+   "prereq": [
+    "phca04p01"
+   ],
+   "keywords": [
+    "测量玻璃的折射率 实验",
+    "插针法 测折射率",
+    "测折射率 误差分析"
+   ],
+   "lesson": "要测折射率，就要得到一条真实的光路。**插针法**用四枚大头针把看不见的光线“钉”在纸上。\n\n**步骤**：白纸上画界面 $aa'$ 和法线，放好玻璃砖，对齐画出 $bb'$。在入射一侧竖直插 $P_1$、$P_2$；从另一侧**隔着玻璃**看，插 $P_3$ 挡住 $P_1$、$P_2$ 的像，再插 $P_4$ 挡住 $P_3$ 和 $P_1$、$P_2$ 的像。撤去玻璃砖，$P_1P_2$ 交 $aa'$ 于 $O$，$P_3P_4$ 交 $bb'$ 于 $O'$，连接 $OO'$ 就是玻璃中的光线。\n\n**数据处理**：量出 $\\theta_1$、$\\theta_2$，算 $n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$，改变入射角多测几次取平均；或作 $\\sin\\theta_1$–$\\sin\\theta_2$ 图像，**斜率就是 $n$**。\n\n**减小误差**：针要竖直，同侧两针离远一些；入射角不宜太小（角度的相对误差大），也不宜太大（折射光太弱）；手不碰光学面，不用玻璃砖当尺子画线。\n\n**例** 某次测得 $\\theta_1=45^\\circ$、$\\theta_2=28^\\circ$（$\\sin45^\\circ=0.707$，$\\sin28^\\circ=0.469$）。求折射率。\n解：$n=\\dfrac{0.707}{0.469}\\approx1.51$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：图线的斜率就是折射率",
+     "body": "横轴是 $\\sin\\theta_2$（玻璃中），纵轴是 $\\sin\\theta_1$（空气中）。拖动滑块改变 $n$，你会看到直线绕原点转动：$n$ 越大，直线越陡，因为 $\\sin\\theta_1=n\\sin\\theta_2$，斜率正是 $n$。实验中的五六组数据应落在直线两侧附近，画线时让点均匀分布在线两旁，离得太远的点舍去，这比单算一组可靠。再看直线与顶边的交点：$\\sin\\theta_1$ 最大是 1，所以 $\\sin\\theta_2$ 不会超过 $\\dfrac1n$。结论：用图像法求斜率，就得到折射率；如果两轴对调，斜率就变成 $\\dfrac1n$。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "n*x"
+       }
+      ],
+      "params": {
+       "n": [
+        1.2,
+        2,
+        0.05,
+        1.5
+       ]
+      },
+      "x": [
+       0,
+       1
+      ],
+      "y": [
+       0,
+       1
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "以 $\\sin\\theta_2$ 为横轴、$\\sin\\theta_1$ 为纵轴，图线过原点和点 $(0.40,\\,0.62)$。折射率为 ____",
+      "answer": "1.55",
+      "verify": "0.62/0.40",
+      "explain": "斜率 $\\dfrac{0.62}{0.40}=1.55$，就是折射率。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：界面画宽了怎么办",
+     "body": "情境：画 $bb'$ 时铅笔离玻璃砖远了一点，图上的两界面间距比真实的砖宽。测得的 $n$ 偏大还是偏小？\n\n常见错误：“入射角没变，砖宽了光走得远，$n$ 偏大。”这是凭感觉。\n\n正确做法是**画两条光路比角**。真实出射点在砖的下表面；而作图时把 $P_3P_4$ 延长到画错的 $bb'$ 上，交点沿出射光线外移，离法线更远。连接 $OO'$，图上的折射角比真实的大。$\\theta_1$ 不变、$\\theta_2$ 偏大，$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$ **偏小**。\n\n避免办法：先定 $\\theta_1$ 变没变，再定 $OO'$ 往哪边歪，最后代公式。若两条界面一起平移、间距没变，$OO'$ 只是平移，$n$ 不变。",
+     "check": {
+      "type": "choice",
+      "stem": "若画出的 $aa'$、$bb'$ 的间距比玻璃砖的真实宽度小，其他操作正确，测得的折射率将",
+      "choices": [
+       "偏小",
+       "不变",
+       "无法判断",
+       "偏大"
+      ],
+      "answer": 3,
+      "explain": "图上的 $O'$ 离法线更近，折射角偏小，$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$ 偏大。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "steps",
+     "title": "拆开做：不用量角器的单位圆法",
+     "body": "1. 以入射点 $O$ 为圆心，用圆规画一个较大的圆，与入射光线交于 $E$，与折射光线 $OO'$（或其延长线）交于 $E'$。\n2. 过 $E$、$E'$ 分别向法线作垂线，垂足为 $H$、$H'$。\n3. 因为 $OE=OE'=R$，所以 $\\sin\\theta_1=\\dfrac{EH}{R}$，$\\sin\\theta_2=\\dfrac{E'H'}{R}$。\n4. 相除，半径约掉：$n=\\dfrac{EH}{E'H'}$。\n\n最小的例子：量得 $EH=4.5\\ \\mathrm{cm}$、$E'H'=3.0\\ \\mathrm{cm}$，$n=1.5$，一步就出来。好处是只用刻度尺，长度比角度量得准，也不用查正弦表。圆画得越大，长度的相对误差越小。注意两条线段都要**垂直于法线**，不是垂直于界面。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "order",
+     "stem": "用插针法测玻璃的折射率，选出必要的操作并按顺序排列（有一项是错误操作，不选）。",
+     "steps": [
+      "在白纸上画直线 $aa'$、法线和一条入射光线，对齐放好玻璃砖，画出另一界面 $bb'$",
+      "在入射光线上竖直插大头针 $P_1$、$P_2$",
+      "隔着玻璃砖看，插 $P_3$ 挡住 $P_1$、$P_2$ 的像，再插 $P_4$ 挡住 $P_3$ 和 $P_1$、$P_2$ 的像",
+      "撤去玻璃砖，作出 $O$、$O'$ 并连接，量出 $\\theta_1$、$\\theta_2$",
+      "改变入射角重复几次，算出 $n$ 取平均值",
+      "以玻璃砖的边缘当尺子，把 $aa'$ 描粗"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "先定界面，再插入射侧的两针，然后隔砖插出射侧的两针，撤砖后作图测量，最后重复测量。用玻璃砖当尺子画线会磨损光学面，是错误操作。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "插大头针 $P_3$ 时，应使 $P_3$",
+     "choices": [
+      "与 $P_1$、$P_2$ 在一条直线上",
+      "挡住 $P_1$、$P_2$ 的像",
+      "只挡住 $P_2$ 的像，看得到 $P_1$ 的像",
+      "挡住直接看到的 $P_1$、$P_2$ 本身"
+     ],
+     "answer": 1,
+     "explain": "$P_1$、$P_2$ 确定入射光线，它们的像重合处就是这条光线射出玻璃后的方向。$P_3$ 把两个像都挡住，才说明它在同一条光线上。入射光与出射光平行但不共线，所以四针不在一条直线上。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "关于插针法实验，判断下列说法是否正确。",
+     "statements": [
+      "同侧的两枚大头针离得远一些，确定的光线方向更准",
+      "入射角越小越好，这样光线不容易偏",
+      "所用玻璃砖的两个界面必须严格平行，否则测不出折射率"
+     ],
+     "answer": [
+      true,
+      false,
+      false
+     ],
+     "explain": "针距大，方向误差小。入射角太小时，角度的相对误差很大。两界面不平行时，$OO'$ 仍是玻璃中的真实光线，$\\theta_1$、$\\theta_2$ 照样能量，只是出射光不再与入射光平行。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "如图，某同学画出光路后，以入射点 $O$ 为圆心作圆，与入射光线、折射光线分别交于 $E$、$E'$，过这两点作法线的垂线，量得 $EH=4.32\\ \\mathrm{cm}$，$E'H'=2.70\\ \\mathrm{cm}$。玻璃的折射率为 ____（结果保留 3 位有效数字）",
+     "answer": "1.60",
+     "verify": "4.32/2.70",
+     "explain": "半径相同，$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}=\\dfrac{EH/R}{E'H'/R}=\\dfrac{4.32}{2.70}=1.60$。不需要知道圆的半径。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"100\" width=\"240\" height=\"92\" fill=\"#e6efec\"/><line x1=\"40\" y1=\"100\" x2=\"280\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"192\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"100\" r=\"75\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"91.6\" y1=\"34.1\" x2=\"160\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"132.6,73.6 124.5,70.5 129.2,65.7\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"100\" x2=\"202.8\" y2=\"184.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"181.4,142.4 174.8,136.8 180.8,133.8\" fill=\"#1d2320\"/><line x1=\"106\" y1=\"48\" x2=\"160\" y2=\"48\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"193.8\" y1=\"167\" x2=\"160\" y2=\"167\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"94\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E</text><text x=\"170\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">H</text><text x=\"215.8\" y=\"169\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">E'</text><text x=\"148\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">H'</text><text x=\"174\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"50\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"272\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a'</text></svg>",
+     "sig": 3
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "某小组改变入射角 $\\theta_1$，测出玻璃中的折射角 $\\theta_2$，作出如图所示的图线。由图可得玻璃的折射率为 ____，光在玻璃中的速度为 ____ $\\times10^8$ m/s（$c=3.0\\times10^8\\ \\mathrm{m/s}$）",
+     "answer": "1.5,2",
+     "verify": [
+      "0.9/0.6",
+      "3/(0.9/0.6)"
+     ],
+     "explain": "先看清坐标轴：横轴是 $\\sin\\theta_1$，纵轴是 $\\sin\\theta_2$，斜率是 $\\dfrac1n=\\dfrac{0.60}{0.90}$，所以 $n=1.5$，$v=\\dfrac{c}{n}=2.0\\times10^8\\ \\mathrm{m/s}$。把斜率直接当折射率，会得到小于 1 的错误结果。",
+     "answerKind": "tuple",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"50\" y1=\"165\" x2=\"275\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"275,165 267,168.4 267,161.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"50,10 53.4,18 46.6,18\" fill=\"#1d2320\"/><text x=\"42\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><text x=\"273\" y=\"184\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\"></text><text x=\"58\" y=\"16\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">sin θ₂</text><text x=\"282\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">sin θ₁</text><line x1=\"50\" y1=\"165\" x2=\"230.5\" y2=\"76.3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"221\" y1=\"165\" x2=\"221\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"81\" x2=\"221\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"107\" cy=\"137\" r=\"2.6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"135.5\" cy=\"123\" r=\"2.6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"164\" cy=\"109\" r=\"2.6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"192.5\" cy=\"95\" r=\"2.6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"221\" cy=\"81\" r=\"2.6\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"221\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0.90</text><text x=\"44\" y=\"86\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">0.60</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，某同学画界面时，$aa'$ 与玻璃砖上边缘对齐，而 $bb'$（虚线）画在了下边缘（实线）的外侧，其他操作正确。他测得的折射率与真实值相比",
+     "choices": [
+      "偏大，因为图上的折射角偏小",
+      "偏小，因为图上的入射角偏小",
+      "偏小，因为图上的折射角偏大",
+      "不变，因为入射光线没有改变"
+     ],
+     "answer": 2,
+     "explain": "$P_3P_4$ 的反向延长线与虚线 $bb'$ 的交点比真实出射点更靠外，连接 $OO'$ 得到的折射角偏大。$\\theta_1$ 不变，所以 $n$ 偏小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"40\" y=\"60\" width=\"240\" height=\"70\" fill=\"#e6efec\"/><line x1=\"40\" y1=\"60\" x2=\"280\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"130\" x2=\"280\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"150\" x2=\"280\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"58.5\" y1=\"0\" x2=\"130\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"90.7,27 82.4,24.4 86.7,19.3\" fill=\"#1d2320\"/><line x1=\"130\" y1=\"60\" x2=\"171.6\" y2=\"130\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"171.6\" y1=\"130\" x2=\"250.2\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"72.8\" cy=\"12\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"103.8\" cy=\"38\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"212.1\" cy=\"164\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"238.3\" cy=\"186\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"58.8\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P₁</text><text x=\"91.8\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P₂</text><text x=\"228.1\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P₃</text><text x=\"254.3\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P₄</text><text x=\"48\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"272\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a'</text><text x=\"48\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><text x=\"272\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b'</text><text x=\"142\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）为了使插针法测得的折射率更准确，下列做法合理的是",
+     "choices": [
+      "选用两界面间距大一些的玻璃砖",
+      "入射角尽量接近 $90^\\circ$",
+      "大头针竖直插在纸上，观察时看针脚",
+      "用手捏住玻璃砖的两个光学面来放置"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "砖宽一些，$OO'$ 长，方向更准。入射角接近 $90^\\circ$ 时折射光很弱，像看不清。针不竖直时看针帽会偏，看针脚最准。手碰光学面会留下污迹，应拿毛面或棱。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，某同学用激光笔代替大头针测玻璃砖的折射率。玻璃砖厚度 $d=6.0\\ \\mathrm{cm}$，激光从 $O$ 点射入，入射角 $\\theta_1$ 满足 $\\sin\\theta_1=0.80$，从下表面的 $S$ 点射出。过 $O$ 的法线与下表面交于 $N$，测得 $NS=x$。",
+     "parts": [
+      {
+       "type": "fill",
+       "answerKind": "expr",
+       "vars": [
+        "x",
+        "d"
+       ],
+       "stem": "(1) 用 $x$、$d$ 表示折射角的正弦值，$\\sin\\theta_2=$ ____",
+       "answer": "x/sqrt(x^2+d^2)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 若测得 $x=3.2\\ \\mathrm{cm}$，玻璃的折射率为 ____（结果保留 2 位有效数字）",
+       "answer": "1.7",
+       "verify": "0.8/(3.2/sqrt(3.2^2+6^2))",
+       "sig": 2
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 换用同种材料、更厚的玻璃砖，保持入射角不变再测一次，好处是",
+       "choices": [
+        "折射角更大，折射光更容易看清",
+        "$x$ 更大，测量的相对误差更小",
+        "折射率更大，计算结果更精确",
+        "出射光更强，光点的位置更清楚"
+       ],
+       "answer": 1
+      }
+     ],
+     "explain": "(1) 在直角三角形 $ONS$ 中，$\\sin\\theta_2=\\dfrac{x}{\\sqrt{x^2+d^2}}$。(2) $\\sqrt{3.2^2+6.0^2}=6.8$，$\\sin\\theta_2=\\dfrac{3.2}{6.8}$，$n=\\dfrac{0.80\\times6.8}{3.2}=1.7$。(3) 折射率和折射角都不变，砖厚了 $x$ 变大，同样的刻度尺误差占的比例更小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"50\" y=\"60\" width=\"220\" height=\"90\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"68\" y1=\"6\" x2=\"140\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"104,33 95.6,30.9 99.6,25.5\" fill=\"#1d2320\"/><line x1=\"140\" y1=\"60\" x2=\"188\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"164,105 157.3,99.5 163.2,96.4\" fill=\"#1d2320\"/><line x1=\"188\" y1=\"150\" x2=\"228\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"212,168 203.6,165.9 207.6,160.5\" fill=\"#1d2320\"/><line x1=\"140\" y1=\"24\" x2=\"140\" y2=\"166\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"154\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"128\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">N</text><text x=\"196\" y=\"144\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">S</text><text x=\"164\" y=\"164\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">x</text><text x=\"286\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text><line x1=\"278\" y1=\"60\" x2=\"294\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"150\" x2=\"294\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"123\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1d2320\">θ₁</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "match",
+     "stem": "下列情况都只有一处失误，其他操作正确。把每种情况与测得折射率的结果连起来。",
+     "left": [
+      "画出的两界面间距比玻璃砖真实宽度大",
+      "画出的两界面间距比玻璃砖真实宽度小",
+      "两界面画好后，玻璃砖沿垂直于界面的方向平移了一小段"
+     ],
+     "right": [
+      "偏大",
+      "偏小",
+      "不变"
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ],
+     "explain": "间距画大，图上折射角偏大，$n$ 偏小；间距画小则相反。玻璃砖整体平移时，$O$、$O'$ 沿光线方向同样移动，$OO'$ 与真实折射光线仍平行，角度不变，$n$ 不变。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，长方形水槽宽 $L=12\\ \\mathrm{cm}$，右侧竖直固定一把刻度尺，水面恰与槽口左边缘 $O$ 相平。眼睛从左上方看 $O$ 点，发现尺上水面以下 $16\\ \\mathrm{cm}$ 处的刻度 $N$，恰好与水面以上 $9.0\\ \\mathrm{cm}$ 处的刻度 $M$ 在水中的反射像重合。水的折射率为 ____（结果保留 3 位有效数字）",
+     "answer": "1.33",
+     "verify": "(12/sqrt(12^2+9^2))/(12/sqrt(12^2+16^2))",
+     "explain": "$M$ 的光经水面反射、$N$ 的光经水面折射后，沿同一方向进入眼睛，所以反射角等于折射角 $\\theta_1$。$\\sin\\theta_1=\\dfrac{12}{\\sqrt{12^2+9^2}}=0.8$，水中 $\\sin\\theta_2=\\dfrac{12}{\\sqrt{12^2+16^2}}=0.6$，$n=\\dfrac{0.8}{0.6}\\approx1.33$。不用量角器，也不用插针。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect x=\"150\" y=\"70\" width=\"84\" height=\"112\" fill=\"#e6efec\"/><polyline points=\"150,70 150,182 234,182\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"234\" y1=\"2\" x2=\"234\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"234\" y1=\"7\" x2=\"243\" y2=\"7\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"14\" x2=\"239\" y2=\"14\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"21\" x2=\"239\" y2=\"21\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"28\" x2=\"239\" y2=\"28\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"35\" x2=\"239\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"42\" x2=\"243\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"49\" x2=\"239\" y2=\"49\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"56\" x2=\"239\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"63\" x2=\"239\" y2=\"63\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"70\" x2=\"239\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"77\" x2=\"243\" y2=\"77\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"84\" x2=\"239\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"91\" x2=\"239\" y2=\"91\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"98\" x2=\"239\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"105\" x2=\"239\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"112\" x2=\"243\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"119\" x2=\"239\" y2=\"119\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"126\" x2=\"239\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"133\" x2=\"239\" y2=\"133\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"140\" x2=\"239\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"147\" x2=\"243\" y2=\"147\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"154\" x2=\"239\" y2=\"154\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"161\" x2=\"239\" y2=\"161\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"168\" x2=\"239\" y2=\"168\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"175\" x2=\"239\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"182\" x2=\"243\" y2=\"182\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"150\" y1=\"70\" x2=\"234\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"234\" y1=\"7\" x2=\"150\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"192,38.5 196.4,31 200.4,36.4\" fill=\"#1d2320\"/><line x1=\"234\" y1=\"182\" x2=\"150\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"192,126 199.5,130.4 194.1,134.4\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"70\" x2=\"78\" y2=\"16\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"106.8,37.6 115.2,39.7 111.2,45.1\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"66\" y=\"18\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">眼睛</text><text x=\"140\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"250\" y=\"14\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">M</text><text x=\"250\" y=\"186\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text><text x=\"250\" y=\"74\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">水面</text><text x=\"192\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">L</text></svg>",
+     "sig": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "用单位圆法处理插针法的光路图：圆与入射光线、折射光线交点到法线的距离分别为 {a:d} cm 和 {b:d} cm。玻璃的折射率为 ____",
+     "vars": {
+      "n": {
+       "choose": [
+        1.4,
+        1.5,
+        1.55,
+        1.6,
+        1.7
+       ]
+      },
+      "b": {
+       "choose": [
+        2,
+        2.4,
+        2.6,
+        3,
+        3.2
+       ]
+      }
+     },
+     "let": {
+      "a": "n*b"
+     },
+     "answer": "n",
+     "difficulty": 1,
+     "explain": "半径约掉，$n=\\dfrac{ {a:d} }{ {b:d} }={n:d}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "激光从空气射入厚 {d:d} cm 的平行玻璃砖，入射角的正弦值为 {s:d}。下表面的出射点到入射点法线的距离为 {x:d} cm。玻璃的折射率为 ____（结果保留 3 位有效数字）",
+     "vars": {
+      "k": {
+       "choose": [
+        0.5,
+        1,
+        1.5,
+        2
+       ]
+      },
+      "s": {
+       "choose": [
+        0.64,
+        0.7,
+        0.72,
+        0.75,
+        0.8
+       ]
+      }
+     },
+     "let": {
+      "d": "6*k",
+      "x": "3.2*k",
+      "L": "6.8*k",
+      "n": "s*17/8"
+     },
+     "answer": "n",
+     "sig": 3,
+     "difficulty": 2,
+     "explain": "玻璃中的光路长 $\\sqrt{ {d:d}^2+{x:d}^2 }={L:d}\\ \\mathrm{cm}$，$\\sin\\theta_2=\\dfrac{ {x:d} }{ {L:d} }$，$n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}\\approx{n:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "测玻璃折射率时，以 $\\sin\\theta_1$（空气中）为横轴、$\\sin\\theta_2$（玻璃中）为纵轴作图，得到过原点的直线，斜率为 {k:d}。玻璃的折射率为 ____（结果保留 3 位有效数字）",
+     "vars": {
+      "k": {
+       "choose": [
+        0.5,
+        0.6,
+        0.62,
+        0.625,
+        0.64,
+        0.65,
+        0.68,
+        0.7
+       ]
+      }
+     },
+     "let": {
+      "n": "1/k"
+     },
+     "answer": "n",
+     "sig": 3,
+     "difficulty": 2,
+     "explain": "斜率是 $\\dfrac{\\sin\\theta_2}{\\sin\\theta_1}=\\dfrac1n$，所以 $n=\\dfrac{1}{ {k:d} }\\approx{n:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phca04p03",
+   "title": "全反射",
+   "prereq": [
+    "phca04p01"
+   ],
+   "keywords": [
+    "全反射 临界角",
+    "全反射 光纤",
+    "全反射 高中物理 例题"
+   ],
+   "lesson": "光从水或玻璃射向空气，入射角大到一定程度，就一点也透不出去，全部反射回来，这叫**全反射**。光纤通信、内窥镜、棱镜望远镜都靠它。\n\n两种介质相比，折射率大的叫**光密介质**，小的叫光疏介质。发生全反射要同时满足两条：\n1. 光从光密介质射向光疏介质；\n2. 入射角大于或等于**临界角** $C$。\n\n临界角是折射角恰为 $90^\\circ$ 时的入射角。光从折射率为 $n$ 的介质射向空气时\n$$\\sin C=\\dfrac1n$$\n$n$ 越大，$C$ 越小，越容易全反射。入射角增大到 $C$ 的过程中，折射光越来越弱，反射光越来越强，并不是突然消失。\n\n**例** 有的数据中心把服务器泡在绝缘的氟化液里散热，这种液体的折射率约为 $1.25$。液面下 $30\\ \\mathrm{cm}$ 处有一个小指示灯（看成点光源），求液面上有光射出的圆形区域的半径。\n解：$\\sin C=\\dfrac1{1.25}=0.8$，则 $\\tan C=\\dfrac43$。\n射到圆边缘的光恰好以临界角入射，$r=h\\tan C=30\\times\\dfrac43\\ \\mathrm{cm}=40\\ \\mathrm{cm}$。圆外的光都被全反射，看不到。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：折射光怎样消失",
+     "body": "这次光从玻璃（$n=1.5$）射向空气。从 $30^\\circ$ 起慢慢增大入射角，你会看到折射光线比入射光线更偏离法线，越来越贴近界面，同时越来越暗，反射光越来越亮。因为空气中的角总比玻璃中的大，它会先到 $90^\\circ$：入射角约 $41.8^\\circ$ 时，折射光线贴着界面走，再大一点就没有折射光了，光全部反射回玻璃。再试着让光从空气射向玻璃，无论怎么拖，折射光都在。结论：只有从光密射向光疏、且入射角不小于临界角，才会全反射。",
+     "explore": {
+      "kind": "refract",
+      "n1": 1.5,
+      "n2": 1,
+      "deg": 30
+     },
+     "check": {
+      "type": "choice",
+      "stem": "光从玻璃射向空气，入射角由 $0$ 逐渐增大到临界角的过程中，反射光",
+      "choices": [
+       "一开始没有，到临界角才出现",
+       "一直有，且逐渐变强",
+       "一直有，强度始终不变",
+       "一直有，且逐渐变弱"
+      ],
+      "answer": 1,
+      "explain": "反射一直存在。入射角越大，折射光越弱、反射光越强，到临界角时折射光完全消失。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：入射角够大就全反射？",
+     "body": "题目：光从空气射到玻璃砖上表面，入射角 $80^\\circ$，玻璃的临界角是 $42^\\circ$，光能进入玻璃吗？\n\n错误解法：$80^\\circ>42^\\circ$，发生全反射，进不去。\n\n先找错：只查了第二个条件，漏了第一个。光是从**光疏**射向**光密**，玻璃中的角比空气中的小，算得 $\\sin\\theta_2=\\dfrac{\\sin80^\\circ}{1.5}\\approx0.66$，$\\theta_2\\approx41^\\circ$，折射光好好地存在。\n\n顺着想下去还有一个结论：从平行玻璃砖上表面进去的光，$\\theta_2$ 总小于 $42^\\circ$，到了下表面也不会全反射。\n\n避免办法：做题先问“从哪儿到哪儿”，光密到光疏才需要比较临界角。",
+     "check": {
+      "type": "choice",
+      "stem": "下列情况中可能发生全反射的是",
+      "choices": [
+       "光从空气斜射向水面",
+       "光从真空斜射向玻璃",
+       "光从水中斜射向水面",
+       "光从水中斜射向玻璃杯壁的玻璃"
+      ],
+      "answer": 2,
+      "explain": "水的折射率约 1.33，大于空气，是光密到光疏。水射向玻璃（约 1.5）是光疏到光密，不会全反射。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：光纤怎样把光关住",
+     "body": "光纤比头发丝粗不了多少，中间是**内芯**，外面裹一层折射率略小的**包层**。常见的石英光纤，内芯折射率约 $1.47$，包层只小百分之一左右。\n\n光射到内芯与包层的界面，是光密到光疏。两者折射率很接近，临界角就很大，超过 $80^\\circ$，所以光必须几乎贴着轴线走，才能一次次全反射前进。这正是要用细而直的光束入射、光纤又不能弯得太急的原因：弯急了，入射角变小，光就从侧面漏掉。\n\n光在内芯里的速度是 $\\dfrac{c}{n}$，约 $2\\times10^8\\ \\mathrm{m/s}$。从北京到广州约 $2000\\ \\mathrm{km}$ 的光纤，信号单程要走约 $10\\ \\mathrm{ms}$。走折线的光路程更长，会晚到一些，长距离通信就要想办法消除这个时间差。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "光从介质甲射向介质乙，能发生全反射的必要条件是",
+     "choices": [
+      "甲的折射率小于乙的折射率",
+      "甲的折射率大于乙的折射率",
+      "光在甲中的速度大于在乙中的速度",
+      "入射角必须大于 $45^\\circ$"
+     ],
+     "answer": 1,
+     "explain": "全反射只能发生在光从光密介质射向光疏介质时，即甲的折射率大，光在甲中速度小。临界角由两介质决定，不一定是 $45^\\circ$。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "某种宝石对一单色光的折射率为 $2.0$。该光从宝石射向空气时，临界角为 ____ °",
+     "answer": "30",
+     "verify": "asin(1/2)*180/pi",
+     "explain": "$\\sin C=\\dfrac1n=0.5$，$C=30^\\circ$。临界角小，光进入宝石后容易在内部多次全反射，所以看起来闪亮。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "水中的气泡看起来特别明亮，是因为一部分光在气泡表面发生了全反射",
+      "光从空气射向水面，只要入射角足够大，就能发生全反射",
+      "介质的折射率越大，它对空气的临界角越小"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "光从水射向气泡是光密到光疏，部分光全反射，进入眼睛的光更多，所以明亮。空气到水是光疏到光密，不会全反射。由 $\\sin C=\\dfrac1n$，$n$ 大则 $C$ 小。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，光线 $a$ 沿半径射入折射率为 $1.5$ 的半圆形玻璃砖，在圆心 $O$ 处分成反射光 $b$ 和折射光 $c$，此时 $\\theta=30^\\circ$。使 $\\theta$ 逐渐增大到 $60^\\circ$ 的过程中",
+     "choices": [
+      "$c$ 逐渐变亮，$b$ 逐渐变暗",
+      "$b$ 的亮度不变，直到 $c$ 消失",
+      "$c$ 逐渐变暗，最后消失",
+      "$b$、$c$ 始终都能看到"
+     ],
+     "answer": 2,
+     "explain": "$\\sin C=\\dfrac1{1.5}$，$C\\approx42^\\circ$，在 $30^\\circ$ 与 $60^\\circ$ 之间。$\\theta$ 增大时折射光减弱、反射光增强，$\\theta\\ge42^\\circ$ 后 $c$ 消失，光全部反射。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M88 88 A72 72 0 0 0 232 88 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"88\" x2=\"260\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"8\" x2=\"160\" y2=\"180\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"174.6\" x2=\"160\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"130,140 128.9,148.6 123.1,145.2\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"88\" x2=\"210\" y2=\"174.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"190,140 183.1,134.7 188.9,131.4\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"88\" x2=\"231.2\" y2=\"25.2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"202.8,50.3 199,58.1 194.5,53.1\" fill=\"#1d2320\"/><text x=\"148\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"98\" y=\"178.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">a</text><text x=\"222\" y=\"178.6\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">b</text><text x=\"241.2\" y=\"29.2\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">c</text><text x=\"147\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">θ</text><path d=\"M143 117.4 A34 34 0 0 0 160 122\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "水下 $2.0\\ \\mathrm{m}$ 处有一盏小灯，可视为点光源，水的折射率为 $\\dfrac43$，$\\sqrt7\\approx2.65$。水面上有光射出的圆形区域的半径为 ____ m（结果保留 2 位有效数字）",
+     "answer": "2.3",
+     "verify": "2*3/sqrt(7)",
+     "explain": "$\\sin C=\\dfrac34$，$\\cos C=\\dfrac{\\sqrt7}{4}$，$\\tan C=\\dfrac{3}{\\sqrt7}$。$r=h\\tan C=2.0\\times\\dfrac{3}{2.65}\\ \\mathrm{m}\\approx2.3\\ \\mathrm{m}$。",
+     "sig": 2
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，等腰直角棱镜 $ABC$ 放在空气中，玻璃的折射率为 $1.5$。一细束光垂直 $AB$ 面射入。已知 $\\sin42^\\circ\\approx0.67$，下列说法正确的是",
+     "choices": [
+      "光在 $AC$ 面上发生全反射",
+      "光离开棱镜时，传播方向与入射光垂直",
+      "若棱镜改用折射率为 $1.3$ 的材料，$AC$ 面没有光射出",
+      "若把棱镜浸入折射率为 $1.33$ 的水中，$AC$ 面仍无光射出"
+     ],
+     "answer": [
+      0,
+      1
+     ],
+     "explain": "垂直射入后不偏折，在 $AC$ 面的入射角为 $45^\\circ$，大于临界角 $42^\\circ$，全反射后垂直 $BC$ 射出，方向转过 $90^\\circ$。若 $n=1.3$，$\\sin C=\\dfrac1{1.3}\\approx0.77>\\sin45^\\circ$，临界角大于 $45^\\circ$，有光射出。浸入水中时 $\\sin C=\\dfrac{1.33}{1.5}\\approx0.89$，同样有光射出。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><polygon points=\"90,30 90,170 230,170\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"100\" x2=\"90\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"60,100 52,103.4 52,96.6\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"100\" x2=\"160\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"125,100 117,103.4 117,96.6\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"100\" x2=\"160\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,135 156.6,127 163.4,127\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"188\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"160,187.1 156.6,179.1 163.4,179.1\" fill=\"#1d2320\"/><line x1=\"134\" y1=\"126\" x2=\"190\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"80\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"242\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"184\" y=\"58\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">法线</text></svg>"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "一根长 $1.2\\ \\mathrm{km}$ 的直光纤，折射率为 $1.25$，外面是空气，$c=3.0\\times10^8\\ \\mathrm{m/s}$。光脉冲从一端端面以各种入射角射入，只考虑不从侧面漏出的光，到达另一端所用时间最短为 ____ μs，最长为 ____ μs",
+     "answer": "5,6.25",
+     "verify": [
+      "1200*1.25/3e8*1e6",
+      "1200*1.25^2/3e8*1e6"
+     ],
+     "explain": "光在光纤中的速度 $v=\\dfrac{c}{n}=2.4\\times10^8\\ \\mathrm{m/s}$。沿轴线走最短：$\\dfrac{L}{v}=5.0\\ \\mathrm{\\mu s}$。恰好以临界角在侧壁上全反射时路程最长：$\\dfrac{L}{\\sin C}=nL=1.5\\ \\mathrm{km}$，用时 $6.25\\ \\mathrm{\\mu s}$。",
+     "answerKind": "tuple"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，一根直的透明圆柱形导光棒放在空气中，折射率 $n=1.25$，两端面与轴线垂直。一细束光从左端面中心 $P$ 射入，入射角为 $\\theta$，在棒的侧面反射后向前传播。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 光从棒射向空气的临界角的正弦值为 ____",
+       "answer": "0.8",
+       "verify": "1/1.25"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 要使光在侧面恰好发生全反射，$\\sin\\theta=$ ____",
+       "answer": "0.75",
+       "verify": "1.25*sqrt(1-0.8^2)"
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 若希望从 $P$ 点以任意入射角射入的光都不会从侧面漏出，材料的折射率至少为 ____（可保留根号）",
+       "answer": "sqrt(2)",
+       "verify": "sqrt(2)"
+      }
+     ],
+     "explain": "(1) $\\sin C=\\dfrac1n=0.8$。(2) 端面的折射角 $r$ 与侧面的入射角互余，恰好全反射时 $\\sin r=\\cos C=0.6$，$\\sin\\theta=n\\sin r=0.75$；入射角比它小，侧面入射角更大，更能全反射。(3) 一般地 $\\sin\\theta=n\\cos C=\\sqrt{n^2-1}$。要对 $\\theta$ 接近 $90^\\circ$ 也成立，需 $\\sqrt{n^2-1}\\ge1$，即 $n\\ge\\sqrt2$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"70\" y=\"60\" width=\"230\" height=\"80\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"100\" x2=\"310\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"25\" y1=\"151\" x2=\"70\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"47.5,125.5 44.7,133.7 39.7,129.3\" fill=\"#1d2320\"/><line x1=\"70\" y1=\"100\" x2=\"123.3\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"96.7,80 92.3,87.5 88.2,82.1\" fill=\"#1d2320\"/><line x1=\"123.3\" y1=\"60\" x2=\"230\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"176.7,100 168.2,97.9 172.3,92.5\" fill=\"#1d2320\"/><line x1=\"230\" y1=\"140\" x2=\"300\" y2=\"87.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"265,113.8 260.6,121.2 256.6,115.9\" fill=\"#1d2320\"/><text x=\"82\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"40\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">θ</text><path d=\"M44 100 A26 26 0 0 0 52.6 119.3\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"200\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">空气</text><text x=\"106\" y=\"134\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">导光棒</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "潜水员在平静的水面下仰望，水的折射率取 $1.33$，对应的临界角约为 $49^\\circ$。他看到的景象是",
+     "choices": [
+      "水面外的景物全挤在头顶的一个圆形范围内",
+      "水面外的景物只有正上方的能看到",
+      "水面外的景物布满整个视野，与岸上相同",
+      "头顶的圆形范围是暗的，圆外才是天空"
+     ],
+     "answer": 0,
+     "explain": "水面以上各方向（入射角 $0$ 到 $90^\\circ$）的光折射进水后，与竖直方向的夹角都不超过 $49^\\circ$，所以整个水上世界被压缩在顶角约 $98^\\circ$ 的圆锥内。圆锥之外看到的是水底景物经水面全反射所成的像。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "如图，半径 $R=6.0\\ \\mathrm{cm}$ 的半圆柱形玻璃砖折射率为 $1.5$，一束宽平行光垂直照满它的平面。只考虑光第一次射到弧面的情况，能从弧面射出的光，在平面上对应的入射宽度为 ____ cm",
+     "answer": "8",
+     "verify": "2*6/1.5",
+     "explain": "光垂直平面射入不偏折。离 $O$ 距离为 $x$ 的光射到弧面时，入射角的正弦为 $\\dfrac{x}{R}$。恰好全反射时 $\\dfrac{x}{R}=\\dfrac1n$，$x=4.0\\ \\mathrm{cm}$。上下对称，能直接射出的光束宽 $2x=8.0\\ \\mathrm{cm}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><path d=\"M130 25 A75 75 0 0 1 130 175 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"100\" x2=\"250\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"35\" x2=\"130\" y2=\"35\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,35 86,38.4 86,31.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"60\" x2=\"130\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,60 86,63.4 86,56.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"85\" x2=\"130\" y2=\"85\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,85 86,88.4 86,81.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"115\" x2=\"130\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,115 86,118.4 86,111.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"140\" x2=\"130\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,140 86,143.4 86,136.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"165\" x2=\"130\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"94,165 86,168.4 86,161.6\" fill=\"#1d2320\"/><circle cx=\"130\" cy=\"100\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"142\" y=\"116\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"218\" y=\"70\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">R=6.0 cm</text><line x1=\"130\" y1=\"100\" x2=\"191.4\" y2=\"57\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "某透明材料的折射率为 {n:d}。光从该材料射向空气时，临界角的正弦值为 ____（结果保留 3 位有效数字）",
+     "vars": {
+      "n": {
+       "choose": [
+        1.25,
+        1.33,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        2,
+        2.42
+       ]
+      }
+     },
+     "let": {
+      "s": "1/n"
+     },
+     "answer": "s",
+     "sig": 3,
+     "difficulty": 1,
+     "explain": "$\\sin C=\\dfrac1n=\\dfrac{1}{ {n:d} }\\approx{s:d}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "一段直光纤长 {L:d} km，内芯折射率为 {n:d}，外面看成空气，$c=3.0\\times10^8\\ \\mathrm{m/s}$。光在内芯中恰好以临界角在侧壁上不断全反射，从一端传到另一端用时 ____ μs",
+     "vars": {
+      "L": {
+       "choose": [
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5,
+        3,
+        6
+       ]
+      },
+      "n": {
+       "choose": [
+        1.2,
+        1.25,
+        1.3,
+        1.4
+       ]
+      }
+     },
+     "let": {
+      "p": "n*L",
+      "t": "n*n*L*10/3"
+     },
+     "answer": "t",
+     "difficulty": 2,
+     "explain": "路程 $s=\\dfrac L{\\sin C}=nL={p:d}\\ \\mathrm{km}$，速度 $v=\\dfrac cn$，所以 $t=\\dfrac{n^2L}{c}={t:d}\\ \\mathrm{\\mu s}$。"
+    },
+    {
+     "id": "t3",
+     "type": "judge",
+     "stem": "光从折射率为 {n:d} 的液体射向空气，入射角的正弦值为 {s:d}。这束光会在液面发生全反射。",
+     "vars": {
+      "n": {
+       "choose": [
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.5,
+        1.6
+       ]
+      },
+      "s": {
+       "choose": [
+        0.5,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.82,
+        0.9
+       ]
+      }
+     },
+     "let": {
+      "p": "n*s"
+     },
+     "where": "abs(p-1)>0.01",
+     "truth": "p>1",
+     "difficulty": 2,
+     "explain": "临界角满足 $\\sin C=\\dfrac{1}{ {n:d} }$。比较 $n\\sin\\theta={p:d}$ 与 1：大于等于 1 就全反射，小于 1 就有折射光射出。"
+    }
+   ]
+  },
+  {
+   "id": "phca04p04",
+   "title": "光的干涉",
+   "prereq": [],
+   "keywords": [
+    "光的干涉 双缝干涉",
+    "薄膜干涉 增透膜",
+    "双缝干涉 条纹间距"
+   ],
+   "lesson": "肥皂泡会变色，两束光叠在一起反而可能变暗，这些只有把光看成**波**才说得通。干涉是光具有波动性的有力证据。\n\n**条件**：两列光频率相同、相位差恒定、振动方向相同，叫相干光。两盏灯各发各的光，叠加时看不到条纹；把一束光分成两束再相遇，才行。\n\n**双缝干涉**：屏上某点到两缝的路程差为 $\\Delta r$。\n- $\\Delta r=k\\lambda$（$k=0,1,2,\\cdots$）：亮条纹；\n- $\\Delta r=(2k+1)\\dfrac{\\lambda}{2}$：暗条纹。\n\n相邻两条亮条纹（或暗条纹）中心的间距\n$$\\Delta x=\\dfrac{L}{d}\\lambda$$\n$L$ 是双缝到屏的距离，$d$ 是双缝间距，$\\lambda$ 是波长，条纹**等间距**。换成白光，中央是白的，两侧是彩色条纹。\n\n**薄膜干涉**：膜的前后两个表面各反射一列光，这两列光叠加。膜厚相同的地方明暗相同。可用来检查平面是否平整，也可做成增透膜。\n\n**例** 双缝间距 $0.25\\ \\mathrm{mm}$，屏离双缝 $1.0\\ \\mathrm{m}$，用波长 $500\\ \\mathrm{nm}$ 的绿光照射，求相邻亮条纹中心的间距。\n解：$\\Delta x=\\dfrac{L}{d}\\lambda=\\dfrac{1.0}{0.25\\times10^{-3}}\\times500\\times10^{-9}\\ \\mathrm{m}=2.0\\times10^{-3}\\ \\mathrm{m}=2.0\\ \\mathrm{mm}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：条纹疏密由谁定",
+     "body": "依次拖动三个量，每次只动一个。把双缝间距 $d$ 调小，条纹变疏；把屏拉远，$L$ 变大，条纹也变疏；把波长从蓝光拖到红光，条纹再变疏。因为屏上位置移动一点，两缝到它的路程差就变一点，变化快慢由 $\\dfrac dL$ 决定：$d$ 越小、$L$ 越大，路程差变得越慢，要走更远才凑够一个波长 $\\lambda$。再看一点：不管怎么拖，条纹之间总是等距的，中央始终是亮的，因为那里路程差为 $0$。结论：$\\Delta x=\\dfrac{L}{d}\\lambda$。",
+     "explore": {
+      "kind": "slit",
+      "d": 0.2,
+      "L": 1,
+      "lam": 600
+     },
+     "check": {
+      "type": "choice",
+      "stem": "只把双缝间距 $d$ 变为原来的一半，相邻亮条纹的间距变为原来的",
+      "choices": [
+       "一半",
+       "4 倍",
+       "2 倍",
+       "1 倍"
+      ],
+      "answer": 2,
+      "explain": "$\\Delta x=\\dfrac{L}{d}\\lambda$，与 $d$ 成反比。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：增透膜该多厚",
+     "body": "题目：真空中波长 $\\lambda_0$ 的绿光照到镜头上，膜的折射率为 $n$，要让膜前后表面的反射光相互抵消，膜最薄多厚？\n\n错误解法一：路程差等于半个波长，所以膜厚 $\\dfrac{\\lambda_0}{2}$。错在忘了光要在膜里**走一个来回**，路程差是膜厚的 2 倍。\n\n错误解法二：$2d=\\dfrac{\\lambda_0}{2}$，$d=\\dfrac{\\lambda_0}{4}$。错在用了真空中的波长，光是在**膜里**走这段路的，膜中波长是 $\\dfrac{\\lambda_0}{n}$。\n\n正确：$2d=\\dfrac12\\cdot\\dfrac{\\lambda_0}{n}$，$d=\\dfrac{\\lambda_0}{4n}$。\n\n避免办法：写薄膜干涉的式子前默念两句：来回两趟；膜里波长。",
+     "check": {
+      "type": "fill",
+      "stem": "增透膜的折射率为 $1.25$，真空中波长为 $500\\ \\mathrm{nm}$ 的光在膜中的波长为 ____ nm",
+      "answer": "400",
+      "verify": "500/1.25",
+      "explain": "$\\lambda=\\dfrac{\\lambda_0}{n}=400\\ \\mathrm{nm}$，膜最薄取它的四分之一，即 $100\\ \\mathrm{nm}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "formal",
+     "title": "推一推：条纹间距公式从哪来",
+     "body": "设两缝 $S_1$、$S_2$ 相距 $d$，屏在 $L$ 处，$P$ 点离中央 $x$，且 $L$ 远大于 $d$ 和 $x$。\n\n以 $P$ 为圆心，在较长的那条光线上截去与较短光线等长的一段，剩下的就是路程差 $\\Delta r$。因为 $d$ 很小，两条光线几乎平行，截线几乎垂直于光线，小直角三角形的斜边是 $d$，一个锐角等于 $P$ 点方向与中轴线的夹角 $\\theta$，所以 $\\Delta r=d\\sin\\theta$。\n\n$\\theta$ 很小，$\\sin\\theta\\approx\\tan\\theta=\\dfrac xL$，得 $\\Delta r=\\dfrac dL x$。\n\n亮条纹要求 $\\dfrac dLx=k\\lambda$，即 $x_k=k\\dfrac{L}{d}\\lambda$。相邻两条相减，$\\Delta x=\\dfrac Ld\\lambda$。$k$ 消掉了，这就是条纹等间距的原因。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "两支完全相同的手电筒发出的光照在同一面墙上，看不到干涉条纹，主要原因是",
+     "choices": [
+      "手电筒的光太弱，条纹看不清",
+      "两束光的相位差不恒定",
+      "两束光的传播速度不相等",
+      "光只有在真空中才能干涉"
+     ],
+     "answer": 1,
+     "explain": "干涉要求两列光频率相同、相位差恒定。普通光源各自随机发光，相位差不断无规则变化，叠加后只是亮度相加。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "双缝间距为 $0.30\\ \\mathrm{mm}$，双缝到屏的距离为 $1.2\\ \\mathrm{m}$，用波长 $600\\ \\mathrm{nm}$ 的单色光做双缝干涉实验。屏上相邻两条亮条纹中心的间距为 ____ mm",
+     "answer": "2.4",
+     "verify": "1.2*600e-9/0.3e-3*1000",
+     "explain": "$\\Delta x=\\dfrac{L}{d}\\lambda=\\dfrac{1.2}{0.30\\times10^{-3}}\\times6.0\\times10^{-7}\\ \\mathrm{m}=2.4\\ \\mathrm{mm}$。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把现象和它的主要原因连起来。",
+     "left": [
+      "阳光下水面油膜呈现彩色",
+      "雨后天空出现彩虹",
+      "光沿弯曲的光纤传播"
+     ],
+     "right": [
+      "光的全反射",
+      "薄膜干涉",
+      "光的折射（色散）"
+     ],
+     "answer": [
+      1,
+      2,
+      0
+     ],
+     "explain": "油膜上下表面的反射光叠加，是薄膜干涉。彩虹由水滴对不同色光折射程度不同形成。光纤靠内芯与包层界面的全反射导光。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，用波长 $600\\ \\mathrm{nm}$ 的单色光照射双缝，屏上 $O$ 点是中央亮条纹的中心，$P$ 点到两缝的路程差 $r_2-r_1=1.5\\ \\mathrm{\\mu m}$。$P$ 点处是",
+     "choices": [
+      "从 $O$ 向外数的第 2 条暗条纹",
+      "从 $O$ 向外数的第 3 条暗条纹",
+      "从 $O$ 向外数的第 2 条亮条纹",
+      "从 $O$ 向外数的第 3 条亮条纹"
+     ],
+     "answer": 1,
+     "explain": "$\\dfrac{1.5\\times10^{-6}}{600\\times10^{-9}}=2.5$，路程差是半波长的 5 倍（奇数倍），是暗条纹。暗条纹依次对应 $0.5\\lambda$、$1.5\\lambda$、$2.5\\lambda$，所以是第 3 条。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 196\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"60\" y1=\"83\" x2=\"60\" y2=\"107\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"60\" y1=\"115\" x2=\"60\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"270\" y1=\"15\" x2=\"270\" y2=\"175\" stroke=\"#1d2320\" stroke-width=\"2\"/><line x1=\"60\" y1=\"95\" x2=\"270\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"60\" y1=\"79\" x2=\"270\" y2=\"48\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"111\" x2=\"270\" y2=\"48\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"44\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S₁</text><text x=\"44\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S₂</text><circle cx=\"270\" cy=\"48\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"284\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"284\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"60\" y=\"186\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">双缝</text><text x=\"270\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">屏</text><text x=\"160\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">r₁</text><text x=\"130\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">r₂</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）用红光做双缝干涉实验，屏上出现清晰条纹。下列操作与结果对应正确的是",
+     "choices": [
+      "只把屏向双缝靠近一些，条纹间距变大",
+      "只把红光换成绿光，条纹间距变小",
+      "只遮住其中一条缝，屏上只剩一条亮条纹",
+      "只换用间距更小的双缝，条纹间距变大"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "由 $\\Delta x=\\dfrac Ld\\lambda$：$L$ 变小间距变小；绿光波长短，间距变小；$d$ 变小间距变大。遮住一条缝后，光通过单缝发生衍射，仍有明暗相间的条纹，只是不再等间距。"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "用白光做双缝干涉实验，屏中央是白色亮条纹，两侧是彩色条纹",
+      "镜头镀增透膜后，反射光被抵消的那部分能量消失了",
+      "把整套双缝干涉装置从空气移入水中，条纹间距变小"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "中央处各色光路程差都为 $0$，都加强，合成白色。能量不会消失，反射光减弱，透射光就增强。水中波长变为 $\\dfrac{\\lambda}{n}$，$\\Delta x$ 随之变小。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "如图，把沾有肥皂膜的金属圈竖直放置，用黄光照射，从光源一侧观察到明暗相间的水平条纹。下列说法正确的是",
+     "choices": [
+      "条纹是由膜的前表面反射光与入射光干涉形成的",
+      "把金属圈在自身平面内转 $90^\\circ$，条纹也转到竖直",
+      "膜的厚度处处相同，所以条纹水平且清晰",
+      "把金属圈在自身平面内转 $90^\\circ$，稳定后条纹仍水平"
+     ],
+     "answer": 3,
+     "explain": "膜前后两个表面的反射光叠加形成条纹。肥皂液在重力作用下向下流，上薄下厚，同一高度处膜厚相同，所以条纹水平。转动金属圈后，膜很快又变成上薄下厚，条纹仍水平。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><circle cx=\"160\" cy=\"85\" r=\"65\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"114\" y1=\"42\" x2=\"206\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"101.3\" y1=\"62\" x2=\"218.7\" y2=\"62\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"97.3\" y1=\"79\" x2=\"222.7\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"97.6\" y1=\"94\" x2=\"222.4\" y2=\"94\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"101\" y1=\"107\" x2=\"219\" y2=\"107\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"106.3\" y1=\"118\" x2=\"213.7\" y2=\"118\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"114\" y1=\"128\" x2=\"206\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"124.4\" y1=\"137\" x2=\"195.6\" y2=\"137\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"160\" y1=\"150\" x2=\"160\" y2=\"186\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"240\" y=\"40\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">上</text><text x=\"240\" y=\"140\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">下</text></svg>"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "如图，把待测玻璃的一端用薄纸片垫起，与标准平板间形成一个很薄的楔形空气层，用波长 $640\\ \\mathrm{nm}$ 的单色光从上方垂直照射，看到平行的明暗条纹。纸片厚 $0.032\\ \\mathrm{mm}$，到接触端 $M$ 的距离为 $10\\ \\mathrm{cm}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 相邻两条亮条纹对应的空气层厚度差为 ____ nm",
+       "answer": "320",
+       "verify": "640/2"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 相邻两条亮条纹的间距为 ____ mm",
+       "answer": "1",
+       "verify": "320e-9/(0.032e-3/0.1)*1000"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 把纸片换成更薄的一片，位置不变，看到的条纹将",
+       "choices": [
+        "变疏",
+        "变密",
+        "疏密不变",
+        "全部消失"
+       ],
+       "answer": 0
+      }
+     ],
+     "explain": "(1) 光在空气层中一来一回，路程差是厚度的 2 倍。相邻亮条纹路程差相差 $\\lambda$，厚度差为 $\\dfrac\\lambda2=320\\ \\mathrm{nm}$。(2) 楔角的正切 $\\dfrac{0.032\\ \\mathrm{mm}}{100\\ \\mathrm{mm}}=3.2\\times10^{-4}$，间距 $\\dfrac{3.2\\times10^{-7}}{3.2\\times10^{-4}}\\ \\mathrm{m}=1.0\\ \\mathrm{mm}$。(3) 纸片变薄，楔角变小，厚度要走更远才增加 $\\dfrac\\lambda2$，条纹变疏。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><polygon points=\"40,130 290,130 290,142 40,142\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"40,130 290,96 290,84 40,118\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><rect x=\"268\" y=\"100\" width=\"8\" height=\"30\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"90,60 86.6,52 93.4,52\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"150,60 146.6,52 153.4,52\" fill=\"#1d2320\"/><line x1=\"210\" y1=\"20\" x2=\"210\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"210,60 206.6,52 213.4,52\" fill=\"#1d2320\"/><text x=\"150\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">单色光</text><text x=\"284\" y=\"120\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">纸片</text><text x=\"155\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">标准平板在下，待测玻璃在上</text><text x=\"34\" y=\"122\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">M</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "相机镜头表面镀有折射率为 $1.38$ 的氟化镁膜，要使真空中波长为 $552\\ \\mathrm{nm}$ 的绿光垂直入射时，膜前后表面的反射光相互抵消，膜的最小厚度为 ____ nm",
+     "answer": "100",
+     "verify": "552/1.38/4",
+     "explain": "绿光在膜中的波长 $\\lambda=\\dfrac{552}{1.38}\\ \\mathrm{nm}=400\\ \\mathrm{nm}$。两列反射光的路程差 $2d=\\dfrac\\lambda2$，$d=\\dfrac\\lambda4=100\\ \\mathrm{nm}$。注意用膜中的波长。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "用楔形空气层检查工件表面的平整度，上方是标准玻璃板，下方是工件，俯视看到的条纹如图。空气层左薄右厚，其中一条条纹在 $P$ 处向薄端弯曲。工件表面在 $P$ 处",
+     "choices": [
+      "向上凸起",
+      "向下凹陷",
+      "平整，只是照明不均匀",
+      "无法判断凹凸"
+     ],
+     "answer": 1,
+     "explain": "同一条条纹上各点对应的空气层厚度相同。$P$ 处的条纹弯向薄端，说明薄端一侧这个位置的空气层，已经和这条条纹其余部分一样厚，比它本来应有的厚度大，所以工件在这里是凹下去的。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"50\" y=\"30\" width=\"220\" height=\"130\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"225\" y1=\"30\" x2=\"225\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><path d=\"M155 30 L155 78 Q155 90 141 95 Q155 100 155 112 L155 160\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><text x=\"125\" y=\"99\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"></text><text x=\"48\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">薄端</text><text x=\"272\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">厚端</text><text x=\"172\" y=\"99\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text></svg>"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "双缝间距 {d:d} mm，双缝到屏的距离 {L:d} m，单色光波长 {w:d} nm。屏上相邻两条亮条纹中心的间距为 ____ mm",
+     "vars": {
+      "d": {
+       "choose": [
+        0.2,
+        0.25,
+        0.3
+       ]
+      },
+      "L": {
+       "choose": [
+        0.6,
+        0.9,
+        1.2,
+        1.5
+       ]
+      },
+      "w": {
+       "choose": [
+        450,
+        500,
+        600,
+        640
+       ]
+      }
+     },
+     "let": {
+      "x": "L*w/d/1000"
+     },
+     "answer": "x",
+     "difficulty": 1,
+     "explain": "$\\Delta x=\\dfrac Ld\\lambda=\\dfrac{ {L:d} }{ {d:d}\\times10^{-3} }\\times{w:d}\\times10^{-9}\\ \\mathrm{m}={x:d}\\ \\mathrm{mm}$。"
+    },
+    {
+     "id": "t2",
+     "type": "choice",
+     "mathChoices": false,
+     "stem": "双缝干涉实验中单色光的波长为 {w:d} nm，屏上 $P$ 点到两缝的路程差为 {r:d} nm。$P$ 点处是",
+     "vars": {
+      "w": {
+       "choose": [
+        400,
+        500,
+        600,
+        640
+       ]
+      },
+      "k": [
+       1,
+       4
+      ]
+     },
+     "let": {
+      "r": "(2*k-1)*w/2",
+      "a": "k",
+      "b": "k+1"
+     },
+     "choices": [
+      "从中央向外第 {a:d} 条暗条纹",
+      "从中央向外第 {b:d} 条暗条纹",
+      "从中央向外第 {a:d} 条亮条纹",
+      "从中央向外第 {b:d} 条亮条纹"
+     ],
+     "difficulty": 2,
+     "explain": "路程差是半波长 ${w:d}/2$ 的奇数倍，为暗条纹。第 $k$ 条暗条纹的路程差是 $(2k-1)\\dfrac\\lambda2$，这里 $k={a:d}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "用同一单色光做双缝干涉实验。把双缝间距变为原来的 {a:d} 倍，双缝到屏的距离变为原来的 {b:d} 倍，相邻亮条纹的间距变为原来的 ____ 倍",
+     "vars": {
+      "a": {
+       "choose": [
+        0.5,
+        2,
+        2.5,
+        4
+       ]
+      },
+      "b": {
+       "choose": [
+        0.5,
+        1.5,
+        2,
+        3,
+        5
+       ]
+      }
+     },
+     "let": {
+      "k": "b/a"
+     },
+     "where": "k!=1",
+     "answer": "k",
+     "difficulty": 2,
+     "explain": "$\\Delta x=\\dfrac Ld\\lambda$，与 $L$ 成正比、与 $d$ 成反比：$\\dfrac{ {b:d} }{ {a:d} }={k:d}$。"
+    }
+   ]
+  },
+  {
+   "id": "phca04p05",
+   "title": "实验：用双缝干涉测量光的波长",
+   "prereq": [
+    "phca04p04"
+   ],
+   "keywords": [
+    "双缝干涉测量光的波长 实验",
+    "测波长 测量头 读数",
+    "双缝干涉 实验 高中物理"
+   ],
+   "lesson": "可见光的波长不到千分之一毫米，没有尺子能直接量。双缝把它“放大”成毫米级的条纹间距，量出条纹就算得出波长。\n\n**原理**：$\\Delta x=\\dfrac Ld\\lambda$，所以 $\\lambda=\\dfrac{d}{L}\\Delta x$。$d$ 是双缝间距（已知），$L$ 是双缝到毛玻璃屏的距离，用刻度尺量。\n\n**装置顺序**：光源、透镜、滤光片、单缝、双缝、遮光筒、测量头。滤光片得到单色光；单缝相当于线光源，让照到双缝的光相干。\n\n**操作**：先不装单缝和双缝，调光源使光束沿遮光筒的轴线照亮屏；再装上单缝和双缝，使两者**平行**，相距约 $5$ 到 $10\\ \\mathrm{cm}$；调测量头到条纹清晰。\n\n**测量**：条纹太细，要测多条取平均。分划板中心刻线对准第 1 条亮条纹读 $a_1$，对准第 $n$ 条读 $a_n$：\n$$\\Delta x=\\dfrac{|a_n-a_1|}{n-1}$$\n\n**例** 双缝间距 $0.20\\ \\mathrm{mm}$，$L=0.60\\ \\mathrm{m}$，第 1 条和第 5 条亮条纹的读数是 $2.10\\ \\mathrm{mm}$ 和 $8.10\\ \\mathrm{mm}$，求波长。\n解：$\\Delta x=\\dfrac{8.10-2.10}{4}\\ \\mathrm{mm}=1.50\\ \\mathrm{mm}$，$\\lambda=\\dfrac{0.20\\times10^{-3}\\times1.50\\times10^{-3}}{0.60}\\ \\mathrm{m}=5.0\\times10^{-7}\\ \\mathrm{m}$。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：改变 $L$，用斜率求波长",
+     "body": "横轴是双缝到屏的距离 $L$（$\\mathrm{m}$），纵轴是条纹间距 $\\Delta x$（$\\mathrm{mm}$）。滑块 $w$ 是波长（$\\mathrm{nm}$），$d$ 是双缝间距（$\\mathrm{mm}$）。先固定 $w=600$、$d=0.2$，沿直线看：$L=1.0\\ \\mathrm{m}$ 时 $\\Delta x=3.0\\ \\mathrm{mm}$，间距放大到了毫米级，用普通仪器就量得出。再把 $w$ 调大，直线变陡；把 $d$ 调小，直线也变陡，因为 $\\Delta x=\\dfrac{\\lambda}{d}L$，斜率就是 $\\dfrac{\\lambda}{d}$。实验时改变 $L$ 测几组 $\\Delta x$，画出直线求斜率，再乘以 $d$ 就得到波长，比只测一组可靠。结论：$\\lambda=kd$，$k$ 是图线的斜率。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "w/(1000*d)*x"
+       }
+      ],
+      "params": {
+       "w": [
+        400,
+        700,
+        50,
+        600
+       ],
+       "d": [
+        0.15,
+        0.3,
+        0.05,
+        0.2
+       ]
+      },
+      "x": [
+       0,
+       1.2
+      ],
+      "y": [
+       0,
+       6
+      ]
+     },
+     "check": {
+      "type": "fill",
+      "stem": "双缝间距 $0.20\\ \\mathrm{mm}$，$\\Delta x$–$L$ 图线的斜率为 $2.5\\times10^{-3}$。单色光的波长为 ____ nm",
+      "answer": "500",
+      "verify": "2.5e-3*0.2e-3*1e9",
+      "explain": "$\\lambda=kd=2.5\\times10^{-3}\\times2.0\\times10^{-4}\\ \\mathrm{m}=5.0\\times10^{-7}\\ \\mathrm{m}$。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：除以 $n$ 还是 $n-1$",
+     "body": "题目：分划板从第 1 条亮条纹移到第 6 条亮条纹，移动了 $10.0\\ \\mathrm{mm}$，求条纹间距。\n\n错误解法：一共 6 条，$\\Delta x=\\dfrac{10.0}{6}\\ \\mathrm{mm}\\approx1.67\\ \\mathrm{mm}$。\n\n先找错：在纸上画 6 条竖线，数一数中间的**空当**，只有 5 个。$\\Delta x$ 是相邻两条的间隔，所以 $\\Delta x=\\dfrac{10.0}{5}\\ \\mathrm{mm}=2.00\\ \\mathrm{mm}$。\n\n影响有多大？少算的倍数是 $\\dfrac56$，波长也小成 $\\dfrac56$，$600\\ \\mathrm{nm}$ 会算成 $500\\ \\mathrm{nm}$，橙光就被当成绿光了。\n\n避免办法：看题目怎么编号。从“第 1 条”数到“第 $n$ 条”是 $n-1$ 个间隔；若把起始条纹编为“第 0 条”，数到第 $n$ 条才是 $n$ 个间隔。",
+     "check": {
+      "type": "fill",
+      "stem": "相邻亮条纹等间距。第 2 条与第 8 条亮条纹中心相距 $9.0\\ \\mathrm{mm}$，相邻亮条纹间距为 ____ mm",
+      "answer": "1.5",
+      "verify": "9/(8-2)",
+      "explain": "从第 2 条到第 8 条有 6 个间隔，$\\dfrac{9.0}{6}\\ \\mathrm{mm}=1.5\\ \\mathrm{mm}$。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "example",
+     "title": "完整算一遍，最后一步留给你",
+     "body": "数据：$d=0.25\\ \\mathrm{mm}$，$L=75.0\\ \\mathrm{cm}$，第 1 条亮条纹读数 $1.480\\ \\mathrm{mm}$，第 7 条亮条纹读数 $13.120\\ \\mathrm{mm}$。\n\n第一步，数间隔：$7-1=6$ 个。\n\n第二步，求条纹间距：$\\Delta x=\\dfrac{13.120-1.480}{6}\\ \\mathrm{mm}=1.940\\ \\mathrm{mm}$。\n\n第三步，统一单位：$d=2.5\\times10^{-4}\\ \\mathrm{m}$，$\\Delta x=1.940\\times10^{-3}\\ \\mathrm{m}$，$L=0.750\\ \\mathrm{m}$。单位不统一是这类题丢分最多的地方。\n\n第四步，变形公式：$\\lambda=\\dfrac{d}{L}\\Delta x$。最后的代入由你来算，算完看看落在 $400$ 到 $760\\ \\mathrm{nm}$ 之间没有，不在这个范围就一定有错。",
+     "check": {
+      "type": "fill",
+      "stem": "按上面的数据，单色光的波长为 ____ nm（结果保留 3 位有效数字）",
+      "answer": "647",
+      "verify": "0.25e-3*1.94e-3/0.75*1e9",
+      "explain": "$\\lambda=\\dfrac{2.5\\times10^{-4}\\times1.940\\times10^{-3}}{0.750}\\ \\mathrm{m}\\approx6.47\\times10^{-7}\\ \\mathrm{m}=647\\ \\mathrm{nm}$，是红光。",
+      "sig": 3
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "用双缝干涉测光的波长时，光具座上从左到右依次摆放光源、透镜，然后是",
+     "choices": [
+      "滤光片、双缝、单缝、遮光筒、测量头",
+      "单缝、滤光片、遮光筒、双缝、测量头",
+      "滤光片、单缝、双缝、遮光筒、测量头",
+      "双缝、滤光片、单缝、遮光筒、测量头"
+     ],
+     "answer": 2,
+     "explain": "滤光片先得到单色光，单缝形成线光源，再照到双缝得到两列相干光，光经遮光筒到达测量头。单缝必须在双缝之前。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "order",
+     "stem": "用双缝干涉测单色光的波长，选出正确的操作并排序（有一项是错误操作，不选）。",
+     "steps": [
+      "在光具座上放好光源、遮光筒和屏，调节使光束沿轴线照亮屏",
+      "装上单缝和双缝，调到两者平行，直到看见清晰的干涉条纹",
+      "使分划板中心刻线对准某条亮条纹中心，读出 $a_1$，记为第 1 条",
+      "转动手轮，使刻线对准第 $n$ 条亮条纹中心，读出 $a_n$",
+      "由 $\\Delta x=\\dfrac{|a_n-a_1|}{n-1}$ 算出间距，再算波长",
+      "把单缝转到与双缝垂直，使照到双缝的光更多"
+     ],
+     "answer": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "explain": "先调光路共轴，再装缝调平行，之后测量、计算。单缝与双缝垂直时，双缝处得不到相干光，看不到清晰条纹。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "fill",
+     "stem": "测量条纹位置时，手轮的示数如图所示，读数为 ____ mm",
+     "answer": "6.37",
+     "verify": "6+37*0.01",
+     "explain": "固定刻度露出 $6\\ \\mathrm{mm}$，半毫米刻线未露出；可动刻度约第 $37.0$ 格对齐基线，读数 $6\\ \\mathrm{mm}+37.0\\times0.01\\ \\mathrm{mm}=6.370\\ \\mathrm{mm}$，要估读到千分位。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"28\" y=\"84\" width=\"117.6\" height=\"32\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"100\" x2=\"145.6\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"100\" x2=\"50\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"50\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">0</text><line x1=\"65\" y1=\"100\" x2=\"65\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"80\" y1=\"100\" x2=\"80\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"95\" y1=\"100\" x2=\"95\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"110\" y1=\"100\" x2=\"110\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"125\" y1=\"100\" x2=\"125\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"125\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"140\" y1=\"100\" x2=\"140\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"57.5\" y1=\"100\" x2=\"57.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"72.5\" y1=\"100\" x2=\"72.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"87.5\" y1=\"100\" x2=\"87.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"102.5\" y1=\"100\" x2=\"102.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"117.5\" y1=\"100\" x2=\"117.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"132.5\" y1=\"100\" x2=\"132.5\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><rect x=\"145.6\" y=\"40\" width=\"120\" height=\"120\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"145.6\" y1=\"149\" x2=\"165.6\" y2=\"149\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"170.6\" y=\"154\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">30</text><line x1=\"145.6\" y1=\"142\" x2=\"157.6\" y2=\"142\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"135\" x2=\"157.6\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"128\" x2=\"157.6\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"121\" x2=\"157.6\" y2=\"121\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"114\" x2=\"165.6\" y2=\"114\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"170.6\" y=\"119\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">35</text><line x1=\"145.6\" y1=\"107\" x2=\"157.6\" y2=\"107\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"100\" x2=\"157.6\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"93\" x2=\"157.6\" y2=\"93\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"86\" x2=\"157.6\" y2=\"86\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"79\" x2=\"165.6\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"170.6\" y=\"84\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">40</text><line x1=\"145.6\" y1=\"72\" x2=\"157.6\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"65\" x2=\"157.6\" y2=\"65\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"58\" x2=\"157.6\" y2=\"58\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"145.6\" y1=\"51\" x2=\"157.6\" y2=\"51\" stroke=\"#1d2320\" stroke-width=\"1.2\"/></svg>",
+     "range": [
+      6.368,
+      6.372
+     ]
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "某次实验中，双缝间距 $d=0.20\\ \\mathrm{mm}$，双缝到屏的距离 $L=70.0\\ \\mathrm{cm}$。分划板中心刻线对准第 1 条亮条纹时读数为 $1.150\\ \\mathrm{mm}$，对准第 6 条亮条纹时读数为 $11.650\\ \\mathrm{mm}$。单色光的波长为 ____ nm",
+     "answer": "600",
+     "verify": "0.2e-3*(11.65-1.15)/5*1e-3/0.7*1e9",
+     "explain": "间隔有 5 个，$\\Delta x=\\dfrac{11.650-1.150}{5}\\ \\mathrm{mm}=2.10\\ \\mathrm{mm}$。$\\lambda=\\dfrac{d}{L}\\Delta x=\\dfrac{2.0\\times10^{-4}\\times2.10\\times10^{-3}}{0.700}\\ \\mathrm{m}=6.0\\times10^{-7}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "调节后，从目镜中看到的条纹很清晰，但与分划板的竖直刻线不平行，如图所示。接下来应当",
+     "choices": [
+      "转动测量头，使刻线与条纹平行",
+      "转动单缝，使单缝与双缝平行",
+      "移动光源，使光源靠近单缝",
+      "更换滤光片，使条纹间距变大"
+     ],
+     "answer": 0,
+     "explain": "条纹清晰，说明单缝与双缝已经平行，问题出在测量头的方位上。转动测量头让竖直刻线与条纹平行，读出的才是垂直于条纹方向的距离。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><circle cx=\"160\" cy=\"95\" r=\"80\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"92.3\" y1=\"127.2\" x2=\"128.8\" y2=\"26.8\" stroke=\"#8fa39c\" stroke-width=\"5\"/><line x1=\"111.3\" y1=\"152\" x2=\"159.3\" y2=\"20\" stroke=\"#8fa39c\" stroke-width=\"5\"/><line x1=\"134.3\" y1=\"165.5\" x2=\"185.7\" y2=\"24.5\" stroke=\"#8fa39c\" stroke-width=\"5\"/><line x1=\"160.7\" y1=\"170\" x2=\"208.7\" y2=\"38\" stroke=\"#8fa39c\" stroke-width=\"5\"/><line x1=\"191.2\" y1=\"163.2\" x2=\"227.7\" y2=\"62.8\" stroke=\"#8fa39c\" stroke-width=\"5\"/><line x1=\"160\" y1=\"18\" x2=\"160\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"95\" x2=\"200\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"256\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">分划板</text><line x1=\"254\" y1=\"58\" x2=\"163\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"256\" y=\"130\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">条纹</text><line x1=\"254\" y1=\"126\" x2=\"206\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）某同学观察到的干涉条纹太密，不便测量。下列做法能使条纹间距变大的是",
+     "choices": [
+      "换用间距更小的双缝",
+      "增大单缝与双缝间的距离",
+      "增大双缝与屏间的距离",
+      "把红色滤光片换成蓝色滤光片"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "$\\Delta x=\\dfrac Ld\\lambda$，减小 $d$、增大 $L$、增大 $\\lambda$ 都能使条纹变疏。单缝到双缝的距离不影响间距；蓝光波长比红光短，条纹更密。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "judge",
+     "stem": "判断下列关于该实验的说法是否正确。",
+     "statements": [
+      "测多条亮条纹的总间距再除以间隔数，可以减小测量误差",
+      "单缝与双缝不平行，会使条纹模糊甚至看不到",
+      "去掉滤光片改用白光，屏上就没有任何条纹"
+     ],
+     "answer": [
+      true,
+      true,
+      false
+     ],
+     "explain": "读数误差分摊到多个间隔上，平均间距更准。单缝不平行于双缝时，不同位置的光产生的条纹错开重叠，变得模糊。白光也能产生条纹，中央白色、两侧彩色，只是不便测量。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "某小组保持双缝间距 $d=0.25\\ \\mathrm{mm}$ 不变，多次改变双缝到屏的距离 $L$，测出对应的条纹间距 $\\Delta x$，作出如图所示的图线。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 图线的斜率为 ____ $\\times10^{-3}$",
+       "answer": "2.6",
+       "verify": "(2.34-1.30)/(0.90-0.50)"
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 单色光的波长为 ____ nm",
+       "answer": "650",
+       "verify": "(2.34-1.30)/(0.90-0.50)*1e-3*0.25e-3*1e9"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若每次测 $L$ 时，都把同一小段固定长度漏掉了，用图线斜率求出的波长",
+       "choices": [
+        "偏大",
+        "不受影响",
+        "偏小",
+        "可能偏大也可能偏小"
+       ],
+       "answer": 1
+      }
+     ],
+     "explain": "(1) $\\Delta x=\\dfrac{\\lambda}{d}L$，斜率 $k=\\dfrac{(2.34-1.30)\\times10^{-3}}{0.90-0.50}=2.6\\times10^{-3}$，没有单位。(2) $\\lambda=kd=2.6\\times10^{-3}\\times2.5\\times10^{-4}\\ \\mathrm{m}=6.5\\times10^{-7}\\ \\mathrm{m}$。(3) $L$ 都少了同一长度，图线只是平移，斜率不变。这就是用图像法的好处。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><line x1=\"55\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"300,165 292,168.4 292,161.6\" fill=\"#1d2320\"/><line x1=\"55\" y1=\"165\" x2=\"55\" y2=\"15\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"55,15 58.4,23 51.6,23\" fill=\"#1d2320\"/><text x=\"47\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><text x=\"306\" y=\"157\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">L/m</text><text x=\"63\" y=\"21\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Δx/mm</text><line x1=\"55\" y1=\"165\" x2=\"273.5\" y2=\"36.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"97.4\" r=\"2.8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"193\" cy=\"83.9\" r=\"2.8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"216\" cy=\"70.4\" r=\"2.8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"239\" cy=\"56.8\" r=\"2.8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"262\" cy=\"43.3\" r=\"2.8\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"97.4\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"97.4\" x2=\"170\" y2=\"97.4\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"262\" y1=\"165\" x2=\"262\" y2=\"43.3\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"43.3\" x2=\"262\" y2=\"43.3\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0.50</text><text x=\"254\" y=\"183\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">0.90</text><text x=\"50\" y=\"102.4\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">1.30</text><text x=\"50\" y=\"48.3\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">2.34</text></svg>"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "choice",
+     "stem": "某同学把第 1 条到第 6 条亮条纹的间距除以 6 作为 $\\Delta x$，由此算出波长为 $525\\ \\mathrm{nm}$，其他数据和计算无误。这束光的实际波长为",
+     "choices": [
+      "$525\\ \\mathrm{nm}$",
+      "$438\\ \\mathrm{nm}$",
+      "$630\\ \\mathrm{nm}$",
+      "$656\\ \\mathrm{nm}$"
+     ],
+     "answer": 2,
+     "explain": "从第 1 条到第 6 条只有 5 个间隔，他算出的 $\\Delta x$ 是实际值的 $\\dfrac56$，波长也是实际值的 $\\dfrac56$。实际波长 $525\\times\\dfrac65\\ \\mathrm{nm}=630\\ \\mathrm{nm}$。"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "某套装置的双缝间距未知。先用波长为 $632.8\\ \\mathrm{nm}$ 的激光实验，测得 6 条相邻亮条纹的首尾中心相距 $7.91\\ \\mathrm{mm}$；保持装置不变，换用另一单色光，测得 6 条相邻亮条纹的首尾中心相距 $6.50\\ \\mathrm{mm}$。该单色光的波长为 ____ nm（结果保留 3 位有效数字）",
+     "answer": "520",
+     "verify": "632.8*6.5/7.91",
+     "explain": "$L$、$d$ 都不变，$\\Delta x$ 与 $\\lambda$ 成正比，间隔数相同时总间距也与 $\\lambda$ 成正比：$\\lambda=632.8\\times\\dfrac{6.50}{7.91}\\ \\mathrm{nm}\\approx520\\ \\mathrm{nm}$。不必先求 $d$。",
+     "sig": 3
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "分划板中心刻线对准第 1 条亮条纹时读数为 {a:d} mm，对准第 {n:d} 条亮条纹时读数为 {b:d} mm。相邻亮条纹中心的间距为 ____ mm",
+     "vars": {
+      "a": {
+       "choose": [
+        0.8,
+        1.2,
+        1.5,
+        2.4
+       ]
+      },
+      "n": [
+       5,
+       8
+      ],
+      "x": {
+       "choose": [
+        1.2,
+        1.5,
+        1.6,
+        1.8,
+        2.1,
+        2.4
+       ]
+      }
+     },
+     "let": {
+      "m": "n-1",
+      "b": "a+m*x"
+     },
+     "answer": "x",
+     "difficulty": 1,
+     "explain": "有 ${m:d}$ 个间隔，$\\Delta x=\\dfrac{ {b:d}-{a:d} }{ {m:d} }\\ \\mathrm{mm}={x:d}\\ \\mathrm{mm}$。"
+    },
+    {
+     "id": "t2",
+     "stem": "双缝间距 {d:d} mm，双缝到屏的距离 {L:d} m，测得相邻亮条纹间距为 {x:d} mm。单色光的波长为 ____ nm（结果保留 3 位有效数字）",
+     "vars": {
+      "d": {
+       "choose": [
+        0.2,
+        0.25,
+        0.3
+       ]
+      },
+      "L": {
+       "choose": [
+        0.6,
+        0.7,
+        0.8,
+        1
+       ]
+      },
+      "x": {
+       "choose": [
+        1.2,
+        1.4,
+        1.5,
+        1.8,
+        2,
+        2.1
+       ]
+      }
+     },
+     "let": {
+      "w": "d*x*1000/L"
+     },
+     "where": "w>=400 and w<=760",
+     "answer": "w",
+     "sig": 3,
+     "difficulty": 2,
+     "explain": "$\\lambda=\\dfrac dL\\Delta x=\\dfrac{ {d:d}\\times10^{-3}\\times{x:d}\\times10^{-3} }{ {L:d} }\\ \\mathrm{m}\\approx{w:d}\\ \\mathrm{nm}$。"
+    },
+    {
+     "id": "t3",
+     "stem": "已知单色光波长为 {w:d} nm，双缝间距为 {d:d} mm。要使第 1 条到第 6 条亮条纹的中心相距 {s:d} mm，双缝到屏的距离应为 ____ m",
+     "vars": {
+      "w": {
+       "choose": [
+        500,
+        600,
+        640
+       ]
+      },
+      "d": {
+       "choose": [
+        0.2,
+        0.25,
+        0.3
+       ]
+      },
+      "L": {
+       "choose": [
+        0.6,
+        0.8,
+        1,
+        1.2
+       ]
+      }
+     },
+     "let": {
+      "x": "L*w/d/1000",
+      "s": "5*x"
+     },
+     "answer": "L",
+     "difficulty": 3,
+     "explain": "$\\Delta x=\\dfrac{ {s:d} }{5}\\ \\mathrm{mm}={x:d}\\ \\mathrm{mm}$，$L=\\dfrac{d\\,\\Delta x}{\\lambda}={L:d}\\ \\mathrm{m}$。"
+    }
+   ]
+  },
+  {
+   "id": "phca04p06",
+   "title": "光的衍射 偏振 激光",
+   "prereq": [
+    "phca04p04"
+   ],
+   "keywords": [
+    "光的衍射 单缝衍射",
+    "光的偏振 偏振片",
+    "激光 特点 应用"
+   ],
+   "lesson": "光能拐弯，还有“方向性”，这两件事把光的波动性补充完整。\n\n**衍射**：光绕过障碍物、偏离直线传播的现象。障碍物或孔的尺寸与波长差不多，甚至更小时，衍射才明显。\n- 单缝衍射：中央亮条纹**最宽最亮**，两侧变窄变暗。缝越窄或波长越长，条纹越宽。\n- 圆盘衍射：影子中心出现亮斑，叫泊松亮斑。\n\n**偏振**：只有横波才有偏振，所以它说明**光是横波**。太阳、电灯发出的自然光，在垂直于传播方向的各个方向上振动强度相同；经过偏振片后，只剩沿**透振方向**振动的光。再经第二片，两片透振方向平行时最亮，垂直时最暗。玻璃、水面的反射光也是偏振光。\n\n**激光**：人工产生的相干光，相干性好、平行度好、亮度高，用于通信、测距、切割和医疗。\n\n**例** 一束自然光依次通过偏振片 $A$、$B$，此时屏最亮。把 $B$ 绕光的传播方向转动一周，屏上出现几次最暗？\n解：最亮说明两片透振方向平行。$B$ 转过 $90^\\circ$ 和 $270^\\circ$ 时，两者垂直，屏最暗，共 **2 次**。",
+   "ways": [
+    {
+     "id": "w1",
+     "kind": "see",
+     "title": "拖一拖：缝越窄，光散得越开",
+     "body": "图中画的是单缝衍射时屏上的相对亮度，横轴是屏上位置，中央亮度取为 $1$，$a$ 表示缝宽。拖动滑块把 $a$ 调小，你会看到中央的亮峰变宽，两侧的小峰也向外移；把 $a$ 调大，图样向中间收拢，几乎只剩一条细亮线，看起来就像光沿直线传播。因为缝越宽，偏离一点方向，缝上各处来的光就互相抵消了。再注意两点：中央亮条纹的宽度是两侧亮条纹的 2 倍，两侧的亮度小得多。实际中缝变窄时进来的光也少，整体会变暗。结论：缝越窄，衍射越明显，条纹越宽。",
+     "explore": {
+      "kind": "graph",
+      "fns": [
+       {
+        "f": "(sin(a*x+0.0001)/(a*x+0.0001))^2"
+       }
+      ],
+      "params": {
+       "a": [
+        0.5,
+        3,
+        0.25,
+        1
+       ]
+      },
+      "x": [
+       -10,
+       10
+      ],
+      "y": [
+       0,
+       1.1
+      ]
+     },
+     "check": {
+      "type": "choice",
+      "stem": "用同一单色光做单缝衍射实验，只把缝调窄一些，中央亮条纹将",
+      "choices": [
+       "变宽、变亮",
+       "变宽、变暗",
+       "变窄、变暗",
+       "变窄、变亮"
+      ],
+      "answer": 1,
+      "explain": "缝越窄，衍射越明显，中央亮条纹越宽；同时通过缝的光变少，条纹变暗。"
+     }
+    },
+    {
+     "id": "w2",
+     "kind": "mistake",
+     "title": "易错对照：双缝条纹还是单缝条纹",
+     "body": "题目：屏上出现明暗相间的条纹，中间一条又宽又亮，两侧又窄又暗。它是双缝干涉图样吗？\n\n错误想法：只要是明暗相间的条纹，就是干涉。\n\n先找错：衍射同样有明暗条纹，区别在**宽度和亮度**。双缝干涉的条纹等间距，中间几条亮度也差不多；单缝衍射的中央亮条纹最宽最亮。所以题中是单缝衍射。\n\n还有一个常见错误：把双缝挡住一条，认为屏上只剩一条亮线。实际上剩下的那条缝会产生单缝衍射条纹。\n\n避免办法：看到条纹图，先量相邻亮条纹的间隔是否相等，相等是双缝，中央特别宽是单缝。",
+     "check": {
+      "type": "choice",
+      "stem": "双缝干涉实验中，遮住其中一条缝，屏上看到的是",
+      "choices": [
+       "中央宽、两侧窄的条纹",
+       "等间距的条纹",
+       "一条细亮线",
+       "一片均匀的亮光"
+      ],
+      "answer": 0,
+      "explain": "只剩一条缝时发生单缝衍射，中央亮条纹最宽最亮，两侧逐渐变暗。"
+     }
+    },
+    {
+     "id": "w3",
+     "kind": "story",
+     "title": "真实情境：偏振片能滤掉什么",
+     "body": "隔着玻璃橱窗拍照，常常拍到自己的倒影；拍水里的鱼，水面白花花一片。摄影师会在镜头前装一片偏振镜，慢慢转动，倒影就淡下去了。\n\n原因是：玻璃和水面的**反射光是偏振光**，而橱窗里、水里物体来的光大体是自然光。把偏振镜的透振方向转到与反射光的振动方向垂直，反射光大部分被挡住，物体的光还能透过一部分，画面就清楚了。代价是整体变暗，要适当延长曝光。\n\n手机和电脑的液晶屏也离不开偏振片。戴偏振太阳镜看手机，转动手机到某个角度，屏幕几乎全黑，就是因为屏幕发出的光本身是偏振光。纵波没有这种“方向选择”，所以声音不会偏振。"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "difficulty": 1,
+     "type": "choice",
+     "stem": "下列现象中，能说明光是横波的是",
+     "choices": [
+      "肥皂泡在阳光下呈现彩色花纹",
+      "激光通过很窄的单缝后散开",
+      "阳光通过三棱镜后分成七色",
+      "转动偏振片时，看到的水面反光忽明忽暗"
+     ],
+     "answer": 3,
+     "explain": "偏振是横波特有的现象。干涉、衍射是一切波都有的，只能说明光是波；色散是折射现象。"
+    },
+    {
+     "id": "q2",
+     "difficulty": 1,
+     "type": "match",
+     "stem": "把现象或应用与所依据的原理连起来。",
+     "left": [
+      "小圆盘的影子中心有一个亮斑",
+      "相机镜头前加镜片消除玻璃反光",
+      "激光束射向月球再返回，用来测距离",
+      "检查镜片表面是否平整时看到的条纹"
+     ],
+     "right": [
+      "光的偏振",
+      "薄膜干涉",
+      "光的衍射",
+      "激光的平行度好"
+     ],
+     "answer": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "explain": "圆盘中心的亮斑是衍射产生的泊松亮斑。反射光是偏振光，可用偏振片滤去。激光平行度好，传播很远仍很集中。检查平整度利用空气薄层两个表面的反射光干涉。"
+    },
+    {
+     "id": "q3",
+     "difficulty": 1,
+     "type": "judge",
+     "stem": "判断下列说法是否正确。",
+     "statements": [
+      "单缝衍射图样中，中央亮条纹最宽最亮",
+      "孔的尺寸越大，光的衍射现象越明显",
+      "自然光通过一个偏振片后变成偏振光"
+     ],
+     "answer": [
+      true,
+      false,
+      true
+     ],
+     "explain": "孔或障碍物的尺寸与波长接近或更小时，衍射才明显，孔越大越接近直线传播。偏振片只让沿透振方向振动的光通过，所以透射光是偏振光。"
+    },
+    {
+     "id": "q4",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "用同一束单色激光分别照射双缝和单缝，屏上得到如图所示的甲、乙两种图样。下列说法正确的是",
+     "choices": [
+      "甲是双缝干涉图样，条纹等间距",
+      "乙是双缝干涉图样，中央条纹最宽",
+      "甲、乙都是单缝衍射图样，缝宽不同",
+      "甲是单缝衍射图样，乙是双缝干涉图样"
+     ],
+     "answer": 0,
+     "explain": "双缝干涉条纹宽度相同、等间距，对应甲。单缝衍射中央亮条纹最宽最亮，两侧窄而暗，对应乙。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><rect x=\"60\" y=\"30\" width=\"200\" height=\"34\" fill=\"#1d2320\"/><rect x=\"75\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"95\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"115\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"135\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"155\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"175\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"195\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"215\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"235\" y=\"30\" width=\"10\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"60\" y=\"100\" width=\"200\" height=\"34\" fill=\"#1d2320\"/><rect x=\"138\" y=\"100\" width=\"44\" height=\"34\" fill=\"#f4f7f5\" opacity=\"1\"/><rect x=\"187\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.45\"/><rect x=\"211\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.28\"/><rect x=\"235\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.16\"/><rect x=\"115\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.45\"/><rect x=\"91\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.28\"/><rect x=\"67\" y=\"100\" width=\"18\" height=\"34\" fill=\"#f4f7f5\" opacity=\"0.16\"/><text x=\"38\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">甲</text><text x=\"38\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">乙</text></svg>"
+    },
+    {
+     "id": "q5",
+     "difficulty": 2,
+     "type": "multi",
+     "stem": "（多选）如图，电灯发出的光依次通过偏振片 $P$ 和 $Q$ 照到屏上。$P$ 固定，$Q$ 以光的传播方向为轴转动。下列说法正确的是",
+     "choices": [
+      "$P$、$Q$ 透振方向垂直时，屏最亮",
+      "到达 $Q$ 的光是偏振光",
+      "撤去 $Q$ 而转动 $P$，屏的亮度明显变化",
+      "$Q$ 转动一周，屏出现两次最暗"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explain": "灯光是自然光，经过 $P$ 后成为偏振光。两片透振方向平行时最亮，垂直时最暗，$Q$ 转一周有两次垂直。自然光各振动方向强度相同，只转动 $P$，透过的光强不变。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><circle cx=\"40\" cy=\"90\" r=\"9\" fill=\"#fff\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"53\" y1=\"90\" x2=\"58\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"49.2\" y1=\"80.8\" x2=\"52.7\" y2=\"77.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"77\" x2=\"40\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"30.8\" y1=\"80.8\" x2=\"27.3\" y2=\"77.3\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"27\" y1=\"90\" x2=\"22\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"30.8\" y1=\"99.2\" x2=\"27.3\" y2=\"102.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"103\" x2=\"40\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"49.2\" y1=\"99.2\" x2=\"52.7\" y2=\"102.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"40\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">灯</text><line x1=\"62\" y1=\"90\" x2=\"275\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><ellipse cx=\"120\" cy=\"90\" rx=\"16\" ry=\"44\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"120\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><ellipse cx=\"200\" cy=\"90\" rx=\"16\" ry=\"44\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"200\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">Q</text><line x1=\"113\" y1=\"56\" x2=\"113\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"120\" y1=\"52\" x2=\"120\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"127\" y1=\"56\" x2=\"127\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"193\" y1=\"56\" x2=\"193\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"200\" y1=\"52\" x2=\"200\" y2=\"128\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"207\" y1=\"56\" x2=\"207\" y2=\"124\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"278\" y1=\"40\" x2=\"278\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"278\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">屏</text></svg>"
+    },
+    {
+     "id": "q6",
+     "difficulty": 2,
+     "type": "choice",
+     "stem": "夜间会车时，对面车灯很刺眼。有人设想在车灯玻璃和驾驶员前方的挡风玻璃上都装偏振片，透振方向都与水平方向成 $45^\\circ$ 且倾斜方向相同（都从各自驾驶员看去的左下到右上）。这样设计的目的是",
+     "choices": [
+      "使自己的车灯照到路面时更亮",
+      "两车相向行驶时，对方灯光基本被挡住",
+      "使对方的车灯变成自然光",
+      "使自己的灯光经路面反射后完全看不见"
+     ],
+     "answer": 1,
+     "explain": "从自己的位置看，自己车灯和挡风玻璃的透振方向相同，自己灯光照亮的景物能看见。对面的车掉了个头，它的透振方向从这边看变成左上到右下，与自己挡风玻璃的透振方向垂直，直射来的灯光基本透不过来。"
+    },
+    {
+     "id": "q7",
+     "difficulty": 2,
+     "type": "fill",
+     "stem": "向月球上的反射器发射激光脉冲，经 $2.56\\ \\mathrm{s}$ 收到返回的光，$c=3.00\\times10^8\\ \\mathrm{m/s}$。此时激光器到反射器的距离为 ____ $\\times10^8$ m",
+     "answer": "3.84",
+     "verify": "3*2.56/2",
+     "explain": "光走了一个来回，$s=\\dfrac{ct}{2}=\\dfrac{3.00\\times10^8\\times2.56}{2}\\ \\mathrm{m}=3.84\\times10^8\\ \\mathrm{m}$。激光平行度好、能量集中，才能传这么远还收得到。"
+    },
+    {
+     "id": "q8",
+     "difficulty": 3,
+     "type": "fill",
+     "stem": "一束偏振光垂直照射一片匀速转动的偏振片，偏振片以光束为轴，每秒转 $5$ 圈。透射光照到光敏元件上，元件每秒内测到亮度达到最大的次数为 ____",
+     "answer": "10",
+     "verify": "5*2",
+     "explain": "偏振片的透振方向是一条直线，转过 $180^\\circ$ 就与原来重合，所以每转一圈出现 2 次最亮、2 次最暗。每秒转 5 圈，最亮出现 10 次。"
+    },
+    {
+     "id": "q9",
+     "difficulty": 3,
+     "type": "steps",
+     "stem": "工厂用激光在线监测细丝的直径。如图，波长 $650\\ \\mathrm{nm}$ 的激光垂直照射细丝，在 $L=2.0\\ \\mathrm{m}$ 处的屏上出现明暗相间的条纹，图样与同样宽度的单缝产生的相似，中央亮条纹的宽度 $\\Delta=\\dfrac{2\\lambda L}{a}$，$a$ 为细丝的直径。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 屏上出现条纹，是因为光发生了",
+       "choices": [
+        "折射",
+        "偏振",
+        "衍射",
+        "全反射"
+       ],
+       "answer": 2
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 测得 $\\Delta=26\\ \\mathrm{mm}$，细丝的直径为 ____ mm",
+       "answer": "0.1",
+       "verify": "2*650e-9*2/26e-3*1000"
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若监测中发现中央亮条纹逐渐变宽，说明细丝",
+       "choices": [
+        "变粗",
+        "变细",
+        "粗细不变，但位置移动",
+        "粗细不变，但表面变亮"
+       ],
+       "answer": 1
+      }
+     ],
+     "explain": "(1) 光绕过细丝偏离直线传播，是衍射。(2) $a=\\dfrac{2\\lambda L}{\\Delta}=\\dfrac{2\\times6.5\\times10^{-7}\\times2.0}{2.6\\times10^{-2}}\\ \\mathrm{m}=1.0\\times10^{-4}\\ \\mathrm{m}=0.10\\ \\mathrm{mm}$。(3) $\\Delta$ 与 $a$ 成反比，条纹变宽说明细丝变细。尺寸越小衍射越明显，正好用来测微小的尺寸。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 160\"><rect x=\"20\" y=\"68\" width=\"50\" height=\"24\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"45\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">激光器</text><line x1=\"70\" y1=\"80\" x2=\"120\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"100,80 92,83.4 92,76.6\" fill=\"#1d2320\"/><circle cx=\"122\" cy=\"80\" r=\"4\" fill=\"#1d2320\"/><text x=\"122\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">细丝</text><line x1=\"122\" y1=\"80\" x2=\"280\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"122\" y1=\"80\" x2=\"280\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"282\" y1=\"20\" x2=\"282\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"282\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">屏</text><text x=\"200\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">L = 2.0 m</text><line x1=\"150\" y1=\"126\" x2=\"122\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"122,126 130,122.6 130,129.4\" fill=\"#1d2320\"/><line x1=\"250\" y1=\"126\" x2=\"281\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"281,126 273,129.4 273,122.6\" fill=\"#1d2320\"/><line x1=\"150\" y1=\"126\" x2=\"250\" y2=\"126\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"300\" y=\"85\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Δ</text><line x1=\"293\" y1=\"65\" x2=\"293\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"293,45 296.4,53 289.6,53\" fill=\"#1d2320\"/><line x1=\"293\" y1=\"95\" x2=\"293\" y2=\"115\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"293,115 289.6,107 296.4,107\" fill=\"#1d2320\"/><line x1=\"293\" y1=\"65\" x2=\"293\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>"
+    },
+    {
+     "id": "q10",
+     "difficulty": 3,
+     "type": "multi",
+     "stem": "（多选）单色自然光经单缝照射双缝，屏上有清晰的干涉条纹。现用偏振片做下列改动，对应结果正确的是",
+     "choices": [
+      "在单缝前加一片偏振片，条纹间距不变，亮度减小",
+      "在单缝前加一片偏振片并转动它，条纹间距随之变化",
+      "两条缝后各贴一片偏振片，透振方向互相垂直，条纹消失",
+      "两条缝后各贴一片偏振片，透振方向互相平行，条纹消失"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "偏振片不改变波长，$\\Delta x=\\dfrac Ld\\lambda$ 不变，只是挡掉一部分光。两缝出来的光振动方向互相垂直时，不满足“振动方向相同”的相干条件，条纹消失，屏上变成均匀的亮光；透振方向平行时仍能干涉。"
+    }
+   ],
+   "templates": [
+    {
+     "id": "t1",
+     "stem": "激光测距仪向目标发出光脉冲，经 {t:d} μs 收到反射光，$c=3.0\\times10^8\\ \\mathrm{m/s}$。目标的距离为 ____ m",
+     "vars": {
+      "t": {
+       "choose": [
+        0.4,
+        0.6,
+        1,
+        1.2,
+        2,
+        2.4,
+        3,
+        5,
+        8
+       ]
+      }
+     },
+     "let": {
+      "s": "150*t"
+     },
+     "answer": "s",
+     "difficulty": 1,
+     "explain": "光走来回，$s=\\dfrac{ct}{2}=\\dfrac{3.0\\times10^8\\times{t:d}\\times10^{-6} }{2}\\ \\mathrm{m}={s:d}\\ \\mathrm{m}$。"
+    },
+    {
+     "id": "t2",
+     "type": "judge",
+     "stem": "用同一单色光做单缝衍射实验，缝宽由 {a:d} mm 调为 {b:d} mm，其他条件不变，中央亮条纹变宽。",
+     "vars": {
+      "a": {
+       "choose": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+       ]
+      },
+      "b": {
+       "choose": [
+        0.08,
+        0.15,
+        0.25,
+        0.35
+       ]
+      }
+     },
+     "truth": "b<a",
+     "difficulty": 1,
+     "explain": "缝越窄，衍射越明显，中央亮条纹越宽。比较 {a:d} mm 和 {b:d} mm：缝变窄则变宽，缝变宽则变窄。"
+    },
+    {
+     "id": "t3",
+     "stem": "一束偏振光通过绕光束匀速转动的偏振片，透射光每隔 {t:d} s 出现一次最暗。偏振片转动的周期为 ____ s",
+     "vars": {
+      "t": {
+       "choose": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.4,
+        0.5,
+        1.5
+       ]
+      }
+     },
+     "let": {
+      "T": "2*t"
+     },
+     "answer": "T",
+     "difficulty": 2,
+     "explain": "转过 $180^\\circ$ 透振方向就与原来重合，一个周期内最暗出现 2 次，$T=2\\times{t:d}\\ \\mathrm{s}={T:d}\\ \\mathrm{s}$。"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "phca04t01",
+   "title": "折射与全反射的几何光路",
+   "band": 2,
+   "prereq": [
+    "phca04p01",
+    "phca04p03"
+   ],
+   "keywords": [
+    "折射 全反射 几何光路",
+    "光的折射 综合计算",
+    "全反射 临界光线 例题"
+   ],
+   "method": {
+    "name": "先画准光路，再用几何找角，最后用折射定律或临界角列式",
+    "steps": [
+     "画出每个界面的法线，标出已知角，判断光是从光密到光疏还是反过来",
+     "光密到光疏时，先算 $\\sin C=\\dfrac1n$，与入射角比较，确定是折射射出还是全反射",
+     "用三角形内角和、互余、对称等几何关系，把折射角、反射角与图形的边角连起来",
+     "列 $n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$（$\\theta_1$ 在空气中），遇到“恰好”就代入临界角",
+     "求时间时用 $v=\\dfrac cn$，$t=\\dfrac{s}{v}=\\dfrac{ns}{c}$，$s$ 是介质中的实际路程"
+    ]
+   },
+   "norm": "规范书写：先作出光路图，标明法线和角；写“由折射定律得”“设临界角为 $C$，$\\sin C=\\dfrac1n$”等依据；判断全反射时要写出入射角与临界角的比较，不能只写结论；最后统一单位代数值。",
+   "examples": [
+    {
+     "stem": "如图，棱镜的横截面为直角三角形 $ABC$，$\\angle C=90^\\circ$，$\\angle A=30^\\circ$，折射率 $n=\\sqrt3$。一细束单色光垂直 $AC$ 面射入，射到 $AB$ 面。求：(1) 光从 $AB$ 面射出时的折射角及相对入射方向偏转的角度；(2) 若换用同样形状的棱镜，使光在 $AB$ 面恰好不能射出，折射率应为多大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><polygon points=\"90,20 90,170 176.6,170\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"25\" y1=\"110\" x2=\"90\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"57.5,110 49.5,113.4 49.5,106.6\" fill=\"#1d2320\"/><line x1=\"90\" y1=\"110\" x2=\"142\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"121.2,110 113.2,113.4 113.2,106.6\" fill=\"#1d2320\"/><line x1=\"142\" y1=\"110\" x2=\"207\" y2=\"147.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"181,132.5 172.4,131.4 175.7,125.6\" fill=\"#1d2320\"/><line x1=\"112.6\" y1=\"127\" x2=\"194\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"80\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"80\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"186.6\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"212\" y=\"82\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">法线</text><line x1=\"90\" y1=\"160\" x2=\"100\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"100\" y1=\"160\" x2=\"100\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1\"/><text x=\"94\" y=\"76\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">30°</text></svg>",
+     "steps": [
+      "光垂直 $AC$ 射入，方向不变，在棱镜内平行于 $CB$ 前进。",
+      "光线与 $AB$ 的夹角等于 $\\angle B=60^\\circ$，所以在 $AB$ 面的入射角 $i=90^\\circ-60^\\circ=30^\\circ$。",
+      "设临界角为 $C_0$，$\\sin C_0=\\dfrac1n=\\dfrac{\\sqrt3}{3}>\\sin30^\\circ$，即 $i<C_0$，光能射出。",
+      "由折射定律 $n=\\dfrac{\\sin r}{\\sin i}$，得 $\\sin r=\\sqrt3\\times\\dfrac12=\\dfrac{\\sqrt3}{2}$，折射角 $r=60^\\circ$。",
+      "偏转角为 $r-i=30^\\circ$，光偏向棱镜较厚的底边 $CB$ 一侧。",
+      "恰好不能射出时 $i$ 等于临界角：$\\sin30^\\circ=\\dfrac{1}{n'}$，$n'=2$。"
+     ]
+    },
+    {
+     "stem": "如图，玻璃砖的横截面是边长 $a=6.0\\ \\mathrm{cm}$ 的正方形 $ABCD$，折射率 $n=\\sqrt2$。一细束单色光从 $AB$ 边的中点 $P$ 以 $45^\\circ$ 的入射角斜向上射入。不考虑多次反射，$c=3.0\\times10^8\\ \\mathrm{m/s}$，求光从 $CD$ 边射出前，在玻璃砖内传播的时间。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"95\" y=\"30\" width=\"130\" height=\"130\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"35\" y1=\"155\" x2=\"95\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"65,125 61.7,133 57,128.3\" fill=\"#1d2320\"/><line x1=\"95\" y1=\"95\" x2=\"207.6\" y2=\"30\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"151.3,62.5 146,69.4 142.7,63.6\" fill=\"#1d2320\"/><line x1=\"207.6\" y1=\"30\" x2=\"225\" y2=\"40.1\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"220.6,37.5 212,36.5 215.4,30.6\" fill=\"#1d2320\"/><line x1=\"225\" y1=\"40.1\" x2=\"285\" y2=\"100.1\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"261,76.1 253,72.8 257.7,68\" fill=\"#1d2320\"/><line x1=\"60\" y1=\"95\" x2=\"145\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"84\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"84\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"237\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"237\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><text x=\"104\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">P</text><text x=\"60\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">45°</text><text x=\"207.6\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">M</text><text x=\"237\" y=\"44.1\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">N</text></svg>",
+     "steps": [
+      "在 $P$ 点由折射定律：$\\sin r=\\dfrac{\\sin45^\\circ}{\\sqrt2}=\\dfrac12$，折射角 $r=30^\\circ$，光线与水平方向成 $30^\\circ$。",
+      "光到达 $AD$ 边时，水平方向走了 $\\dfrac{a/2}{\\tan30^\\circ}=\\dfrac{\\sqrt3}{2}a<a$，所以先射到 $AD$ 边上的 $M$ 点。",
+      "在 $M$ 点的入射角为 $60^\\circ$。临界角满足 $\\sin C=\\dfrac{1}{\\sqrt2}$，$C=45^\\circ<60^\\circ$，光在 $M$ 点发生全反射。",
+      "反射后光线仍与水平方向成 $30^\\circ$，射到 $CD$ 边的 $N$ 点，入射角 $30^\\circ<45^\\circ$，能射出。",
+      "全程水平方向共走 $a$，所以光在砖内的路程 $s=\\dfrac{a}{\\cos30^\\circ}=\\dfrac{2a}{\\sqrt3}$，速度 $v=\\dfrac{c}{n}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：代入数值，光在玻璃砖内传播的时间 $t=\\dfrac{ns}{c}=$ ____ $\\times10^{-10}$ s（结果保留 2 位有效数字）",
+      "answer": "3.3",
+      "verify": "sqrt(2)*2*0.06/sqrt(3)/3e8*1e10",
+      "explain": "$t=\\dfrac{\\sqrt2\\times2\\times0.060}{\\sqrt3\\times3.0\\times10^8}\\ \\mathrm{s}\\approx3.3\\times10^{-10}\\ \\mathrm{s}$。",
+      "sig": 2
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "如图，等边三角形棱镜 $ABC$ 的折射率为 $\\sqrt3$，一细束单色光以 $60^\\circ$ 的入射角从 $AB$ 边的中点 $D$ 射入，从 $AC$ 边的 $E$ 点射出。出射光线相对入射光线偏转的角度为",
+     "choices": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+     ],
+     "answer": 2,
+     "explain": "在 $D$ 点 $\\sin r=\\dfrac{\\sin60^\\circ}{\\sqrt3}=\\dfrac12$，$r=30^\\circ$，光线与 $BC$ 平行。在 $E$ 点入射角也为 $30^\\circ$，折射角 $60^\\circ$。两次各偏转 $30^\\circ$，方向相同，共 $60^\\circ$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><polygon points=\"160,18 80,156.6 240,156.6\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"124.8\" x2=\"120\" y2=\"87.3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"87.5,106 82.3,112.9 78.9,107.1\" fill=\"#1d2320\"/><line x1=\"120\" y1=\"87.3\" x2=\"200\" y2=\"87.3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"164,87.3 156,90.6 156,83.9\" fill=\"#1d2320\"/><line x1=\"200\" y1=\"87.3\" x2=\"265\" y2=\"124.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"239,109.8 230.4,108.7 233.7,102.9\" fill=\"#1d2320\"/><line x1=\"81\" y1=\"64.8\" x2=\"150.3\" y2=\"104.8\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"160\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"70\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"250\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"120\" y=\"76\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">D</text><text x=\"208\" y=\"78\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">E</text><text x=\"70\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">60°</text></svg>"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "折射率为 $1.25$ 的透明液体足够深且液面足够宽，一个可看成点光源的小灯从液面处开始，以 $0.30\\ \\mathrm{m/s}$ 的速度竖直匀速下沉。液面上透光圆形区域的半径",
+     "choices": [
+      "以 $0.40\\ \\mathrm{m/s}$ 的速度均匀增大",
+      "以 $0.24\\ \\mathrm{m/s}$ 的速度均匀增大",
+      "以 $0.30\\ \\mathrm{m/s}$ 的速度均匀增大",
+      "增大得越来越慢，最后保持不变"
+     ],
+     "answer": 0,
+     "explain": "$\\sin C=\\dfrac{1}{1.25}=0.8$，$\\tan C=\\dfrac43$。深度 $h=vt$ 时，半径 $r=h\\tan C=\\dfrac43vt$，随时间均匀增大，速度为 $\\dfrac43\\times0.30\\ \\mathrm{m/s}=0.40\\ \\mathrm{m/s}$。"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "multi",
+     "stem": "（多选）如图，半径为 $R$ 的半圆柱形玻璃砖折射率为 $\\sqrt2$，一束平行光以 $45^\\circ$ 的入射角照满整个平面 $AB$。只考虑光第一次到达弧面的情况，下列说法正确的是",
+     "choices": [
+      "光进入玻璃后与法线的夹角为 $30^\\circ$",
+      "光射到弧面上时，处处都能射出",
+      "光在弧面上的临界角为 $45^\\circ$",
+      "横截面上有光射出的弧长为 $\\dfrac{\\pi R}{2}$"
+     ],
+     "answer": [
+      0,
+      2,
+      3
+     ],
+     "explain": "由折射定律，$\\sin r=\\dfrac{\\sin45^\\circ}{\\sqrt2}=\\dfrac12$，$r=30^\\circ$；$\\sin C=\\dfrac{1}{\\sqrt2}$，$C=45^\\circ$。过 $O$ 的光线沿半径射到弧面，入射角为 $0$。弧面上某点的半径与这条光线的夹角就等于该处的入射角，两侧各在 $45^\\circ$ 以内才能射出，对应圆心角 $90^\\circ$，弧长 $\\dfrac{\\pi R}{2}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 170\"><path d=\"M75 60 A85 85 0 0 0 245 60 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"64.6\" y1=\"24.6\" x2=\"100\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"82.3,42.3 74.3,39 79,34.3\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"60\" x2=\"148.6\" y2=\"144.2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"126.7,106.3 119.8,101.1 125.7,97.7\" fill=\"#1d2320\"/><line x1=\"124.6\" y1=\"24.6\" x2=\"160\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"142.3,42.3 134.3,39 139,34.3\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"60\" x2=\"202.5\" y2=\"133.6\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"183.4,100.5 176.5,95.2 182.3,91.9\" fill=\"#1d2320\"/><line x1=\"169.6\" y1=\"24.6\" x2=\"205\" y2=\"60\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"187.3,42.3 179.3,39 184,34.3\" fill=\"#1d2320\"/><line x1=\"205\" y1=\"60\" x2=\"231.5\" y2=\"105.9\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"219.6,85.3 212.7,80 218.5,76.7\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"15\" x2=\"160\" y2=\"157\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><circle cx=\"160\" cy=\"60\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"170\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"65\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"255\" y=\"64\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"142\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">45°</text></svg>"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "把透明液体装进薄壁棱镜盒来测它的折射率（盒壁的影响不计）。如图，盒的横截面中 $\\angle A=37^\\circ$，$AC$ 面镀银。一细束激光射向 $AB$ 面上的 $D$ 点，$AD=5.0\\ \\mathrm{cm}$。调节入射方向，当入射角为 $53^\\circ$ 时，光恰好沿原路返回。$\\sin37^\\circ=0.6$，$\\sin53^\\circ=0.8$，$c=3.0\\times10^8\\ \\mathrm{m/s}$。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 光在 $D$ 点进入液体时的折射角为 ____ °",
+       "answer": "37",
+       "verify": "37",
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 液体的折射率为 ____（结果保留 3 位有效数字）",
+       "answer": "1.33",
+       "verify": "0.8/0.6",
+       "sig": 3,
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 光从 $D$ 点进入液体到再次回到 $D$ 点所用的时间为 ____ $\\times10^{-10}$ s（结果保留 2 位有效数字）",
+       "answer": "2.7",
+       "verify": "4/3*2*0.05*0.6/3e8*1e10",
+       "sig": 2,
+       "score": 4
+      }
+     ],
+     "explain": "(1) 光能沿原路返回，说明它垂直射到镜面 $AC$ 上的 $E$ 点。直角三角形 $ADE$ 中 $\\angle ADE=53^\\circ$，折射光线与 $AB$ 夹角 $53^\\circ$，与法线夹角 $37^\\circ$。(2) $n=\\dfrac{\\sin53^\\circ}{\\sin37^\\circ}=\\dfrac{0.8}{0.6}\\approx1.33$。(3) $DE=AD\\sin37^\\circ=3.0\\ \\mathrm{cm}$，往返 $6.0\\ \\mathrm{cm}$，$t=\\dfrac{ns}{c}=\\dfrac{4}{3}\\times\\dfrac{0.060}{3.0\\times10^8}\\ \\mathrm{s}\\approx2.7\\times10^{-10}\\ \\mathrm{s}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><polygon points=\"50,170 270,170 270,5\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"58.6\" y1=\"170\" x2=\"53.7\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"70.8\" y1=\"170\" x2=\"65.9\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"83\" y1=\"170\" x2=\"78.1\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"95.2\" y1=\"170\" x2=\"90.3\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"107.4\" y1=\"170\" x2=\"102.5\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"119.7\" y1=\"170\" x2=\"114.8\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"131.9\" y1=\"170\" x2=\"127\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"144.1\" y1=\"170\" x2=\"139.2\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"156.3\" y1=\"170\" x2=\"151.4\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"168.6\" y1=\"170\" x2=\"163.7\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"180.8\" y1=\"170\" x2=\"175.9\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"193\" y1=\"170\" x2=\"188.1\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"205.2\" y1=\"170\" x2=\"200.3\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"217.4\" y1=\"170\" x2=\"212.5\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"229.7\" y1=\"170\" x2=\"224.8\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"241.9\" y1=\"170\" x2=\"237\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"254.1\" y1=\"170\" x2=\"249.2\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"266.3\" y1=\"170\" x2=\"261.4\" y2=\"177\" stroke=\"#1d2320\" stroke-width=\"1\"/><line x1=\"50\" y1=\"170\" x2=\"270\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"2.6\"/><line x1=\"191\" y1=\"8\" x2=\"170\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"180.5,44 179.5,35.4 186,37.3\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"170,125 166.6,117 173.4,117\" fill=\"#1d2320\"/><line x1=\"143\" y1=\"44\" x2=\"194\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><path d=\"M84 170 A34 34 0 0 0 77.2 149.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"98\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">37°</text><text x=\"40\" y=\"174\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">A</text><text x=\"280\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">B</text><text x=\"280\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">C</text><text x=\"160\" y=\"78\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">D</text><text x=\"182\" y=\"164\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">E</text><text x=\"106\" y=\"118\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">5.0 cm</text><text x=\"167\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">53°</text></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图，半径 $R=10\\ \\mathrm{cm}$ 的半圆柱形透明体折射率为 $\\dfrac53$，$O$ 为圆心。一束平行光垂直射向整个平面。过 $O$ 且垂直于平面的直线为轴线。只考虑第一次射到弧面的光。",
+     "parts": [
+      {
+       "type": "fill",
+       "stem": "(1) 能从弧面射出的光线中，离轴线最远的光线与轴线的距离趋近于 ____ cm",
+       "answer": "6",
+       "verify": "10*3/5",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 入射光离轴线的距离趋近于 (1) 中的值时，从弧面上 $P$ 点射出的光线几乎沿切线方向，它与轴线交于 $F$ 点。$OF=$ ____ cm",
+       "answer": "12.5",
+       "verify": "10/sqrt(1-0.6^2)",
+       "score": 5
+      },
+      {
+       "type": "choice",
+       "stem": "(3) 若改用频率更高的光，透明体对它的折射率更大，则 (2) 中的 $OF$ 将",
+       "choices": [
+        "变大",
+        "不变",
+        "变小",
+        "先变大后变小"
+       ],
+       "answer": 2,
+       "score": 3
+      }
+     ],
+     "explain": "(1) 光垂直平面射入不偏折，在弧面的入射角 $i$ 满足 $\\sin i=\\dfrac xR$。$\\sin C=\\dfrac1n=0.6$，临界时 $x=0.6R=6.0\\ \\mathrm{cm}$。(2) 折射角趋近 $90^\\circ$，出射光线与半径 $OP$ 垂直，$\\angle POF=C$，$OF=\\dfrac{R}{\\cos C}=\\dfrac{10}{0.8}\\ \\mathrm{cm}=12.5\\ \\mathrm{cm}$。(3) $n$ 变大，$C$ 变小，$\\cos C$ 变大，$OF$ 变小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M100 25 A70 70 0 0 1 100 165 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"95\" x2=\"295\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"30\" y1=\"53\" x2=\"100\" y2=\"53\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"68.5,53 60.5,56.4 60.5,49.6\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"53\" x2=\"156\" y2=\"53\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"53\" x2=\"187.5\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"174.9,78.2 167.4,73.8 172.8,69.8\" fill=\"#1d2320\"/><line x1=\"187.5\" y1=\"95\" x2=\"223.5\" y2=\"143\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"209.1,123.8 201.6,119.4 207,115.4\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"95\" x2=\"156\" y2=\"53\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"100\" cy=\"95\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"187.5\" cy=\"95\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"111\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"187.5\" y=\"113\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">F</text><text x=\"164\" y=\"49\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">P</text><text x=\"270\" y=\"87\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">轴线</text><line x1=\"30\" y1=\"81\" x2=\"100\" y2=\"81\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"68.5,81 60.5,84.4 60.5,77.6\" fill=\"#1d2320\"/><line x1=\"30\" y1=\"109\" x2=\"100\" y2=\"109\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"68.5,109 60.5,112.4 60.5,105.6\" fill=\"#1d2320\"/><line x1=\"30\" y1=\"137\" x2=\"100\" y2=\"137\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"68.5,137 60.5,140.4 60.5,133.6\" fill=\"#1d2320\"/></svg>"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "choice",
+     "stem": "如图，横截面为矩形、宽度为 $d$ 的透明导光带弯成圆弧形，内侧半径为 $R$，折射率为 $n$，周围是空气。一束平行光垂直射入左端面并照满端面。要使所有光第一次射到外侧面时都不漏出，$R$ 至少为",
+     "choices": [
+      "$\\dfrac{d}{n}$",
+      "$\\dfrac{nd}{n-1}$",
+      "$\\dfrac{d}{n+1}$",
+      "$\\dfrac{d}{n-1}$"
+     ],
+     "answer": 3,
+     "explain": "紧贴内侧射入的光线射到外侧面 $Q$ 点时，入射角最小，满足 $\\sin i=\\dfrac{R}{R+d}$。只要这条光线全反射，其他光线都不会漏出：$\\dfrac{R}{R+d}\\ge\\dfrac1n$，解得 $R\\ge\\dfrac{d}{n-1}$。可见导光带越细，允许弯得越急。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><path d=\"M70 45 A140 140 0 0 1 210 185 L160 185 A90 90 0 0 0 70 95 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"55\" x2=\"70\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"47.5,55 39.5,58.4 39.5,51.6\" fill=\"#1d2320\"/><line x1=\"20\" y1=\"75\" x2=\"70\" y2=\"75\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"47.5,75 39.5,78.4 39.5,71.6\" fill=\"#1d2320\"/><line x1=\"20\" y1=\"95\" x2=\"70\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"47.5,95 39.5,98.4 39.5,91.6\" fill=\"#1d2320\"/><line x1=\"70\" y1=\"95\" x2=\"177.2\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"134.3,95 126.3,98.4 126.3,91.6\" fill=\"#1d2320\"/><line x1=\"70\" y1=\"185\" x2=\"177.2\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"185\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><circle cx=\"70\" cy=\"185\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"58\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"60\" y=\"146\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">R</text><text x=\"62\" y=\"40\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">d</text><text x=\"185.2\" y=\"92\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">Q</text><line x1=\"62\" y1=\"45\" x2=\"78\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1\"/></svg>"
+    }
+   ]
+  },
+  {
+   "id": "phca04t02",
+   "title": "不同色光的比较",
+   "band": 1,
+   "prereq": [
+    "phca04p01",
+    "phca04p04"
+   ],
+   "keywords": [
+    "不同色光 折射率 波长 比较",
+    "色散 频率 折射率",
+    "全反射 双缝干涉 色光 比较"
+   ],
+   "method": {
+    "name": "先从题目现象判出谁的折射率大，再按一张顺序表推出其余各量",
+    "steps": [
+     "从光路或条纹找突破口：偏折越厉害、越先全反射，$n$ 越大；条纹间距越大，$\\lambda$ 越大",
+     "记住从红到紫的顺序：频率 $f$ 变大，折射率 $n$ 变大，真空中波长 $\\lambda$ 变小",
+     "推速度和临界角：$v=\\dfrac cn$、$\\sin C=\\dfrac1n$，$n$ 大的 $v$ 小、$C$ 小",
+     "推条纹：$\\Delta x=\\dfrac Ld\\lambda$，$\\lambda$ 大的干涉条纹疏、单缝衍射中央亮条纹宽",
+     "逐项核对选项；同时出现“频率”和“波长”时，注意频率不随介质变，波长随介质变"
+    ]
+   },
+   "norm": "规范书写：先写“由图可知 $a$ 光的折射角较小，由 $n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$ 得 $n_a>n_b$”，再写由此推出的频率、波长大小，每一步都写出所用公式。",
+   "examples": [
+    {
+     "stem": "如图，一束由 $a$、$b$ 两种单色光组成的细光束从空气斜射入平行玻璃砖，在下表面分成两束射出。比较两种光的折射率、频率、在玻璃中的速度，以及用同一双缝装置做干涉实验时的条纹间距。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"40\" y=\"50\" width=\"250\" height=\"90\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"17\" x2=\"110\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"88,33.5 79.6,31.4 83.6,26\" fill=\"#1d2320\"/><line x1=\"110\" y1=\"14\" x2=\"110\" y2=\"155\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"50\" x2=\"176.2\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"176.2\" y1=\"140\" x2=\"216.2\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"200.2,158 191.8,155.9 195.8,150.5\" fill=\"#1d2320\"/><text x=\"224.2\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><line x1=\"110\" y1=\"50\" x2=\"153.2\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"153.2\" y1=\"140\" x2=\"193.2\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"177.2,158 168.7,155.9 172.8,150.5\" fill=\"#1d2320\"/><text x=\"189.2\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text></svg>",
+     "steps": [
+      "两种光的入射角相同，由图看出 $b$ 光偏折更厉害，折射角更小，由 $n=\\dfrac{\\sin\\theta_1}{\\sin\\theta_2}$ 得 $n_b>n_a$。",
+      "同一种玻璃中，折射率大的频率高，所以 $f_b>f_a$，真空中的波长 $\\lambda_b<\\lambda_a$。",
+      "由 $v=\\dfrac cn$，$v_b<v_a$，$b$ 光在玻璃中更慢。",
+      "由 $\\Delta x=\\dfrac Ld\\lambda$，$a$ 光的条纹间距更大。",
+      "补充：下表面的入射角等于上表面的折射角，两束光都能射出，且都与入射光平行，所以两束出射光也互相平行。"
+     ]
+    },
+    {
+     "stem": "用同一套双缝干涉装置先后观察 $a$、$b$ 两种单色光，测得相邻亮条纹间距分别为 $1.30\\ \\mathrm{mm}$ 和 $0.90\\ \\mathrm{mm}$，已知 $a$ 光的波长为 $650\\ \\mathrm{nm}$。比较两种光从同一玻璃射向空气时的临界角，并求 $b$ 光的波长。",
+     "steps": [
+      "装置相同，$L$、$d$ 相同，由 $\\Delta x=\\dfrac Ld\\lambda$ 知条纹间距与波长成正比。",
+      "$\\Delta x_a>\\Delta x_b$，所以 $\\lambda_a>\\lambda_b$，$f_a<f_b$，同种玻璃的折射率 $n_a<n_b$。",
+      "由 $\\sin C=\\dfrac1n$，$C_a>C_b$，$b$ 光更容易发生全反射。",
+      "列比例式：$\\dfrac{\\lambda_b}{\\lambda_a}=\\dfrac{\\Delta x_b}{\\Delta x_a}$。"
+     ],
+     "last": {
+      "type": "fill",
+      "stem": "最后一步：代入数值，$b$ 光的波长为 ____ nm",
+      "answer": "450",
+      "verify": "650*0.9/1.3",
+      "explain": "$\\lambda_b=650\\times\\dfrac{0.90}{1.30}\\ \\mathrm{nm}=450\\ \\mathrm{nm}$，是蓝光。"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q1",
+     "tier": "基础",
+     "type": "choice",
+     "stem": "如图，一束复色光射入玻璃三棱镜后分成 $a$、$b$ 两束单色光。下列说法正确的是",
+     "choices": [
+      "玻璃对 $a$ 光的折射率比对 $b$ 光大",
+      "在玻璃中，$a$ 光的传播速度比 $b$ 光大",
+      "在真空中，$a$ 光的波长比 $b$ 光短",
+      "从玻璃射向空气，$a$ 光的临界角比 $b$ 光小"
+     ],
+     "answer": 1,
+     "explain": "$b$ 光偏折更厉害，所以 $n_b>n_a$。由 $v=\\dfrac cn$，$a$ 光在玻璃中更快；$a$ 光频率低、波长长；由 $\\sin C=\\dfrac1n$，$a$ 光临界角大。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><polygon points=\"150,16 70,154.6 230,154.6\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"42.1\" y1=\"120.7\" x2=\"106\" y2=\"92.2\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"74,106.4 68.1,112.8 65.4,106.6\" fill=\"#1d2320\"/><line x1=\"106\" y1=\"92.2\" x2=\"191.7\" y2=\"88.3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"191.7\" y1=\"88.3\" x2=\"275\" y2=\"108.4\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"241.7,100.3 233.1,101.7 234.7,95.2\" fill=\"#1d2320\"/><text x=\"285\" y=\"113.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><line x1=\"106\" y1=\"92.2\" x2=\"194.7\" y2=\"93.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"194.7\" y1=\"93.5\" x2=\"275\" y2=\"136.7\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"242.9,119.4 234.3,118.6 237.4,112.7\" fill=\"#1d2320\"/><text x=\"285\" y=\"141.7\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text><text x=\"30\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">复色光</text></svg>"
+    },
+    {
+     "id": "q2",
+     "tier": "基础",
+     "type": "multi",
+     "stem": "（多选）如图，由 $a$、$b$ 两种单色光组成的光束沿半径射向半圆形玻璃砖的圆心 $O$，折射后分成两束。逐渐增大 $\\theta$，下列说法正确的是",
+     "choices": [
+      "$a$ 光先从空气中消失",
+      "$b$ 光先从空气中消失",
+      "$a$ 光的频率比 $b$ 光高",
+      "$a$ 光在玻璃中的速度比 $b$ 光大"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "两种光在玻璃中的入射角都是 $\\theta$，$a$ 光在空气中的折射角更大，所以 $n_a>n_b$，$a$ 光临界角小，先发生全反射。折射率大的频率高，在玻璃中的速度小。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><path d=\"M88 88 A72 72 0 0 0 232 88 Z\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"88\" x2=\"260\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"8\" x2=\"160\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"104.1\" y1=\"170.9\" x2=\"160\" y2=\"88\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"126.4,137.7 124.8,146.3 119.2,142.5\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"88\" x2=\"215.9\" y2=\"170.9\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"193.6,137.7 186.3,133 191.9,129.2\" fill=\"#1d2320\"/><text x=\"148\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"147\" y=\"138\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">θ</text><line x1=\"160\" y1=\"88\" x2=\"263.3\" y2=\"50.3\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"232.3,61.6 226,67.5 223.7,61.2\" fill=\"#1d2320\"/><text x=\"273.7\" y=\"51.5\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><line x1=\"160\" y1=\"88\" x2=\"249.8\" y2=\"24.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"222.9,43.5 218.3,50.9 214.4,45.4\" fill=\"#1d2320\"/><text x=\"258.8\" y=\"23.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text></svg>"
+    },
+    {
+     "id": "q3",
+     "tier": "中档",
+     "type": "steps",
+     "stem": "一个很短的光脉冲中含有红光和紫光，垂直射入厚 $6.0\\ \\mathrm{cm}$ 的玻璃砖。玻璃对红光的折射率为 $1.50$，对紫光的折射率为 $1.52$，真空中红光波长 $660\\ \\mathrm{nm}$，紫光波长 $400\\ \\mathrm{nm}$，$c=3.0\\times10^8\\ \\mathrm{m/s}$。",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 先从玻璃砖另一侧射出的是",
+       "choices": [
+        "红光",
+        "紫光",
+        "两种光同时射出",
+        "无法判断"
+       ],
+       "answer": 0,
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 两种光射出的时间差为 ____ $\\times10^{-12}$ s",
+       "answer": "4",
+       "verify": "(1.52-1.50)*0.06/3e8*1e12",
+       "score": 4
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 用同一双缝干涉装置分别观察这两种光，红光与紫光条纹间距之比为 ____",
+       "answer": "1.65",
+       "verify": "660/400",
+       "score": 3
+      }
+     ],
+     "explain": "(1) 由 $v=\\dfrac cn$，红光折射率小，在玻璃中快，先射出。(2) $\\Delta t=\\dfrac{n_2d}{c}-\\dfrac{n_1d}{c}=\\dfrac{0.02\\times0.060}{3.0\\times10^8}\\ \\mathrm{s}=4.0\\times10^{-12}\\ \\mathrm{s}$。长光纤里这个差别会累积，使脉冲变宽。(3) $\\Delta x\\propto\\lambda$，比值为 $\\dfrac{660}{400}=1.65$。"
+    },
+    {
+     "id": "q4",
+     "tier": "中档",
+     "type": "choice",
+     "stem": "用同一双缝干涉装置先后观察 $a$、$b$ 两种单色光，用光强传感器测得屏上光强随位置变化的图线如图所示，两图横坐标相同。下列说法正确的是",
+     "choices": [
+      "$a$ 光在真空中的波长比 $b$ 光长",
+      "同种玻璃中，$a$ 光的传播速度比 $b$ 光大",
+      "通过同一单缝时，$a$ 光的中央亮条纹更宽",
+      "从同种玻璃射向空气时，$a$ 光更容易发生全反射"
+     ],
+     "answer": 3,
+     "explain": "相邻极大值的间距就是条纹间距，$a$ 光的较小，由 $\\Delta x=\\dfrac Ld\\lambda$ 得 $\\lambda_a<\\lambda_b$，所以 $a$ 光频率高、折射率大、速度小、临界角小，更容易全反射。波长短，衍射中央亮条纹较窄。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 175\"><polyline points=\"60,58.5 62,65.6 64,69.5 66,69.5 68,65.6 70,58.5 72,49.4 74,39.9 76,31.6 78,26 80,24 82,26 84,31.6 86,39.9 88,49.4 90,58.5 92,65.6 94,69.5 96,69.5 98,65.6 100,58.5 102,49.4 104,39.9 106,31.6 108,26 110,24 112,26 114,31.6 116,39.9 118,49.4 120,58.5 122,65.6 124,69.5 126,69.5 128,65.6 130,58.5 132,49.4 134,39.9 136,31.6 138,26 140,24 142,26 144,31.6 146,39.9 148,49.4 150,58.5 152,65.6 154,69.5 156,69.5 158,65.6 160,58.5 162,49.4 164,39.9 166,31.6 168,26 170,24 172,26 174,31.6 176,39.9 178,49.4 180,58.5 182,65.6 184,69.5 186,69.5 188,65.6 190,58.5 192,49.4 194,39.9 196,31.6 198,26 200,24 202,26 204,31.6 206,39.9 208,49.4 210,58.5 212,65.6 214,69.5 216,69.5 218,65.6 220,58.5 222,49.4 224,39.9 226,31.6 228,26 230,24 232,26 234,31.6 236,39.9 238,49.4 240,58.5 242,65.6 244,69.5 246,69.5 248,65.6 250,58.5 252,49.4 254,39.9 256,31.6 258,26 260,24 262,26 264,31.6 266,39.9 268,49.4 270,58.5 272,65.6 274,69.5 276,69.5 278,65.6 280,58.5\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"55\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"40\" y=\"54\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><polyline points=\"60,143.6 62,140.6 64,136.2 66,130.6 68,124.4 70,118 72,111.9 74,106.6 76,102.5 78,99.9 80,99 82,99.9 84,102.5 86,106.6 88,111.9 90,118 92,124.4 94,130.6 96,136.2 98,140.6 100,143.6 102,144.9 104,144.5 106,142.3 108,138.5 110,133.5 112,127.6 114,121.2 116,114.9 118,109.1 120,104.4 122,101 124,99.2 126,99.2 128,101 130,104.4 132,109.1 134,114.9 136,121.2 138,127.6 140,133.5 142,138.5 144,142.3 146,144.5 148,144.9 150,143.6 152,140.6 154,136.2 156,130.6 158,124.4 160,118 162,111.9 164,106.6 166,102.5 168,99.9 170,99 172,99.9 174,102.5 176,106.6 178,111.9 180,118 182,124.4 184,130.6 186,136.2 188,140.6 190,143.6 192,144.9 194,144.5 196,142.3 198,138.5 200,133.5 202,127.6 204,121.2 206,114.9 208,109.1 210,104.4 212,101 214,99.2 216,99.2 218,101 220,104.4 222,109.1 224,114.9 226,121.2 228,127.6 230,133.5 232,138.5 234,142.3 236,144.5 238,144.9 240,143.6 242,140.6 244,136.2 246,130.6 248,124.4 250,118 252,111.9 254,106.6 256,102.5 258,99.9 260,99 262,99.9 264,102.5 266,106.6 268,111.9 270,118 272,124.4 274,130.6 276,136.2 278,140.6 280,143.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><line x1=\"55\" y1=\"145\" x2=\"290\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"40\" y=\"129\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text><line x1=\"170\" y1=\"14\" x2=\"170\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">O</text><text x=\"290\" y=\"164\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">位置</text><text x=\"60\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">光强</text></svg>"
+    },
+    {
+     "id": "q5",
+     "tier": "压轴",
+     "type": "steps",
+     "stem": "如图，由红光和紫光组成的细光束从空气射到厚 $10.0\\ \\mathrm{cm}$ 的平行玻璃砖上，入射角为 $53^\\circ$，$\\sin53^\\circ=0.8$，$\\cos53^\\circ=0.6$。玻璃对红光的折射率为 $1.60$，对紫光的折射率为 $1.65$。紫光折射角的正切值取 $0.554$，$\\tan30^\\circ$ 取 $0.577$。（图中两光线的分开程度是放大画的）",
+     "parts": [
+      {
+       "type": "choice",
+       "stem": "(1) 图中从下表面射出的甲、乙两束光中，紫光是",
+       "choices": [
+        "甲",
+        "乙",
+        "两束都含紫光",
+        "无法判断"
+       ],
+       "answer": 1,
+       "score": 3
+      },
+      {
+       "type": "fill",
+       "stem": "(2) 两种光在下表面出射点之间的距离为 ____ cm（结果保留 2 位有效数字）",
+       "answer": "0.23",
+       "verify": "10*(0.577-0.554)",
+       "sig": 2,
+       "score": 5
+      },
+      {
+       "type": "fill",
+       "stem": "(3) 两束出射光之间的垂直距离为 ____ cm（结果保留 2 位有效数字）",
+       "answer": "0.14",
+       "verify": "10*(0.577-0.554)*0.6",
+       "sig": 2,
+       "score": 4
+      }
+     ],
+     "explain": "(1) 紫光折射率大，折射角小，出射点离法线近，是乙。(2) 红光 $\\sin r=\\dfrac{0.8}{1.60}=0.5$，$r=30^\\circ$，出射点到法线的距离为 $10.0\\times0.577\\ \\mathrm{cm}=5.77\\ \\mathrm{cm}$；紫光为 $10.0\\times0.554\\ \\mathrm{cm}=5.54\\ \\mathrm{cm}$，相距 $0.23\\ \\mathrm{cm}$。(3) 两束出射光都与入射光平行，与法线成 $53^\\circ$，垂直距离为 $0.23\\cos53^\\circ\\ \\mathrm{cm}\\approx0.14\\ \\mathrm{cm}$。",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\"><rect x=\"40\" y=\"50\" width=\"250\" height=\"90\" fill=\"#e6efec\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"66\" y1=\"17\" x2=\"110\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"88,33.5 79.6,31.4 83.6,26\" fill=\"#1d2320\"/><line x1=\"110\" y1=\"14\" x2=\"110\" y2=\"155\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"50\" x2=\"169.5\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"169.5\" y1=\"140\" x2=\"209.5\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"193.5,158 185.1,155.9 189.2,150.5\" fill=\"#1d2320\"/><text x=\"217.5\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">甲</text><line x1=\"110\" y1=\"50\" x2=\"150.5\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150.5\" y1=\"140\" x2=\"190.5\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"174.5,158 166.1,155.9 170.1,150.5\" fill=\"#1d2320\"/><text x=\"186.5\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">乙</text></svg>"
+    },
+    {
+     "id": "q6",
+     "tier": "压轴",
+     "type": "multi",
+     "stem": "（多选）让 $a$、$b$ 两种可见单色光组成的光束垂直照射双缝，屏中央亮条纹记为第 $0$ 条。发现除中央处外，离中央最近的重合位置是 $a$ 光的第 $3$ 条亮条纹与 $b$ 光的第 $4$ 条亮条纹重合。下列说法正确的是",
+     "choices": [
+      "两光在真空中的波长之比 $\\lambda_a:\\lambda_b=4:3$",
+      "同一玻璃对 $a$ 光的折射率比对 $b$ 光大",
+      "从同一玻璃射向空气，$a$ 光的临界角比 $b$ 光大",
+      "重合处是 $a$、$b$ 两种光相互干涉加强的结果"
+     ],
+     "answer": [
+      0,
+      2
+     ],
+     "explain": "重合处 $3\\dfrac Ld\\lambda_a=4\\dfrac Ld\\lambda_b$，$\\lambda_a:\\lambda_b=4:3$。$a$ 光波长长、频率低、折射率小、临界角大。两种光频率不同，不能相互干涉，重合处只是两种光各自的亮条纹叠在一起。"
+    }
+   ]
+  }
+ ]
+}
