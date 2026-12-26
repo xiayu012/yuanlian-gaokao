@@ -24,6 +24,7 @@ function tex(s, at) {
 // 标准答案 → 键的序列（字母相乘直接挨着写，数字乘数字用括号；科学记数法用 ×10ⁿ）
 function keysOf(ans, vars) {
   let s = String(ans).replace(/\s+/g, '').replace(/sqrt/g, '√').replace(/pi/g, 'π').replace(/log\(/g, 'ln(');
+  s = s.replace(/(sin|cos|tan)\^(\d)\(([^()]*)\)/g, '$1($3)^$2').replace(/(sin|cos|tan)([αβγθφ])/g, '$1($2)');
   s = s.replace(/^(-?)10\^/, '$11*10^');
   s = s.replace(/[₀-₉]+/g, m => '_{' + [...m].map(c => c.charCodeAt(0) - 0x2080).join('') + '}').replace(/_([A-Za-z0-9\u4e00-\u9fff]+)/g, '_{$1}');
   const out = []; let i = 0;

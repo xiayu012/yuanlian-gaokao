@@ -21,7 +21,8 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "3*sin(2*pi*x/w)"
+        "f": "3*sin(2*pi*x/w)",
+        "n": "电磁波"
        }
       ],
       "params": {
@@ -409,7 +410,8 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "(1+m*sin(x))*sin(n*x)"
+        "f": "(1+m*sin(x))*sin(n*x)",
+        "n": "调幅波"
        }
       ],
       "params": {

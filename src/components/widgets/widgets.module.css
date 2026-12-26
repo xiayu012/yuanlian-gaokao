@@ -84,6 +84,7 @@
 .input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid #c9d2cd; border-radius: 12px; font: inherit; font-size: 20px; outline: none; }
 .input:focus { border-color: var(--acc); box-shadow: 0 0 0 3px var(--acc-soft); }
 .choice { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font: inherit; font-size: 16px; color: var(--ink); text-align: left; cursor: pointer; }
+.choiceOn { border-color: var(--acc); background: var(--acc-soft); }
 .choice b { color: var(--mute); font-weight: 600; }
 .link { border: 0; background: none; color: var(--acc); font: inherit; font-size: 14px; padding: 4px 0; cursor: pointer; }
 

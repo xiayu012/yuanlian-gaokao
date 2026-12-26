@@ -21,7 +21,8 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "B*I*0.2*sin(x*pi/180)"
+        "f": "B*I*0.2*sin(x*pi/180)",
+        "n": "F = BIL sin θ（N）"
        }
       ],
       "params": {

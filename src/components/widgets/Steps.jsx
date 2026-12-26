@@ -112,6 +112,20 @@ function PartChoice({ p, onDone }) {
     </div>
   );
 }
+// 多选小问（选考题常见五个选项）
+function PartMulti({ p, onDone }) {
+  const [sel, setSel] = useState([]);
+  return (
+    <div className={s.part}>
+      {p.choices.map((c, i) => (
+        <button key={i} type="button" className={cx(s.choice, sel.includes(i) && s.choiceOn)} aria-pressed={sel.includes(i)} onClick={() => setSel(a => (a.includes(i) ? a.filter(x => x !== i) : [...a, i].sort()))}>
+          <b>{String.fromCharCode(65 + i)}</b><Rich inline text={c} />
+        </button>
+      ))}
+      <div className={s.bar} style={{ justifyContent: 'flex-end' }}><Submit disabled={!sel.length} onClick={() => onDone(sel)} /></div>
+    </div>
+  );
+}
 // 证明、说明类小问（没法自动判）：在纸上写完，点开解析对照，自己说对没对
 function PartSelf({ p, onDone }) {
   const [open, setOpen] = useState(false);
@@ -130,6 +144,7 @@ function PartInput({ p, keys, quiet, onDone }) {
   if (p.type === 'self') return <PartSelf p={p} onDone={onDone} />;
   if (isWidgetType(p.type)) { const W = REG.widgets[p.type]; return W ? <W q={p} onSubmit={onDone} /> : null; }
   if (p.type === 'choice') return <PartChoice p={p} onDone={onDone} />;
+  if (p.type === 'multi') return <PartMulti p={p} onDone={onDone} />;
   if (p.ph) return <PartFillPh p={p} keys={keys} quiet={quiet} onDone={onDone} />;
   return <PartFill p={p} keys={keys} onDone={onDone} />;
 }
@@ -160,7 +175,7 @@ function PartDone({ p, v, ok, solution }) {
   const widget = isWidgetType(p.type);
   const W = REG.widgets[p.type], Sol = REG.solutions[p.type];
   const right = p.type === 'choice' ? `${displayAnswer(p)}. ${p.choices[p.answer]}` : `$${displayAnswer(p)}$`;
-  const mine = p.type === 'choice' ? (v == null ? '' : `${String.fromCharCode(65 + v)}. ${p.choices[v]}`) : String(v ?? '');
+  const mine = p.type === 'multi' ? (v || []).map(i => String.fromCharCode(65 + i)).join('') : p.type === 'choice' ? (v == null ? '' : `${String.fromCharCode(65 + v)}. ${p.choices[v]}`) : String(v ?? '');
   return (
     <div className={s.pdone}>
       {!solution && <span className={cx(s.pmark, ok ? s.pmarkOk : s.pmarkBad)}>{ok ? '✓' : '✗'}</span>}

@@ -994,10 +994,12 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "k*sin(x*pi/180)"
+        "f": "k*sin(x*pi/180)",
+        "n": "没有换向器"
        },
        {
-        "f": "k*abs(sin(x*pi/180))"
+        "f": "k*abs(sin(x*pi/180))",
+        "n": "装了换向器"
        }
       ],
       "params": {

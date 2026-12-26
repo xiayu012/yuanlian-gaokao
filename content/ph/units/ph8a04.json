@@ -21,10 +21,12 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "x < -d ? NaN : -2*x/d"
+        "f": "x < -d ? NaN : -2*x/d",
+        "n": "上端发出的光"
        },
        {
-        "f": "x < -d ? NaN : x/d"
+        "f": "x < -d ? NaN : x/d",
+        "n": "下端发出的光"
        }
       ],
       "params": {

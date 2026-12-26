@@ -723,11 +723,13 @@
       "fns": [
        {
         "f": "(1+m*cos(x))*cos(k*x)",
-        "color": 0
+        "color": 0,
+        "n": "调幅波"
        },
        {
         "f": "1+m*cos(x)",
-        "color": 1
+        "color": 1,
+        "n": "信号（包络线）"
        }
       ],
       "params": {

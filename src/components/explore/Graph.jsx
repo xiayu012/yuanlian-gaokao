@@ -1,6 +1,6 @@
 'use client';
 // 函数图象（kind: graph）
-// 参数：fns [{f, color}]（mathjs 式子，可用参数名），params {名: [最小, 最大, 步长, 初值]}，
+// 参数：fns [{f, color, n}]（mathjs 式子，可用参数名；n 是图线的名字，给了就不显示式子），params {名: [最小, 最大, 步长, 初值]}，
 // x [-6,6]，y [-6,6]，show：roots vertex intercepts tangent points asymptote，grid (true)
 // 学生可以：拖滑块改参数；点图或拖下方小圆点，看某个 x 对应的 y；show 含 tangent 且有参数 t 时，拖切点。
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
@@ -60,7 +60,7 @@ function normFns(raw) {
     let c = it && typeof it === 'object' ? num(it.color, NaN) : NaN;
     if (!isF(c)) c = out.length;
     c = ((Math.round(c) % COLORS.length) + COLORS.length) % COLORS.length;
-    out.push({ src: f, ci: c });
+    out.push({ src: f, ci: c, name: it && typeof it.n === 'string' ? it.n : '' });
   });
   return out;
 }
@@ -560,7 +560,7 @@ export default function Graph({ p }) {
         {fns.map((fn, i) => (
           <span key={i} style={{ color: fn.ok ? COLORS[fn.ci] : K.bad, whiteSpace: 'nowrap' }}>
             <span style={{ display: 'inline-block', width: 16, borderTop: `3px ${fn.ok && !fn.usesX ? 'dashed' : 'solid'} ${COLORS[fn.ci]}`, verticalAlign: 'middle', marginRight: 5 }} />
-            {fn.ok ? 'y = ' + fn.label : '式子写错了：' + fn.src}
+            {fn.ok ? fn.name || 'y = ' + fn.label : '式子写错了：' + fn.src}
           </span>
         ))}
       </div>
