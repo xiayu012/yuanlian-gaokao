@@ -14,9 +14,10 @@ export function parseRules(txt) {
   return out;
 }
 // —— 数学 ——
-const NOT_MA = /物理|化学|生物|地理|历史|政治|英语|日语|语文|编程|考研|大一|专升本|成考|自考|竞赛|IMO|AMC|SAT|GRE|IB数学|A-?level|大学|微积分|线代|公务员|公考|行测|国考|省考|考公|事业编|机器学习|神经网络|游戏|手游|说播课|培智|特殊教育|管综|MBA|会计(?!算)|CAD|PLC|数控|钓鱼|股票|期货|彩票|麻将|扑克|投资|玄学|风水|歌$|之歌|ASMR|小品|相声|电影|动漫|教学设计|教学反思|听课|评课|磨课|教研|备课|板书|越狱|iOS|僵尸|攻速|什么梗|完结文|完结|力扣|LeetCode|回溯|剪枝|计组|原码|几何画板|小说|剧情|实况|攻略/i;
+const NOT_MA = /物理|化学|生物|地理|历史|政治|英语|日语|语文|编程|考研|大一|专升本|成考|自考|竞赛|IMO|AMC|SAT|GRE|IB数学|A-?level|大学|微积分|线代|公务员|公考|行测|国考|省考|考公|事业编|机器学习|神经网络|游戏|手游|说播课|培智|特殊教育|管综|MBA|会计(?!算)|CAD|PLC|数控|钓鱼|股票|期货|彩票|麻将|扑克|投资|玄学|风水|歌$|之歌|ASMR|小品|相声|电影|动漫|教学设计|教学反思|听课|评课|磨课|教研|备课|板书|越狱|iOS|僵尸|攻速|什么梗|完结文|完结|力扣|LeetCode|回溯|剪枝|计组|原码|几何画板|小说|剧情|实况|攻略|模拟(授|上)课|信息学|资料分析|数值分析|数学分析|秒一题|冲刺课|国考|Origin|MATLAB|敬请指正/i;
 // 小学的词太日常（搭配、付钱、位置），标题里还得看得出是数学课；很短的标题就是课名，放过
-const LOOKS = /数学|年级|人教|奥数|小学|微课|[上下]册|课时|公开课|优质课|第.{1,3}[课讲节集单]|单元|[一二三四五六][上下]|\d\.\d|幼小衔接|应用题|计算|口算|竖式|知识点|讲解|算术|数感|思维|例题|L\d/;
+const LOOKS = /数学|年级|人教|奥数|小学|微课|[上下]册|课时|公开课|优质课|第.{1,3}[课讲节集单]|单元|[一二三四五六][上下]|^\d{1,2}[.、]|幼小衔接|应用题|计算|口算|竖式|知识点|讲解|算术|数感|思维|例题|L\d/;
+const BEYOND = /矩阵|积分|极坐标|任意角|弧度|极限|导数|复数/; // 初中及以下不会讲到的
 const SEC = /高中|高[一二三](?!角)|高考|新高考|必修|选修|选必|中职|职高|高职|单招|春考|对口|学考|会考|强基|一数|一轮|二轮/;
 const MID = /初中|初[一二三](?!步)|中考|[七八九]年级|[七八九][上下](?![a-z])|八升九/;
 const PRI = /小学|小升初|[一二三四五六]年级|(^|[^第十])[一二三四五六][上下](?=$|[^面图述底边列课册方])|附小|小奥|幼小/;
@@ -34,11 +35,11 @@ function misfitMath(title, pid, rule) {
   if (NOT_MA.test(t)) return 'not maths lesson';
   const hi = SEC.test(t), mid = MID.test(t), pri = PRI.test(t);
   if (g <= 6 ? (hi || mid) && !pri : g <= 9 ? (hi || pri) && !mid : (pri || mid) && !hi) return 'stage';
-  if (!videoFits(title, pid)) return 'stage';
+  if (!videoFits(title, pid) || (g <= 9 && BEYOND.test(t))) return 'stage';
   const said = gradesSaid(t);
   if (g <= 6 && said.length && !said.some(x => Math.abs(x - g) <= 1)) return 'grade';
   if (g <= 6 && /(^|[^\d.])[12]\d\.\d/.test(t)) return 'grade'; // 初中课本的章节号
-  if (g <= 6 && t.length > 18 && !LOOKS.test(t)) return 'not maths lesson';
+  if (g <= 6 && t.length > 14 && !LOOKS.test(t)) return 'not maths lesson';
   if (!rule) return null;
   if (!new RegExp(rule.must, 'i').test(t)) return 'topic';
   if (rule.not && new RegExp(rule.not, 'i').test(t)) return 'other topic';

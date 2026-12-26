@@ -139,6 +139,16 @@ export async function GET(req) {
   const url = new URL(req.url);
   // 测试版（不连正式库）：只看规则能找到哪些视频，不写任何东西
   const tryPts = url.searchParams.get('try');
+  // 测试版：单独问几个视频能不能放（raw=1 看 B 站的原始回答）
+  const ask1 = url.searchParams.get('bv');
+  if (ask1 && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
+    const out = [];
+    for (const bv of ask1.split(',').filter(b => /^BV\w{10}$/.test(b))) {
+      try { const c = await checkVideo(bv); out.push(`${bv} ${c.ok ? 'ok' : c.why}`); } catch (e) { out.push(`${bv} ? ${e.message}`); }
+      await new Promise(x => setTimeout(x, 250));
+    }
+    return new NextResponse(out.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  }
   if (tryPts && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
     const read = async f => JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph', f), 'utf8'));
     const want = new Set(tryPts.split(',')), rules = await read('videos.json'), out = [];
