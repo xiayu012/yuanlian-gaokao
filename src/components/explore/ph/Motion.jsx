@@ -136,7 +136,7 @@ export default function Motion({ p }) {
   const st = nice(xHi - xLo, 6), ticks = [];
   for (let i = Math.ceil(xLo / st - 1e-9); i * st <= xHi + st * 1e-6; i++) ticks.push(i * st);
   const dt = nice(T, 8), dots = [];
-  if (show.includes('strobe')) for (let i = 0; i * dt <= t + 1e-9; i++) dots.push(i * dt);
+  if (show.includes('strobe')) for (let i = 0; i * dt <= T + 1e-9; i++) dots.push(i * dt);
 
   const { X, Y } = PV;
   const poly = pts => pts.map(z => `${z[0]},${z[1]}`).join(' ');
@@ -170,8 +170,8 @@ export default function Motion({ p }) {
         {ticks.map(v => <g key={v}><line x1={sX(v)} x2={sX(v)} y1={road} y2={road + 4} stroke={K.ink} /><text x={sX(v)} y={road + 18} fontSize="13" fill={K.mute} textAnchor="middle">{fmt(v, 3)}</text></g>)}
         <text x={334} y={road + 18} fontSize="13" fill={K.ink} textAnchor="end">x/m</text>
         {B && <line x1={8} x2={332} y1={44} y2={44} stroke={K.line} strokeWidth="1.6" />}
-        {dots.map(s => <circle key={'d' + s} cx={sX(at(A, s).x)} cy={road} r={3.6} fill={K.warm} />)}
-        {B && dots.map(s => <circle key={'e' + s} cx={sX(at(B, s).x)} cy={44} r={3.6} fill={K.warm} />)}
+        {dots.map(s => <circle key={'d' + s} cx={sX(at(A, s).x)} cy={road} r={3.6} fill={K.warm} opacity={s <= t + 1e-9 ? 1 : 0.4} />)}
+        {B && dots.map(s => <circle key={'e' + s} cx={sX(at(B, s).x)} cy={44} r={3.6} fill={K.warm} opacity={s <= t + 1e-9 ? 1 : 0.4} />)}
         {[[A, na, road, K.acc, '甲'], ...(B ? [[B, nb, 44, K.blue, '乙']] : [])].map(([, n, y, col, nm]) => (
           <g key={nm}>
             <Car x={sX(n.x)} y={y} color={col} />

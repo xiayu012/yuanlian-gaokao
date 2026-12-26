@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { useApp, loadUnit, loadResources, logEvent } from '@/lib/store';
+import { useApp, loadUnit, loadResources, logEvent, isPhId } from '@/lib/store';
 import { indexGraph, prereqsOf, known, unitOf, MASTERED_AT, parkPoint, testOut, recordAnswer, markSeen } from '@/lib/engine.mjs';
 import Explore from '@/components/explore';
 import { WAY_NAMES } from '@/lib/explore.mjs';
@@ -263,7 +263,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
   if (alt) return (
     <>
       <Progress value={prog} />
-      {alt.kind === 'way' && alt.phase === 'way' && <WayView w={alt.w} title={p.title} kicker={`换个讲法 · ${WAY_NAMES[alt.w.kind] || '讲解'}`} />}
+      {alt.kind === 'way' && alt.phase === 'way' && <WayView pid={p.id} w={alt.w} title={p.title} kicker={`换个讲法 · ${WAY_NAMES[alt.w.kind] || '讲解'}`} />}
       {alt.kind === 'way' && alt.phase === 'way' && (
         <BottomBar><button type="button" className="btn" onClick={() => (alt.w.check ? setAlt({ ...alt, phase: 'k' }) : endAlt())}>{alt.w.check ? '试一试' : alt.back === 'prac' ? '接着做题' : '继续'}</button></BottomBar>
       )}
@@ -287,7 +287,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
   return (
     <>
       <Progress value={prog} />
-      {step === 'w' && <WayView w={lead} title={p.title} first need={need} kicker={p.kind === 'type' ? '题型' : null} />}
+      {step === 'w' && <WayView pid={p.id} w={lead} title={p.title} first need={need} kicker={p.kind === 'type' ? '题型' : null} />}
       {step === 'k' && <Check w={lead} p={p} pid={pid} onDone={() => go(1)} label="继续" />}
       {step.startsWith('c') && (
         <div className="read">
@@ -351,7 +351,7 @@ function pickWay(ways, wk = {}, used = []) {
 }
 
 // 一种讲法：一段话 + 互动图（图放在第一段后面，边读边拖）
-function WayView({ w, title, first, need, kicker }) {
+function WayView({ pid, w, title, first, need, kicker }) {
   const parts = String(w.body || '').split(/\n\s*\n/);
   const head = parts[0] || '', rest = parts.slice(1).join('\n\n');
   return (
@@ -359,8 +359,10 @@ function WayView({ w, title, first, need, kicker }) {
       <div className="kicker">{kicker || WAY_NAMES[w.kind] || '讲解'}</div>
       <h1 className="pt">{w.title || title}</h1>
       {first && need && <div className="need">先学 <Link href={`/learn/${need.id}`}>{need.title}</Link></div>}
+      {/* 物理的“动手看”先给图再给话：打开就能拖，不用翻过一段字 */}
+      {w.explore && isPhId(pid) && <Explore e={w.explore} />}
       <Rich className="lesson-text" text={head} />
-      {w.explore && <Explore e={w.explore} />}
+      {w.explore && !isPhId(pid) && <Explore e={w.explore} />}
       {rest && <Rich className="lesson-text" text={rest} />}
     </div>
   );
@@ -384,7 +386,7 @@ function Repair({ q, onPass, onFail }) {
   const w = pickWay(qp.ways || [], {}, []);
   if (phase === 'look') return (
     <>
-      {w ? <WayView w={w} title={qp.title} kicker={`先回头看一下 · ${qp.title}`} />
+      {w ? <WayView pid={q.id} w={w} title={qp.title} kicker={`先回头看一下 · ${qp.title}`} />
         : <div className="read"><div className="kicker">先回头看一下</div><h1 className="pt">{qp.title}</h1><Rich className="lesson-text" text={splitLesson(qp.lesson)[0] || ''} /></div>}
       <BottomBar><button type="button" className="btn" onClick={() => setPhase('prac')}>做两道</button></BottomBar>
     </>

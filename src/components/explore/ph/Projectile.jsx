@@ -102,7 +102,7 @@ export default function Projectile({ p }) {
   const vMax = Math.sqrt(vM * vM + 2 * g * Math.max(h - yb, 0)), sv = 48 / vMax;
   let path = ''; for (let i = 0; i <= 60; i++) { const w = pos((T * i) / 60); path += `${i ? 'L' : 'M'}${X(w[0]).toFixed(1)} ${Y(w[1]).toFixed(1)}`; }
   const dt = nice(T, 6), dots = [];
-  if (show.includes('strobe')) for (let i = 0; i * dt <= t + 1e-9; i++) dots.push(pos(i * dt));
+  if (show.includes('strobe')) for (let i = 0; i * dt <= T + 1e-9; i++) dots.push([...pos(i * dt), i * dt <= t + 1e-9]); // 频闪点一开始就都画出来，已经过的画深
   const landed = t >= T * 0.9999;
   const st = nice(280 / s, 6), ticks = []; for (let i = 0; X(i * st) <= 322; i++) ticks.push(i * st);
   const tan = tanOf(slope);
@@ -136,7 +136,7 @@ export default function Projectile({ p }) {
         <path d={path} fill="none" stroke={K.acc} strokeWidth="1.8" strokeDasharray="5 4" />
         {/* 频闪点和它们在水平、竖直方向的投影 */}
         {dots.map((w, i) => (
-          <g key={i}>
+          <g key={i} opacity={w[2] ? 1 : 0.45}>
             {slope === 0 && o.vx > 0 && <line x1={X(w[0])} x2={X(w[0])} y1={base - 7} y2={base} stroke={K.warm} strokeWidth="2.4" />}
             {slope === 0 && o.vx > 0 && <line x1={X(0)} x2={X(0) + 7} y1={Y(w[1])} y2={Y(w[1])} stroke={K.blue} strokeWidth="2.4" />}
             <circle cx={X(w[0])} cy={Y(w[1])} r={3.4} fill={K.acc2} opacity="0.65" />
