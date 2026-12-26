@@ -144,6 +144,19 @@ async function authorized(req, url) {
 // 每天的 cron 只是兜底启动；同一时间只有一批在跑（库里一把锁）。
 export async function GET(req) {
   const url = new URL(req.url);
+  // 测试版（不连正式库）：只看规则能找到哪些视频，不写任何东西
+  const tryPts = url.searchParams.get('try');
+  if (tryPts && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
+    const read = async f => JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph', f), 'utf8'));
+    const want = new Set(tryPts.split(',')), rules = await read('videos.json'), out = [];
+    for (const u of (await read('graph.json')).units) {
+      const points = u.points.filter(p => want.has(p.id));
+      if (!points.length) continue;
+      const { items, errors } = await collectPh({ ...u, points }, rules, {}, 250);
+      out.push(...items.map(i => [i.pid || u.id, i.id.slice(3), i.title, i.author, i.signals.plays, i.signals.duration].join('\t')), ...errors.map(e => '!' + e));
+    }
+    return new NextResponse(out.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  }
   if (!hasDB()) return NextResponse.json({ db: false });
   if (!(await authorized(req, url))) return new NextResponse('forbidden', { status: 403 });
   const lock = await q("INSERT INTO kv (k, data, at) VALUES ('collect:lock', '{}'::jsonb, now()) ON CONFLICT (k) DO UPDATE SET at = now() WHERE kv.at < now() - interval '290 seconds' RETURNING k");
@@ -152,22 +165,8 @@ export async function GET(req) {
   const graph = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/graph.json'), 'utf8'));
   // 物理单元接在数学后面收
   try { graph.units.push(...JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph/graph.json'), 'utf8')).units); } catch {}
-  let rules = {};
+  let rules = {}; // 物理每个知识点的挑选规则
   try { rules = JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph/videos.json'), 'utf8')); } catch {}
-  // cand=1：物理先收到旁边（kv 的 cand:<单元>），看过标题再换上去；不动正在用的
-  if (url.searchParams.get('cand') === '1') {
-    const had = new Set((await q("SELECT k FROM kv WHERE k LIKE 'cand:%'")).map(r => r.k.slice(5)));
-    const dead = (await kvGet('vcheck:state'))?.dead || {}, out = [];
-    for (const u of graph.units.filter(u => u.id.startsWith('ph') && !had.has(u.id))) {
-      if (Date.now() - t0 > 225e3) break;
-      const { items, errors } = await collectPh(u, rules, dead);
-      if (errors.length >= 4 && items.length < u.points.length) { out.push({ unit: u.id, stopped: errors }); break; }
-      await q("INSERT INTO kv (k, data, at) VALUES ($1, $2::jsonb, now()) ON CONFLICT (k) DO UPDATE SET data = EXCLUDED.data, at = now()", ['cand:' + u.id, JSON.stringify({ items, errors })]);
-      out.push({ unit: u.id, items: items.length, errors: errors.length });
-    }
-    await q("UPDATE kv SET at = to_timestamp(0) WHERE k = 'collect:lock'");
-    return NextResponse.json({ cand: out });
-  }
   const only = url.searchParams.get('unit');
   const done = new Map((await q('SELECT unit, at FROM resources')).map(r => [r.unit, new Date(r.at).getTime()]));
   const stale = Date.now() - 30 * 864e5;
