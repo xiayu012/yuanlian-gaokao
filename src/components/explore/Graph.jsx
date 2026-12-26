@@ -2,6 +2,7 @@
 // 函数图象（kind: graph）
 // 参数：fns [{f, color, n}]（mathjs 式子，可用参数名；n 是图线的名字，给了就不显示式子），params {名: [最小, 最大, 步长, 初值]}，
 // x [-6,6]，y [-6,6]，show：roots vertex intercepts tangent points asymptote，grid (true)
+// 物理图用：xl / yl 坐标轴名称（“时间 / s”），pl {参数名: 滑块上写的名字}
 // 学生可以：拖滑块改参数；点图或拖下方小圆点，看某个 x 对应的 y；show 含 tangent 且有参数 t 时，拖切点。
 import { useCallback, useId, useMemo, useRef, useState } from 'react';
 import { parse } from 'mathjs';
@@ -49,6 +50,9 @@ function compileFn(src) {
 function isBuiltinNumber(name) {
   try { return typeof parse(name).compile().evaluate({}) === 'number'; } catch { return false; }
 }
+
+// “时间 / s” → 名称和单位；U/I 这种不带空格的斜杠不拆
+function axisName(s) { const k = String(s || '').lastIndexOf(' / '); return k > 0 ? { t: s, n: s.slice(0, k), u: ' ' + s.slice(k + 3).replace(/^\((.*)\)$/, '$1') } : { t: s || '', n: s || '', u: '' }; }
 
 function normFns(raw) {
   const arr = Array.isArray(raw) ? raw : raw ? [raw] : [];
@@ -317,7 +321,7 @@ export default function Graph({ p }) {
     const yt = [], ylab = [];
     for (let v = Math.ceil(y0 / yst - 1e-9) * yst; v <= y1 + yst * 1e-6; v += yst) { const r = +v.toFixed(yd); yt.push(r); ylab.push(fmt(r, yd)); }
     const maxLen = Math.max(1, ...ylab.map(s => s.length));
-    const padL = Math.round(10 + 6.4 * maxLen), padR = 14, padT = 14, padB = 24;
+    const named = !!(p.xl || p.yl), padL = Math.round(10 + 6.4 * maxLen), padR = 14, padT = named ? 28 : 14, padB = named ? 40 : 24;
     const pw = W - padL - padR;
     const ratio = (y1 - y0) / (x1 - x0);
     const ph = ratio >= 0.45 && ratio <= 1.5 ? clamp(pw * ratio, 200, 300) : 270;
@@ -325,10 +329,10 @@ export default function Graph({ p }) {
     const sx = pw / (x1 - x0), sy = ph / (y1 - y0);
     const P = { X: x => padL + (x - x0) * sx, Y: y => padT + (y1 - y) * sy, ix: px => x0 + (px - padL) / sx, iy: py => y1 - (py - padT) / sy };
     const res = points ? 1 : niceStep(x1 - x0, 120);
-    return { fns, params, x0, x1, y0, y1, has, grid, points, trig, xt, xlab, yt, ylab, padL, padR, padT, padB, H, P, res };
+    return { named, ax: axisName(p.xl), ay: axisName(p.yl), fns, params, x0, x1, y0, y1, has, grid, points, trig, xt, xlab, yt, ylab, padL, padR, padT, padB, H, P, res };
   }, [p]);
 
-  const { fns, params, x0, x1, y0, y1, has, grid, points, xt, xlab, yt, ylab, padL, padR, padT, padB, H, P, res } = cfg;
+  const { named, ax, ay, fns, params, x0, x1, y0, y1, has, grid, points, xt, xlab, yt, ylab, padL, padR, padT, padB, H, P, res } = cfg;
 
   const [vals, setVals] = useState(() => Object.fromEntries(params.map(q => [q.name, q.v0])));
   const v = useMemo(() => Object.fromEntries(params.map(q => [q.name, isF(vals[q.name]) ? vals[q.name] : q.v0])), [vals, params]);
@@ -472,7 +476,14 @@ export default function Graph({ p }) {
   const trX = tx;
   const trVals = fns.map((fn, i) => (fn.ok ? evals[i](trX) : NaN));
   const showTracer = !(tan && tParam);
-  const trText = (
+  const nx = v => fx(v).replace('≈', '约 ');
+  const trText = named ? (
+    <>
+      {ax.n} {nx(trX)}{ax.u}：{fns.map((fn, i) => (
+        <span key={i} style={{ color: COLORS[fn.ci] }}>{i > 0 ? '，' : ''}{fns.length > 1 ? `${fn.name} ` : `${ay.n} `}{isF(trVals[i]) ? nx(trVals[i]) + ay.u : '无'}</span>
+      )).slice(0, 4)}
+    </>
+  ) : (
     <>
       x = {fx(trX)}：{fns.map((fn, i) => (
         <span key={i} style={{ color: COLORS[fn.ci] }}>{i > 0 ? '，' : ''}y = {isF(trVals[i]) ? fx(trVals[i]) : '无'}</span>
@@ -506,8 +517,10 @@ export default function Graph({ p }) {
           {yAxisX != null ? <line y1={T - 6} y2={B} x1={yAxisX} x2={yAxisX} stroke={K.mute} strokeWidth="1.5" /> : <line y1={T} y2={B} x1={L} x2={L} stroke={K.line} strokeWidth="1.5" />}
           {xAxisY != null && <path d={`M${R + 6} ${xAxisY}l-7 -4v8z`} fill={K.mute} />}
           {yAxisX != null && <path d={`M${yAxisX} ${T - 6}l-4 7h8z`} fill={K.mute} />}
-          {xAxisY != null && <text x={R + 4} y={xAxisY - 7} fontSize="13" fill={K.mute} fontStyle="italic" textAnchor="end">x</text>}
-          {yAxisX != null && <text x={yAxisX + 7} y={T + 4} fontSize="13" fill={K.mute} fontStyle="italic">y</text>}
+          {named && <text x={W - 2} y={H - 4} fontSize="13" fill={K.ink} textAnchor="end">{ax.t}</text>}
+          {named && <text x={yAxisX != null && yAxisX > L + 40 ? yAxisX : 2} y={13} fontSize="13" fill={K.ink} textAnchor={yAxisX != null && yAxisX > L + 40 ? 'middle' : 'start'}>{ay.t}</text>}
+          {!named && xAxisY != null && <text x={R + 4} y={xAxisY - 7} fontSize="13" fill={K.mute} fontStyle="italic" textAnchor="end">x</text>}
+          {!named && yAxisX != null && <text x={yAxisX + 7} y={T + 4} fontSize="13" fill={K.mute} fontStyle="italic">y</text>}
           {!grid && xAxisY != null && xt.map((x, i) => <line key={'tx' + i} x1={P.X(x)} x2={P.X(x)} y1={xAxisY - 3} y2={xAxisY + 3} stroke={K.mute} />)}
           {!grid && yAxisX != null && yt.map((y, i) => <line key={'ty' + i} y1={P.Y(y)} y2={P.Y(y)} x1={yAxisX - 3} x2={yAxisX + 3} stroke={K.mute} />)}
           {xt.map((x, i) => (originBoth && Math.abs(x) < 1e-12 ? null : <text key={'lx' + i} x={P.X(x)} y={axisLabelY} fontSize="11" fill={K.mute} textAnchor="middle" stroke="#fff" strokeWidth="3" paintOrder="stroke">{xlab[i]}</text>))}
@@ -565,9 +578,9 @@ export default function Graph({ p }) {
         ))}
       </div>
       <Readout>{readMain}</Readout>
-      <Note>{items.length && showTracer ? trText : showTracer ? '点图上任意位置或拖下面的小圆点，看对应的 y' : '拖黑色切点，看切线怎么变'}</Note>
+      <Note>{items.length && showTracer ? trText : showTracer ? (named ? '点图上任意位置，读出那里的数' : '点图上任意位置或拖下面的小圆点，看对应的 y') : '拖黑色切点，看切线怎么变'}</Note>
       {params.map(q => (
-        <Slider key={q.name} label={q.name} value={v[q.name]} min={q.lo} max={q.hi} step={q.st}
+        <Slider key={q.name} label={p.pl?.[q.name] || q.name} value={v[q.name]} min={q.lo} max={q.hi} step={q.st}
           onChange={x => setVals(o => ({ ...o, [q.name]: x }))} show={x => fmt(x, Math.max(2, q.dec))} />
       ))}
     </Frame>

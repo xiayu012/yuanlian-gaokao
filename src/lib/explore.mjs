@@ -13,7 +13,7 @@ export const EXPLORE_PARAMS = {
   solid: ['shape', 'r', 'h', 'show'],
   cubes: ['cubes'],
   balance: ['a', 'b', 'c', 'hide'],
-  graph: ['fns', 'params', 'x', 'y', 'show', 'grid'],
+  graph: ['fns', 'params', 'x', 'y', 'show', 'grid', 'xl', 'yl', 'pl'],
   unitcircle: ['deg', 'show'],
   triangle: ['A', 'B', 'C', 'show'],
   polygon: ['type', 'n', 'show'],

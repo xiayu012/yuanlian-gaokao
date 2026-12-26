@@ -1,5 +1,6 @@
 'use client';
 // gas：活塞里的气体。参数 mode "T" 等温 / "p" 等压 / "V" 等容 / "Q" 绝热；p(1，×10⁵ Pa) V(2 L) T(300 K) 是初始状态。
+// basic：只看气缸和分子，温度用 ℃，不画 p-V 图
 // 分子速率 ∝ √T；绝热按空气 γ = 1.4。
 import { useEffect, useRef, useState } from 'react';
 import { K, num, clamp, fmt, Frame, Svg, Readout, Note, Row, Btn, Slider } from '../common';
@@ -24,12 +25,12 @@ const VAR = { p: ['p', '10⁵ Pa'], V: ['V', 'L'], T: ['T', 'K'] };
 
 export default function Gas({ p }) {
   p = p || {};
-  const mode = NAME[p.mode] ? p.mode : 'T';
+  const mode = NAME[p.mode] ? p.mode : 'T', basic = !!p.basic;
   const p0 = clamp(num(p.p, 1), 0.1, 50), V0 = clamp(num(p.V, 2), 0.1, 50), T0 = clamp(num(p.T, 300), 50, 2000);
   const [x, setX] = useState(1);        // 主变量（V 或 T）是初始值的几倍
   const [tk, setTk] = useState(1);      // 等温线的温度是初始温度的几倍
   const [g, setG] = useState(mode === 'p' ? 'VT' : mode === 'V' ? 'pT' : 'pV');
-  const [run, setRun] = useState(false);
+  const [run, setRun] = useState(basic);
   const [ph, setPh] = useState([0, 0]);
 
   // 状态（都用初始值的倍数）
@@ -71,9 +72,13 @@ export default function Gas({ p }) {
   const pv = fmt(p0 * S.p), Vv = fmt(V0 * S.V), Tv = fmt(T0 * S.T, 0);
   const mainIsV = mode === 'T' || mode === 'Q';
   const fl = 15 * S.p, mid = CX + CW / 2;
+  const cel = `${fmt(T0 * S.T - 273, 0)} ℃`;
+  const plain = mode === 'V'
+    ? (up ? '分子跑得更快，撞得更猛' : dn ? '分子跑得慢了，但没有停下' : '分子一直在做无规则运动')
+    : dn ? '活塞对气体做功，内能增大' : up ? '气体对活塞做功，内能减小' : '拖动体积，压缩或放开气体';
   return (
     <Frame>
-      <Svg w={W} h={H}>
+      <Svg w={W} h={H} viewBox={basic ? `-102 0 ${W} ${H}` : undefined}>
         <rect x={CX} y={top} width={CW} height={hGas} fill={K.soft} />
         <path d={`M ${CX} 44 V ${FLOOR} H ${CX + CW} V 44`} fill="none" stroke={K.ink} strokeWidth={2.5} />
         {MOL.map((m, i) => {
@@ -85,7 +90,8 @@ export default function Gas({ p }) {
         {mode === 'V' && <g fill={K.ink}><rect x={CX + 1} y={top - 15} width={10} height={6} /><rect x={CX + CW - 11} y={top - 15} width={10} height={6} /></g>}
         <Arrow x1={mid} y1={top - 9 - fl} x2={mid} y2={top - 9} c={K.warm} />
         {fl > 6 && <text x={mid + 9} y={top - 9 - fl / 2 + (fl < 14 ? 0 : 4)} fontSize="13" fill={K.warm}>压力</text>}
-        <text x={mid} y={216} fontSize="14" fill={K.ink} textAnchor="middle">{mode === 'T' ? '导热' : mode === 'Q' ? '绝热' : ''}{mode === 'T' || mode === 'Q' ? '气缸 ' : ''}{Tv} K</text>
+        <text x={mid} y={216} fontSize="14" fill={K.ink} textAnchor="middle">{basic ? cel : <>{mode === 'T' ? '导热' : mode === 'Q' ? '绝热' : ''}{mode === 'T' || mode === 'Q' ? '气缸 ' : ''}{Tv} K</>}</text>
+        {!basic && <g>
 
         {ticks(xk).map(m => <g key={'x' + m}><line x1={X(m)} x2={X(m)} y1={GT} y2={GB} stroke={K.grid} /><text x={X(m)} y={GB + 16} fontSize="13" fill={K.mute} textAnchor="middle">{lab(xk, m)}</text></g>)}
         {ticks(yk).map(m => <g key={'y' + m}><line x1={GX} x2={GR} y1={Y(m)} y2={Y(m)} stroke={K.grid} /><text x={GX - 5} y={Y(m) + 4} fontSize="13" fill={K.mute} textAnchor="end">{lab(yk, m)}</text></g>)}
@@ -99,17 +105,20 @@ export default function Gas({ p }) {
         {legend && g === 'pV' && legend.map((t, i) => <text key={t} x={GR} y={GT + 14 + i * 18} fontSize="13" fill={i ? K.mute : K.acc} textAnchor="end">{t}</text>)}
         <path d={`M ${GX} ${Y(S[yk])} H ${X(S[xk])} V ${GB}`} fill="none" stroke={K.warm} strokeWidth={1.2} strokeDasharray="3 3" />
         <circle cx={X(S[xk])} cy={Y(S[yk])} r={5.5} fill={K.warm} stroke="#fff" strokeWidth={1.5} />
+        </g>}
       </Svg>
-      <Readout>{fmt(p0 * S.p)}×10⁵ Pa，{Vv} L，{Tv} K</Readout>
-      {(mode !== 'T' || !(up || dn)) && <Note>{txt[0]}</Note>}
-      {(mode !== 'T' || up || dn) && <Note>{txt[1]}</Note>}
+      {basic && <Readout>{cel}：{up ? (mode === 'V' ? '温度升高' : '体积变大，温度降低') : dn ? (mode === 'V' ? '温度降低' : '体积变小，温度升高') : '开始'}</Readout>}
+      {basic && <Note>{plain}</Note>}
+      {!basic && <Readout>{fmt(p0 * S.p)}×10⁵ Pa，{Vv} L，{Tv} K</Readout>}
+      {!basic && (mode !== 'T' || !(up || dn)) && <Note>{txt[0]}</Note>}
+      {!basic && (mode !== 'T' || up || dn) && <Note>{txt[1]}</Note>}
       {mainIsV
-        ? <Slider label="体积 V" value={x} min={0.5} max={2} step={0.05} onChange={setX} show={() => `${Vv} L`} />
-        : <Slider label="温度 T" value={x} min={0.5} max={2} step={0.05} onChange={setX} show={() => `${Tv} K`} />}
+        ? <Slider label={basic ? '体积' : '体积 V'} value={x} min={0.5} max={basic ? 1.5 : 2} step={0.05} onChange={setX} show={() => `${Vv} L`} />
+        : <Slider label={basic ? '温度' : '温度 T'} value={x} min={basic ? 0.8 : 0.5} max={basic ? 1.6 : 2} step={basic ? 0.02 : 0.05} onChange={setX} show={() => (basic ? cel : `${Tv} K`)} />}
       {mode === 'T' && <Slider label="温度 T" value={tk} min={0.75} max={1.5} step={0.05} onChange={setTk} show={() => `${Tv} K`} />}
       <Row>
         <Btn on={run} onClick={() => setRun(r => !r)}>{run ? '暂停' : '播放'}</Btn>
-        {[['pV', 'p-V'], ['pT', 'p-T'], ['VT', 'V-T']].map(([k, t]) => <Btn key={k} on={g === k} onClick={() => setG(k)}>{t}</Btn>)}
+        {!basic && [['pV', 'p-V'], ['pT', 'p-T'], ['VT', 'V-T']].map(([k, t]) => <Btn key={k} on={g === k} onClick={() => setG(k)}>{t}</Btn>)}
       </Row>
     </Frame>
   );

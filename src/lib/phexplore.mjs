@@ -1,7 +1,7 @@
 // 物理互动图的种类和允许的参数（内容作者看 content/ph/PH_SPEC.md 第四节）。组件在 src/components/explore/ph/
 export const PH_EXPLORE_PARAMS = {
   motion: ['x0', 'v0', 'a', 'T', 'show', 'b'],
-  forces: ['F1', 'F2', 'show'],
+  forces: ['basic', 'vel', 'F1', 'F2', 'show'],
   incline: ['deg', 'm', 'mu', 'F', 'show'],
   board: ['mode', 'm', 'M', 'mu1', 'mu2', 'v0', 'v', 'L', 'deg'],
   spring: ['mode', 'k', 'm', 'A'],
@@ -24,10 +24,11 @@ export const PH_EXPLORE_PARAMS = {
   bfield: ['mode', 'v', 'B', 'q', 'w'],
   magnet: ['mode', 'I'],
   rod: ['B', 'L', 'R', 'm', 'v0', 'F'],
-  flux: ['pole'],
-  ac: ['Em', 'T', 'show'],
+  flux: ['basic', 'pole'],
+  ac: ['basic', 'Em', 'T', 'show'],
   transformer: ['n1', 'n2', 'U1', 'R', 'mode', 'Rl'],
-  gas: ['mode', 'p', 'V', 'T'],
+  balls: ['a', 'b'],
+  gas: ['basic', 'mode', 'p', 'V', 'T'],
   molecule: ['show'],
   photo: ['W0', 'nu', 'I'],
   levels: ['n'],

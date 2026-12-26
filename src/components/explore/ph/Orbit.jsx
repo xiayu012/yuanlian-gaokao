@@ -96,7 +96,7 @@ function CircleMode({ r1, r20 }) {
       </Svg>
       <Readout>乙：v = {fmt(v2)} km/s，T = {hours(T2)}</Readout>
       <Note>ω = {pw(w2)} rad/s，a = {fmt(a2)} m/s²{geo ? '（同步轨道）' : ''}</Note>
-      <Note>{Math.abs(k - 1) < 1e-9 ? '两颗卫星轨道半径相同，v、ω、a、T 都相同' : `和甲比：v 是 ${fmt(v2 / v1)} 倍，ω ${fmt(k ** -1.5, 3)} 倍，a ${fmt(1 / (k * k), 3)} 倍，T ${fmt(k ** 1.5)} 倍`}</Note>
+      <Note>{Math.abs(k - 1) < 1e-9 ? '两颗卫星轨道半径相同，v、ω、a、T 都相同' : `和甲比：v ×${fmt(v2 / v1)}，ω ×${fmt(k ** -1.5)}，a ×${fmt(1 / (k * k))}，T ×${fmt(k ** 1.5)}`}</Note>
       <Play c={c} unit="h" />
       <Slider label="r乙" value={r2} min={1} max={rM} step={0.1} onChange={setR2} show={z => `${fmt(z)} R`} />
     </Frame>

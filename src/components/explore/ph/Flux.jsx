@@ -25,6 +25,8 @@ function stage(s) {
   const q = Math.min(1, s - 1.6); return { y: Y1 - (Y1 - Y0) * ease(q), v: -(Y1 - Y0) * dease(q) };
 }
 
+const BASIC = h => (/不动/.test(h) ? '不切割磁感线，就没有感应电流' : /远/.test(h) ? '离得远，几乎切割不到磁感线' : '线圈的导线切割磁感线，产生感应电流');
+
 export default function Flux({ p = {} }) {
   p = p && typeof p === 'object' ? p : {};
   const [pole, setPole] = useState(String(p.pole || 'N').toUpperCase() === 'S' ? 'S' : 'N');
@@ -109,8 +111,7 @@ export default function Flux({ p = {} }) {
         {(on || move) && (() => { const q = inn ? 1 : -1, Lv = 40 * Math.min(1.1, Math.abs(v) / ((Y1 - Y0) * 1.57)), Lf = 40 * Math.abs(mag); const A = (x, d, c, L) => L < 11 ? null : <g><line x1={x} x2={x} y1={64} y2={64 + d * (L - 9)} stroke={c} strokeWidth={3} /><polygon points={`${x},${64 + d * L} ${x - 6},${64 + d * (L - 10)} ${x + 6},${64 + d * (L - 10)}`} fill={c} /></g>; return <g>{A(62, q, K.blue, Lv)}{Lv >= 11 && <T x={44} y={69} s={14} c={K.blue}>v</T>}{A(178, -q, K.acc, Lf)}{on && Lf >= 11 && <T x={190} y={69} a="start" s={14} c={K.acc}>线圈对磁铁的力</T>}</g>; })()}
       </Svg>
       <Readout>{head}</Readout>
-      <Note>{n1}</Note>
-      <Note>{n2}</Note>
+      {p?.basic ? <Note>{BASIC(head)}</Note> : <><Note>{n1}</Note><Note>{n2}</Note></>}
       <Slider label="过程" value={s} min={0} max={END} step={0.01} onChange={q => { setRun(false); setFree(null); setS(q); }} show={q => (q <= 0 ? '开始' : q < 1 ? '插入' : q <= 1.6 ? '停住' : q < END ? '拔出' : '结束')} />
       <Row>
         <Btn on={run} onClick={play}>{run ? '暂停' : s >= END ? '重来' : '播放'}</Btn>

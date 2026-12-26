@@ -19,7 +19,8 @@
      "explore": {
       "kind": "gas",
       "mode": "Q",
-      "V": 4
+      "V": 4,
+      "basic": 1
      },
      "check": {
       "type": "choice",
@@ -326,11 +327,13 @@
       "fns": [
        {
         "f": "q*x",
-        "color": 0
+        "color": 0,
+        "n": "放出的热量"
        },
        {
         "f": "q*x*p/100",
-        "color": 1
+        "color": 1,
+        "n": "有用的功"
        }
       ],
       "params": {
@@ -354,7 +357,13 @@
       "y": [
        0,
        50
-      ]
+      ],
+      "xl": "燃料质量 / kg",
+      "yl": "能量 / 10⁷ J",
+      "pl": {
+       "q": "热值 q",
+       "p": "效率 p"
+      }
      },
      "check": {
       "type": "fill",

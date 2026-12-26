@@ -31,7 +31,7 @@ const read = (v, d) => (Array.isArray(v) ? [clamp(num(v[0], d[0]), 0, 1e5), nm(c
 const Sub = ({ s }) => <tspan dy="4" fontSize="12">{s}</tspan>;
 
 export default function Forces({ p }) {
-  const q = p || {};
+  const q = p || {}, vel = !!q.vel, un = vel ? 'm/s' : 'N', nm = vel ? ['船速', '水速', '实际速度'] : ['F₁', 'F₂', 'F合']; // vel：同一张图用来看速度的合成
   const show = q.show === undefined || !list(q.show).length ? ['sum'] : list(q.show);
   const sum = show.includes('sum'), dec = show.includes('decomp'), three = show.includes('three');
   const two = sum || three || !dec; // 只看分解时不画 F2
@@ -110,9 +110,9 @@ export default function Forces({ p }) {
           <Arrow x1={ox} y1={oy} x2={X(A[0])} y2={Y(A[1])} color={K.acc} w={3} />
           {two && <Arrow x1={ox} y1={oy} x2={X(B[0])} y2={Y(B[1])} color={K.blue} w={3} />}
           <circle cx={ox} cy={oy} r={4} fill={K.ink} />
-          <Tx x={la[0]} y={la[1]} c={K.acc} b s={16}>F<Sub s="1" /></Tx>
-          {two && <Tx x={lb[0]} y={lb[1]} c={K.blue} b s={16}>F<Sub s="2" /></Tx>}
-          {sum && Rm * S > 12 && <Tx x={lr[0]} y={lr[1]} c={K.warm} b s={16}>F<Sub s="合" /></Tx>}
+          <Tx x={la[0]} y={la[1]} c={K.acc} b s={16}>{vel ? nm[0] : <>F<Sub s="1" /></>}</Tx>
+          {two && <Tx x={lb[0]} y={lb[1]} c={K.blue} b s={16}>{vel ? nm[1] : <>F<Sub s="2" /></>}</Tx>}
+          {sum && Rm * S > 12 && <Tx x={lr[0]} y={lr[1]} c={K.warm} b s={16}>{vel ? nm[2] : <>F<Sub s="合" /></>}</Tx>}
           {three && Rm * S > 12 && <Tx x={l3[0]} y={l3[1]} b s={16}>F<Sub s="3" /></Tx>}
         </g>
         <Handle x={X(A[0])} y={Y(A[1])} r={5} color={K.acc} onPointerDown={drag('a')} />
@@ -120,9 +120,9 @@ export default function Forces({ p }) {
       </Svg>
       {two ? (
         <>
-          <Readout>{three && !sum ? (Rm ? `F₃ = ${fmt(Rm)} N 时三力平衡` : 'F₁、F₂ 已经平衡') : `F合 = ${fmt(Rm)} N`}</Readout>
-          <Note>F₁ = {fmt(f.a[0])} N，F₂ = {fmt(f.b[0])} N，夹角 {fmt(th)}°</Note>
-          {three ? <Note>F₃ 与 F₁、F₂ 的合力等大、反向</Note> : <Note>{Rm ? `F合 与 F₁ 成 ${fmt(ang(R, A), 1)}°；` : ''}两力大小不变时，F合 在 {fmt(lo)}～{fmt(hi)} N 之间</Note>}
+          <Readout>{three && !sum ? (Rm ? `F₃ = ${fmt(Rm)} N 时三力平衡` : 'F₁、F₂ 已经平衡') : `${nm[2]} = ${fmt(Rm)} ${un}`}</Readout>
+          <Note>{nm[0]} = {fmt(f.a[0])} {un}，{nm[1]} = {fmt(f.b[0])} {un}，夹角 {fmt(th)}°</Note>
+          {three ? <Note>F₃ 与 F₁、F₂ 的合力等大、反向</Note> : !p?.basic && <><Note>{Rm ? `${nm[2]}与${vel ? '' : ' '}${nm[0]}成 ${fmt(ang(R, A), 1)}°` : ''}</Note><Note>只转方向时，{nm[2]}在 {fmt(lo)}～{fmt(hi)} {un} 之间变</Note></>}
           {dec && <Note>{comp('cos', A[0])}，{comp('sin', A[1])}</Note>}
         </>
       ) : (

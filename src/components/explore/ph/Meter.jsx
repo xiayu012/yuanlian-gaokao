@@ -66,7 +66,7 @@ function Vernier({ s, v, hide, grab, clip }) {
         {range(Math.max(0, c - 3), Math.min(n, c + 3)).map(i => <g key={i}><Tick x={ZX(v + i * dv)} y1={zy} y2={zy + 16} w={1.6} hot={!hide && i === j} /><T x={ZX(v + i * dv)} y={zy + 32} s={13} halo={false} c={!hide && i === j ? K.warm : K.ink}>{i}</T></g>)}
       </g>
       <rect x={14} y={142} width={312} height={84} rx={10} fill="none" stroke={K.line} strokeWidth={1.5} />
-      <T x={26} y={158} a="start" s={13} b={400} c={K.mute} halo={false}>放大看：上主尺，下游标（第几条线）</T>
+      <T x={26} y={157} a="start" s={13} b={400} c={K.mute}>放大看：上主尺，下游标（第几条线）</T>
     </g>
   );
 }

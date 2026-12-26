@@ -21,7 +21,7 @@ export const EXPLORES = {
   meter: d(() => import('./ph/Meter')), bfield: d(() => import('./ph/Bfield')), magnet: d(() => import('./ph/Magnet')), rod: d(() => import('./ph/Rod')),
   flux: d(() => import('./ph/Flux')), ac: d(() => import('./ph/Ac')), transformer: d(() => import('./ph/Transformer')), gas: d(() => import('./ph/Gas')),
   molecule: d(() => import('./ph/Molecule')), photo: d(() => import('./ph/Photo')), levels: d(() => import('./ph/Levels')), decay: d(() => import('./ph/Decay')),
-  heat: d(() => import('./ph/Heat')), buoy: d(() => import('./ph/Buoy')), pressure: d(() => import('./ph/Pressure')), lever: d(() => import('./ph/Lever')),
+  heat: d(() => import('./ph/Heat')), buoy: d(() => import('./ph/Buoy')), balls: d(() => import('./ph/Balls')), pressure: d(() => import('./ph/Pressure')), lever: d(() => import('./ph/Lever')),
   dice: d(() => import('./Dice')), data: d(() => import('./Data')), bars: d(() => import('./Bars')),
 };
 

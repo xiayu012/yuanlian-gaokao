@@ -29,7 +29,8 @@
       ],
       "show": [
        "sum"
-      ]
+      ],
+      "basic": 1
      },
      "check": {
       "type": "choice",
@@ -673,7 +674,8 @@
       "kind": "graph",
       "fns": [
        {
-        "f": "g*x"
+        "f": "g*x",
+        "n": "重力"
        }
       ],
       "params": {
@@ -691,7 +693,12 @@
       "y": [
        0,
        60
-      ]
+      ],
+      "xl": "质量 / kg",
+      "yl": "重力 / N",
+      "pl": {
+       "g": "g"
+      }
      },
      "check": {
       "type": "fill",

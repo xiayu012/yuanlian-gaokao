@@ -8,9 +8,10 @@ const W = 340;
 // 固定小数位（动画时数字不跳宽），负号用 −
 const fx = (v, k = 1) => { const r = Math.abs(v) < 0.5 / 10 ** k ? 0 : v; return (r < 0 ? '−' : '') + Math.abs(r).toFixed(k); };
 function Arrow({ x1, y1, x2, y2, color = K.ink, w = 2.6, dash }) {
-  const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy);
+  const dx = x2 - x1, dy = y2 - y1; let L = Math.hypot(dx, dy);
   if (L < 2) return null;
-  const ux = dx / L, uy = dy / L, hb = Math.min(10, L * 0.55), hw = hb * 0.45, bx = x2 - ux * hb, by = y2 - uy * hb;
+  if (L < 9) { x2 = x1 + (dx / L) * 9; y2 = y1 + (dy / L) * 9; L = 9; } // 太短看不出方向：至少画一个箭头
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, hb = Math.min(10, L * 0.55), hw = hb * 0.45, bx = x2 - ux * hb, by = y2 - uy * hb;
   return (
     <g>
       <line x1={x1} y1={y1} x2={bx} y2={by} stroke={color} strokeWidth={w} strokeDasharray={dash} />
