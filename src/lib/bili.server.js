@@ -71,5 +71,5 @@ export async function checkVideo(bvid) {
   // 真能放的流，长度应该和稿件时长对得上；只给几秒（试看、占位片）的算放不了
   const tl = (p.data.timelength || 0) / 1000;
   if (tl && d.duration && tl < Math.min(d.duration * 0.8, d.duration - 20)) return { ok: false, why: `short stream ${Math.round(tl)}s of ${d.duration}s` };
-  return { ok: true, duration: d.duration, title: d.title };
+  return { ok: true, duration: d.duration, title: d.title, meta: { author: d.owner?.name, plays: d.stat?.view, favs: d.stat?.favorite, likes: d.stat?.like } };
 }

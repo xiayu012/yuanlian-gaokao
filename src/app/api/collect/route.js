@@ -145,8 +145,11 @@ export async function GET(req) {
   const ask1 = url.searchParams.get('bv');
   if (ask1 && process.env.VERCEL_ENV === 'preview' && !hasDB()) {
     const out = [];
+    // 顺便说说它讲的是物理的哪几课
+    const read = async f => JSON.parse(await fs.readFile(path.join(process.cwd(), 'public/content/ph', f), 'utf8'));
+    const pr = await read('videos.json'), pts = (await read('graph.json')).units.flatMap(u => u.points);
     for (const bv of ask1.split(',').filter(b => /^BV\w{10}$/.test(b))) {
-      try { const c = await checkVideo(bv); out.push(`${bv} ${c.ok ? 'ok' : (c.ok === null ? '? ' : '') + c.why}`); } catch (e) { out.push(`${bv} ? ${e.message}`); }
+      try { const c = await checkVideo(bv); out.push(`${bv} ${c.ok ? 'ok' : (c.ok === null ? '? ' : '') + c.why}${c.title ? '|' + c.title + '|' + (c.meta?.author || '') + '|' + (c.meta?.plays || '') + '|' + c.duration + '|' + (videoFits(c.title, 'ph8a01p01') || videoFits(c.title, 'phx') ? pts.filter(p => !misfit(c.title, p.id, pr[p.id])).map(p => p.id).join(',') : '') : ''}`); } catch (e) { out.push(`${bv} ? ${e.message}`); }
       await new Promise(x => setTimeout(x, 250));
     }
     return new NextResponse(out.join('\n'), { headers: { 'content-type': 'text/plain; charset=utf-8' } });
