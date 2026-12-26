@@ -151,7 +151,7 @@ export async function GET(req) {
       if (Date.now() > until) { out.push('!next ' + u.id); break; }
       const had = (await (await fetch(`https://willinglink.com/gaokao/api/res/${u.id}?v=${Date.now()}`)).json()).items?.filter(i => i.type === 'video') || [];
       const nm = v => v.id.slice(3), all = pid => u.points.filter(p => !misfit(pid.title, p.id, mrules[p.id])).map(p => p.id);
-      for (const i of had) { const w = i.pid ? misfit(i.title, i.pid, mrules[i.pid]) : all(i).length ? null : 'unit'; if (w) out.push(`-|${i.pid || u.id + '*'}|${nm(i)}|${w}|${i.title}`); }
+      for (const i of had) { const w = i.pid ? misfit(i.title, i.pid, mrules[i.pid]) : all(i).length ? null : 'unit'; if (w && url.searchParams.get('bad') !== '0') out.push(`-|${i.pid || u.id + '*'}|${nm(i)}|${w}|${i.title}`); }
       if (dry) continue;
       const { items, errors, bad, next } = await collectMath({ ...u, points }, mrules, {}, { gap: 200, need, had, until });
       for (const [b, w] of Object.entries(bad)) if (had.some(i => nm(i) === b)) out.push(`x|${b}|${w}`);
@@ -159,7 +159,7 @@ export async function GET(req) {
         const m = items.filter(i => i.pid === p.id), f = m.filter(i => i.fresh);
         if (next && p.id >= next) break;
         out.push(`=${p.id} ${m.length - f.length}+${f.length}`);
-        for (const i of m) if (i.fresh) out.push([nm(i), i.title, i.author, i.signals.plays, i.signals.duration].join('|'));
+        for (const i of m) if (i.fresh) out.push(url.searchParams.get('full') ? [nm(i), i.title, i.author, i.signals.plays, i.signals.duration].join('|') : i.title);
       }
       out.push(...errors.map(e => '!' + e));
       if (next) { out.push('!next ' + next); break; }
