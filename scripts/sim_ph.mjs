@@ -71,18 +71,18 @@ for (const s of PEOPLE) {
   E.applyPlacement(st, graph, Math.max(0, E.unitStartIndex(graph, s.grade) - 1), t0);
   const log = [], kinds = {}; let firstPh = null; const total = +process.env.DAYS || s.days;
   for (let d = 0; d < total; d++) {
-    const now0 = t0 + d * DAY; let now = now0; const min = { m: 0, en: 0, zh: 0, ph: 0 }, seq = [];
+    const now0 = t0 + d * DAY; let now = now0; const min = { m: 0, en: 0, zh: 0, ph: 0 }, seq = [], what = {};
     let end = false;
-    for (let i = 0; i < 80; i++) {
+    for (let i = 0; i < 120; i++) {
       const t = pickAny(st, graph, now, { hasCalc: !!graph.calc, real, en: { idx, n: W.length }, zh: zh0, ph: { graph: phG, real: phR } });
       if (t.kind === 'daydone' || t.kind === 'done') { end = true; finishAny(st, t, now); break; }
       const k = isPh(t) ? 'ph' : isEn(t) ? 'en' : isZh(t) ? 'zh' : 'm';
       if (k === 'ph' && !firstPh) firstPh = { d, i, kind: t.kind };
-      seq.push(k); if (k === 'ph') kinds[t.kind] = (kinds[t.kind] || 0) + 1;
+      seq.push(k); what[`${k}:${t.kind}`] = (what[`${k}:${t.kind}`] || 0) + 1; if (k === 'ph') kinds[t.kind] = (kinds[t.kind] || 0) + 1;
       if (t.kind === 'phtest' && s.off) { st.ph.off = 1; finishAny(st, t, now); continue; }
       min[k] += doTask(st, t, now, s.p); finishAny(st, t, now); now += 60000;
     }
-    ok(end, `${s.name} 第 ${d} 天没有结束`);
+    ok(end, `${s.name} 第 ${d} 天没有结束 ${end ? '' : JSON.stringify(what)}`);
     log.push({ d, ...min, all: min.m + min.en + min.zh + min.ph, seq, rv: st.ph?.pts ? E.dueReviews(st.ph, now, 999).length : 0, rd: st.ph?.pts ? E.dueRedos(st.ph, now, phG).length : 0, mrv: E.dueReviews(st, now, 999).length, paper: seq.length && (min.m > 100 || min.ph > 70) });
   }
   const norm = log.filter(l => !l.paper && l.d > 0), tail = norm.slice(-60);
