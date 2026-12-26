@@ -68,8 +68,9 @@ export async function checkVideo(bvid) {
   }
   if (p.code !== 0) return { ok: false, why: `play ${p.code} ${p.message || ''}`.trim() };
   if (!(p.data?.durl?.length || p.data?.dash)) return { ok: false, why: 'no stream' };
-  // 真能放的流，长度应该和稿件时长对得上；只给几秒（试看、占位片）的算放不了
-  const tl = (p.data.timelength || 0) / 1000;
-  if (tl && d.duration && tl < Math.min(d.duration * 0.8, d.duration - 20)) return { ok: false, why: `short stream ${Math.round(tl)}s of ${d.duration}s` };
-  return { ok: true, duration: d.duration, title: d.title, meta: { author: d.owner?.name, plays: d.stat?.view, favs: d.stat?.favorite, likes: d.stat?.like } };
+  const meta = { author: d.owner?.name, plays: d.stat?.view, favs: d.stat?.favorite, likes: d.stat?.like, parts: d.pages?.length || 1, p1: d.pages?.[0]?.part };
+  // 真能放的流，长度应该和第一段的时长对得上（多段视频的总时长是各段加起来的）；只给几秒（试看、占位片）的算放不了
+  const tl = (p.data.timelength || 0) / 1000, len = d.pages?.[0]?.duration || d.duration;
+  if (tl && len && tl < Math.min(len * 0.8, len - 20)) return { ok: false, why: `short stream ${Math.round(tl)}s of ${len}s`, title: d.title, duration: d.duration, meta };
+  return { ok: true, duration: d.duration, title: d.title, meta };
 }
