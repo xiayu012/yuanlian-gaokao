@@ -5,6 +5,7 @@ import path from 'node:path';
 import { mapLayout } from './map-layout.mjs';
 import { typeToPoint } from '../src/lib/types.mjs';
 import { fixTemplate, markPh } from '../src/lib/phbuild.mjs';
+import { parseRules } from '../src/lib/vidpick.mjs';
 // 讲解分段：单个换行也算分段；一段超过 130 字就在句号处断开，“结论”单独一段，手机上不挤成一整块
 const vis = t => t.replace(/\$[^$]*\$/g, 'xxx').replace(/\*\*/g, '').length;
 const even = t => (t.match(/\$/g) || []).length % 2 === 0 && (t.match(/\*\*/g) || []).length % 2 === 0;
@@ -58,6 +59,7 @@ for (const u of read(path.join(src, 'skeleton.json'))) {
 }
 graph.map = mapLayout(graph.units);
 write('graph.json', graph);
+write('videos.json', parseRules(fs.readFileSync(path.join(src, 'videos.txt'), 'utf8')));
 
 // ---------- 真题库 ----------
 const list = d => (fs.existsSync(path.join(src, d)) ? fs.readdirSync(path.join(src, d)).filter(f => f.endsWith('.json')).sort() : []);

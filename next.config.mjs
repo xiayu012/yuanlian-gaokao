@@ -6,7 +6,7 @@ export default {
   outputFileTracingIncludes: {
     '/api/rank': ['./node_modules/@vowpalwabbit/vowpalwabbit/**/*'],
     '/api/train': ['./node_modules/@vowpalwabbit/vowpalwabbit/**/*'],
-    '/api/collect': ['./public/content/graph.json', './public/content/ph/graph.json'],
+    '/api/collect': ['./public/content/graph.json', './public/content/ph/graph.json', './public/content/ph/videos.json'],
   },
   poweredByHeader: false,
 };
