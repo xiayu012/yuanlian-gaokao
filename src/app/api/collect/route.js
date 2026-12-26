@@ -60,7 +60,7 @@ async function baike(term) {
 }
 
 // 物理：按每个知识点自己的规则挑（标题必须讲的就是它），同一个视频可以给几个知识点用；播放量先严后宽
-async function collectPh(unit, rules, dead = {}, gap = 450) {
+async function collectPh(unit, rules, dead = {}, gap = 450, had = []) {
   const items = [], errors = [], cache = new Map();
   const S = /^ph[89]/.test(unit.id) ? '初中物理' : '高中物理';
   const item = (pid, v) => ({ id: 'bv:' + v.bvid, pid, type: 'video', title: v.title, url: `https://www.bilibili.com/video/${v.bvid}/`,
@@ -77,6 +77,9 @@ async function collectPh(unit, rules, dead = {}, gap = 450) {
   const okay = (v, min) => !dead[v.bvid] && v.duration >= 120 && v.duration <= 2 * 3600 && !lessonLike(v.title, v.duration) && v.plays >= min;
   for (const p of unit.points) {
     const rule = rules[p.id], got = new Map();
+    // 已经挑好、还能放的留着；够 4 个就不再搜，不够才补
+    const kept = had.filter(i => i.pid === p.id && i.id?.startsWith('bv:') && !dead[i.id.slice(3)] && !misfit(i.title, p.id, rule));
+    if (kept.length >= 4) { items.push(...kept); continue; }
     const t = p.title.replace(/[（(].*?[)）]/g, '').replace(/^实验：/, '').replace(/[：:]/g, ' ');
     const qs = [...new Set([`${t} ${S}`, ...(rule?.q || []), ...(p.kw || []).map(k => /物理/.test(k) ? k : `${k} ${S}`)])];
     for (const q of qs) {
@@ -87,7 +90,8 @@ async function collectPh(unit, rules, dead = {}, gap = 450) {
     const score = ({ v, pos }) => Math.log10(1 + v.plays) + 20 * Math.min(0.05, v.favs / Math.max(1, v.plays)) - pos * 0.04 + (lessony(v.title) ? 0 : -1.5) + (norm(v.title).includes(norm(t)) ? 1 : 0) + (S === '高中物理' && /高中|高考|高[一二三]/.test(v.title) ? 0.4 : 0);
     const all = [...got.values()].sort((a, b) => score(b) - score(a));
     const main = all.filter(x => x.v.plays >= 3000);
-    (main.length >= 4 ? main : [...main, ...all.filter(x => x.v.plays < 3000)]).slice(0, 8).forEach((x, i) => items.push({ ...item(p.id, x.v), rank: i + 1 }));
+    (main.length >= 4 ? main : [...main, ...all.filter(x => x.v.plays < 3000)]).filter(x => !kept.some(i => i.id === 'bv:' + x.v.bvid)).slice(0, kept.length ? 4 - kept.length : 8).forEach((x, i) => items.push({ ...item(p.id, x.v), rank: kept.length + i + 1 }));
+    items.push(...kept);
   }
   const ut = unit.title.replace(/[（(].*?[)）]/g, '');
   (await search(`${ut} ${S}`)).filter(v => okay(v, 5000) && norm(v.title).includes(norm(ut)) && /初中|高中|初[一二三]|高[一二三]|高考|中考|[七八九]年级|[八九][上下]|必修/.test(v.title)
@@ -178,7 +182,7 @@ export async function GET(req) {
   const dead = (await kvGet('vcheck:state'))?.dead || {}; // 体检判过放不了/不是讲课的，不再收回来
   for (const unit of pending) {
     if (Date.now() - t0 > 180e3) break;
-    const { items, errors } = unit.id.startsWith('ph') ? await collectPh(unit, rules, dead) : await collectUnit(unit, dead);
+    const { items, errors } = unit.id.startsWith('ph') ? await collectPh(unit, rules, dead, 450, (await q('SELECT data FROM resources WHERE unit = $1', [unit.id]))[0]?.data?.items || []) : await collectUnit(unit, dead);
     const videos = items.filter(i => i.type === 'video').length;
     // 什么都没收到就别把原来有的冲掉
     if (!items.length && done.has(unit.id)) { out.push({ unit: unit.id, items: 0, videos: 0, errors: errors.length, kept: true }); continue; }
