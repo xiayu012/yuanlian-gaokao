@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "gp-001",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某实验室用电磁驱动装置给金属棒加速，俯视图如图所示。水平平行导轨足够长，间距 $L=0.50\\ \\mathrm{m}$，匀强磁场竖直向下，$B=1.0\\ \\mathrm{T}$。电源电动势 $E=6.0\\ \\mathrm{V}$，回路总电阻（含电源内阻）$R=0.50\\ \\mathrm{\\Omega}$ 且保持不变。质量 $m=0.25\\ \\mathrm{kg}$ 的金属棒 ab 垂直导轨静止放置，运动时受到的摩擦阻力恒为 $f=0.50\\ \\mathrm{N}$。$t=0$ 时闭合开关 S，$t=3.0\\ \\mathrm{s}$ 时棒已经匀速运动。",
+  "svg": "<svg viewBox=\"0 22 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"55\" x2=\"45\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"96\" x2=\"56\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"39\" y1=\"104\" x2=\"51\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"45\" y1=\"104\" x2=\"45\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"29\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"45\" y1=\"55\" x2=\"62\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"62\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"88\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"62\" y1=\"55\" x2=\"85\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"75\" y=\"39\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><line x1=\"88\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"145\" x2=\"300\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M117 71L123 77M117 77L123 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 97L123 103M117 103L123 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 123L123 129M117 129L123 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 71L153 77M147 77L153 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 97L153 103M147 103L153 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 123L153 129M147 129L153 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 71L213 77M207 77L213 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 123L213 129M207 129L213 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 71L243 77M237 77L243 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 97L243 103M237 103L243 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 123L243 129M237 129L243 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 71L273 77M267 77L273 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 97L273 103M267 103L273 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 123L273 129M267 129L273 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"180\" y1=\"47\" x2=\"180\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"182\" y1=\"100\" x2=\"209\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"214,100 207,103.4 207,96.6\" fill=\"#1d2320\"/><text x=\"222\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><text x=\"180\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><text x=\"180\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 闭合 S 瞬间，棒的加速度大小为 ____ $\\mathrm{m/s^2}$",
+    "answer": "22",
+    "verify": "(1*6/0.5*0.5-0.5)/0.25",
+    "sol": "刚闭合时棒的速度为零，没有反电动势，$I_0=\\dfrac{E}{R}=12\\ \\mathrm{A}$。\n\n安培力 $F_0=BI_0L=6.0\\ \\mathrm{N}$，由 $F_0-f=ma$ 得 $a=22\\ \\mathrm{m/s^2}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 棒匀速运动的速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "11",
+    "verify": "(6-0.5/0.5*0.5)/0.5",
+    "sol": "棒运动后产生反电动势 $BLv$，$I=\\dfrac{E-BLv}{R}$。\n\n匀速时 $BIL=f$，$I=\\dfrac{f}{BL}=1.0\\ \\mathrm{A}$。\n\n$BLv=E-IR=5.5\\ \\mathrm{V}$，$v=11\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) $0\\sim3.0\\ \\mathrm{s}$ 内，电源输出的总能量（含内阻上的热量）为 ____ $\\mathrm{J}$",
+    "answer": "51",
+    "verify": "6*(0.25*11+0.5*3)/0.5",
+    "sol": "电流一直在变，电荷量用动量定理求：$BLq-ft=mv$。\n\n$q=\\dfrac{mv+ft}{BL}=\\dfrac{2.75+1.5}{0.50}\\ \\mathrm{C}=8.5\\ \\mathrm{C}$。\n\n$W=qE=8.5\\times6.0\\ \\mathrm{J}=51\\ \\mathrm{J}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) $0\\sim3.0\\ \\mathrm{s}$ 内，棒的位移大小为 ____ $\\mathrm{m}$",
+    "answer": "27.5",
+    "verify": "(6*3-8.5*0.5)/0.5",
+    "sol": "每一时刻都有 $E-BLv=IR$，两边乘 $\\Delta t$ 累加：$Et-BLx=qR$。\n\n$x=\\dfrac{Et-qR}{BL}=\\dfrac{18-4.25}{0.50}\\ \\mathrm{m}=27.5\\ \\mathrm{m}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) $0\\sim3.0\\ \\mathrm{s}$ 内，回路产生的焦耳热为 ____ $\\mathrm{J}$（保留三位有效数字）",
+    "answer": "22.1",
+    "verify": "51-0.5*0.25*121-0.5*27.5",
+    "sig": 3,
+    "sol": "能量去向：$W=\\dfrac12mv^2+fx+Q$。\n\n$Q=51\\ \\mathrm{J}-15.125\\ \\mathrm{J}-13.75\\ \\mathrm{J}\\approx22.1\\ \\mathrm{J}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.rod",
+   "ph.ind.charge",
+   "ph.cc.closed"
+  ],
+  "d": 5,
+  "pat": "反电动势定电流，动量定理求 $q$，$W=qE$，再对回路方程累加求位移",
+  "trap": "第 (3) 问不能用末态电流 $1.0\\ \\mathrm{A}$ 或初态电流乘时间求 $q$，电流从 $12\\ \\mathrm{A}$ 一直减小"
+ },
+ {
+  "id": "gp-002",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某型无人机的水平弹射与制动装置可简化为如图所示的电路（俯视）。水平平行导轨足够长，间距为 $L$，匀强磁场竖直向下，磁感应强度为 $B$。质量为 $m$ 的导体棒（含无人机）垂直导轨静止放置，运动时受到的阻力与速度成正比，$f=kv$。单刀双掷开关 S 接 1 时，棒与输出电压恒为 $U$ 的电源相连，回路总电阻为 $R_1$；S 接 2 时，棒与制动电阻 $R$ 相连，回路总电阻为 $R_2$。先将 S 接 1，棒由静止开始运动，经过位移 $x_1$ 时已经匀速，速度为 $v_m$；随后立即将 S 接 2，棒滑行一段距离停下。",
+  "svg": "<svg viewBox=\"0 15 320 170\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"38\" y1=\"55\" x2=\"38\" y2=\"98.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"27\" y1=\"98.5\" x2=\"49\" y2=\"98.5\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"32\" y1=\"106.5\" x2=\"44\" y2=\"106.5\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"38\" y1=\"106.5\" x2=\"38\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"22\" y=\"107.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">U</text><line x1=\"38\" y1=\"55\" x2=\"38\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"98\" cy=\"40\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"98\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"84\" y1=\"72\" x2=\"84\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"78\" y=\"95\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"127\" x2=\"84\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"72\" y=\"116\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"84\" y1=\"72\" x2=\"98\" y2=\"72\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"98\" cy=\"72\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"109\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><circle cx=\"126\" cy=\"56\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"126\" y1=\"56\" x2=\"101\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"124\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><line x1=\"126\" y1=\"56\" x2=\"305\" y2=\"56\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"150\" x2=\"305\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M145 75L151 81M145 81L151 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M145 100L151 106M145 106L151 100\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M145 125L151 131M145 131L151 125\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M169 75L175 81M169 81L175 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M169 100L175 106M169 106L175 100\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M169 125L175 131M169 131L175 125\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M229 75L235 81M229 81L235 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M229 125L235 131M229 131L235 125\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M255 75L261 81M255 81L261 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M255 100L261 106M255 106L261 100\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M255 125L261 131M255 131L261 125\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M281 75L287 81M281 81L287 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M281 100L287 106M281 106L287 100\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M281 125L287 131M281 131L287 125\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"200\" y1=\"48\" x2=\"200\" y2=\"158\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"202\" y1=\"103\" x2=\"229\" y2=\"103\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"234,103 227,106.4 227,99.6\" fill=\"#1d2320\"/><text x=\"242\" y=\"108\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) S 刚接 1 时，棒的加速度大小为 ____（用 $B$、$L$、$U$、$R_1$、$m$ 表示）",
+    "answer": "B*L*U/(m*R_{1})",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "U",
+     "R_{1}",
+     "R_{2}",
+     "k",
+     "m",
+     "x_{1}",
+     "v_{m}"
+    ],
+    "sol": "此时速度为零，没有反电动势，也没有阻力，$I=\\dfrac{U}{R_1}$。\n\n$a=\\dfrac{BIL}{m}=\\dfrac{BLU}{mR_1}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 匀速运动的速度 $v_m=$ ____（用 $B$、$L$、$U$、$R_1$、$k$ 表示）",
+    "answer": "B*L*U/(B^2*L^2+k*R_{1})",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "U",
+     "R_{1}",
+     "R_{2}",
+     "k",
+     "m",
+     "x_{1}"
+    ],
+    "sol": "速度为 $v_m$ 时，$I=\\dfrac{U-BLv_m}{R_1}$。\n\n匀速：$BIL=kv_m$，解得 $v_m=\\dfrac{BLU}{B^2L^2+kR_1}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 棒通过位移 $x_1$ 的过程中，电源输出的能量为 ____（可用 $v_m$ 表示）",
+    "answer": "U*(m*v_{m}+k*x_{1})/(B*L)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "U",
+     "R_{1}",
+     "R_{2}",
+     "k",
+     "m",
+     "x_{1}",
+     "v_{m}"
+    ],
+    "sol": "取极短时间，$BIL\\Delta t-kv\\Delta t=m\\Delta v$，累加得 $BLq-kx_1=mv_m$。\n\n$q=\\dfrac{mv_m+kx_1}{BL}$，电源输出电压恒定，$W=qU=\\dfrac{U(mv_m+kx_1)}{BL}$。"
+   },
+   {
+    "type": "choice",
+    "stem": "(4) 在 (3) 的过程中，$W-\\dfrac12mv_m^2$ 等于",
+    "choices": [
+     "回路中产生的焦耳热",
+     "棒克服阻力做的功",
+     "焦耳热与克服阻力做功之和",
+     "克服安培力做的功"
+    ],
+    "answer": 2,
+    "sol": "电源输出的能量变成三份：棒的动能、焦耳热、克服阻力做功转化的内能。这里安培力是动力，对棒做正功。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) S 接 2 后，棒滑行的距离为 ____（可用 $v_m$ 表示）",
+    "answer": "m*v_{m}*R_{2}/(B^2*L^2+k*R_{2})",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "U",
+     "R_{1}",
+     "R_{2}",
+     "k",
+     "m",
+     "x_{1}",
+     "v_{m}"
+    ],
+    "sol": "此时安培力是阻力：$-\\dfrac{B^2L^2v}{R_2}\\Delta t-kv\\Delta t=m\\Delta v$。\n\n$\\sum v\\Delta t=s$，累加得 $\\left(\\dfrac{B^2L^2}{R_2}+k\\right)s=mv_m$，$s=\\dfrac{mv_mR_2}{B^2L^2+kR_2}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.rod",
+   "ph.ind.charge"
+  ],
+  "d": 4,
+  "pat": "阻力正比于速度，冲量累加成 $kx$；动量定理求 $q$，$W=qU$",
+  "trap": "阻力的冲量是 $kx_1$，不是 $kv_mt$；电源做功是 $qU$，不能只算动能增量"
+ },
+ {
+  "id": "gp-003",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图所示，水平光滑导轨足够长，间距为 $L$，匀强磁场竖直向下，磁感应强度为 $B$。电源电动势为 $E$，回路总电阻恒为 $R$。质量为 $m$ 的导体棒垂直导轨静止放置，闭合开关后棒开始运动，直到速度稳定。对从闭合开关到速度稳定的过程，下列说法正确的是",
+  "svg": "<svg viewBox=\"0 22 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"55\" x2=\"45\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"96\" x2=\"56\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"39\" y1=\"104\" x2=\"51\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"45\" y1=\"104\" x2=\"45\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"29\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"45\" y1=\"55\" x2=\"62\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"62\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"88\" cy=\"55\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"62\" y1=\"55\" x2=\"85\" y2=\"42\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"75\" y=\"39\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">S</text><line x1=\"88\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"145\" x2=\"300\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M117 71L123 77M117 77L123 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 97L123 103M117 103L123 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 123L123 129M117 129L123 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 71L153 77M147 77L153 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 97L153 103M147 103L153 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 123L153 129M147 129L153 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 71L213 77M207 77L213 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 123L213 129M207 129L213 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 71L243 77M237 77L243 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 97L243 103M237 103L243 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 123L243 129M237 129L243 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 71L273 77M267 77L273 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 97L273 103M267 103L273 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 123L273 129M267 129L273 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"180\" y1=\"47\" x2=\"180\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"182\" y1=\"100\" x2=\"209\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"214,100 207,103.4 207,96.6\" fill=\"#1d2320\"/><text x=\"222\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><text x=\"180\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><text x=\"180\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text></svg>",
+  "choices": [
+   "电源输出的总能量恰好是棒的动能的 2 倍",
+   "只把 $R$ 变为原来的 2 倍，焦耳热也变为原来的 2 倍",
+   "只把 $B$ 变为原来的 2 倍，通过棒的电荷量变为原来的 $\\dfrac14$",
+   "只把 $m$ 变为原来的 2 倍，棒的稳定速度变为原来的 $\\dfrac12$"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "没有阻力，稳定时电流为零，$BLv=E$，$v=\\dfrac{E}{BL}$，与 $m$、$R$ 无关。\n\n由动量定理 $BLq=mv$，$q=\\dfrac{mE}{B^2L^2}$，$B$ 加倍，$q$ 变为 $\\dfrac14$。\n\n电源输出 $qE=\\dfrac{mE^2}{B^2L^2}=mv^2$，动能是 $\\dfrac12mv^2$，焦耳热也是 $\\dfrac12mv^2$，与 $R$ 无关；$R$ 只影响达到稳定的快慢。",
+  "m": [
+   "ph.ind.rod",
+   "ph.ind.charge"
+  ],
+  "d": 3,
+  "pat": "光滑时稳定电流为零，$BLv=E$；$qE=mv^2$，一半动能一半热",
+  "trap": "看到 $Q=I^2Rt$ 就认为 $R$ 加倍、热量加倍，忘了电流和时间都变了"
+ },
+ {
+  "id": "gp-004",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示（俯视），两根足够长的光滑平行导轨水平固定，间距 $L=0.50\\ \\mathrm{m}$，左端接 $R=0.40\\ \\mathrm{\\Omega}$ 的电阻。矩形区域 $abcd$ 沿导轨方向长 $0.80\\ \\mathrm{m}$，开始时没有磁场；$bc$ 右侧有竖直向下的匀强磁场，$B_0=1.0\\ \\mathrm{T}$，始终不变。质量 $m=0.10\\ \\mathrm{kg}$、电阻 $r=0.10\\ \\mathrm{\\Omega}$ 的金属棒静止在 $bc$ 右侧的导轨上，与导轨垂直且接触良好，导轨电阻不计。某时刻，$abcd$ 区域内在极短时间内建立起竖直向上、$B_1=2.0\\ \\mathrm{T}$ 的匀强磁场，之后保持不变。",
+  "svg": "<svg viewBox=\"0 22 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"79\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"111\" x2=\"40\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"28\" y=\"100\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"40\" y1=\"50\" x2=\"305\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"75\" y=\"50\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"92\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"92\" cy=\"95\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"92\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"120\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"120\" cy=\"95\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"120\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"148\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"148\" cy=\"95\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"148\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><path d=\"M219 65L225 71M219 71L225 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M219 92L225 98M219 98L225 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M219 119L225 125M219 125L225 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245 65L251 71M245 71L251 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245 92L251 98M245 98L251 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245 119L251 125M245 125L251 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M271 65L277 71M271 71L277 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M271 92L277 98M271 98L277 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M271 119L277 125M271 125L277 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M293 65L299 71M293 71L299 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M293 92L299 98M293 98L299 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M293 119L299 125M293 125L299 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"200\" y1=\"42\" x2=\"200\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"75\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><text x=\"165\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text><text x=\"165\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">c</text><text x=\"75\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text><text x=\"120\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">B</tspan><tspan font-size=\"10\" dy=\"4\">1</tspan></text><text x=\"261\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">B</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text><text x=\"200\" y=\"162\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">棒</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 建立磁场的极短时间内，通过棒的电荷量为 ____ $\\mathrm{C}$",
+    "answer": "1.6",
+    "verify": "2*0.5*0.8/0.5",
+    "sol": "棒来不及移动，磁通量的变化只来自区域 $abcd$：$\\Delta\\Phi=B_1S=2.0\\times0.50\\times0.80\\ \\mathrm{Wb}=0.80\\ \\mathrm{Wb}$。\n\n$q=\\dfrac{\\Delta\\Phi}{R+r}=\\dfrac{0.80}{0.50}\\ \\mathrm{C}=1.6\\ \\mathrm{C}$，与建立磁场用了多久无关。"
+   },
+   {
+    "type": "choice",
+    "stem": "(2) 建立磁场的极短时间内，棒受到的安培力方向",
+    "choices": [
+     "水平向左",
+     "水平向右",
+     "先向左后向右",
+     "始终为零"
+    ],
+    "answer": 1,
+    "sol": "向上（垂直纸面向外）的磁通量增加，感应电流的磁场向里，电流为顺时针方向，棒中电流由上向下（图中）。\n\n棒所在处磁场向里，由左手定则，安培力水平向右。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 磁场刚建立完时，棒的速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "8",
+    "verify": "1*0.5*1.6/0.1",
+    "sol": "对棒用动量定理，棒所在处的磁感应强度是 $B_0$：$B_0Lq=mv_0$。\n\n$v_0=\\dfrac{1.0\\times0.50\\times1.6}{0.10}\\ \\mathrm{m/s}=8.0\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 此后棒向右滑行的距离为 ____ $\\mathrm{m}$",
+    "answer": "1.6",
+    "verify": "1.6*0.5/(1*0.5)",
+    "sol": "滑行时 $-B_0Lq'=0-mv_0$，$q'=1.6\\ \\mathrm{C}$。\n\n又 $q'=\\dfrac{B_0Lx}{R+r}$，$x=\\dfrac{1.6\\times0.50}{0.50}\\ \\mathrm{m}=1.6\\ \\mathrm{m}$。\n\n验算：棒从静止到静止，总电荷量为零，两部分磁通量变化正好抵消，$B_1S=B_0Lx$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 滑行过程中，电阻 $R$ 上产生的热量为 ____ $\\mathrm{J}$",
+    "answer": "2.56",
+    "verify": "0.5*0.1*64*0.4/0.5",
+    "sol": "磁场不再变化，动能全部变成焦耳热：$Q=\\dfrac12mv_0^2=3.2\\ \\mathrm{J}$。\n\n$Q_R=\\dfrac{R}{R+r}Q=0.80\\times3.2\\ \\mathrm{J}=2.56\\ \\mathrm{J}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.lenz"
+  ],
+  "d": 4,
+  "pat": "突变瞬间棒不动：$q=\\dfrac{\\Delta\\Phi}{R}$，再用 $B_0Lq=mv$ 求速度",
+  "trap": "求冲量要用棒所在处的 $B_0$，不是正在变化的 $B_1$；电阻要把棒的 $r$ 算进去"
+ },
+ {
+  "id": "gp-005",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示，光滑平行金属导轨竖直固定，间距 $L=0.50\\ \\mathrm{m}$，上端接 $R=0.20\\ \\mathrm{\\Omega}$ 的电阻，其余电阻不计。整个空间有垂直纸面向里的匀强磁场，$B=1.0\\ \\mathrm{T}$。质量 $m=0.10\\ \\mathrm{kg}$ 的金属棒水平释放，始终与导轨接触良好，下落到区域Ⅰ下方很远处时已经匀速。区域Ⅰ高 $h=0.20\\ \\mathrm{m}$、宽为 $L$。某时刻，区域Ⅰ内的磁感应强度方向不变，大小在极短时间内增大到 $3B$ 后保持不变，区域Ⅰ外的磁场不变，棒此后一直没有进入区域Ⅰ。$g$ 取 $10\\ \\mathrm{m/s^2}$。",
+  "svg": "<svg viewBox=\"0 0 320 214\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"110\" y1=\"25\" x2=\"144\" y2=\"25\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"19\" width=\"32\" height=\"12\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"176\" y1=\"25\" x2=\"210\" y2=\"25\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"160\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"210\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"210\" y1=\"25\" x2=\"210\" y2=\"210\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"110\" y=\"50\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><path d=\"M124 59L130 65M124 65L130 59\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M124 80L130 86M124 86L130 80\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 59L163 65M157 65L163 59\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 80L163 86M157 86L163 80\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M190 59L196 65M190 65L196 59\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M190 80L196 86M190 86L196 80\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M124 109L130 115M124 115L130 109\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M124 129L130 135M124 135L130 129\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M124 187L130 193M124 193L130 187\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 109L163 115M157 115L163 109\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 129L163 135M157 135L163 129\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 187L163 193M157 193L163 187\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M190 109L196 115M190 115L196 109\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M190 129L196 135M190 135L196 129\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M190 187L196 193M190 193L196 187\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"102\" y1=\"160\" x2=\"218\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"238\" y1=\"50\" x2=\"238\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"238,95 234.6,88 241.4,88\" fill=\"#1d2320\"/><line x1=\"238\" y1=\"95\" x2=\"238\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"238,50 241.4,57 234.6,57\" fill=\"#1d2320\"/><text x=\"246\" y=\"77\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">h</text><line x1=\"212\" y1=\"50\" x2=\"244\" y2=\"50\" stroke=\"#7b8580\" stroke-width=\"1\"/><line x1=\"212\" y1=\"95\" x2=\"244\" y2=\"95\" stroke=\"#7b8580\" stroke-width=\"1\"/><text x=\"226\" y=\"165\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">棒</text><text x=\"98\" y=\"77\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\">区域Ⅰ</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 磁场变化前，棒匀速下落的速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "0.8",
+    "verify": "0.1*10*0.2/(1*0.25)",
+    "sol": "$mg=\\dfrac{B^2L^2v}{R}$，$v=\\dfrac{1.0\\times0.20}{0.25}\\ \\mathrm{m/s}=0.80\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 磁场变化的极短时间内，通过棒的电荷量为 ____ $\\mathrm{C}$",
+    "answer": "1",
+    "verify": "2*0.5*0.2/0.2",
+    "sol": "$\\Delta\\Phi=(3B-B)Lh=2.0\\times0.50\\times0.20\\ \\mathrm{Wb}=0.20\\ \\mathrm{Wb}$，$q=\\dfrac{\\Delta\\Phi}{R}=1.0\\ \\mathrm{C}$。"
+   },
+   {
+    "type": "choice",
+    "stem": "(3) 磁场变化后的瞬间，棒的速度",
+    "choices": [
+     "大小为 $5.8\\ \\mathrm{m/s}$，方向向下",
+     "大小为 $5.0\\ \\mathrm{m/s}$，方向向上",
+     "大小为 $4.2\\ \\mathrm{m/s}$，方向向上",
+     "大小为 $0.8\\ \\mathrm{m/s}$，方向向下"
+    ],
+    "answer": 2,
+    "sol": "向里的磁通量增加，回路要缩小面积来阻碍，棒受到向上的冲量 $BLq=1.0\\times0.50\\times1.0\\ \\mathrm{N\\cdot s}=0.50\\ \\mathrm{N\\cdot s}$。\n\n时间极短，重力的冲量忽略不计。取向下为正：$-0.50=0.10(v'-0.80)$，$v'=-4.2\\ \\mathrm{m/s}$，方向向上。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 磁场变化后的瞬间，棒的加速度大小为 ____ $\\mathrm{m/s^2}$",
+    "answer": "62.5",
+    "verify": "(1+0.25*4.2/0.2)/0.1",
+    "sol": "棒向上运动，安培力向下，$F_A=\\dfrac{B^2L^2v'}{R}=\\dfrac{0.25\\times4.2}{0.20}\\ \\mathrm{N}=5.25\\ \\mathrm{N}$。\n\n$a=\\dfrac{mg+F_A}{m}=62.5\\ \\mathrm{m/s^2}$，方向向下。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 磁场变化后再经过 $0.60\\ \\mathrm{s}$，棒已重新匀速下落。这 $0.60\\ \\mathrm{s}$ 内棒的位移大小为 ____ $\\mathrm{m}$",
+    "answer": "0.08",
+    "verify": "(1*0.6-0.1*5)/1.25",
+    "sol": "取向下为正，位移为 $x$，$q'=\\dfrac{BLx}{R}$（向上走和向下走的部分自动抵消）。\n\n动量定理：$mgt-\\dfrac{B^2L^2x}{R}=mv-mv'$，即 $0.60-1.25x=0.10\\times[0.80-(-4.2)]$。\n\n$x=0.080\\ \\mathrm{m}$，方向向下。"
+   }
+  ],
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.rod",
+   "ph.ind.lenz"
+  ],
+  "d": 5,
+  "pat": "突变时忽略重力冲量，$BLq=m\\Delta v$ 求速度跳变；之后用动量定理求位移",
+  "trap": "速度变化 $5.0\\ \\mathrm{m/s}$ 是矢量差，棒原来向下 $0.80\\ \\mathrm{m/s}$，之后向上 $4.2\\ \\mathrm{m/s}$，不是 $5.0$"
+ },
+ {
+  "id": "gp-006",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图所示（俯视），足够长的光滑平行导轨水平固定，间距为 $L$，左端接电阻 $R$，其余电阻不计，竖直向下的匀强磁场磁感应强度为 $B$。$ab$、$cd$ 之间是边长为 $L$ 的正方形区域。质量为 $m$ 的导体棒从 $ab$ 处以初速度 $v_0=\\dfrac{4B^2L^3}{mR}$ 向右运动，刚过 $cd$ 时，$ab$、$cd$ 之间的磁场在极短时间内变为竖直向上、大小仍为 $B$，之后保持不变，其他区域的磁场不变。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 22 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"79\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"34\" y=\"79\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"111\" x2=\"40\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"28\" y=\"100\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"40\" y1=\"50\" x2=\"305\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"85\" y=\"50\" width=\"90\" height=\"90\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><path d=\"M99 65L105 71M99 71L105 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M99 92L105 98M99 98L105 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M99 119L105 125M99 125L105 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M127 65L133 71M127 71L133 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M127 92L133 98M127 98L133 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M127 119L133 125M127 125L133 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155 65L161 71M155 71L161 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155 92L161 98M155 98L161 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155 119L161 125M155 125L161 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M59 65L65 71M59 71L65 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M59 119L65 125M59 125L65 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 65L243 71M237 71L243 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 119L243 125M237 125L243 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M259 65L265 71M259 71L265 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M259 119L265 125M259 125L265 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M287 65L293 71M287 71L293 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M287 119L293 125M287 125L293 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M59 92L65 98M59 98L65 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M287 92L293 98M287 98L293 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"205\" y1=\"42\" x2=\"205\" y2=\"148\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"207\" y1=\"95\" x2=\"235\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"240,95 233,98.4 233,91.6\" fill=\"#1d2320\"/><text x=\"248\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><text x=\"85\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text><text x=\"175\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">c</text><text x=\"85\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text><text x=\"175\" y=\"157\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text></svg>",
+  "choices": [
+   "磁场变化的极短时间内，通过棒的电荷量为 $\\dfrac{2BL^2}{R}$",
+   "棒最终停在 $ab$ 右侧 $4L$ 处",
+   "整个过程回路产生的焦耳热等于 $\\dfrac12mv_0^2$",
+   "磁场变化后的瞬间，棒的速度大于 $v_0$"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "磁场由向下变为向上，$\\Delta\\Phi=2BL^2$，$q=\\dfrac{2BL^2}{R}$。\n\n设 $\\dfrac{B^2L^3}{mR}=u$。棒从 $ab$ 到 $cd$，速度减少 $u$，变为 $3u$。向下的磁通量减少，回路要扩大面积，棒受到向右的冲量 $BLq$，速度增加 $2u$，变为 $5u>v_0=4u$。\n\n之后减速到零，滑行 $5L$，停在 $ab$ 右侧 $6L$ 处。\n\n磁场变化时外界提供了能量，焦耳热大于 $\\dfrac12mv_0^2$。",
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.lenz"
+  ],
+  "d": 4,
+  "pat": "磁场反向，$\\Delta\\Phi=2BS$；每一段都用动量定理，速度变化与扫过面积成比例",
+  "trap": "最终位移要把突变的磁通量变化也算进去，只写 $\\dfrac{B^2L^2x}{R}=mv_0$ 会得到 $4L$"
+ },
+ {
+  "id": "gp-007",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示（俯视），光滑绝缘水平面上有竖直向下的磁场，磁感应强度随位置和时间变化：$B=\\alpha t+\\beta x$，$\\alpha=1.0\\ \\mathrm{T/s}$，$\\beta=2.0\\ \\mathrm{T/m}$。边长 $L=0.50\\ \\mathrm{m}$、质量 $m=0.25\\ \\mathrm{kg}$、电阻 $R=0.10\\ \\mathrm{\\Omega}$ 的正方形单匝线框，有两条边与 $x$ 轴垂直。$t=0$ 时线框以 $v_0=1.5\\ \\mathrm{m/s}$ 沿 $x$ 轴正方向运动，此后只在磁场力作用下沿 $x$ 轴运动，且始终在 $x>0$ 的区域内。不计线框的自感。",
+  "svg": "<svg viewBox=\"0 12 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M47.6 39.6L52.4 44.4M47.6 44.4L52.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M47.6 63.6L52.4 68.4M47.6 68.4L52.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M47.6 87.6L52.4 92.4M47.6 92.4L52.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M47.6 111.6L52.4 116.4M47.6 116.4L52.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M47.6 135.6L52.4 140.4M47.6 140.4L52.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M67.6 39.6L72.4 44.4M67.6 44.4L72.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M67.6 63.6L72.4 68.4M67.6 68.4L72.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M67.6 87.6L72.4 92.4M67.6 92.4L72.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M67.6 111.6L72.4 116.4M67.6 116.4L72.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M67.6 135.6L72.4 140.4M67.6 140.4L72.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M86.8 39.6L91.6 44.4M86.8 44.4L91.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M86.8 63.6L91.6 68.4M86.8 68.4L91.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M86.8 87.6L91.6 92.4M86.8 92.4L91.6 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M86.8 111.6L91.6 116.4M86.8 116.4L91.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M86.8 135.6L91.6 140.4M86.8 140.4L91.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M105.2 39.6L110 44.4M105.2 44.4L110 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M105.2 135.6L110 140.4M105.2 140.4L110 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M122.8 39.6L127.6 44.4M122.8 44.4L127.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M122.8 63.6L127.6 68.4M122.8 68.4L127.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M122.8 87.6L127.6 92.4M122.8 92.4L127.6 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M122.8 111.6L127.6 116.4M122.8 116.4L127.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M122.8 135.6L127.6 140.4M122.8 140.4L127.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M139.6 39.6L144.4 44.4M139.6 44.4L144.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M139.6 63.6L144.4 68.4M139.6 68.4L144.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M139.6 87.6L144.4 92.4M139.6 92.4L144.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M139.6 111.6L144.4 116.4M139.6 116.4L144.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M139.6 135.6L144.4 140.4M139.6 140.4L144.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 39.6L160.4 44.4M155.6 44.4L160.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 63.6L160.4 68.4M155.6 68.4L160.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 87.6L160.4 92.4M155.6 92.4L160.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 111.6L160.4 116.4M155.6 116.4L160.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 135.6L160.4 140.4M155.6 140.4L160.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170.8 39.6L175.6 44.4M170.8 44.4L175.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170.8 63.6L175.6 68.4M170.8 68.4L175.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170.8 87.6L175.6 92.4M170.8 92.4L175.6 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170.8 111.6L175.6 116.4M170.8 116.4L175.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M170.8 135.6L175.6 140.4M170.8 140.4L175.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M185.2 39.6L190 44.4M185.2 44.4L190 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M185.2 63.6L190 68.4M185.2 68.4L190 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M185.2 111.6L190 116.4M185.2 116.4L190 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M185.2 135.6L190 140.4M185.2 140.4L190 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M198.8 39.6L203.6 44.4M198.8 44.4L203.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M198.8 63.6L203.6 68.4M198.8 68.4L203.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M198.8 111.6L203.6 116.4M198.8 116.4L203.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M198.8 135.6L203.6 140.4M198.8 140.4L203.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M211.6 39.6L216.4 44.4M211.6 44.4L216.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M211.6 63.6L216.4 68.4M211.6 68.4L216.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M211.6 111.6L216.4 116.4M211.6 116.4L216.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M211.6 135.6L216.4 140.4M211.6 140.4L216.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M223.6 39.6L228.4 44.4M223.6 44.4L228.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M223.6 63.6L228.4 68.4M223.6 68.4L228.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M223.6 111.6L228.4 116.4M223.6 116.4L228.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M223.6 135.6L228.4 140.4M223.6 140.4L228.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M234.8 39.6L239.6 44.4M234.8 44.4L239.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M234.8 63.6L239.6 68.4M234.8 68.4L239.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M234.8 87.6L239.6 92.4M234.8 92.4L239.6 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M234.8 111.6L239.6 116.4M234.8 116.4L239.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M234.8 135.6L239.6 140.4M234.8 140.4L239.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245.2 39.6L250 44.4M245.2 44.4L250 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245.2 63.6L250 68.4M245.2 68.4L250 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245.2 87.6L250 92.4M245.2 92.4L250 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245.2 111.6L250 116.4M245.2 116.4L250 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M245.2 135.6L250 140.4M245.2 140.4L250 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M254.8 39.6L259.6 44.4M254.8 44.4L259.6 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M254.8 63.6L259.6 68.4M254.8 68.4L259.6 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M254.8 87.6L259.6 92.4M254.8 92.4L259.6 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M254.8 111.6L259.6 116.4M254.8 116.4L259.6 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M254.8 135.6L259.6 140.4M254.8 140.4L259.6 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M263.6 39.6L268.4 44.4M263.6 44.4L268.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M263.6 63.6L268.4 68.4M263.6 68.4L268.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M263.6 87.6L268.4 92.4M263.6 92.4L268.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M263.6 111.6L268.4 116.4M263.6 116.4L268.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M263.6 135.6L268.4 140.4M263.6 140.4L268.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M272.1 39.6L276.9 44.4M272.1 44.4L276.9 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M272.1 63.6L276.9 68.4M272.1 68.4L276.9 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M272.1 87.6L276.9 92.4M272.1 92.4L276.9 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M272.1 111.6L276.9 116.4M272.1 116.4L276.9 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M272.1 135.6L276.9 140.4M272.1 140.4L276.9 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M280.6 39.6L285.4 44.4M280.6 44.4L285.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M280.6 63.6L285.4 68.4M280.6 68.4L285.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M280.6 87.6L285.4 92.4M280.6 92.4L285.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M280.6 111.6L285.4 116.4M280.6 116.4L285.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M280.6 135.6L285.4 140.4M280.6 140.4L285.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M289.1 39.6L293.9 44.4M289.1 44.4L293.9 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M289.1 63.6L293.9 68.4M289.1 68.4L293.9 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M289.1 87.6L293.9 92.4M289.1 92.4L293.9 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M289.1 111.6L293.9 116.4M289.1 116.4L293.9 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M289.1 135.6L293.9 140.4M289.1 140.4L293.9 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M297.6 39.6L302.4 44.4M297.6 44.4L302.4 39.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M297.6 63.6L302.4 68.4M297.6 68.4L302.4 63.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M297.6 87.6L302.4 92.4M297.6 92.4L302.4 87.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M297.6 111.6L302.4 116.4M297.6 116.4L302.4 111.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M297.6 135.6L302.4 140.4M297.6 140.4L302.4 135.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"110\" y=\"55\" width=\"70\" height=\"70\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"182\" y1=\"90\" x2=\"207\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"212,90 205,93.4 205,86.6\" fill=\"#1d2320\"/><text x=\"221\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">v</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text><line x1=\"30\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"305,160 298,163.4 298,156.6\" fill=\"#1d2320\"/><text x=\"300\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">x</text><text x=\"40\" y=\"178\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"160\" stroke=\"#1d2320\" stroke-width=\"1.6\"/></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) $t=0$ 时，线框中的感应电动势为 ____ $\\mathrm{V}$",
+    "answer": "1",
+    "verify": "(1+2*1.5)*0.25",
+    "sol": "磁场随时间增强，贡献 $\\alpha L^2=0.25\\ \\mathrm{V}$。\n\n前后两边的 $B$ 相差 $\\beta L$，切割贡献 $\\beta L\\cdot Lv_0=0.75\\ \\mathrm{V}$。\n\n两部分都使向下的磁通量增加，方向相同，$E=(\\alpha+\\beta v_0)L^2=1.0\\ \\mathrm{V}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) $t=0$ 时，线框的加速度大小为 ____ $\\mathrm{m/s^2}$",
+    "answer": "20",
+    "verify": "2*0.5*10*0.5/0.25",
+    "sol": "$I=\\dfrac{E}{R}=10\\ \\mathrm{A}$。前后两边电流方向相反，安培力方向相反，前边的 $B$ 大 $\\beta L$。\n\n合力 $F=\\beta L\\cdot IL=2.0\\times0.50\\times10\\times0.50\\ \\mathrm{N}=5.0\\ \\mathrm{N}$，方向沿 $x$ 轴负方向。\n\n$a=\\dfrac Fm=20\\ \\mathrm{m/s^2}$。"
+   },
+   {
+    "type": "choice",
+    "stem": "(3) 线框最终的运动状态是",
+    "choices": [
+     "静止",
+     "沿 $x$ 轴负方向匀速，速度大小为 $0.50\\ \\mathrm{m/s}$",
+     "沿 $x$ 轴正方向匀速，速度大小为 $0.50\\ \\mathrm{m/s}$",
+     "沿 $x$ 轴负方向一直加速"
+    ],
+    "answer": 1,
+    "sol": "线框只受磁场力，稳定时电流必须为零：$(\\alpha+\\beta v)L^2=0$，$v=-\\dfrac{\\alpha}{\\beta}=-0.50\\ \\mathrm{m/s}$。\n\n线框向磁场弱的方向退，正好抵消磁场随时间的增强，磁通量不变。速度为零时磁场仍在增强，线框不会停住。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) $t=1.0\\ \\mathrm{s}$ 时线框的速度已经稳定。$0\\sim1.0\\ \\mathrm{s}$ 内线框的位移大小为 ____ $\\mathrm{m}$",
+    "answer": "0.3",
+    "verify": "abs((0.25*2/1.25-1)/2)",
+    "sol": "任一时刻 $F=-\\beta L^2I=-\\dfrac{\\beta L^4(\\alpha+\\beta v)}{R}$，$\\sum v\\Delta t=x$。\n\n动量定理：$-\\dfrac{\\beta L^4}{R}(\\alpha t+\\beta x)=mv-mv_0$。\n\n$-1.25(1.0+2.0x)=0.25\\times(-0.50-1.5)$（国际单位），$x=-0.30\\ \\mathrm{m}$，沿 $x$ 轴负方向。"
+   }
+  ],
+  "m": [
+   "ph.ind.frame",
+   "ph.ind.emf",
+   "ph.ind.charge"
+  ],
+  "d": 5,
+  "pat": "感生加动生 $E=(\\alpha+\\beta v)L^2$，合力看两边 $B$ 之差，再用动量定理",
+  "trap": "稳定时是电流为零而不是速度为零；漏掉感生部分 $\\alpha L^2$ 就会得出线框停下"
+ },
+ {
+  "id": "gp-008",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示，竖直平面内有垂直纸面向里的磁场，以竖直向下为 $y$ 轴正方向，磁感应强度 $B=B_0+ky-ct$，其中 $B_0$、$k$、$c$ 都是大于零的常量，在研究的时间内 $B$ 始终大于零。边长为 $L$、质量为 $m$、电阻为 $R$ 的正方形单匝线框在 $t=0$ 时由静止释放，下落时线框平面始终与磁场垂直，两条边保持水平，经过时间 $t$ 已经匀速。重力加速度为 $g$，不计空气阻力和线框的自感。",
+  "svg": "<svg viewBox=\"0 5 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M107.6 27.6L112.4 32.4M107.6 32.4L112.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 27.6L136.4 32.4M131.6 32.4L136.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 27.6L160.4 32.4M155.6 32.4L160.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 27.6L184.4 32.4M179.6 32.4L184.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 27.6L208.4 32.4M203.6 32.4L208.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 27.6L232.4 32.4M227.6 32.4L232.4 27.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 47.6L112.4 52.4M107.6 52.4L112.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 47.6L136.4 52.4M131.6 52.4L136.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 47.6L160.4 52.4M155.6 52.4L160.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 47.6L184.4 52.4M179.6 52.4L184.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 47.6L208.4 52.4M203.6 52.4L208.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 47.6L232.4 52.4M227.6 52.4L232.4 47.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 66.7L112.4 71.5M107.6 71.5L112.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 66.7L136.4 71.5M131.6 71.5L136.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 66.7L160.4 71.5M155.6 71.5L160.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 66.7L184.4 71.5M179.6 71.5L184.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 66.7L208.4 71.5M203.6 71.5L208.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 66.7L232.4 71.5M227.6 71.5L232.4 66.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 84.9L112.4 89.7M107.6 89.7L112.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 84.9L136.4 89.7M131.6 89.7L136.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 84.9L160.4 89.7M155.6 89.7L160.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 84.9L184.4 89.7M179.6 89.7L184.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 84.9L208.4 89.7M203.6 89.7L208.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 84.9L232.4 89.7M227.6 89.7L232.4 84.9\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 102.2L112.4 107M107.6 107L112.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 102.2L136.4 107M131.6 107L136.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 102.2L160.4 107M155.6 107L160.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 102.2L184.4 107M179.6 107L184.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 102.2L208.4 107M203.6 107L208.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 102.2L232.4 107M227.6 107L232.4 102.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 118.6L112.4 123.4M107.6 123.4L112.4 118.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 118.6L232.4 123.4M227.6 123.4L232.4 118.6\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 134.1L112.4 138.9M107.6 138.9L112.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 134.1L136.4 138.9M131.6 138.9L136.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 134.1L160.4 138.9M155.6 138.9L160.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 134.1L184.4 138.9M179.6 138.9L184.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 134.1L208.4 138.9M203.6 138.9L208.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 134.1L232.4 138.9M227.6 138.9L232.4 134.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 148.7L112.4 153.5M107.6 153.5L112.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 148.7L136.4 153.5M131.6 153.5L136.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 148.7L160.4 153.5M155.6 153.5L160.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 148.7L184.4 153.5M179.6 153.5L184.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 148.7L208.4 153.5M203.6 153.5L208.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 148.7L232.4 153.5M227.6 153.5L232.4 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 162.4L112.4 167.2M107.6 167.2L112.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 162.4L136.4 167.2M131.6 167.2L136.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 162.4L160.4 167.2M155.6 167.2L160.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 162.4L184.4 167.2M179.6 167.2L184.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 162.4L208.4 167.2M203.6 167.2L208.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 162.4L232.4 167.2M227.6 167.2L232.4 162.4\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 175.2L112.4 180M107.6 180L112.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 175.2L136.4 180M131.6 180L136.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 175.2L160.4 180M155.6 180L160.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 175.2L184.4 180M179.6 180L184.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 175.2L208.4 180M203.6 180L208.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 175.2L232.4 180M227.6 180L232.4 175.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M107.6 187.1L112.4 191.9M107.6 191.9L112.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M131.6 187.1L136.4 191.9M131.6 191.9L136.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155.6 187.1L160.4 191.9M155.6 191.9L160.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179.6 187.1L184.4 191.9M179.6 191.9L184.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M203.6 187.1L208.4 191.9M203.6 191.9L208.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227.6 187.1L232.4 191.9M227.6 191.9L232.4 187.1\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"140\" y=\"60\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.2\"/><line x1=\"80\" y1=\"18\" x2=\"80\" y2=\"195\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"80,200 76.6,193 83.4,193\" fill=\"#1d2320\"/><text x=\"68\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">y</text><text x=\"68\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><line x1=\"76\" y1=\"20\" x2=\"84\" y2=\"20\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"252\" y1=\"70\" x2=\"252\" y2=\"105\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"252,110 248.6,103 255.4,103\" fill=\"#1d2320\"/><text x=\"262\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">g</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 刚释放时，线框中感应电动势的大小为 ____（用 $k$、$c$、$L$ 中的字母表示）",
+    "answer": "c*L^2",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "g",
+     "L",
+     "R",
+     "k",
+     "c",
+     "t",
+     "v_{m}"
+    ],
+    "sol": "刚释放时速度为零，只有磁场随时间减弱产生的感生电动势，$E_0=\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|L^2=cL^2$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 刚释放时，线框的加速度大小为 ____（用 $m$、$g$、$L$、$R$、$k$、$c$ 表示）",
+    "answer": "g+k*c*L^4/(m*R)",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "g",
+     "L",
+     "R",
+     "k",
+     "c",
+     "t",
+     "v_{m}"
+    ],
+    "sol": "向里的磁通量减少，线框要往磁场强的下方去，安培力的合力向下。\n\n下边的 $B$ 比上边大 $kL$，合力 $F=kL\\cdot I_0L=\\dfrac{kcL^4}{R}$。\n\n$a=\\dfrac{mg+F}{m}=g+\\dfrac{kcL^4}{mR}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 匀速下落的速度大小 $v_m=$ ____（用 $m$、$g$、$L$、$R$、$k$、$c$ 表示）",
+    "answer": "m*g*R/(k^2*L^4)+c/k",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "g",
+     "L",
+     "R",
+     "k",
+     "c",
+     "t"
+    ],
+    "sol": "下落使磁通量增加，磁场减弱使磁通量减少，两部分方向相反：$E=(kv_m-c)L^2$。\n\n匀速时安培力向上，$mg=kL^2\\cdot\\dfrac{(kv_m-c)L^2}{R}$。\n\n$v_m=\\dfrac{mgR}{k^2L^4}+\\dfrac ck$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 时间 $t$ 内线框下落的高度为 ____（可用 $v_m$ 表示）",
+    "answer": "(m*g*t-m*v_{m})*R/(k^2*L^4)+c*t/k",
+    "answerKind": "expr",
+    "vars": [
+     "m",
+     "g",
+     "L",
+     "R",
+     "k",
+     "c",
+     "t",
+     "v_{m}"
+    ],
+    "sol": "取向下为正，任一时刻 $mg-\\dfrac{kL^4(kv-c)}{R}=m\\dfrac{\\Delta v}{\\Delta t}$。\n\n对时间累加，$\\sum v\\Delta t=h$：$mgt-\\dfrac{kL^4}{R}(kh-ct)=mv_m$。\n\n$h=\\dfrac{(mgt-mv_m)R}{k^2L^4}+\\dfrac{ct}{k}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.frame",
+   "ph.ind.charge",
+   "ph.ind.emf"
+  ],
+  "d": 5,
+  "pat": "$E=(kv-c)L^2$，合力为 $kL^2I$；动量定理中 $v$ 累加成 $h$、$c$ 累加成 $ct$",
+  "trap": "磁场随时间减弱，感生与动生方向相反，要相减；刚释放时安培力向下，加速度大于 $g$"
+ },
+ {
+  "id": "gp-009",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图所示（俯视），光滑平行导轨水平固定，间距为 $L$，左端接电阻 $R$，其余电阻不计。整个空间有竖直方向的磁场，磁感应强度随时间均匀增大，$B=kt$（$k>0$）。$t=0$ 时导体棒从紧靠电阻处（$x=0$）出发，在水平拉力作用下以速度 $v$ 向右匀速运动。在 $t$ 时刻，下列说法正确的是",
+  "svg": "<svg viewBox=\"0 42 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"45\" y1=\"55\" x2=\"45\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"39\" y=\"84\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"116\" x2=\"45\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"33\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"45\" y1=\"55\" x2=\"300\" y2=\"55\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"145\" x2=\"300\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M72 71L78 77M72 77L78 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M72 97L78 103M72 103L78 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M72 123L78 129M72 129L78 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M99 71L105 77M99 77L105 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M99 97L105 103M99 103L105 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M99 123L105 129M99 129L105 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M126 71L132 77M126 77L132 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M126 97L132 103M126 103L132 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M126 123L132 129M126 129L132 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 71L213 77M207 77L213 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M207 123L213 129M207 129L213 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 71L243 77M237 77L243 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 97L243 103M237 103L243 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M237 123L243 129M237 129L243 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 71L273 77M267 77L273 71\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 97L273 103M267 103L273 97\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M267 123L273 129M267 129L273 123\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"170\" y1=\"47\" x2=\"170\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"172\" y1=\"100\" x2=\"199\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"204,100 197,103.4 197,96.6\" fill=\"#1d2320\"/><text x=\"212\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><line x1=\"45\" y1=\"172\" x2=\"165\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"170,172 163,175.4 163,168.6\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"172\" x2=\"50\" y2=\"172\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"45,172 52,168.6 52,175.4\" fill=\"#1d2320\"/><text x=\"108\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">x</text></svg>",
+  "choices": [
+   "通过电阻的电荷量累计为 $\\dfrac{kLvt^2}{2R}$",
+   "磁场变化产生的电动势与棒切割产生的电动势大小相等",
+   "拉力做的功累计等于电阻产生的焦耳热",
+   "拉力大小与 $t^2$ 成正比"
+  ],
+  "answer": [
+   1,
+   3
+  ],
+  "explain": "$x=vt$，$\\Phi=BLx=kLvt^2$。感生部分 $kLx=kLvt$，动生部分 $BLv=kLvt$，大小相等、方向相同，$E=2kLvt$。\n\n$q=\\dfrac{\\Delta\\Phi}{R}=\\dfrac{kLvt^2}{R}$。\n\n拉力等于安培力，$F=BIL=kt\\cdot\\dfrac{2kLvt}{R}\\cdot L=\\dfrac{2k^2L^2vt^2}{R}$，与 $t^2$ 成正比。\n\n拉力的功率 $Fv=\\dfrac{2k^2L^2v^2t^2}{R}$，热功率 $\\dfrac{E^2}{R}=\\dfrac{4k^2L^2v^2t^2}{R}$，拉力做功只有焦耳热的一半，另一半由变化的磁场提供。",
+  "m": [
+   "ph.ind.emf",
+   "ph.ind.rod"
+  ],
+  "d": 4,
+  "pat": "磁场和面积同时变：感生加动生，或直接对 $\\Phi=kLvt^2$ 求变化率",
+  "trap": "磁场在变时焦耳热不等于克服安培力做的功，感生电动势也在提供能量"
+ },
+ {
+  "id": "gp-010",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示（俯视），两根足够长的光滑直导轨在水平面内成 $90^\\circ$ 角，在顶点 $O$ 处相连，导轨电阻不计，匀强磁场竖直向下，$B=0.50\\ \\mathrm{T}$。一根粗细均匀的长金属棒，质量 $m=0.10\\ \\mathrm{kg}$，单位长度的电阻 $r_0=0.50\\ \\mathrm{\\Omega/m}$，始终与两导轨夹角的平分线垂直，并与导轨接触良好。棒从距 $O$ 点 $x_1=0.60\\ \\mathrm{m}$ 处以 $v_0=3.2\\ \\mathrm{m/s}$ 的初速度沿角平分线向右滑行。",
+  "svg": "<svg viewBox=\"0 4 320 214\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"110\" x2=\"140\" y2=\"10\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"110\" x2=\"140\" y2=\"210\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"42\" x2=\"100\" y2=\"178\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"28\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><line x1=\"40\" y1=\"110\" x2=\"150\" y2=\"110\" stroke=\"#7b8580\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M69 93L75 99M69 99L75 93\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M69 121L75 127M69 127L75 121\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 59L123 65M117 65L123 59\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 87L123 93M117 93L123 87\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 127L123 133M117 133L123 127\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 155L123 161M117 161L123 155\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 37L153 43M147 43L153 37\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 72L153 78M147 78L153 72\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 142L153 148M147 148L153 142\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 177L153 183M147 183L153 177\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179 37L185 43M179 43L185 37\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179 72L185 78M179 78L185 72\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179 142L185 148M179 148L185 142\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M179 177L185 183M179 183L185 177\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"102\" y1=\"110\" x2=\"129\" y2=\"110\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"134,110 127,113.4 127,106.6\" fill=\"#1d2320\"/><text x=\"142\" y=\"106\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">v</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text><line x1=\"40\" y1=\"196\" x2=\"95\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"100,196 93,199.4 93,192.6\" fill=\"#1d2320\"/><line x1=\"100\" y1=\"196\" x2=\"45\" y2=\"196\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"40,196 47,192.6 47,199.4\" fill=\"#1d2320\"/><text x=\"70\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">x</tspan><tspan font-size=\"10\" dy=\"4\">1</tspan></text><line x1=\"100\" y1=\"180\" x2=\"100\" y2=\"200\" stroke=\"#7b8580\" stroke-width=\"1\"/><line x1=\"40\" y1=\"116\" x2=\"40\" y2=\"200\" stroke=\"#7b8580\" stroke-width=\"1\"/></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 刚开始滑行时，回路中的电流为 ____ $\\mathrm{A}$",
+    "answer": "3.2",
+    "verify": "0.5*3.2/0.5",
+    "sol": "棒接入电路的长度 $l=2x_1$，$E=Blv_0$，电阻 $R=r_0l$，长度约去：$I=\\dfrac{Bv_0}{r_0}=\\dfrac{0.50\\times3.2}{0.50}\\ \\mathrm{A}=3.2\\ \\mathrm{A}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 棒滑到距 $O$ 点 $0.80\\ \\mathrm{m}$ 处时，速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "1.8",
+    "verify": "3.2-0.25*(0.64-0.36)/(0.5*0.1)",
+    "sol": "任一时刻安培力 $F=BIl=\\dfrac{B^2v}{r_0}l$，极短时间内的冲量 $F\\Delta t=\\dfrac{B^2}{r_0}l\\Delta x=\\dfrac{B^2}{r_0}\\Delta S$。\n\n棒扫过梯形面积 $S=0.80^2-0.60^2=0.28\\ (\\mathrm{m^2})$（$90^\\circ$ 角内三角形面积为 $x^2$）。\n\n动量定理：$-\\dfrac{B^2S}{r_0}=mv-mv_0$，$v=3.2\\ \\mathrm{m/s}-\\dfrac{0.25\\times0.28}{0.50\\times0.10}\\ \\mathrm{m/s}=1.8\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 棒停下时，与 $O$ 点的距离为 ____ $\\mathrm{m}$",
+    "answer": "1",
+    "verify": "sqrt(0.36+0.1*3.2*0.5/0.25)",
+    "sol": "$\\dfrac{B^2S'}{r_0}=mv_0$，$S'=\\dfrac{0.10\\times3.2\\times0.50}{0.25}\\ \\mathrm{m^2}=0.64\\ \\mathrm{m^2}$。\n\n$x^2-0.36=0.64$，$x=1.0\\ \\mathrm{m}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 从开始滑行到停下，通过棒横截面的电荷量为 ____ $\\mathrm{C}$",
+    "answer": "0.4",
+    "verify": "0.5*(1-0.6)/0.5",
+    "sol": "$I=\\dfrac{Bv}{r_0}$ 只与速度有关，累加得 $q=\\dfrac{B}{r_0}(x-x_1)=\\dfrac{0.50}{0.50}\\times0.40\\ \\mathrm{C}=0.40\\ \\mathrm{C}$。\n\n回路电阻一直在变，不能套 $q=\\dfrac{\\Delta\\Phi}{R}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 从开始滑行到停下，回路产生的焦耳热为 ____ $\\mathrm{J}$",
+    "answer": "0.512",
+    "verify": "0.5*0.1*3.2^2",
+    "sol": "动能全部变成焦耳热：$Q=\\dfrac12mv_0^2=\\dfrac12\\times0.10\\times3.2^2\\ \\mathrm{J}=0.512\\ \\mathrm{J}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.rod"
+  ],
+  "d": 4,
+  "pat": "长度和电阻同比变化，安培力的冲量化成 $\\dfrac{B^2}{r_0}$ 乘扫过面积",
+  "trap": "$R$ 随位置变化，$q=\\dfrac{\\Delta\\Phi}{R}$ 不能用；扫过的是梯形，要减去开始的三角形"
+ },
+ {
+  "id": "gp-011",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "如图所示（俯视），水平面内固定着由直导轨 $PQ$ 和半圆形导轨组成的框架，两者在 $P$、$Q$ 处相连，半圆的圆心为 $O$、半径为 $r$，导轨光滑且电阻不计。竖直向下的匀强磁场磁感应强度为 $B$。一根质量为 $m$ 的长金属棒，单位长度的电阻为 $\\lambda$，始终与 $PQ$ 垂直，并与两导轨接触良好。棒从 $P$ 处以某一初速度沿 $PQ$ 向右滑行。",
+  "svg": "<svg viewBox=\"0 18 320 150\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"65\" y1=\"135\" x2=\"255\" y2=\"135\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M65 135A95 95 0 0 1 255 135\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"115\" y1=\"143\" x2=\"115\" y2=\"43.3\" stroke=\"#1d2320\" stroke-width=\"3\"/><path d=\"M87 112L93 118M87 118L93 112\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M137 112L143 118M137 118L143 112\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M167 112L173 118M167 118L173 112\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M197 112L203 118M197 118L203 112\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M227 112L233 118M227 118L233 112\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M167 82L173 88M167 88L173 82\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M197 82L203 88M197 88L203 82\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M219 82L225 88M219 88L225 82\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M137 82L143 88M137 88L143 82\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M89 89L95 95M89 95L95 89\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 57L163 63M157 63L163 57\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M187 61L193 67M187 67L193 61\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M132 57L138 63M132 63L138 57\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"117\" y1=\"100\" x2=\"142\" y2=\"100\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"147,100 140,103.4 140,96.6\" fill=\"#1d2320\"/><text x=\"155\" y=\"104\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><text x=\"55\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">P</text><text x=\"265\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">Q</text><circle cx=\"160\" cy=\"135\" r=\"2.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 棒的速度为 $v_1$ 时，棒中的电流为 ____（用 $B$、$\\lambda$、$v_1$ 表示）",
+    "answer": "B*v_{1}/λ",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "r",
+     "λ",
+     "m",
+     "v_{1}",
+     "v_{0}"
+    ],
+    "sol": "设棒接入电路的长度为 $l$，$E=Blv_1$，$R=\\lambda l$，$I=\\dfrac{Bv_1}{\\lambda}$，与棒的位置无关。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 棒经过 $O$ 点时速度为 $v_1$，此时加速度大小为 ____（用 $B$、$r$、$\\lambda$、$m$、$v_1$ 表示）",
+    "answer": "B^2*r*v_{1}/(m*λ)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "r",
+     "λ",
+     "m",
+     "v_{1}",
+     "v_{0}"
+    ],
+    "sol": "经过 $O$ 点时 $l=r$，安培力 $F=BIr=\\dfrac{B^2rv_1}{\\lambda}$，$a=\\dfrac{B^2rv_1}{m\\lambda}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 若初速度为 $v_0$，棒经过 $O$ 点时的速度大小为 ____（用 $B$、$r$、$\\lambda$、$m$、$v_0$ 表示）",
+    "answer": "v_{0}-pi*B^2*r^2/(4*m*λ)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "r",
+     "λ",
+     "m",
+     "v_{1}",
+     "v_{0}"
+    ],
+    "sol": "极短时间内安培力的冲量 $BIl\\Delta t=\\dfrac{B^2}{\\lambda}l\\Delta x=\\dfrac{B^2}{\\lambda}\\Delta S$，$\\Delta S$ 是棒扫过的小面积。\n\n从 $P$ 到 $O$ 扫过四分之一圆，$S=\\dfrac{\\pi r^2}{4}$。\n\n$-\\dfrac{B^2S}{\\lambda}=mv-mv_0$，$v=v_0-\\dfrac{\\pi B^2r^2}{4m\\lambda}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 要使棒能滑到 $Q$ 处，初速度至少为 ____（用 $B$、$r$、$\\lambda$、$m$ 表示）",
+    "answer": "pi*B^2*r^2/(2*m*λ)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "r",
+     "λ",
+     "m",
+     "v_{1}",
+     "v_{0}"
+    ],
+    "sol": "恰好滑到 $Q$ 处速度为零，扫过整个半圆，$S=\\dfrac{\\pi r^2}{2}$。\n\n$mv_{min}=\\dfrac{B^2S}{\\lambda}$，$v_{min}=\\dfrac{\\pi B^2r^2}{2m\\lambda}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 棒从 $P$ 滑到 $Q$，通过棒横截面的电荷量为 ____（用 $B$、$r$、$\\lambda$ 表示）",
+    "answer": "2*B*r/λ",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "r",
+     "λ",
+     "m",
+     "v_{1}",
+     "v_{0}"
+    ],
+    "sol": "$q=\\sum I\\Delta t=\\dfrac B\\lambda\\sum v\\Delta t=\\dfrac{B\\cdot2r}{\\lambda}$，与初速度无关。"
+   }
+  ],
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.rod",
+   "ph.gen.sym"
+  ],
+  "d": 5,
+  "pat": "棒长怎样变都不用管，冲量等于 $\\dfrac{B^2}{\\lambda}$ 乘扫过面积，半圆面积直接写",
+  "trap": "安培力不是匀变化的，不能用平均长度乘位移；电荷量按路程 $2r$ 算，不按面积算"
+ },
+ {
+  "id": "gp-012",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图所示（俯视），两根足够长的光滑直导轨在水平面内成 $60^\\circ$ 角，在顶点 $O$ 处相连，导轨电阻不计，匀强磁场竖直向下。粗细均匀的长金属棒始终与夹角的平分线垂直，并与导轨接触良好。棒从距 $O$ 点 $d$ 处以初速度 $v_0$ 沿角平分线向右滑行，到距 $O$ 点 $2d$ 处时速度为 $\\dfrac{v_0}{2}$，最后停下。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 14 320 170\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"95\" x2=\"270\" y2=\"-37.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"95\" x2=\"270\" y2=\"227.8\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"40.8\" x2=\"120\" y2=\"149.2\" stroke=\"#1d2320\" stroke-width=\"3\"/><text x=\"28\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">O</text><line x1=\"40\" y1=\"95\" x2=\"280\" y2=\"95\" stroke=\"#7b8580\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M77 82L83 88M77 88L83 82\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M77 102L83 108M77 108L83 102\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 47L153 53M147 53L153 47\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 75L153 81M147 81L153 75\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 109L153 115M147 115L153 109\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 137L153 143M147 143L153 137\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M187 37L193 43M187 43L193 37\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M187 69L193 75M187 75L193 69\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M187 115L193 121M187 121L193 115\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M187 147L193 153M187 153L193 147\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M232 22L238 28M232 28L238 22\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M232 52L238 58M232 58L238 52\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M232 132L238 138M232 138L238 132\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M232 162L238 168M232 168L238 162\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M259 69L265 75M259 75L265 69\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M259 115L265 121M259 121L265 115\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"122\" y1=\"95\" x2=\"147\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"152,95 145,98.4 145,91.6\" fill=\"#1d2320\"/><text x=\"160\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\"><tspan font-style=\"italic\">v</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text><line x1=\"40\" y1=\"164\" x2=\"115\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"120,164 113,167.4 113,160.6\" fill=\"#1d2320\"/><line x1=\"120\" y1=\"164\" x2=\"45\" y2=\"164\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"40,164 47,160.6 47,167.4\" fill=\"#1d2320\"/><text x=\"80\" y=\"179\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">d</text><line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"168\" stroke=\"#7b8580\" stroke-width=\"1\"/><line x1=\"40\" y1=\"101\" x2=\"40\" y2=\"168\" stroke=\"#7b8580\" stroke-width=\"1\"/></svg>",
+  "choices": [
+   "棒停在距 $O$ 点 $3d$ 处",
+   "棒运动过程中，回路中的电流保持不变",
+   "速度由 $v_0$ 减到 $\\dfrac{v_0}{2}$ 与由 $\\dfrac{v_0}{2}$ 减到零，棒扫过的面积相等",
+   "两段过程中通过棒的电荷量之比为 $1:(\\sqrt7-2)$"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "explain": "设棒单位长度的电阻为 $r_0$，则 $I=\\dfrac{Bv}{r_0}$，速度减小，电流减小。\n\n安培力的冲量 $=\\dfrac{B^2S}{r_0}$，两段动量变化相同，扫过的面积相等。\n\n面积与 $x^2$ 成正比：$(2d)^2-d^2=x^2-(2d)^2$，$x=\\sqrt7d$，不是 $3d$。\n\n$q=\\dfrac{B\\Delta x}{r_0}$，两段位移为 $d$ 和 $(\\sqrt7-2)d$，电荷量之比为 $1:(\\sqrt7-2)$。",
+  "m": [
+   "ph.ind.charge",
+   "ph.ind.rod"
+  ],
+  "d": 4,
+  "pat": "动量变化与扫过面积成正比，电荷量与位移成正比，两者分开算",
+  "trap": "把“速度变化相同”当成“位移相同”，误选停在 $3d$ 处；越往外棒越长，减速越快"
+ },
+ {
+  "id": "gp-013",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某物流装置用电机牵引金属杆在水平光滑导轨上运动，导轨间距 $L=1.0\\ \\mathrm{m}$，左端接变阻器，匀强磁场竖直向下，$B=1.0\\ \\mathrm{T}$，杆的质量 $m=0.50\\ \\mathrm{kg}$，杆和导轨的电阻不计。杆始终垂直导轨向右运动，水平向右的牵引力 $F$ 随杆的速度 $v$ 变化的关系如图所示，$v>8\\ \\mathrm{m/s}$ 时 $F$ 仍为 $4\\ \\mathrm{N}$。",
+  "svg": "<svg viewBox=\"0 2 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70.6\" y1=\"170\" x2=\"70.6\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"70.6\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"101.2\" y1=\"170\" x2=\"101.2\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"101.2\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"131.9\" y1=\"170\" x2=\"131.9\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"131.9\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"162.5\" y1=\"170\" x2=\"162.5\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"162.5\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"193.1\" y1=\"170\" x2=\"193.1\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"193.1\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"223.8\" y1=\"170\" x2=\"223.8\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"223.8\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"254.4\" y1=\"170\" x2=\"254.4\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"254.4\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><line x1=\"285\" y1=\"170\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"285\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"40\" y1=\"141.6\" x2=\"285\" y2=\"141.6\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"145.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"40\" y1=\"113.2\" x2=\"285\" y2=\"113.2\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"117.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"40\" y1=\"84.8\" x2=\"285\" y2=\"84.8\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"88.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"40\" y1=\"56.4\" x2=\"285\" y2=\"56.4\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"60.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"40\" y1=\"28\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"40\" y1=\"170\" x2=\"298\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"303,170 296,173.4 296,166.6\" fill=\"#1d2320\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,12 43.4,19 36.6,19\" fill=\"#1d2320\"/><text x=\"34\" y=\"183\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><text x=\"48\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><text x=\"318\" y=\"200\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">v/(m·s⁻¹)</text><polyline points=\"40,141.6 101.2,141.6 162.5,56.4 285,56.4\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 变阻器接入 $R=1.5\\ \\mathrm{\\Omega}$，杆的初速度为 $3.0\\ \\mathrm{m/s}$ 时，刚开始的加速度大小为 ____ $\\mathrm{m/s^2}$",
+    "answer": "1",
+    "verify": "(2.5-3/1.5)/0.5",
+    "sol": "安培力 $F_A=\\dfrac{B^2L^2v}{R}=2.0\\ \\mathrm{N}$。\n\n由图，$2\\sim4\\ \\mathrm{m/s}$ 段 $F=1.5v-2$（国际单位），$v=3.0\\ \\mathrm{m/s}$ 时 $F=2.5\\ \\mathrm{N}$。\n\n$a=\\dfrac{F-F_A}{m}=1.0\\ \\mathrm{m/s^2}$，杆加速。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) $R=1.5\\ \\mathrm{\\Omega}$，杆的初速度为 $2.0\\ \\mathrm{m/s}$，最终匀速的速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "1.5",
+    "verify": "1*1.5",
+    "sol": "$F=1.0\\ \\mathrm{N}$，$F_A=\\dfrac{2.0}{1.5}\\ \\mathrm{N}\\approx1.33\\ \\mathrm{N}>F$，杆减速。\n\n减速后仍在 $F=1\\ \\mathrm{N}$ 的水平段，$\\dfrac{v}{1.5}=1$，$v=1.5\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) $R=1.5\\ \\mathrm{\\Omega}$，杆的初速度为 $3.0\\ \\mathrm{m/s}$，从开始到匀速，合力对杆做的功为 ____ $\\mathrm{J}$",
+    "answer": "6.75",
+    "verify": "0.5*0.5*(36-9)",
+    "sol": "由 (1)，杆加速。两图线在右侧的下一个交点：$4=\\dfrac{v}{1.5}$，$v=6.0\\ \\mathrm{m/s}$。\n\n$W=\\dfrac12m(v^2-v_0^2)=\\dfrac12\\times0.50\\times(36-9.0)\\ \\mathrm{J}=6.75\\ \\mathrm{J}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) $R=1.5\\ \\mathrm{\\Omega}$，杆的初速度大于 ____ $\\mathrm{m/s}$ 时，最终以 $6.0\\ \\mathrm{m/s}$ 匀速运动",
+    "answer": "2.4",
+    "verify": "2/(1.5-1/1.5)",
+    "sol": "$F_A=\\dfrac{v}{1.5}$ 与斜线段 $F=1.5v-2$ 的交点：$1.5v-2=\\dfrac{v}{1.5}$，$v=2.4\\ \\mathrm{m/s}$。\n\n在它右侧 $F>F_A$，杆加速到 $6.0\\ \\mathrm{m/s}$；在它左侧 $F<F_A$，杆减速到 $1.5\\ \\mathrm{m/s}$。所以它是分界速度。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 调节变阻器，再让杆以不同的初速度开始运动。若杆匀速时的速度只可能有两个值，则 $R$ 的较小值为 ____ $\\mathrm{\\Omega}$，较大值为 ____ $\\mathrm{\\Omega}$",
+    "answer": "1,2",
+    "answerKind": "tuple",
+    "verify": [
+     "4/4",
+     "2/1"
+    ],
+    "sol": "$F_A=\\dfrac vR$ 是过原点的直线，$R$ 不同，斜率不同。一般情况下与 $F$ 图线有三个或一个交点，恰好经过折点时有两个。\n\n过折点 $(4,4)$：$R=1.0\\ \\mathrm{\\Omega}$，另一交点在 $v=1.0\\ \\mathrm{m/s}$。\n\n过折点 $(2,1)$：$R=2.0\\ \\mathrm{\\Omega}$，另一交点在 $v=8.0\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(6) $R$ 取 (5) 中的较小值时，杆匀速的两个速度，较小的为 ____ $\\mathrm{m/s}$，较大的为 ____ $\\mathrm{m/s}$",
+    "answer": "1,4",
+    "answerKind": "tuple",
+    "verify": [
+     "1*1",
+     "4*1"
+    ],
+    "sol": "$R=1.0\\ \\mathrm{\\Omega}$ 时 $F_A=v$（国际单位）。与水平段 $F=1$ 交于 $v=1.0\\ \\mathrm{m/s}$，与折点交于 $v=4.0\\ \\mathrm{m/s}$。\n\n初速度小于 $4.0\\ \\mathrm{m/s}$ 时最终为 $1.0\\ \\mathrm{m/s}$，初速度不小于 $4.0\\ \\mathrm{m/s}$ 时最终为 $4.0\\ \\mathrm{m/s}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.rod",
+   "ph.gen.extreme"
+  ],
+  "d": 5,
+  "pat": "$F(v)$ 与 $F_A=\\dfrac{B^2L^2}{R}v$ 画在同一图上，看交点及两侧的大小关系",
+  "trap": "交点不一定都能达到：$2.4\\ \\mathrm{m/s}$ 是不稳定的分界点，初速度为 $3.0\\ \\mathrm{m/s}$ 时会远离它"
+ },
+ {
+  "id": "gp-014",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某电磁牵引装置中，质量 $m=0.20\\ \\mathrm{kg}$ 的金属杆垂直放在水平光滑平行导轨上，导轨间距 $L=0.50\\ \\mathrm{m}$，左端接变阻器 $R$，其余电阻不计，匀强磁场竖直向下，$B=2.0\\ \\mathrm{T}$。控制器使水平向右的牵引力随杆的速度按 $F=2.0+0.50v^2$（国际单位）变化，图像如图所示，更大速度时仍按此规律变化。",
+  "svg": "<svg viewBox=\"0 2 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"89\" y1=\"170\" x2=\"89\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"89\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"138\" y1=\"170\" x2=\"138\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"138\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"187\" y1=\"170\" x2=\"187\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"187\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"236\" y1=\"170\" x2=\"236\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"236\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"285\" y1=\"170\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"285\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"40\" y1=\"149.7\" x2=\"285\" y2=\"149.7\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"153.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"40\" y1=\"129.4\" x2=\"285\" y2=\"129.4\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"133.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"40\" y1=\"109.1\" x2=\"285\" y2=\"109.1\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"113.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">6</text><line x1=\"40\" y1=\"88.9\" x2=\"285\" y2=\"88.9\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"92.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">8</text><line x1=\"40\" y1=\"68.6\" x2=\"285\" y2=\"68.6\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"72.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">10</text><line x1=\"40\" y1=\"48.3\" x2=\"285\" y2=\"48.3\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"52.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">12</text><line x1=\"40\" y1=\"28\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">14</text><line x1=\"40\" y1=\"170\" x2=\"298\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"303,170 296,173.4 296,166.6\" fill=\"#1d2320\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,12 43.4,19 36.6,19\" fill=\"#1d2320\"/><text x=\"34\" y=\"183\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><text x=\"48\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><text x=\"318\" y=\"200\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">v/(m·s⁻¹)</text><polyline points=\"40,149.7 42.5,149.7 44.9,149.7 47.4,149.6 49.8,149.5 52.2,149.4 54.7,149.3 57.1,149.1 59.6,148.9 62,148.7 64.5,148.4 67,148.2 69.4,147.9 71.8,147.6 74.3,147.2 76.8,146.9 79.2,146.5 81.7,146.1 84.1,145.6 86.5,145.1 89,144.6 91.5,144.1 93.9,143.6 96.3,143 98.8,142.4 101.2,141.8 103.7,141.1 106.2,140.5 108.6,139.8 111,139.1 113.5,138.3 116,137.5 118.4,136.7 120.8,135.9 123.3,135.1 125.8,134.2 128.2,133.3 130.7,132.4 133.1,131.4 135.6,130.4 138,129.4 140.4,128.4 142.9,127.3 145.3,126.3 147.8,125.2 150.2,124 152.7,122.9 155.2,121.7 157.6,120.5 160.1,119.3 162.5,118 164.9,116.7 167.4,115.4 169.8,114.1 172.3,112.7 174.8,111.4 177.2,110 179.7,108.5 182.1,107.1 184.6,105.6 187,104.1 189.4,102.5 191.9,101 194.3,99.4 196.8,97.8 199.2,96.1 201.7,94.5 204.2,92.8 206.6,91.1 209.1,89.4 211.5,87.6 213.9,85.8 216.4,84 218.8,82.2 221.3,80.3 223.8,78.4 226.2,76.5 228.7,74.5 231.1,72.6 233.6,70.6 236,68.6 238.4,66.5 240.9,64.5 243.4,62.4 245.8,60.3 248.2,58.1 250.7,55.9 253.2,53.8 255.6,51.5 258.1,49.3 260.5,47 262.9,44.7 265.4,42.4 267.9,40.1 270.3,37.7 272.8,35.3 275.2,32.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 接入 $R=0.40\\ \\mathrm{\\Omega}$ 时，杆能匀速运动的速度有两个，较小的为 ____ $\\mathrm{m/s}$，较大的为 ____ $\\mathrm{m/s}$",
+    "answer": "1,4",
+    "answerKind": "tuple",
+    "verify": [
+     "(5-sqrt(25-16))/2",
+     "(5+sqrt(25-16))/2"
+    ],
+    "sol": "$F_A=\\dfrac{B^2L^2v}{R}=2.5v$（国际单位）。\n\n匀速：$2.0+0.50v^2=2.5v$，即 $v^2-5v+4=0$，$v=1.0\\ \\mathrm{m/s}$ 或 $4.0\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) $R=0.40\\ \\mathrm{\\Omega}$，杆以 $v_0=3.0\\ \\mathrm{m/s}$ 开始向右运动，到匀速为止，合力对杆做的功为 ____ $\\mathrm{J}$",
+    "answer": "-0.8",
+    "verify": "0.5*0.2*(1-9)",
+    "sol": "$v=3.0\\ \\mathrm{m/s}$ 时，$F=6.5\\ \\mathrm{N}$，$F_A=7.5\\ \\mathrm{N}$，杆减速，直到 $1.0\\ \\mathrm{m/s}$ 时两力相等。\n\n$W=\\dfrac12\\times0.20\\times(1.0^2-3.0^2)\\ \\mathrm{J}=-0.80\\ \\mathrm{J}$。"
+   },
+   {
+    "type": "choice",
+    "stem": "(3) $R=0.40\\ \\mathrm{\\Omega}$，杆以略大于 $4.0\\ \\mathrm{m/s}$ 的初速度向右运动，此后杆",
+    "choices": [
+     "减速，最终以 $4.0\\ \\mathrm{m/s}$ 匀速运动",
+     "减速，最终以 $1.0\\ \\mathrm{m/s}$ 匀速运动",
+     "加速，且加速度逐渐减小到零",
+     "加速，且加速度越来越大"
+    ],
+    "answer": 3,
+    "sol": "$v>4.0\\ \\mathrm{m/s}$ 时，抛物线在直线上方，$F>F_A$，杆加速。\n\n速度越大，两图线相距越远，合力越大，加速度越来越大。$4.0\\ \\mathrm{m/s}$ 是不稳定的匀速速度。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 要使杆由静止释放后最终能匀速运动，$R$ 不能超过 ____ $\\mathrm{\\Omega}$",
+    "answer": "0.5",
+    "verify": "1/sqrt(4*0.5*2)",
+    "sol": "匀速条件 $0.50v^2-\\dfrac{1.0}{R}v+2.0=0$ 要有实数解：$\\dfrac{1}{R^2}\\ge4\\times0.50\\times2.0=4.0$。\n\n$R\\le0.50\\ \\mathrm{\\Omega}$。取等号时直线与抛物线相切，$v=2.0\\ \\mathrm{m/s}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.rod",
+   "ph.gen.extreme"
+  ],
+  "d": 4,
+  "pat": "抛物线与过原点直线求交点，看左右两侧合力方向；相切是临界",
+  "trap": "$4.0\\ \\mathrm{m/s}$ 虽满足两力相等，但稍一偏离就回不来，(2) 中杆不会加速到它"
+ },
+ {
+  "id": "gp-015",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）电动小车牵引金属杆在水平光滑平行导轨上由静止开始向右运动，导轨间距 $L=1.0\\ \\mathrm{m}$，左端接 $R=2.0\\ \\mathrm{\\Omega}$ 的电阻，其余电阻不计，匀强磁场竖直向下，$B=1.0\\ \\mathrm{T}$，杆的质量为 $0.50\\ \\mathrm{kg}$。水平牵引力 $F$ 随杆的速度 $v$ 变化的关系如图所示，$v\\ge2\\ \\mathrm{m/s}$ 时牵引力的功率保持不变。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 2 320 210\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"70.6\" y1=\"170\" x2=\"70.6\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"70.6\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">1</text><line x1=\"101.2\" y1=\"170\" x2=\"101.2\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"101.2\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">2</text><line x1=\"131.9\" y1=\"170\" x2=\"131.9\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"131.9\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">3</text><line x1=\"162.5\" y1=\"170\" x2=\"162.5\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"162.5\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">4</text><line x1=\"193.1\" y1=\"170\" x2=\"193.1\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"193.1\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">5</text><line x1=\"223.8\" y1=\"170\" x2=\"223.8\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"223.8\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">6</text><line x1=\"254.4\" y1=\"170\" x2=\"254.4\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"254.4\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">7</text><line x1=\"285\" y1=\"170\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"285\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1d2320\">8</text><line x1=\"40\" y1=\"141.6\" x2=\"285\" y2=\"141.6\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"145.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">1</text><line x1=\"40\" y1=\"113.2\" x2=\"285\" y2=\"113.2\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"117.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">2</text><line x1=\"40\" y1=\"84.8\" x2=\"285\" y2=\"84.8\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"88.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">3</text><line x1=\"40\" y1=\"56.4\" x2=\"285\" y2=\"56.4\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"60.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">4</text><line x1=\"40\" y1=\"28\" x2=\"285\" y2=\"28\" stroke=\"#c9d2cd\" stroke-width=\"0.8\"/><text x=\"34\" y=\"32\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">5</text><line x1=\"40\" y1=\"170\" x2=\"298\" y2=\"170\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"303,170 296,173.4 296,166.6\" fill=\"#1d2320\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"17\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"40,12 43.4,19 36.6,19\" fill=\"#1d2320\"/><text x=\"34\" y=\"183\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">0</text><text x=\"48\" y=\"20\" font-size=\"12\" text-anchor=\"start\" fill=\"#1d2320\">F/N</text><text x=\"318\" y=\"200\" font-size=\"12\" text-anchor=\"end\" fill=\"#1d2320\">v/(m·s⁻¹)</text><polyline points=\"40,56.4 101.2,56.4 104.3,61.8 107.4,66.7 110.4,71.2 113.5,75.3 116.6,79.1 119.6,82.6 122.7,85.9 125.8,88.9 128.8,91.7 131.9,94.3 134.9,96.7 138,99 141.1,101.2 144.1,103.2 147.2,105.1 150.2,106.9 153.3,108.6 156.4,110.2 159.4,111.7 162.5,113.2 165.6,114.6 168.6,115.9 171.7,117.2 174.8,118.4 177.8,119.5 180.9,120.6 183.9,121.7 187,122.7 190.1,123.6 193.1,124.6 196.2,125.5 199.2,126.3 202.3,127.1 205.4,127.9 208.4,128.7 211.5,129.4 214.6,130.1 217.6,130.8 220.7,131.5 223.8,132.1 226.8,132.8 229.9,133.4 232.9,133.9 236,134.5 239.1,135 242.1,135.6 245.2,136.1 248.2,136.6 251.3,137.1 254.4,137.5 257.4,138 260.5,138.4 263.6,138.9 266.6,139.3 269.7,139.7 272.8,140.1 275.8,140.5 278.9,140.9 281.9,141.2 285,141.6\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2\"/></svg>",
+  "choices": [
+   "杆在 $0\\sim2\\ \\mathrm{m/s}$ 阶段做匀加速运动",
+   "杆的速度为 $2\\ \\mathrm{m/s}$ 时，加速度大小为 $6\\ \\mathrm{m/s^2}$",
+   "杆最终以 $4\\ \\mathrm{m/s}$ 的速度匀速运动",
+   "只把电阻换成 $0.25\\ \\mathrm{\\Omega}$，杆最终的速度约为 $1.4\\ \\mathrm{m/s}$"
+  ],
+  "answer": [
+   1,
+   2
+  ],
+  "explain": "$F_A=\\dfrac{B^2L^2v}{R}=0.5v$（国际单位）。$0\\sim2\\ \\mathrm{m/s}$ 段 $F$ 不变，$F_A$ 增大，加速度减小，不是匀加速。\n\n$v=2\\ \\mathrm{m/s}$ 时 $F_A=1\\ \\mathrm{N}$，$a=\\dfrac{4-1}{0.50}\\ \\mathrm{m/s^2}=6\\ \\mathrm{m/s^2}$。\n\n直线 $0.5v$ 与曲线 $F=\\dfrac8v$ 交于 $v=4\\ \\mathrm{m/s}$，在恒定功率段，成立。\n\n$R=0.25\\ \\mathrm{\\Omega}$ 时 $F_A=4v$，与水平段 $F=4\\ \\mathrm{N}$ 相交，$v=1\\ \\mathrm{m/s}$，还没到恒定功率段，不能用 $P=\\dfrac{B^2L^2v^2}{R}$。",
+  "m": [
+   "ph.ind.rod",
+   "ph.en.power"
+  ],
+  "d": 4,
+  "pat": "在 $F-v$ 图上画出直线 $F_A=\\dfrac{B^2L^2}{R}v$，交点落在哪一段就用哪一段的式子",
+  "trap": "$R$ 减小后直线变陡，交点落在恒力段，套恒定功率公式会得到 $1.4\\ \\mathrm{m/s}$"
+ },
+ {
+  "id": "gp-016",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某电动车制动时，回收系统的输出电压 $U=120\\ \\mathrm{V}$，低于动力电池的电压 $U_0=360\\ \\mathrm{V}$，用如图所示的电路给电池充电。线圈的自感系数 $L=1.2\\ \\mathrm{mH}$，D 为理想二极管，开关 S 由电路控制周期性通断。每个周期开始时线圈中的电流为零，S 闭合 $4.0\\times10^{-4}\\ \\mathrm{s}$ 后断开，线圈中的电流减小到零后，经过一段时间再开始下一个周期。不计各元件的电阻，充电时 $U$、$U_0$ 都不变。",
+  "svg": "<svg viewBox=\"0 20 320 145\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"39\" y1=\"96\" x2=\"61\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"104\" x2=\"56\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"50\" y1=\"104\" x2=\"50\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"34\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">U</text><line x1=\"50\" y1=\"50\" x2=\"85\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M85 50a7 7 0 0 1 14 0a7 7 0 0 1 14 0a7 7 0 0 1 14 0a7 7 0 0 1 14 0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"141\" y1=\"50\" x2=\"205\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"113\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><circle cx=\"170\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"84\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"170\" cy=\"114\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"114\" x2=\"157\" y2=\"87\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"182\" y=\"104\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">S</text><line x1=\"170\" y1=\"114\" x2=\"170\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"150\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"150\" x2=\"265\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"205,43 205,57 217,50\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"217\" y1=\"43\" x2=\"217\" y2=\"57\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"211\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><line x1=\"217\" y1=\"50\" x2=\"265\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"265\" y1=\"50\" x2=\"265\" y2=\"94\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"254\" y1=\"94\" x2=\"276\" y2=\"94\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"259\" y1=\"102\" x2=\"271\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"265\" y1=\"102\" x2=\"265\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"103\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\"><tspan font-style=\"italic\">U</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text></svg>",
+  "parts": [
+   {
+    "type": "choice",
+    "stem": "(1) S 闭合期间，二极管 D 的作用是",
+    "choices": [
+     "让电池也给线圈提供电流",
+     "分去电源的一部分电压",
+     "防止电池经 S 短路放电",
+     "使线圈中的电流保持不变"
+    ],
+    "answer": 2,
+    "sol": "S 闭合时，D 左端与电源负极等电势，右端接电池正极，D 反向截止。没有 D，电池就会被 S 直接短路。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) S 断开前瞬间，线圈中的电流为 ____ $\\mathrm{A}$",
+    "answer": "40",
+    "verify": "120*4e-4/1.2e-3",
+    "sol": "S 闭合时，电源电压全加在线圈上，$U=L\\dfrac{\\Delta I}{\\Delta t}$。\n\n$I=\\dfrac{Ut_1}{L}=\\dfrac{120\\times4.0\\times10^{-4}}{1.2\\times10^{-3}}\\ \\mathrm{A}=40\\ \\mathrm{A}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) S 断开后、线圈中还有电流时，线圈自感电动势的大小为 ____ $\\mathrm{V}$",
+    "answer": "240",
+    "verify": "360-120",
+    "sol": "电流要减小，自感电动势与电流同向，与电源一起给电池充电：$U+E_L=U_0$。\n\n$E_L=360\\ \\mathrm{V}-120\\ \\mathrm{V}=240\\ \\mathrm{V}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) S 断开后，经过 ____ $\\mathrm{s}$ 线圈中的电流减小到零",
+    "answer": "2*10^-4",
+    "verify": "1.2e-3*40/240",
+    "sol": "$E_L=L\\dfrac{\\Delta I}{\\Delta t}$，$t_2=\\dfrac{LI}{E_L}=\\dfrac{1.2\\times10^{-3}\\times40}{240}\\ \\mathrm{s}=2.0\\times10^{-4}\\ \\mathrm{s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 每个周期充入电池的电能为 ____ $\\mathrm{J}$",
+    "answer": "1.44",
+    "verify": "0.5*40*2e-4*360",
+    "sol": "只有 S 断开后的 $t_2$ 内有电流流过电池，电流均匀减小，$q=\\dfrac12It_2=4.0\\times10^{-3}\\ \\mathrm{C}$。\n\n$W=qU_0=1.44\\ \\mathrm{J}$。\n\n验算：线圈储能等于闭合期间电源输出的能量 $U\\cdot\\dfrac12It_1=0.96\\ \\mathrm{J}$，断开期间电源又输出 $qU=0.48\\ \\mathrm{J}$，合计 $1.44\\ \\mathrm{J}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.eddy",
+   "ph.cc.closed",
+   "ph.gen.info"
+  ],
+  "d": 4,
+  "pat": "S 闭合线圈储能，断开后 $U+E_L=U_0$；两段分别用 $E=L\\dfrac{\\Delta I}{\\Delta t}$",
+  "trap": "断开后线圈两端的电压是 $U_0-U$，不是 $U_0$；电荷量要按三角形面积取一半"
+ },
+ {
+  "id": "gp-017",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某电磁制动能量回收装置的模型如图所示（俯视）。水平光滑平行导轨足够长，间距 $L_0=1.0\\ \\mathrm{m}$，匀强磁场竖直向下，$B=2.0\\ \\mathrm{T}$。质量 $m=100\\ \\mathrm{kg}$、接入电阻 $r=0.10\\ \\mathrm{\\Omega}$ 的金属棒向右滑行，产生的电动势通过升压电路给电压 $U_0=60\\ \\mathrm{V}$ 的电池充电，其余电阻不计，D 为理想二极管。开关 S 高速通断，每个周期内闭合 $t_1$、断开 $t_2$，线圈 $L$ 的自感系数足够大，可认为棒中的电流保持 $I=30\\ \\mathrm{A}$ 不变。",
+  "svg": "<svg viewBox=\"0 15 320 160\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"20\" y1=\"45\" x2=\"120\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"20\" y1=\"145\" x2=\"150\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M31 62L37 68M31 68L37 62\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M31 92L37 98M31 98L37 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M31 122L37 128M31 128L37 122\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M89 62L95 68M89 68L95 62\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M89 92L95 98M89 98L95 92\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M89 122L95 128M89 128L95 122\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><line x1=\"58\" y1=\"37\" x2=\"58\" y2=\"153\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"60\" y1=\"80\" x2=\"79\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"84,80 77,83.4 77,76.6\" fill=\"#1d2320\"/><text x=\"74\" y=\"74\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><line x1=\"120\" y1=\"45\" x2=\"128\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M128 45a6 6 0 0 1 12 0a6 6 0 0 1 12 0a6 6 0 0 1 12 0a6 6 0 0 1 12 0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"152\" y=\"33\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><line x1=\"176\" y1=\"45\" x2=\"222\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"198\" cy=\"45\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"198\" y1=\"45\" x2=\"198\" y2=\"80\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"198\" cy=\"80\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"198\" cy=\"110\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"198\" y1=\"110\" x2=\"185\" y2=\"83\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"209\" y=\"100\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">S</text><line x1=\"198\" y1=\"110\" x2=\"198\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"198\" cy=\"145\" r=\"2.6\" fill=\"#1d2320\"/><polygon points=\"222,38 222,52 234,45\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"234\" y1=\"38\" x2=\"234\" y2=\"52\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"228\" y=\"33\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\">D</text><line x1=\"234\" y1=\"45\" x2=\"272\" y2=\"45\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"272\" y1=\"45\" x2=\"272\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"261\" y1=\"90\" x2=\"283\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"266\" y1=\"98\" x2=\"278\" y2=\"98\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"272\" y1=\"98\" x2=\"272\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"145\" x2=\"272\" y2=\"145\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"290\" y=\"99\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\"><tspan font-style=\"italic\">U</tspan><tspan font-size=\"10\" dy=\"4\">0</tspan></text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 若不用升压电路，把棒与电池直接相连，棒的速度至少大于 ____ $\\mathrm{m/s}$ 才能给电池充电",
+    "answer": "30",
+    "verify": "60/2",
+    "sol": "棒的电动势 $BL_0v$ 要大于 $U_0$，$v>\\dfrac{60}{2.0\\times1.0}\\ \\mathrm{m/s}=30\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 用升压电路，棒的速度为 $24\\ \\mathrm{m/s}$ 时，棒两端的电压为 ____ $\\mathrm{V}$",
+    "answer": "45",
+    "verify": "2*24-30*0.1",
+    "sol": "棒是电源，$E=BL_0v=48\\ \\mathrm{V}$，$U=E-Ir=48\\ \\mathrm{V}-3.0\\ \\mathrm{V}=45\\ \\mathrm{V}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 棒的速度为 $24\\ \\mathrm{m/s}$ 时，S 闭合时间占整个周期的比例 $\\dfrac{t_1}{t_1+t_2}$ 为 ____",
+    "answer": "1/4",
+    "verify": "1-45/60",
+    "sol": "S 闭合时线圈两端电压为 $U$，电流增大 $\\dfrac{Ut_1}{L}$；断开时线圈两端电压为 $U_0-U$，电流减小 $\\dfrac{(U_0-U)t_2}{L}$。\n\n电流基本不变，说明增大多少就减小多少：$Ut_1=(U_0-U)t_2$。\n\n$45t_1=15t_2$，$t_2=3t_1$，比例为 $\\dfrac14$。"
+   },
+   {
+    "type": "choice",
+    "stem": "(4) 随着棒减速，要保持充电电流条件不变，这个比例应该",
+    "choices": [
+     "逐渐减小",
+     "保持不变",
+     "先减小后增大",
+     "逐渐增大"
+    ],
+    "answer": 3,
+    "sol": "由 $Ut_1=(U_0-U)t_2$ 得比例为 $1-\\dfrac{U}{U_0}$。棒的速度减小，$U$ 减小，需要更长的储能时间，比例增大。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 棒的速度从 $24\\ \\mathrm{m/s}$ 减到 $9.0\\ \\mathrm{m/s}$ 的过程中，充入电池的电能为 ____ $\\mathrm{J}$",
+    "answer": "22500",
+    "verify": "0.5*100*(576-81)-900*0.1*25",
+    "sol": "电流不变，安培力 $F=BIL_0=60\\ \\mathrm{N}$，$a=0.60\\ \\mathrm{m/s^2}$，时间 $t=\\dfrac{24-9.0}{0.60}\\ \\mathrm{s}=25\\ \\mathrm{s}$。\n\n动能减少 $\\dfrac12\\times100\\times(24^2-9.0^2)\\ \\mathrm{J}=24750\\ \\mathrm{J}$，棒上焦耳热 $I^2rt=2250\\ \\mathrm{J}$。\n\n充入电池的电能为 $24750\\ \\mathrm{J}-2250\\ \\mathrm{J}=22500\\ \\mathrm{J}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.eddy",
+   "ph.ind.rod",
+   "ph.gen.info"
+  ],
+  "d": 5,
+  "pat": "线圈电流一周期内升降相等：$Ut_1=(U_0-U)t_2$；电流恒定时棒做匀减速运动",
+  "trap": "加在线圈上的是棒的路端电压 $45\\ \\mathrm{V}$，不是电动势 $48\\ \\mathrm{V}$"
+ },
+ {
+  "id": "gp-018",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）小夜灯中用一节 $1.5\\ \\mathrm{V}$ 的干电池点亮需要约 $3\\ \\mathrm{V}$ 才能发光的发光二极管（LED），电路如图所示。开关 S 由芯片控制高速通断，线圈 $L$ 的电阻和电池内阻不计，LED 两端电压低于 $3\\ \\mathrm{V}$ 时可认为不导通。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 20 320 145\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"39\" y1=\"96\" x2=\"61\" y2=\"96\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"104\" x2=\"56\" y2=\"104\" stroke=\"#1d2320\" stroke-width=\"3\"/><line x1=\"50\" y1=\"104\" x2=\"50\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"34\" y=\"105\" font-size=\"14\" text-anchor=\"end\" fill=\"#1d2320\" font-style=\"italic\">E</text><line x1=\"50\" y1=\"50\" x2=\"85\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><path d=\"M85 50a7 7 0 0 1 14 0a7 7 0 0 1 14 0a7 7 0 0 1 14 0a7 7 0 0 1 14 0\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"141\" y1=\"50\" x2=\"170\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"113\" y=\"37\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">L</text><circle cx=\"170\" cy=\"50\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"84\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"84\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"170\" cy=\"114\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"170\" y1=\"114\" x2=\"157\" y2=\"87\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"182\" y=\"104\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\">S</text><line x1=\"170\" y1=\"114\" x2=\"170\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"150\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"50\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"90\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"243,90 257,90 250,102\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"243\" y1=\"102\" x2=\"257\" y2=\"102\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"102\" x2=\"250\" y2=\"150\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"262\" y1=\"92\" x2=\"269\" y2=\"86.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"273,84 269.3,90.9 265.3,85.4\" fill=\"#1d2320\"/><line x1=\"264\" y1=\"101\" x2=\"271\" y2=\"95.9\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><polygon points=\"275,93 271.3,99.9 267.3,94.4\" fill=\"#1d2320\"/><text x=\"280\" y=\"112\" font-size=\"13\" text-anchor=\"start\" fill=\"#1d2320\">LED</text></svg>",
+  "choices": [
+   "S 闭合时，LED 不发光，线圈中的电流逐渐增大",
+   "S 断开瞬间，线圈中的电流反向，使 LED 正向导通",
+   "S 断开后若一直不闭合，LED 将持续发光",
+   "S 断开后 LED 发光时，线圈的自感电动势与电池电动势方向相同"
+  ],
+  "answer": [
+   0,
+   3
+  ],
+  "explain": "S 闭合时，LED 两端被 S 短接，电压为零，不发光；电池电压全加在线圈上，电流逐渐增大，线圈储存能量。\n\nS 断开时，线圈中的电流不能突变，方向不变、大小开始减小，自感电动势与原电流同向，也就与电池电动势同向，两者相加达到约 $3\\ \\mathrm{V}$，LED 导通发光。\n\n线圈的能量放完后，只剩 $1.5\\ \\mathrm{V}$，LED 熄灭，所以 S 必须不断通断。",
+  "m": [
+   "ph.ind.eddy",
+   "ph.cc.closed"
+  ],
+  "d": 3,
+  "pat": "闭合储能、断开时自感电动势与电源相加，低电压就能点亮高电压的灯",
+  "trap": "断电自感时线圈中的电流方向不变，变的是大小，不要当成反向"
+ },
+ {
+  "id": "gp-019",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "直线电机的简化模型如图所示（俯视）。水平面上有许多宽度均为 $L=0.50\\ \\mathrm{m}$ 的相邻区域，相邻区域的匀强磁场方向相反，磁感应强度大小均为 $B=1.0\\ \\mathrm{T}$，整个磁场以 $u=10\\ \\mathrm{m/s}$ 的速度水平向右匀速平移。质量 $m=2.0\\ \\mathrm{kg}$、电阻 $R=0.20\\ \\mathrm{\\Omega}$、边长也为 $L$ 的单匝正方形线框始终完全处于磁场中，左右两边与磁场边界平行，运动时受到的阻力恒为 $f=4.0\\ \\mathrm{N}$。$t=0$ 时线框由静止释放。不计线框的自感。",
+  "svg": "<svg viewBox=\"0 22 320 130\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M22 65L28 71M22 71L28 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M22 119L28 125M22 125L28 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 65L58 71M52 71L58 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 119L58 125M52 125L58 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"70\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"85\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"85\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"130\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M142 65L148 71M142 71L148 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M142 119L148 125M142 125L148 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 65L178 71M172 71L178 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 119L178 125M172 125L178 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"190\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"205\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"205\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"250\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M262 65L268 71M262 71L268 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M262 119L268 125M262 125L268 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 65L298 71M292 71L298 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 119L298 125M292 125L298 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"100\" y=\"72\" width=\"60\" height=\"46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"162\" y1=\"95\" x2=\"181\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"186,95 179,98.4 179,91.6\" fill=\"#1d2320\"/><text x=\"172\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><line x1=\"120\" y1=\"40\" x2=\"175\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"180,40 173,43.4 173,36.6\" fill=\"#1d2320\"/><text x=\"190\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">u</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 释放瞬间，线框的加速度大小为 ____ $\\mathrm{m/s^2}$",
+    "answer": "23",
+    "verify": "(2*1*0.5*(2*1*0.5*10/0.2)-4)/2",
+    "sol": "磁场以 $10\\ \\mathrm{m/s}$ 扫过线框，左右两边处在方向相反的磁场中，两个电动势相加：$E=2BLu=10\\ \\mathrm{V}$，$I=50\\ \\mathrm{A}$。\n\n两边安培力同向，$F=2BIL=50\\ \\mathrm{N}$。\n\n$a=\\dfrac{F-f}{m}=23\\ \\mathrm{m/s^2}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 线框匀速运动的速度大小为 ____ $\\mathrm{m/s}$",
+    "answer": "9.2",
+    "verify": "10-4*0.2/(4*0.25)",
+    "sol": "切割用相对速度：$E=2BL(u-v)$，$F=\\dfrac{4B^2L^2(u-v)}{R}=5.0(u-v)$（国际单位）。\n\n匀速：$5.0(u-v)=4.0$，$u-v=0.80\\ \\mathrm{m/s}$，$v=9.2\\ \\mathrm{m/s}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 线框匀速运动时，线框的热功率为 ____ $\\mathrm{W}$",
+    "answer": "3.2",
+    "verify": "0.8^2/0.2",
+    "sol": "$E=2BL(u-v)=0.80\\ \\mathrm{V}$，$P=\\dfrac{E^2}{R}=3.2\\ \\mathrm{W}$。\n\n验算：磁场提供 $Fu=40\\ \\mathrm{W}$，克服阻力 $fv=36.8\\ \\mathrm{W}$，差值正好是 $3.2\\ \\mathrm{W}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 线框匀速运动时，线框中电流变化的频率为 ____ $\\mathrm{Hz}$",
+    "answer": "0.8",
+    "verify": "0.8/(2*0.5)",
+    "sol": "磁场相对线框以 $0.80\\ \\mathrm{m/s}$ 移动，移过两个区域（$2L$）电流方向完成一次循环。\n\n$T=\\dfrac{2L}{u-v}=1.25\\ \\mathrm{s}$，$f'=0.80\\ \\mathrm{Hz}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) $t=4.0\\ \\mathrm{s}$ 时线框已匀速，$0\\sim4.0\\ \\mathrm{s}$ 内线框的位移大小为 ____ $\\mathrm{m}$（保留三位有效数字）",
+    "answer": "33.1",
+    "verify": "40-(4*4+2*9.2)/5",
+    "sig": 3,
+    "sol": "动量定理：$\\sum5.0(u-v)\\Delta t-ft=mv$，$\\sum(u-v)\\Delta t=ut-x$。\n\n$5.0(ut-x)=ft+mv=16+18.4$（国际单位），$ut-x=6.88\\ \\mathrm{m}$。\n\n$x=40\\ \\mathrm{m}-6.88\\ \\mathrm{m}\\approx33.1\\ \\mathrm{m}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.frame",
+   "ph.ind.charge",
+   "ph.ind.emf"
+  ],
+  "d": 5,
+  "pat": "电动势用相对速度 $2BL(u-v)$，冲量累加出 $ut-x$",
+  "trap": "左右两边都切割、磁场方向相反，电动势和安培力都要乘 2；动量仍用对地速度 $v$"
+ },
+ {
+  "id": "gp-020",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "磁悬浮列车启动和制动的原理可简化为如图所示的模型（俯视）。水平面上宽度均为 $L$ 的相邻区域内有方向相反的匀强磁场，磁感应强度大小均为 $B$，整个磁场可以沿水平方向平移。质量为 $m$、电阻为 $R$、边长为 $L$ 的单匝正方形线框始终完全处于磁场中，左右两边与磁场边界平行，运动时受到的阻力恒为 $f$，最大静摩擦力也为 $f$。$t=0$ 时线框静止，磁场从静止开始以加速度 $a$ 向右匀加速平移。不计线框的自感。",
+  "svg": "<svg viewBox=\"0 22 320 130\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M22 65L28 71M22 71L28 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M22 119L28 125M22 125L28 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 65L58 71M52 71L58 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 119L58 125M52 125L58 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"70\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"85\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"85\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"130\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M142 65L148 71M142 71L148 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M142 119L148 125M142 125L148 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 65L178 71M172 71L178 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 119L178 125M172 125L178 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"190\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"205\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"205\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"250\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M262 65L268 71M262 71L268 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M262 119L268 125M262 125L268 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 65L298 71M292 71L298 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 119L298 125M292 125L298 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"100\" y=\"72\" width=\"60\" height=\"46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"162\" y1=\"95\" x2=\"181\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"186,95 179,98.4 179,91.6\" fill=\"#1d2320\"/><text x=\"172\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><line x1=\"120\" y1=\"40\" x2=\"175\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"180,40 173,43.4 173,36.6\" fill=\"#1d2320\"/><text x=\"190\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">u</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 线框开始运动的时刻为 ____（用 $B$、$L$、$R$、$f$、$a$ 表示）",
+    "answer": "f*R/(4*B^2*L^2*a)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "R",
+     "m",
+     "f",
+     "a",
+     "v_{1}",
+     "t_{1}"
+    ],
+    "sol": "线框静止时，磁场速度 $u=at$，$E=2BLu$，安培力 $F=2BIL=\\dfrac{4B^2L^2at}{R}$。\n\n$F=f$ 时线框开始运动，$t_0=\\dfrac{fR}{4B^2L^2a}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 足够长时间后，磁场与线框的速度差恒定，这个速度差为 ____（用 $B$、$L$、$R$、$m$、$f$、$a$ 表示）",
+    "answer": "(m*a+f)*R/(4*B^2*L^2)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "R",
+     "m",
+     "f",
+     "a",
+     "v_{1}",
+     "t_{1}"
+    ],
+    "sol": "速度差 $u-v$ 恒定，说明线框的加速度也是 $a$。\n\n$\\dfrac{4B^2L^2(u-v)}{R}-f=ma$，$u-v=\\dfrac{(ma+f)R}{4B^2L^2}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 线框的速度为 $v_1$ 时，磁场突然停止平移并保持不动，此时线框加速度的大小为 ____（用 $B$、$L$、$R$、$m$、$f$、$v_1$ 表示）",
+    "answer": "(4*B^2*L^2*v_{1}/R+f)/m",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "R",
+     "m",
+     "f",
+     "a",
+     "v_{1}",
+     "t_{1}"
+    ],
+    "sol": "磁场不动，$u=0$，线框相对磁场以 $v_1$ 向右，安培力变为阻力，大小为 $\\dfrac{4B^2L^2v_1}{R}$。\n\n$a'=\\dfrac{1}{m}\\left(\\dfrac{4B^2L^2v_1}{R}+f\\right)$，方向向左。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 从磁场停止平移开始，经过时间 $t_1$ 线框停下，这段时间内线框的位移为 ____（用 $B$、$L$、$R$、$m$、$f$、$v_1$、$t_1$ 表示）",
+    "answer": "(m*v_{1}-f*t_{1})*R/(4*B^2*L^2)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "L",
+     "R",
+     "m",
+     "f",
+     "a",
+     "v_{1}",
+     "t_{1}"
+    ],
+    "sol": "动量定理：$-\\sum\\dfrac{4B^2L^2v}{R}\\Delta t-ft_1=0-mv_1$。\n\n$\\sum v\\Delta t=s$，$s=\\dfrac{(mv_1-ft_1)R}{4B^2L^2}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.frame",
+   "ph.ind.charge"
+  ],
+  "d": 5,
+  "pat": "安培力只由相对速度决定；稳定时线框与磁场加速度相同，速度差恒定",
+  "trap": "磁场加速时稳定状态不是两力平衡，安培力要比阻力大 $ma$"
+ },
+ {
+  "id": "gp-021",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）电磁驱动小车的底部固定一个边长 $L=0.50\\ \\mathrm{m}$、电阻 $R=0.50\\ \\mathrm{\\Omega}$ 的单匝正方形线框，如图所示（俯视）。宽度均为 $L$ 的相邻区域内磁场方向相反，磁感应强度大小均为 $B=1.0\\ \\mathrm{T}$，线框始终完全处于磁场中。小车（含线框）总质量 $m=0.50\\ \\mathrm{kg}$，不计一切阻力和自感。控制磁场平移的速度 $u$：前 $5\\ \\mathrm{s}$ 内，$u$ 始终比小车的速度 $v$ 大 $1.0\\ \\mathrm{m/s}$，小车由静止加速；之后 $u$ 始终比 $v$ 小 $1.0\\ \\mathrm{m/s}$，直到小车停下。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 22 320 130\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M22 65L28 71M22 71L28 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M22 119L28 125M22 125L28 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 65L58 71M52 71L58 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M52 119L58 125M52 125L58 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"70\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"85\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"85\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"115\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"130\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M142 65L148 71M142 71L148 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M142 119L148 125M142 125L148 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 65L178 71M172 71L178 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M172 119L178 125M172 125L178 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"190\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><circle cx=\"205\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"205\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"68\" r=\"1.8\" fill=\"#7b8580\"/><circle cx=\"235\" cy=\"122\" r=\"1.8\" fill=\"#7b8580\"/><rect x=\"250\" y=\"55\" width=\"60\" height=\"80\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/><path d=\"M262 65L268 71M262 71L268 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M262 119L268 125M262 125L268 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 65L298 71M292 71L298 65\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M292 119L298 125M292 125L298 119\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><rect x=\"100\" y=\"72\" width=\"60\" height=\"46\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"2.4\"/><line x1=\"162\" y1=\"95\" x2=\"181\" y2=\"95\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"186,95 179,98.4 179,91.6\" fill=\"#1d2320\"/><text x=\"172\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">v</text><line x1=\"120\" y1=\"40\" x2=\"175\" y2=\"40\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><polygon points=\"180,40 173,43.4 173,36.6\" fill=\"#1d2320\"/><text x=\"190\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">u</text></svg>",
+  "choices": [
+   "加速阶段，小车的加速度大小为 $4.0\\ \\mathrm{m/s^2}$",
+   "加速阶段，小车速度越大，线框中电流变化越频繁",
+   "加速和减速两个阶段，线框产生的焦耳热相等",
+   "加速阶段，磁场力对小车做功的功率保持不变"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "$E=2BL(u-v)$ 大小恒为 $1.0\\ \\mathrm{V}$，$I=2.0\\ \\mathrm{A}$，$F=2BIL=2.0\\ \\mathrm{N}$，$a=4.0\\ \\mathrm{m/s^2}$。\n\n电流变化的周期 $T=\\dfrac{2L}{|u-v|}=1.0\\ \\mathrm{s}$，只由相对速度决定，与小车速度无关。\n\n减速时 $|u-v|$ 不变，$F$ 等大反向，也用 $5\\ \\mathrm{s}$ 停下，热功率都是 $2.0\\ \\mathrm{W}$，焦耳热都是 $10\\ \\mathrm{J}$。\n\n磁场力的功率 $Fv$ 随 $v$ 增大而增大。",
+  "m": [
+   "ph.ind.frame",
+   "ph.ind.emf"
+  ],
+  "d": 4,
+  "pat": "电动势、安培力、频率、热功率都由 $u-v$ 决定，动能和做功由 $v$ 决定",
+  "trap": "把小车对地的速度当成切割速度，误以为车越快电流变化越频繁"
+ },
+ {
+  "id": "gp-022",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "圆盘发电机的原理如图所示。环形导体盘的内半径 $a=0.10\\ \\mathrm{m}$，外半径 $b=0.30\\ \\mathrm{m}$，厚度 $d=1.0\\ \\mathrm{mm}$，处在垂直盘面向里、$B=1.0\\ \\mathrm{T}$ 的匀强磁场中，以角速度 $\\omega=100\\ \\mathrm{rad/s}$ 沿图示方向匀速转动。盘用导电复合材料制成，距轴线 $r$ 处的电阻率 $\\rho=kr$，$k=\\pi\\times10^{-3}\\ \\mathrm{\\Omega}$。内、外缘各与电极良好接触，两电极间接电阻 $R=0.30\\ \\mathrm{\\Omega}$，盘中各处电流都沿半径方向，且关于圆心对称，其余电阻和一切摩擦不计。",
+  "svg": "<svg viewBox=\"0 0 320 212\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"120\" cy=\"112\" r=\"72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"112\" r=\"26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><path d=\"M147 67.7L153 73.7M147 73.7L153 67.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 58L123 64M117 64L123 58\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M87 67.7L93 73.7M87 73.7L93 67.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M68.5 93.2L74.5 99.2M68.5 99.2L74.5 93.2\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M68.5 124.8L74.5 130.8M68.5 130.8L74.5 124.8\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M87 150.3L93 156.3M87 156.3L93 150.3\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 160L123 166M117 166L123 160\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M147 150.3L153 156.3M147 156.3L153 150.3\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M160.5 41.9A81 81 0 0 0 79.5 41.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"76.9,43.4 84.6,34.7 88.2,41\" fill=\"#1d2320\"/><text x=\"120\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">ω</text><circle cx=\"146\" cy=\"112\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"192\" cy=\"112\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"192\" y1=\"112\" x2=\"270\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"112\" x2=\"270\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"264\" y=\"132\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"153\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"270\" y1=\"164\" x2=\"270\" y2=\"203\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"203\" x2=\"146\" y2=\"203\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"146\" y1=\"203\" x2=\"146\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/></svg>",
+  "parts": [
+   {
+    "type": "choice",
+    "stem": "(1) 关于电流方向，下列判断正确的是",
+    "choices": [
+     "外缘是电源正极，盘中电流由内缘流向外缘",
+     "内缘是电源正极，盘中电流由外缘流向内缘",
+     "外缘是电源正极，盘中电流由外缘流向内缘",
+     "内缘是电源正极，盘中电流由内缘流向外缘"
+    ],
+    "answer": 1,
+    "sol": "取盘最右侧的一条半径，它随盘向上运动，磁场向里，由右手定则，电流指向圆心，即由外缘流向内缘。\n\n盘是电源，电源内部电流由负极流向正极，所以内缘是正极。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 盘产生的电动势为 ____ $\\mathrm{V}$",
+    "answer": "4",
+    "verify": "0.5*100*(0.09-0.01)",
+    "sol": "把盘看成许多根沿半径的棒并联，电动势等于其中一根的电动势。\n\n$E=B(b-a)\\cdot\\dfrac{\\omega a+\\omega b}{2}=\\dfrac12B\\omega(b^2-a^2)=4.0\\ \\mathrm{V}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 盘在内、外缘之间的电阻为 ____ $\\mathrm{\\Omega}$",
+    "answer": "0.1",
+    "verify": "pi*1e-3*0.2/(2*pi*1e-3)",
+    "sol": "取半径 $r$、宽 $\\Delta r$ 的薄环，电流沿半径穿过它，长度为 $\\Delta r$，横截面积为 $2\\pi rd$。\n\n$\\Delta R=kr\\dfrac{\\Delta r}{2\\pi rd}=\\dfrac{k}{2\\pi d}\\Delta r$，与 $r$ 无关。各薄环串联，累加得 $R_{盘}=\\dfrac{k(b-a)}{2\\pi d}=0.10\\ \\mathrm{\\Omega}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 维持盘匀速转动，外力做功的功率为 ____ $\\mathrm{W}$",
+    "answer": "40",
+    "verify": "4^2/0.4",
+    "sol": "$I=\\dfrac{E}{R+R_{盘}}=\\dfrac{4.0}{0.40}\\ \\mathrm{A}=10\\ \\mathrm{A}$。\n\n外力的功率全部变成电功率，$P=EI=40\\ \\mathrm{W}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 盘上圆心角为 $0.10\\ \\mathrm{rad}$ 的一小块扇形区域受到的安培力大小为 ____ $\\mathrm{N}$（保留两位有效数字）",
+    "answer": "0.032",
+    "verify": "0.1/(2*pi)*10*0.2",
+    "sig": 2,
+    "sol": "电流均匀分布在 $2\\pi$ 圆心角内，这一小块的电流 $I'=\\dfrac{0.10}{2\\pi}I\\approx0.159\\ \\mathrm{A}$。\n\n它可看成长 $b-a$ 的棒，$F=BI'(b-a)\\approx0.032\\ \\mathrm{N}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.emf",
+   "ph.cc.closed",
+   "ph.gen.sym"
+  ],
+  "d": 4,
+  "pat": "电动势按一根半径算，电阻按同心薄环串联累加，再当成闭合电路",
+  "trap": "薄环的横截面积是 $2\\pi rd$，不是盘面面积；一小块扇形只分到 $\\dfrac{\\theta}{2\\pi}$ 的电流"
+ },
+ {
+  "id": "gp-023",
+  "src": "仿真题",
+  "type": "steps",
+  "stem": "某电磁制动盘可简化为如图所示的环形导体盘，外半径为 $b$，内半径 $a$ 可以在制造时选择。盘处在垂直盘面的匀强磁场中，磁感应强度为 $B$，以角速度 $\\omega$ 转动。为减轻质量，盘做成内厚外薄，距轴线 $r$ 处的厚度 $h=\\dfrac cr$（$c$ 为常量），材料的电阻率为 $\\rho$。内、外缘用电阻不计的导线短接，盘中各处电流都沿半径方向，且关于圆心对称。",
+  "svg": "<svg viewBox=\"0 0 320 205\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"108\" r=\"78\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"160\" cy=\"108\" r=\"26\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><path d=\"M188.7 61.3L194.7 67.3M188.7 67.3L194.7 61.3\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 51L163 57M157 57L163 51\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M125.3 61.3L131.3 67.3M125.3 67.3L131.3 61.3\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M105.6 121.7L111.6 127.7M105.6 127.7L111.6 121.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M125.3 148.7L131.3 154.7M125.3 154.7L131.3 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M157 159L163 165M157 165L163 159\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M188.7 148.7L194.7 154.7M188.7 154.7L194.7 148.7\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M116.5 32.7A87 87 0 0 1 203.5 32.7\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"206.1,34.2 194.8,31.8 198.4,25.5\" fill=\"#1d2320\"/><text x=\"160\" y=\"14\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">ω</text><circle cx=\"160\" cy=\"108\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"160\" y1=\"108\" x2=\"181.5\" y2=\"122.7\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><line x1=\"160\" y1=\"108\" x2=\"82\" y2=\"108\" stroke=\"#1d2320\" stroke-width=\"1.2\"/><text x=\"108\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">b</text><text x=\"172\" y=\"113\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">a</text></svg>",
+  "parts": [
+   {
+    "type": "fill",
+    "stem": "(1) 盘产生的电动势大小为 ____（用 $B$、$\\omega$、$a$、$b$ 表示）",
+    "answer": "B*ω*(b^2-a^2)/2",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "ω",
+     "a",
+     "b",
+     "c",
+     "ρ"
+    ],
+    "sol": "沿半径的一根棒，两端速度为 $\\omega a$、$\\omega b$，平均速度为 $\\dfrac{\\omega(a+b)}{2}$。\n\n$E=B(b-a)\\cdot\\dfrac{\\omega(a+b)}{2}=\\dfrac12B\\omega(b^2-a^2)$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(2) 盘在内、外缘之间的电阻为 ____（用 $\\rho$、$c$、$a$、$b$ 表示）",
+    "answer": "ρ*(b-a)/(2*pi*c)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "ω",
+     "a",
+     "b",
+     "c",
+     "ρ"
+    ],
+    "sol": "半径 $r$、宽 $\\Delta r$ 的薄环，横截面积为 $2\\pi rh=2\\pi c$，处处相同。\n\n$\\Delta R=\\dfrac{\\rho\\Delta r}{2\\pi c}$，各薄环串联，$R=\\dfrac{\\rho(b-a)}{2\\pi c}$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(3) 盘的发热功率为 ____（用 $B$、$\\omega$、$a$、$b$、$c$、$\\rho$ 表示）",
+    "answer": "pi*c*B^2*ω^2*(b-a)*(b+a)^2/(2*ρ)",
+    "answerKind": "expr",
+    "vars": [
+     "B",
+     "ω",
+     "a",
+     "b",
+     "c",
+     "ρ"
+    ],
+    "sol": "$P=\\dfrac{E^2}{R}=\\dfrac{B^2\\omega^2(b^2-a^2)^2}{4}\\cdot\\dfrac{2\\pi c}{\\rho(b-a)}=\\dfrac{\\pi cB^2\\omega^2}{2\\rho}(b-a)(b+a)^2$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(4) 要使发热功率最大，内半径应取 $a=$ ____（用 $b$ 表示）",
+    "answer": "b/3",
+    "answerKind": "expr",
+    "vars": [
+     "b",
+     "B",
+     "ω",
+     "c",
+     "ρ"
+    ],
+    "sol": "设 $y=(b-a)(b+a)^2$，求导 $y'=-(b+a)^2+2(b-a)(b+a)=(b+a)(b-3a)$，$y'=0$ 时 $a=\\dfrac b3$，且 $a$ 更小时 $y'>0$，更大时 $y'<0$，是最大值。\n\n也可用均值不等式：$2y=(2b-2a)(b+a)(b+a)$，三个因式之和 $4b$ 是定值，相等时积最大，$2b-2a=b+a$，$a=\\dfrac b3$。"
+   },
+   {
+    "type": "fill",
+    "stem": "(5) 发热功率最大时，盘受到的电磁制动力矩为 ____（用 $B$、$\\omega$、$b$、$c$、$\\rho$ 表示；力矩等于制动功率除以角速度）",
+    "answer": "16*pi*c*B^2*ω*b^3/(27*ρ)",
+    "answerKind": "expr",
+    "vars": [
+     "b",
+     "B",
+     "ω",
+     "c",
+     "ρ"
+    ],
+    "sol": "$a=\\dfrac b3$ 时，$(b-a)(b+a)^2=\\dfrac{2b}{3}\\cdot\\dfrac{16b^2}{9}=\\dfrac{32b^3}{27}$，$P_m=\\dfrac{16\\pi cB^2\\omega^2b^3}{27\\rho}$。\n\n制动消耗的机械功率等于发热功率，$M=\\dfrac{P_m}{\\omega}=\\dfrac{16\\pi cB^2\\omega b^3}{27\\rho}$。"
+   }
+  ],
+  "m": [
+   "ph.ind.emf",
+   "ph.gen.extreme",
+   "ph.gen.sym"
+  ],
+  "d": 5,
+  "pat": "薄环串联累加得电阻，把 $\\dfrac{E^2}{R}$ 写成 $a$ 的三次函数求极值",
+  "trap": "内半径变小，电动势变大，电阻也变大，不能只凭电动势最大就取 $a=0$"
+ },
+ {
+  "id": "gp-024",
+  "src": "仿真题",
+  "type": "multi",
+  "stem": "（多选）如图所示，内半径为 $a$、外半径为 $3a$ 的环形导体盘厚度均匀，处在垂直盘面向里的匀强磁场中，磁感应强度为 $B$，绕中心轴以角速度 $\\omega$ 顺时针匀速转动。内、外缘通过电极与电阻 $R$ 相连，盘中电流都沿半径方向。盘的材料在距轴线 $r$ 处的电阻率与 $r$ 成正比，盘的总电阻远小于 $R$，可忽略对电流的影响。下列说法正确的是",
+  "svg": "<svg viewBox=\"0 0 320 212\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"120\" cy=\"112\" r=\"72\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><circle cx=\"120\" cy=\"112\" r=\"24\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.8\"/><path d=\"M146.4 68.5L152.4 74.5M146.4 74.5L152.4 68.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 59L123 65M117 65L123 59\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M87.6 68.5L93.6 74.5M87.6 74.5L93.6 68.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M69.4 93.5L75.4 99.5M69.4 99.5L75.4 93.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M69.4 124.5L75.4 130.5M69.4 130.5L75.4 124.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M87.6 149.5L93.6 155.5M87.6 155.5L93.6 149.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M117 159L123 165M117 165L123 159\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M146.4 149.5L152.4 155.5M146.4 155.5L152.4 149.5\" stroke=\"#7b8580\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M79.5 41.9A81 81 0 0 1 160.5 41.9\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.4\"/><polygon points=\"163.1,43.4 151.8,41 155.4,34.7\" fill=\"#1d2320\"/><text x=\"120\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d2320\" font-style=\"italic\">ω</text><circle cx=\"144\" cy=\"112\" r=\"2.6\" fill=\"#1d2320\"/><circle cx=\"192\" cy=\"112\" r=\"2.6\" fill=\"#1d2320\"/><line x1=\"192\" y1=\"112\" x2=\"270\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"112\" x2=\"270\" y2=\"132\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><rect x=\"264\" y=\"132\" width=\"12\" height=\"32\" fill=\"none\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><text x=\"284\" y=\"153\" font-size=\"14\" text-anchor=\"start\" fill=\"#1d2320\" font-style=\"italic\">R</text><line x1=\"270\" y1=\"164\" x2=\"270\" y2=\"203\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"270\" y1=\"203\" x2=\"144\" y2=\"203\" stroke=\"#1d2320\" stroke-width=\"1.6\"/><line x1=\"144\" y1=\"203\" x2=\"144\" y2=\"112\" stroke=\"#1d2320\" stroke-width=\"1.6\" stroke-dasharray=\"5 3\"/></svg>",
+  "choices": [
+   "外缘的电势高于内缘的电势",
+   "盘产生的电动势为 $2B\\omega a^2$",
+   "从 $a$ 到 $2a$ 与从 $2a$ 到 $3a$ 两部分，产生的电动势之比为 $3:5$",
+   "从 $a$ 到 $2a$ 与从 $2a$ 到 $3a$ 两部分，发热功率之比为 $5:3$"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "explain": "取最右侧的半径，它随盘向下运动，磁场向里，由右手定则，盘中电流由内缘流向外缘，外缘是正极，电势高。\n\n$E=\\dfrac12B\\omega[(3a)^2-a^2]=4B\\omega a^2$。\n\n两部分电动势之比为 $(4-1):(9-4)=3:5$。\n\n宽 $\\Delta r$ 的薄环电阻 $\\dfrac{kr\\Delta r}{2\\pi rd}$ 与 $r$ 无关，两部分宽度相同，电阻相等；两部分串联，电流相同，发热功率之比为 $1:1$。",
+  "m": [
+   "ph.ind.emf",
+   "ph.ind.lenz"
+  ],
+  "d": 4,
+  "pat": "电动势看 $r_2^2-r_1^2$，电阻看薄环累加，两部分串联",
+  "trap": "电动势要用半径的平方差，$\\dfrac12B\\omega(3a-a)^2$ 是错的；电阻相等不代表电动势相等"
+ }
+]

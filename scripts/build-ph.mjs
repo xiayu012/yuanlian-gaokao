@@ -81,7 +81,7 @@ for (const f of list('bank')) for (const q of read(path.join(src, 'bank', f))) {
   const [k, no] = q.id.split('-'), n = +no + 1, b = String(Math.floor((n - 1) / 25)).padStart(2, '0'), id = `ph-${k}${b}`;
   const P = packs[id] || (packs[id] = { id, title: '高考模考题', year: q.year || null, qs: [] });
   const o = clean(q);
-  const label = k === 'ob' ? '高考模考题' : String(q.src || '').replace(/^(\d{4})\s*年?\s*(.*)$/, '$1年$2').replace(/(课标)(Ⅰ|Ⅱ|Ⅲ)$/, '$1$2卷');
+  const label = k === "ob" ? "高考模考题" : String(q.src || '').replace(/^(\d{4})\s*年?\s*(.*)$/, '$1年$2').replace(/(课标)(Ⅰ|Ⅱ|Ⅲ)$/, '$1$2卷');
   o.src = label; o.year = +(label.match(/^\d{4}/) || [])[0] || 0;
   o.pts = o.pts || (o.type === 'steps' ? Math.min(16, Math.max(6, 4 * o.parts.length)) : 6);
   P.qs.push({ q: n, ...o });

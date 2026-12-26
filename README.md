@@ -12,7 +12,7 @@
 
 ## 四科
 - 数学（上面说的都是数学）、英语（背词、阅读、听力、题型）、语文（默写、字词、现代文、真题）、物理，排在同一条“继续”里轮流出。
-- 物理：八年级起。和数学用同一套引擎，单独一份进度（`st.ph`）；49 个单元、197 个知识点、60 节题型课在 `content/ph/units/`，规范见 `content/ph/PH_SPEC.md`；真题在 `content/ph/bank/`（散题）和 `content/ph/papers/`（整卷），来源和许可见 `content/ph/SOURCES.md`。高中可以选“我不考物理”。
+- 物理：八年级起。和数学用同一套引擎，单独一份进度（`st.ph`）；49 个单元、198 个知识点、60 节题型课在 `content/ph/units/`，规范见 `content/ph/PH_SPEC.md`；真题在 `content/ph/bank/`（散题）和 `content/ph/papers/`（整卷），来源和许可见 `content/ph/SOURCES.md`。高中可以选“我不考物理”。
 - 物理判分 `src/lib/phys.mjs`：数值带容差（有效数字、范围），式子按代数等价；排课 `src/lib/ph.mjs`；构建 `scripts/build-ph.mjs`；校验 `scripts/validate_ph.mjs`，键盘体检 `scripts/audit_ph.mjs`，模拟学生 `scripts/sim_ph.mjs`。
 
 ## 内容
