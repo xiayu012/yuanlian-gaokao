@@ -84,7 +84,7 @@ export default function Go() {
     case 'phase':
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
     case 'drill':
-      return <><div className="tag">{cur.why === 'redo' ? '错型重做' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={ph ? phReal : real} onDone={done} /></>;
+      return <><div className="tag">{cur.why === 'redo' ? '错型重做' : ph ? '题型练习' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={ph ? phReal : real} onDone={done} /></>;
     case 'entest':
       return <EnTest key={k} W={en.W} onDone={done} />;
     case 'enwords':
