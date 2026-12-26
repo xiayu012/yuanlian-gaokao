@@ -148,7 +148,7 @@ export default function Projectile({ p }) {
             <Arrow x1={px} y1={py} x2={px + o.vx * sv} y2={py} color={K.warm} w={2.2} />
             <Arrow x1={px} y1={py} x2={px} y2={py - vy * sv} color={K.blue} w={2.2} />
             {lab && o.vx > 0 && <Arrow x1={px} y1={py} x2={px + o.vx * sv} y2={py - vy * sv} color={K.ink} w={2.4} />}
-            {o.vx * sv > 8 && <Tx x={px + o.vx * sv + 5} y={py + (vy > 0 ? 14 : lab ? -5 : 1)} a="start" c={K.warm} b>v<Sub s="x" /></Tx>}
+            {o.vx * sv > 8 && <Tx x={px + o.vx * sv + 5} y={py + (vy > 0 ? (py > base - 24 ? -6 : 14) : lab ? -5 : 1)} a="start" c={K.warm} b>v<Sub s="x" /></Tx>}
             {lab && <Tx x={px - 7} y={py - vy * sv + (vy > 0 ? 8 : 0)} a="end" c={K.blue} b>v<Sub s="y" /></Tx>}
             {lab && o.vx > 0 && <Tx x={px + o.vx * sv + 6} y={py - vy * sv + (vy > 0 ? 2 : 8)} a="start" b>v</Tx>}
           </g>

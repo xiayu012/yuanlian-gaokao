@@ -41,7 +41,7 @@ export default function Ac({ p = {} }) {
   );
   // 波形图
   const gl = 36, gr = 322, gm = 234, A = 52, GX = q => gl + (q / 2) * (gr - gl), pts = f => { const o = []; for (let i = 0; i <= 96; i++) o.push(`${GX(i / 48).toFixed(1)},${(gm - A * f(2 * Math.PI * (i / 48))).toFixed(1)}`); return o.join(' '); };
-  const eff = show.includes('eff'), flux = show.includes('flux'), Ee = Em / Math.SQRT2;
+  const eff = show.includes('eff'), flux = show.includes('flux') && !p?.basic, Ee = Em / Math.SQRT2;
   const q4 = n * 4, on4 = Math.abs(q4 - Math.round(q4)) < 1e-6;
   const why = sn === 0 ? '中性面：Φ 最大，变化率为 0，e = 0，电流换向'
     : cs === 0 ? '线圈平面和磁感线平行：Φ = 0，变化最快，|e| 最大' : sn * cs > 0 ? '离开中性面：|Φ| 减小，变化越来越快，|e| 增大' : '转向中性面：|Φ| 增大，变化越来越慢，|e| 减小';
@@ -69,13 +69,13 @@ export default function Ac({ p = {} }) {
         {flux && <circle cx={GX(n)} cy={gm - A * cs} r={5} fill={K.blue} stroke="#fff" strokeWidth={2} />}
         <circle cx={GX(n)} cy={gm - A * sn} r={6} fill={K.warm} stroke="#fff" strokeWidth={2} />
         {[1, 2, 3, 4].map(i => <T key={i} x={GX(i / 2)} y={gm + A + 16} s={13} c={K.mute} b={400}>{FR[i * 2]}</T>)}
-        <T x={gl - 5} y={gm - A + 5} a="end" s={13} c={K.mute} b={400}>Em</T><T x={gl - 5} y={gm + A + 5} a="end" s={13} c={K.mute} b={400}>−Em</T><T x={gl - 6} y={gm + 5} a="end" s={13} c={K.mute} b={400}>0</T>
+        <T x={gl - 5} y={gm - A + 5} a="end" s={13} c={K.mute} b={400}>{p?.basic ? sg(Em) : 'Em'}</T><T x={gl - 5} y={gm + A + 5} a="end" s={13} c={K.mute} b={400}>{p?.basic ? '−' + sg(Em) : '−Em'}</T><T x={gl - 6} y={gm + 5} a="end" s={13} c={K.mute} b={400}>0</T>
         <T x={gl + 6} y={168} a="start" s={13} c={K.warm}>{p?.basic ? '电压' : 'e（实线）'}</T>{flux && <T x={gl + 76} y={168} a="start" s={13} c={K.blue}>Φ（虚线）</T>}
         {eff && <T x={gr + 8} y={168} a="end" s={13} c={K.acc}>有效值 {sg(Ee)} V</T>}
         <T x={W - 4} y={gm - 7} a="end" s={13} c={K.mute}>t</T>
-        <T x={W / 2} y={318} s={13} c={K.mute} b={400}>Em = {sg(Em)} V，T = {sg(TT)} s，f = {sg(1 / TT)} Hz</T>
+        <T x={W / 2} y={318} s={13} c={K.mute} b={400}>{p?.basic ? `每 ${sg(TT)} s 转一圈，频率 ${sg(1 / TT)} Hz` : `Em = ${sg(Em)} V，T = ${sg(TT)} s，f = ${sg(1 / TT)} Hz`}</T>
       </Svg>
-      <Readout>t = {on4 && Math.round(q4) > 0 ? `${FR[Math.round(q4)]} = ` : ''}{sg(n * TT)} s，e = {sg(e)} V</Readout>
+      <Readout>t = {on4 && Math.round(q4) > 0 ? `${FR[Math.round(q4)]} = ` : ''}{sg(n * TT)} s，{p?.basic ? '电压' : 'e ='} {sg(e)} V</Readout>
       {p?.basic ? <Note>{sn === 0 ? '导线顺着磁感线动，不切割，电压为 0' : cs === 0 ? '导线垂直切割磁感线，电压最大' : '每转半圈，电压的方向变一次'}</Note> : <Note>{why}</Note>}
       {eff && <Note>有效值 E = Em/√2 = {sg(Ee)} V（按发热效果等效）</Note>}
       <Slider label="时间" value={n} min={0} max={2} step={1 / NP} onChange={q => { setRun(false); setN(Math.round(q * NP) / NP); }} show={() => `转过 ${Math.round(n * 360)}°`} />

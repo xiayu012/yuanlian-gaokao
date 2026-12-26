@@ -214,13 +214,13 @@ export default function Motion({ p }) {
       {B ? (
         <>
           <Readout>{gapText}</Readout>
-          <Note>甲 {fx(na.v)} m/s，乙 {fx(nb.v)} m/s；两线之间的面积 = 位移之差</Note>
-          <Note>{events.join('；')}</Note>
+          <Note>甲 {fx(na.v)} m/s，乙 {fx(nb.v)} m/s{PV && !p?.basic ? '；两线之间的面积 = 位移之差' : ''}</Note>
+          {!p?.basic && <Note>{events.join('；')}</Note>}
         </>
       ) : (
         <>
-          <Readout>v = {fx(na.v)} m/s，位移 {fx(dx)} m</Readout>
-          <Note>{cross ? `两块面积 ${fx(Math.abs(up))}、${fx(Math.abs(dn))} m：相减得位移，相加得路程` : '阴影面积 = 位移'}{dots.length && !cross ? `；每隔 ${fmt(dt, 3)} s 一个点` : ''}</Note>
+          <Readout>v = {fx(na.v)} m/s，{p?.basic ? '路程' : '位移'} {fx(dx)} m</Readout>
+          <Note>{p?.basic ? (t > 0.01 ? `从开始到现在的平均速度 ${fx(dx / t)} m/s` : '点播放，或拖动时间') : !PV ? '' : cross ? `两块面积 ${fx(Math.abs(up))}、${fx(Math.abs(dn))} m：相减得位移，相加得路程` : '阴影面积 = 位移'}{dots.length && !cross ? `；每隔 ${fmt(dt, 3)} s 一个点` : ''}</Note>
         </>
       )}
       <Play c={c} />

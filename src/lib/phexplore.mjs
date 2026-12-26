@@ -1,6 +1,6 @@
 // 物理互动图的种类和允许的参数（内容作者看 content/ph/PH_SPEC.md 第四节）。组件在 src/components/explore/ph/
 export const PH_EXPLORE_PARAMS = {
-  motion: ['x0', 'v0', 'a', 'T', 'show', 'b'],
+  motion: ['basic', 'x0', 'v0', 'a', 'T', 'show', 'b'],
   forces: ['basic', 'vel', 'F1', 'F2', 'show'],
   incline: ['deg', 'm', 'mu', 'F', 'show'],
   board: ['mode', 'm', 'M', 'mu1', 'mu2', 'v0', 'v', 'L', 'deg'],
