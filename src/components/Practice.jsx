@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Rich, { renderRich } from './Rich';
 import { countBlanks, buildStem } from './blanks';
+import { longStem, physKey } from '@/lib/phys.mjs';
 import Keypad, { revealAboveKeypad } from './Keypad';
 import { BottomBar, Loading } from './ui';
 import { WIDGETS, checkWidget } from '@/components/widgets';
@@ -76,7 +77,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const kpKeys = useMemo(() => { const k = item.keys || []; return oneSet && !k.includes(',') ? [...k, ','] : k; }, [item, oneSet]);
   const [active, setActive] = useState(0);
   // 填空题直接弹出键盘，省一次点击；题目带图时先不弹，免得键盘盖住图（点空格再弹）
-  const [kp, setKp] = useState(() => isFill && !disabled && !item.svg && !/!\[[^\]]*\]\(|<svg/.test(item.stem || '') && !(item.ph && String(item.stem || '').length > 140));
+  const [kp, setKp] = useState(() => isFill && !disabled && !item.svg && !/!\[[^\]]*\]\(|<svg/.test(item.stem || '') && !(item.ph && longStem(item.stem)));
   const [sel, setSel] = useState(null);
   const [multi, setMulti] = useState([]);
   const [res, setRes] = useState(null);
@@ -162,7 +163,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
   const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!(slots[i] || '').trim() && i !== active) return i; } return -1; };
   const okLabel = n > 1 && nextEmpty() >= 0 ? '下一个' : '确定';
   const ok = () => { const e = nextEmpty(); if (n > 1 && e >= 0) setActive(e); else submit(); };
-  const type = s => setSlots(a => a.map((x, i) => (i === active ? (x + s).slice(0, item.ph ? 160 : 40) : x)));
+  const type = s => setSlots(a => a.map((x, i) => (i === active ? item.ph ? (x + physKey(s)).slice(0, 160) : (x + s).slice(0, 40) : x)));
   const back = () => setSlots(a => a.map((x, i) => (i === active ? itemBack(item, x) : x)));
 
   // 电脑上可以直接用键盘输入，回车提交；答完后回车继续

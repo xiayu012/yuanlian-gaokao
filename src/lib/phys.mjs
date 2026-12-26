@@ -77,8 +77,12 @@ export function parse(s, { partial = false } = {}) {
       if (peek('(')) a = atom();
       else { // sinθ、sin2θ、sin37：数字后面可以再跟一个字母
         if (!starts()) a = hole();
-        else if (T[p].t === 'n') { a = atom(); if (T[p]?.t === 'v') a = { k: 'j', xs: [a, atom()] }; }
-        else a = atom();
+        else if (T[p].t === 'n' || T[p].v === 'ω') { // sin2θ、sin37°·L、cosωt、sin100πt：角只吃到该停的地方
+          const xs = [atom()];
+          while (T[p]?.t === 'n' || (T[p]?.t === 'v' && T[p].v === 'ω')) xs.push(atom());
+          if (T[p]?.t === 'v' && (ANGLE.test(T[p].v) || (T[p].v === 't' && xs.some(x => x.v === 'ω' || x.s === 'π')))) xs.push(atom());
+          a = xs.length > 1 ? { k: 'j', xs } : xs[0];
+        } else a = atom();
       }
       return { k: 'f', f: t.v, a, pw };
     }
@@ -196,9 +200,16 @@ export function physTex(s) {
   try { return texNode(parse(normInput(t).replace(/^$/, t), { partial: true })); }
   catch { return t.replace(/\*/g, '\\times ').replace(/\^$/, '^{\\square}').replace(/[αβγδεηθλμνρσφωΔΦΩ]/g, c => GREEK_TEX[c] + ' ').replace(/[#%&~]/g, ''); }
 }
+// 式子答案写成课本的样子：m*g*sin(θ) → mg sinθ；改写后意思变了就用原样
+export function prettyExpr(x) {
+  const y = String(x).replace(/(sin|cos|tan)\(([αβγθφ](?:_\{[^{}]*\})?)\)\^(\d)/g, '$1^$3$2').replace(/(sin|cos|tan)(\^\d)?\(([αβγθφ](?:_\{[^{}]*\})?)\)/g, '$1$2$3')
+    .replace(/\*(?=[A-Za-zα-ωΔΦΩ(√])/g, '');
+  if (y === String(x)) return y;
+  try { const vs = [...varsOf(parse(normInput(x)))]; return vs.length && sameExpr(y, String(x), vs) ? y : String(x); } catch { return String(x); }
+}
 // 标准答案怎么显示：分数能化成有限小数就写小数
 export function physAnswer(item) {
-  const f = x => { const m = String(x).match(/^(-?\d+)\/(\d+)$/); if (m) { let d = +m[2]; while (d % 2 === 0) d /= 2; while (d % 5 === 0) d /= 5; if (d === 1) return String(+(+m[1] / +m[2]).toPrecision(6)); if (+m[2] > 50) return String(+(+m[1] / +m[2]).toPrecision(3)); } return String(x); };
+  const f = x => { if (/[A-Za-zα-ωΔΦΩ]/.test(String(x).replace(/pi/g, ''))) return prettyExpr(x); const m = String(x).match(/^(-?\d+)\/(\d+)$/); if (m) { let d = +m[2]; while (d % 2 === 0) d /= 2; while (d % 5 === 0) d /= 5; if (d === 1) return String(+(+m[1] / +m[2]).toPrecision(6)); if (+m[2] > 50) return String(+(+m[1] / +m[2]).toPrecision(3)); } return String(x); };
   return (Array.isArray(item.answer) ? item.answer : split(item.answer)).map(f).join(',');
 }
 
@@ -212,3 +223,9 @@ export function physKeys(item, grade = 10) {
 }
 export const PHYS_BACK = /(\*10\^|ln\(|sin|cos|tan|[A-Za-zα-ωΔΦΩ]_\{[^{}]*\}'?|.)$/u;
 export const keyHtml = k => String(k).replace(/_\{([^}]*)\}/g, '<sub>$1</sub>');
+
+// 题干看上去长不长（公式按几个字算）：长题不自动弹键盘，免得盖住题
+export const longStem = s => String(s || '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/\$[^$]*\$/g, 'xxxx').length > 140;
+
+// 按键打进答案里的内容：物理里 sin 后面直接跟角（sinθcosθ），不自动带括号，免得后面的都被括进去
+export const physKey = k => String(k).replace(/^(sin|cos|tan)\($/, '$1');

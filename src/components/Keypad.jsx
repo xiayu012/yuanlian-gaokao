@@ -21,6 +21,7 @@ export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel =
   // 额外键分几行排，每行一样多（最多 7 个一行），不会剩一个键独占一行
   const rows = Math.ceil(extra.length / 7) || 1;
   const cols = Math.ceil(extra.length / rows);
+  const ph = keys.includes('×10ⁿ'); // 物理键盘：字母用公式里的斜体，l 不会看成 1
   const press = k => onKey(INSERT[k] ?? k);
   // 记下键盘实际高度，页面底部留出同样的空，答题框就不会被键盘挡住
   const ref = useRef(null);
@@ -34,7 +35,7 @@ export default function Keypad({ open, keys = [], onKey, onBack, onOk, okLabel =
   }, [open, keys.length]);
   // 普通函数（不是组件），按键不会每次重新挂载，连点不会丢
   const K = (k, cls = '') => (
-    <button key={k} type="button" className={`key ${cls}`} onPointerDown={e => e.preventDefault()} onClick={() => press(k)}>{LABEL[k] || (k.includes('_{') ? <i className="kv" dangerouslySetInnerHTML={{ __html: keyHtml(k) }} /> : k === '×10ⁿ' ? <span className="k10">×10ⁿ</span> : k)}</button>
+    <button key={k} type="button" className={`key ${cls}`} onPointerDown={e => e.preventDefault()} onClick={() => press(k)}>{LABEL[k] || (k.includes('_{') ? <i className="kv" dangerouslySetInnerHTML={{ __html: keyHtml(k) }} /> : k === '×10ⁿ' ? <span className="k10">×10ⁿ</span> : ph && /^[A-Za-zα-ωΔΦΩ]'?$/.test(k) && k !== 'π' ? <i className="kv">{k}</i> : k)}</button>
   );
   return (
     <div ref={ref} className={`kp ${open ? 'open' : ''}`} aria-hidden={!open}>

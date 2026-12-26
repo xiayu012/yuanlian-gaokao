@@ -517,7 +517,7 @@ body.hs .fb-mark { font-size: 40px; }
 .zh-notes.rd { border-top: 1px solid var(--line); padding-top: 10px; margin-bottom: 10px; }
 
 /* 物理：键盘上的带下标字母、×10ⁿ；大题小问里的行内空格；例题带的图 */
-.key .kv { font-style: normal; } .key .kv sub { font-size: .62em; line-height: 0; }
+.key .kv { font-family: KaTeX_Math, 'Times New Roman', serif; font-style: italic; font-size: 1.1em; } .key .kv sub { font-family: KaTeX_Main, 'Times New Roman', serif; font-style: normal; font-size: .66em; line-height: 0; }
 .key .k10 { font-size: 17px; letter-spacing: -.5px; }
 .stem-ph { line-height: 1.9; overflow-wrap: anywhere; } .stem-ph p { margin: 0 0 6px; } .stem-ph img { max-width: 100%; height: auto; }
 .stem-ph .slots-row { justify-content: flex-start; margin: 10px 0 4px; font-size: 22px; }

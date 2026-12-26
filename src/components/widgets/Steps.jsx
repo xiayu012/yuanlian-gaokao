@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Keypad, { revealAboveKeypad } from '../Keypad';
 import { itemKeys, sortKeys, valueHtml, completeGroups, slotCount, physHtml, itemBack } from '@/lib/mathinput';
-import { physKeys } from '@/lib/phys.mjs';
+import { physKeys, longStem, physKey } from '@/lib/phys.mjs';
 import { buildStem, countBlanks } from '../blanks';
 import s from './widgets.module.css';
 import Rich from '../Rich';
@@ -72,7 +72,7 @@ function PartFillPh({ p, keys, quiet, onDone }) {
   const full = vals.every(v => v.trim());
   const nextEmpty = () => { for (let j = 1; j <= n; j++) { const i = (active + j) % n; if (!vals[i].trim() && i !== active) return i; } return -1; };
   const go = () => { if (full) { setOpen(false); onDone(vals.map(v => v.trim()).join(',')); return; } const e = vals[active].trim() ? nextEmpty() : active; setActive(e < 0 ? active : e); setOpen(true); };
-  const type = k => setVals(a => a.map((x, i) => (i === active ? (x + k).slice(0, 160) : x)));
+  const type = k => setVals(a => a.map((x, i) => (i === active ? (x + physKey(k)).slice(0, 160) : x)));
   const back = () => setVals(a => a.map((x, i) => (i === active ? itemBack(p, x) : x)));
   useEffect(() => {
     document.body.classList.toggle('kp-open', open);
@@ -221,7 +221,7 @@ function StepsInner({ q, disabled, onSubmit, value, solution }) {
         <div className={s.part} key={idx}>
           {parts[idx].stem && !(parts[idx].ph && (!parts[idx].type || parts[idx].type === 'fill')) && <div className={s.pstem}><Rich text={parts[idx].stem} /></div>}
           {parts[idx].svg && <div className={s.dsvg} dangerouslySetInnerHTML={{ __html: parts[idx].svg }} />}
-          <PartInput p={parts[idx]} keys={keys} quiet={(idx === 0 && (!!q.svg || /!\[/.test(q.stem || '') || (q.ph && String(q.stem || '').length > 140))) || /!\[/.test(parts[idx].stem || '')} onDone={commit} />
+          <PartInput p={parts[idx]} keys={keys} quiet={(idx === 0 && (!!q.svg || /!\[/.test(q.stem || '') || (q.ph && longStem(q.stem)))) || /!\[/.test(parts[idx].stem || '')} onDone={commit} />
         </div>
       )}
     </div>
