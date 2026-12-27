@@ -122,6 +122,8 @@ export function nextProbe(st, c, nodes, trees) {
   if (!top) return { found: WHOLE, P };
   if (P[top] >= SURE) return { found: top, P };
   if (rest >= SURE) return { found: WHOLE, P };
+  // 每一步都答对过、一道没错：不用再问，差的不在单独哪一步
+  if (!globalThis.NOEARLY && !c.ask.some(a => a[2] !== 1) && nodes.every(n => n.of || n.w < 0.3 || c.ask.some(a => a[0] === n.k))) return { found: WHOLE, P };
   if (c.ask.length >= MAX_ASK) return { found: end(), P };
   let best = null;
   for (const n of nodes) {

@@ -14,6 +14,7 @@ const Q = id => { const [s, n] = id.split('#'); return paper(s).qs.find(q => q.q
 const exam = new Set(real.papers.filter(p => p.exam).map(p => p.s));
 const refs = {}; for (const m of real.weak) refs[m] = rj(`zhenti/m/${m}.json`);
 globalThis.NOORIG = +process.env.NOORIG;
+globalThis.NOEARLY = +process.env.NOEARLY;
 let seed = 7; const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
 const pick = a => a[Math.floor(rnd() * a.length)];
 const N = +process.argv[2] || 1500;
