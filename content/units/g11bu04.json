@@ -195,11 +195,11 @@
         {
           "id": "q5",
           "type": "fill",
-          "stem": "（接上题）$\\hat a=$ ____",
+          "stem": "一组数据 $x:1,2,3,4,5$；$y:2,3,5,6,9$，用最小二乘法求得经验回归方程 $\\hat y=\\hat bx+\\hat a$，则 $\\hat a=$ ____",
           "answer": "-1/10",
           "answerKind": "number",
           "verify": "Rational(sum([2,3,5,6,9]),len([2,3,5,6,9]))-((lambda X,Y: (lambda mx,my: sum((p-mx)*(q-my) for p,q in zip(X,Y))/sum((p-mx)**2 for p in X))(Rational(sum(X),len(X)),Rational(sum(Y),len(Y))))([1,2,3,4,5],[2,3,5,6,9]))*Rational(sum([1,2,3,4,5]),len([1,2,3,4,5]))",
-          "explain": "$\\hat a=\\bar y-\\hat b\\bar x=5-1.7\\times3=-0.1$。",
+          "explain": "先算 $\\hat b=1.7$，再算 $\\hat a=\\bar y-\\hat b\\bar x=5-1.7\\times3=-0.1$。",
           "difficulty": 2
         },
         {
@@ -411,7 +411,7 @@
         {
           "id": "q5",
           "type": "choice",
-          "stem": "（接上题）$\\chi^2\\approx4.762$，已知 $x_{0.05}=3.841$，$x_{0.01}=6.635$，下列结论正确的是",
+          "stem": "由一个 $2\\times2$ 列联表算得 $\\chi^2\\approx4.762$，已知 $x_{0.05}=3.841$，$x_{0.01}=6.635$，下列结论正确的是",
           "choices": [
             "在 $\\alpha=0.01$ 的水平下认为两变量有关联",
             "在 $\\alpha=0.05$ 的水平下认为两变量有关联，在 $\\alpha=0.01$ 的水平下不能这样推断",
