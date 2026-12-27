@@ -1,0 +1,442 @@
+{
+ "mid": "con.parab-focal",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "从方程读出 p、焦点和准线",
+   "core": 1,
+   "pid": "g11au03p04",
+   "teach": "$y^2=2px$ 里，焦点 $\\left(\\frac p2,0\\right)$，准线 $x=-\\frac p2$，两个都是 $\\frac p2$，也就是 $x$ 前面的系数除以 4。比如 $y^2=6x$：$6\\div4=\\frac32$，焦点 $\\left(\\frac32,0\\right)$，准线 $x=-\\frac32$。焦点到准线隔着两段 $\\frac p2$，正好是 $p=3$。写之前先问自己：要的是 $p$ 还是 $\\frac p2$？",
+   "q": [
+    {
+     "ref": "g11au03p04/q1"
+    },
+    {
+     "stem": "抛物线 $y^2=10x$ 的准线方程为 $x=$ ____",
+     "answer": "-5/2",
+     "answerKind": "number",
+     "verify": "-S(10)/4",
+     "explain": "$10\\div4=\\frac52$，准线在左边，$x=-\\frac52$。"
+    },
+    {
+     "stem": "抛物线 $y^2=2px$（$p>0$）的焦点为 $(3,0)$，则 $p=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(p/2-3,p)",
+     "explain": "$\\frac p2=3$，$p=6$。"
+    },
+    {
+     "stem": "抛物线 $y^2=14x$ 的焦点到准线的距离为 ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "S(14)/4-(-S(14)/4)",
+     "explain": "焦点到准线的距离是 $p$，$2p=14$，$p=7$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "把到焦点的距离换成到准线的距离",
+   "core": 1,
+   "pid": "g11au03p04",
+   "teach": "抛物线上的点到焦点的距离，等于它到准线的距离，也就是 $|PF|=x_0+\\frac p2$，只要横坐标，不用套两点距离公式。比如 $y^2=4x$，$\\frac p2=1$，$|PF|=6$ 时 $x_0+1=6$，$x_0=5$。题目里只要出现“到焦点的距离”，第一反应就是换到准线去。",
+   "q": [
+    {
+     "ref": "g11au03p04/q3"
+    },
+    {
+     "stem": "抛物线 $y^2=8x$ 上一点的横坐标为 $\\frac52$，则它到焦点的距离为 ____",
+     "answer": "9/2",
+     "answerKind": "number",
+     "verify": "sqrt((Rational(5,2)-2)**2+20)",
+     "explain": "准线 $x=-2$，$\\frac52+2=\\frac92$。"
+    },
+    {
+     "stem": "抛物线 $y^2=4x$ 上一点 $P$ 到焦点的距离为 8，则 $P$ 的横坐标为 ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "[z_ for z_ in solve((x-1)**2+4*x-64,x) if z_>0]",
+     "explain": "$x+1=8$，$x=7$。"
+    },
+    {
+     "stem": "抛物线 $y^2=2px$（$p>0$）上一点的横坐标为 7，它到焦点的距离为 12，则 $p=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(7+p/2-12,p)",
+     "explain": "$7+\\frac p2=12$，$\\frac p2=5$，$p=10$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "算点到竖直线的距离",
+   "pid": "g7bu03p01",
+   "teach": "竖直线 $x=m$ 上所有点横坐标都是 $m$，所以点到它的距离只看横坐标差的绝对值。比如点 $(5,2)$ 到 $x=-3$ 的距离是 $5-(-3)=8$，减负数变成加。到 $y$ 轴（也就是 $x=0$）的距离，就是横坐标的绝对值，别和“到准线”弄混。",
+   "q": [
+    {
+     "stem": "点 $(6,2)$ 到直线 $x=-3$ 的距离为 ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "Abs(6-(-3))",
+     "explain": "$6-(-3)=9$。"
+    },
+    {
+     "stem": "点 $M$ 在直线 $x=-3$ 的右侧，到这条直线的距离为 8，则 $M$ 的横坐标为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "-3+8",
+     "explain": "从 $-3$ 往右走 8，到 5。"
+    },
+    {
+     "stem": "点 $\\left(\\frac92,1\\right)$ 到直线 $x=-\\frac32$ 的距离为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "Rational(9,2)+Rational(3,2)",
+     "explain": "$\\frac92+\\frac32=6$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "把点代进抛物线，求另一个数",
+   "pid": "g11au03p04",
+   "teach": "点在抛物线上，坐标就满足方程。知道横坐标可以求纵坐标，知道纵坐标可以求横坐标，两个都知道就能求 $p$。比如 $y^2=4x$ 上点的横坐标是 5，$y^2=20$，$y=\\pm2\\sqrt5$，在 $x$ 轴上方就取正的。又如 $(1,\\sqrt5)$ 在 $y^2=2px$ 上，$5=2p$，$p=\\frac52$。",
+   "q": [
+    {
+     "stem": "点 $A$ 在抛物线 $y^2=8x$ 上，在 $x$ 轴上方，横坐标为 6，则它的纵坐标为 ____",
+     "answer": "4*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(8*6)",
+     "explain": "$y^2=48$，$y=\\sqrt{48}=4\\sqrt3$。"
+    },
+    {
+     "stem": "点 $A$ 在抛物线 $y^2=4x$ 上，纵坐标为 $-6$，则它的横坐标为 ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "S(36)/4",
+     "explain": "$36=4x$，$x=9$。"
+    },
+    {
+     "stem": "点 $(1,\\sqrt7)$ 在抛物线 $y^2=2px$ 上，则 $p=$ ____",
+     "answer": "7/2",
+     "answerKind": "number",
+     "verify": "solve(7-2*p,p)",
+     "explain": "$7=2p$，$p=\\frac72$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "化简根号",
+   "pid": "g8bu01p02",
+   "teach": "找出根号里面能开方的那个因数，把它开出来。比如 $\\sqrt{75}$：$75=25\\times3$，$\\sqrt{25}=5$，所以是 $5\\sqrt3$。尽量找最大的平方数（4、9、16、25、36……），一次开完。写完检查：根号里还能不能被 4 或 9 整除。",
+   "q": [
+    {
+     "ref": "g8bu01p02/q2"
+    },
+    {
+     "stem": "化简：$\\sqrt{32}=$ ____",
+     "answer": "4*sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(32)",
+     "explain": "$32=16\\times2$。"
+    },
+    {
+     "stem": "化简：$\\sqrt{45}=$ ____",
+     "answer": "3*sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(45)",
+     "explain": "$45=9\\times5$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "焦点弦：和抛物线联立，求两根之和",
+   "pid": "g11au03p05",
+   "teach": "过焦点的直线先写出来：焦点 $(1,0)$，斜率 $\\sqrt3$，就是 $y=\\sqrt3(x-1)$。代入 $y^2=4x$：$3(x-1)^2=4x$，整理得 $3x^2-10x+3=0$，所以 $x_1+x_2=\\frac{10}{3}$。两根具体是几不一定要解，求弦长用到的只是它们的和。",
+   "q": [
+    {
+     "stem": "直线 $y=2(x-1)$ 与抛物线 $y^2=4x$ 交于 $A(x_1,y_1)$，$B(x_2,y_2)$，则 $x_1+x_2=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "simplify(sum(solve(4*(x-1)**2-4*x,x)))",
+     "explain": "$4(x-1)^2=4x$，即 $x^2-3x+1=0$，和是 3。"
+    },
+    {
+     "stem": "直线 $y=x-2$ 与抛物线 $y^2=8x$ 交于 $A(x_1,y_1)$，$B(x_2,y_2)$，则 $x_1+x_2=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "simplify(sum(solve((x-2)**2-8*x,x)))",
+     "explain": "$x^2-4x+4=8x$，即 $x^2-12x+4=0$，和是 12。"
+    },
+    {
+     "stem": "直线 $x=ty+2$ 与抛物线 $y^2=8x$ 交于 $A(x_1,y_1)$，$B(x_2,y_2)$，则 $y_1+y_2=$ ____（用 $t$ 表示）",
+     "answer": "8*t",
+     "answerKind": "expr",
+     "verify": "simplify(sum(solve(y**2-8*(t*y+2),y)))",
+     "explain": "$y^2-8ty-16=0$，和是 $8t$。"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "of": "e",
+   "t": "写出两根的和与积",
+   "pid": "g9au01p04",
+   "teach": "$Ax^2+Bx+C=0$ 的两根之和是 $-\\frac BA$，两根之积是 $\\frac CA$。比如 $3x^2-10x+3=0$：和是 $\\frac{10}{3}$，积是 1。最前面的系数不是 1 时，千万别忘了除；和前面还有个负号，$-10$ 就变成正的。",
+   "q": [
+    {
+     "ref": "g9au01p04/q3"
+    },
+    {
+     "stem": "方程 $2x^2-7x-4=0$ 的两根之和、两根之积依次为 ____",
+     "answer": "7/2,-2",
+     "answerKind": "tuple",
+     "verify": "(S(4)-Rational(1,2),S(4)*Rational(-1,2))",
+     "explain": "和 $\\frac72$，积 $\\frac{-4}{2}=-2$。"
+    },
+    {
+     "stem": "方程 $3x^2+8x-6=0$ 的两根之和、两根之积依次为 ____",
+     "answer": "-8/3,-2",
+     "answerKind": "tuple",
+     "verify": "(simplify(sum(solve(3*x**2+8*x-6,x))),S(-6)/3)",
+     "explain": "和 $-\\frac83$，积 $\\frac{-6}{3}=-2$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "焦点弦长：两个横坐标之和加 p",
+   "pid": "g11au03p04",
+   "teach": "弦 $AB$ 过焦点 $F$，$|AB|=|AF|+|BF|$，每一段都换到准线：$\\left(x_1+\\frac p2\\right)+\\left(x_2+\\frac p2\\right)=x_1+x_2+p$。比如 $y^2=4x$，$p=2$，$x_1+x_2=\\frac{10}{3}$，$|AB|=\\frac{10}{3}+2=\\frac{16}{3}$。最常见的错是忘了加 $p$。只有过焦点的弦才能这么算。",
+   "q": [
+    {
+     "ref": "g11au03p04/q6"
+    },
+    {
+     "stem": "过抛物线 $y^2=6x$ 焦点的直线交抛物线于 $A(x_1,y_1)$，$B(x_2,y_2)$，$x_1+x_2=7$，则 $|AB|=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "7+S(6)/2",
+     "explain": "$p=3$，$7+3=10$。"
+    },
+    {
+     "stem": "过抛物线 $y^2=2px$（$p>0$）焦点的直线交抛物线于 $A(x_1,y_1)$，$B(x_2,y_2)$，$x_1+x_2=9$，$|AB|=14$，则 $p=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(9+p-14,p)",
+     "explain": "$9+p=14$，$p=5$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "向准线作垂线，搬动线段",
+   "pid": null,
+   "teach": "从抛物线上的点向准线作垂线，画出来有两个好处：垂线段和“到焦点的线段”一样长；垂足和这个点一样高（纵坐标相同）。比如 $A$、$B$ 的垂线段长 2 和 4，从 $A$ 向 $B$ 的垂线段再作垂线，就切出一个直角三角形，一条直角边是 $4-2=2$。焦点弦的中点到准线的距离，是两条垂线段的平均数，正好是弦长的一半。",
+   "q": [
+    {
+     "stem": "$A,B$ 是抛物线 $y^2=2px$（$p>0$）上在第一象限的两点，$|AF|=\\frac52$，$|BF|=6$。过 $A$ 作 $x$ 轴的垂线，$B$ 到这条垂线的距离为 ____",
+     "answer": "7/2",
+     "answerKind": "number",
+     "verify": "6-Rational(5,2)",
+     "explain": "$AF$、$BF$ 换成到准线的距离 $\\frac52$ 和 6，相减就是两点的横向距离 $\\frac72$。"
+    },
+    {
+     "stem": "抛物线的焦点弦 $AB$ 长为 13，则 $AB$ 的中点到准线的距离为 ____",
+     "answer": "13/2",
+     "answerKind": "number",
+     "verify": "S(13)/2",
+     "explain": "中点到准线的距离是 $\\frac{|AF|+|BF|}{2}=\\frac{|AB|}{2}$。"
+    },
+    {
+     "stem": "过抛物线 $y^2=4x$ 上的点 $A$ 作准线 $x=-1$ 的垂线，垂足为 $B(-1,8)$，$|AF|=17$，则点 $A$ 的坐标为 ____（按 $x,y$ 顺序填写）",
+     "answer": "16,8",
+     "answerKind": "tuple",
+     "verify": "(17-1,8)",
+     "explain": "$A$ 与 $B$ 一样高，纵坐标是 8；$|AB|=|AF|=17$，横坐标是 $-1+17=16$。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "用勾股定理",
+   "pid": "g8bu02p01",
+   "teach": "直角三角形里，两条直角边的平方和等于斜边的平方。求斜边用加，求直角边用减。比如斜边是 3，一条直角边是 2，另一条就是 $\\sqrt{9-4}=\\sqrt5$。先看清哪条是斜边：它正对着直角，也最长。",
+   "q": [
+    {
+     "ref": "g8bu02p01/q3"
+    },
+    {
+     "stem": "直角三角形的斜边长为 4，一条直角边长为 3，则另一条直角边长为 ____",
+     "answer": "sqrt(7)",
+     "answerKind": "number",
+     "verify": "sqrt(16-9)",
+     "explain": "求直角边用减：$\\sqrt{16-9}=\\sqrt7$。"
+    },
+    {
+     "stem": "直角三角形两条直角边长为 2 和 6，则斜边长为 ____",
+     "answer": "2*sqrt(10)",
+     "answerKind": "number",
+     "verify": "sqrt(4+36)",
+     "explain": "$\\sqrt{4+36}=\\sqrt{40}=2\\sqrt{10}$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "用垂直条件列出方程",
+   "pid": "g10bu01p03",
+   "teach": "两条线垂直，就写“横坐标差相乘，加纵坐标差相乘，等于 0”，或者“斜率相乘等于 $-1$”。比如 $O(0,0)$，$P(1,2)$，$Q(t,0)$，$PQ\\perp OP$：$\\overrightarrow{OP}=(1,2)$，$\\overrightarrow{PQ}=(t-1,-2)$，$1\\times(t-1)+2\\times(-2)=0$，$t=5$。一个垂直就给一个方程，正好求一个未知数。",
+   "q": [
+    {
+     "stem": "$O$ 是原点，$P(2,4)$，$Q(t,0)$，且 $PQ\\perp OP$，则 $t=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(2*(t-2)+4*(0-4),t)",
+     "explain": "$2(t-2)-16=0$，$t=10$。"
+    },
+    {
+     "stem": "$F(2,0)$，$A(6,3)$，$E(-2,t)$，且 $FE\\perp FA$，则 $t=$ ____",
+     "answer": "16/3",
+     "answerKind": "number",
+     "verify": "solve((6-2)*(-2-2)+3*t,t)",
+     "explain": "$4\\times(-4)+3t=0$，$t=\\frac{16}{3}$。"
+    },
+    {
+     "stem": "直线 $x=7$ 与抛物线交于 $D(7,t)$，$E(7,-t)$（$t>0$），$O$ 是原点，$OD\\perp OE$，则 $t=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "[z_ for z_ in solve(49-t**2,t) if z_>0]",
+     "explain": "$49-t^2=0$，$t=7$。"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "of": "h",
+   "t": "用两点坐标算斜率",
+   "pid": "g11au02p01",
+   "teach": "斜率等于纵坐标差除以横坐标差，上下要按同样的顺序减。比如 $(0,4)$ 和 $(1,2)$：$\\frac{2-4}{1-0}=-2$。原点到 $\\left(\\frac p2,p\\right)$ 的斜率是 $p\\div\\frac p2=2$，字母会约掉，大胆算。",
+   "q": [
+    {
+     "ref": "g11au02p01/q1"
+    },
+    {
+     "stem": "点 $(0,4)$ 与点 $(1,-2)$ 连线的斜率为 ____",
+     "answer": "-6",
+     "answerKind": "number",
+     "verify": "S(-2-4)/(1-0)",
+     "explain": "$\\frac{-2-4}{1-0}=-6$。"
+    },
+    {
+     "stem": "原点与点 $\\left(\\frac32,-2\\right)$ 连线的斜率为 ____",
+     "answer": "-4/3",
+     "answerKind": "number",
+     "verify": "-2/Rational(3,2)",
+     "explain": "$-2\\div\\frac32=-2\\times\\frac23=-\\frac43$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-1#14": [
+   "a",
+   "c",
+   "h"
+  ],
+  "2023-new-gaokao-paper-2#10": [
+   "a",
+   "e",
+   "d",
+   "g"
+  ],
+  "2026-national-paper-2#11": [
+   "a",
+   "e"
+  ],
+  "2025-national-paper-1#10": [
+   "a",
+   "b",
+   "g",
+   "d",
+   "h"
+  ],
+  "2024-new-gaokao-paper-2#10": [
+   "a",
+   "b",
+   "c",
+   "h",
+   "g"
+  ],
+  "2020-new-gaokao-paper-1#13": [
+   "a",
+   "e",
+   "d"
+  ],
+  "2025-national-paper-2#6": [
+   "a",
+   "g",
+   "c",
+   "b"
+  ],
+  "2026-shanghai-spring#8": [
+   "a",
+   "b"
+  ],
+  "2024-shanghai#7": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2023-beijing#6": [
+   "a",
+   "b"
+  ],
+  "2023-national-paper-b-liberal#13": [
+   "c",
+   "a",
+   "b"
+  ],
+  "2022-national-paper-b-liberal#6": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2022-new-gaokao-paper-2#10": [
+   "a",
+   "c",
+   "e",
+   "d"
+  ],
+  "2021-beijing#12": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2021-shanghai#11": [
+   "b",
+   "g"
+  ],
+  "2020-national-paper-1-science#4": [
+   "b",
+   "a"
+  ],
+  "2020-national-paper-3-liberal#7": [
+   "h",
+   "c",
+   "a"
+  ],
+  "2019-beijing-liberal#11": [
+   "a"
+  ],
+  "2019-shanghai#9": [
+   "a",
+   "c"
+  ]
+ }
+}

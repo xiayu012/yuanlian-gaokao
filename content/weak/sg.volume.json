@@ -1,0 +1,441 @@
+{
+ "mid": "sg.volume",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "换一个面当底，让高露出来",
+   "pid": "g10bu03p02",
+   "teach": "三棱锥有四个面，哪个面都能当底，体积不变。原来的高不好找，就换：先找一条“线垂直面”，那条线当高，那个面当底。比如三棱锥 $A-NMD_1$，$A$、$N$、$M$ 都在正方体的侧面里，就把 $\\triangle AMN$ 当底，$D_1$ 到侧面的距离正好是棱长。",
+   "q": [
+    {
+     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $6$，$M$ 是棱 $CC_1$ 上一点，则三棱锥 $A-BB_1M$ 的体积为 ____",
+     "answer": "36",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([[6,0,0],[6,0,6],[6,6,2]]).det())/6",
+     "explain": "把 $\\triangle ABB_1$ 当底，面积 $18$；$CC_1$ 平行侧面 $ABB_1A_1$，$M$ 到这个面的距离是 $6$。$V=\\frac13\\times18\\times6=36$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA$、$PB$、$PC$ 两两垂直，$PA=2$，$PB=3$，$PC=5$，则它的体积为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([[2,0,0],[0,3,0],[0,0,5]]).det())/6",
+     "explain": "$PC\\perp$ 平面 $PAB$，把 $\\triangle PAB$ 当底，面积 $3$，高是 $5$，$V=\\frac13\\times3\\times5=5$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$BC\\perp$ 平面 $PAB$，$BC=4$，$\\triangle PAB$ 的面积为 $\\frac92$，则三棱锥的体积为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "Rational(1,3)*Rational(9,2)*4",
+     "explain": "把 $\\triangle PAB$ 当底，$BC$ 就是高，$V=\\frac13\\times\\frac92\\times4=6$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "用勾股算出立体的高",
+   "core": 1,
+   "pid": "g8bu02p02",
+   "teach": "高和两条线凑成一个直角三角形。圆锥、正棱锥里：斜边是母线（侧棱），直角边是高，另一条直角边是底面中心到边缘（顶点）的距离。圆台、正棱台里，水平的那条直角边是上下两个距离的差。比如圆锥 $r=1$，$l=3$，$h=\\sqrt{9-1}=2\\sqrt2$。",
+   "q": [
+    {
+     "ref": "g10bu03p01/q6"
+    },
+    {
+     "stem": "圆锥的底面半径为 $2$，母线长为 $4$，则它的高为 ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(16-4)",
+     "explain": "$h=\\sqrt{4^2-2^2}=2\\sqrt3$。"
+    },
+    {
+     "stem": "正四棱锥 $P-ABCD$ 的底面中心是 $O$，$OA=\\sqrt5$，$PA=3$，则它的高为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "sqrt(9-5)",
+     "explain": "$PO\\perp OA$，$PO=\\sqrt{9-5}=2$。"
+    },
+    {
+     "stem": "正四棱台的侧棱长为 $\\sqrt{13}$，下底面中心到顶点的距离是 $3$，上底面中心到顶点的距离是 $1$，则它的高为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(13-(3-1)**2)",
+     "explain": "水平方向差 $3-1=2$，高是 $\\sqrt{13-4}=3$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "算正多边形中心到顶点的距离",
+   "pid": "g9au04p04",
+   "teach": "侧棱在底面里对着的，是“中心到顶点”的距离，不是半条边长。正方形：对角线的一半，边长 $a$ 时是 $\\frac{\\sqrt2}{2}a$。正三角形：高的 $\\frac23$，边长 $a$ 时是 $\\frac{\\sqrt3}{3}a$。比如正三角形边长是 $3$，高是 $\\frac{3\\sqrt3}{2}$，中心到顶点是 $\\sqrt3$。",
+   "q": [
+    {
+     "stem": "边长为 $2$ 的正方形，中心到顶点的距离为 ____",
+     "answer": "sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(2**2+2**2)/2",
+     "explain": "对角线长 $2\\sqrt2$，一半是 $\\sqrt2$。"
+    },
+    {
+     "stem": "边长为 $6$ 的正三角形，中心到顶点的距离为 ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "Rational(2,3)*sqrt(36-9)",
+     "explain": "高是 $3\\sqrt3$，取 $\\frac23$，是 $2\\sqrt3$。"
+    },
+    {
+     "stem": "边长为 $2$ 的正三角形，中心到顶点的距离为 ____",
+     "answer": "2*sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "1/cos(pi/6)",
+     "explain": "高是 $\\sqrt3$，取 $\\frac23$，是 $\\frac{2\\sqrt3}{3}$。"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "of": "b",
+   "t": "直角三角形知两边求第三边",
+   "pid": "g8bu02p01",
+   "teach": "两条直角边的平方加起来，等于斜边的平方。求斜边用加，求直角边用减。先认清直角对着谁，那条就是斜边。比如斜边是 $\\sqrt6$，一条直角边是 $\\sqrt2$，另一条是 $\\sqrt{6-2}=2$。",
+   "q": [
+    {
+     "ref": "g8bu02p01/q3"
+    },
+    {
+     "ref": "g8bu02p01/q4"
+    },
+    {
+     "stem": "直角三角形的斜边长为 $\\sqrt{11}$，一条直角边长为 $\\sqrt2$，则另一条直角边长为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(11-2)",
+     "explain": "$\\sqrt{11-2}=3$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "套柱体和锥体的体积公式",
+   "core": 1,
+   "pid": "g10bu03p02",
+   "teach": "柱体：底面积乘高。锥体：再乘 $\\frac13$。这个 $\\frac13$ 最容易丢。圆柱和圆锥的底面积是 $\\pi r^2$。比如圆锥 $r=3$，$h=2$，$V=\\frac13\\times9\\pi\\times2=6\\pi$；同样大小的圆柱就是 $18\\pi$。",
+   "q": [
+    {
+     "ref": "g10bu03p02/q3"
+    },
+    {
+     "stem": "三棱锥的底面积为 $2\\sqrt3$，高为 $\\sqrt3$，则它的体积为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Rational(1,3)*2*sqrt(3)*sqrt(3)",
+     "explain": "$V=\\frac13\\times2\\sqrt3\\times\\sqrt3=2$。"
+    },
+    {
+     "stem": "圆柱的底面半径为 $2$，高为 $5$，则它的体积为 ____",
+     "answer": "20*pi",
+     "answerKind": "number",
+     "verify": "integrate(pi*2**2,(z,0,5))",
+     "explain": "$V=\\pi\\times4\\times5=20\\pi$。"
+    },
+    {
+     "stem": "圆锥的体积为 $9\\pi$，底面半径为 $3$，则它的高为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(Rational(1,3)*pi*9*h-9*pi,h)",
+     "explain": "$\\frac13\\times9\\pi\\times h=9\\pi$，$h=3$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "算出底面的面积",
+   "pid": "g5au06p02",
+   "teach": "体积公式里的底面积要单独算。三角形是底乘高除以 $2$；直角三角形就用两条直角边；梯形是（上底加下底）乘高除以 $2$；正三角形先用勾股算高。比如正三角形边长是 $4$，高是 $2\\sqrt3$，面积是 $\\frac12\\times4\\times2\\sqrt3=4\\sqrt3$。",
+   "q": [
+    {
+     "stem": "等腰直角三角形的斜边长为 $4$，则它的面积为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "(4/sqrt(2))**2/2",
+     "explain": "直角边是 $2\\sqrt2$，面积是 $\\frac12\\times8=4$。"
+    },
+    {
+     "stem": "直角梯形的上底为 $2$，下底为 $5$，高为 $4$，则它的面积为 ____",
+     "answer": "14",
+     "answerKind": "number",
+     "verify": "Rational((2+5)*4,2)",
+     "explain": "$(2+5)\\times4\\div2=14$。"
+    },
+    {
+     "stem": "边长为 $2$ 的正三角形，面积为 ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*2*2*sin(pi/3)",
+     "explain": "高是 $\\sqrt3$，面积是 $\\frac12\\times2\\times\\sqrt3=\\sqrt3$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "套台体的体积公式",
+   "pid": "g10bu03p02",
+   "teach": "台体的括号里有三项：上底面积、下底面积，还有它们相乘再开方。$V=\\frac13h(S_1+S_2+\\sqrt{S_1S_2})$。第三项最容易漏。比如 $S_1=1$，$S_2=9$，$h=2$：第三项是 $3$，$V=\\frac13\\times2\\times(1+9+3)=\\frac{26}{3}$。",
+   "q": [
+    {
+     "stem": "棱台的上、下底面积分别是 $4$ 和 $9$，高为 $3$，则它的体积为 ____",
+     "answer": "19",
+     "answerKind": "number",
+     "verify": "integrate((2+z/3)**2,(z,0,3))",
+     "explain": "第三项是 $\\sqrt{36}=6$，$V=\\frac13\\times3\\times(4+9+6)=19$。"
+    },
+    {
+     "stem": "棱台的上、下底面积分别是 $2$ 和 $8$，高为 $6$，则它的体积为 ____",
+     "answer": "28",
+     "answerKind": "number",
+     "verify": "integrate(2*(1+z/6)**2,(z,0,6))",
+     "explain": "第三项是 $\\sqrt{16}=4$，$V=\\frac13\\times6\\times(2+8+4)=28$。"
+    },
+    {
+     "ref": "g10bu03p02/q5"
+    },
+    {
+     "stem": "棱台的上、下底面积分别是 $2$ 和 $18$，体积为 $52$，则它的高为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(h*(2+18+6)/3-52,h)",
+     "explain": "第三项是 $\\sqrt{36}=6$，$\\frac13h\\times26=52$，$h=6$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "算菱形和正三角形的面积",
+   "pid": "g10bu01p05",
+   "teach": "知道两条边和它们的夹角，三角形面积是 $\\frac12ab\\sin C$。菱形是两个这样的三角形，面积是 $a^2\\sin C$；正三角形的角是 $60^\\circ$，面积是 $\\frac{\\sqrt3}{4}a^2$。比如菱形边长是 $2$，内角是 $60^\\circ$，面积是 $4\\times\\frac{\\sqrt3}{2}=2\\sqrt3$。",
+   "q": [
+    {
+     "stem": "菱形的边长为 $4$，一个内角为 $60^\\circ$，则它的面积为 ____",
+     "answer": "8*sqrt(3)",
+     "answerKind": "number",
+     "verify": "16*sin(pi/3)",
+     "explain": "$4\\times4\\times\\frac{\\sqrt3}{2}=8\\sqrt3$。"
+    },
+    {
+     "stem": "边长为 $6$ 的正三角形，面积为 ____",
+     "answer": "9*sqrt(3)",
+     "answerKind": "number",
+     "verify": "6*sqrt(36-9)/2",
+     "explain": "$\\frac{\\sqrt3}{4}\\times36=9\\sqrt3$。"
+    },
+    {
+     "stem": "菱形的边长为 $3$，一个内角为 $120^\\circ$，则它的面积为 ____",
+     "answer": "9*sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "9*sin(2*pi/3)",
+     "explain": "$\\sin120^\\circ=\\frac{\\sqrt3}{2}$，$9\\times\\frac{\\sqrt3}{2}=\\frac{9\\sqrt3}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "用圆柱圆锥的侧面积列式",
+   "pid": "g9au04p05",
+   "teach": "圆柱侧面剪开是长方形，面积是 $2\\pi rh$；圆锥侧面剪开是扇形，面积是 $\\pi rl$，$l$ 是母线，不是高。题目给了侧面积或展开角，就列成式子去解。展开角那条弧长就是底面周长：圆心角 $=\\frac{2\\pi r}{l}$。比如 $r=1$，$l=4$，侧面积是 $4\\pi$。",
+   "q": [
+    {
+     "ref": "g9au04p05/q4"
+    },
+    {
+     "stem": "圆锥的侧面积为 $8\\pi$，底面半径为 $2$，则它的母线长为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "solve(pi*2*x-8*pi,x)",
+     "explain": "$\\pi\\times2\\times l=8\\pi$，$l=4$。"
+    },
+    {
+     "stem": "圆柱的侧面积为 $30\\pi$，高为 $3$，则它的底面半径为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(2*pi*x*3-30*pi,x)",
+     "explain": "$2\\pi r\\times3=30\\pi$，$r=5$。"
+    },
+    {
+     "ref": "g9au04p05/q7"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "割开或补全，变成好算的形状",
+   "pid": null,
+   "teach": "样子怪的立体，直接套不上公式，就动手改：要么切成几块柱和锥，分开算再相加；要么补成长方体或棱柱，再减去多出来的角。比如从正方体的一个角切下一小块，三条棱各切掉 $a$，切下的三棱锥体积是 $\\frac16a^3$，用整块减去它就行。",
+   "q": [
+    {
+     "stem": "正方体的棱长为 $6$，过共顶点的三条棱的中点切一刀，切去一个角，剩下部分的体积为 ____",
+     "answer": "423/2",
+     "answerKind": "number",
+     "verify": "6**3-Rational(3**3,6)",
+     "explain": "切下的三棱锥三条棱都是 $3$，两两垂直，体积是 $\\frac16\\times27=\\frac92$，剩下 $216-\\frac92=\\frac{423}{2}$。"
+    },
+    {
+     "stem": "一个五面体的三条侧棱互相平行，长是 $1$、$2$、$3$。拿两个一样的五面体倒着扣在一起，能拼成一个底面积为 $5$、侧棱长都是 $4$ 的直三棱柱，则一个五面体的体积为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "5*(1+2+3)*Rational(1,3)",
+     "explain": "拼成的棱柱体积是 $5\\times4=20$，一个五面体是它的一半，$10$。"
+    },
+    {
+     "stem": "正方体的棱长为 $3$，切去四个角：每个角都是三条棱长为 $3$、两两垂直的三棱锥，互不重叠，则剩下部分的体积为 ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "(3*sqrt(2))**3*sqrt(2)/12",
+     "explain": "每个三棱锥是 $\\frac16\\times27=\\frac92$，四个是 $18$，剩下 $27-18=9$。"
+    },
+    {
+     "stem": "四棱锥 $P-ABCD$ 的底面是梯形，$BC\\parallel AD$，$AD=2BC$。连接 $AC$，把它切成两个三棱锥，三棱锥 $P-ABC$ 的体积为 $4$，则四棱锥的体积为 ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "4+4*2",
+     "explain": "$\\triangle ACD$ 和 $\\triangle ABC$ 同高，面积是 $2$ 倍，所以 $P-ACD$ 的体积是 $8$，加起来是 $12$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "用边长比换出体积比",
+   "pid": "g9bu02p03",
+   "teach": "不用把体积都算出来，比一比就行。形状一样、大小不同的，体积比是边长比的立方。共一个顶点的三棱锥，每条棱上截了几分之几，就把这几个数乘起来。圆柱、圆锥的体积比，是半径比的平方乘高的比。比如边长比 $1:2$ 的两个相似棱锥，体积比是 $1:8$。",
+   "q": [
+    {
+     "stem": "平行于底面的平面截一个棱锥，截得的小棱锥与原棱锥的高之比是 $1:3$，小棱锥的体积为 $2$，则原棱锥的体积为 ____",
+     "answer": "54",
+     "answerKind": "number",
+     "verify": "2*3**3",
+     "explain": "体积比是 $1:27$，原棱锥是 $2\\times27=54$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$M$ 在 $PB$ 上，$PM=\\frac12PB$，$N$ 在 $PC$ 上，$PN=\\frac35PC$，则三棱锥 $P-AMN$ 与 $P-ABC$ 的体积之比为 ____（写成分数）",
+     "answer": "3/10",
+     "answerKind": "number",
+     "verify": "Matrix([[1,0,0],[0,Rational(1,2),0],[0,0,Rational(3,5)]]).det()",
+     "explain": "$PA$ 没变，两条棱各截一段，$\\frac12\\times\\frac35=\\frac{3}{10}$。"
+    },
+    {
+     "stem": "甲、乙两个圆锥的底面半径之比是 $2:1$，高之比是 $3:5$，则甲、乙的体积之比为 ____（写成分数）",
+     "answer": "12/5",
+     "answerKind": "number",
+     "verify": "(pi*4*3/3)/(pi*1*5/3)",
+     "explain": "半径比要平方：$\\frac41\\times\\frac35=\\frac{12}{5}$。"
+    },
+    {
+     "stem": "甲、乙两个圆柱的容积之比是 $12:1$，底面直径之比是 $2:1$，则甲、乙的高之比为 ____（写成一个数）",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(4*x-12,x)",
+     "explain": "底面积比是 $4$，$4\\times$ 高的比 $=12$，高的比是 $3$。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "相似图形，面积比是边长比平方",
+   "pid": "g9bu02p03",
+   "teach": "两个形状一样的图形，边长都放大 $k$ 倍，面积就放大 $k\\times k$ 倍，因为长和宽都变了。反过来，知道面积比，开方才是边长比。比如边长比是 $2:5$，面积比是 $4:25$；圆也一样，半径变 $3$ 倍，面积变 $9$ 倍。",
+   "q": [
+    {
+     "ref": "g9bu02p03/q2"
+    },
+    {
+     "ref": "g9bu02p03/q3"
+    },
+    {
+     "ref": "g9bu02p03/q5"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2023-new-gaokao-paper-2#14": [
+   "g",
+   "c"
+  ],
+  "2020-new-gaokao-paper-2#13": [
+   "a",
+   "c"
+  ],
+  "2026-national-paper-2#5": [
+   "d"
+  ],
+  "2024-new-gaokao-paper-1#5": [
+   "e",
+   "b",
+   "c"
+  ],
+  "2023-new-gaokao-paper-1#14": [
+   "b",
+   "d"
+  ],
+  "2024-new-gaokao-paper-2#7": [
+   "d",
+   "b"
+  ],
+  "2022-new-gaokao-paper-1#4": [
+   "d"
+  ],
+  "2025-beijing#14": [
+   "b",
+   "f",
+   "c"
+  ],
+  "2025-shanghai#18": [
+   "e"
+  ],
+  "2024-beijing#14": [
+   "g"
+  ],
+  "2024-shanghai#17": [
+   "b",
+   "c"
+  ],
+  "2024-tianjin#9": [
+   "f",
+   "c"
+  ],
+  "2023-national-paper-a-liberal#10": [
+   "b",
+   "a",
+   "c"
+  ],
+  "2023-tianjin#8": [
+   "a",
+   "g"
+  ],
+  "2022-national-paper-a-liberal#19": [
+   "b",
+   "f",
+   "c"
+  ],
+  "2022-shanghai#17": [
+   "b",
+   "c"
+  ],
+  "2022-national-paper-a-liberal#10": [
+   "e",
+   "b",
+   "g"
+  ],
+  "2022-new-gaokao-paper-2#11": [
+   "c",
+   "f",
+   "a"
+  ],
+  "2022-shanghai#5": [
+   "e"
+  ]
+ }
+}

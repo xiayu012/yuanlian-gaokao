@@ -1,0 +1,470 @@
+{
+ "mid": "der.mono",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "把导数通分、分解成几个因式",
+   "core": 1,
+   "pid": "g11bu01p03",
+   "teach": "求完导先别急着解不等式。单调性只看导数的正负，而几个因式相乘除，正负最好判断。所以有分母就通分，能分解就分解，能提 $e^x$ 就提。比如 $x-\\frac4x=\\frac{x^2-4}{x}=\\frac{(x+2)(x-2)}{x}$，$x>0$ 时只要看 $x-2$ 的正负。$e^x$ 永远是正的，可以不管它。",
+   "q": [
+    {
+     "stem": "已知 $x>0$，导数 $f^{\\prime}(x)=x-\\frac{16}{x}$ 可以化成 $\\frac{(x+4)\\cdot M}{x}$，其中 $M=$ ____",
+     "answer": "x-4",
+     "answerKind": "expr",
+     "verify": "factor(x-16/x)*x/(x+4)",
+     "explain": "通分得 $\\frac{x^2-16}{x}=\\frac{(x+4)(x-4)}{x}$。"
+    },
+    {
+     "stem": "导数 $f^{\\prime}(x)=2xe^x+(x^2-3)e^x$ 可以化成 $e^x(x+3)\\cdot M$，其中 $M=$ ____",
+     "answer": "x-1",
+     "answerKind": "expr",
+     "verify": "simplify((2*x*exp(x)+(x**2-3)*exp(x))/exp(x)/(x+3))",
+     "explain": "提出 $e^x$ 得 $e^x(x^2+2x-3)=e^x(x+3)(x-1)$。"
+    },
+    {
+     "stem": "已知 $x>0$，导数 $f^{\\prime}(x)=2x-1-\\frac6x$ 可以化成 $\\frac{(x-2)\\cdot M}{x}$，其中 $M=$ ____",
+     "answer": "2*x+3",
+     "answerKind": "expr",
+     "verify": "factor(2*x-1-6/x)*x/(x-2)",
+     "explain": "通分得 $\\frac{2x^2-x-6}{x}$，分子分解成 $(x-2)(2x+3)$。"
+    },
+    {
+     "stem": "导数 $f^{\\prime}(x)=\\frac{1}{x+2}-\\frac{1}{2}$ 可以化成 $\\frac{M}{2(x+2)}$，其中 $M=$ ____",
+     "answer": "-x",
+     "answerKind": "expr",
+     "verify": "simplify((1/(x+2)-Rational(1,2))*2*(x+2))",
+     "explain": "通分得 $\\frac{2-(x+2)}{2(x+2)}=\\frac{-x}{2(x+2)}$。"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "of": "a",
+   "t": "用公式求导（含乘积、商）",
+   "pid": "g11bu01p02",
+   "teach": "两个式子相乘：前导后不导，加上前不导后导。相除：$\\left(\\frac uv\\right)^{\\prime}=\\frac{u^{\\prime}v-uv^{\\prime}}{v^2}$。常用的：$(\\ln x)^{\\prime}=\\frac1x$，$\\left(\\frac1x\\right)^{\\prime}=-\\frac1{x^2}$，$(e^x)^{\\prime}=e^x$。比如 $(x\\ln x)^{\\prime}=\\ln x+x\\cdot\\frac1x=\\ln x+1$。导数一错，后面全错，值得多看一眼。",
+   "q": [
+    {
+     "stem": "函数 $f(x)=x(3-\\ln x)$ 的导数 $f^{\\prime}(x)=$ ____",
+     "answer": "2-log(x)",
+     "answerKind": "expr",
+     "verify": "diff(x*(3-log(x)),x)",
+     "explain": "$(3-\\ln x)+x\\cdot\\left(-\\frac1x\\right)=2-\\ln x$。"
+    },
+    {
+     "stem": "函数 $f(x)=\\ln x+\\frac5x$ 的导数 $f^{\\prime}(x)=$ ____",
+     "answer": "1/x-5/x^2",
+     "answerKind": "expr",
+     "verify": "diff(log(x)+5/x,x)",
+     "explain": "$(\\ln x)^{\\prime}=\\frac1x$，$\\left(\\frac5x\\right)^{\\prime}=-\\frac5{x^2}$。"
+    },
+    {
+     "stem": "函数 $f(x)=x^2e^x$ 的导数 $f^{\\prime}(x)=$ ____",
+     "answer": "(x^2+2*x)*exp(x)",
+     "answerKind": "expr",
+     "verify": "diff(x**2*exp(x),x)",
+     "explain": "$2xe^x+x^2e^x=(x^2+2x)e^x$。"
+    },
+    {
+     "stem": "已知 $f(x)=\\frac{x}{x^2+1}$，则 $f^{\\prime}(2)=$ ____",
+     "answer": "-3/25",
+     "answerKind": "number",
+     "verify": "diff(x/(x**2+1),x).subs(x,2)",
+     "explain": "$f^{\\prime}(x)=\\frac{(x^2+1)-x\\cdot2x}{(x^2+1)^2}=\\frac{1-x^2}{(x^2+1)^2}$，代入 $x=2$ 得 $-\\frac3{25}$。"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "of": "a",
+   "t": "因式分解",
+   "pid": "g8au04p04",
+   "teach": "先看有没有公因式可以提，再看能不能拆成两个括号。拆 $x^2+px+q$，就找两个数：乘起来是 $q$，加起来是 $p$。比如 $x^2-5x+6$，$-2$ 和 $-3$ 相乘是 $6$、相加是 $-5$，所以等于 $(x-2)(x-3)$。拆完乘回去看一眼对不对。",
+   "q": [
+    {
+     "stem": "分解因式：$x^2-7x+12=(x-3)\\cdot M$，其中 $M=$ ____",
+     "answer": "x-4",
+     "answerKind": "expr",
+     "verify": "factor(x**2-7*x+12)/(x-3)",
+     "explain": "$-3$ 和 $-4$ 相乘是 $12$，相加是 $-7$。"
+    },
+    {
+     "stem": "分解因式：$2x^2+5x-3=(x+3)\\cdot M$，其中 $M=$ ____",
+     "answer": "2*x-1",
+     "answerKind": "expr",
+     "verify": "factor(2*x**2+5*x-3)/(x+3)",
+     "explain": "首项 $x\\cdot2x$，末项 $3\\cdot(-1)=-3$，中间 $-x+6x=5x$，对。"
+    },
+    {
+     "stem": "分解因式：$x^3-25x=x(x+5)\\cdot M$，其中 $M=$ ____",
+     "answer": "x-5",
+     "answerKind": "expr",
+     "verify": "factor(x**3-25*x)/x/(x+5)",
+     "explain": "先提 $x$，再用平方差：$x(x^2-25)=x(x+5)(x-5)$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "由导数正负写出单调区间",
+   "core": 1,
+   "pid": "g11bu01p03",
+   "teach": "导数大于 $0$ 的地方函数往上走，小于 $0$ 的地方往下走。所以求减区间，就是解 $f^{\\prime}(x)<0$，而且只在定义域里取。比如定义域是 $x>0$，$f^{\\prime}(x)=\\frac{x-2}{x}$：分母是正的，$x-2<0$ 时递减，减区间是 $(0,2)$，不能写成 $(-\\infty,2)$。前面有负号时，正负要整个反过来。",
+   "q": [
+    {
+     "stem": "函数 $f(x)$ 的定义域是 $(0,+\\infty)$，$f^{\\prime}(x)=\\frac{x-3}{x}$，则 $f(x)$ 的单调递减区间是 ____（用开区间表示）",
+     "answer": "(0,3)",
+     "answerKind": "interval",
+     "explain": "$x>0$，只看 $x-3<0$，所以是 $(0,3)$，注意不能超出定义域。"
+    },
+    {
+     "stem": "函数 $f(x)$ 在 $\\mathbf R$ 上的导数 $f^{\\prime}(x)=(x+1)(x-4)$，则 $f(x)$ 的单调递减区间是 ____（用开区间表示）",
+     "answer": "(-1,4)",
+     "answerKind": "interval",
+     "explain": "两个因式一正一负时导数为负，$-1<x<4$。"
+    },
+    {
+     "stem": "函数 $f(x)$ 在 $\\mathbf R$ 上的导数 $f^{\\prime}(x)=-(x-2)e^x$，则 $f(x)$ 的单调递增区间是 ____（用开区间表示）",
+     "answer": "(-∞,2)",
+     "answerKind": "interval",
+     "explain": "$e^x>0$，要 $-(x-2)>0$，即 $x<2$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "求定义域",
+   "pid": "g10au04p04",
+   "teach": "函数题第一件事：看 $x$ 能取哪些数。$\\ln$ 后面的式子必须大于 $0$，分母不能是 $0$。比如 $\\ln(x+3)$，要 $x+3>0$，定义域是 $(-3,+\\infty)$。单调区间、极值点都只能在定义域里找，漏了这一步，区间就会写多。",
+   "q": [
+    {
+     "stem": "函数 $f(x)=x-\\ln(1+x)$ 的定义域是 ____（用区间表示）",
+     "answer": "(-1,+∞)",
+     "answerKind": "interval",
+     "explain": "$1+x>0$，得 $x>-1$。"
+    },
+    {
+     "stem": "函数 $f(x)=x^2+\\ln(5-x)$ 的定义域是 ____（用区间表示）",
+     "answer": "(-∞,5)",
+     "answerKind": "interval",
+     "explain": "$5-x>0$，得 $x<5$。"
+    },
+    {
+     "stem": "函数 $f(x)=\\ln(x-2)-\\frac{1}{x}$ 的定义域是 ____（用区间表示）",
+     "answer": "(2,+∞)",
+     "answerKind": "interval",
+     "explain": "$x-2>0$ 得 $x>2$，这时 $x\\ne0$ 自然成立。"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "of": "b",
+   "t": "解二次不等式和指数不等式",
+   "pid": "g10au02p03",
+   "teach": "二次不等式先找等于 $0$ 的两个数，平方项系数为正时，大于 $0$ 取两边，小于 $0$ 取中间；系数为负就先两边乘 $-1$，不等号要变向。指数不等式：$e^x>1$ 就是 $x>0$，因为 $e^x$ 越往右越大。比如 $-(x-1)(x-3)>0$ 变成 $(x-1)(x-3)<0$，得 $1<x<3$。",
+   "q": [
+    {
+     "stem": "不等式 $x^2-2x-15<0$ 的解集是 ____（用区间表示）",
+     "answer": "(-3,5)",
+     "answerKind": "interval",
+     "explain": "$(x-5)(x+3)<0$，取中间，$-3<x<5$。"
+    },
+    {
+     "stem": "不等式 $-(x-1)(x-6)<0$ 的解集是 ____（用区间表示）",
+     "answer": "(-∞,1)∪(6,+∞)",
+     "answerKind": "interval",
+     "explain": "乘 $-1$ 变成 $(x-1)(x-6)>0$，取两边。"
+    },
+    {
+     "stem": "不等式 $e^{x+2}-1<0$ 的解集是 ____（用区间表示）",
+     "answer": "(-∞,-2)",
+     "answerKind": "interval",
+     "explain": "$e^{x+2}<1=e^0$，所以 $x+2<0$，$x<-2$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "找出极值点，算出极值",
+   "core": 1,
+   "pid": "g11bu01p04",
+   "teach": "导数从正变负，函数先升后降，那里是极大值；从负变正是极小值。极值点说的是横坐标，极值是把它代回原函数算出来的数。比如 $f(x)=x^2-2\\ln x$，在 $x=1$ 处先降后升，极小值是 $f(1)=1$。导数等于 $0$ 但两边符号一样的点，不是极值点。",
+   "q": [
+    {
+     "stem": "函数 $f(x)$ 的导数是 $f^{\\prime}(x)=-(x+3)(x-5)$，则 $f(x)$ 的极大值点是 $x=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "[r_ for r_ in solve(-(x+3)*(x-5),x) if diff(-(x+3)*(x-5),x).subs(x,r_)<0][0]",
+     "explain": "$-3<x<5$ 时导数为正，$x>5$ 时为负，先升后降，所以是 $5$。"
+    },
+    {
+     "stem": "函数 $f(x)=x^3-27x$ 在 $(-\\infty,-3)$ 上递增，在 $(-3,3)$ 上递减，在 $(3,+\\infty)$ 上递增，则它的极大值为 ____",
+     "answer": "54",
+     "answerKind": "number",
+     "verify": "max([(x**3-27*x).subs(x,i) for i in solve(diff(x**3-27*x,x),x)])",
+     "explain": "在 $x=-3$ 处先升后降，极大值是 $f(-3)=-27+81=54$。"
+    },
+    {
+     "stem": "函数 $f(x)$ 的导数是 $f^{\\prime}(x)=x^2(x-6)$，则 $f(x)$ 的极值点是 $x=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "[r_ for r_ in solve(x**2*(x-6),x) if (x**2*(x-6)).subs(x,r_-1)*(x**2*(x-6)).subs(x,r_+1)<0][0]",
+     "explain": "$x=0$ 两边导数都是负的，不是极值点；$x=6$ 两边由负变正，是极值点。"
+    },
+    {
+     "stem": "函数 $f(x)=\\frac{x}{x^2+4}$ 在 $(-2,2)$ 上递增，在 $(2,+\\infty)$ 上递减，则它的极大值为 ____",
+     "answer": "1/4",
+     "answerKind": "number",
+     "verify": "(x/(x**2+4)).subs(x,2)",
+     "explain": "$x=2$ 处先升后降，$f(2)=\\frac{2}{8}=\\frac14$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "算带 ln 和 e 的数",
+   "pid": "g10au04p03",
+   "teach": "$\\ln$ 和 $e$ 互相抵消：$\\ln e^k=k$，$e^{\\ln k}=k$。根号就是 $\\frac12$ 次方，倒数就是负的次方。比如 $\\ln\\sqrt e=\\frac12$，$\\ln\\frac1e=-1$，$e^{2\\ln3}=\\left(e^{\\ln3}\\right)^2=9$。求极值时把 $x=\\sqrt e$、$x=\\ln a$ 这类数代回去，全靠这几条。",
+   "q": [
+    {
+     "stem": "当 $x=\\sqrt e$ 时，$6\\ln x=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "6*log(sqrt(E))",
+     "explain": "$\\ln\\sqrt e=\\frac12$，$6\\times\\frac12=3$。"
+    },
+    {
+     "stem": "计算：$e^{2\\ln5}=$ ____",
+     "answer": "25",
+     "answerKind": "number",
+     "verify": "exp(2*log(5))",
+     "explain": "$e^{2\\ln5}=(e^{\\ln5})^2=5^2=25$。"
+    },
+    {
+     "stem": "当 $x=\\frac1{e^4}$ 时，$3+\\ln x=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "3+log(1/E**4)",
+     "explain": "$\\ln\\frac1{e^4}=-4$，$3-4=-1$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "闭区间上比较极值和端点",
+   "pid": "g11bu01p04",
+   "teach": "函数在一段闭区间上的最大、最小值，只可能出现在两种地方：区间里的极值点，或者两个端点。把这几个值都算出来，排一排就行。比如 $f(x)=x^2-2x$ 在 $[0,3]$ 上，$f(0)=0$，$f(1)=-1$，$f(3)=3$，所以最大 $3$、最小 $-1$。只看极值、忘了端点，是最常见的丢分。",
+   "q": [
+    {
+     "stem": "函数 $f(x)=2x^3-3x^2$ 在 $[-1,0]$ 上递增，在 $[0,1]$ 上递减，在 $[1,2]$ 上递增，则它在 $[-1,2]$ 上的最大值、最小值依次为 ____",
+     "answer": "4,-5",
+     "answerKind": "tuple",
+     "verify": "[max([2*i**3-3*i**2 for i in range(-1,3)]), min([2*i**3-3*i**2 for i in range(-1,3)])]",
+     "explain": "$f(-1)=-5$，$f(0)=0$，$f(1)=-1$，$f(2)=4$，最大 $4$，最小 $-5$。"
+    },
+    {
+     "stem": "函数 $f(x)=x+\\frac4x$ 在 $[1,2]$ 上递减，在 $[2,8]$ 上递增，则它在 $[1,8]$ 上的最大值、最小值依次为 ____",
+     "answer": "17/2,4",
+     "answerKind": "tuple",
+     "verify": "[max([(x+4/x).subs(x,i) for i in [1,2,8]]), min([(x+4/x).subs(x,i) for i in [1,2,8]])]",
+     "explain": "$f(1)=5$，$f(2)=4$，$f(8)=8.5$，最大 $\\frac{17}2$，最小 $4$。"
+    },
+    {
+     "stem": "函数 $f(x)=e^x-x$ 在 $[-1,0]$ 上递减，在 $[0,1]$ 上递增，则它在 $[-1,1]$ 上的最大值为 ____",
+     "answer": "exp(1)-1",
+     "answerKind": "number",
+     "verify": "Max(exp(-1)+1, 1, exp(1)-1)",
+     "explain": "比两个端点：$f(-1)=\\frac1e+1\\approx1.37$，$f(1)=e-1\\approx1.72$，最大是 $e-1$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "用极值点处导数为 0 求字母",
+   "pid": "g11bu01p04",
+   "teach": "“在 $x=1$ 处取得极值”，翻译过来就是 $f^{\\prime}(1)=0$。如果还告诉你极值是多少，就再多一个式子 $f(1)=$ 那个数。比如 $f(x)=x^2+a\\ln x$ 在 $x=1$ 处有极值：$f^{\\prime}(x)=2x+\\frac ax$，代入得 $2+a=0$，$a=-2$。最大值点在区间内部时，也用同样的办法。",
+   "q": [
+    {
+     "stem": "函数 $f(x)=ax^3+x^2$ 的导数是 $f^{\\prime}(x)=3ax^2+2x$。若 $f(x)$ 在 $x=-2$ 处取得极值，则 $a=$ ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "solve(diff(a*x**3+x**2,x).subs(x,-2),a)[0]",
+     "explain": "$f^{\\prime}(-2)=12a-4=0$，$a=\\frac13$。"
+    },
+    {
+     "stem": "函数 $f(x)=a\\ln x-3x$ 的导数是 $f^{\\prime}(x)=\\frac ax-3$。若 $f(x)$ 在 $x=2$ 处取得极值，则 $a=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(diff(a*log(x)-3*x,x).subs(x,2),a)[0]",
+     "explain": "$f^{\\prime}(2)=\\frac a2-3=0$，$a=6$。"
+    },
+    {
+     "stem": "函数 $f(x)=a\\ln x+\\frac bx$ 的导数是 $f^{\\prime}(x)=\\frac ax-\\frac b{x^2}$。若 $f(x)$ 在 $x=1$ 处取得最大值 $-4$，则 $a=$ ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "solve([a-b, b+4],[a,b])[a]",
+     "explain": "$f(1)=b=-4$；$f^{\\prime}(1)=a-b=0$，所以 $a=-4$。"
+    },
+    {
+     "stem": "函数 $f(x)$ 的导数是 $f^{\\prime}(x)=\\frac{2x^2-6x-2a}{(x^2+a)^2}$。若 $f(x)$ 在 $x=-2$ 处取得极值，则 $a=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve((2*x**2-6*x-2*a).subs(x,-2),a)[0]",
+     "explain": "分子为 $0$：$8+12-2a=0$，$a=10$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "导数看不出正负，就再求一次导",
+   "pid": "g11bu01p05",
+   "teach": "有时 $f^{\\prime}(x)$ 里既有 $e^x$ 又有 $x$，分解不了。那就把 $f^{\\prime}(x)$ 当成一个新函数，再求一次导，看它是升还是降，再找一个让它等于 $0$ 的数。比如 $f^{\\prime}(x)=e^x+x-1$，再求导是 $e^x+1>0$，一直升，而 $f^{\\prime}(0)=0$，所以 $x<0$ 时为负，$x>0$ 时为正。",
+   "q": [
+    {
+     "stem": "已知 $f^{\\prime}(x)=e^{x-3}+x-4$，它再求导得 $e^{x-3}+1>0$，并且 $f^{\\prime}(3)=0$。则 $f(x)$ 的单调递减区间是 ____（用开区间表示）",
+     "answer": "(-∞,3)",
+     "answerKind": "interval",
+     "explain": "$f^{\\prime}(x)$ 一直递增，在 $x=3$ 处为 $0$，所以 $x<3$ 时 $f^{\\prime}(x)<0$。"
+    },
+    {
+     "stem": "已知 $f^{\\prime}(x)=e^x-4x$，把它再求导，可以知道 $f^{\\prime}(x)$ 在 $x=$ ____ 处取得最小值",
+     "answer": "log(4)",
+     "answerKind": "number",
+     "verify": "solve(diff(exp(x)-4*x,x),x)[0]",
+     "explain": "再求导得 $e^x-4$，$x<\\ln4$ 时为负，$x>\\ln4$ 时为正，所以在 $x=\\ln4$ 处最小。"
+    },
+    {
+     "stem": "已知 $f^{\\prime}(x)=\\ln x-x-3$（$x>0$），把它再求导，可以算出 $f^{\\prime}(x)$ 的最大值为 ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "(log(x)-x-3).subs(x,solve(1/x-1,x)[0])",
+     "explain": "再求导得 $\\frac1x-1$，在 $x=1$ 处先升后降，最大值 $0-1-3=-4$。所以 $f^{\\prime}(x)$ 总是负的。"
+    },
+    {
+     "stem": "已知 $f^{\\prime}(x)=\\ln(x-4)+x-5$（$x>4$），它再求导后恒为正。则 $f(x)$ 的极小值点是 $x=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "nsolve(log(x-4)+x-5,x,4.9)",
+     "explain": "$f^{\\prime}(x)$ 一直递增，试数得 $f^{\\prime}(5)=\\ln1+0=0$，左负右正，极小值点是 $5$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "比函数值大小，先比自变量",
+   "pid": "g10au03p03",
+   "teach": "题目让你比 $f(\\text{甲})$ 和 $f(\\text{乙})$，别去硬算。先看甲、乙在哪个单调区间：递增时自变量大的函数值大，递减时反过来。比如 $f(x)$ 在 $(1,3)$ 上递减，$1<x<2$ 时 $2x-1$ 正好从 $1$ 走到 $3$，所以 $f(2x-1)$ 夹在 $f(3)$ 和 $f(1)$ 之间。",
+   "q": [
+    {
+     "stem": "函数 $f(x)$ 在 $[1,5]$ 上连续且递减，$f(1)=6$，$f(5)=-2$。当 $1<x<3$ 时，$f(2x-1)$ 的取值范围是 ____（用区间表示）",
+     "answer": "(-2,6)",
+     "answerKind": "interval",
+     "explain": "$1<x<3$ 时 $2x-1$ 在 $1$ 到 $5$ 之间，函数递减，所以值在 $f(5)$ 和 $f(1)$ 之间。"
+    },
+    {
+     "stem": "函数 $f(x)$ 在 $(0,+\\infty)$ 上递增。若 $m>0$ 且 $f(2m)<f(m+3)$，则 $m$ 的取值范围是 ____（用区间表示）",
+     "answer": "(0,3)",
+     "answerKind": "interval",
+     "explain": "递增时去掉 $f$ 方向不变：$2m<m+3$，得 $m<3$，再加上 $m>0$。"
+    },
+    {
+     "stem": "函数 $f(x)$ 在 $\\mathbf R$ 上递减。若 $f(1-m)>f(5)$，则 $m$ 的取值范围是 ____（用区间表示）",
+     "answer": "(-4,+∞)",
+     "answerKind": "interval",
+     "explain": "递减时去掉 $f$ 要变向：$1-m<5$，得 $m>-4$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-1#22": [
+   "a",
+   "b",
+   "g"
+  ],
+  "2024-new-gaokao-paper-1#10": [
+   "a",
+   "b",
+   "c",
+   "g"
+  ],
+  "2022-new-gaokao-paper-1#10": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2022-new-gaokao-paper-1#22": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2025-national-paper-2#18": [
+   "a",
+   "b",
+   "c",
+   "g"
+  ],
+  "2024-beijing#20": [
+   "a",
+   "b",
+   "f"
+  ],
+  "2024-national-paper-a-science#21": [
+   "f",
+   "b",
+   "c"
+  ],
+  "2022-national-paper-a-liberal#8": [
+   "e"
+  ],
+  "2022-national-paper-b-liberal#11": [
+   "a",
+   "b",
+   "d"
+  ],
+  "2021-beijing#19": [
+   "e",
+   "a",
+   "b",
+   "c"
+  ],
+  "2017-beijing-liberal#20": [
+   "f",
+   "b",
+   "d"
+  ],
+  "2015-beijing-liberal#19": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2015-chongqing-liberal#19": [
+   "e",
+   "a",
+   "b"
+  ],
+  "2015-anhui-liberal#21": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2015-hunan-liberal#21": [
+   "a",
+   "b",
+   "c"
+  ],
+  "2015-sichuan-liberal#15": [
+   "f",
+   "b"
+  ],
+  "2014-shaanxi-liberal#23": [
+   "a",
+   "b",
+   "c"
+  ]
+ }
+}

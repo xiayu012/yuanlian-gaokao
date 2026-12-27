@@ -1,0 +1,622 @@
+{
+ "mid": "trig.graph-prop",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "由 x 前面的数算周期",
+   "core": 1,
+   "pid": "g10au05p04",
+   "teach": "$\\sin$、$\\cos$ 走完一圈要 $2\\pi$。写成 $\\sin(\\omega x+\\varphi)$ 时，$x$ 走的速度变成 $\\omega$ 倍，所以周期 $T=\\frac{2\\pi}{|\\omega|}$，$\\varphi$、前面的系数、后面加的数都不影响它。例：$\\sin\\left(3x+\\frac\\pi4\\right)$ 的周期是 $\\frac{2\\pi}3$；$\\sin\\frac x2$ 的周期是 $2\\pi\\div\\frac12=4\\pi$。$\\tan$ 本来半圈就重复，周期是 $\\frac{\\pi}{|\\omega|}$。",
+   "q": [
+    {
+     "ref": "g10au05p04/q1"
+    },
+    {
+     "stem": "函数 $y=\\sin\\left(\\frac{x}{3}+\\frac{\\pi}{5}\\right)$ 的最小正周期为 ____",
+     "answer": "6*pi",
+     "answerKind": "number",
+     "verify": "2*pi/Rational(1,3)",
+     "explain": "$\\omega=\\frac13$，$T=2\\pi\\div\\frac13=6\\pi$。"
+    },
+    {
+     "stem": "函数 $y=2\\cos\\left(\\frac{\\pi}{4}x\\right)-1$ 的最小正周期为 ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "2*pi/(pi/4)",
+     "explain": "$\\omega=\\frac\\pi4$，$T=2\\pi\\div\\frac\\pi4=8$。前面的 $2$ 和后面的 $-1$ 不影响周期。"
+    },
+    {
+     "ref": "g10au05p04/q5"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "of": "a",
+   "t": "除以一个分数",
+   "pid": "g6au03p02",
+   "teach": "除以一个分数，等于乘它的倒数（上下颠倒）。例：$2\\div\\frac13=2\\times3=6$，$2\\div\\frac43=2\\times\\frac34=\\frac32$。求周期时 $2\\pi\\div\\frac13$ 也是这样，把 $\\pi$ 带着就行。常见的错是忘了颠倒，写成 $\\frac23$。",
+   "q": [
+    {
+     "ref": "g6au03p02/q2"
+    },
+    {
+     "ref": "g6au03p02/q3"
+    },
+    {
+     "stem": "$2\\div\\frac{4}{3}=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "2/Rational(4,3)",
+     "explain": "$2\\times\\frac34=\\frac32$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "由 x 的范围算出整体的范围",
+   "core": 1,
+   "pid": "g10au05p04",
+   "teach": "把 $\\omega x+\\varphi$ 看成一个整体 $t$。$x$ 的两个端点都先乘 $\\omega$ 再加 $\\varphi$，就得到 $t$ 的范围。例：$x\\in\\left[0,\\frac\\pi2\\right]$，$t=2x+\\frac\\pi6$：左端 $0+\\frac\\pi6=\\frac\\pi6$，右端 $\\pi+\\frac\\pi6=\\frac{7\\pi}6$，所以 $t\\in\\left[\\frac\\pi6,\\frac{7\\pi}6\\right]$。后面看增减、看最大最小，都在 $t$ 的范围里看。",
+   "q": [
+    {
+     "stem": "$x\\in\\left[0,\\frac{\\pi}{2}\\right]$，则 $2x-\\frac{\\pi}{3}$ 的最小值、最大值依次为 ____",
+     "answer": "-pi/3,2*pi/3",
+     "answerKind": "tuple",
+     "verify": "(2*0-pi/3,2*pi/2-pi/3)",
+     "explain": "左端 $0-\\frac\\pi3$，右端 $\\pi-\\frac\\pi3=\\frac{2\\pi}3$。"
+    },
+    {
+     "stem": "$x\\in\\left[-\\frac{\\pi}{6},\\frac{\\pi}{4}\\right]$，则 $2x+\\frac{\\pi}{6}$ 的最小值、最大值依次为 ____",
+     "answer": "-pi/6,2*pi/3",
+     "answerKind": "tuple",
+     "verify": "(2*(-pi/6)+pi/6,2*pi/4+pi/6)",
+     "explain": "左端 $-\\frac\\pi3+\\frac\\pi6=-\\frac\\pi6$，右端 $\\frac\\pi2+\\frac\\pi6=\\frac{2\\pi}3$。"
+    },
+    {
+     "stem": "$x\\in\\left[0,\\frac{\\pi}{4}\\right]$，则 $3x+\\frac{\\pi}{4}$ 的最小值、最大值依次为 ____",
+     "answer": "pi/4,pi",
+     "answerKind": "tuple",
+     "verify": "(pi/4,3*pi/4+pi/4)",
+     "explain": "左端 $\\frac\\pi4$，右端 $\\frac{3\\pi}4+\\frac\\pi4=\\pi$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "带 π 的分数先通分再加减",
+   "pid": "g5bu06p02",
+   "teach": "把 $\\pi$ 当成单位，只管前面的分数。分母不同先通分：$\\frac\\pi3-\\frac\\pi4=\\frac{4\\pi}{12}-\\frac{3\\pi}{12}=\\frac\\pi{12}$。减一个负数等于加：$\\frac\\pi4-\\left(-\\frac\\pi6\\right)=\\frac{3\\pi}{12}+\\frac{2\\pi}{12}=\\frac{5\\pi}{12}$。",
+   "q": [
+    {
+     "stem": "$\\frac{\\pi}{3}-\\left(-\\frac{\\pi}{6}\\right)=$ ____ $\\pi$（填分数）",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Rational(1,3)+Rational(1,6)",
+     "explain": "$\\frac26+\\frac16=\\frac36=\\frac12$。"
+    },
+    {
+     "stem": "$\\frac{5\\pi}{6}-\\frac{\\pi}{4}=$ ____ $\\pi$（填分数）",
+     "answer": "7/12",
+     "answerKind": "number",
+     "verify": "Rational(5,6)-Rational(1,4)",
+     "explain": "$\\frac{10}{12}-\\frac3{12}=\\frac7{12}$。"
+    },
+    {
+     "stem": "$\\frac{2\\pi}{3}+\\frac{\\pi}{4}=$ ____ $\\pi$（填分数）",
+     "answer": "11/12",
+     "answerKind": "number",
+     "verify": "Rational(2,3)+Rational(1,4)",
+     "explain": "$\\frac8{12}+\\frac3{12}=\\frac{11}{12}$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "让整体落进上升段，解出 x",
+   "core": 1,
+   "pid": "g10au05p04",
+   "teach": "$\\sin t$ 在 $-\\frac\\pi2$ 到 $\\frac\\pi2$ 上升，在 $\\frac\\pi2$ 到 $\\frac{3\\pi}2$ 下降；$\\cos t$ 在 $0$ 到 $\\pi$ 下降，在 $-\\pi$ 到 $0$ 上升。把整体放进这一段，再解出 $x$。例：$y=\\sin\\left(2x-\\frac\\pi6\\right)$，$-\\frac\\pi2\\le2x-\\frac\\pi6\\le\\frac\\pi2$，三边加 $\\frac\\pi6$ 再除以 $2$，$-\\frac\\pi6\\le x\\le\\frac\\pi3$，这就是一段递增区间，其他的隔一个周期 $\\pi$ 重复。",
+   "q": [
+    {
+     "stem": "函数 $y=\\sin\\left(2x+\\frac{\\pi}{6}\\right)$ 的递增区间里，包含 $x=0$ 的那一段，左端点、右端点依次为 ____",
+     "answer": "-pi/3,pi/6",
+     "answerKind": "tuple",
+     "verify": "((-pi/2-pi/6)/2,(pi/2-pi/6)/2)",
+     "explain": "$-\\frac\\pi2\\le2x+\\frac\\pi6\\le\\frac\\pi2$，解得 $-\\frac\\pi3\\le x\\le\\frac\\pi6$。"
+    },
+    {
+     "stem": "函数 $y=\\cos\\left(x+\\frac{\\pi}{5}\\right)$ 的递减区间里，包含 $x=0$ 的那一段，左端点、右端点依次为 ____",
+     "answer": "-pi/5,4*pi/5",
+     "answerKind": "tuple",
+     "verify": "(0-pi/5,pi-pi/5)",
+     "explain": "$0\\le x+\\frac\\pi5\\le\\pi$，解得 $-\\frac\\pi5\\le x\\le\\frac{4\\pi}5$。"
+    },
+    {
+     "stem": "函数 $y=\\sin\\left(x-\\frac{\\pi}{3}\\right)$ 的递减区间里，包含 $x=\\pi$ 的那一段，左端点、右端点依次为 ____",
+     "answer": "5*pi/6,11*pi/6",
+     "answerKind": "tuple",
+     "verify": "(pi/2+pi/3,3*pi/2+pi/3)",
+     "explain": "$\\frac\\pi2\\le x-\\frac\\pi3\\le\\frac{3\\pi}2$，解得 $\\frac{5\\pi}6\\le x\\le\\frac{11\\pi}6$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "三边一起加减、同除，解出 x",
+   "pid": "g7bu05p02",
+   "teach": "三段连在一起的不等式，三边要做同样的事：先一起加减，把常数挪走，再一起除以 $x$ 前面的数。例：$-3\\le2x+1\\le5$，三边减 $1$ 得 $-4\\le2x\\le4$，再除以 $2$，$-2\\le x\\le2$。除以负数时，不等号要全部反过来。",
+   "q": [
+    {
+     "stem": "$0\\le3x-1\\le2$，则 $x$ 的最小值、最大值依次为 ____",
+     "answer": "1/3,1",
+     "answerKind": "tuple",
+     "verify": "(Rational(1,3),Rational(2+1,3))",
+     "explain": "三边加 $1$ 再除以 $3$。"
+    },
+    {
+     "stem": "$-\\frac{1}{2}\\le2x+\\frac{1}{6}\\le\\frac{1}{2}$，则 $x$ 的最小值、最大值依次为 ____",
+     "answer": "-1/3,1/6",
+     "answerKind": "tuple",
+     "verify": "((-Rational(1,2)-Rational(1,6))/2,(Rational(1,2)-Rational(1,6))/2)",
+     "explain": "三边减 $\\frac16$ 得 $-\\frac23\\le2x\\le\\frac13$，再除以 $2$。"
+    },
+    {
+     "stem": "解不等式 $-2x+1\\le7$，解集为 $x\\ge$ ____",
+     "answer": "-3",
+     "answerKind": "number",
+     "verify": "solve(Eq(-2*x+1,7),x)[0]",
+     "explain": "$-2x\\le6$，除以 $-2$ 要变号，$x\\ge-3$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "在整体的范围里读最大最小值",
+   "pid": "g10au05p04",
+   "teach": "整体 $t$ 的范围有了，就在 $\\sin t$ 的一圈图象上截这一段看高低。先看有没有盖住最高处 $\\frac\\pi2$（值 $1$）和最低处 $\\frac{3\\pi}2$、$-\\frac\\pi2$（值 $-1$），再比两个端点。例：$t\\in\\left[\\frac\\pi6,\\frac{7\\pi}6\\right]$，盖住了 $\\frac\\pi2$，最大值 $1$；两端是 $\\frac12$ 和 $-\\frac12$，最小值 $-\\frac12$。只看端点会漏掉中间的最高点。",
+   "q": [
+    {
+     "stem": "$t\\in\\left[\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right]$，则 $2\\sin t$ 的最小值、最大值依次为 ____",
+     "answer": "1,2",
+     "answerKind": "tuple",
+     "verify": "(2*sin(pi/6),2*sin(pi/2))",
+     "explain": "盖住 $\\frac\\pi2$，最大 $2$；两端 $\\sin\\frac\\pi6=\\frac12$ 更小，最小 $1$。"
+    },
+    {
+     "stem": "$t\\in\\left[-\\frac{\\pi}{3},\\frac{\\pi}{4}\\right]$，则 $\\sin t$ 的最小值、最大值依次为 ____",
+     "answer": "-sqrt(3)/2,sqrt(2)/2",
+     "answerKind": "tuple",
+     "verify": "(sin(-pi/3),sin(pi/4))",
+     "explain": "这一段一直上升，最小在左端，最大在右端。"
+    },
+    {
+     "stem": "$t\\in\\left[\\frac{\\pi}{4},\\frac{5\\pi}{4}\\right]$，则 $4\\cos t$ 的最小值为 ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "4*cos(pi)",
+     "explain": "这一段盖住了 $t=\\pi$，那里 $\\cos t=-1$，所以最小值是 $-4$，不在端点上。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "把大角换成锐角，再写出值",
+   "pid": "g10au05p03",
+   "teach": "两件事：先看它和 $\\pi$（或 $2\\pi$）差多少，那个差就是要用的锐角；再看它落在第几象限定正负。例：$\\sin\\frac{7\\pi}6$，$\\frac{7\\pi}6=\\pi+\\frac\\pi6$，锐角是 $\\frac\\pi6$，在第三象限，正弦为负，所以是 $-\\frac12$。正负口诀：第一象限全正，第二只有 $\\sin$ 正，第三只有 $\\tan$ 正，第四只有 $\\cos$ 正。",
+   "q": [
+    {
+     "ref": "g10au05p03/q2"
+    },
+    {
+     "ref": "g10au05p03/q3"
+    },
+    {
+     "stem": "$\\sin\\frac{4\\pi}{3}=$ ____",
+     "answer": "-sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "sin(4*pi/3)",
+     "explain": "$\\frac{4\\pi}3=\\pi+\\frac\\pi3$，第三象限正弦为负，得 $-\\frac{\\sqrt3}2$。"
+    },
+    {
+     "stem": "$\\cos\\frac{3\\pi}{4}=$ ____",
+     "answer": "-sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "cos(3*pi/4)",
+     "explain": "$\\frac{3\\pi}4=\\pi-\\frac\\pi4$，第二象限余弦为负，得 $-\\frac{\\sqrt2}2$。"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "of": "d1",
+   "t": "记住 30°、45°、60° 的值",
+   "pid": "g9bu03p02",
+   "teach": "画两个三角形就不用死背。直角边 $1$、$1$ 的等腰直角三角形，斜边 $\\sqrt2$，所以 $\\sin45^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}2$。三边 $1,\\sqrt3,2$ 的三角形里，$30^\\circ$ 对着最短的边 $1$，所以 $\\sin30^\\circ=\\frac12$，$\\cos30^\\circ=\\frac{\\sqrt3}2$，$\\tan30^\\circ=\\frac{\\sqrt3}3$；$60^\\circ$ 正好把 $\\sin$、$\\cos$ 对调。$\\frac\\pi6,\\frac\\pi4,\\frac\\pi3$ 就是 $30^\\circ,45^\\circ,60^\\circ$。",
+   "q": [
+    {
+     "ref": "g9bu03p02/q3"
+    },
+    {
+     "ref": "g9bu03p02/q10"
+    },
+    {
+     "stem": "$\\cos\\frac{\\pi}{6}=$ ____",
+     "answer": "sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "cos(pi/6)",
+     "explain": "$\\frac\\pi6=30^\\circ$，三边 $1,\\sqrt3,2$，邻边比斜边是 $\\frac{\\sqrt3}2$。"
+    },
+    {
+     "stem": "$2\\cos\\frac{\\pi}{3}+4\\sin\\frac{\\pi}{6}=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "2*cos(pi/3)+4*sin(pi/6)",
+     "explain": "两个值都是 $\\frac12$，$1+2=3$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "找对称轴和对称中心",
+   "core": 1,
+   "pid": "g10au05p04",
+   "teach": "$\\sin$ 的对称轴过最高、最低点，整体等于 $\\frac\\pi2+k\\pi$；对称中心是和中线的交点，整体等于 $k\\pi$。$\\cos$ 正好反过来。$\\tan$ 没有对称轴，对称中心处整体等于 $\\frac{k\\pi}2$。例：$y=\\sin\\left(2x+\\frac\\pi6\\right)$ 的对称轴：$2x+\\frac\\pi6=\\frac\\pi2+k\\pi$，$x=\\frac\\pi6+\\frac{k\\pi}2$。偶函数就是 $x=0$ 是对称轴，代进去一样算。",
+   "q": [
+    {
+     "ref": "g10au05p04/q8"
+    },
+    {
+     "stem": "点 $(a,0)$ 是 $y=\\sin\\left(2x-\\frac{\\pi}{4}\\right)$ 图象的一个对称中心，$a>0$，则 $a$ 的最小值为 ____",
+     "answer": "pi/8",
+     "answerKind": "number",
+     "verify": "pi/4/2",
+     "explain": "$2a-\\frac\\pi4=k\\pi$，$a=\\frac\\pi8+\\frac{k\\pi}2$，最小的正数是 $\\frac\\pi8$。"
+    },
+    {
+     "stem": "$y=\\sin(x+\\varphi)$ 是偶函数，$\\pi<\\varphi<2\\pi$，则 $\\varphi=$ ____",
+     "answer": "3*pi/2",
+     "answerKind": "number",
+     "verify": "pi/2+pi",
+     "explain": "$x=0$ 是对称轴，$\\varphi=\\frac\\pi2+k\\pi$，范围里只有 $\\frac{3\\pi}2$。"
+    },
+    {
+     "stem": "点 $(a,0)$ 是 $y=\\tan\\left(x+\\frac{\\pi}{3}\\right)$ 图象的一个对称中心，$a>0$，则 $a$ 的最小值为 ____",
+     "answer": "pi/6",
+     "answerKind": "number",
+     "verify": "pi/2-pi/3",
+     "explain": "$a+\\frac\\pi3=\\frac{k\\pi}2$，取 $k=1$，$a=\\frac\\pi6$。只取 $k\\pi$ 会漏掉它。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "相邻最高点、最低点差半个周期",
+   "pid": "g10au05p04",
+   "teach": "从最高点走到旁边的最低点，正好半圈，所以横坐标差半个周期 $\\frac T2$。相邻两条对称轴也差 $\\frac T2$，最高点到旁边的零点差 $\\frac T4$。例：$x=\\frac\\pi6$ 和 $x=\\frac{2\\pi}3$ 是相邻的两条对称轴，$\\frac T2=\\frac\\pi2$，$T=\\pi$。如果说函数在两条对称轴之间一直上升，那左边是最低点，右边是最高点。",
+   "q": [
+    {
+     "stem": "$y=\\sin(\\omega x+\\varphi)$ 图象的相邻两条对称轴相距 $\\frac{\\pi}{3}$，则最小正周期为 ____",
+     "answer": "2*pi/3",
+     "answerKind": "number",
+     "verify": "2*pi/3",
+     "explain": "相邻对称轴差半个周期，$T=2\\times\\frac\\pi3$。"
+    },
+    {
+     "stem": "$f(x)=3\\sin(\\omega x+\\varphi)$，$f(x_1)=3$，$f(x_2)=-3$，$|x_1-x_2|$ 的最小值为 $2$，则最小正周期为 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "2*2",
+     "explain": "一个最高一个最低，最近时差半个周期，$T=4$。"
+    },
+    {
+     "stem": "$y=\\cos(\\omega x+\\varphi)$ 图象的一个最高点和旁边最近的零点，横坐标相差 $\\frac{\\pi}{8}$，则最小正周期为 ____",
+     "answer": "pi/2",
+     "answerKind": "number",
+     "verify": "4*pi/8",
+     "explain": "差四分之一个周期，$T=4\\times\\frac\\pi8=\\frac\\pi2$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "代入一个点，按范围定 φ 或 ω",
+   "pid": "g10au05p04",
+   "teach": "把点代进去，得到整体等于几，后面要带上 $k\\pi$ 或 $2k\\pi$，再用题里给的范围挑 $k$。例：$y=\\sin(2x+\\varphi)$，$0<\\varphi<\\pi$，$x=\\frac\\pi6$ 是零点：$\\frac\\pi3+\\varphi=k\\pi$，$\\varphi=-\\frac\\pi3+k\\pi$，在 $0$ 到 $\\pi$ 里的只有 $\\frac{2\\pi}3$。最高点就让整体等于 $\\frac\\pi2+2k\\pi$。",
+   "q": [
+    {
+     "stem": "$y=\\sin(2x+\\varphi)$，$0<\\varphi<\\pi$，$x=\\frac{\\pi}{3}$ 是它的零点，则 $\\varphi=$ ____",
+     "answer": "pi/3",
+     "answerKind": "number",
+     "verify": "pi-2*pi/3",
+     "explain": "$\\frac{2\\pi}3+\\varphi=k\\pi$，范围里取 $k=1$，$\\varphi=\\frac\\pi3$。"
+    },
+    {
+     "stem": "$f(x)=\\sin(x+\\varphi)$，$|\\varphi|<\\frac{\\pi}{2}$，$f(0)=-\\frac{1}{2}$，则 $\\varphi=$ ____",
+     "answer": "-pi/6",
+     "answerKind": "number",
+     "verify": "asin(-Rational(1,2))",
+     "explain": "$\\sin\\varphi=-\\frac12$，这个范围里只有 $-\\frac\\pi6$。"
+    },
+    {
+     "stem": "$y=\\cos\\left(\\omega x+\\frac{\\pi}{4}\\right)$，$\\omega>0$，$x=\\frac{\\pi}{8}$ 是它的零点，则 $\\omega$ 的最小值为 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "(pi/2-pi/4)/(pi/8)",
+     "explain": "$\\frac{\\pi\\omega}8+\\frac\\pi4=\\frac\\pi2+k\\pi$，$\\omega=2+8k$，最小正数是 $2$。"
+    },
+    {
+     "stem": "$y=\\sin(2x+\\varphi)$，$|\\varphi|<\\frac{\\pi}{2}$，$x=\\frac{\\pi}{8}$ 是图象的一条对称轴，则 $\\varphi=$ ____",
+     "answer": "pi/4",
+     "answerKind": "number",
+     "verify": "pi/2-pi/4",
+     "explain": "$\\frac\\pi4+\\varphi=\\frac\\pi2+k\\pi$，范围里只有 $\\frac\\pi4$。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "解带分数的一元一次方程",
+   "pid": "g7au05p03",
+   "teach": "先把没有未知数的项挪到右边，通分算好，再除以未知数前面的数。例：$\\frac x9+\\frac16=\\frac12$，$\\frac x9=\\frac12-\\frac16=\\frac13$，两边乘 $9$，$x=3$。如果每项都带 $\\pi$，先把 $\\pi$ 约掉，就是这种方程。",
+   "q": [
+    {
+     "ref": "g7au05p03/q3"
+    },
+    {
+     "stem": "解方程 $\\frac{x}{8}+\\frac{1}{4}=\\frac{1}{2}$，$x=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve(Eq(x/8+Rational(1,4),Rational(1,2)),x)[0]",
+     "explain": "$\\frac x8=\\frac14$，$x=2$。"
+    },
+    {
+     "stem": "解方程 $x+\\frac{2}{3}=\\frac{1}{2}$，$x=$ ____",
+     "answer": "-1/6",
+     "answerKind": "number",
+     "verify": "Rational(1,2)-Rational(2,3)",
+     "explain": "$\\frac36-\\frac46=-\\frac16$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "用公式合成一个 sin 或 cos",
+   "pid": "g10au05p05",
+   "teach": "周期、增减这些性质，要先写成一个 $\\sin(\\omega x+\\varphi)$ 才看得出来。常用三条：$\\cos^2x-\\sin^2x=\\cos2x$，$\\sin x\\cos x=\\frac12\\sin2x$，$\\sin x\\cos\\varphi+\\cos x\\sin\\varphi=\\sin(x+\\varphi)$，都是把公式倒着用。例：$\\sin2x\\cos\\frac\\pi3+\\cos2x\\sin\\frac\\pi3=\\sin\\left(2x+\\frac\\pi3\\right)$。",
+   "q": [
+    {
+     "stem": "$\\sin3x\\cos\\frac{\\pi}{7}-\\cos3x\\sin\\frac{\\pi}{7}=\\sin(3x+\\varphi)$，$|\\varphi|<\\pi$，则 $\\varphi=$ ____",
+     "answer": "-pi/7",
+     "answerKind": "number",
+     "verify": "asin(-sin(pi/7))",
+     "explain": "减号对应差角，$\\sin\\left(3x-\\frac\\pi7\\right)$。"
+    },
+    {
+     "stem": "$\\cos^22x-\\sin^22x=\\cos\\omega x$，$\\omega>0$，则 $\\omega=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "2*2",
+     "explain": "角是 $2x$，两倍是 $4x$。"
+    },
+    {
+     "stem": "$3\\sin x\\cos x=m\\sin2x$，则 $m=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "simplify(3*sin(x)*cos(x)/sin(2*x))",
+     "explain": "$\\sin x\\cos x=\\frac12\\sin2x$，乘 $3$ 得 $\\frac32$。"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "t": "先数一个周期，再乘周期的个数",
+   "pid": null,
+   "teach": "三角函数每过一个周期就重复一遍。所以数交点、数解时，先看清一个周期里有几个，再看给的范围里有几个周期，最后单独看头尾。例：$\\sin2x=\\frac12$ 在 $[0,2\\pi]$ 有几个解？$\\sin2x$ 的周期是 $\\pi$，一个周期里穿过高度 $\\frac12$ 两次，$[0,2\\pi]$ 有 $2$ 个周期，共 $4$ 个。",
+   "q": [
+    {
+     "stem": "方程 $\\sin3x=\\frac13$ 在 $[0,2\\pi]$ 上有 ____ 个解",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "2*(2*pi/(2*pi/3))",
+     "explain": "周期 $\\frac{2\\pi}3$，$[0,2\\pi]$ 里有 $3$ 个周期，每个周期 $2$ 个解，共 $6$ 个。"
+    },
+    {
+     "stem": "方程 $\\cos\\pi x=\\frac12$ 在 $[0,10]$ 上有 ____ 个解",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "2*(10/(2*pi/pi))",
+     "explain": "周期是 $2$，$[0,10]$ 里有 $5$ 个周期，每个周期 $2$ 个解，共 $10$ 个。"
+    },
+    {
+     "stem": "$1$ 到 $50$ 的整数里，除以 $6$ 余 $1$ 的一共有 ____ 个",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "floor(Rational(50-1,6))+1",
+     "explain": "每 $6$ 个里有 $1$ 个，$48$ 个数里有 $8$ 个，剩下的 $49$ 也是，共 $9$ 个。"
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "t": "写出 sin、cos 大于或小于某值的范围",
+   "pid": "g10au05p04",
+   "teach": "先找等于的那两个角，再看中间那段是高还是低。例：在 $[0,2\\pi]$ 上 $\\sin x\\ge\\frac12$：等于 $\\frac12$ 的是 $\\frac\\pi6$ 和 $\\frac{5\\pi}6$，中间更高，所以 $\\frac\\pi6\\le x\\le\\frac{5\\pi}6$。如果是 $\\cos3x>0$，就把 $3x$ 当整体，$-\\frac\\pi2<3x<\\frac\\pi2$，再除以 $3$。",
+   "q": [
+    {
+     "stem": "$x\\in[0,2\\pi]$，$\\cos x\\le\\frac{1}{2}$，则 $x$ 的最小值、最大值依次为 ____",
+     "answer": "pi/3,5*pi/3",
+     "answerKind": "tuple",
+     "verify": "(acos(Rational(1,2)),2*pi-acos(Rational(1,2)))",
+     "explain": "等于 $\\frac12$ 的是 $\\frac\\pi3$、$\\frac{5\\pi}3$，中间这段余弦更小。"
+    },
+    {
+     "stem": "$x\\in(0,\\pi)$，$\\sin x>\\frac{\\sqrt2}{2}$，则 $x$ 的范围是 $(a,b)$，$a$、$b$ 依次为 ____",
+     "answer": "pi/4,3*pi/4",
+     "answerKind": "tuple",
+     "verify": "(asin(sqrt(2)/2),pi-asin(sqrt(2)/2))",
+     "explain": "等于 $\\frac{\\sqrt2}2$ 的是 $\\frac\\pi4$、$\\frac{3\\pi}4$，中间更高。"
+    },
+    {
+     "stem": "从 $x=0$ 往右走，$\\cos5x$ 一直大于 $0$，直到 $x=$ ____ 时第一次变成 $0$",
+     "answer": "pi/10",
+     "answerKind": "number",
+     "verify": "(pi/2)/5",
+     "explain": "$5x=\\frac\\pi2$，$x=\\frac\\pi{10}$。"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "t": "对 sin(ωx+φ) 求导",
+   "pid": "g11bu01p02",
+   "teach": "$\\sin$ 求导变 $\\cos$，$\\cos$ 求导变 $-\\sin$，里面是 $\\omega x+\\varphi$ 时，外面再乘一个 $\\omega$。例：$f(x)=\\sin\\left(2x+\\frac\\pi6\\right)$，$f^{\\prime}(x)=2\\cos\\left(2x+\\frac\\pi6\\right)$，在 $x=0$ 处斜率是 $2\\cos\\frac\\pi6=\\sqrt3$。导数为正就上升，为负就下降，它的值就是切线的斜率。",
+   "q": [
+    {
+     "stem": "$f(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$，则曲线在 $x=0$ 处切线的斜率为 ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "diff(sin(2*x+pi/3),x).subs(x,0)",
+     "explain": "$f^{\\prime}(x)=2\\cos\\left(2x+\\frac\\pi3\\right)$，$2\\cos\\frac\\pi3=1$。"
+    },
+    {
+     "stem": "$f(x)=\\cos3x$，则 $f^{\\prime}\\left(\\frac{\\pi}{6}\\right)=$ ____",
+     "answer": "-3",
+     "answerKind": "number",
+     "verify": "diff(cos(3*x),x).subs(x,pi/6)",
+     "explain": "$f^{\\prime}(x)=-3\\sin3x$，$\\sin\\frac\\pi2=1$，得 $-3$。"
+    },
+    {
+     "stem": "$f(x)=4\\cos x-\\cos2x$，则 $f^{\\prime}\\left(\\frac{\\pi}{2}\\right)=$ ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "diff(4*cos(x)-cos(2*x),x).subs(x,pi/2)",
+     "explain": "$f^{\\prime}(x)=-4\\sin x+2\\sin2x$，$\\sin\\frac\\pi2=1$，$\\sin\\pi=0$，得 $-4$。"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "t": "平移后写出新式子",
+   "pid": "g10au05p04",
+   "teach": "平移只改 $x$：向左移 $h$，把每个 $x$ 换成 $x+h$；向右移 $h$，换成 $x-h$。换的时候要带着括号，前面的 $\\omega$ 会乘进去。例：$y=\\sin2x$ 向右移 $\\frac\\pi6$，得 $\\sin2\\left(x-\\frac\\pi6\\right)=\\sin\\left(2x-\\frac\\pi3\\right)$，不是 $\\sin\\left(2x-\\frac\\pi6\\right)$。",
+   "q": [
+    {
+     "stem": "把 $y=\\sin2x$ 的图象向左平移 $\\frac{\\pi}{5}$，得到 $y=\\sin(2x+\\varphi)$，$0<\\varphi<\\pi$，则 $\\varphi=$ ____",
+     "answer": "2*pi/5",
+     "answerKind": "number",
+     "verify": "2*(pi/5)",
+     "explain": "$\\sin2\\left(x+\\frac\\pi5\\right)=\\sin\\left(2x+\\frac{2\\pi}5\\right)$。"
+    },
+    {
+     "stem": "把 $y=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$ 的图象向右平移 $\\frac{\\pi}{4}$，得到 $y=\\sin(2x+\\varphi)$，$|\\varphi|<\\pi$，则 $\\varphi=$ ____",
+     "answer": "-pi/6",
+     "answerKind": "number",
+     "verify": "2*(-pi/4)+pi/3",
+     "explain": "$2\\left(x-\\frac\\pi4\\right)+\\frac\\pi3=2x-\\frac\\pi2+\\frac\\pi3=2x-\\frac\\pi6$。"
+    },
+    {
+     "stem": "把 $y=\\cos3x$ 的图象向右平移 $\\frac{\\pi}{12}$，得到 $y=\\cos(3x+\\varphi)$，$|\\varphi|<\\pi$，则 $\\varphi=$ ____",
+     "answer": "-pi/4",
+     "answerKind": "number",
+     "verify": "3*(-pi/12)",
+     "explain": "$3\\left(x-\\frac\\pi{12}\\right)=3x-\\frac\\pi4$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-1#4": [
+   "b",
+   "c"
+  ],
+  "2025-national-paper-1#4": [
+   "e"
+  ],
+  "2025-national-paper-1#19": [
+   "n",
+   "m",
+   "d"
+  ],
+  "2024-new-gaokao-paper-1#7": [
+   "a",
+   "j"
+  ],
+  "2024-new-gaokao-paper-2#9": [
+   "e",
+   "a"
+  ],
+  "2026-national-paper-1#13": [
+   "e",
+   "b",
+   "c",
+   "d"
+  ],
+  "2026-tianjin#16": [
+   "a",
+   "b",
+   "d",
+   "h"
+  ],
+  "2025-shanghai-spring#16": [
+   "a",
+   "j"
+  ],
+  "2024-beijing#6": [
+   "f",
+   "a"
+  ],
+  "2024-tianjin#7": [
+   "a",
+   "b",
+   "d"
+  ],
+  "2023-beijing#17": [
+   "g",
+   "h",
+   "f",
+   "a"
+  ],
+  "2023-national-paper-b-science#6": [
+   "f",
+   "a",
+   "g"
+  ],
+  "2023-tianjin#5": [
+   "a",
+   "e"
+  ],
+  "2022-beijing#5": [
+   "h",
+   "b",
+   "c"
+  ],
+  "2022-new-gaokao-paper-2#9": [
+   "g",
+   "b",
+   "c",
+   "e",
+   "n"
+  ],
+  "2022-tianjin#9": [
+   "a",
+   "c",
+   "b",
+   "d",
+   "p"
+  ],
+  "2022-national-paper-b-science#15": [
+   "a",
+   "g"
+  ],
+  "2020-tianjin#8": [
+   "a",
+   "e",
+   "p"
+  ]
+ }
+}

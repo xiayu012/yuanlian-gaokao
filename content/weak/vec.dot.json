@@ -1,0 +1,519 @@
+{
+ "mid": "vec.dot",
+ "nodes": [
+  {
+   "id": "d",
+   "t": "把垂直写成数量积等于 0",
+   "core": 1,
+   "pid": "g10bu01p03",
+   "teach": "题目说两个向量垂直，马上写：它们的数量积等于 $0$。谁和谁垂直就乘谁，别看漏。比如 $\\boldsymbol a\\perp(\\boldsymbol a+\\boldsymbol b)$，写成 $\\boldsymbol a\\cdot(\\boldsymbol a+\\boldsymbol b)=0$，也就是 $|\\boldsymbol a|^2+\\boldsymbol a\\cdot\\boldsymbol b=0$，若 $|\\boldsymbol a|=2$，$\\boldsymbol a\\cdot\\boldsymbol b=-4$。有坐标就直接乘坐标：$(x,3)\\perp(6,-2)$，$6x-6=0$，$x=1$。",
+   "q": [
+    {
+     "ref": "g10bu01p02/q4"
+    },
+    {
+     "stem": "已知 $(\\boldsymbol b-3\\boldsymbol a)\\perp\\boldsymbol b$，$|\\boldsymbol b|=6$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "solve(36-3*x,x)[0]",
+     "explain": "$(\\boldsymbol b-3\\boldsymbol a)\\cdot\\boldsymbol b=0$，$36-3\\boldsymbol a\\cdot\\boldsymbol b=0$，$\\boldsymbol a\\cdot\\boldsymbol b=12$。"
+    },
+    {
+     "stem": "已知向量 $(x,2)$ 与 $(3,x+5)$ 垂直，则 $x=$ ____",
+     "answer": "-2",
+     "answerKind": "number",
+     "verify": "solve(3*x+2*(x+5),x)[0]",
+     "explain": "$3x+2(x+5)=0$，$5x=-10$，$x=-2$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "把平行写成交叉相乘相等",
+   "pid": "g10bu01p02",
+   "teach": "平行和垂直的式子不一样，别混。$(x_1,y_1)$ 和 $(x_2,y_2)$ 平行，是交叉相乘相等：$x_1y_2=x_2y_1$。垂直才是对着乘再相加等于 $0$。比如 $(2,3)$ 和 $(4,m)$：平行是 $2m=12$，$m=6$；垂直是 $8+3m=0$。",
+   "q": [
+    {
+     "ref": "g10bu01p02/q3"
+    },
+    {
+     "stem": "已知向量 $(x,4)$ 与 $(-3,2)$ 平行，则 $x=$ ____",
+     "answer": "-6",
+     "answerKind": "number",
+     "verify": "solve(2*x+12,x)[0]",
+     "explain": "交叉相乘：$2x=4\\times(-3)$，$x=-6$。"
+    },
+    {
+     "stem": "已知向量 $(3,x)$ 与 $(x,12)$ 平行，则 $x$ 的所有可能值为 ____（用逗号隔开）",
+     "answer": "6,-6",
+     "answerKind": "set",
+     "verify": "solve(x**2-36,x)",
+     "explain": "交叉相乘：$x^2=36$，$x=6$ 或 $-6$。"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "of": "d",
+   "t": "解含括号的方程",
+   "pid": "g7au05p03",
+   "teach": "去括号时，外面的数要和里面每一项都乘。然后把带未知数的放一边，数放另一边。比如 $3(2+k)+3=0$，去括号 $6+3k+3=0$，$3k=-9$，$k=-3$。要是有 $x^2$，又没有常数项，就提出 $x$：$x^2+3x=0$，$x=0$ 或 $-3$。",
+   "q": [
+    {
+     "stem": "解方程：$2(k-1)+5=0$，$k=$ ____",
+     "answer": "-3/2",
+     "answerKind": "number",
+     "verify": "solve(2*(k-1)+5,k)[0]",
+     "explain": "$2k-2+5=0$，$2k=-3$，$k=-\\frac32$。"
+    },
+    {
+     "stem": "解方程：$m+4(m+2)=3$，$m=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "solve(m+4*(m+2)-3,m)[0]",
+     "explain": "$5m+8=3$，$5m=-5$，$m=-1$。"
+    },
+    {
+     "stem": "方程 $x(x+4)+3x=0$ 的所有根为 ____（用逗号隔开）",
+     "answer": "0,-7",
+     "answerKind": "set",
+     "verify": "solve(x*(x+4)+3*x,x)",
+     "explain": "$x^2+7x=0$，$x(x+7)=0$，$x=0$ 或 $-7$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "用长度和夹角算数量积",
+   "pid": "g10bu01p03",
+   "teach": "没给坐标，就用 $\\boldsymbol a\\cdot\\boldsymbol b=|\\boldsymbol a||\\boldsymbol b|\\cos\\theta$，两个长度乘夹角的余弦。比如 $|\\boldsymbol a|=2$，$|\\boldsymbol b|=3$，夹角 $120^\\circ$，结果是 $2\\times3\\times(-\\frac12)=-3$，夹角是钝角就是负数。夹角要把两个向量的起点放在一起看，首尾相接时看到的那个角，要用 $180^\\circ$ 去减。",
+   "q": [
+    {
+     "ref": "g10bu01p03/q1"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol a|=4$，$|\\boldsymbol b|=\\sqrt2$，$\\boldsymbol a$ 与 $\\boldsymbol b$ 的夹角为 $135^\\circ$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$ ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "4*sqrt(2)*cos(3*pi/4)",
+     "explain": "$4\\times\\sqrt2\\times(-\\frac{\\sqrt2}{2})=-4$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol a|=5$，$|\\boldsymbol b|=3$，$\\boldsymbol a$ 与 $\\boldsymbol b$ 夹角的余弦值为 $\\frac25$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "5*3*Rational(2,5)",
+     "explain": "$5\\times3\\times\\frac25=6$。"
+    },
+    {
+     "ref": "g10bu01p03/q7"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "像整式一样展开，别漏交叉项",
+   "core": 1,
+   "pid": "g10bu01p03",
+   "teach": "向量的数量积可以像整式相乘那样展开：$|\\boldsymbol a+2\\boldsymbol b|^2=|\\boldsymbol a|^2+4\\boldsymbol a\\cdot\\boldsymbol b+4|\\boldsymbol b|^2$，$(\\boldsymbol a+\\boldsymbol b)\\cdot(\\boldsymbol a-\\boldsymbol b)=|\\boldsymbol a|^2-|\\boldsymbol b|^2$。看到长度，先平方再展开。比如 $|\\boldsymbol a|=1$，$|\\boldsymbol b|=2$，$\\boldsymbol a\\cdot\\boldsymbol b=1$，$|\\boldsymbol a+\\boldsymbol b|^2=1+2+4=7$。三个向量加起来是 $\\boldsymbol 0$，也是整体平方，每两个都有一个交叉项。",
+   "q": [
+    {
+     "stem": "已知 $|\\boldsymbol a|=1$，$|\\boldsymbol b|=2$，$\\boldsymbol a\\cdot\\boldsymbol b=-1$，则 $|2\\boldsymbol a-\\boldsymbol b|^2=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "4*1-4*(-1)+4",
+     "explain": "$4|\\boldsymbol a|^2-4\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol b|^2=4+4+4=12$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol a|=3$，$|\\boldsymbol b|=\\sqrt5$，则 $(\\boldsymbol a+\\boldsymbol b)\\cdot(\\boldsymbol a-\\boldsymbol b)=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "9-5",
+     "explain": "交叉项抵消，剩 $|\\boldsymbol a|^2-|\\boldsymbol b|^2=9-5=4$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol b|=4$，$\\boldsymbol a\\cdot\\boldsymbol b=3$，则 $(2\\boldsymbol a+\\boldsymbol b)\\cdot\\boldsymbol b=$ ____",
+     "answer": "22",
+     "answerKind": "number",
+     "verify": "2*3+16",
+     "explain": "$2\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol b|^2=6+16=22$，$\\boldsymbol b\\cdot\\boldsymbol b$ 是长度的平方。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a+\\boldsymbol b+\\boldsymbol c=\\boldsymbol 0$，$|\\boldsymbol a|=|\\boldsymbol b|=2$，$|\\boldsymbol c|=3$，则 $\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a=$ ____",
+     "answer": "-17/2",
+     "answerKind": "number",
+     "verify": "-Rational(4+4+9,2)",
+     "explain": "整体平方：$4+4+9+2(\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a)=0$，所以是 $-\\frac{17}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "展开完全平方和平方差",
+   "pid": "g8au04p03",
+   "teach": "$(a+b)^2=a^2+2ab+b^2$，$(a-b)^2=a^2-2ab+b^2$，$(a+b)(a-b)=a^2-b^2$。带系数的，系数也要平方，中间那项是“$2$ × 前 × 后”。比如 $(3a-2b)^2=9a^2-12ab+4b^2$。向量的平方照着抄就行，$ab$ 换成数量积。",
+   "q": [
+    {
+     "ref": "g8au04p03/q4"
+    },
+    {
+     "stem": "展开：$(a+3b)^2=$ ____",
+     "answer": "a^2+6*a*b+9*b^2",
+     "answerKind": "expr",
+     "verify": "expand((a+3*b)**2)",
+     "explain": "前平方 $a^2$，中间 $2\\times a\\times3b=6ab$，后平方 $9b^2$。"
+    },
+    {
+     "stem": "展开：$(2a+b)(2a-b)=$ ____",
+     "answer": "4*a^2-b^2",
+     "answerKind": "expr",
+     "verify": "expand((2*a+b)*(2*a-b))",
+     "explain": "平方差：$(2a)^2-b^2=4a^2-b^2$。"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "of": "c",
+   "t": "自己乘自己，等于长度的平方",
+   "pid": "g10bu01p03",
+   "teach": "$\\boldsymbol a\\cdot\\boldsymbol a$ 是自己和自己的数量积，夹角是 $0^\\circ$，余弦是 $1$，所以 $\\boldsymbol a\\cdot\\boldsymbol a=|\\boldsymbol a|^2$，不是 $|\\boldsymbol a|$。比如 $|\\boldsymbol a|=3$，$\\boldsymbol a\\cdot\\boldsymbol a=9$。反过来，知道 $\\boldsymbol a\\cdot\\boldsymbol a=8$，长度要开方：$|\\boldsymbol a|=2\\sqrt2$。",
+   "q": [
+    {
+     "stem": "已知 $|\\boldsymbol b|=\\sqrt7$，则 $\\boldsymbol b\\cdot\\boldsymbol b=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "sqrt(7)**2",
+     "explain": "$\\boldsymbol b\\cdot\\boldsymbol b=|\\boldsymbol b|^2=7$。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a\\cdot\\boldsymbol a=12$，则 $|\\boldsymbol a|=$ ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(12)",
+     "explain": "$|\\boldsymbol a|^2=12$，开方得 $2\\sqrt3$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol a|=2$，则 $(3\\boldsymbol a)\\cdot(5\\boldsymbol a)=$ ____",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "15*2**2",
+     "explain": "$15\\,\\boldsymbol a\\cdot\\boldsymbol a=15|\\boldsymbol a|^2=15\\times4=60$。"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "t": "把数量积当未知数，消掉它",
+   "pid": "g7bu04p02",
+   "teach": "平方展开后，会有 $|\\boldsymbol a|^2$、$|\\boldsymbol b|^2$、$\\boldsymbol a\\cdot\\boldsymbol b$ 三个量，把它们都当成普通的未知数，联立几个式子，把不要的消掉。比如 $|\\boldsymbol a|^2=2\\boldsymbol a\\cdot\\boldsymbol b$，又 $|\\boldsymbol a|^2+|\\boldsymbol b|^2-2\\boldsymbol a\\cdot\\boldsymbol b=3$，把 $2\\boldsymbol a\\cdot\\boldsymbol b$ 换成 $|\\boldsymbol a|^2$，前后抵消，$|\\boldsymbol b|^2=3$，$|\\boldsymbol b|=\\sqrt3$。最后别忘了开方。",
+   "q": [
+    {
+     "stem": "已知 $|\\boldsymbol a|^2=2\\boldsymbol a\\cdot\\boldsymbol b$，且 $|\\boldsymbol a|^2+|\\boldsymbol b|^2-2\\boldsymbol a\\cdot\\boldsymbol b=5$，则 $|\\boldsymbol b|=$ ____",
+     "answer": "sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(solve(2*x+y-2*x-5,y)[0])",
+     "explain": "把 $2\\boldsymbol a\\cdot\\boldsymbol b$ 换成 $|\\boldsymbol a|^2$，抵消后 $|\\boldsymbol b|^2=5$，$|\\boldsymbol b|=\\sqrt5$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol b|^2=3\\boldsymbol a\\cdot\\boldsymbol b$，且 $1+6\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol b|^2=19$，则 $|\\boldsymbol b|=$ ____",
+     "answer": "sqrt(6)",
+     "answerKind": "number",
+     "verify": "sqrt(solve(1+3*x-19,x)[0])",
+     "explain": "$6\\boldsymbol a\\cdot\\boldsymbol b=2|\\boldsymbol b|^2$，代入：$1+3|\\boldsymbol b|^2=19$，$|\\boldsymbol b|^2=6$，$|\\boldsymbol b|=\\sqrt6$。"
+    },
+    {
+     "stem": "已知 $|\\boldsymbol a|=2$，$|\\boldsymbol b|=1$，且 $|\\boldsymbol a|^2+4\\boldsymbol a\\cdot\\boldsymbol b+4|\\boldsymbol b|^2=10$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "solve(4+4*x+4-10,x)[0]",
+     "explain": "代入：$4+4\\boldsymbol a\\cdot\\boldsymbol b+4=10$，$\\boldsymbol a\\cdot\\boldsymbol b=\\frac12$。"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "of": "i",
+   "t": "整体代入，消去一个未知数",
+   "pid": "g7bu04p02",
+   "teach": "两个式子有相同的一块，就整块换掉。比如 $y=2x$，$3x+y=10$，把 $y$ 换成 $2x$，$5x=10$，$x=2$。整块也行：$x-2y=0$ 就是 $2y=x$，看到 $2y$ 就写 $x$。换完只剩一个未知数，就能解了。",
+   "q": [
+    {
+     "stem": "已知 $x-2y=3$，$x+z-2y=11$，则 $z=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "solve([x-2*y-3,x+z-2*y-11],[x,z])[z]",
+     "explain": "$x-2y$ 整块换成 $3$，$3+z=11$，$z=8$。"
+    },
+    {
+     "stem": "已知 $x=3y$，$2x+3y=18$，则 $x=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve([x-3*y,2*x+3*y-18],[x,y])[x]",
+     "explain": "$3y$ 换成 $x$：$3x=18$，$x=6$。"
+    },
+    {
+     "stem": "已知 $2y=5x$，$x+4y=22$，则 $x=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve([2*y-5*x,x+4*y-22],[x,y])[x]",
+     "explain": "$4y=10x$，代入：$11x=22$，$x=2$。"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "t": "把向量拆成好算的两段",
+   "pid": "g10bu01p02",
+   "teach": "没有坐标、又不好直接算时，选好算的向量来拆。有两个互相垂直的，就拿它们当坐标轴。有中心的，就都从中心出发：$\\overrightarrow{PA}=\\overrightarrow{OA}-\\overrightarrow{OP}$，各个顶点的向量加起来是 $\\boldsymbol 0$，平方后交叉项一起没了。比如正方形中心 $O$ 到顶点距离是 $1$，$OP=\\frac12$，$PA^2+PB^2+PC^2+PD^2=4\\times\\frac14+4\\times1=5$。",
+   "q": [
+    {
+     "stem": "正三角形 $ABC$ 的中心为 $O$，$OA=2$，点 $P$ 满足 $OP=1$，则 $PA^2+PB^2+PC^2=$ ____",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "sum([(1-2*cos(2*pi*k/3))**2+(2*sin(2*pi*k/3))**2 for k in range(3)])",
+     "explain": "$\\overrightarrow{PA}=\\overrightarrow{OA}-\\overrightarrow{OP}$，三个平方相加，交叉项因为 $\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC}=\\boldsymbol 0$ 没了，得 $3\\times4+3\\times1=15$。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a\\perp\\boldsymbol b$，$|\\boldsymbol a|=|\\boldsymbol b|=2$，$\\boldsymbol a\\cdot\\boldsymbol c=6$，$\\boldsymbol b\\cdot\\boldsymbol c=2$，则 $|\\boldsymbol c|=$ ____",
+     "answer": "sqrt(10)",
+     "answerKind": "number",
+     "verify": "sqrt(Rational(6,2)**2+Rational(2,2)**2)",
+     "explain": "把 $\\boldsymbol a$、$\\boldsymbol b$ 的方向当坐标轴，$\\boldsymbol c$ 的坐标是 $(\\frac62,\\frac22)=(3,1)$，长度 $\\sqrt{10}$。"
+    },
+    {
+     "stem": "正方形 $ABCD$ 的边长为 $2$，$E$ 是 $BC$ 的中点，则 $\\overrightarrow{AE}\\cdot\\overrightarrow{BD}=$ ____",
+     "answer": "-2",
+     "answerKind": "number",
+     "verify": "2*(-2)+1*2",
+     "explain": "以 $A$ 为原点建坐标，$\\overrightarrow{AE}=(2,1)$，$\\overrightarrow{BD}=(-2,2)$，乘起来是 $-4+2=-2$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "用坐标算向量的长度",
+   "pid": "g10bu01p02",
+   "teach": "长度 = 横坐标平方加纵坐标平方，再开方：$|(x,y)|=\\sqrt{x^2+y^2}$。比如 $|(2,-4)|=\\sqrt{4+16}=2\\sqrt5$。要求 $\\boldsymbol a-\\boldsymbol b$ 的长度，先把坐标减好，再算长度，不能两个长度相减。两点之间的距离也是这样，先用终点减起点。",
+   "q": [
+    {
+     "ref": "g10bu01p02/q2"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a=(-5,12)$，则 $|\\boldsymbol a|=$ ____",
+     "answer": "13",
+     "answerKind": "number",
+     "verify": "sqrt((-5)**2+12**2)",
+     "explain": "$\\sqrt{25+144}=\\sqrt{169}=13$。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a=(4,1)$，$\\boldsymbol b=(1,3)$，则 $|\\boldsymbol a-\\boldsymbol b|=$ ____",
+     "answer": "sqrt(13)",
+     "answerKind": "number",
+     "verify": "sqrt((4-1)**2+(1-3)**2)",
+     "explain": "$\\boldsymbol a-\\boldsymbol b=(3,-2)$，长度 $\\sqrt{9+4}=\\sqrt{13}$。"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "of": "f",
+   "t": "坐标相加减、乘一个数",
+   "pid": "g10bu01p02",
+   "teach": "向量相加减，就是横的跟横的算，纵的跟纵的算；乘一个数，两个坐标都乘。减负数要变成加，这里最容易错。比如 $(2,1)-(-2,4)=(2+2,1-4)=(4,-3)$。",
+   "q": [
+    {
+     "ref": "g10bu01p02/q1"
+    },
+    {
+     "ref": "g10bu01p02/q9"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a=(-1,3)$，$\\boldsymbol b=(2,-4)$，则 $\\boldsymbol a-\\boldsymbol b$ 的坐标为 ____（逗号隔开）",
+     "answer": "-3,7",
+     "answerKind": "tuple",
+     "verify": "[-1-2,3+4]",
+     "explain": "横：$-1-2=-3$；纵：$3-(-4)=7$。"
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "t": "用坐标算数量积",
+   "core": 1,
+   "pid": "g10bu01p03",
+   "teach": "横坐标相乘，纵坐标相乘，再加起来：$(x_1,y_1)\\cdot(x_2,y_2)=x_1x_2+y_1y_2$。结果是一个数，不是向量。比如 $(-2,3)\\cdot(1,5)=-2+15=13$。坐标里有字母也一样乘，$(k,2)\\cdot(3,k)=3k+2k=5k$。",
+   "q": [
+    {
+     "ref": "g10bu01p03/q3"
+    },
+    {
+     "stem": "计算：$(2,-1)\\cdot(-5,-3)=$ ____",
+     "answer": "-7",
+     "answerKind": "number",
+     "verify": "2*(-5)+(-1)*(-3)",
+     "explain": "$2\\times(-5)+(-1)\\times(-3)=-10+3=-7$。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a=(k,3)$，$\\boldsymbol b=(2,k+1)$，则 $\\boldsymbol a\\cdot\\boldsymbol b=$ ____（用 $k$ 表示）",
+     "answer": "5*k+3",
+     "answerKind": "expr",
+     "verify": "expand(2*k+3*(k+1))",
+     "explain": "$2k+3(k+1)=5k+3$。"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "of": "a",
+   "t": "正负数的乘法和加法",
+   "pid": "g7au02p03",
+   "teach": "同号相乘得正，异号相乘得负。先把两个积分别算好，带着符号写下来，再相加。比如 $(-2)\\times3+4\\times(-1)=-6+(-4)=-10$，两个负数加起来更小。",
+   "q": [
+    {
+     "stem": "计算：$(-2)\\times3+(-4)\\times(-5)=$ ____",
+     "answer": "14",
+     "answerKind": "number",
+     "verify": "-2*3+20",
+     "explain": "$-6+20=14$。"
+    },
+    {
+     "stem": "计算：$3\\times(-4)+(-2)\\times1=$ ____",
+     "answer": "-14",
+     "answerKind": "number",
+     "verify": "3*(-4)-2",
+     "explain": "$-12+(-2)=-14$。"
+    },
+    {
+     "stem": "计算：$(-1)\\times(-6)+5\\times(-3)=$ ____",
+     "answer": "-9",
+     "answerKind": "number",
+     "verify": "6-15",
+     "explain": "$6-15=-9$。"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "of": "a",
+   "t": "认出两角和的余弦公式",
+   "pid": "g10au05p05",
+   "teach": "坐标是余弦和正弦时，乘出来常常能合成一个角：$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\cos(\\alpha+\\beta)$，$\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta=\\cos(\\alpha-\\beta)$。中间的符号和括号里是反的。比如 $\\cos50^\\circ\\cos10^\\circ-\\sin50^\\circ\\sin10^\\circ=\\cos60^\\circ=\\frac12$。",
+   "q": [
+    {
+     "ref": "g10au05p05/q2"
+    },
+    {
+     "stem": "$\\cos25^\\circ\\cos20^\\circ-\\sin25^\\circ\\sin20^\\circ=$ ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "cos(pi/4)",
+     "explain": "合成 $\\cos(25^\\circ+20^\\circ)=\\cos45^\\circ=\\frac{\\sqrt2}{2}$。"
+    },
+    {
+     "stem": "$\\cos80^\\circ\\cos40^\\circ-\\sin80^\\circ\\sin40^\\circ=$ ____",
+     "answer": "-1/2",
+     "answerKind": "number",
+     "verify": "cos(2*pi/3)",
+     "explain": "合成 $\\cos(80^\\circ+40^\\circ)=\\cos120^\\circ=-\\frac12$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "用数量积求夹角的余弦",
+   "pid": "g10bu01p03",
+   "teach": "把数量积公式倒过来：$\\cos\\theta=\\frac{\\boldsymbol a\\cdot\\boldsymbol b}{|\\boldsymbol a||\\boldsymbol b|}$，数量积放上面，两个长度相乘放下面。比如 $\\boldsymbol a\\cdot\\boldsymbol b=3$，$|\\boldsymbol a|=2$，$|\\boldsymbol b|=3$，$\\cos\\theta=\\frac12$，夹角是 $60^\\circ$。三个量先分别算好再代，不容易乱。",
+   "q": [
+    {
+     "ref": "g10bu01p03/q10"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a\\cdot\\boldsymbol b=4$，$|\\boldsymbol a|=2$，$|\\boldsymbol b|=3$，则 $\\boldsymbol a$ 与 $\\boldsymbol b$ 夹角的余弦值为 ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "Rational(4,6)",
+     "explain": "$\\frac{4}{2\\times3}=\\frac23$。"
+    },
+    {
+     "stem": "已知 $\\boldsymbol a\\cdot\\boldsymbol b=-3$，$|\\boldsymbol a|=\\sqrt3$，$|\\boldsymbol b|=2$，则 $\\boldsymbol a$ 与 $\\boldsymbol b$ 夹角的余弦值为 ____",
+     "answer": "-sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "-3/(2*sqrt(3))",
+     "explain": "$\\frac{-3}{2\\sqrt3}=-\\frac{\\sqrt3}{2}$，负的说明是钝角。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-1#10": [
+   "f",
+   "a"
+  ],
+  "2021-new-gaokao-paper-2#15": [
+   "c"
+  ],
+  "2023-new-gaokao-paper-2#13": [
+   "c",
+   "i"
+  ],
+  "2023-new-gaokao-paper-1#3": [
+   "d",
+   "c",
+   "a"
+  ],
+  "2024-new-gaokao-paper-2#3": [
+   "d",
+   "c",
+   "i"
+  ],
+  "2024-beijing#5": [
+   "c"
+  ],
+  "2024-national-paper-a-science#9": [
+   "d",
+   "a"
+  ],
+  "2023-beijing#3": [
+   "c",
+   "a"
+  ],
+  "2023-national-paper-a-liberal#3": [
+   "a",
+   "f",
+   "g"
+  ],
+  "2023-shanghai#2": [
+   "a"
+  ],
+  "2022-national-paper-a-liberal#13": [
+   "d",
+   "a"
+  ],
+  "2022-national-paper-a-science#13": [
+   "c",
+   "b"
+  ],
+  "2022-national-paper-b-liberal#3": [
+   "f"
+  ],
+  "2022-national-paper-b-science#3": [
+   "c",
+   "i"
+  ],
+  "2022-zhejiang#17": [
+   "k",
+   "c"
+  ],
+  "2022-shanghai#11": [
+   "k",
+   "f"
+  ],
+  "2021-national-paper-a-science#14": [
+   "d",
+   "a"
+  ]
+ }
+}

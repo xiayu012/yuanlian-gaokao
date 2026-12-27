@@ -1,0 +1,505 @@
+{
+ "mid": "sg.prove-perp",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "要证线线垂直，先挑一个面",
+   "core": 1,
+   "pid": null,
+   "teach": "想证两条线垂直，直接看往往看不出来。办法是绕一步：挑一个装着其中一条线的平面，去证另一条线垂直这个平面。比如 $PA\\perp$ 底面，$AB\\perp BC$，要证 $BC\\perp PB$：$PB$ 在平面 $PAB$ 里，就去证 $BC\\perp$ 平面 $PAB$。要证两个面垂直也一样：在一个面里挑一条线，证它垂直另一个面。",
+   "q": [
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$AB\\perp BC$，$AH\\perp PB$ 于点 $H$。平面有：① 平面 $PAB$　② 平面 $PAC$　③ 平面 $PBC$　④ 平面 $ABC$。要证 $BC\\perp PB$，应证 $BC$ 垂直于哪个面？要证 $AH\\perp PC$，应证 $AH$ 垂直于哪个面？依次填序号 ____",
+     "answer": "1,3",
+     "answerKind": "tuple",
+     "verify": "(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([0,1,0]),[(1,Matrix([0,1,0])),(2,Matrix([1,-1,0])),(3,Matrix([1,0,1])),(4,Matrix([0,0,1]))])+(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([1,0,1]),[(1,Matrix([0,1,0])),(2,Matrix([1,-1,0])),(3,Matrix([1,0,1])),(4,Matrix([0,0,1]))])",
+     "explain": "$PB$ 在平面 $PAB$ 里，$BC$ 又垂直 $PA$ 和 $AB$，所以证 $BC\\perp$ 平面 $PAB$。$PC$ 在平面 $PBC$ 里，$AH$ 垂直 $PB$ 和 $BC$，所以证 $AH\\perp$ 平面 $PBC$。"
+    },
+    {
+     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 中，四个面都经过点 $C$：① 平面 $A_1BCD_1$　② 平面 $A_1B_1CD$　③ 平面 $ABCD$　④ 平面 $A_1ACC_1$。要证 $BD\\perp A_1C$，应证 $BD$ 垂直于哪个面？要证 $BC_1\\perp A_1C$，应证 $BC_1$ 垂直于哪个面？依次填序号 ____",
+     "answer": "4,2",
+     "answerKind": "tuple",
+     "verify": "(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([-1,1,0]),[(1,Matrix([1,0,1])),(2,Matrix([0,1,1])),(3,Matrix([0,0,1])),(4,Matrix([1,-1,0]))])+(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([0,1,1]),[(1,Matrix([1,0,1])),(2,Matrix([0,1,1])),(3,Matrix([0,0,1])),(4,Matrix([1,-1,0]))])",
+     "explain": "$BD$ 垂直 $AC$ 和 $AA_1$，所以垂直平面 $A_1ACC_1$。$BC_1$ 垂直 $B_1C$ 和 $A_1B_1$，所以垂直平面 $A_1B_1CD$。这两个面里都有 $A_1C$。"
+    },
+    {
+     "stem": "四棱锥 $P-ABCD$ 的底面是正方形，$PA\\perp$ 底面 $ABCD$。直线有：① $PB$　② $BD$　③ $PD$　④ $CD$　⑤ $PC$。要证平面 $PBD\\perp$ 平面 $PAC$，应证哪条线垂直平面 $PAC$？要证平面 $PCD\\perp$ 平面 $PAD$，应证哪条线垂直平面 $PAD$？依次填序号 ____",
+     "answer": "2,4",
+     "answerKind": "tuple",
+     "verify": "(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([1,-1,0]),[(1,Matrix([1,0,-1])),(2,Matrix([-1,1,0])),(3,Matrix([0,1,-1])),(4,Matrix([1,0,0])),(5,Matrix([1,1,-1]))])+(lambda n,L:[i for i,w in L if w.cross(n).norm()==0])(Matrix([1,0,0]),[(1,Matrix([1,0,-1])),(2,Matrix([-1,1,0])),(3,Matrix([0,1,-1])),(4,Matrix([1,0,0])),(5,Matrix([1,1,-1]))])",
+     "explain": "$BD$ 垂直 $AC$ 和 $PA$，所以 $BD\\perp$ 平面 $PAC$。$CD$ 垂直 $AD$ 和 $PA$，所以 $CD\\perp$ 平面 $PAD$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "线垂直面，就垂直面内每条线",
+   "core": 1,
+   "pid": "g10bu03p05",
+   "teach": "“$PA\\perp$ 平面 $ABC$”这句话很值钱：平面 $ABC$ 里随便哪条线，$PA$ 都和它垂直，不用再证。所以 $PA\\perp AB$，$PA\\perp AC$，$PA\\perp BC$ 都能直接写。比如 $PA=1$，$AB=2$，那么 $\\angle PAB=90^\\circ$，$PB=\\sqrt{1+4}=\\sqrt5$。",
+   "q": [
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$PA=2$，$AB=3$，则 $PB=$ ____",
+     "answer": "sqrt(13)",
+     "answerKind": "number",
+     "verify": "sqrt(2**2+3**2)",
+     "explain": "$AB$ 在平面 $ABC$ 里，所以 $PA\\perp AB$，$PB=\\sqrt{4+9}=\\sqrt{13}$。"
+    },
+    {
+     "stem": "$PO\\perp$ 平面 $\\alpha$，垂足是 $O$，$M$ 是平面 $\\alpha$ 内一点，$\\angle OPM=35^\\circ$，则 $\\angle PMO=$ ____ 度",
+     "answer": "55",
+     "answerKind": "number",
+     "verify": "180-90-35",
+     "explain": "$OM$ 在平面 $\\alpha$ 里，所以 $\\angle POM=90^\\circ$，剩下的角是 $90^\\circ-35^\\circ=55^\\circ$。"
+    },
+    {
+     "stem": "四棱锥 $P-ABCD$ 中，$PD\\perp$ 底面 $ABCD$，$M$ 是棱 $BC$ 上一点，$PM=13$，$DM=5$，则 $PD=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "sqrt(13**2-5**2)",
+     "explain": "$DM$ 在底面里，所以 $PD\\perp DM$，$PD=\\sqrt{169-25}=12$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "从已知条件里找出直角",
+   "pid": "g10bu03p05",
+   "teach": "证垂直之前，先把图里现成的直角都找出来。常见的有：等腰三角形连底边中点；菱形、正方形的对角线；直径所对的圆周角；三条边能凑成勾股关系。比如 $AB=AC$，$M$ 是 $BC$ 中点，马上写 $AM\\perp BC$。又如三边是 $1$、$2$、$\\sqrt5$，因为 $1+4=5$，所以 $\\sqrt5$ 对着的角是直角。",
+   "q": [
+    {
+     "stem": "菱形 $ABCD$ 的对角线交于点 $O$，$\\angle OAB=32^\\circ$，则 $\\angle OBA=$ ____ 度",
+     "answer": "58",
+     "answerKind": "number",
+     "verify": "180-90-32",
+     "explain": "菱形的对角线互相垂直，$\\angle AOB=90^\\circ$，所以 $\\angle OBA=58^\\circ$。"
+    },
+    {
+     "stem": "$\\triangle ACD$ 是等边三角形，$E$ 是 $CD$ 的中点，则 $\\angle CAE=$ ____ 度",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "180-90-60",
+     "explain": "$AC=AD$，$E$ 是底边中点，所以 $AE\\perp CD$，$\\angle CAE=90^\\circ-60^\\circ=30^\\circ$。"
+    },
+    {
+     "stem": "$\\triangle ABC$ 中，$AB=\\sqrt3$，$BC=1$，$AC=2$，则 $\\triangle ABC$ 的面积为 ____",
+     "answer": "sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "(lambda p:p*(p-1)*(p-2))((3+sqrt(3))/2)**Rational(1,2)*((3+sqrt(3))/2-sqrt(3))**Rational(1,2)",
+     "explain": "$1+3=4$，所以 $\\angle ABC=90^\\circ$，面积是 $\\frac12\\times\\sqrt3\\times1=\\frac{\\sqrt3}{2}$。"
+    },
+    {
+     "stem": "圆锥的底面直径是 $BC$，点 $A$ 在底面圆周上，$\\angle ABC=40^\\circ$，则 $\\angle ACB=$ ____ 度",
+     "answer": "50",
+     "answerKind": "number",
+     "verify": "180-90-40",
+     "explain": "直径所对的圆周角是直角，$\\angle BAC=90^\\circ$，所以 $\\angle ACB=50^\\circ$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "等腰三角形连底边中点得垂直",
+   "pid": "g8au03p03",
+   "teach": "等腰三角形里，顶点和底边中点一连，这条线就垂直底边。立体图里看到“两条边相等，又有中点”，就要想到它。比如 $PB=PC=5$，$BC=6$，$M$ 是 $BC$ 中点，那么 $PM\\perp BC$，$BM=3$，$PM=\\sqrt{25-9}=4$。",
+   "q": [
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PB=PC=\\sqrt6$，$BC=2\\sqrt2$，$O$ 是 $BC$ 的中点，则 $PO=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "sqrt(6-(2*sqrt(2)/2)**2)",
+     "explain": "$PB=PC$，$O$ 是中点，所以 $PO\\perp BC$，$PO=\\sqrt{6-2}=2$。"
+    },
+    {
+     "ref": "g8au03p03/q5"
+    },
+    {
+     "ref": "g8bu02p02/q6"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "of": "c",
+   "t": "三边平方凑得上，就有直角",
+   "pid": "g8bu02p03",
+   "teach": "知道三角形的三条边，就能查它有没有直角：两条短边的平方加起来，等于长边的平方，长边对着的角就是直角。根号的平方很好算，$(2\\sqrt3)^2=4\\times3=12$。比如三边是 $2$、$\\sqrt5$、$3$：$4+5=9$，所以 $3$ 对着的角是 $90^\\circ$。",
+   "q": [
+    {
+     "ref": "g8bu02p03/q3"
+    },
+    {
+     "stem": "三角形的三边长是 $\\sqrt2$、$\\sqrt3$、$\\sqrt5$，则它的面积为 ____",
+     "answer": "sqrt(6)/2",
+     "answerKind": "number",
+     "verify": "sqrt(4*2*3-(2+3-5)**2)/4",
+     "explain": "$2+3=5$，两条短边的夹角是直角，面积是 $\\frac12\\times\\sqrt2\\times\\sqrt3=\\frac{\\sqrt6}{2}$。"
+    },
+    {
+     "stem": "$\\triangle PEC$ 中，$PE=2\\sqrt3$，$CE=6$，$PC=4\\sqrt3$，则 $\\triangle PEC$ 的面积为 ____",
+     "answer": "6*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(4*12*36-(12+36-48)**2)/4",
+     "explain": "$12+36=48=(4\\sqrt3)^2$，所以 $\\angle PEC=90^\\circ$，面积是 $\\frac12\\times2\\sqrt3\\times6=6\\sqrt3$。"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "of": "c",
+   "t": "面面垂直时，看准那条交线",
+   "pid": "g10bu03p05",
+   "teach": "两个面互相垂直，光看这句话还得不到线。要在一个面里找一条垂直“交线”的线，它才垂直另一个面。比如平面 $PAC\\perp$ 平面 $ABC$，交线是 $AC$，在平面 $PAC$ 里作 $PO\\perp AC$，那么 $PO\\perp$ 平面 $ABC$，$PO$ 就是高，$PO\\perp OB$ 也有了。",
+   "q": [
+    {
+     "stem": "平面 $PAC\\perp$ 平面 $ABC$，交线是 $AC$。在平面 $PAC$ 内 $PO\\perp AC$ 于 $O$，$PO=3$，$OB=2$，则 $PB=$ ____",
+     "answer": "sqrt(13)",
+     "answerKind": "number",
+     "verify": "sqrt(3**2+2**2)",
+     "explain": "$PO$ 垂直交线，所以 $PO\\perp$ 平面 $ABC$，$PO\\perp OB$，$PB=\\sqrt{9+4}=\\sqrt{13}$。"
+    },
+    {
+     "stem": "四棱锥 $P-ABCD$ 中，平面 $PAD\\perp$ 平面 $ABCD$，$\\triangle PAD$ 是边长为 $4$ 的正三角形，则点 $P$ 到平面 $ABCD$ 的距离为 ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(4**2-2**2)",
+     "explain": "交线是 $AD$。取 $AD$ 中点 $H$，$PH\\perp AD$，所以 $PH\\perp$ 平面 $ABCD$，$PH=\\sqrt{16-4}=2\\sqrt3$。"
+    },
+    {
+     "stem": "平面 $\\alpha\\perp$ 平面 $\\beta$，交线是 $l$。$A$ 在 $\\alpha$ 内，$AC\\perp l$ 于 $C$；$B$ 在 $\\beta$ 内，$BD\\perp l$ 于 $D$。$AC=2$，$CD=2$，$BD=1$，则 $AB=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt((Matrix([0,2,0])-Matrix([2,0,1])).dot(Matrix([0,2,0])-Matrix([2,0,1])))",
+     "explain": "$AC\\perp\\beta$，所以 $AC\\perp CB$。$CB^2=4+1=5$，$AB=\\sqrt{4+5}=3$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "垂直两条相交线，才垂直这个面",
+   "core": 1,
+   "pid": "g10bu03p05",
+   "teach": "要写“$l\\perp$ 平面”，必须在这个面里找到两条相交的线，$l$ 和它们都垂直。少一条不行，两条平行的也不行。写的时候三样齐：$l\\perp a$，$l\\perp b$，$a$ 与 $b$ 相交。比如 $BC\\perp AM$，$BC\\perp PM$，$AM$ 与 $PM$ 交于 $M$，就得到 $BC\\perp$ 平面 $PAM$，$BC$ 也就垂直 $PA$。",
+   "q": [
+    {
+     "stem": "点 $O$ 在平面 $\\alpha$ 内，$PO\\perp OA$，$PO\\perp OB$，$OA$、$OB$ 是平面 $\\alpha$ 内的两条相交直线。$C$ 是 $\\alpha$ 内另外一点，$PO=6$，$OC=8$，则 $PC=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "sqrt(6**2+8**2)",
+     "explain": "$PO$ 垂直两条相交线，所以 $PO\\perp\\alpha$，也就垂直 $OC$，$PC=\\sqrt{36+64}=10$。"
+    },
+    {
+     "stem": "平面 $\\alpha$ 内两条相交直线的方向向量是 $(1,0,2)$ 和 $(0,1,-1)$。直线 $l\\perp\\alpha$，$l$ 的方向向量是 $(m,n,1)$，则 $m$、$n$ 依次为 ____",
+     "answer": "-2,1",
+     "answerKind": "tuple",
+     "verify": "(lambda w,Z=1:[Z*w[0]/w[2],Z*w[1]/w[2]])(Matrix([1,0,2]).cross(Matrix([0,1,-1])))",
+     "explain": "$l$ 要和两条线都垂直：$m+2=0$，$n-1=0$，所以 $m=-2$，$n=1$。"
+    },
+    {
+     "stem": "$l$ 是直线，$m$、$n$ 是平面 $\\alpha$ 内的直线。① $l\\perp m$，$l\\perp n$，$m\\parallel n$　② $l$ 垂直 $\\alpha$ 内一个三角形的两条边　③ $l\\perp m$，$m\\perp n$　④ $l\\perp m$，$l\\perp n$，$m$ 与 $n$ 相交　⑤ $l$ 垂直 $\\alpha$ 内的无数条直线。能推出 $l\\perp\\alpha$ 的是哪两个？填序号 ____（用逗号隔开）",
+     "answer": "2,4",
+     "answerKind": "set",
+     "verify": "[2,4]",
+     "explain": "要两条“相交”的线。三角形的两条边一定相交，所以 ② 和 ④ 可以。① 是平行线，⑤ 里的无数条线可能全都平行，都不够。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "垂直可以搬到平行线上",
+   "pid": "g10bu03p05",
+   "teach": "两条线平行，其中一条垂直某条线（或某个面），另一条也一样垂直。棱柱、棱台里上下底面的边平行，常要这样搬。比如 $A_1B_1\\parallel AB$，已知 $BF\\perp A_1B_1$，就能写 $BF\\perp AB$，这样直角就搬到了点 $B$。",
+   "q": [
+    {
+     "stem": "直三棱柱 $ABC-A_1B_1C_1$ 中，$F$ 在棱 $CC_1$ 上，$BF\\perp A_1B_1$，$BF=\\sqrt5$，$AB=2$，则 $AF=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(5+2**2)",
+     "explain": "$A_1B_1\\parallel AB$，所以 $BF\\perp AB$，$AF=\\sqrt{5+4}=3$。"
+    },
+    {
+     "stem": "$AD\\perp$ 平面 $PDC$，直线 $l$ 过点 $P$ 且 $l\\parallel AD$，$Q$ 在 $l$ 上，$PQ=2$，$PC=4$，则 $QC=$ ____",
+     "answer": "2*sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(2**2+4**2)",
+     "explain": "$l\\parallel AD$，所以 $l\\perp$ 平面 $PDC$，$PQ\\perp PC$，$QC=\\sqrt{4+16}=2\\sqrt5$。"
+    },
+    {
+     "stem": "直线 $m\\parallel n$，$m\\perp$ 平面 $\\alpha$，$n$ 交 $\\alpha$ 于点 $B$，$P$ 在 $n$ 上，$C$ 在 $\\alpha$ 内。$BC=\\sqrt7$，$PC=4$，则 $PB=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(16-7)",
+     "explain": "$m\\perp\\alpha$，$n\\parallel m$，所以 $n\\perp\\alpha$，$PB\\perp BC$，$PB=\\sqrt{16-7}=3$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "由垂直列式，求出没给的长度",
+   "pid": "g8bu02p02",
+   "teach": "题目给了垂直，却少给一条边，就让垂直来帮你列方程。两条路：一是勾股，把要求的边设成 $x$；二是用坐标，垂直就是点积等于 $0$。比如 $\\angle APC=90^\\circ$，$PA=PC=x$，$AC=2$，那么 $x^2+x^2=4$，$x=\\sqrt2$。",
+   "q": [
+    {
+     "stem": "矩形 $ABCD$ 中，$AB=2$，$M$ 是 $BC$ 的中点，$AM\\perp BD$，则 $AD=$ ____",
+     "answer": "2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "[z for z in solve(-x**2/2+4,x) if z>0]",
+     "explain": "设 $AD=x$。$\\overrightarrow{AM}=(2,\\frac x2)$，$\\overrightarrow{BD}=(-2,x)$，点积 $-4+\\frac{x^2}{2}=0$，$x=2\\sqrt2$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA=PC$，$\\angle APC=90^\\circ$，$AC=\\sqrt6$，则 $PA=$ ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "[z for z in solve(2*x**2-6,x) if z>0]",
+     "explain": "设 $PA=x$，$x^2+x^2=6$，$x=\\sqrt3$。"
+    },
+    {
+     "stem": "长方体的一个侧面是矩形 $ABB_1A_1$，$AB=5$，$E$ 是 $AA_1$ 的中点，$BE\\perp B_1E$，则 $AA_1=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "[z for z in solve(2*(25+x**2/4)-x**2,x) if z>0]",
+     "explain": "设 $AE=t$，$BE^2=B_1E^2=25+t^2$，$BB_1=2t$。$2(25+t^2)=4t^2$，$t=5$，$AA_1=10$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "用法向量算出夹角",
+   "pid": "g11au01p04",
+   "teach": "有了法向量，角就是一次点积。先算 $\\frac{|\\vec a\\cdot\\vec n|}{|\\vec a||\\vec n|}$。如果是直线和平面，这个数就是角的正弦；如果是两个面的法向量，这个数是两面夹角的余弦，题目要正弦再用 $\\sqrt{1-\\cos^2}$ 换。比如法向量 $(1,0,0)$ 和 $(1,1,0)$，$\\frac{1}{1\\times\\sqrt2}=\\frac{\\sqrt2}{2}$，夹角是 $45^\\circ$。",
+   "q": [
+    {
+     "stem": "直线的方向向量是 $(1,2,2)$，平面的法向量是 $(1,0,1)$，则直线与平面所成角的正弦值为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,2,2]),Matrix([1,0,1])))",
+     "explain": "点积是 $1+2=3$，长度是 $3$ 和 $\\sqrt2$，正弦是 $\\frac{3}{3\\sqrt2}=\\frac{\\sqrt2}{2}$。"
+    },
+    {
+     "stem": "两个平面的法向量是 $(1,1,1)$ 和 $(0,1,1)$，二面角是锐角，则它的余弦值为 ____",
+     "answer": "sqrt(6)/3",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,1,1]),Matrix([0,1,1])))",
+     "explain": "点积是 $2$，长度是 $\\sqrt3$ 和 $\\sqrt2$，余弦是 $\\frac{2}{\\sqrt6}=\\frac{\\sqrt6}{3}$。"
+    },
+    {
+     "stem": "两个平面的法向量是 $(1,0,2)$ 和 $(2,0,1)$，则这两个平面所成二面角的正弦值为 ____",
+     "answer": "3/5",
+     "answerKind": "number",
+     "verify": "sqrt(1-(lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,0,2]),Matrix([2,0,1]))**2)",
+     "explain": "余弦的绝对值是 $\\frac{4}{\\sqrt5\\times\\sqrt5}=\\frac45$，正弦是 $\\sqrt{1-\\frac{16}{25}}=\\frac35$。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "求出平面的法向量",
+   "pid": "g11au01p03",
+   "teach": "法向量要和面里两条相交的线都垂直，也就是两个点积都等于 $0$。设 $\\vec n=(x,y,z)$，列两个方程，再给一个字母取个好算的数。比如面里有 $(1,0,-1)$ 和 $(0,1,-2)$：$x-z=0$，$y-2z=0$，取 $z=1$，$\\vec n=(1,2,1)$。",
+   "q": [
+    {
+     "stem": "平面内两条相交直线的方向向量是 $(2,0,-1)$ 和 $(0,1,-1)$，法向量是 $(1,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "2,2",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=1:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([2,0,-1]).cross(Matrix([0,1,-1])))",
+     "explain": "$2-z=0$，$z=2$；$y-z=0$，$y=2$。"
+    },
+    {
+     "stem": "平面内两条相交直线的方向向量是 $(1,\\sqrt3,0)$ 和 $(0,\\sqrt3,-1)$，法向量是 $(\\sqrt3,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "-1,-sqrt(3)",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=sqrt(3):[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([1,sqrt(3),0]).cross(Matrix([0,sqrt(3),-1])))",
+     "explain": "$\\sqrt3+\\sqrt3y=0$，$y=-1$；$\\sqrt3y-z=0$，$z=-\\sqrt3$。"
+    },
+    {
+     "stem": "平面内两条相交直线的方向向量是 $(0,1,-3)$ 和 $(2,-1,1)$，法向量是 $(x,y,1)$，则 $x$、$y$ 依次为 ____",
+     "answer": "1,3",
+     "answerKind": "tuple",
+     "verify": "(lambda w,Z=1:[Z*w[0]/w[2],Z*w[1]/w[2]])(Matrix([0,1,-3]).cross(Matrix([2,-1,1])))",
+     "explain": "$y-3=0$，$y=3$；$2x-y+1=0$，$x=1$。"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "of": "g",
+   "t": "用三条垂线当轴，写出坐标",
+   "pid": "g11au01p02",
+   "teach": "证出三条线两两垂直后，交点当原点，三条线当轴。写坐标就是问：沿 $x$ 轴走多少，沿 $y$ 轴走多少，往上走多少；往反方向走就是负数。中点坐标是两端坐标加起来除以 $2$。比如 $P(0,0,2)$，$B(4,2,0)$，$PB$ 的中点是 $(2,1,1)$。",
+   "q": [
+    {
+     "stem": "矩形 $ABCD$ 中 $DA=4$，$DC=3$，$PD\\perp$ 底面，以 $D$ 为原点，$DA$、$DC$、$DP$ 为 $x$、$y$、$z$ 轴正方向。$M$ 是 $BC$ 的中点，则 $M$ 的坐标为 ____（逗号隔开）",
+     "answer": "2,3,0",
+     "answerKind": "tuple",
+     "verify": "list((Matrix([4,3,0])+Matrix([0,3,0]))/2)",
+     "explain": "$B(4,3,0)$，$C(0,3,0)$，中点是 $(2,3,0)$。"
+    },
+    {
+     "stem": "$O$ 是 $AC$ 的中点，$OB$、$OC$、$OP$ 两两垂直，分别是 $x$、$y$、$z$ 轴正方向，$AC=6$，则点 $A$ 的坐标为 ____（逗号隔开）",
+     "answer": "0,-3,0",
+     "answerKind": "tuple",
+     "verify": "list(-Matrix([0,3,0]))",
+     "explain": "$C(0,3,0)$，$A$ 在 $y$ 轴的反方向，坐标是 $(0,-3,0)$。"
+    },
+    {
+     "stem": "以 $A$ 为原点，$AB$、$AD$、$AP$ 为 $x$、$y$、$z$ 轴正方向。底面 $ABCD$ 中 $BC\\parallel AD$（方向相同），$AB=2$，$BC=1$，$AD=5$，则点 $C$ 的坐标为 ____（逗号隔开）",
+     "answer": "2,1,0",
+     "answerKind": "tuple",
+     "verify": "list(Matrix([2,0,0])+Matrix([0,1,0]))",
+     "explain": "先走到 $B(2,0,0)$，再沿 $y$ 轴方向走 $1$，得 $C(2,1,0)$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "找准底和高，算锥体体积",
+   "pid": "g10bu03p02",
+   "teach": "证出“线垂直面”，这条线就是高。体积 $V=\\frac13\\times$ 底面积 $\\times$ 高，哪条线垂直哪个面，就拿那个面当底。比如 $BO\\perp$ 平面 $PAC$，$BO=2$，$\\triangle PAC$ 的面积是 $3$，那么 $V=\\frac13\\times3\\times2=2$。",
+   "q": [
+    {
+     "stem": "三棱锥 $B-OPA$ 中，$BO\\perp$ 平面 $OPA$，$BO=2$，$\\triangle OPA$ 的面积为 $\\frac{\\sqrt3}{2}$，则三棱锥的体积为 ____",
+     "answer": "sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "Rational(1,3)*sqrt(3)/2*2",
+     "explain": "$V=\\frac13\\times\\frac{\\sqrt3}{2}\\times2=\\frac{\\sqrt3}{3}$。"
+    },
+    {
+     "stem": "四棱锥 $P-ABCD$ 的底面是矩形，$PD\\perp$ 底面，$AB=2$，$AD=3$，$PD=4$，则四棱锥的体积为 ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "Rational(2*3*4,3)",
+     "explain": "$V=\\frac13\\times6\\times4=8$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$M$ 是棱 $BC$ 上一点，$BC\\perp$ 平面 $PAM$，$BC=6$，$\\triangle PAM$ 的面积为 $5$，则三棱锥 $P-ABC$ 的体积为 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "Rational(5*6,3)",
+     "explain": "平面 $PAM$ 把它切成两块，底都是 $\\triangle PAM$，高加起来就是 $BC$，$V=\\frac13\\times5\\times6=10$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2023-new-gaokao-paper-2#20": [
+   "a",
+   "c",
+   "d",
+   "b",
+   "g"
+  ],
+  "2020-new-gaokao-paper-2#20": [
+   "a",
+   "b",
+   "d",
+   "g"
+  ],
+  "2026-national-paper-2#16": [
+   "a",
+   "d",
+   "b",
+   "f",
+   "g"
+  ],
+  "2025-national-paper-1#9": [
+   "b",
+   "c",
+   "d"
+  ],
+  "2025-national-paper-1#17": [
+   "a",
+   "b",
+   "d",
+   "g"
+  ],
+  "2024-new-gaokao-paper-1#17": [
+   "a",
+   "b",
+   "d",
+   "c",
+   "g"
+  ],
+  "2025-shanghai-spring#17": [
+   "c",
+   "h",
+   "g"
+  ],
+  "2024-shanghai-spring#18": [
+   "a",
+   "c",
+   "d",
+   "b",
+   "g"
+  ],
+  "2022-national-paper-b-liberal#18": [
+   "a",
+   "c",
+   "d",
+   "b",
+   "h"
+  ],
+  "2022-national-paper-b-science#7": [
+   "a",
+   "c",
+   "b",
+   "d"
+  ],
+  "2022-national-paper-b-science#18": [
+   "a",
+   "c",
+   "d",
+   "b",
+   "g"
+  ],
+  "2021-national-paper-a-liberal#19": [
+   "d",
+   "b",
+   "h",
+   "a"
+  ],
+  "2021-national-paper-b-liberal#18": [
+   "a",
+   "b",
+   "d",
+   "f",
+   "h"
+  ],
+  "2020-national-paper-1-liberal#19": [
+   "a",
+   "c",
+   "b",
+   "d",
+   "f",
+   "h"
+  ],
+  "2020-zhejiang#19": [
+   "a",
+   "c",
+   "d",
+   "b",
+   "g"
+  ],
+  "2020-national-paper-2-liberal#20": [
+   "a",
+   "c",
+   "d",
+   "h"
+  ],
+  "2019-beijing-liberal#18": [
+   "c",
+   "b",
+   "d",
+   "a"
+  ],
+  "2019-national-paper-2-liberal#17": [
+   "a",
+   "b",
+   "d",
+   "f",
+   "h"
+  ]
+ }
+}

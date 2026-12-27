@@ -1,0 +1,434 @@
+{
+ "mid": "sg.fold",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "找出折前折后没有变的量",
+   "core": 1,
+   "pid": null,
+   "teach": "折纸时，每一小块纸本身没有变形。所以折起来的那块三角形，三条边、三个角都和原来一样；留在桌面上的那块也没变。变的只有“两块之间”的距离和角。做题先列清单：$D$ 折到 $P$，那么 $PA=DA$，$PC=DC$，$\\angle APC=\\angle ADC$。但 $PB$ 跨了两块，不等于 $DB$。",
+   "q": [
+    {
+     "stem": "矩形 $ABCD$ 中，$AB=4$，$AD=3$，沿对角线 $AC$ 把 $\\triangle ACD$ 折起，点 $D$ 到点 $P$，则 $PA$、$PC$ 的长依次为 ____",
+     "answer": "3,4",
+     "answerKind": "tuple",
+     "verify": "(lambda A,C,D:[(D-A).norm(),(D-C).norm()])(Matrix([0,0]),Matrix([4,3]),Matrix([0,3]))",
+     "explain": "$PA=DA=3$，$PC=DC=AB=4$，折起后不变。"
+    },
+    {
+     "stem": "正方形 $ABCD$ 的边长为 $6$，$F$ 是 $BC$ 的中点，沿 $DF$ 把 $\\triangle DFC$ 折起，点 $C$ 到点 $P$，则 $DP$、$PF$ 的长依次为 ____",
+     "answer": "6,3",
+     "answerKind": "tuple",
+     "verify": "(lambda C,D,F:[(D-C).norm(),(C-F).norm()])(Matrix([6,6]),Matrix([0,6]),Matrix([6,3]))",
+     "explain": "$DP=DC=6$，$PF=CF=3$。"
+    },
+    {
+     "stem": "$\\triangle ABC$ 中，$D$ 在 $AB$ 上，$\\angle A=40^\\circ$，$\\angle ADC=110^\\circ$。沿 $CD$ 把 $\\triangle ACD$ 折起，点 $A$ 到点 $A'$，则 $\\angle A'CD=$ ____ 度",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "180-40-110",
+     "explain": "$\\triangle A'CD$ 和 $\\triangle ACD$ 一样，$\\angle A'CD=180^\\circ-40^\\circ-110^\\circ=30^\\circ$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "先在平面图里算好边长",
+   "core": 1,
+   "pid": "g8bu02p02",
+   "teach": "折之前是一张平面图，边长和角都好算。先别急着看立体图，把平面图里用得上的线段全算出来：直角三角形用勾股，等腰三角形作高，菱形用对角线。比如菱形边长是 $5$，$AC=6$，对角线交于 $O$，$OA=3$，$OD=\\sqrt{25-9}=4$。",
+   "q": [
+    {
+     "stem": "四边形 $ABCD$ 中，$\\angle ADC=90^\\circ$，$E$ 在 $AD$ 上，$DE=\\sqrt5$，$DC=2$，则 $CE=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(5+4)",
+     "explain": "$\\triangle CDE$ 是直角三角形，$CE=\\sqrt{5+4}=3$。"
+    },
+    {
+     "stem": "菱形 $ABCD$ 的对角线交于 $O$，$AB=13$，$AC=10$，则 $OD=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "sqrt(13**2-5**2)",
+     "explain": "对角线互相垂直平分，$OA=5$，$OD=\\sqrt{169-25}=12$。"
+    },
+    {
+     "stem": "等腰直角三角形 $ABC$ 中，$\\angle A=90^\\circ$，$BC=8$，$D$ 在 $AC$ 上，$CD=\\sqrt2$，则 $AD=$ ____",
+     "answer": "3*sqrt(2)",
+     "answerKind": "number",
+     "verify": "8/sqrt(2)-sqrt(2)",
+     "explain": "$AC=\\frac{8}{\\sqrt2}=4\\sqrt2$，$AD=4\\sqrt2-\\sqrt2=3\\sqrt2$。"
+    },
+    {
+     "stem": "直角梯形 $ABCD$ 中，$AD\\parallel BC$，$\\angle A=90^\\circ$，$AB=BC=1$，$E$ 在 $AD$ 上，$AE=1$，$AC$ 与 $BE$ 交于 $O$，则 $AO=$ ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "sqrt(1+1)/2",
+     "explain": "$ABCE$ 是边长为 $1$ 的正方形，$AO$ 是对角线的一半，$\\frac{\\sqrt2}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "知两边和夹角，求第三边",
+   "pid": "g10bu01p04",
+   "teach": "三角形没有直角时，勾股不能用，换余弦定理：$c^2=a^2+b^2-2ab\\cos C$。它就是勾股后面多减一项。比如两边是 $2$ 和 $3$，夹角是 $60^\\circ$：$c^2=4+9-2\\times2\\times3\\times\\frac12=7$，$c=\\sqrt7$。夹角是钝角时余弦是负数，减负变加。",
+   "q": [
+    {
+     "ref": "g10bu01p04/q1"
+    },
+    {
+     "ref": "g10bu01p04/q7"
+    },
+    {
+     "stem": "$\\triangle AEF$ 中，$AE=\\sqrt2$，$AF=3$，$\\angle A=45^\\circ$，则 $EF=$ ____",
+     "answer": "sqrt(5)",
+     "answerKind": "number",
+     "verify": "(Matrix([sqrt(2),0])-Matrix([3*cos(pi/4),3*sin(pi/4)])).norm()",
+     "explain": "$EF^2=2+9-2\\times\\sqrt2\\times3\\times\\frac{\\sqrt2}{2}=11-6=5$，$EF=\\sqrt5$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "用折后的长度验出直角",
+   "pid": "g8bu02p03",
+   "teach": "题目给一个折后的长度，多半是让你用它验直角。把三角形的三条边找齐：两条是没变的，一条是题目给的，看两条短边的平方和等不等于长边的平方。比如 $D'H=3$，$OH=1$，$OD'=\\sqrt{10}$：$9+1=10$，所以 $D'H\\perp OH$。",
+   "q": [
+    {
+     "stem": "折起后 $PE=2$，$CE=3$，那么当 $PC=$ ____ 时，$PE\\perp CE$",
+     "answer": "sqrt(13)",
+     "answerKind": "number",
+     "verify": "sqrt(4+9)",
+     "explain": "要 $PE^2+CE^2=PC^2$，$PC=\\sqrt{4+9}=\\sqrt{13}$。"
+    },
+    {
+     "stem": "折起后 $BF=CF=3$，$BC=3\\sqrt2$，则 $\\triangle BCF$ 的面积为 ____",
+     "answer": "9/2",
+     "answerKind": "number",
+     "verify": "sqrt(4*9*9-(9+9-18)**2)/4",
+     "explain": "$9+9=18=(3\\sqrt2)^2$，所以 $BF\\perp CF$，面积是 $\\frac12\\times3\\times3=\\frac92$。"
+    },
+    {
+     "stem": "折起后 $PE=\\sqrt3$，$PF=1$，$EF=2$，则点 $P$ 到直线 $EF$ 的距离为 ____",
+     "answer": "sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "2*(sqrt(4*3*1-(3+1-4)**2)/4)/2",
+     "explain": "$3+1=4$，所以 $PE\\perp PF$。用面积算：$\\frac{\\sqrt3\\times1}{2}=\\frac{\\sqrt3}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "折痕垂直两条线，就垂直一个面",
+   "core": 1,
+   "pid": "g10bu03p05",
+   "teach": "平面图里有一条线垂直折痕，折一下，它就断成两段，两段还是都垂直折痕。这两段相交，所以折痕垂直它们所在的面，也就垂直这个面里的每条线。比如 $AD\\perp EF$ 于 $E$，沿 $EF$ 折，$A$ 到 $P$：$EF\\perp PE$，$EF\\perp DE$，所以 $EF\\perp$ 平面 $PDE$，$EF\\perp PD$。",
+   "q": [
+    {
+     "stem": "$E$ 在 $AD$ 上，$EF\\perp AD$。沿 $EF$ 把 $\\triangle AEF$ 折起，点 $A$ 到点 $P$，$P$ 不在底面内。直线有：① $PE$　② $PF$　③ $DE$　④ $DF$　⑤ $PD$。折起后仍和 $EF$ 垂直的是哪几条？填序号 ____（用逗号隔开）",
+     "answer": "1,3,5",
+     "answerKind": "set",
+     "verify": "(lambda n,L:[i for i,w in L if w.dot(n)==0])(Matrix([1,0,0]),[(1,Matrix([0,-1,2])),(2,Matrix([-1,-1,2])),(3,Matrix([0,3,0])),(4,Matrix([-1,3,0])),(5,Matrix([0,4,-2]))])",
+     "explain": "$EF$ 垂直 $PE$ 和 $DE$，所以垂直平面 $PDE$，$PD$ 在这个面里，也垂直。"
+    },
+    {
+     "stem": "沿 $EF$ 折起后，$EF\\perp PE$，$EF\\perp DE$，$M$ 是线段 $PD$ 上一点，$EF=2$，$EM=\\sqrt5$，则 $FM=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(4+5)",
+     "explain": "$EF\\perp$ 平面 $PDE$，$EM$ 在这个面里，所以 $EF\\perp EM$，$FM=\\sqrt{4+5}=3$。"
+    },
+    {
+     "stem": "四边形 $ABCE$ 的对角线 $AC\\perp BE$ 于 $O$。沿 $BE$ 把 $\\triangle ABE$ 折起，点 $A$ 到点 $A_1$，$M$ 是线段 $A_1C$ 上一点，$OB=3$，$BM=4$，则 $OM=$ ____",
+     "answer": "sqrt(7)",
+     "answerKind": "number",
+     "verify": "sqrt(16-9)",
+     "explain": "$BE\\perp OA_1$，$BE\\perp OC$，所以 $BE\\perp$ 平面 $A_1OC$，$OB\\perp OM$，$OM=\\sqrt{16-9}=\\sqrt7$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "两边截得比例相同，连线就平行",
+   "pid": "g9bu02p01",
+   "teach": "三角形两条边上，从同一个顶点出发截去同样的比例，两个分点的连线就平行第三边，长度也按这个比例算。折纸题常用它说明折痕平行某条线。比如 $DE:DA=DF:DC=3:4$，那么 $EF\\parallel AC$，$AC=6$ 时 $EF=\\frac34\\times6=\\frac92$。",
+   "q": [
+    {
+     "ref": "g9bu02p01/q6"
+    },
+    {
+     "ref": "g9bu02p01/q7"
+    },
+    {
+     "stem": "菱形 $ABCD$ 中，$DA=DC=5$，$AC=6$，$E$、$F$ 分别在 $DA$、$DC$ 上，$AE=CF=1$，则 $EF=$ ____",
+     "answer": "24/5",
+     "answerKind": "number",
+     "verify": "6*Rational(5-1,5)",
+     "explain": "$DE:DA=DF:DC=4:5$，$EF\\parallel AC$，$EF=\\frac45\\times6=\\frac{24}{5}$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "算出翻起的点有多高，落在哪",
+   "pid": "g9bu03p03",
+   "teach": "建系最难写的是翻起来那个点。先找它正下方的点：从它向折痕作垂线，长度没变，再看这条垂线翻起了多少度。垂线长是 $r$，翻起的面和底面成 $\\theta$ 角，高就是 $r\\sin\\theta$，落点离折痕 $r\\cos\\theta$。比如 $r=2$，$\\theta=60^\\circ$：高是 $\\sqrt3$，落点离折痕是 $1$。",
+   "q": [
+    {
+     "stem": "点 $D'$ 到折痕的距离 $D'H=4$，翻起的面和底面成 $60^\\circ$ 的二面角，则 $D'$ 到底面的距离为 ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "4*sin(pi/3)",
+     "explain": "高是 $4\\sin60^\\circ=2\\sqrt3$。"
+    },
+    {
+     "stem": "点 $P$ 到折痕的距离 $PH=2$，翻起的面和底面成 $45^\\circ$ 的二面角，则 $P$ 正下方的点到折痕的距离、$P$ 到底面的距离依次为 ____",
+     "answer": "sqrt(2),sqrt(2)",
+     "answerKind": "tuple",
+     "verify": "[2*cos(pi/4),2*sin(pi/4)]",
+     "explain": "$2\\cos45^\\circ=\\sqrt2$，$2\\sin45^\\circ=\\sqrt2$。"
+    },
+    {
+     "stem": "以 $B$ 为原点，折痕 $BD$ 在 $x$ 轴上，底面是平面 $xOy$，$z$ 轴向上。$AB\\perp BD$，$AB=3$，折起后平面 $ABD\\perp$ 底面，则点 $A$ 的坐标为 ____（逗号隔开，$A$ 在上方）",
+     "answer": "0,0,3",
+     "answerKind": "tuple",
+     "verify": "[0,3*cos(pi/2),3*sin(pi/2)]",
+     "explain": "两个面垂直，$AB$ 又垂直交线，所以 $AB\\perp$ 底面，$A$ 在 $B$ 正上方 $3$ 处。"
+    },
+    {
+     "stem": "翻起的点 $D'(0,u,v)$，$v>0$。$O(0,0,0)$，$H(0,1,0)$，$OD'=\\sqrt{13}$，$HD'=\\sqrt{10}$，则 $u$、$v$ 依次为 ____",
+     "answer": "2,3",
+     "answerKind": "tuple",
+     "verify": "(lambda s,U=u,V=v:[w for g in s if g[1]>0 for w in g])(solve([u**2+v**2-13,(u-1)**2+v**2-10],[u,v]))",
+     "explain": "$u^2+v^2=13$，$(u-1)^2+v^2=10$，相减得 $2u-1=3$，$u=2$，$v=3$。"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "of": "e",
+   "t": "认出二面角的平面角",
+   "pid": "g10bu03p05",
+   "teach": "二面角有多大，要在棱上取一个点，在两个面里各作一条垂直棱的线，这两条线的夹角才是。只有都垂直棱才行，随便两条线不行。比如 $CA=CB$，$DA=DB$，$M$ 是 $AB$ 中点，$CM$、$DM$ 都垂直 $AB$，那么 $\\angle CMD$ 就是二面角 $C-AB-D$ 的平面角。",
+   "q": [
+    {
+     "stem": "$CA=CB=5$，$DA=DB=5$，$AB=6$，$CD=4$，则二面角 $C-AB-D$ 的大小为 ____ 度",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "acos((16+16-Integer(16))/(2*4*4))*180/pi",
+     "explain": "取 $AB$ 中点 $M$，$CM=DM=4$，又 $CD=4$，$\\triangle CMD$ 是正三角形，$\\angle CMD=60^\\circ$。"
+    },
+    {
+     "stem": "长方体 $ABCD-A_1B_1C_1D_1$ 中，$BC=\\sqrt3$，$CC_1=1$，则二面角 $C_1-AB-C$ 的大小为 ____ 度",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "atan(1/sqrt(3))*180/pi",
+     "explain": "$BC\\perp AB$，$BC_1\\perp AB$，平面角是 $\\angle C_1BC$，正切是 $\\frac{1}{\\sqrt3}$，是 $30^\\circ$。"
+    },
+    {
+     "ref": "g10bu03p05/q4"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "of": "e",
+   "t": "记准特殊角的三角函数值",
+   "pid": "g9bu03p02",
+   "teach": "$30^\\circ$、$45^\\circ$、$60^\\circ$ 的值不用死背，画两个三角形就有。一个直角三角形三边是 $1$、$\\sqrt3$、$2$：$\\sin30^\\circ=\\frac12$，$\\cos30^\\circ=\\frac{\\sqrt3}{2}$，$60^\\circ$ 正好反过来。另一个三边是 $1$、$1$、$\\sqrt2$：$\\sin45^\\circ=\\cos45^\\circ=\\frac{\\sqrt2}{2}$。",
+   "q": [
+    {
+     "ref": "g9bu03p02/q1"
+    },
+    {
+     "ref": "g9bu03p02/q3"
+    },
+    {
+     "ref": "g9bu03p02/q6"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "用向量算出要求的角",
+   "pid": "g11au01p04",
+   "teach": "坐标写好后，角都靠 $\\frac{|\\vec a\\cdot\\vec b|}{|\\vec a||\\vec b|}$。两条直线的方向向量：得到两线夹角的余弦。方向向量配法向量：得到线面角的正弦。两个法向量：得到两面夹角的余弦。比如方向向量 $(0,3,4)$，法向量 $(0,0,1)$，线面角的正弦是 $\\frac45$。",
+   "q": [
+    {
+     "stem": "两个平面的法向量是 $(0,0,1)$ 和 $(2,-2,1)$，二面角是锐角，则它的余弦值为 ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([0,0,1]),Matrix([2,-2,1])))",
+     "explain": "点积是 $1$，长度是 $1$ 和 $3$，余弦是 $\\frac13$。"
+    },
+    {
+     "stem": "直线的方向向量是 $(1,1,0)$，平面的法向量是 $(1,3,0)$，则直线与平面所成角的正弦值为 ____",
+     "answer": "2*sqrt(5)/5",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,1,0]),Matrix([1,3,0])))",
+     "explain": "点积是 $4$，长度是 $\\sqrt2$ 和 $\\sqrt{10}$，正弦是 $\\frac{4}{\\sqrt{20}}=\\frac{2\\sqrt5}{5}$。"
+    },
+    {
+     "stem": "两个平面的法向量是 $(3,0,4)$ 和 $(0,0,1)$，则这两个平面所成二面角的正弦值为 ____",
+     "answer": "3/5",
+     "answerKind": "number",
+     "verify": "sqrt(1-(lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([3,0,4]),Matrix([0,0,1]))**2)",
+     "explain": "余弦是 $\\frac45$，正弦是 $\\sqrt{1-\\frac{16}{25}}=\\frac35$。"
+    },
+    {
+     "stem": "两条异面直线的方向向量是 $(1,0,0)$ 和 $(-2,3,\\sqrt3)$，则它们所成角的余弦值为 ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,0,0]),Matrix([-2,3,sqrt(3)])))",
+     "explain": "点积是 $-2$，取绝对值；长度是 $1$ 和 $\\sqrt{4+9+3}=4$，余弦是 $\\frac12$。"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "of": "f",
+   "t": "求出平面的法向量",
+   "pid": "g11au01p03",
+   "teach": "法向量 $\\vec n=(x,y,z)$ 和平面里两个不平行的向量点积都等于 $0$。列两个方程，给一个字母取数，另外两个就出来了。比如 $(1,-1,0)$ 和 $(0,2,1)$：$x=y$，$z=-2y$，取 $y=1$，$\\vec n=(1,1,-2)$。写完代回去检查。",
+   "q": [
+    {
+     "stem": "平面内有两个不平行的向量 $(2,1,0)$ 和 $(0,1,4)$，它的法向量是 $(2,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "-4,1",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=2:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([2,1,0]).cross(Matrix([0,1,4])))",
+     "explain": "$4+y=0$，$y=-4$；$y+4z=0$，$z=1$。"
+    },
+    {
+     "stem": "平面内有两个不平行的向量 $(1,-1,0)$ 和 $(3,0,\\sqrt3)$，它的法向量是 $(1,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "1,-sqrt(3)",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=1:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([1,-1,0]).cross(Matrix([3,0,sqrt(3)])))",
+     "explain": "$1-y=0$，$y=1$；$3+\\sqrt3z=0$，$z=-\\sqrt3$。"
+    },
+    {
+     "stem": "平面内有两个不平行的向量 $(1,0,1)$ 和 $(\\frac12,\\frac14,0)$，它的法向量是 $(1,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "-2,-1",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=1:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([1,0,1]).cross(Matrix([Rational(1,2),Rational(1,4),0])))",
+     "explain": "$1+z=0$，$z=-1$；$\\frac12+\\frac14y=0$，$y=-2$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "找准折后的底和高，算体积",
+   "pid": "g10bu03p02",
+   "teach": "折起后求体积，还是 $\\frac13\\times$ 底面积 $\\times$ 高。底面常是“整张纸减去折走的那块”，先用减法算底面积。高是翻起的点到底面的距离，要先说清它垂直底面。比如纸的面积是 $12$，折走 $3$，高是 $2$：$V=\\frac13\\times9\\times2=6$。",
+   "q": [
+    {
+     "stem": "菱形 $ABCD$ 的面积为 $30$，沿 $EF$ 折起面积为 $6$ 的 $\\triangle DEF$，点 $D$ 到点 $D'$，$D'$ 到底面的距离为 $2$，则五棱锥 $D'-ABCFE$ 的体积为 ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "Rational((30-6)*2,3)",
+     "explain": "底面积是 $30-6=24$，$V=\\frac13\\times24\\times2=16$。"
+    },
+    {
+     "stem": "三棱锥 $F-DEG$ 中，$FG\\perp$ 平面 $DEG$，$DG\\perp EG$，$DG=EG=2$，$FG=\\sqrt3$，则它的体积为 ____",
+     "answer": "2*sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([[2,0,0],[0,2,0],[0,0,sqrt(3)]]).det())/6",
+     "explain": "底面积是 $\\frac12\\times2\\times2=2$，$V=\\frac13\\times2\\times\\sqrt3=\\frac{2\\sqrt3}{3}$。"
+    },
+    {
+     "stem": "把 $\\triangle ABD$ 沿 $BD$ 折起，使平面 $ABD\\perp$ 平面 $BCD$。点 $A$ 到 $BD$ 的距离为 $3$，$\\triangle BCD$ 的面积为 $5$，则三棱锥 $A-BCD$ 的体积为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "Rational(5*3,3)",
+     "explain": "两面垂直，$A$ 到交线 $BD$ 的垂线就是高，是 $3$，$V=\\frac13\\times5\\times3=5$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2024-new-gaokao-paper-2#17": [
+   "b",
+   "a",
+   "d",
+   "c",
+   "e",
+   "f"
+  ],
+  "2019-national-paper-3-science#19": [
+   "a",
+   "d",
+   "e",
+   "f"
+  ],
+  "2019-national-paper-3-liberal#19": [
+   "a",
+   "d",
+   "b"
+  ],
+  "2018-national-paper-1-science#18": [
+   "a",
+   "b",
+   "d",
+   "c",
+   "e",
+   "f"
+  ],
+  "2016-national-paper-2-science#19": [
+   "b",
+   "a",
+   "c",
+   "d",
+   "e",
+   "f"
+  ],
+  "2016-national-paper-2-liberal#19": [
+   "b",
+   "a",
+   "d",
+   "c",
+   "h"
+  ],
+  "2016-zhejiang-liberal#14": [
+   "b",
+   "a",
+   "e",
+   "f"
+  ],
+  "2015-shaanxi-science#18": [
+   "b",
+   "a",
+   "d",
+   "e",
+   "f"
+  ],
+  "2015-zhejiang-science#8": [
+   "a",
+   "e"
+  ],
+  "2014-fujian-science#17": [
+   "a",
+   "e",
+   "f"
+  ],
+  "2013-guangdong-liberal#18": [
+   "a",
+   "c",
+   "d",
+   "h"
+  ],
+  "2013-guangdong-science#18": [
+   "b",
+   "a",
+   "c",
+   "d",
+   "e",
+   "f"
+  ],
+  "2012-beijing-liberal#16": [
+   "a",
+   "d"
+  ]
+ }
+}

@@ -1,0 +1,681 @@
+{
+ "mid": "seq.sn-an",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "看懂两个和相减剩下哪几项",
+   "core": 1,
+   "pid": "g11au04p01",
+   "teach": "$S_n$ 是从 $a_1$ 加到 $a_n$，$S_{n-1}$ 只加到 $a_{n-1}$，一减就只剩最后一项 $a_n$。隔得远也一样：$S_7-S_4=a_5+a_6+a_7$，从第 5 项剩起，不是第 4 项。所以看到两个和相减，先把它翻译成“从第几项到第几项的和”。比如 $S_{2n}-S_n$ 就是 $a_{n+1}$ 一直加到 $a_{2n}$。",
+   "q": [
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$S_4=9$，$S_7=30$，则 $a_5+a_6+a_7=$ ____",
+     "answer": "21",
+     "answerKind": "number",
+     "verify": "30-9",
+     "explain": "$S_7-S_4$ 剩下第 5、6、7 项，$30-9=21$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 对任意正整数 $n$ 都有 $S_{2n}-S_n=5n$，则 $a_4+a_5+a_6=$ ____",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "5*solve(n+1-4,n)[0]",
+     "explain": "$n=3$ 时，$S_6-S_3=a_4+a_5+a_6=15$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$S_8=26$，$S_9=20$，则 $a_9=$ ____",
+     "answer": "-6",
+     "answerKind": "number",
+     "verify": "20-26",
+     "explain": "$a_9=S_9-S_8=20-26=-6$。"
+    },
+    {
+     "stem": "已知 $a_1+2a_2+3a_3+4a_4+5a_5=38$，$a_1+2a_2+3a_3+4a_4+5a_5+6a_6=50$，则 $a_6=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Rational(50-38,6)",
+     "explain": "相减只剩 $6a_6=12$，$a_6=2$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "把 n 换成 n−1 再写一个式子",
+   "core": 1,
+   "pid": "g7au03p03",
+   "teach": "题目的式子对每个 $n$ 都成立，所以把里面所有的 $n$ 都换成 $n-1$，又得到一个对的式子，这样才有两个式子可减。每个 $n$ 都要换，还要带括号。比如 $S_n=n^2+3n$，换完是 $S_{n-1}=(n-1)^2+3(n-1)$；$S_n=\\frac{n+5}2a_n$，换完是 $S_{n-1}=\\frac{n+4}2a_{n-1}$。",
+   "q": [
+    {
+     "stem": "若 $S_n=n^2+5n$，则 $n\\ge2$ 时 $S_{n-1}=$ ____（用 $n$ 表示）",
+     "answer": "n^2+3*n-4",
+     "answerKind": "expr",
+     "verify": "(n-1)**2+5*(n-1)",
+     "explain": "$(n-1)^2+5(n-1)=n^2-2n+1+5n-5=n^2+3n-4$。"
+    },
+    {
+     "stem": "若 $S_n=\\frac{n+4}5a_n$，则 $n\\ge2$ 时 $S_{n-1}=k\\,a_{n-1}$，这里 $k=$ ____（用 $n$ 表示）",
+     "answer": "(n+3)/5",
+     "answerKind": "expr",
+     "verify": "((n-1)+4)/5",
+     "explain": "把 $n$ 换成 $n-1$，$\\frac{(n-1)+4}5=\\frac{n+3}5$。"
+    },
+    {
+     "stem": "已知 $a_1+5a_2+9a_3+\\cdots+(4n-3)a_n=n^2$。把 $n$ 换成 $n-1$，左边最后一项是 $k\\,a_{n-1}$，这里 $k=$ ____（用 $n$ 表示）",
+     "answer": "4*n-7",
+     "answerKind": "expr",
+     "verify": "4*(n-1)-3",
+     "explain": "$4(n-1)-3=4n-7$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "展开带 (n−1)² 的式子",
+   "pid": "g8au04p03",
+   "teach": "$(n-1)^2=n^2-2n+1$，中间的 $-2n$ 不能丢。前面有数，就先展开再乘进每一项：$2(n-1)^2=2n^2-4n+2$。拿不准就代一个数检查，比如 $n=3$，左边 $2\\times4=8$，右边 $18-12+2=8$，对得上。",
+   "q": [
+    {
+     "stem": "展开：$3(n-1)^2=$ ____",
+     "answer": "3*n^2-6*n+3",
+     "answerKind": "expr",
+     "verify": "expand(3*(n-1)*(n-1))",
+     "explain": "$3(n^2-2n+1)=3n^2-6n+3$。"
+    },
+    {
+     "stem": "展开并合并：$2(n-1)^2+5(n-1)=$ ____",
+     "answer": "2*n^2+n-3",
+     "answerKind": "expr",
+     "verify": "expand(2*(n-1)*(n-1)+5*(n-1))",
+     "explain": "$2n^2-4n+2+5n-5=2n^2+n-3$。"
+    },
+    {
+     "stem": "展开并合并：$6(n-1)-(n-1)^2=$ ____",
+     "answer": "-n^2+8*n-7",
+     "answerKind": "expr",
+     "verify": "expand(6*(n-1)-(n-1)*(n-1))",
+     "explain": "$6n-6-n^2+2n-1=-n^2+8n-7$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "两式相减，再化简",
+   "core": 1,
+   "pid": "g11au04p01",
+   "teach": "上下两式相减，左边变成 $a_n$（或它的几倍），右边逐项减，常数会消掉。然后把 $a_n$ 移到一边。比如 $2S_n=3a_n+1$ 和 $2S_{n-1}=3a_{n-1}+1$ 相减，$2a_n=3a_n-3a_{n-1}$，移项得 $a_n=3a_{n-1}$。左边别忘了：$2S_n-2S_{n-1}$ 是 $2a_n$，不是 $a_n$。",
+   "q": [
+    {
+     "stem": "已知 $S_n=2n^2+n$，$S_{n-1}=2n^2-3n+1$，则 $n\\ge2$ 时 $a_n=$ ____（用 $n$ 表示）",
+     "answer": "4*n-1",
+     "answerKind": "expr",
+     "verify": "expand(2*n**2+n-(2*(n-1)**2+(n-1)))",
+     "explain": "$2n^2+n-(2n^2-3n+1)=4n-1$。"
+    },
+    {
+     "stem": "已知 $5S_n=2a_n+3$，$5S_{n-1}=2a_{n-1}+3$。相减后化成 $a_n=k\\,a_{n-1}$，则 $k=$ ____",
+     "answer": "-2/3",
+     "answerKind": "number",
+     "verify": "solve(5*x-(2*x-2),x)",
+     "explain": "$5a_n=2a_n-2a_{n-1}$，$3a_n=-2a_{n-1}$，$k=-\\frac23$。"
+    },
+    {
+     "stem": "已知 $S_n=2a_n-7$，$S_{n-1}=2a_{n-1}-7$。相减后化成 $a_n=k\\,a_{n-1}$，则 $k=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve(x-(2*x-2),x)",
+     "explain": "$a_n=2a_n-2a_{n-1}$，移项得 $a_n=2a_{n-1}$。"
+    },
+    {
+     "stem": "已知 $2S_n=(n+1)a_n$，$2S_{n-1}=n\\,a_{n-1}$。相减后可得 $\\frac{a_n}{a_{n-1}}=$ ____（用 $n$ 表示）",
+     "answer": "n/(n-1)",
+     "answerKind": "expr",
+     "verify": "solve(2*x-((n+1)*x-n),x)[0]",
+     "explain": "$2a_n=(n+1)a_n-na_{n-1}$，$(n-1)a_n=na_{n-1}$，比值是 $\\frac n{n-1}$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "去掉减号后面的括号",
+   "pid": "g7au04p03",
+   "teach": "括号前面是减号，去掉括号时里面每一项都要变号，不是只变第一项。比如 $n^2+3n-(n^2+n-2)=n^2+3n-n^2-n+2=2n+2$，最后那个 $-2$ 变成了 $+2$。最稳的做法是把变完号的式子先写一行，再合并。",
+   "q": [
+    {
+     "stem": "化简：$n^2+4n-(n^2+2n-3)=$ ____",
+     "answer": "2*n+3",
+     "answerKind": "expr",
+     "verify": "expand(n**2+4*n-n**2-2*n+3)",
+     "explain": "$n^2+4n-n^2-2n+3=2n+3$。"
+    },
+    {
+     "ref": "g7au04p03/q2"
+    },
+    {
+     "ref": "g7au04p03/q3"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "n=1 时单独算出 a₁",
+   "core": 1,
+   "pid": "g11au04p01",
+   "teach": "$S_{n-1}$ 要求 $n\\ge2$，所以第一项不在里面，要单独算。前 1 项的和就是第 1 项，$S_1=a_1$。把 $n=1$ 代进原式，$S_1$ 换成 $a_1$ 就能解出来。比如 $S_n=2a_n-1$，$a_1=2a_1-1$，$a_1=1$。算完再看它合不合后面的公式，不合就分两段写。",
+   "q": [
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=3a_n-4$，则 $a_1=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve(x-(3*x-4),x)",
+     "explain": "$n=1$ 时 $a_1=3a_1-4$，$a_1=2$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n$ 满足 $5S_n=a_n+6$，则 $a_1=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "solve(5*x-x-6,x)",
+     "explain": "$n=1$ 时 $5a_1=a_1+6$，$a_1=\\frac32$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=2n^2-n+5$，则 $a_1=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "2*1**2-1+5",
+     "explain": "$a_1=S_1=2-1+5=6$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "认出等差或等比，写出通项",
+   "core": 1,
+   "pid": "g11au04p04",
+   "teach": "相减之后，如果是“后一项 $=$ 一个数 $\\times$ 前一项”，就是等比，$a_n=a_1q^{n-1}$；如果是“后一项 $-$ 前一项 $=$ 一个数”，就是等差，$a_n=a_1+(n-1)d$。比如 $a_n=-4a_{n-1}$，$a_1=3$，那 $a_n=3\\cdot(-4)^{n-1}$。负的公比要带括号，指数是 $n-1$。",
+   "q": [
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=5$，$a_n=-2a_{n-1}$（$n\\ge2$），则 $a_n=$ ____（用 $n$ 表示）",
+     "answer": "5*(-2)^(n-1)",
+     "answerKind": "expr",
+     "verify": "5*(-2)**n/(-2)",
+     "explain": "首项 5，公比 $-2$，$a_n=5\\cdot(-2)^{n-1}$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=-1$，$a_n-a_{n-1}=4$（$n\\ge2$），则 $a_n=$ ____（用 $n$ 表示）",
+     "answer": "4*n-5",
+     "answerKind": "expr",
+     "verify": "-1+(n-1)*4",
+     "explain": "首项 $-1$，公差 4，$a_n=-1+4(n-1)=4n-5$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=6$，$2a_n=3a_{n-1}$（$n\\ge2$），则 $a_n=$ ____（用 $n$ 表示）",
+     "answer": "6*(3/2)^(n-1)",
+     "answerKind": "expr",
+     "verify": "4*Rational(3,2)**n",
+     "explain": "公比 $\\frac32$，$a_n=6\\cdot\\left(\\frac32\\right)^{n-1}$。"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "of": "e",
+   "t": "合并同一个底数的几次方",
+   "pid": "g8au04p01",
+   "teach": "底数相同，相乘时指数相加，相除时指数相减。单独一个 3 就是 $3^1$，所以 $3\\cdot3^{n-1}=3^n$。反过来，$3^{n-1}=\\frac{3^n}3$。比如 $12\\cdot3^{n-1}=\\frac{12}3\\cdot3^n=4\\cdot3^n$。注意底数不同不能合：$2\\cdot3^{n-1}$ 不等于 $6^{n-1}$。",
+   "q": [
+    {
+     "stem": "若 $2\\cdot8\\cdot2^{n-1}=2^k$，则 $k=$ ____（用 $n$ 表示）",
+     "answer": "n+3",
+     "answerKind": "expr",
+     "verify": "1+3+n-1",
+     "explain": "$2^1\\cdot2^3\\cdot2^{n-1}$，指数加起来是 $n+3$。"
+    },
+    {
+     "stem": "若 $21\\cdot3^{n-1}=k\\cdot3^n$，则 $k=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "simplify(21*3**(n-1)/3**n)",
+     "explain": "$3^{n-1}=\\frac{3^n}3$，$k=\\frac{21}3=7$。"
+    },
+    {
+     "stem": "若 $10\\cdot\\left(\\frac25\\right)^{n-1}=k\\left(\\frac25\\right)^n$，则 $k=$ ____",
+     "answer": "25",
+     "answerKind": "number",
+     "verify": "10/Rational(2,5)",
+     "explain": "少乘一个 $\\frac25$，就要除回去，$10\\div\\frac25=25$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "把 Sₙ/aₙ 或 √Sₙ 当成一个新数列",
+   "pid": "g11au04p02",
+   "teach": "题目说 $\\left\\{\\frac{S_n}{a_n}\\right\\}$ 是等差，别怕它长得怪，把它整个当成 $c_n$，照样用 $c_n=c_1+(n-1)d$。首项用 $n=1$ 算，$\\frac{S_1}{a_1}=1$。比如公差是 2，那 $\\frac{S_n}{a_n}=1+2(n-1)=2n-1$，于是 $S_n=(2n-1)a_n$，就回到会做的样子了。",
+   "q": [
+    {
+     "stem": "数列 $\\left\\{\\frac{S_n}{a_n}\\right\\}$ 是公差为 $\\frac12$ 的等差数列，$S_n$ 是 $\\{a_n\\}$ 的前 $n$ 项和，则 $\\frac{S_n}{a_n}=$ ____（用 $n$ 表示）",
+     "answer": "(n+1)/2",
+     "answerKind": "expr",
+     "verify": "1+(n-1)*Rational(1,2)",
+     "explain": "首项 $\\frac{S_1}{a_1}=1$，所以是 $1+\\frac{n-1}2=\\frac{n+1}2$。"
+    },
+    {
+     "stem": "数列 $\\{\\sqrt{S_n}\\}$ 是等差数列，$\\sqrt{S_1}=3$，公差为 2，则 $S_n=$ ____（用 $n$ 表示）",
+     "answer": "(2*n+1)^2",
+     "answerKind": "expr",
+     "verify": "(3+2*(n-1))**2",
+     "explain": "$\\sqrt{S_n}=3+2(n-1)=2n+1$，平方得 $S_n=(2n+1)^2$。"
+    },
+    {
+     "stem": "数列 $\\left\\{\\frac{S_n}n\\right\\}$ 是等差数列，$S_1=4$，$\\frac{S_2}2=7$，则 $\\frac{S_n}n=$ ____（用 $n$ 表示）",
+     "answer": "3*n+1",
+     "answerKind": "expr",
+     "verify": "4+(n-1)*(7-4)",
+     "explain": "首项 4，公差 $7-4=3$，$4+3(n-1)=3n+1$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "知道相邻两项的比，连乘约分",
+   "pid": null,
+   "teach": "知道 $\\frac{a_n}{a_{n-1}}$，就从 $\\frac{a_2}{a_1}$ 一直乘到 $\\frac{a_n}{a_{n-1}}$，中间的项全约掉，只剩 $\\frac{a_n}{a_1}$。右边的分数也会约：$\\frac31\\cdot\\frac42\\cdot\\frac53\\cdot\\frac64$，隔两个一约，剩开头两个分母 $1,2$ 和末尾两个分子 $5,6$，得 $\\frac{30}2=15$。写出头两个和尾两个，看清谁剩下。",
+   "q": [
+    {
+     "stem": "约分计算：$\\frac31\\times\\frac42\\times\\frac53\\times\\frac64\\times\\frac75=$ ____",
+     "answer": "21",
+     "answerKind": "number",
+     "verify": "Rational(3*4*5*6*7,1*2*3*4*5)",
+     "explain": "分子剩 $6,7$，分母剩 $1,2$，$\\frac{42}2=21$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=2$，$\\frac{a_2}{a_1}=\\frac13$，$\\frac{a_3}{a_2}=\\frac24$，$\\frac{a_4}{a_3}=\\frac35$，$\\frac{a_5}{a_4}=\\frac46$，则 $a_5=$ ____",
+     "answer": "2/15",
+     "answerKind": "number",
+     "verify": "2*Rational(1,3)*Rational(2,4)*Rational(3,5)*Rational(4,6)",
+     "explain": "连乘后分子剩 $1,2$，分母剩 $5,6$，$2\\times\\frac2{30}=\\frac2{15}$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=1$，$\\frac{a_n}{a_{n-1}}=\\frac{2n-1}{2n-3}$（$n\\ge2$），则 $a_n=$ ____（用 $n$ 表示）",
+     "answer": "2*n-1",
+     "answerKind": "expr",
+     "verify": "(2*n-1)/Integer(2*2-3)",
+     "explain": "$\\frac31\\cdot\\frac53\\cdots\\frac{2n-1}{2n-3}$，前后一路约掉，只剩 $2n-1$。"
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "t": "代 n=1、2、3，写出具体等式",
+   "pid": "g11au04p01",
+   "teach": "式子对每个 $n$ 都成立，想不出一般办法时，就代小数字进去，把它变成看得见的等式。比如 $a_{n+1}=S_n+1$，$a_1=3$：代 $n=1$ 得 $a_2=3+1=4$；代 $n=2$ 得 $a_3=(3+4)+1=8$。注意 $S_2$ 要写成 $a_1+a_2$，左边的下标也要跟着变。",
+   "q": [
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=2$，$a_{n+1}=3S_n+1$，则 $a_3=$ ____",
+     "answer": "28",
+     "answerKind": "number",
+     "verify": "3*(2+(3*2+1))+1",
+     "explain": "$n=1$：$a_2=7$；$n=2$：$a_3=3(2+7)+1=28$。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 中，$a_1=4$，$S_n=2a_{n+1}-6$，则 $a_2=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(4-(2*x-6),x)",
+     "explain": "代 $n=1$：$4=2a_2-6$，$a_2=5$。"
+    },
+    {
+     "stem": "数列 $\\{b_n\\}$ 对任意正整数 $n$ 都有 $b_n+b_{n+1}=7n+3$，则 $b_3-b_1=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "(7*2+3)-(7*1+3)",
+     "explain": "$n=1$：$b_1+b_2=10$；$n=2$：$b_2+b_3=17$，相减得 7。"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "t": "把分式拆成两个分式的差",
+   "pid": "g11au04p05",
+   "teach": "分母是两个数相乘，就试着拆成差：$\\frac1{n(n+2)}$ 先写 $\\frac1n-\\frac1{n+2}$，通分得 $\\frac2{n(n+2)}$，多了 2 倍，前面补一个 $\\frac12$。拆完一项项加，中间的一正一负抵消，只剩头和尾。比如 $\\left(1-\\frac12\\right)+\\left(\\frac12-\\frac13\\right)+\\left(\\frac13-\\frac14\\right)=1-\\frac14$。",
+   "q": [
+    {
+     "stem": "若 $\\frac1{n(n+3)}=k\\left(\\frac1n-\\frac1{n+3}\\right)$ 对任意正整数 $n$ 成立，则 $k=$ ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "simplify((1/(n*(n+3)))/(1/n-1/(n+3)))",
+     "explain": "$\\frac1n-\\frac1{n+3}=\\frac3{n(n+3)}$，大了 3 倍，所以 $k=\\frac13$。"
+    },
+    {
+     "ref": "g11au04p05/q1"
+    },
+    {
+     "stem": "已知 $\\frac2{(2n-1)(2n+1)}=\\frac1{2n-1}-\\frac1{2n+1}$，则数列 $\\left\\{\\frac2{(2n-1)(2n+1)}\\right\\}$ 的前 10 项和为 ____",
+     "answer": "20/21",
+     "answerKind": "number",
+     "verify": "1-Rational(1,2*10+1)",
+     "explain": "中间都抵消，只剩 $1-\\frac1{21}=\\frac{20}{21}$。"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "of": "i",
+   "t": "两个分式通分相减",
+   "pid": "g8au05p02",
+   "teach": "分母不同要先通分：分母相乘，分子交叉乘。$\\frac1a-\\frac1b=\\frac{b-a}{ab}$，分子是“后面的分母减前面的分母”。比如 $\\frac13-\\frac17=\\frac{7-3}{21}=\\frac4{21}$。字母也一样：$\\frac1n-\\frac1{n+1}=\\frac{(n+1)-n}{n(n+1)}=\\frac1{n(n+1)}$。",
+   "q": [
+    {
+     "stem": "计算：$\\frac14-\\frac19=$ ____",
+     "answer": "5/36",
+     "answerKind": "number",
+     "verify": "Rational(1,4)-Rational(1,9)",
+     "explain": "$\\frac{9-4}{36}=\\frac5{36}$。"
+    },
+    {
+     "stem": "若 $\\frac1{n+1}-\\frac1{n+5}=\\frac k{(n+1)(n+5)}$，则 $k=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "simplify((1/(n+1)-1/(n+5))*(n+1)*(n+5))",
+     "explain": "分子是 $(n+5)-(n+1)=4$。"
+    },
+    {
+     "stem": "把 $\\frac2x-\\frac2{x+3}$ 化成一个分式，结果是 ____",
+     "answer": "6/(x*(x+3))",
+     "answerKind": "expr",
+     "verify": "simplify(2/x-2/(x+3))",
+     "explain": "$\\frac{2(x+3)-2x}{x(x+3)}=\\frac6{x(x+3)}$。"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "t": "乘公比，错开一位再相减",
+   "pid": "g11au04p05",
+   "teach": "每项是“等差×等比”时，把整个和乘上公比，写在下面错开一位，次数相同的对齐相减。中间的系数差都一样，变成等比求和；第一项和最后一项单独留下。比如 $S=1\\cdot2+2\\cdot2^2+3\\cdot2^3$，$2S=1\\cdot2^2+2\\cdot2^3+3\\cdot2^4$，相减 $-S=2+2^2+2^3-3\\cdot2^4$。",
+   "q": [
+    {
+     "stem": "$S=1\\cdot3+5\\cdot3^2+9\\cdot3^3$，$3S=1\\cdot3^2+5\\cdot3^3+9\\cdot3^4$。相减得 $S-3S=3+k(3^2+3^3)-9\\cdot3^4$，则 $k=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "solve(-2*(3+45+243)-(3+k*36-729),k)",
+     "explain": "$3^2$ 前面的系数 $5-1=4$，$3^3$ 前面的 $9-5=4$。"
+    },
+    {
+     "stem": "$S=1\\cdot3+2\\cdot3^2+3\\cdot3^3$，两边乘 3 后相减，$S-3S=3+3^2+3^3-$ ____（填一个数）",
+     "answer": "243",
+     "answerKind": "number",
+     "verify": "(3+9+27)+2*(3+18+81)",
+     "explain": "$3S$ 的最后一项 $3\\cdot3^4=243$ 没有对齐的，单独减掉。"
+    },
+    {
+     "stem": "$T=1\\cdot2+2\\cdot2^2+\\cdots+n\\cdot2^n$，则 $T-2T=2+2^2+\\cdots+2^n-$ ____（用 $n$ 表示）",
+     "answer": "n*2^(n+1)",
+     "answerKind": "expr",
+     "verify": "n*2**n*2",
+     "explain": "$2T$ 的最后一项是 $n\\cdot2^n\\times2=n\\cdot2^{n+1}$。"
+    }
+   ]
+  },
+  {
+   "id": "j1",
+   "of": "j",
+   "t": "等比求和时数对有几项",
+   "pid": "g11au04p04",
+   "teach": "$S=\\frac{\\text{首项}\\times(1-q^{\\text{项数}})}{1-q}$，最容易错的是项数。看指数从几到几，末减头再加 1。比如 $2^2+2^3+\\cdots+2^n$，指数从 2 到 $n$，一共 $n-1$ 项，首项是 4，和是 $\\frac{4(1-2^{n-1})}{1-2}=2^{n+1}-4$。",
+   "q": [
+    {
+     "stem": "计算：$3+3^2+3^3+3^4+3^5=$ ____",
+     "answer": "363",
+     "answerKind": "number",
+     "verify": "sum(3**i for i in range(1,6))",
+     "explain": "5 项，首项 3，$\\frac{3(3^5-1)}{3-1}=\\frac{3\\times242}2=363$。"
+    },
+    {
+     "stem": "$1+2+2^2+\\cdots+2^{n-1}=$ ____（用 $n$ 表示）",
+     "answer": "2^n-1",
+     "answerKind": "expr",
+     "verify": "(1-2**n)/(1-2)",
+     "explain": "指数从 0 到 $n-1$，共 $n$ 项，和是 $2^n-1$。"
+    },
+    {
+     "stem": "$5^3+5^4+\\cdots+5^n$（$n>3$）一共有 ____ 项（用 $n$ 表示）",
+     "answer": "n-2",
+     "answerKind": "expr",
+     "verify": "n-3+1",
+     "explain": "指数从 3 到 $n$，$n-3+1=n-2$ 项。"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "t": "把一串数拆成几组，分别求和",
+   "pid": "g11au04p05",
+   "teach": "整串不好加就拆开加。$\\left(2^n-1\\right)$ 这种，等比的部分加一起，常数的部分加一起，$n$ 个 $-1$ 就是 $-n$。带绝对值的，先找哪几项是负的，正的照加，负的变号再加。比如 $5,2,-1,-4$，绝对值的和是 $(5+2)+(1+4)=12$，也就是 $2S_2-S_4=14-2$。",
+   "q": [
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 4 项都是负数，从第 5 项起都是正数，$S_4=-16$，$S_{10}=20$，则 $|a_1|+|a_2|+\\cdots+|a_{10}|=$ ____",
+     "answer": "52",
+     "answerKind": "number",
+     "verify": "16+(20+16)",
+     "explain": "前 4 项变号得 16，第 5 到第 10 项的和是 $20-(-16)=36$，一共 52。"
+    },
+    {
+     "stem": "已知 $S_n=3^n-1$，且 $3+3^2+3^3+3^4=120$，则 $S_1+S_2+S_3+S_4=$ ____",
+     "answer": "116",
+     "answerKind": "number",
+     "verify": "sum(3**i-1 for i in range(1,5))",
+     "explain": "等比那部分是 120，4 个 $-1$ 是 $-4$，一共 116。"
+    },
+    {
+     "ref": "g11au04p05/q3"
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "t": "等比里后三项和是前三项的 q³ 倍",
+   "pid": "g11au04p04",
+   "teach": "等比数列每往后挪 3 项，每项都乘 $q^3$，所以后三项的和 $=q^3\\times$ 前三项的和。不用知道 $a_1$ 是多少，只要两组的和一比，$q^3$ 就出来了。比如 $a_1+a_2+a_3=2$，$a_4+a_5+a_6=16$，那 $q^3=8$。题目只告诉你“每三项的和”时，就靠这一招。",
+   "q": [
+    {
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1+a_2+a_3=4$，$a_4+a_5+a_6=10$，则 $q^3=$ ____",
+     "answer": "5/2",
+     "answerKind": "number",
+     "verify": "Rational(10,4)",
+     "explain": "后三项的和是前三项的 $q^3$ 倍，$q^3=\\frac{10}4=\\frac52$。"
+    },
+    {
+     "stem": "等比数列 $\\{a_n\\}$ 中，$a_1+a_2+a_3=4$，$q^3=5$，则 $a_7+a_8+a_9=$ ____",
+     "answer": "100",
+     "answerKind": "number",
+     "verify": "4*5*5",
+     "explain": "挪一组乘 5，挪两组乘 25，$4\\times25=100$。"
+    },
+    {
+     "stem": "一个等比数列里，相邻的两组（每组三项）的和依次是 $2n$ 和 $2n+2$，则 $q^3=$ ____（用 $n$ 表示）",
+     "answer": "(n+1)/n",
+     "answerKind": "expr",
+     "verify": "simplify((2*n+2)/(2*n))",
+     "explain": "$q^3=\\frac{2n+2}{2n}=\\frac{n+1}n$。"
+    }
+   ]
+  },
+  {
+   "id": "o",
+   "t": "看清一段里装得下哪几个整组",
+   "pid": null,
+   "teach": "数列每三项一组，一段连续的项不一定正好从组头开始，两边可能只剩半组，能用的只有完整的组。先找每组的组头：$1,4,7,10,\\dots$。比如从 $a_3$ 开始连续 9 项，到 $a_{11}$ 结束，里面完整的组是 $(a_4,a_5,a_6)$ 和 $(a_7,a_8,a_9)$。起点不同，情况就不同，要分开讨论。",
+   "q": [
+    {
+     "stem": "数列每三项一组：$(a_1,a_2,a_3)$，$(a_4,a_5,a_6)$，…… 从 $a_5$ 起取连续 9 项，其中第一个完整的组是从第 ____ 项开始的",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "min(v_ for v_ in range(5,14) if (v_-1)%3==0)",
+     "explain": "组头是 $1,4,7,10,\\dots$，从 5 往后第一个组头是 7。"
+    },
+    {
+     "stem": "数列每三项一组：$(a_1,a_2,a_3)$，$(a_4,a_5,a_6)$，…… 从 $a_{12}$ 起取连续 9 项，其中最后一个完整的组是到第 ____ 项结束的",
+     "answer": "18",
+     "answerKind": "number",
+     "verify": "max(v_ for v_ in range(12,21) if v_%3==0)",
+     "explain": "取到 $a_{20}$，组尾是 3 的倍数，不超过 20 的最大的是 18。"
+    },
+    {
+     "stem": "数列每四项一组：$(a_1,a_2,a_3,a_4)$，$(a_5,a_6,a_7,a_8)$，…… 从 $a_7$ 起取连续 12 项，其中最后一个完整的组是到第 ____ 项结束的",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "max(v_ for v_ in range(7,19) if v_%4==0)",
+     "explain": "取到 $a_{18}$，组尾是 4 的倍数，不超过 18 的最大的是 16。"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "t": "不等式两边除以负数要变号",
+   "pid": "g7bu05p01",
+   "teach": "两边除以正数，不等号不动；除以负数，不等号要反过来。带 $n$ 的数要先看它是正是负。比如 $-2n\\le\\lambda(n-3)$，$n=1$ 时 $n-3=-2$ 是负的，$-2\\le-2\\lambda$，除以 $-2$ 得 $\\lambda\\le1$；$n=4$ 时 $n-3=1$ 是正的，$\\lambda\\ge-8$。所以要分开讨论。",
+   "q": [
+    {
+     "stem": "不等式 $-5n\\le\\lambda(n-6)$ 在 $n=4$ 时成立，则 $\\lambda$ 的最大值是 ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(-20-x*(4-6),x)",
+     "explain": "$-20\\le-2\\lambda$，除以 $-2$ 变号，$\\lambda\\le10$。"
+    },
+    {
+     "stem": "不等式 $-5n\\le\\lambda(n-6)$ 在 $n=8$ 时成立，则 $\\lambda$ 的最小值是 ____",
+     "answer": "-20",
+     "answerKind": "number",
+     "verify": "solve(-40-x*(8-6),x)",
+     "explain": "$-40\\le2\\lambda$，除以 2 不变号，$\\lambda\\ge-20$。"
+    },
+    {
+     "stem": "不等式 $7-2x>15$ 的解集是 ____（用区间表示）",
+     "answer": "(-∞,-4)",
+     "answerKind": "interval",
+     "explain": "$-2x>8$，除以 $-2$ 变号，$x<-4$。"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "t": "乘积固定：一个变大另一个变小",
+   "pid": "g9bu01p02",
+   "teach": "$a_nS_n=6$ 说明 $a_n=\\frac6{S_n}$。各项都是正数，$S_n$ 越加越大，$a_n$ 就越来越小。想知道 $a_n$ 能小到什么程度，就换成问 $S_n$ 能大到什么程度。比如要 $a_n<\\frac1{10}$，只要 $S_n>60$。再想一步：要是每项都不小于 $\\frac1{10}$，加 1000 项就至少 100，早超过 60 了。",
+   "q": [
+    {
+     "stem": "各项都是正数，且 $a_nS_n=12$。当 $S_n>30$ 时，$a_n$ 一定小于 ____（填最小的那个数）",
+     "answer": "2/5",
+     "answerKind": "number",
+     "verify": "Rational(12,30)",
+     "explain": "$a_n=\\frac{12}{S_n}<\\frac{12}{30}=\\frac25$。"
+    },
+    {
+     "stem": "各项都是正数，且 $a_nS_n=4$。要使 $a_n<\\frac1{50}$，$S_n$ 要大于 ____",
+     "answer": "200",
+     "answerKind": "number",
+     "verify": "solve(4/x-Rational(1,50),x)",
+     "explain": "$\\frac4{S_n}<\\frac1{50}$，$S_n>4\\times50=200$。"
+    },
+    {
+     "stem": "数列的每一项都不小于 $\\frac1{20}$，则前 $n$ 项和 $S_n$ 至少是 ____（用 $n$ 表示）",
+     "answer": "n/20",
+     "answerKind": "expr",
+     "verify": "n*Rational(1,20)",
+     "explain": "$n$ 项，每项至少 $\\frac1{20}$，和至少是 $\\frac n{20}$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2022-new-gaokao-paper-1#17": [
+   "f",
+   "b",
+   "c",
+   "g",
+   "i"
+  ],
+  "2026-national-paper-1#14": [
+   "a",
+   "o",
+   "m"
+  ],
+  "2026-tianjin#8": [
+   "a",
+   "l"
+  ],
+  "2025-tianjin#6": [
+   "b",
+   "c",
+   "d",
+   "k"
+  ],
+  "2024-national-paper-a-liberal#17": [
+   "b",
+   "c",
+   "d",
+   "e",
+   "k"
+  ],
+  "2024-national-paper-a-science#18": [
+   "b",
+   "c",
+   "d",
+   "e",
+   "j"
+  ],
+  "2023-tianjin#6": [
+   "b",
+   "c",
+   "l",
+   "e"
+  ],
+  "2022-beijing#15": [
+   "d",
+   "l",
+   "p"
+  ],
+  "2021-national-paper-a-liberal#18": [
+   "f",
+   "b",
+   "c",
+   "d"
+  ],
+  "2021-zhejiang#20": [
+   "b",
+   "c",
+   "l",
+   "e",
+   "j",
+   "n"
+  ],
+  "2019-shanghai#8": [
+   "b",
+   "c",
+   "d",
+   "e"
+  ],
+  "2018-national-paper-1-science#14": [
+   "b",
+   "c",
+   "d",
+   "e"
+  ],
+  "2017-national-paper-3-liberal#17": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "i"
+  ],
+  "2016-shandong-liberal#19": [
+   "b",
+   "c",
+   "d",
+   "l",
+   "j"
+  ]
+ }
+}

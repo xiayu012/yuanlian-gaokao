@@ -1,0 +1,569 @@
+{
+ "mid": "tri.edge-angle",
+ "nodes": [
+  {
+   "id": "b",
+   "t": "把式子里的正弦换成对边",
+   "core": 1,
+   "pid": "g10bu01p05",
+   "teach": "式子每一项都有角的正弦，次数又一样，就能直接换成对边：$\\sin A$ 换 $a$，$\\sin B$ 换 $b$，$\\sin C$ 换 $c$。比如 $\\sin^2B+\\sin^2C=\\sin^2A+\\sin B\\sin C$，换完就是 $b^2+c^2=a^2+bc$。$a\\sin A$ 这样的，换完是 $a^2$。次数不一样的不能换，像 $\\sin A=1$ 就不能写成 $a=1$。",
+   "q": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$5\\sin C=7\\sin A$，$a=10$，则 $c=$ ____",
+     "answer": "14",
+     "answerKind": "number",
+     "verify": "Rational(7*10,5)",
+     "explain": "换成边：$5c=7a=70$，$c=14$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$a\\sin A-b\\sin B=2c\\sin C$，$b=7$，$c=4$，则 $a=$ ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "sqrt(49+2*16)",
+     "explain": "换成边：$a^2-b^2=2c^2$，$a^2=49+32=81$，$a=9$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$\\sin^2A=\\sin^2B+\\sin^2C+\\sin B\\sin C$，$b=3$，$c=5$，则 $a=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "sqrt(9+25+15)",
+     "explain": "换成边：$a^2=b^2+c^2+bc=9+25+15=49$，$a=7$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "认出余弦定理，得到余弦",
+   "core": 1,
+   "pid": "g10bu01p04",
+   "teach": "看到“两边平方和减第三边平方”，就是余弦定理：$b^2+c^2-a^2=2bc\\cos A$。所以 $b^2+c^2-a^2=bc$ 就是 $2bc\\cos A=bc$，$\\cos A=\\frac12$。反过来，$bc\\cos A$ 也能换成 $\\frac{b^2+c^2-a^2}{2}$，全变成边。先看清减的是哪条边，减谁就是谁对着的角；顺序反了就差一个负号。",
+   "q": [
+    {
+     "ref": "g10bu01p04/q9"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$b^2+c^2-a^2=12$，则 $bc\\cos A=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "Rational(12,2)",
+     "explain": "$b^2+c^2-a^2=2bc\\cos A=12$，$bc\\cos A=6$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$a^2-b^2-c^2=\\sqrt3\\,bc$，则 $\\cos A=$ ____",
+     "answer": "-sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "(-sqrt(3)*b*c)/(2*b*c)",
+     "explain": "变号得 $b^2+c^2-a^2=-\\sqrt3\\,bc$，除以 $2bc$，$\\cos A=-\\frac{\\sqrt3}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "展开平方，整理出三边平方",
+   "pid": "g8au04p03",
+   "teach": "条件里有 $(b-c)^2$ 或 $(b+c)^2$，先展开，再把平方项放一边、乘积放另一边。比如 $(b-c)^2=a^2-bc$：展开是 $b^2-2bc+c^2=a^2-bc$，移项得 $b^2+c^2-a^2=bc$。这样就露出余弦定理的样子了。",
+   "q": [
+    {
+     "stem": "已知 $(b-c)^2=a^2-\\frac12bc$，整理得 $b^2+c^2-a^2=k\\,bc$，其中 $k=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "2-Rational(1,2)",
+     "explain": "$b^2-2bc+c^2=a^2-\\frac12bc$，移项：$b^2+c^2-a^2=2bc-\\frac12bc=\\frac32bc$。"
+    },
+    {
+     "stem": "已知 $(a+b+c)(b+c-a)=bc$，整理得 $b^2+c^2-a^2=k\\,bc$，其中 $k=$ ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "1-2",
+     "explain": "左边是 $(b+c)^2-a^2=b^2+2bc+c^2-a^2$，移项得 $b^2+c^2-a^2=-bc$。"
+    },
+    {
+     "stem": "已知 $(b+c)^2-a^2=\\frac52bc$，整理得 $b^2+c^2-a^2=k\\,bc$，其中 $k=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Rational(5,2)-2",
+     "explain": "展开多出 $2bc$，移过去：$\\frac52bc-2bc=\\frac12bc$。"
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "t": "把边换成角的正弦，再约掉",
+   "core": 1,
+   "pid": "g10bu01p05",
+   "teach": "式子两边都有边，次数又一样，就能把 $a$、$b$、$c$ 换成 $\\sin A$、$\\sin B$、$\\sin C$，再约掉两边都有的那个。内角的正弦都不是 $0$，可以放心约。最常用的一条：$a\\sin B=b\\sin A$，“边乘别的角的正弦”可以互换。比如 $a\\sin C=6$，$\\sin A=\\frac12$，那么 $c\\sin A=6$，$c=12$。",
+   "q": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$a\\sin C=8$，$\\sin A=\\frac23$，则 $c=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "8/Rational(2,3)",
+     "explain": "$a\\sin C=c\\sin A=8$，$c=8\\div\\frac23=12$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$3b\\sin A=2a$，则 $\\sin B=$ ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "solve(3*x-2,x)[0]",
+     "explain": "换成正弦：$3\\sin B\\sin A=2\\sin A$，约掉 $\\sin A$，$\\sin B=\\frac23$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$a\\sin B=5b\\cos A$，则 $\\tan A=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(x-5,x)[0]",
+     "explain": "$a\\sin B=b\\sin A$，所以 $b\\sin A=5b\\cos A$，约掉 $b$，$\\tan A=5$。"
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "of": "a",
+   "t": "移项，提出公因式再约掉",
+   "pid": "g8au04p04",
+   "teach": "两边都有同一个不为 $0$ 的数，就可以约掉。更稳的办法是全移到一边，提出公因式：$xy-3x=0$，$x(y-3)=0$，$x\\ne0$，所以 $y=3$。约的时候每一项都要约，不能只约一项。",
+   "q": [
+    {
+     "stem": "已知 $x\\ne0$，$xy+3x=0$，则 $y=$ ____",
+     "answer": "-3",
+     "answerKind": "number",
+     "verify": "solve(y+3,y)[0]",
+     "explain": "提出 $x$：$x(y+3)=0$，$x\\ne0$，$y=-3$。"
+    },
+    {
+     "stem": "已知 $b\\ne0$，$2ab=5b$，则 $a=$ ____",
+     "answer": "5/2",
+     "answerKind": "number",
+     "verify": "solve(2*a-5,a)[0]",
+     "explain": "两边约掉 $b$，$2a=5$，$a=\\frac52$。"
+    },
+    {
+     "stem": "已知 $x\\ne0$，$4xy-2x=x$，则 $y=$ ____",
+     "answer": "3/4",
+     "answerKind": "number",
+     "verify": "solve(4*y-2-1,y)[0]",
+     "explain": "两边每一项都约掉 $x$：$4y-2=1$，$y=\\frac34$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "用内角和换掉第三个角",
+   "pid": "g10au05p05",
+   "teach": "换成正弦后，三个角都在，就用 $C=180^\\circ-(A+B)$ 减掉一个：$\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B$。反过来，看到 $\\sin A\\cos B+\\cos A\\sin B$ 就合成 $\\sin C$。比如 $\\sin A\\cos B-\\cos A\\sin B=\\sin C$，右边展开，抵消后剩 $\\cos A\\sin B=0$，所以 $A=90^\\circ$。半角也行：$\\sin\\frac{A+C}{2}=\\cos\\frac B2$。",
+   "q": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$\\sin A\\cos B=\\frac14$，$\\cos A\\sin B=\\frac13$，则 $\\sin C=$ ____",
+     "answer": "7/12",
+     "answerKind": "number",
+     "verify": "Rational(1,4)+Rational(1,3)",
+     "explain": "$\\sin C=\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B=\\frac14+\\frac13=\\frac{7}{12}$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$3\\sin C\\cos B=\\sin A\\cos B+\\cos A\\sin B$，则 $\\cos B=$ ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "solve(3*x-1,x)[0]",
+     "explain": "右边就是 $\\sin C$，约掉后 $3\\cos B=1$，$\\cos B=\\frac13$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$B=80^\\circ$，则 $\\sin\\frac{A+C}{2}=\\cos$ ____$^\\circ$（填锐角的度数）",
+     "answer": "40",
+     "answerKind": "number",
+     "verify": "90-(180-80)/2",
+     "explain": "$\\frac{A+C}{2}=90^\\circ-\\frac B2=50^\\circ$，$\\sin50^\\circ=\\cos40^\\circ$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$\\sin C=4\\cos A\\sin B$，则 $\\frac{\\tan A}{\\tan B}=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "4-1",
+     "explain": "$\\sin A\\cos B+\\cos A\\sin B=4\\cos A\\sin B$，$\\sin A\\cos B=3\\cos A\\sin B$，两边除以 $\\cos A\\cos B$，$\\tan A=3\\tan B$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "逆用和差角公式合成一个角",
+   "pid": "g10au05p05",
+   "teach": "认样子：$\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ 是 $\\sin(\\alpha+\\beta)$，中间是减号就是 $\\sin(\\alpha-\\beta)$。$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$ 是 $\\cos(\\alpha+\\beta)$，余弦的符号是反的。比如 $\\sin50^\\circ\\cos10^\\circ+\\cos50^\\circ\\sin10^\\circ=\\sin60^\\circ=\\frac{\\sqrt3}{2}$。",
+   "q": [
+    {
+     "ref": "g10au05p05/q2"
+    },
+    {
+     "stem": "$\\sin20^\\circ\\cos10^\\circ+\\cos20^\\circ\\sin10^\\circ=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "sin(pi/6)",
+     "explain": "合成 $\\sin(20^\\circ+10^\\circ)=\\sin30^\\circ=\\frac12$。"
+    },
+    {
+     "stem": "$\\sin80^\\circ\\cos35^\\circ-\\cos80^\\circ\\sin35^\\circ=$ ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "sin(pi/4)",
+     "explain": "合成 $\\sin(80^\\circ-35^\\circ)=\\sin45^\\circ=\\frac{\\sqrt2}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "由三角函数值和范围定出角",
+   "pid": "g10au05p03",
+   "teach": "知道正弦值，内角可能有两个：一个锐角，一个钝角，加起来是 $180^\\circ$。要看范围取舍。知道余弦或正切就只有一个，负的是钝角。比如 $\\tan B=-1$，$B=135^\\circ$。如果是 $\\sin(C-30^\\circ)=\\frac12$，先写出 $C-30^\\circ$ 的范围，再定它是 $30^\\circ$ 还是 $150^\\circ$，最后才求 $C$。",
+   "q": [
+    {
+     "stem": "三角形的内角 $A$ 满足 $\\tan A=-\\sqrt3$，则 $A=$ ____ 度",
+     "answer": "120",
+     "answerKind": "number",
+     "verify": "180-atan(sqrt(3))*180/pi",
+     "explain": "不看负号是 $60^\\circ$，正切是负的，$A=180^\\circ-60^\\circ=120^\\circ$。"
+    },
+    {
+     "stem": "三角形的内角 $C$ 是钝角，$\\sin(C-20^\\circ)=\\frac12$，则 $C=$ ____ 度",
+     "answer": "170",
+     "answerKind": "number",
+     "verify": "20+150",
+     "explain": "$C-20^\\circ$ 在 $70^\\circ$ 到 $160^\\circ$ 之间，只能是 $150^\\circ$，$C=170^\\circ$。"
+    },
+    {
+     "stem": "角 $X$、$Y$ 都在 $0^\\circ$ 到 $180^\\circ$ 之间，$\\sin X=\\sin Y$，$X\\ne Y$，若 $X=50^\\circ$，则 $Y=$ ____ 度",
+     "answer": "130",
+     "answerKind": "number",
+     "verify": "180-50",
+     "explain": "正弦相等又不是同一个角，就互补，$Y=180^\\circ-50^\\circ=130^\\circ$。"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "of": "e",
+   "t": "把正弦余弦合成一个正弦",
+   "pid": "g10au05p05",
+   "teach": "$\\sqrt3\\sin x-\\cos x$ 这样的，提出 $\\sqrt{(\\sqrt3)^2+1^2}=2$：$2(\\frac{\\sqrt3}{2}\\sin x-\\frac12\\cos x)=2\\sin(x-30^\\circ)$。括号里 $\\sin x$ 前面那个数当成 $\\cos\\varphi$，另一个当成 $\\sin\\varphi$，减号就写成减角。合成一个以后，才能定出角。",
+   "q": [
+    {
+     "stem": "$\\sin x-\\cos x=k\\sin(x-45^\\circ)$，则 $k=$ ____",
+     "answer": "sqrt(2)",
+     "answerKind": "number",
+     "verify": "sqrt(1+1)",
+     "explain": "提出 $\\sqrt{1+1}=\\sqrt2$，$k=\\sqrt2$。"
+    },
+    {
+     "stem": "$\\sin x+\\sqrt3\\cos x=2\\sin(x+\\varphi)$，$\\varphi$ 是锐角，则 $\\varphi=$ ____ 度",
+     "answer": "60",
+     "answerKind": "number",
+     "verify": "atan(sqrt(3))*180/pi",
+     "explain": "提出 $2$：$\\cos\\varphi=\\frac12$，$\\sin\\varphi=\\frac{\\sqrt3}{2}$，$\\varphi=60^\\circ$。"
+    },
+    {
+     "stem": "$3\\sin x-\\sqrt3\\cos x=2\\sqrt3\\sin(x-\\varphi)$，$\\varphi$ 是锐角，则 $\\varphi=$ ____ 度",
+     "answer": "30",
+     "answerKind": "number",
+     "verify": "atan(sqrt(3)/3)*180/pi",
+     "explain": "提出 $2\\sqrt3$：$\\cos\\varphi=\\frac{3}{2\\sqrt3}=\\frac{\\sqrt3}{2}$，$\\varphi=30^\\circ$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "把边的关系代入，解出边",
+   "pid": "g9au01p04",
+   "teach": "除了余弦定理，题目还会再给一条边的关系，把它代进去，就只剩一个字母。比如 $c=b+1$，$b^2+c^2-bc=13$，代入：$b^2+(b+1)^2-b(b+1)=13$，整理成 $b^2+b-12=0$，$b=3$。只求边的比也一样：$a^2=b^2+4c^2$ 代进 $\\cos A$ 的式子，$a$ 就没了。",
+   "q": [
+    {
+     "stem": "三角形的两边满足 $b^2+c^2-bc=7$，且 $c=b+1$，则 $b=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Max(*solve(b**2+(b+1)**2-b*(b+1)-7,b))",
+     "explain": "代入整理：$b^2+b-6=0$，$(b+3)(b-2)=0$，边长取正，$b=2$。"
+    },
+    {
+     "stem": "三角形的两边满足 $b^2+c^2+bc=21$，且 $c=2b$，则 $b=$ ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(Rational(21,7))",
+     "explain": "代入：$b^2+4b^2+2b^2=7b^2=21$，$b=\\sqrt3$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=-\\frac15$，且 $a^2=b^2+3c^2$，则 $\\frac bc=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(-1/x+Rational(1,5),x)[0]",
+     "explain": "代入后分子是 $c^2-3c^2=-2c^2$，$-\\frac{2c^2}{2bc}=-\\frac cb=-\\frac15$，$\\frac bc=5$。"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "of": "h",
+   "t": "分解因式解二次方程",
+   "pid": "g9au01p04",
+   "teach": "右边先变成 $0$，再把左边拆成两个括号相乘，哪个括号是 $0$ 都行。比如 $b^2+b-12=0$，找两个数乘起来是 $-12$，加起来是 $1$：$4$ 和 $-3$，所以 $(b+4)(b-3)=0$，$b=-4$ 或 $3$。边长只留正的。",
+   "q": [
+    {
+     "ref": "g9au01p04/q2"
+    },
+    {
+     "stem": "方程 $x^2+3x-28=0$ 的正根是 ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "Max(*solve(x**2+3*x-28,x))",
+     "explain": "$(x+7)(x-4)=0$，正的是 $4$。"
+    },
+    {
+     "stem": "方程 $2x^2-x-6=0$ 的正根是 ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "Max(*solve(2*x**2-x-6,x))",
+     "explain": "$(2x+3)(x-2)=0$，正的是 $2$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "平方和与乘积互相换着用",
+   "pid": "g8au04p03",
+   "teach": "只求 $b+c$，不用分别求 $b$ 和 $c$：$(b+c)^2=b^2+c^2+2bc$。比如 $b^2+c^2=13$，$bc=6$，$(b+c)^2=25$，$b+c=5$。求最值时，用 $a^2+b^2\\ge2ab$，乘积知道了，平方和的最小值就有了，$a=b$ 时取到。",
+   "q": [
+    {
+     "stem": "三角形的两边满足 $b^2+c^2=34$，$bc=15$，则 $b+c=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "sqrt(34+30)",
+     "explain": "$(b+c)^2=34+30=64$，$b+c=8$。"
+    },
+    {
+     "stem": "三角形的两边满足 $ab=18$，则 $a^2+b^2$ 的最小值为 ____",
+     "answer": "36",
+     "answerKind": "number",
+     "verify": "2*18",
+     "explain": "$a^2+b^2\\ge2ab=36$，$a=b$ 时取到。"
+    },
+    {
+     "stem": "三角形的两边满足 $b+c=7$，$bc=11$，则 $b^2+c^2=$ ____",
+     "answer": "27",
+     "answerKind": "number",
+     "verify": "49-22",
+     "explain": "$b^2+c^2=(b+c)^2-2bc=49-22=27$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "用三边平方分清钝角锐角",
+   "pid": "g10bu01p04",
+   "teach": "最大的边对着最大的角，只看它就行。最大边的平方比另外两边平方和大，是钝角；相等是直角；小就是锐角。另外别忘了先能围成三角形：短的两边加起来要大于最长边。比如两边是 $2$ 和 $3$，$x$ 最大且对着钝角：$x^2>13$，又 $x<5$，所以 $\\sqrt{13}<x<5$。",
+   "q": [
+    {
+     "stem": "三角形的三边长为 $3$、$4$、$x$，其中 $x$ 对着的角是钝角，则 $x$ 的取值范围是 ____（用区间表示）",
+     "answer": "(5,7)",
+     "answerKind": "interval",
+     "explain": "钝角：$x^2>9+16$，$x>5$；能围成三角形：$x<7$。"
+    },
+    {
+     "stem": "锐角三角形的三边长为 $3$、$4$、$x$，则 $x$ 的取值范围是 ____（用区间表示）",
+     "answer": "(sqrt(7),5)",
+     "answerKind": "interval",
+     "explain": "$x$ 不能太长：$x^2<25$；也不能太短，$4$ 对着的角也要是锐角：$x^2+9>16$，$x>\\sqrt7$。"
+    },
+    {
+     "stem": "以 $a$、$a+2$、$a+4$ 为边长能围成三角形，则 $a$ 的取值范围是 ____（用区间表示）",
+     "answer": "(2,+∞)",
+     "answerKind": "interval",
+     "explain": "短的两边之和大于最长边：$a+(a+2)>a+4$，$a>2$。"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "of": "f",
+   "t": "解一元二次不等式",
+   "pid": "g10au02p03",
+   "teach": "先把右边变成 $0$，左边分解，找到两个根，再看开口。平方项是正的，“小于 $0$”取两根中间，“大于 $0$”取两根外面。比如 $a^2-2a-3<0$，$(a-3)(a+1)<0$，$-1<a<3$。边长还要大于 $0$，最后再合起来。",
+   "q": [
+    {
+     "stem": "不等式 $x^2-x-6<0$ 的解集是 ____（用区间表示）",
+     "answer": "(-2,3)",
+     "answerKind": "interval",
+     "explain": "$(x-3)(x+2)<0$，取两根中间，$(-2,3)$。"
+    },
+    {
+     "stem": "不等式 $x^2-4x-5<0$ 的解集是 ____（用区间表示）",
+     "answer": "(-1,5)",
+     "answerKind": "interval",
+     "explain": "$(x-5)(x+1)<0$，取两根中间。"
+    },
+    {
+     "stem": "不等式 $x^2>16$（$x>0$）的解集是 ____（用区间表示）",
+     "answer": "(4,+∞)",
+     "answerKind": "interval",
+     "explain": "$x>4$ 或 $x<-4$，又 $x>0$，所以 $x>4$。"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "t": "用两边和夹角算面积或高",
+   "pid": "g10bu01p05",
+   "teach": "面积 $S=\\frac12bc\\sin A$，两条边要夹着这个角。知道乘积就够了，不用分别求：$bc=4$，$A=60^\\circ$，$S=\\frac12\\times4\\times\\frac{\\sqrt3}{2}=\\sqrt3$。求高更直接：$BC$ 边上的高就是 $c\\sin B$，也是 $b\\sin C$，斜着的边乘角的正弦。",
+   "q": [
+    {
+     "stem": "在 $\\triangle ABC$ 中，$bc=6$，$\\sin A=\\frac{\\sqrt3}{2}$，则面积为 ____",
+     "answer": "3*sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*6*sqrt(3)/2",
+     "explain": "$\\frac12\\times6\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{2}$。"
+    },
+    {
+     "stem": "$\\triangle ABC$ 的面积为 $10$，$a=5$，$\\sin C=\\frac45$，则 $b=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "10*2/(5*Rational(4,5))",
+     "explain": "$\\frac12\\times5\\times b\\times\\frac45=2b=10$，$b=5$。"
+    },
+    {
+     "stem": "在 $\\triangle ABC$ 中，$AB=10$，$\\sin B=\\frac35$，则 $BC$ 边上的高为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "10*Rational(3,5)",
+     "explain": "高 $=AB\\sin B=10\\times\\frac35=6$。"
+    }
+   ]
+  },
+  {
+   "id": "j1",
+   "of": "j",
+   "t": "知道余弦，算出正弦",
+   "pid": "g10au05p02",
+   "teach": "$\\sin A=\\sqrt{1-\\cos^2A}$，内角的正弦一定是正的，余弦是负数也一样，因为平方以后负号就没了。比如 $\\cos A=-\\frac35$，$\\sin A=\\sqrt{1-\\frac{9}{25}}=\\frac45$。先通分再开方。",
+   "q": [
+    {
+     "stem": "三角形的内角 $A$ 满足 $\\cos A=-\\frac14$，则 $\\sin A=$ ____",
+     "answer": "sqrt(15)/4",
+     "answerKind": "number",
+     "verify": "sin(acos(-Rational(1,4)))",
+     "explain": "$\\sqrt{1-\\frac{1}{16}}=\\sqrt{\\frac{15}{16}}=\\frac{\\sqrt{15}}{4}$。"
+    },
+    {
+     "stem": "三角形的内角 $B$ 满足 $\\cos B=\\frac56$，则 $\\sin B=$ ____",
+     "answer": "sqrt(11)/6",
+     "answerKind": "number",
+     "verify": "sin(acos(Rational(5,6)))",
+     "explain": "$\\sqrt{1-\\frac{25}{36}}=\\frac{\\sqrt{11}}{6}$。"
+    },
+    {
+     "stem": "三角形的内角 $C$ 满足 $\\cos C=\\frac23$，则 $\\sin C=$ ____",
+     "answer": "sqrt(5)/3",
+     "answerKind": "number",
+     "verify": "sin(acos(Rational(2,3)))",
+     "explain": "$\\sqrt{1-\\frac49}=\\frac{\\sqrt5}{3}$。"
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "t": "先算二倍角，再用和角公式",
+   "pid": "g10au05p05",
+   "teach": "求 $\\sin(A+2B)$ 这样的，分两步。先把 $2B$ 的正弦余弦算好：$\\sin2B=2\\sin B\\cos B$，$\\cos2B=2\\cos^2B-1$。再把 $2B$ 当成一个角，用 $\\sin A\\cos2B+\\cos A\\sin2B$。比如 $\\cos B=\\frac35$，$\\sin B=\\frac45$，$\\sin2B=\\frac{24}{25}$，$\\cos2B=-\\frac{7}{25}$。",
+   "q": [
+    {
+     "stem": "已知 $\\cos B=\\frac34$，则 $\\cos2B=$ ____",
+     "answer": "1/8",
+     "answerKind": "number",
+     "verify": "cos(2*acos(Rational(3,4)))",
+     "explain": "$2\\times\\frac{9}{16}-1=\\frac18$。"
+    },
+    {
+     "stem": "已知 $\\sin B=\\frac14$，$\\cos B=\\frac{\\sqrt{15}}{4}$，则 $\\sin2B=$ ____",
+     "answer": "sqrt(15)/8",
+     "answerKind": "number",
+     "verify": "sin(2*asin(Rational(1,4)))",
+     "explain": "$2\\times\\frac14\\times\\frac{\\sqrt{15}}{4}=\\frac{\\sqrt{15}}{8}$。"
+    },
+    {
+     "stem": "已知 $A=60^\\circ$，$\\sin2B=\\frac35$，$\\cos2B=\\frac45$，则 $\\sin(A+2B)=$ ____",
+     "answer": "(4*sqrt(3)+3)/10",
+     "answerKind": "number",
+     "verify": "sin(pi/3+asin(Rational(3,5)))",
+     "explain": "$\\frac{\\sqrt3}{2}\\times\\frac45+\\frac12\\times\\frac35=\\frac{4\\sqrt3+3}{10}$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-2#18": [
+   "b",
+   "h",
+   "j",
+   "f"
+  ],
+  "2025-beijing#16": [
+   "a",
+   "f",
+   "j"
+  ],
+  "2025-shanghai-spring#18": [
+   "b",
+   "c",
+   "g",
+   "j"
+  ],
+  "2025-tianjin#16": [
+   "a",
+   "e",
+   "h",
+   "k"
+  ],
+  "2023-national-paper-a-liberal#17": [
+   "c",
+   "a",
+   "d",
+   "e",
+   "j"
+  ],
+  "2023-national-paper-b-liberal#4": [
+   "a",
+   "d"
+  ],
+  "2022-national-paper-b-liberal#17": [
+   "e",
+   "b",
+   "c"
+  ],
+  "2022-national-paper-b-science#17": [
+   "b",
+   "c",
+   "g"
+  ],
+  "2020-national-paper-2-liberal#17": [
+   "e",
+   "h"
+  ],
+  "2019-national-paper-1-liberal#11": [
+   "b",
+   "h"
+  ],
+  "2019-national-paper-1-science#17": [
+   "b",
+   "c",
+   "a",
+   "d",
+   "e"
+  ],
+  "2019-national-paper-2-liberal#15": [
+   "a",
+   "e"
+  ],
+  "2019-national-paper-3-liberal#18": [
+   "d",
+   "a",
+   "e",
+   "f",
+   "j"
+  ]
+ }
+}

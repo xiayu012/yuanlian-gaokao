@@ -1,0 +1,488 @@
+{
+ "mid": "con.std",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "化成标准式，读出 a²、b²",
+   "pid": "g11au03p03",
+   "teach": "标准式右边必须是 1，$x^2$、$y^2$ 头上的系数也必须是 1。先两边同除以右边的数，再把系数挪到分母里。比如 $5x^2-6y^2=1$，$5x^2$ 就是 $x^2$ 除以 $\\frac15$，写成 $\\frac{x^2}{1/5}-\\frac{y^2}{1/6}=1$，所以 $a^2=\\frac15$，不是 5。又如 $x^2-4y^2=4$，两边除以 4 得 $\\frac{x^2}{4}-y^2=1$，$a^2=4$，$b^2=1$。",
+   "q": [
+    {
+     "stem": "双曲线 $4x^2-9y^2=1$ 写成 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$，则 $a^2,b^2$ 依次为 ____",
+     "answer": "1/4,1/9",
+     "answerKind": "tuple",
+     "verify": "(1/S(4),1/S(9))",
+     "explain": "$4x^2=\\frac{x^2}{1/4}$，$9y^2=\\frac{y^2}{1/9}$。"
+    },
+    {
+     "stem": "椭圆 $4x^2+y^2=12$ 写成 $\\frac{x^2}{m}+\\frac{y^2}{n}=1$，则 $m,n$ 依次为 ____",
+     "answer": "3,12",
+     "answerKind": "tuple",
+     "verify": "(S(12)/4,S(12)/1)",
+     "explain": "两边除以 12：$\\frac{4x^2}{12}=\\frac{x^2}{3}$，$\\frac{y^2}{12}$ 不变。"
+    },
+    {
+     "stem": "双曲线 $2x^2-\\frac{y^2}{3}=4$ 写成 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$，则 $a^2,b^2$ 依次为 ____",
+     "answer": "2,12",
+     "answerKind": "tuple",
+     "verify": "(S(4)/2,S(4)*3)",
+     "explain": "两边除以 4：$\\frac{2x^2}{4}=\\frac{x^2}{2}$，$\\frac{y^2}{3\\times4}=\\frac{y^2}{12}$。"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "t": "从抛物线方程读出焦点",
+   "pid": "g11au03p04",
+   "teach": "抛物线写成 $y^2=2px$，焦点是 $\\left(\\frac p2,0\\right)$，也就是把 $x$ 前面的系数除以 4。比如 $y^2=16x$，$16\\div4=4$，焦点是 $(4,0)$，不是 $(16,0)$ 也不是 $(8,0)$。如果是 $x^2=2py$，开口朝上，焦点就在 $y$ 轴上：$x^2=2y$ 的焦点是 $\\left(0,\\frac12\\right)$。",
+   "q": [
+    {
+     "ref": "g11au03p04/q1"
+    },
+    {
+     "stem": "抛物线 $x^2=6y$ 的焦点坐标为 ____（按 $x,y$ 顺序填写）",
+     "answer": "0,3/2",
+     "answerKind": "tuple",
+     "verify": "(0,S(6)/4)",
+     "explain": "一次项是 $y$，焦点在 $y$ 轴上，$6\\div4=\\frac32$。"
+    },
+    {
+     "stem": "抛物线 $y^2=2px$（$p>0$）的焦点到顶点的距离是 5，则 $p=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(p/2-5,p)",
+     "explain": "焦点到顶点的距离是 $\\frac p2$，$\\frac p2=5$，$p=10$。"
+    },
+    {
+     "stem": "抛物线 $y^2=2px$（$p>0$）的焦点恰好是圆 $(x-4)^2+y^2=25$ 的圆心，则 $p=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "solve(p/2-4,p)",
+     "explain": "圆心是 $(4,0)$，所以 $\\frac p2=4$，$p=8$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "把距离、斜率、面积写成 a、b、c 的式子",
+   "core": 1,
+   "pid": "g11au03p02",
+   "teach": "先把点的坐标写出来：右顶点 $(a,0)$，上顶点 $(0,b)$，左焦点 $(-c,0)$。然后题目说距离就套距离公式，说斜率就套斜率公式，说面积就写底乘高的一半。比如左顶点 $A(-a,0)$，点 $M(2,3)$，$AM$ 的斜率就是 $\\frac{3}{2+a}$；题目说它等于 $\\frac12$，马上得 $2+a=6$，$a=4$。",
+   "q": [
+    {
+     "stem": "椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 的左顶点为 $A(-a,0)$（$a>0$），点 $M(1,2)$，直线 $AM$ 的斜率为 $\\frac14$，则 $a=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "solve(2/(1+a)-Rational(1,4),a)",
+     "explain": "斜率 $\\frac{2-0}{1+a}=\\frac14$，所以 $1+a=8$，$a=7$。"
+    },
+    {
+     "stem": "椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的下顶点为 $A$，右顶点为 $B$，$|AB|=\\sqrt{13}$，则 $a^2+b^2=$ ____",
+     "answer": "13",
+     "answerKind": "number",
+     "verify": "sqrt(13)**2",
+     "explain": "$A(0,-b)$，$B(a,0)$，$|AB|=\\sqrt{a^2+b^2}$，平方得 13。"
+    },
+    {
+     "stem": "椭圆中 $a=5$，$c=3$，左焦点为 $F$，右顶点为 $A$，点 $P$ 到 $x$ 轴的距离为 4，则 $\\triangle PFA$ 的面积为 ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "Rational(1,2)*Abs(5-(-3))*4",
+     "explain": "$F(-3,0)$，$A(5,0)$，$|FA|=a+c=8$，面积 $\\frac12\\times8\\times4=16$。"
+    },
+    {
+     "stem": "焦点 $(t,0)$（$t>0$）到直线 $x-y+3=0$ 的距离为 $4\\sqrt2$，则 $t=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "[r_ for r_ in solve((t+3)**2-32*2,t) if r_>0]",
+     "explain": "距离是 $\\frac{|t+3|}{\\sqrt2}=4\\sqrt2$，所以 $t+3=8$，$t=5$。"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "of": "h",
+   "t": "分清长轴长 2a、焦距 2c",
+   "pid": "g11au03p02",
+   "teach": "长轴长是 $2a$，短轴长是 $2b$，焦距是 $2c$，都是“整段”，用的时候要先除以 2。比如长轴长为 4，那么 $a=2$；焦距为 $2\\sqrt3$，那么 $c=\\sqrt3$。焦点到两个长轴端点的距离，一个是 $a+c$，一个是 $a-c$，把两个数相加就得到 $2a$。",
+   "q": [
+    {
+     "stem": "椭圆的长轴长为 10，焦距为 6，则 $a,c$ 依次为 ____",
+     "answer": "5,3",
+     "answerKind": "tuple",
+     "verify": "(S(10)/2,S(6)/2)",
+     "explain": "长轴长是 $2a$，焦距是 $2c$，各除以 2。"
+    },
+    {
+     "stem": "椭圆左、右顶点为 $A_1,A_2$，右焦点为 $F$，$|A_1F|=9$，$|A_2F|=1$，则 $a,c$ 依次为 ____",
+     "answer": "5,4",
+     "answerKind": "tuple",
+     "verify": "(S(9+1)/2,S(9-1)/2)",
+     "explain": "$a+c=9$，$a-c=1$，相加得 $2a=10$，相减得 $2c=8$。"
+    },
+    {
+     "stem": "焦点在 $x$ 轴上的椭圆，短轴长为 14，一个焦点是 $(-2,0)$，则 $b,c$ 依次为 ____",
+     "answer": "7,2",
+     "answerKind": "tuple",
+     "verify": "(S(14)/2,Abs(-2))",
+     "explain": "短轴长是 $2b=14$；焦点横坐标的绝对值就是 $c$。"
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "of": "h",
+   "t": "用点到直线的距离公式",
+   "pid": "g11au02p03",
+   "teach": "先把直线写成 $Ax+By+C=0$，再把点代进左边，取绝对值，除以 $\\sqrt{A^2+B^2}$。比如点 $(1,0)$ 到直线 $y=x+1$ 的距离：先写成 $x-y+1=0$，代入得 $|1-0+1|=2$，再除以 $\\sqrt{1^2+1^2}=\\sqrt2$，结果是 $\\sqrt2$。",
+   "q": [
+    {
+     "ref": "g11au02p03/q3"
+    },
+    {
+     "stem": "点 $(3,0)$ 到直线 $x-y+1=0$ 的距离为 ____",
+     "answer": "2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "Point(3,0).distance(Line(Point(0,1),Point(1,2)))",
+     "explain": "$\\frac{|3-0+1|}{\\sqrt2}=\\frac{4}{\\sqrt2}=2\\sqrt2$。"
+    },
+    {
+     "stem": "点 $(0,4)$ 到直线 $4x+3y+3=0$ 的距离为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "Point(0,4).distance(Line(Point(0,-1),Point(3,-5)))",
+     "explain": "$\\frac{|0+12+3|}{5}=3$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "把曲线上的点代进方程",
+   "pid": "g11au03p01",
+   "teach": "“曲线过某点”这句话，就是让你把点的坐标代进方程，得到一个等式。比如 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 过点 $(0,3)$，代入得 $0+\\frac{9}{b^2}=1$，$b^2=9$。抛物线 $y^2=2px$ 过点 $(4,8)$，代入得 $64=8p$，$p=8$。横坐标代 $x$，纵坐标代 $y$，记得都要平方。",
+   "q": [
+    {
+     "stem": "椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ 经过点 $(0,\\sqrt7)$，则 $b^2=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "sqrt(7)**2",
+     "explain": "代入得 $\\frac{7}{b^2}=1$，$b^2=7$。"
+    },
+    {
+     "stem": "抛物线 $y^2=2px$ 经过点 $(2,6)$，则 $p=$ ____",
+     "answer": "9",
+     "answerKind": "number",
+     "verify": "solve(36-2*p*2,p)",
+     "explain": "代入得 $36=4p$，$p=9$。"
+    },
+    {
+     "stem": "抛物线 $x^2=2py$ 经过点 $(6,3)$，则 $p=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(36-2*p*3,p)",
+     "explain": "横坐标代 $x$：$36=6p$，$p=6$。"
+    },
+    {
+     "stem": "双曲线 $\\frac{x^2}{4}-\\frac{y^2}{b^2}=1$ 经过点 $(4,3)$，则 $b^2=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(S(16)/4-9/t-1,t)",
+     "explain": "代入得 $4-\\frac{9}{b^2}=1$，$\\frac{9}{b^2}=3$，$b^2=3$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "解未知数在分母里的方程",
+   "pid": "g8au05p04",
+   "teach": "先把带未知数的那一项单独留在一边，再用“分子除以右边的数”得到分母。比如 $\\frac14+\\frac9t=1$：先移项得 $\\frac9t=\\frac34$，再算 $t=9\\div\\frac34=9\\times\\frac43=12$。如果两项分母里都有未知数，先通分合成一项再算。",
+   "q": [
+    {
+     "stem": "方程 $\\frac14+\\frac6t=1$ 的解是 $t=$ ____",
+     "answer": "8",
+     "answerKind": "number",
+     "verify": "solve(Rational(1,4)+6/t-1,t)",
+     "explain": "$\\frac6t=\\frac34$，$t=6\\times\\frac43=8$。"
+    },
+    {
+     "stem": "方程 $\\frac74-\\frac9t=1$ 的解是 $t=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "solve(Rational(7,4)-9/t-1,t)",
+     "explain": "$\\frac9t=\\frac34$，$t=9\\times\\frac43=12$。"
+    },
+    {
+     "stem": "方程 $\\frac{4}{2t}+\\frac1t=1$ 的解是 $t=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(4/(2*t)+1/t-1,t)",
+     "explain": "$\\frac{4}{2t}=\\frac2t$，合起来 $\\frac3t=1$，$t=3$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "把离心率换成 a、b、c 的倍数",
+   "core": 1,
+   "pid": "g11au03p02",
+   "teach": "离心率 $e=\\frac ca$，知道 $e$ 就能把 $c$ 写成 $a$ 的倍数，再用平方关系把 $b^2$ 也写成 $a^2$ 的倍数，这样未知数只剩一个。比如椭圆 $e=\\frac{\\sqrt2}{2}$：$c^2=\\frac12a^2$，$b^2=a^2-c^2=\\frac12a^2$。双曲线 $e=2$：$c^2=4a^2$，$b^2=c^2-a^2=3a^2$。",
+   "q": [
+    {
+     "stem": "椭圆的离心率为 $\\frac12$，则 $b^2$ 是 $a^2$ 的 ____ 倍",
+     "answer": "3/4",
+     "answerKind": "number",
+     "verify": "1-Rational(1,2)**2",
+     "explain": "$c^2=\\frac14a^2$，$b^2=a^2-c^2=\\frac34a^2$。"
+    },
+    {
+     "stem": "双曲线的离心率为 $\\sqrt5$，则 $b^2$ 是 $a^2$ 的 ____ 倍",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "sqrt(5)**2-1",
+     "explain": "$c^2=5a^2$，双曲线 $b^2=c^2-a^2=4a^2$。"
+    },
+    {
+     "stem": "椭圆满足 $\\frac{b^2}{a^2}=\\frac59$，则离心率为 ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "sqrt(1-Rational(5,9))",
+     "explain": "$\\frac{c^2}{a^2}=1-\\frac59=\\frac49$，开方得 $\\frac23$。"
+    },
+    {
+     "stem": "双曲线满足 $a^2=4$，$b^2=3$，则离心率为 ____",
+     "answer": "sqrt(7)/2",
+     "answerKind": "number",
+     "verify": "sqrt(4+3)/sqrt(4)",
+     "explain": "$c^2=4+3=7$，$e=\\frac{\\sqrt7}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "把带根号的分数平方",
+   "pid": "g8bu01p01",
+   "teach": "分数平方，分子分母各自平方；$\\sqrt n$ 平方就是 $n$；根号前面的数也要平方。比如 $\\left(\\frac{\\sqrt3}{2}\\right)^2=\\frac34$；$\\left(\\frac{2\\sqrt2}{3}\\right)^2$：分子是 $2^2\\times2=8$，分母是 9，得 $\\frac89$，别漏了那个 2 的平方。",
+   "q": [
+    {
+     "stem": "$\\left(\\frac{\\sqrt2}{2}\\right)^2=$ ____",
+     "answer": "1/2",
+     "answerKind": "number",
+     "verify": "Rational(2,4)",
+     "explain": "分子平方是 2，分母平方是 4。"
+    },
+    {
+     "stem": "$\\left(\\frac{3\\sqrt2}{5}\\right)^2=$ ____",
+     "answer": "18/25",
+     "answerKind": "number",
+     "verify": "(3*sqrt(2)/5)**2",
+     "explain": "分子平方是 $9\\times2=18$，分母平方是 25。"
+    },
+    {
+     "stem": "$\\left(\\frac{\\sqrt6}{3}\\right)^2=$ ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "(sqrt(6)/3)**2",
+     "explain": "$\\frac69=\\frac23$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "用 a、b、c 的平方关系补一个方程",
+   "core": 1,
+   "pid": "g11au03p01",
+   "teach": "椭圆里 $a$ 最大：$a^2=b^2+c^2$。双曲线里 $c$ 最大：$c^2=a^2+b^2$。题目往往只给两个条件，这个关系就是藏着的第三个。比如椭圆 $a=2$，$c=1$，$b^2=4-1=3$；双曲线 $a=1$，$c=\\sqrt{17}$，$b^2=17-1=16$。先问自己是椭圆还是双曲线，再决定加还是减。",
+   "q": [
+    {
+     "stem": "椭圆中 $a=3$，$c=\\sqrt5$，则 $b^2=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "S(9)-5",
+     "explain": "椭圆 $b^2=a^2-c^2=9-5=4$。"
+    },
+    {
+     "stem": "双曲线中 $a=2$，$c=2\\sqrt5$，则 $b^2=$ ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "(2*sqrt(5))**2-4",
+     "explain": "双曲线 $b^2=c^2-a^2=20-4=16$。"
+    },
+    {
+     "stem": "焦点为 $(\\pm\\sqrt6,0)$ 的椭圆满足 $a^2=3b^2$，则 $b^2=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(3*t-t-6,t)",
+     "explain": "$a^2-b^2=c^2=6$，即 $3b^2-b^2=6$，$b^2=3$。"
+    },
+    {
+     "stem": "焦点为 $(\\pm4,0)$ 的双曲线满足 $b^2=\\frac35a^2$，则 $a^2=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "solve(t+Rational(3,5)*t-16,t)",
+     "explain": "$a^2+b^2=16$，即 $\\frac85a^2=16$，$a^2=10$。"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "t": "把直线代进曲线，整理成二次方程",
+   "pid": "g11au03p05",
+   "teach": "方程求出来以后，后面的小问多半要让直线和曲线相交。做法是把直线的 $y$ 换进曲线方程，展开、合并，写成“几 $x^2$ 加几 $x$ 加几等于 0”。比如 $y=x+1$ 代入 $x^2+2y^2=4$：$x^2+2(x^2+2x+1)=4$，合并得 $3x^2+4x-2=0$。先去掉分母再代，会轻松很多。",
+   "q": [
+    {
+     "stem": "把 $y=x-2$ 代入 $x^2+3y^2=6$，整理成 $4x^2+mx+n=0$，则 $m,n$ 依次为 ____",
+     "answer": "-12,6",
+     "answerKind": "tuple",
+     "verify": "(expand(x**2+3*(x-2)**2-6).coeff(x,1),expand(x**2+3*(x-2)**2-6).coeff(x,0))",
+     "explain": "$x^2+3(x^2-4x+4)-6=4x^2-12x+6$。"
+    },
+    {
+     "stem": "把 $x=y+1$ 代入 $y^2=4x$，整理成 $y^2+my+n=0$，则 $m,n$ 依次为 ____",
+     "answer": "-4,-4",
+     "answerKind": "tuple",
+     "verify": "(expand(y**2-4*(y+1)).coeff(y,1),expand(y**2-4*(y+1)).coeff(y,0))",
+     "explain": "$y^2=4y+4$，移项得 $y^2-4y-4=0$。"
+    },
+    {
+     "stem": "把 $y=2x-4$ 代入 $x^2-y^2=3$，整理成 $3x^2+mx+n=0$，则 $m,n$ 依次为 ____",
+     "answer": "-16,19",
+     "answerKind": "tuple",
+     "verify": "(expand(3-x**2+(2*x-4)**2).coeff(x,1),expand(3-x**2+(2*x-4)**2).coeff(x,0))",
+     "explain": "$x^2-(4x^2-16x+16)=3$，移项得 $3x^2-16x+19=0$。"
+    }
+   ]
+  },
+  {
+   "id": "i1",
+   "of": "i",
+   "t": "展开带字母的完全平方",
+   "pid": "g8au04p03",
+   "teach": "$(m+n)^2=m^2+2mn+n^2$，中间那项最容易丢。比如 $(3x-2)^2$：头平方 $9x^2$，尾平方 4，中间是 $2\\times3x\\times(-2)=-12x$，合起来 $9x^2-12x+4$。前面还有系数时，先把平方展开，再整体乘上去：$2(x-3)^2=2(x^2-6x+9)=2x^2-12x+18$。",
+   "q": [
+    {
+     "ref": "g8au04p03/q4"
+    },
+    {
+     "stem": "展开 $3(x-4)^2=$ ____",
+     "answer": "3*x^2-24*x+48",
+     "answerKind": "expr",
+     "verify": "3*(x-4)**2",
+     "explain": "先展开 $x^2-8x+16$，再每一项都乘 3。"
+    },
+    {
+     "stem": "展开 $(kx+5)^2$，其中 $x$ 的一次项的系数为 ____（用 $k$ 表示）",
+     "answer": "10*k",
+     "answerKind": "expr",
+     "verify": "expand((k*x+5)**2).coeff(x,1)",
+     "explain": "中间项是 $2\\cdot kx\\cdot5=10kx$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2021-new-gaokao-paper-2#3": [
+   "p",
+   "h"
+  ],
+  "2023-new-gaokao-paper-2#21": [
+   "d",
+   "c",
+   "i"
+  ],
+  "2020-new-gaokao-paper-2#21": [
+   "h",
+   "b"
+  ],
+  "2026-national-paper-2#4": [
+   "b"
+  ],
+  "2025-national-paper-1#18": [
+   "h",
+   "d",
+   "c"
+  ],
+  "2024-new-gaokao-paper-1#16": [
+   "b",
+   "d",
+   "h",
+   "i"
+  ],
+  "2026-national-paper-1#5": [
+   "b",
+   "p"
+  ],
+  "2026-national-paper-1#12": [
+   "a",
+   "d"
+  ],
+  "2026-national-paper-1#18": [
+   "d",
+   "c",
+   "i"
+  ],
+  "2025-national-paper-2#16": [
+   "h",
+   "d",
+   "c",
+   "i"
+  ],
+  "2026-shanghai#12": [
+   "h",
+   "c"
+  ],
+  "2026-shanghai-spring#11": [
+   "c",
+   "b"
+  ],
+  "2026-tianjin#18": [
+   "d",
+   "b",
+   "h",
+   "i"
+  ],
+  "2025-beijing#3": [
+   "a",
+   "d"
+  ],
+  "2025-beijing#11": [
+   "p"
+  ],
+  "2025-tianjin#18": [
+   "d",
+   "h",
+   "c",
+   "i"
+  ],
+  "2024-beijing#11": [
+   "p"
+  ],
+  "2024-beijing#19": [
+   "h",
+   "c",
+   "i"
+  ],
+  "2024-national-paper-a-liberal#21": [
+   "b",
+   "c",
+   "i"
+  ],
+  "2024-national-paper-a-science#20": [
+   "b",
+   "c",
+   "i"
+  ],
+  "2024-tianjin#12": [
+   "p",
+   "i",
+   "h"
+  ],
+  "2024-tianjin#18": [
+   "d",
+   "h",
+   "c",
+   "i"
+  ]
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "mid": "cnt.binom-term",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "写出展开式里的某一项",
+   "core": 1,
+   "pid": "g11bu02p04",
+   "teach": "$(a+b)^n$ 是 $n$ 个括号相乘，每个括号里挑一个。有 $k$ 个括号挑了 $b$，剩下 $n-k$ 个挑 $a$，这一项就是 $\\mathrm C_n^k a^{n-k}b^k$。两个指数加起来总是 $n$。它是第 $k+1$ 项，因为 $k$ 从 0 数起。例：$(a+b)^4$ 里含 $b^3$ 的项是 $\\mathrm C_4^3ab^3=4ab^3$。前后两块要带着系数和符号整个搬进去。",
+   "q": [
+    {
+     "stem": "已知 $\\mathrm C_8^3=56$，$(a+b)^8$ 的展开式中含 $b^3$ 的项是 ____",
+     "answer": "56*a^5*b^3",
+     "answerKind": "expr",
+     "verify": "binomial(8,3)*a**(8-3)*b**3",
+     "explain": "$b$ 用了 3 个，$a$ 用 $8-3=5$ 个：$\\mathrm C_8^3a^5b^3=56a^5b^3$。"
+    },
+    {
+     "stem": "$(a+b)^9$ 的展开式按 $b$ 的次数从低到高排，第 4 项里 $a$ 的次数、$b$ 的次数依次为 ____（用逗号隔开）",
+     "answer": "6,3",
+     "answerKind": "tuple",
+     "verify": "[9-(4-1),4-1]",
+     "explain": "第 1 项 $b$ 是 0 次，第 4 项 $b$ 是 3 次，$a$ 就是 $9-3=6$ 次。"
+    },
+    {
+     "stem": "$(2x+3)^6$ 的展开式中有一项是 $\\mathrm C_6^2(2x)^m3^t$，其中 3 被选了 2 次，$m$，$t$ 依次为 ____（用逗号隔开）",
+     "answer": "4,2",
+     "answerKind": "tuple",
+     "verify": "[6-2,2]",
+     "explain": "一共 6 个括号，2 个选了 3，剩下 4 个选 $2x$，所以 $m=4$，$t=2$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "把这一项里 x 的指数合起来",
+   "core": 1,
+   "pid": null,
+   "teach": "一项里好几处有 $x$，要把它们合成一个 $x$ 的指数：先都写成 $x$ 的几次方（$\\frac1x$ 是 $-1$ 次，$\\sqrt x$ 是 $\\frac12$ 次），乘方时指数相乘，相乘时指数相加。例：$(x^3)^{4-k}\\cdot\\left(\\frac1x\\right)^k$，指数是 $3(4-k)-k=12-4k$。括号外面的数别漏乘。",
+   "q": [
+    {
+     "stem": "$(x^2)^{6-k}\\cdot\\left(\\frac1x\\right)^k=x^m$，则 $m=$ ____（用 $k$ 表示）",
+     "answer": "12-3*k",
+     "answerKind": "expr",
+     "verify": "2*(6-k)+(-1)*k",
+     "explain": "$2(6-k)-k=12-3k$。"
+    },
+    {
+     "stem": "$x^{5-k}\\cdot(\\sqrt x)^k=x^m$，则 $m=$ ____（用 $k$ 表示）",
+     "answer": "5-k/2",
+     "answerKind": "expr",
+     "verify": "(5-k)+Rational(1,2)*k",
+     "explain": "$5-k+\\frac k2=5-\\frac k2$。"
+    },
+    {
+     "stem": "$\\left(\\frac1x\\right)^{5-k}\\cdot(x^2)^k=x^m$，则 $m=$ ____（用 $k$ 表示）",
+     "answer": "3*k-5",
+     "answerKind": "expr",
+     "verify": "-(5-k)+2*k",
+     "explain": "$-(5-k)+2k=3k-5$。"
+    },
+    {
+     "stem": "$(x^2)^{7-k}\\cdot x^k=x^m$，则 $m=$ ____（用 $k$ 表示）",
+     "answer": "14-k",
+     "answerKind": "expr",
+     "verify": "2*(7-k)+k",
+     "explain": "$2(7-k)+k=14-k$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "把 √x、1/x 写成 x 的几次方",
+   "pid": "g10au04p01",
+   "teach": "根号和分母都能写成指数：$\\sqrt x=x^{\\frac12}$，$\\frac1x=x^{-1}$，$\\frac1{x^3}=x^{-3}$。这样乘的时候只要把指数相加。例：$x^2\\cdot\\sqrt x=x^{2+\\frac12}=x^{\\frac52}$；$\\frac{x}{\\sqrt x}=x^{1-\\frac12}=x^{\\frac12}$。在分母上的，指数就带负号。",
+   "q": [
+    {
+     "stem": "$x\\sqrt x=x^m$（$x>0$），则 $m=$ ____",
+     "answer": "3/2",
+     "answerKind": "number",
+     "verify": "1+Rational(1,2)",
+     "explain": "$x^1\\cdot x^{\\frac12}=x^{\\frac32}$。"
+    },
+    {
+     "stem": "$\\frac{1}{x^2}=x^m$，则 $m=$ ____",
+     "answer": "-2",
+     "answerKind": "number",
+     "verify": "0-2",
+     "explain": "在分母上，指数变负：$\\frac1{x^2}=x^{-2}$。"
+    },
+    {
+     "stem": "$\\frac{1}{\\sqrt x}=x^m$（$x>0$），则 $m=$ ____",
+     "answer": "-1/2",
+     "answerKind": "number",
+     "verify": "0-Rational(1,2)",
+     "explain": "$\\sqrt x=x^{\\frac12}$，放到分母上就是 $x^{-\\frac12}$。"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "of": "b",
+   "t": "同底数幂：乘就加，乘方就乘",
+   "pid": "g8au04p01",
+   "teach": "底数一样，相乘时指数相加：$x^2\\cdot x^3=x^5$；再乘方时指数相乘：$(x^2)^3=x^6$，因为是 3 个 $x^2$ 乘在一起。括号里有系数，系数也要乘方：$(2x)^3=8x^3$。这两条最容易混，忘了就写开来数一数有几个 $x$。",
+   "q": [
+    {
+     "ref": "g8au04p01/q3"
+    },
+    {
+     "stem": "$x^5\\cdot x^{-2}=x^m$，则 $m=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "5+(-2)",
+     "explain": "相乘，指数相加：$5+(-2)=3$。"
+    },
+    {
+     "stem": "计算 $(3x^2)^3=$ ____",
+     "answer": "27*x^6",
+     "answerKind": "expr",
+     "verify": "3**3*x**6",
+     "explain": "$3^3=27$，$(x^2)^3=x^6$，所以是 $27x^6$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "让指数等于要的次数，求 k",
+   "core": 1,
+   "pid": "g11bu02p04",
+   "teach": "算出这一项里 $x$ 的指数以后，题目要哪一项，就让指数等于几，解出 $k$。要 $x^3$，指数等于 3；要“常数项”，就是没有 $x$，指数等于 0；要“$x$ 的系数”，指数等于 1。例：指数是 $10-4k$，要 $x^2$，$10-4k=2$，$k=2$。$k$ 一定是不小于 0 的整数，算出分数就是没有这一项。",
+   "q": [
+    {
+     "stem": "某展开式的通项里，$x$ 的指数是 $12-3k$。求常数项时，$k=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "solve(12-3*k,k)",
+     "explain": "常数项没有 $x$，$12-3k=0$，$k=4$。"
+    },
+    {
+     "stem": "某展开式的通项里，$x$ 的指数是 $5-\\frac k2$。求含 $x^2$ 的项时，$k=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(5-k/2-2,k)",
+     "explain": "$5-\\frac k2=2$，$\\frac k2=3$，$k=6$。"
+    },
+    {
+     "stem": "某展开式的通项里，$x$ 的指数是 $3k-10$。求含 $x^{-1}$ 的项时，$k=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(3*k-10+1,k)",
+     "explain": "$3k-10=-1$，$3k=9$，$k=3$。"
+    },
+    {
+     "stem": "某展开式的通项里，$x$ 的指数是 $11-2k$。求含 $x$ 的项（一次项）时，$k=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve(11-2*k-1,k)",
+     "explain": "$11-2k=1$，$2k=10$，$k=5$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "把系数算全：组合数、数、符号",
+   "core": 1,
+   "pid": "g11bu02p04",
+   "teach": "一项的系数由三样乘起来：组合数、前面那个数的幂、后面那个数的幂（带符号）。例：$\\mathrm C_4^1(3x)^3(-2)^1$，系数是 $4\\times27\\times(-2)=-216$。最常漏的是 $(3x)^3$ 里的 $3^3$，还有负号。所以先把式子整个写出来，再一块一块算。",
+   "q": [
+    {
+     "stem": "$\\mathrm C_5^1(2x)^4(-1)^1$ 化简后，$x^4$ 前面的系数是 ____（$\\mathrm C_5^1=5$）",
+     "answer": "-80",
+     "answerKind": "number",
+     "verify": "5*2**4*(-1)",
+     "explain": "$5\\times16\\times(-1)=-80$。"
+    },
+    {
+     "stem": "$\\mathrm C_6^3x^3(-2)^3$ 化简后，$x^3$ 前面的系数是 ____（$\\mathrm C_6^3=20$）",
+     "answer": "-160",
+     "answerKind": "number",
+     "verify": "20*(-2)**3",
+     "explain": "$20\\times(-8)=-160$。"
+    },
+    {
+     "stem": "$\\mathrm C_6^4(3x)^2(-1)^4$ 化简后，$x^2$ 前面的系数是 ____（$\\mathrm C_6^4=15$）",
+     "answer": "135",
+     "answerKind": "number",
+     "verify": "15*9*1",
+     "explain": "$15\\times9\\times1=135$。"
+    },
+    {
+     "stem": "$\\mathrm C_5^3\\left(\\frac x2\\right)^2\\cdot4^3$ 化简后，$x^2$ 前面的系数是 ____（$\\mathrm C_5^3=10$）",
+     "answer": "160",
+     "answerKind": "number",
+     "verify": "10*Rational(1,4)*64",
+     "explain": "$10\\times\\frac14\\times64=160$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "负数的乘方，看准正负号",
+   "pid": "g7au02p04",
+   "teach": "负数乘方，看指数：指数是双数，结果是正的；指数是单数，结果是负的。例：$(-3)^2=9$，$(-3)^3=-27$，$(-1)^7=-1$，$(-1)^8=1$。先定正负号，再算数，就不会乱。注意 $-3^2$ 是先平方再加负号，等于 $-9$，和 $(-3)^2$ 不一样。",
+   "q": [
+    {
+     "stem": "计算 $(-2)^4=$ ____",
+     "answer": "16",
+     "answerKind": "number",
+     "verify": "Integer(-2)**4",
+     "explain": "指数是双数，结果为正：$2^4=16$。"
+    },
+    {
+     "stem": "计算 $(-1)^5\\times2^3=$ ____",
+     "answer": "-8",
+     "answerKind": "number",
+     "verify": "Integer(-1)**5*8",
+     "explain": "$(-1)^5=-1$，$2^3=8$，乘起来是 $-8$。"
+    },
+    {
+     "stem": "计算 $2^2\\times(-3)^3=$ ____",
+     "answer": "-108",
+     "answerKind": "number",
+     "verify": "4*Integer(-3)**3",
+     "explain": "$4\\times(-27)=-108$。"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "of": "d",
+   "t": "会算 C（组合数）",
+   "pid": "g11bu02p03",
+   "teach": "$\\mathrm C_n^k$：上面从 $n$ 往下乘 $k$ 个数，下面从 $k$ 乘到 1。例：$\\mathrm C_8^3=\\frac{8\\times7\\times6}{3\\times2\\times1}=56$。$k$ 超过一半就换小的算：$\\mathrm C_8^5=\\mathrm C_8^3$。两头都是 1：$\\mathrm C_8^0=\\mathrm C_8^8=1$。",
+   "q": [
+    {
+     "ref": "g11bu02p03/q1"
+    },
+    {
+     "ref": "g11bu02p03/q2"
+    },
+    {
+     "stem": "计算 $\\mathrm C_7^4=$ ____",
+     "answer": "35",
+     "answerKind": "number",
+     "verify": "factorial(7)/factorial(4)/factorial(3)",
+     "explain": "$\\mathrm C_7^4=\\mathrm C_7^3=\\frac{7\\times6\\times5}{3\\times2\\times1}=35$。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "前面多乘一个括号，分头去凑",
+   "pid": null,
+   "teach": "像 $(1+2x)(x+1)^4$ 这样，把前面括号拆成两块，分别去乘后面，看后面各要出几次的项，最后把两份系数加起来。例：要 $x^2$，$1$ 需要后面出 $x^2$（系数 6），$2x$ 需要后面出 $x$（系数 4），所以是 $1\\times6+2\\times4=14$。前面那块带的数和负号也要乘上。",
+   "q": [
+    {
+     "stem": "要求 $\\left(1-\\frac yx\\right)(x+y)^7$ 中 $x^2y^5$ 的系数。用前面的 $-\\frac yx$ 去乘时，后面要取含 $x^my^t$ 的项，$m$，$t$ 依次为 ____（用逗号隔开）",
+     "answer": "3,4",
+     "answerKind": "tuple",
+     "verify": "[2+1,5-1]",
+     "explain": "$\\frac yx\\cdot x^my^t=x^{m-1}y^{t+1}$，要等于 $x^2y^5$，所以 $m=3$，$t=4$。"
+    },
+    {
+     "stem": "$P$ 是一个多项式，它的 $x^2$ 项系数是 7，$x^3$ 项系数是 5。$(2-x)P$ 展开后，$x^3$ 项的系数是 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "2*5+(-1)*7",
+     "explain": "$2$ 配 $x^3$ 项：$2\\times5=10$；$-x$ 配 $x^2$ 项：$-7$。合起来是 3。"
+    },
+    {
+     "stem": "$P$ 是一个多项式，它的 $x^2$ 项系数是 6，$x^3$ 项系数是 4。$\\left(1+\\frac3x\\right)P$ 展开后，$x^2$ 项的系数是 ____",
+     "answer": "18",
+     "answerKind": "number",
+     "verify": "6+3*4",
+     "explain": "$1$ 配 $x^2$ 项：6；$\\frac3x$ 配 $x^3$ 项：$3\\times4=12$。合起来是 18。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "系数里有字母，列方程求出来",
+   "pid": "g7bu02p02",
+   "teach": "题目给了某一项的系数，反过来求里面的字母：把系数算成带字母的式子，令它等于题给的数，再解。例：$20m^3=540$，先两边除以 20，$m^3=27$，$m=3$。立方的只有一个答案，正负号跟着右边走；平方的有正负两个，要看题目给的条件挑。",
+   "q": [
+    {
+     "stem": "某一项的系数是 $10a^3$，已知这个系数等于 $640$，则 $a=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "cbrt(64)",
+     "explain": "$a^3=64$，$a=4$。"
+    },
+    {
+     "stem": "展开式的常数项是 $\\mathrm C_6^3m^3$（$\\mathrm C_6^3=20$），已知常数项是 $-160$，则 $m=$ ____",
+     "answer": "-2",
+     "answerKind": "number",
+     "verify": "-cbrt(8)",
+     "explain": "$20m^3=-160$，$m^3=-8$，$m=-2$。"
+    },
+    {
+     "stem": "某一项的系数是 $15a^2$（$a>0$），已知这个系数等于 $375$，则 $a=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "sqrt(Rational(375,15))",
+     "explain": "$a^2=25$，$a>0$，所以 $a=5$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "求最大的系数：和左右邻居比",
+   "pid": null,
+   "teach": "系数先变大再变小，最大的那个既不小于前一个，也不小于后一个。把第 $k+1$ 项的系数记作 $c_k$，列出 $c_k\\ge c_{k+1}$ 和 $c_k\\ge c_{k-1}$，夹出 $k$ 的范围，再取里面的整数。也可以看“后一个 ÷ 前一个”：比 1 大就还在变大，比 1 小就开始变小。",
+   "q": [
+    {
+     "stem": "列出“不小于左右邻居”的两个不等式，化简得 $3(8-k)\\le k+1$ 且 $3(9-k)\\ge k$，$k$ 是整数，则 $k=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "[i for i in [0,1,2,3,4,5,6,7,8] if 3*(8-i)<=i+1 and 3*(9-i)>=i][0]",
+     "explain": "第一个得 $k\\ge\\frac{23}4=5.75$，第二个得 $k\\le\\frac{27}4=6.75$，中间的整数是 6。"
+    },
+    {
+     "stem": "各项系数依次是 $c_0,c_1,\\dots,c_{10}$，满足 $\\frac{c_{k+1}}{c_k}=\\frac{10-k}{2(k+1)}$。其中最大的是 $c_m$，则 $m=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "[i for i in [0,1,2,3,4,5,6,7,8,9] if 10-i<2*(i+1)][0]",
+     "explain": "比值大于 1 时 $10-k>2k+2$，$k<\\frac83$，即 $k=0,1,2$ 时后一个更大；从 $k=3$ 起变小，所以 $c_3$ 最大。"
+    },
+    {
+     "stem": "某展开式第 $k+1$ 项的系数是 $\\mathrm C_4^k\\cdot3^k$（$k=0,1,2,3,4$），各项系数中最大的是 ____",
+     "answer": "108",
+     "answerKind": "number",
+     "verify": "Max(1,4*3,6*9,4*27,81)",
+     "explain": "依次是 $1,12,54,108,81$，$108$ 比左右两个都大。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "解一次不等式，取中间整数",
+   "pid": "g7bu05p03",
+   "teach": "两个不等式各自解出来，再找同时满足的部分。移项和解方程一样，只有两边同乘或同除负数时，不等号才要掉头。例：$2(6-k)\\le k$ 得 $12\\le3k$，$k\\ge4$；$2(7-k)\\ge k-1$ 得 $15\\ge3k$，$k\\le5$，所以整数 $k$ 是 4 或 5。",
+   "q": [
+    {
+     "stem": "满足 $3(7-k)\\le k+2$ 的最小整数 $k$ 是 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "[i for i in [0,1,2,3,4,5,6,7,8] if 3*(7-i)<=i+2][0]",
+     "explain": "$21-3k\\le k+2$，$19\\le4k$，$k\\ge4.75$，最小整数是 5。"
+    },
+    {
+     "stem": "满足 $2(10-k)\\ge k$ 的最大整数 $k$ 是 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "[i for i in [9,8,7,6,5,4,3,2,1,0] if 2*(10-i)>=i][0]",
+     "explain": "$20-2k\\ge k$，$20\\ge3k$，$k\\le\\frac{20}3$，最大整数是 6。"
+    },
+    {
+     "stem": "整数 $k$ 满足 $\\frac{31}3\\le k\\le\\frac{34}3$，则 $k=$ ____",
+     "answer": "11",
+     "answerKind": "number",
+     "verify": "floor(Rational(34,3))",
+     "explain": "$\\frac{31}3\\approx10.3$，$\\frac{34}3\\approx11.3$，中间的整数是 11。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2022-new-gaokao-paper-1#13": [
+   "e",
+   "a",
+   "d"
+  ],
+  "2026-beijing#4": [
+   "a",
+   "b",
+   "c",
+   "d",
+   "f"
+  ],
+  "2026-shanghai#6": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "2026-shanghai-spring#5": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "2026-tianjin#11": [
+   "a",
+   "d"
+  ],
+  "2025-shanghai#4": [
+   "a",
+   "d"
+  ],
+  "2025-shanghai-spring#6": [
+   "a",
+   "b",
+   "c",
+   "f"
+  ],
+  "2025-tianjin#11": [
+   "a",
+   "d"
+  ],
+  "2024-beijing#4": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "2024-national-paper-a-science#13": [
+   "a",
+   "g",
+   "d"
+  ],
+  "2024-shanghai-spring#4": [
+   "a",
+   "d"
+  ],
+  "2024-tianjin#11": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ],
+  "2023-beijing#5": [
+   "a",
+   "b",
+   "c",
+   "d"
+  ]
+ }
+}

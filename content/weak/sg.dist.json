@@ -1,0 +1,393 @@
+{
+ "mid": "sg.dist",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "把线面距离换成点面距离",
+   "pid": "g11au01p05",
+   "teach": "直线平行平面时，线上每个点到平面都一样远，所以挑一个最好算的点就行。动点在这样的线上跑，距离也不变。还能按比例换：$A$ 在平面里，$M$ 是 $PA$ 的中点，$M$ 到平面的距离就是 $P$ 的一半。比如 $P$ 到平面的距离是 $4$，$M$ 的就是 $2$。",
+   "q": [
+    {
+     "stem": "直线 $l\\parallel$ 平面 $xOy$，$l$ 经过点 $A(1,2,5)$，则直线 $l$ 到平面 $xOy$ 的距离为 ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([1,2,5]).dot(Matrix([0,0,1])))/Matrix([0,0,1]).norm()",
+     "explain": "取 $l$ 上的点 $A$，它到平面 $xOy$ 的距离就是竖坐标 $5$。"
+    },
+    {
+     "stem": "点 $A$ 在平面 $\\alpha$ 内，点 $P$ 到 $\\alpha$ 的距离为 $\\frac{3\\sqrt2}{2}$，$O$ 在线段 $PA$ 上，$AO:OP=1:2$，则 $O$ 到 $\\alpha$ 的距离为 ____",
+     "answer": "sqrt(2)/2",
+     "answerKind": "number",
+     "verify": "3*sqrt(2)/2*Rational(1,3)",
+     "explain": "$AO$ 是 $AP$ 的 $\\frac13$，距离也是 $\\frac13$，$\\frac{\\sqrt2}{2}$。"
+    },
+    {
+     "stem": "长方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AD=4$，$AA_1=3$，则直线 $A_1B_1$ 到平面 $ABCD$ 的距离、直线 $AA_1$ 到平面 $BCC_1B_1$ 的距离依次为 ____",
+     "answer": "3,2",
+     "answerKind": "tuple",
+     "verify": "[Abs(Matrix([0,0,3]).dot(Matrix([0,0,1])))/Matrix([0,0,1]).norm(),Abs(Matrix([2,0,0]).dot(Matrix([1,0,0])))/Matrix([1,0,0]).norm()]",
+     "explain": "取 $A_1$：到底面是 $AA_1=3$。取 $A$：到侧面 $BCC_1B_1$ 是 $AB=2$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "同一个体积算两次，求出距离",
+   "core": 1,
+   "pid": "g10bu03p02",
+   "teach": "三棱锥换个面当底，体积不变，所以能列等式。先用好算的底和高把体积算出来，再写一遍 $V=\\frac13S\\cdot d$，$S$ 是你要的那个面的面积，$d$ 就是点到这个面的距离，$d=\\frac{3V}{S}$。比如 $V=2$，$S=4$，$d=\\frac64=\\frac32$。",
+   "q": [
+    {
+     "stem": "三棱锥 $A-PBC$ 的体积为 $5$，$\\triangle PBC$ 的面积为 $6$，则点 $A$ 到平面 $PBC$ 的距离为 ____",
+     "answer": "5/2",
+     "answerKind": "number",
+     "verify": "solve(Rational(1,3)*6*x-5,x)",
+     "explain": "$\\frac13\\times6\\times d=5$，$d=\\frac52$。"
+    },
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$PA\\perp$ 平面 $ABC$，$PA=2$，$\\triangle ABC$ 的面积为 $3$，$\\triangle PBC$ 的面积为 $5$，则点 $A$ 到平面 $PBC$ 的距离为 ____",
+     "answer": "6/5",
+     "answerKind": "number",
+     "verify": "solve(5*x-3*2,x)",
+     "explain": "$\\frac13\\times3\\times2=\\frac13\\times5\\times d$，$d=\\frac65$。"
+    },
+    {
+     "stem": "棱长为 $2$ 的正方体中，三棱锥 $A-A_1BD$ 的体积为 $\\frac43$，$\\triangle A_1BD$ 的面积为 $2\\sqrt3$，则点 $A$ 到平面 $A_1BD$ 的距离为 ____",
+     "answer": "2*sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([2,0,0]).dot(Matrix([1,1,1])))/Matrix([1,1,1]).norm()",
+     "explain": "$\\frac13\\times2\\sqrt3\\times d=\\frac43$，$d=\\frac{4}{2\\sqrt3}=\\frac{2\\sqrt3}{3}$。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "算等腰三角形的面积",
+   "pid": "g8bu02p02",
+   "teach": "等体积法里最容易算错的是斜着的那个三角形的面积。它常是等腰的：从顶点向底边作高，高把底边平分，用勾股算高，再底乘高除以 $2$。比如腰是 $\\sqrt5$，底是 $4$，高是 $\\sqrt{5-4}=1$，面积是 $2$。",
+   "q": [
+    {
+     "ref": "g8bu02p02/q6"
+    },
+    {
+     "stem": "等腰三角形的腰长为 $3$，底边长为 $4$，则它的面积为 ____",
+     "answer": "2*sqrt(5)",
+     "answerKind": "number",
+     "verify": "sqrt(5*2*2*1)",
+     "explain": "高是 $\\sqrt{9-4}=\\sqrt5$，面积是 $\\frac12\\times4\\times\\sqrt5=2\\sqrt5$。"
+    },
+    {
+     "stem": "等腰三角形的腰长为 $\\sqrt2$，底边长为 $1$，则它的面积为 ____",
+     "answer": "sqrt(7)/4",
+     "answerKind": "number",
+     "verify": "sqrt(4*2*1-(2+1-2)**2)/4",
+     "explain": "高是 $\\sqrt{2-\\frac14}=\\frac{\\sqrt7}{2}$，面积是 $\\frac12\\times1\\times\\frac{\\sqrt7}{2}=\\frac{\\sqrt7}{4}$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "找到面的垂线，直接量距离",
+   "pid": "g10bu03p05",
+   "teach": "有时距离就是图里的一条线段，只差看出它垂直那个面。最常用的办法：找一个和那个面垂直的面，在里面向交线作垂线，这条垂线就是距离。比如 $BC\\perp$ 平面 $PAB$，那么平面 $PBC\\perp$ 平面 $PAB$，过 $A$ 作 $AE\\perp PB$，$AE$ 就是 $A$ 到平面 $PBC$ 的距离。",
+   "q": [
+    {
+     "stem": "三棱锥 $P-ABC$ 中，$BC\\perp$ 平面 $PAB$，$\\triangle PAB$ 是边长为 $2$ 的正三角形，则点 $A$ 到平面 $PBC$ 的距离为 ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "2*sin(pi/3)",
+     "explain": "交线是 $PB$。$A$ 到 $PB$ 的垂线垂直平面 $PBC$，长是正三角形的高 $\\sqrt3$。"
+    },
+    {
+     "stem": "平面 $CMC_1\\perp$ 平面 $ABC_1$，交线是 $C_1M$。$CM=2\\sqrt3$，$\\angle CMC_1=60^\\circ$，则点 $C$ 到平面 $ABC_1$ 的距离为 ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "2*sqrt(3)*sin(pi/3)",
+     "explain": "过 $C$ 作 $CH\\perp C_1M$，$CH$ 就是距离，$2\\sqrt3\\times\\frac{\\sqrt3}{2}=3$。"
+    },
+    {
+     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $4$，$B_1C$ 垂直平面 $ABC_1D_1$，垂足是 $B_1C$ 的中点，则点 $B_1$ 到平面 $ABC_1D_1$ 的距离为 ____",
+     "answer": "2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([4,0,4]).dot(Matrix([0,-1,1])))/Matrix([0,-1,1]).norm()",
+     "explain": "$B_1C=4\\sqrt2$，一半是 $2\\sqrt2$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "求直角三角形斜边上的高",
+   "pid": "g8bu02p01",
+   "teach": "直角三角形的面积能算两遍：两条直角边相乘除以 $2$，或者斜边乘斜边上的高除以 $2$。两个相等，所以高 $=\\frac{\\text{直角边}\\times\\text{直角边}}{\\text{斜边}}$。比如直角边是 $3$ 和 $4$，斜边是 $5$，高是 $\\frac{12}{5}$。",
+   "q": [
+    {
+     "ref": "g8bu02p01/q7"
+    },
+    {
+     "stem": "直角三角形的两条直角边长为 $1$ 和 $2$，则斜边上的高为 ____",
+     "answer": "2*sqrt(5)/5",
+     "answerKind": "number",
+     "verify": "1*2/sqrt(1+4)",
+     "explain": "斜边是 $\\sqrt5$，高是 $\\frac{2}{\\sqrt5}=\\frac{2\\sqrt5}{5}$。"
+    },
+    {
+     "stem": "直角三角形的两条直角边长为 $1$ 和 $\\sqrt3$，则斜边上的高为 ____",
+     "answer": "sqrt(3)/2",
+     "answerKind": "number",
+     "verify": "1*sqrt(3)/sqrt(1+3)",
+     "explain": "斜边是 $2$，高是 $\\frac{\\sqrt3}{2}$。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "用法向量算点到面的距离",
+   "core": 1,
+   "pid": "g11au01p05",
+   "teach": "公式是 $d=\\frac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}$：$P$ 是要算的点，$A$ 是平面里随便一个点，$\\vec n$ 是法向量。意思是看斜线段在法向量方向上有多长。上面取绝对值，下面只除以法向量的长度。比如 $\\overrightarrow{AP}=(1,0,2)$，$\\vec n=(2,1,2)$，$d=\\frac{6}{3}=2$。",
+   "q": [
+    {
+     "stem": "点 $A$ 在平面 $\\alpha$ 内，$\\overrightarrow{AP}=(1,2,3)$，$\\alpha$ 的法向量是 $(0,3,4)$，则 $P$ 到平面 $\\alpha$ 的距离为 ____",
+     "answer": "18/5",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([1,2,3]).dot(Matrix([0,3,4])))/Matrix([0,3,4]).norm()",
+     "explain": "点积是 $6+12=18$，法向量长 $5$，距离是 $\\frac{18}{5}$。"
+    },
+    {
+     "ref": "g11au01p05/q2"
+    },
+    {
+     "stem": "平面 $\\alpha$ 经过原点，法向量是 $(1,-1,1)$，则点 $C(3,0,-1)$ 到平面 $\\alpha$ 的距离为 ____",
+     "answer": "2*sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "Abs(Matrix([3,0,-1]).dot(Matrix([1,-1,1])))/Matrix([1,-1,1]).norm()",
+     "explain": "点积是 $3-1=2$，法向量长 $\\sqrt3$，距离是 $\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}$。"
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "of": "d",
+   "t": "求出平面的法向量",
+   "pid": "g11au01p03",
+   "teach": "在平面里取两个不平行的向量，法向量和它们点积都是 $0$。两个方程三个字母，先给一个字母取数再解。比如 $(0,2,1)$ 和 $(1,0,-1)$：$2y+z=0$，$x=z$，取 $y=1$，$z=-2$，$x=-2$，$\\vec n=(-2,1,-2)$。",
+   "q": [
+    {
+     "stem": "平面内有两个不平行的向量 $(0,2,1)$ 和 $(-1,0,3)$，它的法向量是 $(6,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "-1,2",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=6:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([0,2,1]).cross(Matrix([-1,0,3])))",
+     "explain": "$-6+3z=0$，$z=2$；$2y+z=0$，$y=-1$。"
+    },
+    {
+     "stem": "平面内有两个不平行的向量 $(1,2,0)$ 和 $(1,0,-1)$，它的法向量是 $(4,y,z)$，则 $y$、$z$ 依次为 ____",
+     "answer": "-2,4",
+     "answerKind": "tuple",
+     "verify": "(lambda w,X=4:[X*w[1]/w[0],X*w[2]/w[0]])(Matrix([1,2,0]).cross(Matrix([1,0,-1])))",
+     "explain": "$4+2y=0$，$y=-2$；$4-z=0$，$z=4$。"
+    },
+    {
+     "ref": "g11au01p03/q4"
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "of": "d",
+   "t": "建好坐标系，写出点的坐标",
+   "pid": "g11au01p02",
+   "teach": "先定原点和三条轴，再写点：横走多少、竖走多少、往上多少。棱上的点，只有往上那个数不同。有平行四边形时，用“走法一样”来求没给的点：$\\overrightarrow{AF}=\\overrightarrow{EC}$，就从 $A$ 出发走同样的几步。比如 $A(1,0,0)$，走 $(-1,0,2)$，到 $(0,0,2)$。",
+   "q": [
+    {
+     "stem": "长方体 $ABCD-A_1B_1C_1D_1$ 中，以 $D$ 为原点，$DA$、$DC$、$DD_1$ 为 $x$、$y$、$z$ 轴正方向，$DA=3$，$DC=2$，$DD_1=5$。$E$ 在 $BB_1$ 上，$BE=1$，则 $E$ 的坐标为 ____（逗号隔开）",
+     "answer": "3,2,1",
+     "answerKind": "tuple",
+     "verify": "list(Matrix([3,0,0])+Matrix([0,2,0])+Matrix([0,0,1]))",
+     "explain": "$B(3,2,0)$，往上走 $1$，得 $(3,2,1)$。"
+    },
+    {
+     "stem": "正三棱柱 $ABC-A_1B_1C_1$ 的棱长都是 $4$，以 $A$ 为原点，$AB$ 为 $x$ 轴正方向，$C$ 在 $y$ 轴正方向一侧，竖直向上为 $z$ 轴正方向，则 $C_1$ 的坐标为 ____（逗号隔开）",
+     "answer": "2,2*sqrt(3),4",
+     "answerKind": "tuple",
+     "verify": "[4*cos(pi/3),4*sin(pi/3),4]",
+     "explain": "$C$ 横走一半 $2$，竖走高 $2\\sqrt3$；$C_1$ 再往上 $4$。"
+    },
+    {
+     "stem": "$A(3,0,0)$，$E(3,2,1)$，$C_1(0,2,5)$，四边形 $AEC_1F$ 是平行四边形，则 $F$ 的坐标为 ____（逗号隔开）",
+     "answer": "0,0,4",
+     "answerKind": "tuple",
+     "verify": "list(Matrix([3,0,0])+Matrix([0,2,5])-Matrix([3,2,1]))",
+     "explain": "$\\overrightarrow{AF}=\\overrightarrow{EC_1}=(-3,0,4)$，从 $A$ 出发走到 $(0,0,4)$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "先用条件算出没给的边长",
+   "pid": "g8bu02p02",
+   "teach": "算距离之前，常要先把缺的边长补上。题目给角、给面积、给斜线长，都是为了这一步。垂直一出现就有直角三角形，用勾股或三角函数。比如点 $P$ 到 $AC$ 的距离是 $PE=\\sqrt3$，$PC=2$，$PE\\perp AC$，那么 $CE=\\sqrt{4-3}=1$。",
+   "q": [
+    {
+     "stem": "正三棱锥 $P-ABC$ 的高 $PO=3$，侧棱 $PA$ 与底面所成的角是 $60^\\circ$，则 $AO=$ ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "3/tan(pi/3)",
+     "explain": "$\\angle PAO=60^\\circ$，$\\tan60^\\circ=\\frac{3}{AO}$，$AO=\\sqrt3$。"
+    },
+    {
+     "stem": "点 $P$ 到直线 $AC$ 的距离 $PE=\\sqrt7$，$PC=4$，$E$ 是垂足，则 $CE=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(16-7)",
+     "explain": "$PE\\perp CE$，$CE=\\sqrt{16-7}=3$。"
+    },
+    {
+     "stem": "平面 $\\alpha\\perp$ 平面 $\\beta$，交线是 $l$。$A$ 在 $\\alpha$ 内，$AC\\perp l$ 于 $C$；$B$ 在 $\\beta$ 内，$BD\\perp l$ 于 $D$。$AC=2$，$BD=3$，$AB=5$，则 $CD=$ ____",
+     "answer": "2*sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(25-4-9)",
+     "explain": "$AC\\perp\\beta$，$AB^2=AC^2+CB^2=AC^2+CD^2+BD^2$，$CD^2=25-4-9=12$，$CD=2\\sqrt3$。"
+    },
+    {
+     "stem": "正三棱柱 $ABC-A_1B_1C_1$ 中，$M$ 是 $AB$ 的中点，$CM=\\sqrt3$，二面角 $C-AB-C_1$ 是 $45^\\circ$，则侧棱 $CC_1=$ ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "sqrt(3)*tan(pi/4)",
+     "explain": "$CM\\perp AB$，$C_1M\\perp AB$，所以 $\\angle CMC_1=45^\\circ$，$CC_1=CM=\\sqrt3$。"
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "of": "g",
+   "t": "记准特殊角的三角函数值",
+   "pid": "g9bu03p02",
+   "teach": "画两个直角三角形就够了。三边 $1$、$\\sqrt3$、$2$ 的那个，$1$ 对着 $30^\\circ$，$\\sqrt3$ 对着 $60^\\circ$：$\\tan60^\\circ=\\sqrt3$，$\\sin60^\\circ=\\frac{\\sqrt3}{2}$。三边 $1$、$1$、$\\sqrt2$ 的那个：$\\tan45^\\circ=1$，$\\sin45^\\circ=\\frac{\\sqrt2}{2}$。",
+   "q": [
+    {
+     "ref": "g9bu03p02/q1"
+    },
+    {
+     "ref": "g9bu03p02/q3"
+    },
+    {
+     "ref": "g9bu03p02/q6"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "算点到直线、两线间的距离",
+   "pid": "g11au01p05",
+   "teach": "点到直线：连出一个三角形，用面积算高，或者用勾股——斜线段的平方减去它在直线上那一段的平方。两条异面直线的距离，是同时垂直它们的那条线段，叫公垂线段，找到它就转成平面里的高。比如斜线段长 $5$，在直线上占 $4$，距离就是 $3$。",
+   "q": [
+    {
+     "ref": "g11au01p05/q4"
+    },
+    {
+     "stem": "长方体中，$BB_1\\perp B_1D_1$，$BB_1=2$，$B_1D_1=2\\sqrt3$，则点 $B_1$ 到直线 $BD_1$ 的距离为 ____",
+     "answer": "sqrt(3)",
+     "answerKind": "number",
+     "verify": "2*2*sqrt(3)/sqrt(4+12)",
+     "explain": "$BD_1=\\sqrt{4+12}=4$，用面积算高：$\\frac{2\\times2\\sqrt3}{4}=\\sqrt3$。"
+    },
+    {
+     "stem": "$B_1E\\perp A_1D$ 于 $E$，$B_1E\\perp B_1C_1$。$\\triangle A_1B_1D$ 中，$\\angle B_1=90^\\circ$，$A_1B_1=3$，$B_1D=1$，则异面直线 $A_1D$ 与 $B_1C_1$ 的距离为 ____",
+     "answer": "3*sqrt(10)/10",
+     "answerKind": "number",
+     "verify": "3*1/sqrt(9+1)",
+     "explain": "$B_1E$ 同时垂直两条线，就是距离。它是斜边 $A_1D=\\sqrt{10}$ 上的高，$\\frac{3}{\\sqrt{10}}=\\frac{3\\sqrt{10}}{10}$。"
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "t": "用法向量算二面角",
+   "pid": "g11au01p04",
+   "teach": "两个面的法向量求好，夹角余弦的绝对值是 $\\frac{|\\vec m\\cdot\\vec n|}{|\\vec m||\\vec n|}$，再看图定锐角还是钝角。题目问正弦、正切，就接着换：$\\sin=\\sqrt{1-\\cos^2}$，$\\tan=\\frac{\\sin}{\\cos}$。比如 $\\cos=\\frac35$，$\\sin=\\frac45$，$\\tan=\\frac43$。",
+   "q": [
+    {
+     "stem": "两个平面的法向量是 $(1,2,2)$ 和 $(0,1,0)$，二面角是锐角，则它的余弦值为 ____",
+     "answer": "2/3",
+     "answerKind": "number",
+     "verify": "Abs((lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,2,2]),Matrix([0,1,0])))",
+     "explain": "点积是 $2$，长度是 $3$ 和 $1$，余弦是 $\\frac23$。"
+    },
+    {
+     "stem": "两个平面的法向量是 $(1,1,1)$ 和 $(1,1,0)$，则这两个平面所成二面角的正弦值为 ____",
+     "answer": "sqrt(3)/3",
+     "answerKind": "number",
+     "verify": "sqrt(1-(lambda a,b:a.dot(b)/(a.norm()*b.norm()))(Matrix([1,1,1]),Matrix([1,1,0]))**2)",
+     "explain": "余弦是 $\\frac{2}{\\sqrt6}$，平方是 $\\frac23$，正弦是 $\\sqrt{\\frac13}=\\frac{\\sqrt3}{3}$。"
+    },
+    {
+     "stem": "一个二面角是锐角，余弦值为 $\\frac13$，则它的正切值为 ____",
+     "answer": "2*sqrt(2)",
+     "answerKind": "number",
+     "verify": "tan(acos(Rational(1,3)))",
+     "explain": "正弦是 $\\sqrt{1-\\frac19}=\\frac{2\\sqrt2}{3}$，再除以 $\\frac13$，得 $2\\sqrt2$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2022-new-gaokao-paper-1#19": [
+   "b",
+   "c",
+   "g",
+   "j"
+  ],
+  "2019-national-paper-1-liberal#16": [
+   "c",
+   "g"
+  ],
+  "2013-shanghai-science#19": [
+   "a",
+   "d"
+  ],
+  "2011-syllabus-science#6": [
+   "g",
+   "d"
+  ],
+  "2010-chongqing-science#19": [
+   "a",
+   "c",
+   "j"
+  ],
+  "2009-chongqing-liberal#9": [
+   "h",
+   "d"
+  ],
+  "2007-hubei-liberal#5": [
+   "a",
+   "d"
+  ],
+  "2007-jiangsu#14": [
+   "g",
+   "b"
+  ],
+  "2007-chongqing-science#19": [
+   "g",
+   "h",
+   "j"
+  ],
+  "2006-shandong-liberal#16": [
+   "b",
+   "d"
+  ],
+  "2006-tianjin-science#13": [
+   "g",
+   "c"
+  ],
+  "2005-hubei-liberal#20": [
+   "g",
+   "d"
+  ],
+  "2005-hunan-science#5": [
+   "a",
+   "d"
+  ]
+ }
+}

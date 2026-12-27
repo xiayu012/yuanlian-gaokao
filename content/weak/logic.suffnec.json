@@ -1,0 +1,451 @@
+{
+ "mid": "logic.suffnec",
+ "nodes": [
+  {
+   "id": "a",
+   "t": "分清谁推谁，对上充分和必要",
+   "core": 1,
+   "pid": "g10au01p04",
+   "teach": "“甲是乙的什么条件”，先画箭头。甲能推出乙，甲就是乙的充分条件；乙能推出甲，甲就是乙的必要条件。主语是谁，就从谁出发看。比如“是狗”能推出“是动物”，反过来不行，所以“是狗”是“是动物”的充分不必要条件，而“是动物”是“是狗”的必要不充分条件。",
+   "q": [
+    {
+     "stem": "由 $p$ 能推出 $q$，由 $q$ 推不出 $p$。那么 $q$ 是 $p$ 的 ____ 条件（填编号：1 充分不必要，2 必要不充分，3 充要，4 都不是）",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "{(1,0):1,(0,1):2,(1,1):3,(0,0):4}[(0,1)]",
+     "explain": "从 $q$ 出发推不出 $p$，不充分；$p$ 能推出 $q$，说明 $q$ 是必要的。选 2。"
+    },
+    {
+     "stem": "已知“甲是乙的充分不必要条件”，“乙和丙互相都能推出”。那么甲是丙的 ____ 条件（填编号：1 充分不必要，2 必要不充分，3 充要，4 都不是）",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "{(1,0):1,(0,1):2,(1,1):3,(0,0):4}[(1*1,0*1)]",
+     "explain": "甲推出乙，乙推出丙，所以甲推出丙；丙能推出乙，乙推不出甲，所以丙推不出甲。选 1。"
+    },
+    {
+     "stem": "$p$：$x>5$，$q$：$x>m$。若 $q$ 是 $p$ 的必要条件，则 $m$ 的取值范围是 ____（用区间表示）",
+     "answer": "(-∞,5]",
+     "answerKind": "interval",
+     "explain": "$q$ 是必要条件，就是 $p$ 推出 $q$：$x>5$ 时一定有 $x>m$，所以 $m\\le5$。"
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "t": "把条件解出来，写成具体的数或范围",
+   "core": 1,
+   "pid": "g10au02p03",
+   "teach": "两个条件看着没法比，就先各自解到最简单：不等式解成范围，方程把根全找出来。比如 $x^2+x>0$，$x(x+1)>0$，$x>0$ 或 $x<-1$，这才看得出它比 $x>0$ 多了一段。$a^2=b^2$ 解出来是 $a=b$ 或 $a=-b$，少写一个就会判断错。",
+   "q": [
+    {
+     "stem": "不等式 $x^2+2x>0$ 的解集是 ____（用区间表示）",
+     "answer": "(-∞,-2)∪(0,+∞)",
+     "answerKind": "interval",
+     "explain": "$x(x+2)>0$，取两边。"
+    },
+    {
+     "stem": "若 $2^a=2^{3b}$，$b=-4$，则 $a=$ ____",
+     "answer": "-12",
+     "answerKind": "number",
+     "verify": "3*(-4)",
+     "explain": "底数一样，指数必须相等，$a=3b=-12$。"
+    },
+    {
+     "stem": "在 $0<x<\\pi$ 内，满足 $\\sin2x=0$ 的 $x$ 是 ____",
+     "answer": "pi/2",
+     "answerKind": "number",
+     "verify": "[v_ for v_ in solve(sin(2*x),x) if v_>0 and v_<pi]",
+     "explain": "$0<2x<2\\pi$，只有 $2x=\\pi$，$x=\\frac{\\pi}2$。"
+    },
+    {
+     "stem": "不等式 $x^2<5x$ 的解集是 ____（用区间表示）",
+     "answer": "(0,5)",
+     "answerKind": "interval",
+     "explain": "$x(x-5)<0$，取中间。"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "of": "b",
+   "t": "开平方要写正负两个",
+   "pid": "g7bu02p01",
+   "teach": "平方以后，正负号就看不见了，所以倒着走时要补回两种可能。$x^2=9$，$x=3$ 或 $x=-3$；$a^2=b^2$，$a=b$ 或 $a=-b$。只写一个就漏了一半。比如 $(x-2)^2=9$，$x-2=3$ 或 $x-2=-3$，$x=5$ 或 $x=-1$。",
+   "q": [
+    {
+     "ref": "g7bu02p01/q2"
+    },
+    {
+     "stem": "若 $a^2=b^2$，$b=-6$，则 $a$ 的值为 ____（用逗号隔开）",
+     "answer": "6,-6",
+     "answerKind": "set",
+     "verify": "solve(x**2-36,x)",
+     "explain": "$a^2=36$，$a=6$ 或 $-6$。"
+    },
+    {
+     "stem": "若 $(x-1)^2=25$，则 $x$ 的值为 ____（用逗号隔开）",
+     "answer": "6,-4",
+     "answerKind": "set",
+     "verify": "solve((x-1)**2-25,x)",
+     "explain": "$x-1=5$ 或 $x-1=-5$。"
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "t": "比两个范围：小的能推出大的",
+   "core": 1,
+   "pid": "g10au01p04",
+   "teach": "两个条件都写成范围后，画在数轴上比大小。小范围里的数都在大范围里，所以小推大：小的是大的充分条件，大的是小的必要条件。比如 $x>5$ 的数都满足 $x>2$，所以“$x>5$”推出“$x>2$”，反过来，$x=3$ 就不行。两个范围完全一样才是充要。",
+   "q": [
+    {
+     "ref": "g10au01p04/q8"
+    },
+    {
+     "stem": "$p$：$-2<x<4$，$q$：$x>m$。若由 $p$ 能推出 $q$，则 $m$ 的取值范围是 ____（用区间表示）",
+     "answer": "(-∞,-2]",
+     "answerKind": "interval",
+     "explain": "$(-2,4)$ 要整个落在 $x>m$ 里，$m\\le-2$，等于 $-2$ 也可以。"
+    },
+    {
+     "stem": "$p$：$x>m$，$q$：$x<1$ 或 $x>6$。若由 $p$ 能推出 $q$，则 $m$ 的最小值为 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "max(1,6)",
+     "explain": "$x>m$ 的数都要大于 6，$m\\ge6$。"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "of": "c",
+   "t": "看一个范围是不是装在另一个里面",
+   "pid": "g10au01p02",
+   "teach": "$A\\subseteq B$ 就是 $A$ 里的每个数都在 $B$ 里。画数轴，$A$ 那段要被 $B$ 盖住。端点单独想一下：$A=(1,3)$，$B=(-\\infty,a)$，$a=3$ 时，$A$ 里的数都小于 3，还是盖得住，所以 $a\\ge3$，等号可以取。拿不准就把端点代进去试。",
+   "q": [
+    {
+     "ref": "g10au01p02/q9"
+    },
+    {
+     "stem": "$A=\\{x\\mid2\\le x\\le7\\}$，$B=\\{x\\mid x\\le a\\}$，若 $A\\subseteq B$，则 $a$ 的取值范围是 ____（用区间表示）",
+     "answer": "[7,+∞)",
+     "answerKind": "interval",
+     "explain": "$A$ 里最大的是 7，$7\\le a$。"
+    },
+    {
+     "stem": "$A=\\{x\\mid x\\ge4\\}$，$B=\\{x\\mid x>a\\}$，若 $A\\subseteq B$，则 $a$ 的取值范围是 ____（用区间表示）",
+     "answer": "(-∞,4)",
+     "answerKind": "interval",
+     "explain": "4 在 $A$ 里，也要在 $B$ 里，$4>a$，$a$ 不能等于 4。"
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "t": "举一个反例，说明推不出",
+   "core": 1,
+   "pid": null,
+   "teach": "要说明甲推不出乙，只要找到一个例子：甲成立，乙不成立。找的时候往平时不爱想的地方去：负数、0、分数、特别的函数。比如“$x^2>4$”推不出“$x>2$”，取 $x=-3$，平方是 9，可 $-3$ 不大于 2。先保证甲成立，再去破坏乙。",
+   "q": [
+    {
+     "stem": "“$3x$ 是整数”推不出“$x$ 是整数”。满足前者、不满足后者的最小正数 $x$ 是 ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "Rational(1,3)",
+     "explain": "$3x=1$ 时 $x=\\frac13$，$3x$ 是整数，$x$ 不是。"
+    },
+    {
+     "stem": "“$x^2>2x$”推不出“$x>2$”。满足前者、不满足后者的最大整数 $x$ 是 ____",
+     "answer": "-1",
+     "answerKind": "number",
+     "verify": "max([v_ for v_ in range(-9,9) if v_**2>2*v_ and not v_>2])",
+     "explain": "$x^2>2x$ 是 $x<0$ 或 $x>2$，不大于 2 的只剩负数，最大整数是 $-1$。"
+    },
+    {
+     "stem": "“$a^2=b^2$”推不出“$a=b$”。当 $b=7$ 时，能说明这一点的 $a=$ ____",
+     "answer": "-7",
+     "answerKind": "number",
+     "verify": "[v_ for v_ in solve(x**2-49,x) if v_!=7]",
+     "explain": "$a=-7$ 时平方相等，可 $a\\ne b$。"
+    },
+    {
+     "stem": "“$f(x)$ 在 $[0,10]$ 上的最大值是 $f(10)$”推不出“$f(x)$ 在 $[0,10]$ 上单调递增”。取 $f(x)=(x-k)^2$，且 $f(0)=f(10)$，它就是一个反例，这时 $k=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "solve((0-k)**2-(10-k)**2,k)",
+     "explain": "$k=5$ 时，两头都是 25，中间先减后增，最大值是 $f(10)$，可它不是递增。"
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "t": "把等式变形成最简单的样子",
+   "pid": "g8au04p03",
+   "teach": "两个等式能不能互推，要先化简。有分母就两边乘掉，再移到一边，看能不能配成完全平方。比如 $a^2+9b^2=6ab$，移过来是 $a^2-6ab+9b^2=(a-3b)^2=0$，就是 $a=3b$。平方等于 0 只有一种可能，所以这一步来回都通。",
+   "q": [
+    {
+     "stem": "若 $a^2+4b^2=4ab$，$b\\ne0$，则 $\\frac ab=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "solve(x**2+4-4*x,x)",
+     "explain": "$(a-2b)^2=0$，$a=2b$。"
+    },
+    {
+     "stem": "已知 $xy\\ne0$，$\\frac{x}{3y}+\\frac{3y}{x}=2$，则 $\\frac xy=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "solve(x**2-6*x+9,x)",
+     "explain": "设 $\\frac{x}{3y}=t$，$t+\\frac1t=2$，$(t-1)^2=0$，$t=1$，$x=3y$。"
+    },
+    {
+     "stem": "若 $a^2+b^2+25=10a$，则 $a$，$b$ 依次为 ____",
+     "answer": "5,0",
+     "answerKind": "tuple",
+     "verify": "(solve((x-5)**2,x)[0],0)",
+     "explain": "$(a-5)^2+b^2=0$，两个平方都得是 0，$a=5$，$b=0$。"
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "of": "e",
+   "t": "认出完全平方",
+   "pid": "g8au04p03",
+   "teach": "$a^2+2ab+b^2=(a+b)^2$，$a^2-2ab+b^2=(a-b)^2$。认的时候看三样：头是一个数的平方，尾是另一个数的平方，中间正好是两个数乘积的 2 倍。比如 $x^2-10x+25$，头 $x^2$，尾 $5^2$，中间 $2\\times5x$，所以是 $(x-5)^2$。",
+   "q": [
+    {
+     "stem": "若 $x^2+6xy+9y^2=(x+ky)^2$，则 $k=$ ____",
+     "answer": "3",
+     "answerKind": "number",
+     "verify": "sqrt(9)",
+     "explain": "尾是 $(3y)^2$，中间是 $2\\cdot x\\cdot3y$。"
+    },
+    {
+     "stem": "若 $x^2-14x+49=(x-k)^2$，则 $k=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "Rational(14,2)",
+     "explain": "尾是 $7^2$，中间是 $2\\times7x$。"
+    },
+    {
+     "ref": "g8au04p03/q8"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "of": "e",
+   "t": "两边同乘，去掉分母",
+   "pid": "g8au05p04",
+   "teach": "分式等式两边同乘所有分母的公倍数，分母就没了，每一项都要乘到。比如 $\\frac xy+\\frac yx=5$，两边乘 $xy$，$\\frac xy\\cdot xy=x^2$，$\\frac yx\\cdot xy=y^2$，得 $x^2+y^2=5xy$。右边的 5 最容易忘乘。分母不是 0，乘过去再除回来都行，来回都通。",
+   "q": [
+    {
+     "stem": "已知 $xy\\ne0$，$\\frac xy+\\frac yx=-7$。两边同乘 $xy$，得 $x^2+y^2=k\\,xy$，则 $k=$ ____",
+     "answer": "-7",
+     "answerKind": "number",
+     "verify": "simplify(-7*x*y/(x*y))",
+     "explain": "右边的 $-7$ 也要乘 $xy$。"
+    },
+    {
+     "stem": "解方程：$\\frac5x=\\frac43$，$x=$ ____",
+     "answer": "15/4",
+     "answerKind": "number",
+     "verify": "solve(5/x-Rational(4,3),x)",
+     "explain": "同乘 $3x$，$15=4x$，$x=\\frac{15}4$。"
+    },
+    {
+     "stem": "解方程：$\\frac1x+\\frac2{3x}=5$，$x=$ ____",
+     "answer": "1/3",
+     "answerKind": "number",
+     "verify": "solve(1/x+2/(3*x)-5,x)",
+     "explain": "同乘 $3x$，$3+2=15x$，$x=\\frac13$。"
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "t": "读懂“对任意”“存在”在说什么",
+   "pid": "g10au01p05",
+   "teach": "“对任意”是每一个都要行，“存在”是找到一个就行。“对任意 $M$，存在 $x$ 使 $f(x)>M$”，意思是不管你报多大的数，它都能超过，也就是没有上限。“存在 $N_0$，$n>N_0$ 时 $a_n>0$”，意思是从某一项往后全是正的，前面几项不管。先翻译成大白话再判断。",
+   "q": [
+    {
+     "stem": "$a_n=3n-20$。“存在正整数 $N_0$，当 $n>N_0$ 时，$a_n>0$”，满足要求的 $N_0$ 最小是 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "floor(Rational(20,3))",
+     "explain": "$a_6=-2$，$a_7=1$，从第 7 项起都是正的，所以 $N_0$ 最小取 6。"
+    },
+    {
+     "stem": "$a_n=5-\\frac2n$，$b_n=5+\\frac1n$。常数 $M$ 使 $a_n\\le M\\le b_n$ 对所有正整数 $n$ 都成立，则 $M=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "limit(5-2/x,x,oo)",
+     "explain": "$a_n$ 越来越接近 5，$b_n$ 也越来越接近 5，夹在中间的常数只能是 5。"
+    },
+    {
+     "stem": "$f(x)=2|x|$。要使 $f(x_0)>30$，$|x_0|$ 只要大于 ____ 就行",
+     "answer": "15",
+     "answerKind": "number",
+     "verify": "Rational(30,2)",
+     "explain": "$2|x_0|>30$，$|x_0|>15$。不管 30 换成多大都能找到，所以 $f(x)$ 没有上限。"
+    },
+    {
+     "stem": "函数 $f(x)$ 的最大值是 $-4$。若对任意 $x$ 都有 $f(x)\\le M$，则 $M$ 最小是 ____",
+     "answer": "-4",
+     "answerKind": "number",
+     "verify": "max([-4])",
+     "explain": "最大的那个也不能超过 $M$，$M\\ge-4$。"
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "t": "等差数列的和长什么样",
+   "pid": "g11au04p03",
+   "teach": "$\\{a_n\\}$ 是等差，$S_n$ 就一定是 $An^2+Bn$，没有常数项；反过来，$S_n=An^2+Bn$，也一定是等差。两边除以 $n$，$\\frac{S_n}n=An+B$，也是等差，公差是原来的一半。比如 $a_n=2n$，$S_n=n^2+n$，$\\frac{S_n}n=n+1$，公差从 2 变成 1。",
+   "q": [
+    {
+     "stem": "等差数列 $\\{a_n\\}$ 中，$a_1=5$，$d=4$，则 $\\frac{S_n}n=$ ____（用 $n$ 表示）",
+     "answer": "2*n+3",
+     "answerKind": "expr",
+     "verify": "simplify((5*n+n*(n-1)/2*4)/n)",
+     "explain": "$S_n=5n+2n(n-1)=2n^2+3n$，除以 $n$ 得 $2n+3$。"
+    },
+    {
+     "stem": "数列 $\\left\\{\\frac{S_n}n\\right\\}$ 是公差为 $3$ 的等差数列，$S_n$ 是 $\\{a_n\\}$ 的前 $n$ 项和，则 $\\{a_n\\}$ 的公差是 ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "expand((3*n**2+b*n)-(3*(n-1)**2+b*(n-1))).coeff(n)",
+     "explain": "$\\frac{S_n}n=3n+B$，$S_n=3n^2+Bn$，$a_n=6n+B-3$，公差 6。"
+    },
+    {
+     "stem": "数列 $\\{a_n\\}$ 的前 $n$ 项和 $S_n=n^2+4n+(k-7)$，若 $\\{a_n\\}$ 是等差数列，则 $k=$ ____",
+     "answer": "7",
+     "answerKind": "number",
+     "verify": "solve(x-7,x)",
+     "explain": "等差数列的 $S_n$ 没有常数项，$k-7=0$。"
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "t": "用 sin²+cos²=1 换来换去",
+   "pid": "g10au05p02",
+   "teach": "同一个角，$\\sin^2\\alpha+\\cos^2\\alpha=1$，所以 $1-\\sin^2\\beta$ 就是 $\\cos^2\\beta$。$\\sin^2\\alpha+\\sin^2\\beta=1$ 移项变成 $\\sin^2\\alpha=\\cos^2\\beta$，开平方是 $\\sin\\alpha=\\cos\\beta$ 或 $\\sin\\alpha=-\\cos\\beta$，两种都有。比如 $\\sin\\beta=0$，$\\cos\\beta$ 就可能是 1 或 $-1$。",
+   "q": [
+    {
+     "stem": "已知 $\\sin^2\\alpha+\\sin^2\\beta=1$，$\\sin\\alpha=\\frac13$，则 $\\cos^2\\beta=$ ____",
+     "answer": "1/9",
+     "answerKind": "number",
+     "verify": "1-(1-Rational(1,3)**2)",
+     "explain": "$\\cos^2\\beta=1-\\sin^2\\beta=\\sin^2\\alpha=\\frac19$。"
+    },
+    {
+     "stem": "已知 $\\sin^2\\alpha=\\cos^2\\beta$，$\\sin\\alpha=\\frac25$，则 $\\cos\\beta$ 的可能值为 ____（用逗号隔开）",
+     "answer": "2/5,-2/5",
+     "answerKind": "set",
+     "verify": "solve(x**2-Rational(4,25),x)",
+     "explain": "开平方有正负两个。"
+    },
+    {
+     "stem": "已知 $\\sin\\alpha=-\\frac45$，且 $\\alpha$ 的余弦大于 0，则 $\\cos\\alpha=$ ____",
+     "answer": "3/5",
+     "answerKind": "number",
+     "verify": "sqrt(1-Rational(16,25))",
+     "explain": "$\\cos^2\\alpha=1-\\frac{16}{25}=\\frac9{25}$，取正数 $\\frac35$。"
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "t": "点积相等，不能直接约掉向量",
+   "pid": "g10bu01p03",
+   "teach": "$\\boldsymbol a\\cdot\\boldsymbol c=\\boldsymbol b\\cdot\\boldsymbol c$，移项是 $(\\boldsymbol a-\\boldsymbol b)\\cdot\\boldsymbol c=0$，只说明 $\\boldsymbol a-\\boldsymbol b$ 和 $\\boldsymbol c$ 垂直，不能说 $\\boldsymbol a=\\boldsymbol b$。比如 $\\boldsymbol c=(0,1)$，它只认纵坐标，$(2,3)$ 和 $(5,3)$ 跟它的点积都是 3，可两个向量不一样。",
+   "q": [
+    {
+     "stem": "$\\boldsymbol c=(1,0)$，$\\boldsymbol a=(4,7)$，$\\boldsymbol b=(m,1)$，若 $\\boldsymbol a\\cdot\\boldsymbol c=\\boldsymbol b\\cdot\\boldsymbol c$，则 $m=$ ____",
+     "answer": "4",
+     "answerKind": "number",
+     "verify": "solve(4*1+7*0-(x*1+1*0),x)",
+     "explain": "$4=m$，可是 $\\boldsymbol a\\ne\\boldsymbol b$，说明点积相等推不出向量相等。"
+    },
+    {
+     "stem": "$\\boldsymbol c=(2,1)$，$\\boldsymbol a-\\boldsymbol b=(3,k)$，若 $\\boldsymbol a\\cdot\\boldsymbol c=\\boldsymbol b\\cdot\\boldsymbol c$，则 $k=$ ____",
+     "answer": "-6",
+     "answerKind": "number",
+     "verify": "solve(3*2+x*1,x)",
+     "explain": "$(\\boldsymbol a-\\boldsymbol b)\\cdot\\boldsymbol c=6+k=0$，$k=-6$。"
+    },
+    {
+     "stem": "$\\boldsymbol a=(1,2)$，$\\boldsymbol b=(3,k)$，$\\boldsymbol c=(1,2)$，若 $\\boldsymbol a\\cdot\\boldsymbol c=\\boldsymbol b\\cdot\\boldsymbol c$，则 $k=$ ____",
+     "answer": "1",
+     "answerKind": "number",
+     "verify": "solve(1+4-(3+2*x),x)",
+     "explain": "$1+4=3+2k$，$k=1$。"
+    }
+   ]
+  }
+ ],
+ "need": {
+  "2023-new-gaokao-paper-1#7": [
+   "g",
+   "a"
+  ],
+  "2026-beijing#7": [
+   "f",
+   "d",
+   "a"
+  ],
+  "2026-tianjin#2": [
+   "b",
+   "c",
+   "a"
+  ],
+  "2025-beijing#7": [
+   "f",
+   "d",
+   "a"
+  ],
+  "2025-tianjin#2": [
+   "b",
+   "d",
+   "a"
+  ],
+  "2024-tianjin#2": [
+   "b",
+   "a"
+  ],
+  "2023-beijing#8": [
+   "e",
+   "a"
+  ],
+  "2023-national-paper-a-science#7": [
+   "h",
+   "d",
+   "a"
+  ],
+  "2023-tianjin#2": [
+   "e",
+   "b",
+   "d",
+   "a"
+  ],
+  "2022-tianjin#2": [
+   "d",
+   "a"
+  ],
+  "2022-beijing#6": [
+   "f",
+   "a"
+  ],
+  "2021-zhejiang#3": [
+   "i",
+   "d",
+   "a"
+  ],
+  "2021-beijing#3": [
+   "d",
+   "a"
+  ]
+ }
+}
