@@ -65,22 +65,35 @@ export function checkAnswer(item, input) {
     }
     if (kind === 'expr') {
       const ea = math.compile(normalize(input)), eb = math.compile(normalize(item.answer));
-      const vars = ['x', 'y', 'z', 'a', 'b', 'n', 't', 'm', 'k'];
+      const vars = [...'xyzabntmkcdfghjlopqrsuvwABCDFGHJKLMNOPQRSTUVWXYZ'];
+      const real = v => typeof v === 'number' && isFinite(v);
       let bad = false;
       for (let i = 0; i < 6; i++) {
         const scope = {}; vars.forEach((v, j) => scope[v] = 0.37 + i * 0.71 + j * 0.13);
         const va = ea.evaluate(scope), vb = eb.evaluate(scope);
-        if (typeof vb !== 'number' || !isFinite(vb)) { bad = true; break; } // 如 (-1/2)^(n-1) 在非整数处不是实数
+        if (!real(vb)) { bad = true; break; } // 如 (-1/2)^(n-1) 在非整数处不是实数
         if (!close(Number(va), Number(vb))) return false;
       }
       if (!bad) return true;
       // 改用正整数代入（数列通项）
+      bad = false;
       for (let i = 1; i <= 6; i++) {
         const scope = {}; vars.forEach((v, j) => scope[v] = i + (v === 'n' ? 0 : j + 1));
         const va = ea.evaluate(scope), vb = eb.evaluate(scope);
+        if (!real(vb)) { bad = true; break; }
         if (!close(Number(va), Number(vb))) return false;
       }
-      return true;
+      if (!bad) return true;
+      // 式子只在一段范围里有意义（如 √(4-d²)）：在几段小范围里取点，只比有意义的点
+      let good = 0;
+      for (let i = 0; i < 60; i++) {
+        const top = [1, 2, 0.4][i % 3], scope = {}; vars.forEach((v, j) => scope[v] = top * ((0.137 + i * 0.6180339 + j * 0.7548777) % 1));
+        const va = ea.evaluate(scope), vb = eb.evaluate(scope);
+        if (!real(vb)) continue;
+        if (!real(va) || !close(va, vb)) return false;
+        good++;
+      }
+      return good >= 4;
     }
   } catch { return false; }
   return false;
