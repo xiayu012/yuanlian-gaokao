@@ -16,7 +16,7 @@ import { setChatCtx } from '@/lib/chatctx';
 import { cleanVideoTitle, videoFits } from '@/lib/vtitle.mjs';
 
 // 一节课（讲解 → 视频 → 练习到掌握）。onNext：学会后去哪
-export function LessonLoader({ pid, onNext }) {
+export function LessonLoader({ pid, onNext, doneLabel }) {
   const { graph, st, update } = useApp() || {};
   const [ud, setUd] = useState(null);
   useEffect(() => { setUd(null); loadUnit(unitOf(pid)).then(setUd).catch(() => setUd({ points: [] })); }, [pid]);
@@ -29,7 +29,7 @@ export function LessonLoader({ pid, onNext }) {
   const missing = pres.filter(q => !known(st, q));
   // 卡住时回头补的前置：最没把握的那个
   const weak = pres.map(q => ({ id: q, title: byPoint[q].title, pL: st.pts[q]?.pL ?? 0 })).sort((a, b) => a.pL - b.pL)[0] || null;
-  return <Lesson key={pid} pid={pid} p={p} hs={meta.unit.grade >= 10} unitId={meta.unit.id} st={st} update={update} onNext={onNext}
+  return <Lesson key={pid} pid={pid} p={p} hs={meta.unit.grade >= 10} unitId={meta.unit.id} st={st} update={update} onNext={onNext} doneLabel={doneLabel}
     need={missing[0] ? { id: missing[0], title: byPoint[missing[0]]?.title } : null} weak={weak} />;
 }
 
@@ -105,7 +105,7 @@ function VideoOverlay({ it, canSwap, onClose, onSwap, onBroken }) {
   );
 }
 
-function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
+function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak, doneLabel }) {
   const [res, setRes] = useState(null);     // 已排序的资源
   const [cur, setCur] = useState(null);     // 当前推荐的资源
   const [hidden, setHidden] = useState([]);
@@ -320,7 +320,7 @@ function Lesson({ pid, p, hs, unitId, st, update, onNext, need, weak }) {
         </div>
       )}
       {step === 'prac' && (
-        <Practice key={pk} pid={pid} mode="learn" resourceShown={cur?.id} easy={easy}
+        <Practice key={pk} pid={pid} mode="learn" resourceShown={cur?.id} easy={easy} doneLabel={doneLabel}
           onStuck={onStuck}
           onResult={ok => { answers.current.push(ok); learnWay(ok); if (answers.current.length === 4) sendReward(); }}
           onDone={() => { sendReward(); onNext(); }} />

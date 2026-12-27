@@ -98,7 +98,7 @@ export default function Weak({ mid, real, onDone }) {
     return (
       <>
         <div className="read wk">
-          <div className="kicker">{nd ? '卡在这里' : '每一步都会'}</div>
+          <div className="kicker">{!nd ? '每一步都会' : c.fixN ? '这里还没补上' : '卡在这里'}</div>
           <h1 className="pt">{nd ? <Rich inline text={nd.t} /> : '差的是把几步连起来'}</h1>
           <div className="wk-src">{D.trees[mid].need?.[c.qid] ? `${D.o.src}要用到：` : '这类题常用到：'}</div>
           <ul className="wk-l">
@@ -136,7 +136,7 @@ export default function Weak({ mid, real, onDone }) {
     </>
   );
 
-  if (view.v === 'lesson') return <LessonLoader pid={view.pid} onNext={() => { update(s => toExam(s, s.wk.c[mid], nd, nowMs())); exam(); }} />;
+  if (view.v === 'lesson') return <LessonLoader pid={view.pid} doneLabel="学会了 · 回到真题" onNext={() => { update(s => toExam(s, s.wk.c[mid], nd, nowMs())); exam(); }} />;
 
   if (view.v === 'fix') {
     const onAnswer = (ok, _i, info = {}) => {

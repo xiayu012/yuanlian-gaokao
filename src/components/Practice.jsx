@@ -318,7 +318,7 @@ function Teacher({ item }) {
 // 一个知识点的连续练习：直到掌握（或复习/挑战/阶段模式答一题；错题重做连对两题或错一题）
 // mode: learn | review | challenge | redo | phase
 // onStuck：上课时连错两题（或学生点“换个讲法”）——由上一层决定换讲法、补前置还是先放一放。easy：换完讲法回来，前两题从最容易的出
-export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStuck, easy = false, avoid = null, srcFirst = false }) {
+export default function Practice({ pid, mode = 'learn', onDone, onResult, resourceShown, onStuck, easy = false, avoid = null, srcFirst = false, doneLabel = '学会了 · 下一课' }) {
   const { st, update, graph } = useApp();
   const [item, setItem] = useState(null);
   const [count, setCount] = useState(0);
@@ -374,7 +374,7 @@ export default function Practice({ pid, mode = 'learn', onDone, onResult, resour
   return (
     <Question item={item} onAnswer={onAnswer} meta={meta ? { ...meta, label } : null}
       onContinue={finished ? () => onDone?.() : stuck ? () => { setStuck(false); onStuck(); } : next}
-      continueLabel={finished && mode === 'learn' ? '学会了 · 下一课' : stuck ? '换个讲法' : '继续'}
+      continueLabel={finished && mode === 'learn' ? doneLabel : stuck ? '换个讲法' : '继续'}
       extra={extras.length ? <div className="links">{extras}</div> : null} />
   );
 }
