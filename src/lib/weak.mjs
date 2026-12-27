@@ -196,8 +196,8 @@ export function pickExam(st, c, refs, T, nodes, { exam = new Set(), rnd = Math.r
   const rank = r => {
     const id = `${r[0]}#${r[1]}`, nd = T.need?.[id];
     const y = +(String(r[0]).match(/\d{4}/) || [])[0] || 2000;
-    return (seen.has(id) ? 30 : 0) + (r[2] ? 0 : 8) + (!nd ? 6 : sid && !nd.includes(sid) ? 6 : 0) + (nd && want ? want.filter(x => !nd.includes(x)).length * 6 : 0)
-      + Math.max(0, (r[4] || 3) - (c.d || 3)) * 4 + (2026 - y) * 0.15 + rnd() * 2;
+    return (seen.has(id) ? 30 : 0) + (r[2] ? 0 : 8) + (!nd ? 14 : sid && !nd.includes(sid) ? 16 : 0) + (nd && want ? want.filter(x => !nd.includes(x)).length * 6 : 0)
+      + Math.max(0, (r[4] || 3) - Math.max(2, c.d || 3)) * 4 + (2026 - y) * 0.15 + rnd() * 2;
   };
   let best = null;
   for (const r of l) { const v = rank(r); if (!best || v < best.v) best = { r, v }; }
