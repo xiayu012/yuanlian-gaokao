@@ -86,6 +86,7 @@ export default function Weak({ mid, real, onDone }) {
     const steps = D.nodes.filter(n => n.k.startsWith(`${mid}:`) && !n.of && n.w > 0.5);
     const at = nd ? stepOf(D.nodes, c.k) : null, atN = at ? nodeOf(D.trees, at) : null;
     if (at && !steps.some(n => n.k === at)) steps.push({ k: at });
+    const one = steps.length < 2; // 只有一步的题谈不上“连起来”
     const good = new Set(c.ask.filter(a => a[2] === 1).map(a => a[0])), bad = new Set(c.ask.filter(a => a[2] !== 1).map(a => a[0]));
     const mark = k => (k === at ? 'no' : good.has(k) && !bad.has(k) ? 'ok' : !nd ? 'ok' : '');
     const next = () => {
@@ -98,8 +99,8 @@ export default function Weak({ mid, real, onDone }) {
     return (
       <>
         <div className="read wk">
-          <div className="kicker">{!nd ? '每一步都会' : c.fixN ? '这里还没补上' : '卡在这里'}</div>
-          <h1 className="pt">{nd ? <Rich inline text={nd.t} /> : '差的是把几步连起来'}</h1>
+          <div className="kicker">{!nd ? (one ? '这一步你会' : '每一步都会') : c.fixN ? '这里还没补上' : '卡在这里'}</div>
+          <h1 className="pt">{nd ? <Rich inline text={nd.t} /> : one ? '多半是手滑' : '差的是把几步连起来'}</h1>
           <div className="wk-src">{D.trees[mid].need?.[c.qid] ? `${D.o.src}要用到：` : '这类题常用到：'}</div>
           <ul className="wk-l">
             {steps.map(n => (
@@ -110,7 +111,7 @@ export default function Weak({ mid, real, onDone }) {
             ))}
           </ul>
         </div>
-        <BottomBar><button type="button" className="btn" onClick={next}>{nd ? (c.lesson ? '把这一课学会' : '只补这一点') : '看整道题怎么连'}</button></BottomBar>
+        <BottomBar><button type="button" className="btn" onClick={next}>{nd ? (c.lesson ? '把这一课学会' : '只补这一点') : one ? '看整道题怎么做' : '看整道题怎么连'}</button></BottomBar>
       </>
     );
   }
