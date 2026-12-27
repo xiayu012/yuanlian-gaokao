@@ -316,13 +316,6 @@
      "answerKind": "number",
      "verify": "solve(x-1-Rational(1,8),x)[0]",
      "explain": "$x=\\frac98$ 时右边 $\\frac98-1=\\frac18$，正好。"
-    },
-    {
-     "stem": "把 $\\frac{3}{17}$ 写成 $\\frac{x}{1-x}$ 的样子，应取 $x=$ ____",
-     "answer": "3/20",
-     "answerKind": "number",
-     "verify": "solve(x/(1-x)-Rational(3,17),x)[0]",
-     "explain": "$17x=3(1-x)$，$20x=3$，$x=\\frac3{20}$。"
     }
    ]
   },

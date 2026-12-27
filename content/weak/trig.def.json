@@ -196,13 +196,6 @@
      "explain": "终边在左边，$\\cos\\alpha$ 为负。"
     },
     {
-     "stem": "$\\alpha$ 是第四象限角，$|\\cos\\alpha|=\\frac{1}{4}$，则 $\\cos\\alpha=$ ____",
-     "answer": "1/4",
-     "answerKind": "number",
-     "verify": "cos(-acos(Rational(1,4)))",
-     "explain": "第四象限在右边，$\\cos\\alpha$ 为正。"
-    },
-    {
      "stem": "$\\alpha\\in\\left(\\pi,\\frac{3\\pi}{2}\\right)$，$|\\sin\\alpha|=\\frac{3}{7}$，则 $\\sin\\alpha=$ ____",
      "answer": "-3/7",
      "answerKind": "number",

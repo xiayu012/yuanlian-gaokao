@@ -292,13 +292,6 @@
      "explain": "$\\sqrt{1+m^2}=2$，$m^2=3$，$m=\\pm\\sqrt3$。"
     },
     {
-     "stem": "圆的半径平方是 $8-a$，圆心到弦的距离是 $3$，弦长的一半是 $2$，则 $a=$ ____",
-     "answer": "-5",
-     "answerKind": "number",
-     "verify": "solve(8-a-9-4,a)[0]",
-     "explain": "$8-a=3^2+2^2=13$，$a=-5$。"
-    },
-    {
      "stem": "圆的半径平方是 $a^2+1$，圆心到弦的距离平方是 $\\frac{a^2}{2}$，弦长的一半是 $\\sqrt5$，则 $a^2=$ ____",
      "answer": "8",
      "answerKind": "number",
@@ -351,18 +344,18 @@
      "explain": "弦长 $8$，高 $3$，面积 $\\frac12\\times8\\times3=12$。"
     },
     {
-     "stem": "圆心为 $C$、半径为 $\\sqrt5$ 的圆中，弦 $AB$ 到 $C$ 的距离为 $d$，$\\triangle ABC$ 的面积为 $2$，即 $d\\sqrt{5-d^2}=2$，则 $d$ 的所有值为 ____（用逗号隔开）",
-     "answer": "1,2",
-     "answerKind": "set",
-     "verify": "[sqrt(solve(t*(5-t)-4,t)[0]),sqrt(solve(t*(5-t)-4,t)[1])]",
-     "explain": "平方：$d^2(5-d^2)=4$，$d^2=1$ 或 $4$，$d=1$ 或 $2$。"
-    },
-    {
      "stem": "圆心为 $C$、半径为 $5$，弦 $AB$ 到 $C$ 的距离为 $4$。点 $P$ 满足 $PC\\perp AB$，$|PC|=2$，且 $P$ 与 $AB$ 在圆心的两侧，则 $\\triangle PAB$ 的面积为 ____",
      "answer": "18",
      "answerKind": "number",
      "verify": "Rational(1,2)*2*sqrt(25-16)*(4+2)",
      "explain": "弦长 $6$，高是 $4+2=6$，面积 $18$。"
+    },
+    {
+     "stem": "圆的半径是 $2$，弦到圆心 $C$ 的距离是 $d$。三角形 $CAB$ 的面积用 $d$ 表示为 ____",
+     "answer": "d*sqrt(4-d^2)",
+     "answerKind": "expr",
+     "verify": "d*sqrt(4-d**2)",
+     "explain": "半弦长 $\\sqrt{4-d^2}$，面积 $\\frac12\\cdot2\\sqrt{4-d^2}\\cdot d$。"
     }
    ]
   },

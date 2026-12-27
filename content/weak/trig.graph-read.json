@@ -391,13 +391,6 @@
    "teach": "只由一个点列方程，$\\omega$ 会带着 $k$，有很多个。这时看图象里能放下几个周期，或题里说周期比谁大，换成 $\\omega$ 的范围再挑。例：在长 $2\\pi$ 的一段里看到一个多、不到两个周期，$T<2\\pi<2T$，$T=\\frac{2\\pi}\\omega$，得 $1<\\omega<2$。周期越大，$\\omega$ 越小。",
    "q": [
     {
-     "stem": "$\\omega=\\frac{1}{2}+3k$（$k$ 是整数），且 $2<\\omega<4$，则 $\\omega=$ ____",
-     "answer": "7/2",
-     "answerKind": "number",
-     "verify": "Rational(1,2)+3",
-     "explain": "$k=0$ 是 $\\frac12$，$k=1$ 是 $\\frac72$，$k=2$ 是 $\\frac{13}2$，只有 $\\frac72$ 行。"
-    },
-    {
      "stem": "$y=\\sin(\\omega x+\\varphi)$（$\\omega>0$）的最小正周期 $T$ 满足 $\\frac{\\pi}{2}<T<\\pi$，则 $\\omega$ 的范围是 $(a,b)$，$a$、$b$ 依次为 ____",
      "answer": "2,4",
      "answerKind": "tuple",
@@ -410,6 +403,13 @@
      "answerKind": "number",
      "verify": "Rational(2,3)",
      "explain": "$\\frac{2\\pi}\\omega>2\\pi$，$\\omega<1$，只有 $k=0$。"
+    },
+    {
+     "stem": "$\\omega=2+8k$（$k$ 是整数），且 $y=\\sin(\\omega x)$ 的最小正周期大于 $\\frac\\pi6$、小于 $\\frac\\pi4$，则 $\\omega=$ ____",
+     "answer": "10",
+     "answerKind": "number",
+     "verify": "[2+8*k for k in range(0,9) if 8<2+8*k<12][0]",
+     "explain": "$T=\\frac{2\\pi}\\omega$，所以 $8<\\omega<12$，只有 $10$。"
     }
    ]
   },

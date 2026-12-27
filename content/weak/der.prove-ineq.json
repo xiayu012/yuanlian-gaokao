@@ -234,13 +234,6 @@
      "explain": "$-\\sin x+x$，而 $x>0$ 时 $x>\\sin x$，正负就清楚了。"
     },
     {
-     "stem": "已知 $h^{\\prime}(x)=2x-5+e^{x-2}$，它再求导得 $2+e^{x-2}>0$，所以它一直递增。则 $h(x)$ 的最低点在 $x=$ ____ 处",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "nsolve(2*x-5+exp(x-2),x,1.5)",
-     "explain": "试数：$h^{\\prime}(2)=4-5+1=0$，左负右正，最低点在 $x=2$。"
-    },
-    {
      "stem": "已知 $h^{\\prime}(x)=e^x-2x$，把它再求导，可以算出 $h^{\\prime}(x)$ 的最小值为 ____",
      "answer": "2-2*log(2)",
      "answerKind": "number",
@@ -248,10 +241,11 @@
      "explain": "再求导得 $e^x-2$，在 $x=\\ln2$ 处最小，最小值 $2-2\\ln2>0$，所以 $h(x)$ 一直递增。"
     },
     {
-     "stem": "当 $x>0$ 时，$h(x)$ 求两次导的结果大于 $0$，并且 $h^{\\prime}(0)=0$，$h(0)=-4$。若 $h(x)>m$ 对所有 $x>0$ 都成立，则 $m$ 的取值范围是 ____（用区间表示）",
-     "answer": "(-∞,-4]",
-     "answerKind": "interval",
-     "explain": "$h^{\\prime}(x)$ 递增且从 $0$ 起步，所以为正；$h(x)$ 递增且从 $-4$ 起步，所以 $h(x)>-4$，$m\\le-4$。"
+     "stem": "已知 $h^{\\prime}(x)=e^x-x-1$，看不出正负。把它再求导并令导数为 $0$，可知 $h^{\\prime}(x)$ 的最小值是 ____",
+     "answer": "0",
+     "answerKind": "number",
+     "verify": "exp(0)-0-1",
+     "explain": "再求导得 $e^x-1$，$x=0$ 时为 $0$，$h^{\\prime}(0)=0$ 是最小值。"
     }
    ]
   },
@@ -274,13 +268,6 @@
      "answerKind": "expr",
      "verify": "(a*t-log(t)).subs(a,5)",
      "explain": "$t>0$，所以 $at\\le5t$，后面的不变。"
-    },
-    {
-     "stem": "当 $x>0$ 时，$0<e^{-x}<1$，$0<F(x)\\le8$。先把 $e^{-x}$ 放大成 $1$，再用 $F(x)$ 的范围，得到 $e^{-x}F(x)<N$，则 $N=$ ____",
-     "answer": "8",
-     "answerKind": "number",
-     "verify": "1*8",
-     "explain": "正数乘上小于 $1$ 的数会变小，$e^{-x}F(x)<F(x)\\le8$。"
     },
     {
      "stem": "已知 $b\\ge2$，$t>1$。则 $b(t-1)+1\\ge M$，$M$ 里不含 $b$，且 $b=2$ 时取等号，则 $M=$ ____（用 $t$ 表示）",
@@ -344,13 +331,6 @@
      "answerKind": "expr",
      "verify": "[r_ for r_ in solve(diff(3*t**2*x-2*t**3,t),t) if r_!=0][0]",
      "explain": "对 $t$ 求导得 $6tx-6t^2=6t(x-t)$，$t<x$ 时升，$t>x$ 时降。"
-    },
-    {
-     "stem": "已知 $a<b$，设中点 $m=\\frac{a+b}2$，半差 $t=\\frac{b-a}2$，则 $b=$ ____（用 $m$，$t$ 表示）",
-     "answer": "m+t",
-     "answerKind": "expr",
-     "verify": "solve([a+b-2*m,b-a-2*t],[a,b])[b]",
-     "explain": "$m+t=\\frac{a+b+b-a}{2}=b$。"
     }
    ]
   }

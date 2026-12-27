@@ -107,11 +107,11 @@
      "explain": "过 $C$ 作 $CH\\perp C_1M$，$CH$ 就是距离，$2\\sqrt3\\times\\frac{\\sqrt3}{2}=3$。"
     },
     {
-     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $4$，$B_1C$ 垂直平面 $ABC_1D_1$，垂足是 $B_1C$ 的中点，则点 $B_1$ 到平面 $ABC_1D_1$ 的距离为 ____",
-     "answer": "2*sqrt(2)",
+     "stem": "三棱锥 $P-ABC$ 中，平面 $PAC\\perp$ 平面 $ABC$，$PA=PC=5$，$AC=6$，则点 $P$ 到平面 $ABC$ 的距离是 ____",
+     "answer": "4",
      "answerKind": "number",
-     "verify": "Abs(Matrix([4,0,4]).dot(Matrix([0,-1,1])))/Matrix([0,-1,1]).norm()",
-     "explain": "$B_1C=4\\sqrt2$，一半是 $2\\sqrt2$。"
+     "verify": "sqrt(25-9)",
+     "explain": "取 $AC$ 中点 $O$，$PO\\perp AC$，两面垂直，所以 $PO\\perp$ 平面 $ABC$，$PO=\\sqrt{25-9}=4$。"
     }
    ]
   },
@@ -249,13 +249,6 @@
      "answerKind": "number",
      "verify": "sqrt(25-4-9)",
      "explain": "$AC\\perp\\beta$，$AB^2=AC^2+CB^2=AC^2+CD^2+BD^2$，$CD^2=25-4-9=12$，$CD=2\\sqrt3$。"
-    },
-    {
-     "stem": "正三棱柱 $ABC-A_1B_1C_1$ 中，$M$ 是 $AB$ 的中点，$CM=\\sqrt3$，二面角 $C-AB-C_1$ 是 $45^\\circ$，则侧棱 $CC_1=$ ____",
-     "answer": "sqrt(3)",
-     "answerKind": "number",
-     "verify": "sqrt(3)*tan(pi/4)",
-     "explain": "$CM\\perp AB$，$C_1M\\perp AB$，所以 $\\angle CMC_1=45^\\circ$，$CC_1=CM=\\sqrt3$。"
     }
    ]
   },

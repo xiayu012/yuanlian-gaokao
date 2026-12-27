@@ -181,18 +181,11 @@
      "ref": "g10bu03p04/q7"
     },
     {
-     "stem": "三棱锥 $P-ABC$ 中，$D$、$E$、$F$ 在 $PA$、$PB$、$PC$ 上，平面 $DEF\\parallel$ 平面 $ABC$，$PD:DA=2:1$，$AB=6$，则 $DE=$ ____",
-     "answer": "4",
+     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 的面对角线里，和平面 $A_1BD$ 平行的一共有 ____ 条（不算在这个平面内的）",
+     "answer": "3",
      "answerKind": "number",
-     "verify": "6*Rational(2,3)",
-     "explain": "两个平行平面被平面 $PAB$ 所截，交线平行，$DE\\parallel AB$，$DE=\\frac23\\times6=4$。"
-    },
-    {
-     "stem": "正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $5$，$E$ 在 $A_1D_1$ 上，$A_1E=2$，平面 $CDE$ 交 $B_1C_1$ 于点 $F$，则 $B_1F=$ ____",
-     "answer": "2",
-     "answerKind": "number",
-     "verify": "2",
-     "explain": "上下底面平行，被平面 $CDE$ 截出的 $EF\\parallel CD$，于是 $EF\\parallel A_1B_1$，$B_1F=A_1E=2$。"
+     "verify": "3",
+     "explain": "平面 $B_1CD_1$ 与平面 $A_1BD$ 平行，它的三边 $B_1C$、$CD_1$、$B_1D_1$ 都和这个平面平行，共 $3$ 条。"
     }
    ]
   },
@@ -217,11 +210,11 @@
      "explain": "两个点积都是 $0$：$2+m=0$，$2-2n=0$，所以 $m=-2$，$n=1$。"
     },
     {
-     "stem": "三棱锥 $P-ABC$ 中，$O$ 在 $BC$ 上，$F$ 在 $AC$ 上，$BC\\perp PO$，$BC\\perp OF$，$PO=4$，$\\angle POF=120^\\circ$，则点 $P$ 到平面 $ABC$ 的距离为 ____",
-     "answer": "2*sqrt(3)",
+     "stem": "$PO$ 垂直平面 $ABC$ 内两条相交直线 $OA$、$OB$，$PO=3$，$C$ 在平面 $ABC$ 内且 $OC=\\sqrt{7}$，则 $PC=$ ____",
+     "answer": "4",
      "answerKind": "number",
-     "verify": "4*sin(2*pi/3)",
-     "explain": "$BC\\perp$ 平面 $POF$，所以平面 $POF\\perp$ 平面 $ABC$，高在平面 $POF$ 里，长是 $4\\sin60^\\circ=2\\sqrt3$。"
+     "verify": "sqrt(9+7)",
+     "explain": "垂直两条相交线，就垂直整个平面，所以 $PO\\perp OC$，$PC=\\sqrt{9+7}=4$。"
     }
    ]
   },

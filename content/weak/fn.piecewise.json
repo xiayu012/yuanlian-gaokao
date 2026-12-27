@@ -52,11 +52,11 @@
      "explain": "$16<19<25$，所以在 $4$ 和 $5$ 之间。"
     },
     {
-     "stem": "$3$、$\\sqrt{7}$、$\\sqrt{10}$ 三个数里，最大的是 ____",
-     "answer": "sqrt(10)",
+     "stem": "$2\\sqrt7$ 夹在两个相邻整数 $n$ 和 $n+1$ 之间，则 $n=$ ____",
+     "answer": "5",
      "answerKind": "number",
-     "verify": "Max(3,sqrt(7),sqrt(10))",
-     "explain": "平方后是 $9,7,10$，最大的是 $\\sqrt{10}$。"
+     "verify": "floor(2*sqrt(7))",
+     "explain": "$2\\sqrt7=\\sqrt{28}$，$25<28<36$，所以在 $5$ 和 $6$ 之间。"
     }
    ]
   },
@@ -104,20 +104,6 @@
    "teach": "在某一段里解方程或不等式，解出来的 $x$ 必须真的在这一段，不在就扔掉。比如“$x<0$ 时解得 $x=3$ 或 $x=-2$”，只留 $-2$。不等式也一样，和这段的范围取公共部分：“$x\\ge0$ 时解得 $-2\\le x\\le1$”，留下 $0\\le x\\le1$。",
    "q": [
     {
-     "stem": "在 $x<1$ 这一段里解方程，算出 $x=-3$ 或 $x=4$，真正能留下的是 $x=$ ____",
-     "answer": "-3",
-     "answerKind": "number",
-     "verify": "[v for v in (-3,4) if v<1][0]",
-     "explain": "$4$ 不满足 $x<1$，扔掉。"
-    },
-    {
-     "stem": "在 $x>1$ 这一段里解方程，算出 $x=3\\pm2\\sqrt2$，真正能留下的是 $x=$ ____",
-     "answer": "3+2*sqrt(2)",
-     "answerKind": "number",
-     "verify": "[v for v in (3+2*sqrt(2),3-2*sqrt(2)) if v>1][0]",
-     "explain": "$3-2\\sqrt2\\approx0.17$，不大于 $1$，扔掉。"
-    },
-    {
      "stem": "在 $x\\le0$ 这一段里解不等式，算出 $x>-\\frac34$，这一段留下的解集是 ____（用区间表示）",
      "answer": "(-3/4,0]",
      "answerKind": "interval",
@@ -128,6 +114,13 @@
      "answer": "[2,6)",
      "answerKind": "interval",
      "explain": "公共部分是 $2\\le x<6$。"
+    },
+    {
+     "stem": "在 $x\\ge1$ 这一段里解方程，得到 $2x^2-3x-2=0$，这一段里的解是 $x=$ ____",
+     "answer": "2",
+     "answerKind": "number",
+     "verify": "[s for s in solve(2*x**2-3*x-2,x) if s>=1][0]",
+     "explain": "两根是 $2$ 和 $-\\frac12$，只有 $2\\ge1$ 留下。"
     }
    ]
   },

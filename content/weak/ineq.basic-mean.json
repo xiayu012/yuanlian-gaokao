@@ -455,11 +455,11 @@
      "explain": "$\\frac{3^2}2=\\frac92$。"
     },
     {
-     "stem": "$a+b=8$，$ab$ 最大是 $16$，则 $a^2+b^2=(a+b)^2-2ab$ 的最小值是 ____",
-     "answer": "32",
+     "stem": "正数 $a,b$ 满足 $a+b=5$，则 $a^2+b^2$ 的最小值是 ____",
+     "answer": "25/2",
      "answerKind": "number",
-     "verify": "8**2-2*16",
-     "explain": "$64-32=32$。"
+     "verify": "Rational(25,2)",
+     "explain": "$ab\\le\\frac{25}4$，$a^2+b^2=25-2ab\\ge\\frac{25}2$。"
     }
    ]
   },

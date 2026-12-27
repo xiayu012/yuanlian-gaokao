@@ -173,13 +173,6 @@
      "answerKind": "number",
      "verify": "90-(180-80)/2",
      "explain": "$\\frac{A+C}{2}=90^\\circ-\\frac B2=50^\\circ$，$\\sin50^\\circ=\\cos40^\\circ$。"
-    },
-    {
-     "stem": "在 $\\triangle ABC$ 中，$\\sin C=4\\cos A\\sin B$，则 $\\frac{\\tan A}{\\tan B}=$ ____",
-     "answer": "3",
-     "answerKind": "number",
-     "verify": "4-1",
-     "explain": "$\\sin A\\cos B+\\cos A\\sin B=4\\cos A\\sin B$，$\\sin A\\cos B=3\\cos A\\sin B$，两边除以 $\\cos A\\cos B$，$\\tan A=3\\tan B$。"
     }
    ]
   },
@@ -371,10 +364,11 @@
      "explain": "$x$ 不能太长：$x^2<25$；也不能太短，$4$ 对着的角也要是锐角：$x^2+9>16$，$x>\\sqrt7$。"
     },
     {
-     "stem": "以 $a$、$a+2$、$a+4$ 为边长能围成三角形，则 $a$ 的取值范围是 ____（用区间表示）",
-     "answer": "(2,+∞)",
-     "answerKind": "interval",
-     "explain": "短的两边之和大于最长边：$a+(a+2)>a+4$，$a>2$。"
+     "stem": "三角形的三边长为 $5$、$x$、$x+1$，其中 $x+1$ 对着的角是直角，则 $x=$ ____",
+     "answer": "12",
+     "answerKind": "number",
+     "verify": "solve(25+x**2-(x+1)**2,x)[0]",
+     "explain": "$25+x^2=(x+1)^2$，$2x=24$。"
     }
    ]
   },

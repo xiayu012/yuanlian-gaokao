@@ -298,13 +298,6 @@
      "explain": "$x=3$ 时 $e^{x-3}=e^0=1$，$\\ln(x-2)=\\ln1=0$，两个麻烦一起没了。"
     },
     {
-     "stem": "不等式 $x^2+ax+6\\ge0$ 对所有 $x\\ge2$ 都成立。把端点 $x=2$ 代进去，可知 $a$ 至少是 ____",
-     "answer": "-5",
-     "answerKind": "number",
-     "verify": "solve((x**2+a*x+6).subs(x,2),a)[0]",
-     "explain": "$4+2a+6\\ge0$，得 $a\\ge-5$。"
-    },
-    {
      "stem": "不等式 $ax^3-2x+5\\ge0$ 对所有 $-1\\le x\\le1$ 都成立。代入 $x=1$ 得 $a\\ge A$，代入 $x=-1$ 得 $a\\le B$，则 $A,B$ 依次为 ____",
      "answer": "-3,7",
      "answerKind": "tuple",

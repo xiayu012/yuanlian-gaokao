@@ -379,18 +379,18 @@
      "explain": "是实数，虚部为 $0$：$2x+5=0$，$x=-\\frac52$。"
     },
     {
-     "stem": "虚数 $z=1+b\\mathrm i$ 代入一个式子后，算出的结果是实数，结果的虚部是 $b^3-9b$。则 $b$ 的值可以是 ____（写出所有，用逗号隔开）",
-     "answer": "3,-3",
-     "answerKind": "set",
-     "verify": "[v for v in solve(x**3-9*x,x) if v!=0]",
-     "explain": "$b^3-9b=0$，$b(b^2-9)=0$。$z$ 是虚数，$b\\ne0$，所以 $b=\\pm3$。"
-    },
-    {
      "stem": "设 $z=a+b\\mathrm i$（$a,b$ 是实数），则 $z^2$ 的虚部是 ____（用 $a,b$ 表示）",
      "answer": "2*a*b",
      "answerKind": "expr",
      "verify": "im(expand((a+b*I)**2))",
      "explain": "$z^2=a^2+2ab\\mathrm i-b^2$，带 $\\mathrm i$ 的是 $2ab\\mathrm i$，虚部是 $2ab$。"
+    },
+    {
+     "stem": "$z=2+b\\mathrm i$，算出 $z(1-3\\mathrm i)$ 的虚部是 $b-6$。它是实数时，$b=$ ____",
+     "answer": "6",
+     "answerKind": "number",
+     "verify": "solve(b-6,b)[0]",
+     "explain": "实数就是虚部为 $0$：$b-6=0$。"
     }
    ]
   }

@@ -122,11 +122,11 @@
      "explain": "右边必须是正数：$2m-6>0$，$m>3$。"
     },
     {
-     "stem": "当 $x=\\ln\\frac15$ 时，$10e^x+3=$ ____",
-     "answer": "5",
+     "stem": "若 $\\ln a<-1$，则 $a$ 的取值范围是 $(0,m)$，$m=$ ____",
+     "answer": "exp(-1)",
      "answerKind": "number",
-     "verify": "10*exp(log(Rational(1,5)))+3",
-     "explain": "$e^{\\ln\\frac15}=\\frac15$，$10\\times\\frac15+3=5$。"
+     "verify": "exp(-1)",
+     "explain": "$\\ln$ 递增，$\\ln a<-1$ 就是 $0<a<e^{-1}$。"
     }
    ]
   },

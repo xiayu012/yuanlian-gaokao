@@ -145,18 +145,18 @@
      "explain": "$t^2=6$，$t=\\sqrt6$。"
     },
     {
-     "stem": "计算：$\\sqrt{1+\\left(\\frac{5}{12}\\right)^2}=$ ____",
-     "answer": "13/12",
-     "answerKind": "number",
-     "verify": "sqrt(1+Rational(25,144))",
-     "explain": "$1+\\frac{25}{144}=\\frac{169}{144}$，开方得 $\\frac{13}{12}$。"
-    },
-    {
      "stem": "正数 $t$ 满足 $1+t^2=\\frac{25}{9}$，则 $t=$ ____",
      "answer": "4/3",
      "answerKind": "number",
      "verify": "max(solve(1+t**2-Rational(25,9),t))",
      "explain": "$t^2=\\frac{25}9-1=\\frac{16}9$，$t=\\frac43$。"
+    },
+    {
+     "stem": "正数 $t$ 满足 $t^2-1=\\frac{16}{9}$，则 $t=$ ____",
+     "answer": "5/3",
+     "answerKind": "number",
+     "verify": "sqrt(1+Rational(16,9))",
+     "explain": "移项 $t^2=\\frac{25}9$，正数开方得 $\\frac53$。"
     }
    ]
   },

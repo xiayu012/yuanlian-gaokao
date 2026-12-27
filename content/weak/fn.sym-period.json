@@ -589,13 +589,6 @@
    "teach": "式子里有 $2^{-x}$ 时，分子分母同乘 $2^x$。$\\frac1{1+2^{-x}}$ 就变成 $\\frac{2^x}{2^x+1}$，和 $\\frac1{1+2^x}$ 分母一样，一加正好约掉，等于 $1$。这个“和是定值”就说明图象关于点 $\\left(0,\\frac12\\right)$ 对称。",
    "q": [
     {
-     "stem": "$f(x)=\\frac{1}{1+2^x}$，则 $f(-3)=$ ____",
-     "answer": "8/9",
-     "answerKind": "number",
-     "verify": "1/(1+Rational(1,8))",
-     "explain": "$\\frac1{1+\\frac18}$，上下同乘 $8$ 得 $\\frac89$。"
-    },
-    {
      "stem": "$f(x)=\\frac{6}{1+5^x}$，则 $f(x)+f(-x)$ 恒等于 ____",
      "answer": "6",
      "answerKind": "number",
@@ -608,6 +601,13 @@
      "answerKind": "number",
      "verify": "1/(1+Integer(3))+1/(1+Rational(1,3))+8",
      "explain": "两个分式相加是 $1$，再加上两个 $4$。"
+    },
+    {
+     "stem": "$f(x)=\\frac{8}{1+2^x}$，$f(a)=3$，则 $f(-a)=$ ____",
+     "answer": "5",
+     "answerKind": "number",
+     "verify": "8-3",
+     "explain": "$f(x)+f(-x)=8$，所以 $f(-a)=8-3=5$。"
     }
    ]
   },

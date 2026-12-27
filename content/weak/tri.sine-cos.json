@@ -22,18 +22,11 @@
      "explain": "$AD$ 把 $\\angle BAC$ 分成两块，$\\angle DAC=135^\\circ-90^\\circ=45^\\circ$。"
     },
     {
-     "stem": "在 $\\triangle ABC$ 中，$\\cos\\angle BAC=\\frac25$。点 $D$ 在 $BA$ 的延长线上，射线 $AE$ 在 $\\angle DAC$ 内部，且 $AE\\perp AC$。则 $\\sin\\angle DAE=$ ____",
-     "answer": "2/5",
+     "stem": "$\\triangle ABC$ 中 $B=30^\\circ$，$C=40^\\circ$，点 $D$ 在边 $BC$ 上，$BD=AD$。则 $\\triangle ADC$ 中 $\\angle ADC=$ ____ 度",
+     "answer": "60",
      "answerKind": "number",
-     "verify": "sin(pi-acos(Rational(2,5))-pi/2)",
-     "explain": "$\\angle DAC=180^\\circ-\\angle BAC$，再减去 $90^\\circ$，得 $\\angle DAE=90^\\circ-\\angle BAC$，所以 $\\sin\\angle DAE=\\cos\\angle BAC=\\frac25$。"
-    },
-    {
-     "stem": "四棱锥 $P-ABCD$ 的底面是正方形，$PC=PD=3$，$PA=5$，则 $PB=$ ____",
-     "answer": "5",
-     "answerKind": "number",
-     "verify": "sqrt((4-2)**2+4**2+5)",
-     "explain": "$PC=PD$，图形左右对称，$PA$ 和 $PB$ 也就相等，$PB=5$。这样 $\\triangle PBC$ 的三条边都知道了。"
+     "verify": "30+30",
+     "explain": "$BD=AD$，所以 $\\angle BAD=30^\\circ$，$\\angle ADC$ 是外角，$30^\\circ+30^\\circ=60^\\circ$。"
     }
    ]
   },

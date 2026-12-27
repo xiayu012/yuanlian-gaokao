@@ -101,12 +101,6 @@
    "teach": "$\\frac{-x-2}{x-1}\\ge0$ 里，$-x-2$ 的 $x$ 前面是负号，直接看正负容易错。两边乘 $-1$，变成 $\\frac{x+2}{x-1}\\le0$，记得 $\\ge$ 掉头变 $\\le$。每个括号都写成“$x$ 减几”的样子，后面取区间才不会反。",
    "q": [
     {
-     "stem": "已知 $\\frac{x+2}{x-7}\\le0$ 的解集是 $[-2,7)$，则 $\\frac{-x-2}{x-7}\\ge0$ 的解集是 ____",
-     "answer": "[-2,7)",
-     "answerKind": "interval",
-     "explain": "两边乘 $-1$ 掉头，正好就是前一个不等式。"
-    },
-    {
      "stem": "已知 $(x-1)(x-6)\\ge0$ 的解集是 $(-\\infty,1]\\cup[6,+\\infty)$，则 $(x-1)(6-x)\\ge0$ 的解集是 ____",
      "answer": "[1,6]",
      "answerKind": "interval",
@@ -117,6 +111,12 @@
      "answer": "(-∞,-3)∪(4,+∞)",
      "answerKind": "interval",
      "explain": "乘 $-1$ 变成 $\\frac{x-4}{x+3}>0$，取外面。"
+    },
+    {
+     "stem": "不等式 $-x^2+7x-10>0$ 两边同乘 $-1$ 后，左边变成 $x^2-7x+10$，它的解集是 ____",
+     "answer": "(2,5)",
+     "answerKind": "interval",
+     "explain": "乘负数要变号：$x^2-7x+10<0$，即 $(x-2)(x-5)<0$。"
     }
    ]
   },
@@ -275,10 +275,10 @@
      "explain": "$x=0$ 时分母是 $0$，去掉；$8$ 留下。"
     },
     {
-     "stem": "已知 $(x+7)(x+1)<0$ 的解集是 $(-7,-1)$，则 $\\frac{x+1}{x+7}<0$ 的解集是 ____",
-     "answer": "(-7,-1)",
+     "stem": "已知 $(x-3)(x+6)\\ge0$ 的解集是 $(-\\infty,-6]\\cup[3,+\\infty)$，则 $\\frac{x-3}{x+6}\\ge0$ 的解集是 ____",
+     "answer": "(-∞,-6)∪[3,+∞)",
      "answerKind": "interval",
-     "explain": "分子分母谁上谁下，正负都一样，解集不变。"
+     "explain": "分母不能为 $0$，把 $x=-6$ 去掉。"
     }
    ]
   },
@@ -455,13 +455,6 @@
    "teach": "$2a^2+2a+1$：先提 $2$，$2(a^2+a)+1$，一半是 $\\frac12$，配成 $2\\left(a+\\frac12\\right)^2-\\frac12+1$，最小值 $\\frac12$。也可以先找轴 $-\\frac{b}{2a}$，再把它代回去算。平方那块最小是 $0$，剩下的就是最小值。",
    "q": [
     {
-     "stem": "$y=3(x-4)^2-7$ 的最小值是 ____",
-     "answer": "-7",
-     "answerKind": "number",
-     "verify": "(3*(x-4)**2-7).subs(x,4)",
-     "explain": "平方那块最小是 $0$。"
-    },
-    {
      "stem": "$y=x^2+6x+4$ 的最小值是 ____",
      "answer": "-5",
      "answerKind": "number",
@@ -474,6 +467,13 @@
      "answerKind": "number",
      "verify": "(2*x**2-4*x+9).subs(x,1)",
      "explain": "$2(x-1)^2+7$。"
+    },
+    {
+     "stem": "$y=x^2-5x+7$ 的最小值是 ____",
+     "answer": "3/4",
+     "answerKind": "number",
+     "verify": "Rational(7)-Rational(25,4)",
+     "explain": "$y=\\left(x-\\frac52\\right)^2+7-\\frac{25}4$，最小值 $\\frac34$。"
     }
    ]
   },

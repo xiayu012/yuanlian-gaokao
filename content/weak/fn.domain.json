@@ -221,11 +221,10 @@
      "explain": "$x<2$ 和 $-1<x<5$ 的公共部分。"
     },
     {
-     "stem": "$f(x)$ 的递增区间是 $(7,+\\infty)$，又知道 $f(x)$ 在 $(a,+\\infty)$ 上递增，则 $a$ 的最小值是 ____",
-     "answer": "7",
-     "answerKind": "number",
-     "verify": "7",
-     "explain": "$(a,+\\infty)$ 要整个落在 $(7,+\\infty)$ 里，所以 $a\\ge7$。"
+     "stem": "$f(x)=\\sqrt u$，里层 $u$ 在 $(1,+\\infty)$ 上递增、在 $(-\\infty,1)$ 上递减，$f(x)$ 的定义域是 $x\\le-3$ 或 $x\\ge5$，则 $f(x)$ 的递减区间是 ____（用开区间表示）",
+     "answer": "(-∞,-3)",
+     "answerKind": "interval",
+     "explain": "里层递减的部分是 $(-\\infty,1)$，和定义域取公共部分，是 $(-\\infty,-3)$。"
     }
    ]
   },

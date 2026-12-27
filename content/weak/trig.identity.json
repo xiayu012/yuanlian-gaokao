@@ -28,13 +28,6 @@
      "answerKind": "number",
      "verify": "pi/12+5*pi/12",
      "explain": "$\\alpha$ 抵消了，$\\frac\\pi{12}+\\frac{5\\pi}{12}=\\frac\\pi2$，两个角互余。"
-    },
-    {
-     "stem": "已知 $\\alpha=50^\\circ$，$\\alpha-\\beta=20^\\circ$，把 $2\\alpha-\\beta$ 看成 $\\alpha+(\\alpha-\\beta)$，则 $2\\alpha-\\beta=$ ____ 度",
-     "answer": "70",
-     "answerKind": "number",
-     "verify": "2*50-(50-20)",
-     "explain": "$50^\\circ+20^\\circ=70^\\circ$，不用先求 $\\beta$。"
     }
    ]
   },
