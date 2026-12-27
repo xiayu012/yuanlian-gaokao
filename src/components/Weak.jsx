@@ -100,7 +100,7 @@ export default function Weak({ mid, real, onDone }) {
         <div className="read wk">
           <div className="kicker">{nd ? '卡在这里' : '每一步都会'}</div>
           <h1 className="pt">{nd ? <Rich inline text={nd.t} /> : '差的是把几步连起来'}</h1>
-          <div className="wk-src">{D.o.src}要用到：</div>
+          <div className="wk-src">{D.trees[mid].need?.[c.qid] ? `${D.o.src}要用到：` : '这类题常用到：'}</div>
           <ul className="wk-l">
             {steps.map(n => (
               <li key={n.k} className={mark(n.k)}>
