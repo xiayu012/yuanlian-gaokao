@@ -126,7 +126,7 @@ export default function Paper({ onDone, real = null }) {
       </div>
     );
   }
-  if (finished) return <PaperResult run={run} st={st} graph={graph} update={update} onDone={onDone} S={S} />;
+  if (finished) return <PaperResult run={run} st={st} graph={graph} update={update} onDone={onDone} S={S} real={real} />;
   if (!item) return <Loading />;
   const q = run.qs[i];
   const left = Math.min(LIMIT, Math.max(0, LIMIT - (now - run.t0)));
@@ -158,7 +158,7 @@ export default function Paper({ onDone, real = null }) {
   );
 }
 
-function PaperResult({ run, st, graph, update, onDone, S }) {
+function PaperResult({ run, st, graph, update, onDone, S, real }) {
   const band = useMemo(() => bandOf(st, graph), []); // eslint-disable-line
   const total = run.qs.reduce((s, q) => s + q.pts, 0);
   const got = run.ans.reduce((s, a) => s + a.pts, 0);
@@ -193,7 +193,7 @@ function PaperResult({ run, st, graph, update, onDone, S }) {
           return <div key={k} className={`pc ${!a ? 'none' : a.pts >= q.pts ? 'ok' : a.pts > 0 ? 'part' : 'no'}`}><b>{k + 1}</b><span>{a ? a.pts : 0}/{q.pts}</span></div>;
         })}
       </div>
-      {wrong > 0 && <div className="line">{run.real ? `做错的 ${wrong} 题，过几天会出同类型的别的真题` : `做错的 ${wrong} 题已放进错题重做`}</div>}
+      {wrong > 0 && <div className="line">{run.real && real?.weak && st.wk?.q?.length ? `做错的 ${wrong} 题，接下来先找出卡在哪一步` : run.real ? `做错的 ${wrong} 题，过几天会出同类型的别的真题` : `做错的 ${wrong} 题已放进错题重做`}</div>}
       <BottomBar><button type="button" className="btn" onClick={finish}>继续</button></BottomBar>
     </div>
   );
