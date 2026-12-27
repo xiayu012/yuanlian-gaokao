@@ -24,7 +24,9 @@ export function pickRef(refs, { seen, exam, band, avoid }) {
   const usable = refs.filter(r => !exam.has(r[0]) && realId(r[0], r[1]) !== avoid);
   if (!usable.length) return null;
   const year = r => r[3] > 1900 ? r[3] : +(String(r[0]).match(/\d{4}/) || [])[0] || 2000;
-  const rank = r => (seen.has(realId(r[0], r[1])) ? 100 : 0) + ((r[4] || 3) > maxD ? 20 : 0) + (r[2] ? 0 : 5) + (2026 - year(r)) * 0.25 + Math.random() * 3;
+  // 逐题读过、知道用到哪几步的真题先出：万一做错，能直接问到那几步（r[5] 由 build-content 标上）
+  const known = usable.some(r => r[5]);
+  const rank = r => (known && !r[5] ? 8 : 0) + (seen.has(realId(r[0], r[1])) ? 100 : 0) + ((r[4] || 3) > maxD ? 20 : 0) + (r[2] ? 0 : 5) + (2026 - year(r)) * 0.25 + Math.random() * 3;
   return usable.slice().sort((a, b) => rank(a) - rank(b))[0];
 }
 

@@ -112,6 +112,9 @@ if (graph.real && fs.existsSync(wkDir)) {
     }
     T.nodes = T.nodes.filter(n => n.q.length);
     fs.writeFileSync(path.join(out, 'weak', f), JSON.stringify(T)); mids.push(T.mid);
+    const mf = path.join(out, 'zhenti/m', T.mid + '.json'), refs = JSON.parse(fs.readFileSync(mf, 'utf8'));
+    for (const r of refs) if (T.need?.[`${r[0]}#${r[1]}`]) r[5] = 1;
+    fs.writeFileSync(mf, JSON.stringify(refs));
   }
   const idxF = path.join(out, 'zhenti/index.json'), idx = JSON.parse(fs.readFileSync(idxF, 'utf8'));
   idx.weak = mids; fs.writeFileSync(idxF, JSON.stringify(idx));
