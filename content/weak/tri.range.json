@@ -261,15 +261,15 @@
    "teach": "先算出整个括号的范围，再在图象上走一遍：正弦在 $90^\\circ$ 最高，余弦在 $0^\\circ$ 最高。角走过最高点，最大值就取得到；两头是开的，端点的值取不到。比如 $30^\\circ<x<120^\\circ$，$\\sin x$ 从 $\\frac12$ 升到 $1$，再降到 $\\frac{\\sqrt3}{2}$，范围是 $(\\frac12,1]$。别只拿两个端点一代就完事。",
    "q": [
     {
-     "stem": "若 $30^\\circ<x<90^\\circ$，则 $\\sin(x+30^\\circ)$ 的取值范围是 ____（用区间表示）",
-     "answer": "(sqrt(3)/2,1]",
-     "answerKind": "interval",
+     "stem": "若 $30^\\circ<x<90^\\circ$，则 $\\sin(x+30^\\circ)$ 大于 ____，最大值是 ____",
+     "answer": "sqrt(3)/2,1",
+     "answerKind": "tuple",
      "explain": "$60^\\circ<x+30^\\circ<120^\\circ$，中间经过 $90^\\circ$，最大是 $1$；两头都趋向 $\\frac{\\sqrt3}{2}$，取不到。"
     },
     {
-     "stem": "若 $0^\\circ<x<45^\\circ$，则 $2\\cos x$ 的取值范围是 ____（用区间表示）",
-     "answer": "(sqrt(2),2)",
-     "answerKind": "interval",
+     "stem": "若 $0^\\circ<x<45^\\circ$，则 $2\\cos x$ 大于 ____ 且小于 ____",
+     "answer": "sqrt(2),2",
+     "answerKind": "tuple",
      "explain": "余弦在这一段一直下降，从 $1$ 降到 $\\frac{\\sqrt2}{2}$，两头都取不到，再乘 $2$。"
     },
     {
