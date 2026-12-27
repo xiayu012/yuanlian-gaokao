@@ -11,6 +11,7 @@ export const SUBJ_NAMES = { m: '数学', en: '英语', zh: '语文', ph: '物理
 const ORDER = ['m', 'en', 'zh', 'ph'];
 export function pickAny(st, graph, now = nowMs(), { hasCalc = false, real = null, en = null, zh = null, ph = null } = {}) {
   const m = nextTask(st, graph, now, { hasCalc, real });
+  if (m.kind === 'weak') return m; // 薄弱处排在所有科目前面
   const day = dayState(st, now);
   const e = en ? nextEn(st, en.idx, en.n, now, { extra: !!day.done }) : null;
   const z = zh ? nextZh(st, zh, now, { extra: !!day.done }) : null;

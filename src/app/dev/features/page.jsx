@@ -21,6 +21,7 @@ const FEATURES = [
   { n: 12, name: '整卷实战', what: '二轮每两周、三轮每周一套：用还没做过的新高考真卷，120 分钟，做完看分和时间分配', preset: 's3', mod: 'paperNow', href: '/go' },
   { n: 13, name: '按方法刷高考真题', what: '1.3 万道往年真题按 181 个方法归类，挑还没练熟的方法出一道；做完看老师式拆解（套路、思路、易错、快法）', preset: 's2', mod: 'drillNow', href: '/go' },
   { n: 14, name: '错型重做', what: '某个方法做错，3 天后换一道同方法的别的真题；连对且够快才算熟，之后间隔复习', preset: 's2', mod: 'drillRedo', href: '/go' },
+  { n: 15, name: '抓薄弱处', what: '做错一道真题后，用几道小题找出卡在哪一步、缺哪个旧知识，只补那一点，再换两道同类真题验收（隔 3 天）；没过关一直排第一', preset: 's2', mod: 'weakNow', href: '/go' },
 ];
 
 export default function Features() {
@@ -38,7 +39,7 @@ export default function Features() {
   };
   return (
     <div className="feats">
-      <div className="ask">14 项提分功能</div>
+      <div className="ask">{FEATURES.length} 项提分功能</div>
       <div className="line">点“看效果”会把你变成合适的学生，直接到那一屏。只改开发者模式那份进度。</div>
       {FEATURES.map(f => (
         <div key={f.n} className="feat">

@@ -13,6 +13,7 @@ export const PRESETS = [
   { id: 's3', name: '高三三轮冲刺尖子', note: '5 月，真题限时、每周一套整卷', date: [2027, 5, 12] },
 ];
 
+const WEAK_DEMO = '2022-beijing#19';
 // 简单可复现的随机数
 function rng(seed) { let x = seed >>> 0 || 1; return () => ((x = (x * 1664525 + 1013904223) >>> 0) / 4294967296); }
 
@@ -76,5 +77,7 @@ export function makePreset(id, graph, mod = null) {
     st.day = { k: dayKey(at), rv: REVIEWS_PER_DAY, calc: 1, les: 0, ch: 0, done: 0, ph: 1, paper: 1 };
   }
   if (mod === 'drillRedo') st.meth = { 'trig.identity': { n: 1, ok: 0, run: 0, fast: 0, lv: 0, w: 1, due: at - 3600e3, last: at - 3 * DAY } };
+  // weakNow：刚做错一道 2022 年北京卷的椭圆大题，下一件就是找卡在哪
+  if (mod === 'weakNow') st.wk = { c: {}, q: [{ mid: 'con.vieta', qid: WEAK_DEMO, d: 4, skip: 0, at, v: 3 }], h: [] };
   return { state: st, at };
 }

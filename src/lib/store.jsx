@@ -35,6 +35,12 @@ export function loadRealPaper(slug) {
   if (!realP[slug]) realP[slug] = fetch(asset(`${zt(slug)}/p/${slug}.json`)).then(r => r.json());
   return realP[slug];
 }
+// 病因单：做错一道真题后，往下追问用的步骤和小题
+const weakT = {};
+export function loadWeak(mid) {
+  if (!weakT[mid]) weakT[mid] = fetch(asset(`/content/weak/${mid}.json`)).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  return weakT[mid];
+}
 const resCache = {};
 export async function loadResources(id) {
   if (!resCache[id]) resCache[id] = fetch(asset(`/api/res/${id}`)).then(r => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] }));

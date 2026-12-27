@@ -232,7 +232,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
         <div className="qmeta">
           <span className="ql">{meta.label || ''}</span>
           {!meta.noPts && <span className="qv">{meta.pts ?? pointsOf(item)} 分</span>}
-          {long && !res && <button type="button" className="qskip" onClick={skip}>先跳过</button>}
+          {(long || meta.giveUp) && !res && <button type="button" className={meta.giveUp ? 'qskip big' : 'qskip'} onClick={skip}>{meta.giveUp || '先跳过'}</button>}
           <Timer t0={t0} stop={tEnd} onLong={() => setLong(true)} />
         </div>
       )}
@@ -271,7 +271,7 @@ function QuestionInner({ item, onAnswer, onContinue, continueLabel = '继续', e
           <div className="fb-mark">{res === 'ok' ? '✓' : part ? '部分对' : '✗'}</div>
           {score && <div className="fb-score">{score}</div>}
           {slowLine && <div className="fb-slow">{slowLine}</div>}
-          {info?.skipped && <div className="fb-slow">先跳过，过几天再做一遍</div>}
+          {info?.skipped && !meta?.giveUp && <div className="fb-slow">先跳过，过几天再做一遍</div>}
           {answerText && <div className="fb-ans"><Rich inline text={answerText} /></div>}
           {item.explain && (longExp && !showExp
             ? <button type="button" className="link" onClick={() => setShowExp(true)}>看解析</button>

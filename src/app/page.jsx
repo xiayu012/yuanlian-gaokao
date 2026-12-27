@@ -6,6 +6,7 @@ import { pickAny, isEn, enLabel, isZh, zhLabel, isPh, phLabel } from '@/lib/plan
 import { loadEn } from '@/lib/enload';
 import { loadZh } from '@/lib/zhload';
 import { taskLabel, buildTimetable } from '@/lib/engine.mjs';
+import { weakLine } from '@/lib/weak.mjs';
 import { GRADE_NAMES } from '@/lib/labels';
 import { Loading } from '@/components/ui';
 import { nowMs } from '@/lib/clock.mjs';
@@ -39,11 +40,11 @@ function Today({ graph, phGraph, st }) {
   const v = useMemo(() => {
     const t = pickAny(JSON.parse(JSON.stringify(st)), graph, nowMs(), { hasCalc: !!graph.calc, real, en, zh, ph: phGraph ? { graph: phGraph, real: phReal } : null });
     const tt = buildTimetable(st, graph, 1);
-    return { label: isPh(t) ? phLabel(t, phGraph) : isEn(t) ? enLabel(t) : isZh(t) ? zhLabel(t, zh) : taskLabel(t, graph), lead: tt.lead, kind: t.kind };
+    return { label: isPh(t) ? phLabel(t, phGraph) : isEn(t) ? enLabel(t) : isZh(t) ? zhLabel(t, zh) : t.kind === 'weak' && !t.due ? weakLine(st) || taskLabel(t, graph) : taskLabel(t, graph), lead: tt.lead, kind: t.kind };
   }, [graph, phGraph, st, real, en, zh, phReal]);
   const line = [];
   if (v.kind === 'done') line.push('全部学完了');
-  else if (v.label) line.push(v.kind === 'daydone' ? v.label : `接下来：${v.label}`);
+  else if (v.label) line.push(v.kind === 'daydone' || v.kind === 'weak' ? v.label : `接下来：${v.label}`);
   if (v.lead < -3) line.push(`落后 ${-v.lead} 节`);
   if ((st.streak?.days || 0) >= 2) line.push(`连续 ${st.streak.days} 天`);
   return (

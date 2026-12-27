@@ -20,6 +20,7 @@ import Practice from '@/components/Practice';
 import CalcDrill from '@/components/CalcDrill';
 import Paper from '@/components/Paper';
 import Drill from '@/components/Drill';
+import Weak from '@/components/Weak';
 import { LessonLoader } from '@/components/Lesson';
 import { BottomBar, Loading } from '@/components/ui';
 import { nowMs } from '@/lib/clock.mjs';
@@ -85,6 +86,8 @@ export default function Go() {
       return <><div className="tag">{PHASE_NAMES[cur.phase]}</div><Practice key={k} pid={cur.pid} mode="phase" srcFirst={cur.phase === 3} onDone={done} /></>;
     case 'drill':
       return <><div className="tag">{cur.why === 'redo' ? '错型重做' : ph ? '题型练习' : '高考真题'}</div><Drill key={k} mid={cur.mid} real={ph ? phReal : real} onDone={done} /></>;
+    case 'weak':
+      return <Weak key={k} mid={cur.mid} real={real} onDone={done} />;
     case 'entest':
       return <EnTest key={k} W={en.W} onDone={done} />;
     case 'enwords':

@@ -2,6 +2,7 @@
 // 纯函数，浏览器和 Node（模拟学生）共用。
 
 import { nowMs } from './clock.mjs';
+import { nextWeak, weakBusy } from './weak.mjs';
 export const DAY = 86400000;
 // 间隔复习：间隔逐步拉长（spacing effect + retrieval practice）。单位：天。
 export const INTERVALS = [1, 3, 7, 16, 35, 80, 180];
@@ -421,7 +422,8 @@ export function pickMethod(st, graph, real, { now = nowMs(), band = 3, unit = nu
   if (![...ku].some(u => gradeOf[u] >= 10)) return null; // 还没学到高中，不出高考题
   // old.*：旧课标才考的（线性规划、程序框图等），现在不练
   const ok = m => m.n >= 1 && !m.id.startsWith('old.') && m.b <= band && (unit ? m.u === unit : (m.u === '*' || ku.has(m.u)));
-  const pool = real.methods.filter(ok);
+  // 正在抓的薄弱处自己会出同类真题验收，这里不重复出
+  const pool = real.methods.filter(m => ok(m) && !weakBusy(st, m.id));
   if (!pool.length) return null;
   const M = st.meth || {};
   // 交错练：今天刚练过的方法和上一题的单元先避开（有别的可选时）
@@ -445,6 +447,9 @@ export function nextTask(st, graph, now = nowMs(), { hasCalc = false, real = nul
   const { rv = REVIEWS_PER_DAY, rvFirst = REVIEW_BEFORE, rd = Infinity, rdFirst = REDO_BEFORE, lesson = true, challenge = true, drill = true, phase: phaseN = 8, paper = true, paperGap = [0, 0, 14, 7] } = lim;
   const day = dayState(st, now);
   const { byPoint } = indexGraph(graph);
+  // 薄弱处永远排第一：没过关就不撤（每天有上限，做完这一份再学新课）
+  const wk = real?.weak && !st.paperRun ? nextWeak(st, now) : null; // 整卷做到一半的先做完
+  if (wk) return wk;
   // 每天先做一点错题和复习，然后一定上一节新课，剩下的错题、复习放在新课后面：
   // 不然基础弱的学生错题和复习越积越多，天天做旧题、学不到新东西
   const redo = (day.rd || 0) < rd ? dueRedos(st, now, graph) : [];
@@ -522,6 +527,7 @@ export function taskLabel(task, graph) {
     case 'phase': return PHASE_NAMES[task.phase];
     case 'drill': return task.why === 'redo' ? '错型重做' : '高考真题';
     case 'paper': return '整卷实战';
+    case 'weak': return task.due ? '回头查一次薄弱处' : '补薄弱处';
     case 'daydone': return '今天的任务完成了';
     default: return '';
   }

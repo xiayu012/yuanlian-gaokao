@@ -7,6 +7,7 @@ import { Loading } from './ui';
 import { useApp, loadRealMethod, loadRealPaper, logEvent } from '@/lib/store';
 import { recordMethod, bandOf } from '@/lib/engine.mjs';
 import { targetSec } from '@/lib/scoring.mjs';
+import { enqueue } from '@/lib/weak.mjs';
 import { nowMs } from '@/lib/clock.mjs';
 import { baseKeys, itemKeys, completeGroups, sortKeys } from '@/lib/mathinput';
 import { physKeys } from '@/lib/phys.mjs';
@@ -63,6 +64,8 @@ export default function Drill({ mid, real, onDone }) {
       const r = recordMethod(s, mid, okM, { fast, now: nowMs() });
       if (!okM) r.wq = item.id;
       for (const m of item.m || []) if (m !== mid) recordMethod(s, m, okM, { main: false, now: nowMs() });
+      // 做错了：下一件事就是找出卡在哪
+      if (!okM && real?.weak) enqueue(s, real, { mid, qm: item.m, qid: item.id, skip: !!info.skipped, d: item.d, now: nowMs() });
     });
     logEvent({ k: 'ans', real: item.id, mid, ok: okM ? 1 : 0, m: 'drill', d: item.d || 0, ms: info.ms || 0, sc: info.score ?? null });
   };

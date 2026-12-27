@@ -8,6 +8,7 @@ import { recordAnswer, markSeen, known, unitOf, bandOf, recordMethod } from '@/l
 import { realKeys, realId } from './Drill';
 import { keysFor } from '@/lib/mathinput';
 import { fmtTime } from '@/lib/scoring.mjs';
+import { enqueue } from '@/lib/weak.mjs';
 import { nowMs, isDev } from '@/lib/clock.mjs';
 
 // 新高考卷：题型、分值
@@ -139,6 +140,8 @@ export default function Paper({ onDone, real = null }) {
         // 真卷：记到方法上（错了几天后换一道同方法的题重做）
         s.realSeen = [...(s.realSeen || []).filter(x => x !== item.id), item.id].slice(-4000);
         (item.m || []).forEach((m, j) => { const r = recordMethod(s, m, ok, { main: j === 0 }); if (!ok && j === 0) r.wq = item.id; });
+        // 整卷里错的先排队，做完整卷再一个个找原因（先抓常考、最值分的）
+        if (!ok && real?.weak && item.m?.length) enqueue(s, real, { mid: item.m[0], qm: item.m, qid: item.id, skip: !!info.skipped, d: item.d, now: nowMs() });
       } else {
         markSeen(s, q.pid, q.qid);
         recordAnswer(s, q.pid, ok, { mode: known(s, q.pid) ? 'review' : 'learn', qid: q.qid, src: !!item.src, slow: !!info.slow, book: true, graph });

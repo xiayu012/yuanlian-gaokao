@@ -28,6 +28,7 @@ function exampleDup(lesson, q, ways = []) {
 }
 const graph = { version: Date.now(), units: [] };
 let np = 0, nq = 0;
+const bank = {}; // 病因单引用的题：<知识点>/<题号>
 for (const u of skeleton) {
   const f = path.join(root, 'content/units', u.id + '.json');
   const d = JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -75,6 +76,7 @@ for (const u of skeleton) {
     if (typeof p.lesson !== 'string') continue;
     for (const q of p.questions) if (exampleDup(p.lesson || '', q, p.ways || [])) q.ex = 1;
   }
+  for (const p of d.points) for (const q of p.questions) bank[`${p.id}/${q.id}`] = q;
   const points = d.points.map(p => {
     const g = { id: p.id, title: p.title, prereq: p.prereq || [], nq: p.questions.length, nt: (p.templates || []).length, kw: p.keywords };
     if (p.ways?.length) g.nw = p.ways.length;
@@ -93,6 +95,28 @@ for (const u of skeleton) {
 // 高考真题库：content/zhenti（由真题拆解脚本生成）原样拷到 public/content/zhenti
 const ztDir = path.join(root, 'content/zhenti');
 if (fs.existsSync(path.join(ztDir, 'index.json'))) { fs.cpSync(ztDir, path.join(out, 'zhenti'), { recursive: true }); graph.real = 1; }
+// 病因单：把“站里现成的题”换成题目本身，编者核对用的 verify 不带出去；真题表上标出哪些方法有病因单
+const wkDir = path.join(root, 'content/weak');
+if (graph.real && fs.existsSync(wkDir)) {
+  fs.mkdirSync(path.join(out, 'weak'), { recursive: true });
+  const mids = []; let miss = 0;
+  for (const f of fs.readdirSync(wkDir).filter(f => f.endsWith('.json'))) {
+    const T = JSON.parse(fs.readFileSync(path.join(wkDir, f), 'utf8'));
+    for (const n of T.nodes) {
+      n.q = n.q.map(q => {
+        if (!q.ref) { const { verify, ...rest } = q; return { ...rest, type: 'fill' }; }
+        const s = bank[q.ref]; if (!s || (s.type && s.type !== 'fill')) { miss++; return null; }
+        const o = { type: 'fill' }; for (const k of ['stem', 'answer', 'answerKind', 'explain', 'svg', 'ineqVar', 'accept', 'acceptCount', 'answerExample']) if (s[k] != null) o[k] = s[k];
+        return o;
+      }).filter(Boolean);
+    }
+    T.nodes = T.nodes.filter(n => n.q.length);
+    fs.writeFileSync(path.join(out, 'weak', f), JSON.stringify(T)); mids.push(T.mid);
+  }
+  const idxF = path.join(out, 'zhenti/index.json'), idx = JSON.parse(fs.readFileSync(idxF, 'utf8'));
+  idx.weak = mids; fs.writeFileSync(idxF, JSON.stringify(idx));
+  console.log(`weak: ${mids.length} methods${miss ? `, ${miss} refs missing` : ''}`);
+}
 const calcF = path.join(root, 'content/calc.json');
 if (fs.existsSync(calcF)) { try { JSON.parse(fs.readFileSync(calcF, 'utf8')); fs.copyFileSync(calcF, path.join(out, 'u', 'calc.json')); graph.calc = 1; } catch (e) { console.warn(`skip calc.json: ${e.message}`); } }
 // 知识图谱的节点位置和连线（地图页只画学生自己走到的那一片）
