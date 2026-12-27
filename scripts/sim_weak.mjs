@@ -13,6 +13,7 @@ const papers = {}, paper = s => papers[s] || (papers[s] = rj(`zhenti/p/${s}.json
 const Q = id => { const [s, n] = id.split('#'); return paper(s).qs.find(q => q.q === +n); };
 const exam = new Set(real.papers.filter(p => p.exam).map(p => p.s));
 const refs = {}; for (const m of real.weak) refs[m] = rj(`zhenti/m/${m}.json`);
+globalThis.NOORIG = +process.env.NOORIG;
 let seed = 7; const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
 const pick = a => a[Math.floor(rnd() * a.length)];
 const N = +process.argv[2] || 1500;
@@ -41,11 +42,16 @@ function solveExam(S, id, cfg) {
   const q = Q(id), nodes = W.caseNodes(S.mid, id, q.m, trees).filter(n => n.w >= 0.5);
   const bad = S.whole || nodes.some(n => isGap(S, n.k));
   const g = q.type === 'choice' ? 0.25 : q.type === 'multi' ? 0.07 : 0.03;
+  // 当初做错的那道，看过解析，隔几天还有两成机会只是记住了答案
+  if (bad && id === S.qid && rnd() < 0.2) return true;
   return rnd() < (bad ? g : 1 - cfg.slip);
 }
 function cure(S, k, p) { if (rnd() >= p) return; const pid = W.nodeOf(trees, k)?.pid; for (const g of [...S.gaps]) if (g === k || (pid && W.nodeOf(trees, g)?.pid === pid)) S.gaps.delete(g); S.gp = new Set([...S.gaps].map(g => W.nodeOf(trees, g)?.pid).filter(Boolean)); }
 
+// cfg.blind：系统不知道这道题用到哪几步（没逐题读过的真题）；cfg.wrongTag：病因单漏了真正那一步的机会
+const bare = T => ({ ...T, need: {} });
 export function run(S, cfg, out) {
+  const see = cfg.blind ? Object.fromEntries(Object.entries(trees).map(([k, T]) => [k, bare(T)])) : trees;
   const { st, mid } = S; let now = T0, first = null, asks = 0, fixQ = 0, exams = 0, lessons = 0;
   W.enqueue(st, real, { mid, qm: S.q.m, qid: S.qid, d: S.q.d || 3, now });
   let days = 0;
@@ -54,7 +60,8 @@ export function run(S, cfg, out) {
     if (!t) { if (!st.wk.c[mid]) break; now += E.DAY; if (++days > 60) { out.stuck++; break; } continue; }
     const c = W.openCase(st, t.mid, now);
     if (c.stage === 'wait') { c.stage = 'exam'; c.again = 1; }
-    const nodes = W.caseNodes(mid, c.qid, Q(c.qid).m, trees);
+    let nodes = W.caseNodes(mid, c.qid, Q(c.qid).m, see);
+    if (S.hide) nodes = nodes.filter(n => !S.hide.has(n.k));
     if (c.stage === 'probe') {
       const p = W.nextProbe(st, c, nodes, trees);
       if (p.found) {
@@ -62,7 +69,7 @@ export function run(S, cfg, out) {
         W.setFound(st, c, p.found, nodes, trees, now); continue;
       }
       const nd = W.nodeOf(trees, p.k), i = W.pickQ(c, nd, p.k);
-      W.recordProbe(st, c, p.k, i, rnd() < (canDo(S, nodes, p.k) ? 1 - cfg.slip : cfg.guess), now); asks++; now += 60e3; continue;
+      W.recordProbe(st, c, p.k, i, canDo(S, nodes, p.k) ? rnd() < 1 - cfg.slip : rnd() < cfg.guess ? true : rnd() < (cfg.giveUp ?? 0.4) ? -1 : false, now); asks++; now += 60e3; continue;
     }
     if (c.stage === 'fix') {
       const nd = c.k === W.WHOLE ? null : W.nodeOf(trees, c.k);
@@ -78,15 +85,19 @@ export function run(S, cfg, out) {
     st.realSeen = [...(st.realSeen || []), id];
     W.recordExam(st, c, id, ok, now);
   }
-  return { first, asks1: S.asked1, asks, fixQ, exams, lessons, days, left: S.gaps.size + (S.whole ? 1 : 0), cured: st.wk.h.length > 0 };
+  // 过关以后，拿原来那道题再做一遍会不会对（不算手滑）
+  const again = !S.whole && !W.caseNodes(mid, S.qid, S.q.m, trees).filter(n => n.w >= 0.5).some(n => isGap(S, n.k));
+  return { again, first, asks1: S.asked1, asks, fixQ, exams, lessons, days, left: S.gaps.size + (S.whole ? 1 : 0), cured: st.wk.h.length > 0 };
 }
 const pct = (a, b) => (100 * a / Math.max(1, b)).toFixed(0) + '%';
 function trial(name, kind, g, cfg) {
-  const out = { stuck: 0, noexam: 0 }; let exact = 0, near = 0, lessonOk = 0, a1 = 0, q = 0, cured = 0, truly = 0, days = 0, rounds = 0, ex = 0;
+  const out = { stuck: 0, noexam: 0 }; let exact = 0, near = 0, lessonOk = 0, a1 = 0, q = 0, cured = 0, truly = 0, days = 0, rounds = 0, ex = 0, redo = 0;
   const miss = {};
   for (let i = 0; i < N; i++) {
     const S = student(kind, g, cfg), g0 = new Set(S.gaps), pids = new Set(S.gp), nodes = S.nodes;
+    if (cfg.wrongTag && rnd() < cfg.wrongTag) { S.hide = new Set(S.gaps); for (const n of S.nodes) if (n.pid && S.gp.has(n.pid)) S.hide.add(n.k); }
     const r = run(S, cfg, out);
+    if (r.cured && r.again) redo++;
     if (kind === 'gap') {
       const hit = g0.has(r.first) || (W.nodeOf(trees, r.first || '')?.pid && pids.has(W.nodeOf(trees, r.first).pid));
       if (hit) exact++;
@@ -96,7 +107,7 @@ function trial(name, kind, g, cfg) {
     a1 += r.asks1 || 0; q += r.asks + r.fixQ + r.exams; days += r.days; rounds += r.lessons; ex += r.exams;
     if (r.cured) { cured++; if (!r.left) truly++; }
   }
-  console.log(`${name}：找对 ${pct(exact, N)}（同一步 ${pct(near, N)}），追问 ${(a1 / N).toFixed(1)} 道；过关 ${pct(cured, N)}，过关的里真会了 ${pct(truly, cured)}；全程 ${(q / N).toFixed(0)} 道小题和真题，真题 ${(ex / N).toFixed(1)} 道，整课 ${(rounds / N).toFixed(1)} 次，${(days / N).toFixed(0)} 天；卡死 ${out.stuck}，没有验收题 ${out.noexam}`);
+  console.log(`${name}：找对 ${pct(exact, N)}（同一步 ${pct(near, N)}），追问 ${(a1 / N).toFixed(1)} 道；过关 ${pct(cured, N)}，过关的里原题能做对 ${pct(redo, cured)}、一处不剩 ${pct(truly, cured)}；全程 ${(q / N).toFixed(0)} 道小题和真题，真题 ${(ex / N).toFixed(1)} 道，整课 ${(rounds / N).toFixed(1)} 次，${(days / N).toFixed(0)} 天；卡死 ${out.stuck}，没有验收题 ${out.noexam}`);
   return miss;
 }
 const base = { slip: 0.1, guess: 0.05, learn: 0.7, lessonLearn: 0.85 };
@@ -109,5 +120,8 @@ if (import.meta.url === 'file://' + process.argv[1]) {
   trial('只是手滑', 'slip', 0, base);
   trial('一处不会，更粗心（两成手滑、一成蒙对）', 'gap', 1, { ...base, slip: 0.2, guess: 0.1 });
   trial('一处不会，学得慢（讲解只有四成听懂）', 'gap', 1, { ...base, learn: 0.4, lessonLearn: 0.6 });
+  trial('一处不会，题没逐题读过', 'gap', 1, { ...base, blind: 1 });
+  trial('一处不会，病因单漏了这一步（每五人一个）', 'gap', 1, { ...base, wrongTag: 0.2 });
+  trial('全漏（最坏情况）', 'gap', 1, { ...base, wrongTag: 1 });
   console.log('找偏最多的方法：', Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, n]) => k + ' ' + n).join('，'));
 }

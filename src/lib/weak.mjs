@@ -108,7 +108,7 @@ export function openCase(st, mid, now) {
   const i = wk.q.findIndex(x => x.mid === mid); if (i < 0) return null;
   if (Object.values(wk.c).filter(c => c.stage !== 'wait').length >= OPEN_MAX) return null;
   const [x] = wk.q.splice(i, 1);
-  return (wk.c[mid] = { mid, qid: x.qid, d: x.d, skip: x.skip, at: now, last: now, stage: 'probe', round: 0, ask: [], used: {}, fixed: [], pass: 0, exams: [x.qid] });
+  return (wk.c[mid] = { mid, qid: x.qid, orig: x.qid, d: x.d, skip: x.skip, at: now, last: now, stage: 'probe', round: 0, ask: [], used: {}, fixed: [], pass: 0, exams: [x.qid] });
 }
 export const dropCase = (st, mid) => { if (st.wk) { delete st.wk.c[mid]; st.wk.q = st.wk.q.filter(x => x.mid !== mid); } };
 
@@ -185,14 +185,18 @@ export function toExam(st, c, node, now) {
 // ---------- 验收 ----------
 // 同方法、用到刚补的那一步、不比原题难多少、没做过的真题。refs：[卷, 题号, 是不是主方法, , 难度]
 export function pickExam(st, c, refs, T, nodes, { exam = new Set(), rnd = Math.random } = {}) {
+  // 第二关（隔几天）：回到当初做错的那道题，自己从头做对才算补好
+  if (c.pass === 1 && c.orig && !globalThis.NOORIG) { const o = refs.find(r => `${r[0]}#${r[1]}` === c.orig); if (o) return o; }
   const seen = new Set(st.realSeen || []);
   const step = c.k && c.k !== WHOLE ? stepOf(nodes, c.k) : null;
   const sid = step && step.split(':')[0] === c.mid ? step.split(':')[1] : null;
+  // 原题用到的步骤，验收题最好也都用到：不然补好一处就过关，另一处不会的查不出来
+  const want = T.need?.[c.orig || c.qid] || null;
   const l = refs.filter(r => !exam.has(r[0]) && !c.exams.includes(`${r[0]}#${r[1]}`));
   const rank = r => {
     const id = `${r[0]}#${r[1]}`, nd = T.need?.[id];
     const y = +(String(r[0]).match(/\d{4}/) || [])[0] || 2000;
-    return (seen.has(id) ? 30 : 0) + (r[2] ? 0 : 8) + (!nd ? 4 : sid && !nd.includes(sid) ? 6 : 0)
+    return (seen.has(id) ? 30 : 0) + (r[2] ? 0 : 8) + (!nd ? 6 : sid && !nd.includes(sid) ? 6 : 0) + (nd && want ? want.filter(x => !nd.includes(x)).length * 6 : 0)
       + Math.max(0, (r[4] || 3) - (c.d || 3)) * 4 + (2026 - y) * 0.15 + rnd() * 2;
   };
   let best = null;

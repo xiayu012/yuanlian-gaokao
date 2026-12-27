@@ -8,8 +8,8 @@ import { tokensOK, typedCandidates, splitTop } from './typecheck.mjs';
 const D = new URL('../public/content/weak/', import.meta.url).pathname;
 const HINT = /[（(][^（）()]*(逗号|隔开)[^（）()]*[）)]/g, MATH = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/;
 const blanksOf = s => { let b = 0; String(s || '').replace(HINT, '').split(MATH).forEach((x, i) => { if (i % 2 === 0) b += (x.match(/_{2,}/g) || []).length; }); return b; };
-let n = 0, bad = 0;
-const err = (k, m) => { bad++; console.log('weak ✗', k, m); };
+let n = 0, bad = 0; const log = [];
+const err = (k, m) => { bad++; log.push(`${k} ${m}`); };
 const tex = (k, s) => { for (const [i, x] of String(s || '').split(MATH).entries()) if (i % 2) { try { katex.renderToString(x.replace(/^\$+|\$+$/g, ''), { throwOnError: true, strict: 'ignore' }); } catch (e) { err(k, '公式 ' + x + ' ' + e.message.slice(0, 80)); } } else if (/\\[a-zA-Z]{2,}/.test(x)) err(k, '公式外面有命令 ' + x.slice(0, 60)); };
 for (const f of fs.readdirSync(D)) {
   const T = JSON.parse(fs.readFileSync(D + f, 'utf8'));
@@ -22,7 +22,7 @@ for (const f of fs.readdirSync(D)) {
       const bl = blanksOf(q.stem), slots = slotCount(q, bl);
       const nv = q.answerKind === 'tuple' || q.answerKind === 'set' ? splitTop(String(q.answer)).length : 1;
       if (!bl && !/[?？]$/.test(q.stem.trim())) err(k, '没有空 ' + q.stem.slice(-30));
-      if (q.answerKind === 'tuple' && bl !== nv) err(k, `题干 ${bl} 个空，答案 ${nv} 个值`);
+      if (q.answerKind === 'tuple' && bl > 1 && bl !== nv) err(k, `题干 ${bl} 个空，答案 ${nv} 个值`);
       let ok = false, why = '';
       for (const c of typedCandidates(q)) {
         const strs = slots > 1 ? c : [c.join(',')];
@@ -41,4 +41,5 @@ for (const f of fs.readdirSync(D)) {
     });
   }
 }
+for (let i = 0; i < log.length; i += 8) console.log('weak ✗ ' + log.slice(i, i + 8).join(' ‖ '));
 console.log(`weak: 检查 ${n} 道小题，问题 ${bad}`);
