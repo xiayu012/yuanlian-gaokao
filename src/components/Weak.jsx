@@ -64,7 +64,7 @@ export default function Weak({ mid, real, onDone }) {
     const r = pickExam(stRef.current, c, refs, d.trees[mid], d.nodes, { exam: ex });
     const q = r && await getQ(r[0], r[1]);
     if (!q) return giveUp();
-    setView({ v: 'exam', again: !!c.again, item: { ...q, mnames: (q.m || []).slice(0, 2).map(m => meth[m]).filter(Boolean), keys: realKeys(q) } });
+    setView({ v: 'exam', again: !!c.again, orig: q.id === c.orig, item: { ...q, mnames: (q.m || []).slice(0, 2).map(m => meth[m]).filter(Boolean), keys: realKeys(q) } });
   };
 
   const c = st.wk?.c?.[mid];
@@ -169,13 +169,13 @@ export default function Weak({ mid, real, onDone }) {
       view.r = r; view.t = t;
       logEvent({ k: 'wk', mid, real: item.id, ok: okM ? 1 : 0, s: 'exam', ms: info.ms || 0 });
     };
-    return <><div className="tag">{view.again ? '几天前补过的，再查一次' : '换一道同类真题，看补好没有'}</div>
+    return <><div className="tag">{view.orig ? '当初做错的那道，再做一遍' : view.again ? '几天前补过的，再查一次' : '换一道同类真题，看补好没有'}</div>
       <Question item={item} onAnswer={onAnswer} onContinue={() => setView({ v: 'end', r: view.r, t: view.t })} meta={{ hs: true, label: item.src, pts: item.pts, title: item.src }} /></>;
   }
 
   // 这一轮的结果
   const E = {
-    wait: ['✓', '这一关过了', '3 天后再查一次，还会才算真会'],
+    wait: ['✓', '这一关过了', '过 3 天，再把当初错的那道做一遍'],
     cured: ['✓', '真的补好了', view.t || ''],
     again: ['', '还没补到位', '再往下找一层'],
     rest: ['', '先放两天', '两天后接着攻这一处'],
